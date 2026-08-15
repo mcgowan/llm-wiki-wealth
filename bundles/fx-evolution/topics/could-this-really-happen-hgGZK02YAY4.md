@@ -55,3 +55,9 @@ The channel expects a volatile stretch ahead — a midterm election year plus To
 
 - [The World's Biggest Hedge Is Moving Again...](/topics/the-world-s-biggest-hedge-is-moving-again-E9ArWCN7cjk.md) — same-series continuation — gold's breakout above 4,200 follows the resumed China/Korea central-bank buying tracked here
 - [This Market Is Disconnected...](/topics/this-market-is-disconnected-wvgNdHglQLY.md) — counterpoint — Tom Lee's S&P 8,000 case entertained here runs straight into the disconnect warnings at the ATHs
+- [Wall Street Doesn't Do This Often...](/topics/wall-street-doesn-t-do-this-often-AKkidNgguIM.md) — outcome — Berkshire's watched cash pile finally deploys $23.5B under Abel
+- [We Don’t Usually See This…](/topics/we-dont-usually-see-this-rInZGNQ9DR8.md) — shared-mechanism — recession-grade negative jobs prints bookending the year
+- [Something Is Not Adding Up…](/topics/something-is-not-adding-up-_OkDypZaNsI.md) — outcome — deteriorating jobs trend culminates in shock -23,000 July print
+- [This Has Only Happened 4 Times….](/topics/this-has-only-happened-4-times-DfUkHAOqUb8.md) — outcome — Berkshire's record cash finally deploys, $23.5B under Abel
+- [Warren Buffett Just Said This About Markets…](/topics/warren-buffett-just-said-this-about-markets-QpEaOlfae_w.md) — outcome — gambling-mood caution flips to $23.5B Berkshire buying under Abel
+- [Markets Only Do This A Few Times A Year…](/topics/markets-only-do-this-a-few-times-a-year-NASEyRBQzbw.md) — follow-up — the Burry-Buffett-Lee three-way split collides again in August

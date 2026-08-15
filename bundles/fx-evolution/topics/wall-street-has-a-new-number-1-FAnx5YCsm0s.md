@@ -56,3 +56,5 @@ Atkinson leans toward the longer-bull-market camp — potentially into 2027 — 
 - [We Have Not Seen This Since 2004...](/topics/we-have-not-seen-this-since-2004-vT9zfL2mpMs.md) — shared mechanism — both anchor on multi-decade Treasury lows (23-year here, 2004-era there)
 - [Wall Street Reaches Breaking Point...](/topics/wall-street-reaches-breaking-point-cbx-ALSO3vA.md) — agreement — same rotation thesis from different evidence: out of semis, into energy, metals and old-economy indices
 - [We Need To Talk About This… Sp500, Nasdaq, TLT](/topics/we-need-to-talk-about-this-sp500-nasdaq-tlt-peEralRGbBo.md) — same-series continuation — follows the Treasury/SPR-lows episode that framed this as a pivotal CPI week
+- [Is This Going To Continue For Markets?](/topics/is-this-going-to-continue-for-markets-zRhysXNGawA.md) — outcome — seller-heavy housing signal matures into peak inventory
+- [Wall Street Doesn't Like This...](/topics/wall-street-doesn-t-like-this-cJWA1eGwOuI.md) — counterpoint — June oil freefall versus August record USO accumulation print

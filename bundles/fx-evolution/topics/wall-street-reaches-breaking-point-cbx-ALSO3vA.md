@@ -51,3 +51,5 @@ The channel expects the "real market" to show itself after earnings hype fades �
 - [We Have Not Seen This Since 2004...](/topics/we-have-not-seen-this-since-2004-vT9zfL2mpMs.md) — same-series continuation — follows the 2004-low Treasuries and joint BoJ-Korea FX intervention behind this split tape
 - [Wall Streets Biggest Bear Has A Warning...](/topics/wall-streets-biggest-bear-has-a-warning-onXJ5Pn6w4g.md) — same-series continuation — next day the split tape gets its bear case: Burry's 1987 warning against the positive-gamma squeeze
 - [Wall Street Has A New Number 1...](/topics/wall-street-has-a-new-number-1-FAnx5YCsm0s.md) — agreement — same rotation thesis from different evidence: out of semis, into energy, metals and old-economy indices
+- [Are Wall Street Trapping Dumb Money?](/topics/are-wall-street-trapping-dumb-money-Ft2xjxUMH3k.md) — outcome — rotation into financials, biotech, software completes by August highs
+- [This Has Only Happened 3 Times…](/topics/this-has-only-happened-3-times-GmUSi8MYEVg.md) — outcome — the software revival leads the post-liquidation rotation

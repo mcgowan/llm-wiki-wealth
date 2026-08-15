@@ -56,3 +56,7 @@ The fork in the road is whether this earnings season's after-calls reveal compan
 - [Wall Street Insiders Are Selling?](/topics/wall-street-insiders-are-selling-neFIvq7Wwb0.md) — shared mechanism — both track accelerating insider selling against deteriorating market breadth
 - [This Is Pretty Weird... SP500, Nasdaq, SPCX, TSM](/topics/this-is-pretty-weird-sp500-nasdaq-spcx-tsm-p9hX43795bM.md) — same-series continuation — follows the SpaceX/TSMC episode where semis fell 40% despite good earnings
 - [We NEED TO TALK About THIS...](/topics/we-need-to-talk-about-this-hdfJ54oi1yE.md) — agreement — same read from different evidence: any bounce here is short-term relief inside a 9-12-month bearish setup
+- [Are Wall Street Trapping Dumb Money?](/topics/are-wall-street-trapping-dumb-money-Ft2xjxUMH3k.md) — outcome — leveraged retail semiconductor bets end in blanket capitulation
+- [Every Insider Is Selling???](/topics/every-insider-is-selling-tSCc9MIACz8.md) — shared-mechanism — insider selling as smart-money tell before peak earnings
+- [Are We Seeing Signs Of The BUBBLE POP?](/topics/are-we-seeing-signs-of-the-bubble-pop-moGXE2tGLeY.md) — outcome — SOXL crack becomes full semiconductor capitulation, 0% above 20-day
+- [We Have NEVER SEEN THIS Before...](/topics/we-have-never-seen-this-before-yuWckfIX9u8.md) — outcome — the peak-earnings read confirmed by July's semiconductor liquidation

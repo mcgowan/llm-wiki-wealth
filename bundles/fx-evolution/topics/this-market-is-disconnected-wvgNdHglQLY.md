@@ -55,3 +55,4 @@ The channel leans with the prevailing bullish money flow — mid-caps, equal wei
 - [We've Seen This Before... (sp500, nasdaq)](/topics/we-ve-seen-this-before-sp500-nasdaq-w4UXf9lI_SE.md) — counterpoint — euphoric bullish flows at ATHs here vs the extreme bearish sentiment at the July lows there
 - [Could This Really Happen?](/topics/could-this-really-happen-hgGZK02YAY4.md) — counterpoint — the disconnect thesis here pushes back on the Tom Lee S&P 8,000 case entertained days earlier
 - [Michael Burry Doubles Down...](/topics/michael-burry-doubles-down-EsU_v5KW7jg.md) — same-series continuation — follows Burry reshorting Nebius as FINRA margin debt peaked, evidence carried into this episode
+- [The Worlds Most Important Market Is Weakening...](/topics/the-worlds-most-important-market-is-weakening-wTBBy0MKJc4.md) — outcome — diesel-price supply-shock inflation warning resurfaces at August highs

@@ -55,3 +55,4 @@ The expectation is a blockbuster, volatile two weeks: earnings either validate t
 - [Wall Streets Biggest Test…](/topics/wall-streets-biggest-test-TGOXR7fiEQo.md) — same-series continuation — two days later the warnings harden into a 100M+ QQQ put wall and 30% semi drawdowns
 - [Wall Street Spreads Are The Widest Ever…](/topics/wall-street-spreads-are-the-widest-ever-TKPfO7MeSDU.md) — agreement — same overstretched-expectations thesis, restated as the widest-ever semi EPS-vs-price gap
 - [Wall Street Is At It Again... Are YOU Watching This?](/topics/wall-street-is-at-it-again-are-you-watching-this-1Ti9qWDdEHg.md) — shared mechanism — both track accelerating insider selling against deteriorating market breadth
+- [Every Insider Is Selling???](/topics/every-insider-is-selling-tSCc9MIACz8.md) — same-series continuation — insider selling wave returns, concentrated in AI names

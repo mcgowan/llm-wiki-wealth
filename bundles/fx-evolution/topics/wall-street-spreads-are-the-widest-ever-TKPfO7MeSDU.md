@@ -52,3 +52,6 @@ The channel frames the coming fortnight as the decision point: TSM's July 16 pre
 - [Wall Streets Biggest Test…](/topics/wall-streets-biggest-test-TGOXR7fiEQo.md) — same-series continuation — follows the QQQ 700 put-wall episode that framed the test
 - [Wall Streets Favourite Stocks Enter Bear Markets…](/topics/wall-streets-favourite-stocks-enter-bear-markets-YbLJ-ZielHA.md) — same-series continuation — the widest-ever spreads close the hard way as semis and hardware enter bear markets
 - [This Is Pretty Weird... SP500, Nasdaq, SPCX, TSM](/topics/this-is-pretty-weird-sp500-nasdaq-spcx-tsm-p9hX43795bM.md) — shared mechanism — both flag clustered Hindenburg Omen readings under the rally
+- [We Don't See This Often...](/topics/we-don-t-see-this-often-hdLCjzkip_k.md) — follow-up — the Hindenburg cluster grows from five to eleven reads
+- [Is This The Beginning Of The End For Markets?](/topics/is-this-the-beginning-of-the-end-for-markets-m7zy1thPT7A.md) — shared-mechanism — Hindenburg omen clusters at market peaks, February and July
+- [What Does Wall Street Know That We Don’t?](/topics/what-does-wall-street-know-that-we-dont-oJT5AYPNbF0.md) — shared-mechanism — Hindenburg omen clusters recurring near market peaks

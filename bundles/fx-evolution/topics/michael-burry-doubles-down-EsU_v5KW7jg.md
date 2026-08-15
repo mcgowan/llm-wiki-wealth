@@ -54,3 +54,7 @@ The channel frames two catalysts to watch: a possible Anthropic or OpenAI IPO as
 - [This is going to get incredibly hard.](/topics/this-is-going-to-get-incredibly-hard-4Vx0_o-86E8.md) — shared mechanism — both hang the bear case on record margin-debt milestones (the FINRA peak here, $1.5T in July)
 - [Wall Streets Biggest Bear Has A Warning...](/topics/wall-streets-biggest-bear-has-a-warning-onXJ5Pn6w4g.md) — counterpoint — Burry doubles down here, but a week earlier the positive-gamma squeeze argued the top wasn't in yet
 - [This Market Is Disconnected...](/topics/this-market-is-disconnected-wvgNdHglQLY.md) — same-series continuation — next day Burry's shorts and the FINRA margin-debt peak feed straight into the disconnect thesis
+- [Flash Sells On Wall Street Often Mean This…](/topics/flash-sells-on-wall-street-often-mean-this-zmAgYLkGICA.md) — outcome — margin debt peaks again in August yet the bull grinds on
+- [It’s Been 11 Years Since We last Saw This…](/topics/its-been-11-years-since-we-last-saw-this-WNzMMsZsVcI.md) — outcome — subprime stress matures into post-2011-high credit delinquencies
+- [The Craziest Market In The World Just Got Wilder…](/topics/the-craziest-market-in-the-world-just-got-wilder--K_or7zNHDw.md) — follow-up — Burry's Palantir short refreshed with new bearish bets
+- [This Is Starting To Look Worrying...](/topics/this-is-starting-to-look-worrying-_jUxqQB4sVs.md) — outcome — loan delinquencies climb to post-2011 highs by August

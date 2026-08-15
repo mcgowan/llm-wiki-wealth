@@ -56,3 +56,9 @@ The channel expects a volatile, choppy stretch consistent with midterm-election-
 - [Wall Streets Favourite Stocks Enter Bear Markets…](/topics/wall-streets-favourite-stocks-enter-bear-markets-YbLJ-ZielHA.md) — shared mechanism — both pin the damage on leveraged-retail liquidation in Korea, not systemic panic
 - [Did Wall Street Just Trap Retail Investors?](/topics/did-wall-street-just-trap-retail-investors-Trso7W0ahok.md) — same-series continuation — follows the episode where bank earnings revealed the record margin balances now being called
 - [This Is Pretty Weird... SP500, Nasdaq, SPCX, TSM](/topics/this-is-pretty-weird-sp500-nasdaq-spcx-tsm-p9hX43795bM.md) — same-series continuation — next day Korea bans new leveraged single-stock ETFs as the margin-call wave breaks
+- [Wall Street Is Dumping Stocks?](/topics/wall-street-is-dumping-stocks-P7urunGQfC0.md) — outcome — Korea rate hike pushes 1.2M leveraged accounts to margin calls
+- [You Wouldn't Think This Could Happen Again...](/topics/you-wouldn-t-think-this-could-happen-again-dokuCRdyWJQ.md) — outcome — SK Hynix leveraged-ETF mania meets Korea's margin-call rate hike
+- [We Don't See This Often...](/topics/we-don-t-see-this-often-hdLCjzkip_k.md) — outcome — Korean pension-leverage mania meets margin calls after the rate hike
+- [We Have NEVER SEEN THIS Before...](/topics/we-have-never-seen-this-before-yuWckfIX9u8.md) — outcome — Korean life-insurance leverage ends in 1.2M margin-call accounts
+- [The Craziest Market In The World Just Got Wilder…](/topics/the-craziest-market-in-the-world-just-got-wilder--K_or7zNHDw.md) — outcome — Korean retail leverage mania ends in mass margin calls
+- [Smart Money Is Doing It Again? [Sp500, Nasdaq]](/topics/smart-money-is-doing-it-again-sp500-nasdaq-ijBQp104DkE.md) — outcome — Korean retail leverage mania ends in mass margin-call territory

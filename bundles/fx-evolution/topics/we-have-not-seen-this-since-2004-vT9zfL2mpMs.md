@@ -55,3 +55,6 @@ The decisive question for the week ahead is whether semiconductors can rebuild a
 - [We Need To Talk About This… Sp500, Nasdaq, TLT](/topics/we-need-to-talk-about-this-sp500-nasdaq-tlt-peEralRGbBo.md) — shared mechanism — both build the case from Treasuries printing 2004-era lows
 - [Wall Street Has A New Number 1...](/topics/wall-street-has-a-new-number-1-FAnx5YCsm0s.md) — shared mechanism — both anchor on multi-decade Treasury lows (2004-era here, 23-year lows there)
 - [What to watch in the bond market](../../theses/topics/what-to-watch-in-the-bond-market.md) — synthesized into — this episode's credit signals feed the bond-market watchlist thesis
+- [This Is Not Normal… [SP500, Nasdaq]](/topics/this-is-not-normal-sp500-nasdaq-0szBBplN-rk.md) — outcome — currency stress forces joint BOJ-Korea intervention
+- [The Worlds Biggest Bonds Start To Crack...](/topics/the-worlds-biggest-bonds-start-to-crack-phhbbtTEdp4.md) — outcome — JGB stress ends in joint BOJ-Korea currency intervention
+- [This Is Getting Out Of Control…](/topics/this-is-getting-out-of-control-Mxo0_ozEbVc.md) — outcome — Treasury-supply pressure culminates in Treasuries at 2004 lows

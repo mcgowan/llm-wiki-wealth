@@ -50,3 +50,4 @@ The test resolves through earnings season: SK Hynix pricing, the big banks, and 
 - [Wall Street Spreads Are The Widest Ever…](/topics/wall-street-spreads-are-the-widest-ever-TKPfO7MeSDU.md) — same-series continuation — next episode: record SOXX inflows pile in against the widest-ever spreads
 - [Did Wall Street Just Trap Retail Investors?](/topics/did-wall-street-just-trap-retail-investors-Trso7W0ahok.md) — same-series continuation — the bank/TSM earnings test posed here is answered by record margin balances and single-name violence
 - [Wall Street Is Quietly Doing This...](/topics/wall-street-is-quietly-doing-this-o-o14RP-xYk.md) — shared mechanism — both track Oracle CDS blowing out to 2007-08-style levels
+- [This Has Happened 3 Times Before...](/topics/this-has-happened-3-times-before-suuUC4WJZsA.md) — shared-mechanism — credit-default-swap widening as the recurring stress gauge

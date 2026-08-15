@@ -1,0 +1,3427 @@
+[
+ {
+  "text": "Has Wall Street gone completely bonkers?",
+  "start": 0.0,
+  "duration": 4.68
+ },
+ {
+  "text": "With the latest upgrades coming in from",
+  "start": 3.04,
+  "duration": 4.64
+ },
+ {
+  "text": "Nvidia, today's number might shock you.",
+  "start": 4.68,
+  "duration": 6.08
+ },
+ {
+  "text": "$500 is what one of the estimates is",
+  "start": 7.68,
+  "duration": 4.72
+ },
+ {
+  "text": "when it comes to the boffins and their",
+  "start": 10.76,
+  "duration": 4.36
+ },
+ {
+  "text": "upgraded targets. So, could a stock like",
+  "start": 12.4,
+  "duration": 4.92
+ },
+ {
+  "text": "this really double over the next coming",
+  "start": 15.12,
+  "duration": 4.16
+ },
+ {
+  "text": "years? Today, we take a look at the",
+  "start": 17.32,
+  "duration": 4.08
+ },
+ {
+  "text": "volatility that's set into the markets",
+  "start": 19.28,
+  "duration": 4.0
+ },
+ {
+  "text": "and how we might be starting to see",
+  "start": 21.4,
+  "duration": 4.76
+ },
+ {
+  "text": "structure repeating a similar course.",
+  "start": 23.28,
+  "duration": 5.24
+ },
+ {
+  "text": "And why gap closes could be a very big",
+  "start": 26.16,
+  "duration": 7.12
+ },
+ {
+  "text": "sign over the next 20 to 48 hours.",
+  "start": 28.52,
+  "duration": 4.76
+ },
+ {
+  "text": "Well, welcome back, everybody, to one of",
+  "start": 36.24,
+  "duration": 2.92
+ },
+ {
+  "text": "the largest daily shows on the planet",
+  "start": 37.72,
+  "duration": 2.72
+ },
+ {
+  "text": "when it comes to everything to do with",
+  "start": 39.16,
+  "duration": 3.32
+ },
+ {
+  "text": "markets. Whether you love macro, some",
+  "start": 40.44,
+  "duration": 3.92
+ },
+ {
+  "text": "dark pool liquidity from Wall Street, of",
+  "start": 42.48,
+  "duration": 3.52
+ },
+ {
+  "text": "which there was quite a lot, or anything",
+  "start": 44.36,
+  "duration": 3.2
+ },
+ {
+  "text": "else to do with markets, make sure to",
+  "start": 46.0,
+  "duration": 3.36
+ },
+ {
+  "text": "subscribe and smash that like button.",
+  "start": 47.56,
+  "duration": 3.76
+ },
+ {
+  "text": "But, today, we need to discuss cluster",
+  "start": 49.36,
+  "duration": 4.12
+ },
+ {
+  "text": "trades on semiconductors, the current",
+  "start": 51.32,
+  "duration": 4.24
+ },
+ {
+  "text": "volatility there, and a couple of sneaky",
+  "start": 53.48,
+  "duration": 3.64
+ },
+ {
+  "text": "new sectors that are starting to see",
+  "start": 55.56,
+  "duration": 4.0
+ },
+ {
+  "text": "flows. Just quick announcement before we",
+  "start": 57.12,
+  "duration": 4.16
+ },
+ {
+  "text": "get into the hard data, structure, and",
+  "start": 59.56,
+  "duration": 3.32
+ },
+ {
+  "text": "everything else for today's session. If",
+  "start": 61.28,
+  "duration": 3.4
+ },
+ {
+  "text": "you are in New Zealand, Auckland in",
+  "start": 62.88,
+  "duration": 3.84
+ },
+ {
+  "text": "particular, during the 6th and 7th of",
+  "start": 64.68,
+  "duration": 4.12
+ },
+ {
+  "text": "June, or you can make it to the event,",
+  "start": 66.72,
+  "duration": 4.8
+ },
+ {
+  "text": "we will be at New Zealand CryptoCon at",
+  "start": 68.8,
+  "duration": 5.84
+ },
+ {
+  "text": "booth 14. Both myself and Tyrone will be",
+  "start": 71.52,
+  "duration": 4.4
+ },
+ {
+  "text": "there. It's going to be awesome to meet",
+  "start": 74.64,
+  "duration": 3.36
+ },
+ {
+  "text": "you guys, and we will also be doing an",
+  "start": 75.92,
+  "duration": 4.56
+ },
+ {
+  "text": "exclusive talk on the Sunday if you can",
+  "start": 78.0,
+  "duration": 4.72
+ },
+ {
+  "text": "make it. We do have some description",
+  "start": 80.48,
+  "duration": 5.04
+ },
+ {
+  "text": "comments down below, including a 20% off",
+  "start": 82.72,
+  "duration": 4.68
+ },
+ {
+  "text": "tickets for the event if you're",
+  "start": 85.52,
+  "duration": 3.6
+ },
+ {
+  "text": "interested in attending. Make sure to",
+  "start": 87.4,
+  "duration": 3.16
+ },
+ {
+  "text": "check it out. And if you are in New",
+  "start": 89.12,
+  "duration": 2.96
+ },
+ {
+  "text": "Zealand, come on down. These events are",
+  "start": 90.56,
+  "duration": 4.44
+ },
+ {
+  "text": "fantastic, and it's always great to",
+  "start": 92.08,
+  "duration": 4.64
+ },
+ {
+  "text": "speak with you guys, as well, and meet",
+  "start": 95.0,
+  "duration": 3.4
+ },
+ {
+  "text": "everyone in the community. All right.",
+  "start": 96.72,
+  "duration": 3.28
+ },
+ {
+  "text": "Well, let's get started here with what",
+  "start": 98.4,
+  "duration": 3.4
+ },
+ {
+  "text": "some things have been happening in the",
+  "start": 100.0,
+  "duration": 3.32
+ },
+ {
+  "text": "markets. Now, we did see, of course,",
+  "start": 101.8,
+  "duration": 3.88
+ },
+ {
+  "text": "this week volatility come back in, and",
+  "start": 103.32,
+  "duration": 5.28
+ },
+ {
+  "text": "that showed first up in KOSPI, which is",
+  "start": 105.68,
+  "duration": 5.08
+ },
+ {
+  "text": "hardware stocks in, of course, well,",
+  "start": 108.6,
+  "duration": 3.6
+ },
+ {
+  "text": "it's actually the index, but basically",
+  "start": 110.76,
+  "duration": 3.4
+ },
+ {
+  "text": "hardware stocks in South Korea. And we",
+  "start": 112.2,
+  "duration": 3.76
+ },
+ {
+  "text": "also saw semiconductors start to show",
+  "start": 114.16,
+  "duration": 3.8
+ },
+ {
+  "text": "their first signs of volatility. Now,",
+  "start": 115.96,
+  "duration": 4.0
+ },
+ {
+  "text": "this sent the Qs down to their first",
+  "start": 117.96,
+  "duration": 3.88
+ },
+ {
+  "text": "level of support, and since then the",
+  "start": 119.96,
+  "duration": 4.24
+ },
+ {
+  "text": "markets have rallied moving closer to",
+  "start": 121.84,
+  "duration": 4.88
+ },
+ {
+  "text": "that gap fill on the Qs. Now, it would",
+  "start": 124.2,
+  "duration": 4.479
+ },
+ {
+  "text": "probably come as no surprise that this",
+  "start": 126.72,
+  "duration": 3.959
+ },
+ {
+  "text": "is what markets tend to do. When",
+  "start": 128.679,
+  "duration": 4.161
+ },
+ {
+  "text": "volatility starts to enter into the",
+  "start": 130.679,
+  "duration": 4.201
+ },
+ {
+  "text": "markets themselves, that generally tells",
+  "start": 132.84,
+  "duration": 4.88
+ },
+ {
+  "text": "us that somebody has decided to possibly",
+  "start": 134.88,
+  "duration": 5.079
+ },
+ {
+  "text": "take some money off the table, and that",
+  "start": 137.72,
+  "duration": 4.239
+ },
+ {
+  "text": "the I guess you would say the trade the",
+  "start": 139.959,
+  "duration": 4.081
+ },
+ {
+  "text": "easiest money is usually done. Now, what",
+  "start": 141.959,
+  "duration": 4.081
+ },
+ {
+  "text": "happens is we tend to get a lot of",
+  "start": 144.04,
+  "duration": 3.68
+ },
+ {
+  "text": "volatility as people start to make big",
+  "start": 146.04,
+  "duration": 3.64
+ },
+ {
+  "text": "positional changes. Now, this comes off",
+  "start": 147.72,
+  "duration": 5.12
+ },
+ {
+  "text": "the back of a positive 20% gain in in",
+  "start": 149.68,
+  "duration": 6.12
+ },
+ {
+  "text": "the S&P from the lows, and at that point",
+  "start": 152.84,
+  "duration": 5.2
+ },
+ {
+  "text": "you start to hit a very important stat",
+  "start": 155.8,
+  "duration": 4.36
+ },
+ {
+  "text": "that's only happened 11 times, and that",
+  "start": 158.04,
+  "duration": 4.36
+ },
+ {
+  "text": "tends to be a structural market that",
+  "start": 160.16,
+  "duration": 4.84
+ },
+ {
+  "text": "tends to be quite volatile and can even",
+  "start": 162.4,
+  "duration": 4.04
+ },
+ {
+  "text": "drop, which is in line with some",
+  "start": 165.0,
+  "duration": 3.56
+ },
+ {
+  "text": "seasonality that we'll talk about later",
+  "start": 166.44,
+  "duration": 3.72
+ },
+ {
+  "text": "on today's video. Remember, this is a",
+  "start": 168.56,
+  "duration": 3.6
+ },
+ {
+  "text": "midterm election year. It does all make",
+  "start": 170.16,
+  "duration": 3.56
+ },
+ {
+  "text": "some sense. So, if you're starting to",
+  "start": 172.16,
+  "duration": 3.16
+ },
+ {
+  "text": "feel FOMO in these markets, it's",
+  "start": 173.72,
+  "duration": 3.6
+ },
+ {
+  "text": "traditionally anyway what the flows have",
+  "start": 175.32,
+  "duration": 3.52
+ },
+ {
+  "text": "shown us so far is has the trend",
+  "start": 177.32,
+  "duration": 3.8
+ },
+ {
+  "text": "changed? No, we've talked about that,",
+  "start": 178.84,
+  "duration": 4.119
+ },
+ {
+  "text": "but has volatility come in? Are we",
+  "start": 181.12,
+  "duration": 4.24
+ },
+ {
+  "text": "starting to see signs of this volatility",
+  "start": 182.959,
+  "duration": 4.201
+ },
+ {
+  "text": "entering into structure like we're",
+  "start": 185.36,
+  "duration": 4.04
+ },
+ {
+  "text": "seeing? Yes, we are. Now, here's where",
+  "start": 187.16,
+  "duration": 4.32
+ },
+ {
+  "text": "things get really wild. Take a look here",
+  "start": 189.4,
+  "duration": 4.44
+ },
+ {
+  "text": "at the upgrades from Wall Street from",
+  "start": 191.48,
+  "duration": 4.32
+ },
+ {
+  "text": "the buffins on Wall Street for Nvidia",
+  "start": 193.84,
+  "duration": 4.399
+ },
+ {
+  "text": "over last 24 hours. In particular, take",
+  "start": 195.8,
+  "duration": 4.6
+ },
+ {
+  "text": "a look at this one. Robert W. Baird,",
+  "start": 198.239,
+  "duration": 4.521
+ },
+ {
+  "text": "I've got to say you are absolutely very",
+  "start": 200.4,
+  "duration": 4.6
+ },
+ {
+  "text": "bullish on Nvidia, and maybe you're",
+  "start": 202.76,
+  "duration": 3.88
+ },
+ {
+  "text": "correct, who knows? But, basically he's",
+  "start": 205.0,
+  "duration": 4.56
+ },
+ {
+  "text": "looking at a doubling plus of the stock",
+  "start": 206.64,
+  "duration": 4.72
+ },
+ {
+  "text": "potentially over the next coming years,",
+  "start": 209.56,
+  "duration": 3.6
+ },
+ {
+  "text": "and this is a massive target. Now,",
+  "start": 211.36,
+  "duration": 3.04
+ },
+ {
+  "text": "whenever you're looking at Wall Street,",
+  "start": 213.16,
+  "duration": 2.56
+ },
+ {
+  "text": "you always want to take around the",
+  "start": 214.4,
+  "duration": 3.4
+ },
+ {
+  "text": "averages, and you can use this actually",
+  "start": 215.72,
+  "duration": 5.519
+ },
+ {
+  "text": "as a part of your tools. Now, of course,",
+  "start": 217.8,
+  "duration": 5.64
+ },
+ {
+  "text": "we always discuss all of these things",
+  "start": 221.239,
+  "duration": 4.041
+ },
+ {
+  "text": "together. The key here to understanding",
+  "start": 223.44,
+  "duration": 3.76
+ },
+ {
+  "text": "flow, to understanding Wall Street",
+  "start": 225.28,
+  "duration": 4.12
+ },
+ {
+  "text": "secret moves, price action, psychology",
+  "start": 227.2,
+  "duration": 4.24
+ },
+ {
+  "text": "of the markets is to bring together many",
+  "start": 229.4,
+  "duration": 4.28
+ },
+ {
+  "text": "different techniques, but them upgrading",
+  "start": 231.44,
+  "duration": 5.36
+ },
+ {
+  "text": "obviously may lead to bigger market",
+  "start": 233.68,
+  "duration": 5.24
+ },
+ {
+  "text": "moves in the future. And this is one of",
+  "start": 236.8,
+  "duration": 3.4
+ },
+ {
+  "text": "the things that we have to keep in the",
+  "start": 238.92,
+  "duration": 2.88
+ },
+ {
+  "text": "back of our mind. If the boffins think",
+  "start": 240.2,
+  "duration": 3.64
+ },
+ {
+  "text": "it's upgraded, then sometimes the flows",
+  "start": 241.8,
+  "duration": 4.24
+ },
+ {
+  "text": "go that way. But that wasn't so, and",
+  "start": 243.84,
+  "duration": 4.48
+ },
+ {
+  "text": "video actually did exactly what it has",
+  "start": 246.04,
+  "duration": 5.24
+ },
+ {
+  "text": "done the last three times, which is sold",
+  "start": 248.32,
+  "duration": 6.44
+ },
+ {
+  "text": "off even on a bonkers earnings result.",
+  "start": 251.28,
+  "duration": 5.4
+ },
+ {
+  "text": "Now, speaking of earnings, we have",
+  "start": 254.76,
+  "duration": 4.199
+ },
+ {
+  "text": "another big factor coming on this year,",
+  "start": 256.68,
+  "duration": 4.32
+ },
+ {
+  "text": "and that is IPOs. Now, we say on this",
+  "start": 258.959,
+  "duration": 4.921
+ },
+ {
+  "text": "channel IPOs, IPOs, IPOs, earnings,",
+  "start": 261.0,
+  "duration": 4.8
+ },
+ {
+  "text": "earnings, earnings. And the reason we",
+  "start": 263.88,
+  "duration": 3.48
+ },
+ {
+  "text": "mention both of those is these are",
+  "start": 265.8,
+  "duration": 3.36
+ },
+ {
+  "text": "probably the two most important things",
+  "start": 267.36,
+  "duration": 3.88
+ },
+ {
+  "text": "when it comes to this market run that's",
+  "start": 269.16,
+  "duration": 4.0
+ },
+ {
+  "text": "going on right now, and how we could",
+  "start": 271.24,
+  "duration": 3.84
+ },
+ {
+  "text": "recognize that it's actually starting to",
+  "start": 273.16,
+  "duration": 4.68
+ },
+ {
+  "text": "look really shaky. Not just from margin,",
+  "start": 275.08,
+  "duration": 4.16
+ },
+ {
+  "text": "not just from debt, not just from",
+  "start": 277.84,
+  "duration": 3.16
+ },
+ {
+  "text": "volatility. It's going to be one of",
+  "start": 279.24,
+  "duration": 3.0
+ },
+ {
+  "text": "those two things, at least in my",
+  "start": 281.0,
+  "duration": 3.44
+ },
+ {
+  "text": "opinion. Now, we've got IPOs coming up.",
+  "start": 282.24,
+  "duration": 4.2
+ },
+ {
+  "text": "Blue Kudick Market Insights has gone",
+  "start": 284.44,
+  "duration": 3.96
+ },
+ {
+  "text": "through all of the most recent ones, and",
+  "start": 286.44,
+  "duration": 4.28
+ },
+ {
+  "text": "he's actually put together a structure",
+  "start": 288.4,
+  "duration": 3.68
+ },
+ {
+  "text": "which pretty much brings together",
+  "start": 290.72,
+  "duration": 2.88
+ },
+ {
+  "text": "everything we already discussed on the",
+  "start": 292.08,
+  "duration": 4.12
+ },
+ {
+  "text": "channel, which is that more recently the",
+  "start": 293.6,
+  "duration": 4.8
+ },
+ {
+  "text": "bigger IPOs, what have they done?",
+  "start": 296.2,
+  "duration": 4.24
+ },
+ {
+  "text": "They've come in, they haven't survived",
+  "start": 298.4,
+  "duration": 4.519
+ },
+ {
+  "text": "very long, generally less than a week in",
+  "start": 300.44,
+  "duration": 4.4
+ },
+ {
+  "text": "terms of overall being positive. The",
+  "start": 302.919,
+  "duration": 3.441
+ },
+ {
+  "text": "average return of a week is usually",
+  "start": 304.84,
+  "duration": 4.079
+ },
+ {
+  "text": "terrible, and then actually over the",
+  "start": 306.36,
+  "duration": 5.12
+ },
+ {
+  "text": "next 12 months they've gone down. And",
+  "start": 308.919,
+  "duration": 4.921
+ },
+ {
+  "text": "this is why we mention IPOs, IPOs, IPOs,",
+  "start": 311.48,
+  "duration": 4.68
+ },
+ {
+  "text": "because SpaceX is coming sooner rather",
+  "start": 313.84,
+  "duration": 4.44
+ },
+ {
+  "text": "than later. We've got Anthropic, and",
+  "start": 316.16,
+  "duration": 4.56
+ },
+ {
+  "text": "then of course we have OpenAI. And these",
+  "start": 318.28,
+  "duration": 5.24
+ },
+ {
+  "text": "companies burn money out of control. So,",
+  "start": 320.72,
+  "duration": 5.4
+ },
+ {
+  "text": "even with Anthropic supposedly coming in",
+  "start": 323.52,
+  "duration": 4.64
+ },
+ {
+  "text": "to some form of profitability based on",
+  "start": 326.12,
+  "duration": 4.36
+ },
+ {
+  "text": "the latest information we're getting, we",
+  "start": 328.16,
+  "duration": 4.6
+ },
+ {
+  "text": "still are looking at some pretty wild",
+  "start": 330.48,
+  "duration": 4.12
+ },
+ {
+  "text": "moves. So, this is going to be big",
+  "start": 332.76,
+  "duration": 3.92
+ },
+ {
+  "text": "because these aren't like any other IPO",
+  "start": 334.6,
+  "duration": 4.16
+ },
+ {
+  "text": "before. They're the biggest ever, and",
+  "start": 336.68,
+  "duration": 4.2
+ },
+ {
+  "text": "it's not even close. Let's now talk",
+  "start": 338.76,
+  "duration": 4.24
+ },
+ {
+  "text": "about some massive dark pool volume",
+  "start": 340.88,
+  "duration": 3.56
+ },
+ {
+  "text": "that's come through. This is courtesy of",
+  "start": 343.0,
+  "duration": 4.2
+ },
+ {
+  "text": "volume leaders.com, and you can see here",
+  "start": 344.44,
+  "duration": 4.92
+ },
+ {
+  "text": "that we are starting to see clusters",
+  "start": 347.2,
+  "duration": 4.04
+ },
+ {
+  "text": "again. Now, previous clusters have",
+  "start": 349.36,
+  "duration": 3.48
+ },
+ {
+  "text": "actually led into bullish action and",
+  "start": 351.24,
+  "duration": 3.32
+ },
+ {
+  "text": "that's why it's very important that you",
+  "start": 352.84,
+  "duration": 4.2
+ },
+ {
+  "text": "actually see changes of trend, that you",
+  "start": 354.56,
+  "duration": 4.96
+ },
+ {
+  "text": "actually recognize the three ways that",
+  "start": 357.04,
+  "duration": 4.2
+ },
+ {
+  "text": "markets change trend. And we do actually",
+  "start": 359.52,
+  "duration": 3.2
+ },
+ {
+  "text": "talk about this in our courses over at",
+  "start": 361.24,
+  "duration": 4.52
+ },
+ {
+  "text": "fxevolution.com. Memorial sale on now,",
+  "start": 362.72,
+  "duration": 5.16
+ },
+ {
+  "text": "by the way, guys. This is the year that",
+  "start": 365.76,
+  "duration": 3.24
+ },
+ {
+  "text": "you really want to be thinking about",
+  "start": 367.88,
+  "duration": 2.28
+ },
+ {
+  "text": "this cuz this year is going to be",
+  "start": 369.0,
+  "duration": 2.72
+ },
+ {
+  "text": "volatile. Like, this is a midterm",
+  "start": 370.16,
+  "duration": 2.72
+ },
+ {
+  "text": "election year. It's going to be really",
+  "start": 371.72,
+  "duration": 3.96
+ },
+ {
+  "text": "crazy by the time we get to the end of",
+  "start": 372.88,
+  "duration": 4.28
+ },
+ {
+  "text": "it, at least that's what I think. Now,",
+  "start": 375.68,
+  "duration": 3.4
+ },
+ {
+  "text": "cluster trades have come in",
+  "start": 377.16,
+  "duration": 3.36
+ },
+ {
+  "text": "and there's quite a lot of them. We have",
+  "start": 379.08,
+  "duration": 3.48
+ },
+ {
+  "text": "ones at the top. We also have a few that",
+  "start": 380.52,
+  "duration": 3.68
+ },
+ {
+  "text": "have just bought in after this small",
+  "start": 382.56,
+  "duration": 5.16
+ },
+ {
+  "text": "dip. So, the largest ever here for SOXQ,",
+  "start": 384.2,
+  "duration": 5.68
+ },
+ {
+  "text": "that's a massive semiconductor trade.",
+  "start": 387.72,
+  "duration": 4.6
+ },
+ {
+  "text": "So, plenty of stuff, plenty of price",
+  "start": 389.88,
+  "duration": 4.72
+ },
+ {
+  "text": "action to look at later on. MU as well",
+  "start": 392.32,
+  "duration": 4.12
+ },
+ {
+  "text": "has been very popular in recent times",
+  "start": 394.6,
+  "duration": 3.48
+ },
+ {
+  "text": "and you can see here huge clusters",
+  "start": 396.44,
+  "duration": 3.52
+ },
+ {
+  "text": "around the top. And that suggests that",
+  "start": 398.08,
+  "duration": 3.72
+ },
+ {
+  "text": "somebody said, \"You know what? You know,",
+  "start": 399.96,
+  "duration": 3.52
+ },
+ {
+  "text": "it was pretty pretty good move. I'm",
+  "start": 401.8,
+  "duration": 2.68
+ },
+ {
+  "text": "going to take a little bit off the",
+  "start": 403.48,
+  "duration": 2.76
+ },
+ {
+  "text": "table.\" And why do you guess that? Well,",
+  "start": 404.48,
+  "duration": 4.24
+ },
+ {
+  "text": "the number one largest trade for MU ever",
+  "start": 406.24,
+  "duration": 4.4
+ },
+ {
+  "text": "recorded came in just a little while",
+  "start": 408.72,
+  "duration": 3.92
+ },
+ {
+  "text": "ago. Markets dipped cuz again, they",
+  "start": 410.64,
+  "duration": 3.88
+ },
+ {
+  "text": "don't usually necessarily hit the bottom",
+  "start": 412.64,
+  "duration": 4.32
+ },
+ {
+  "text": "or the tops. They take the averages in",
+  "start": 414.52,
+  "duration": 4.36
+ },
+ {
+  "text": "grid buying as well. And you can see",
+  "start": 416.96,
+  "duration": 4.16
+ },
+ {
+  "text": "here that the positions then have led in",
+  "start": 418.88,
+  "duration": 4.36
+ },
+ {
+  "text": "and the number two biggest trade of all",
+  "start": 421.12,
+  "duration": 3.56
+ },
+ {
+  "text": "time, I mean, that could be this person",
+  "start": 423.24,
+  "duration": 3.08
+ },
+ {
+  "text": "over here. You don't know that, but",
+  "start": 424.68,
+  "duration": 3.68
+ },
+ {
+  "text": "certainly some massive transactions. So,",
+  "start": 426.32,
+  "duration": 3.12
+ },
+ {
+  "text": "we're getting kind of a bit of a",
+  "start": 428.36,
+  "duration": 3.08
+ },
+ {
+  "text": "storyline here start to look through",
+  "start": 429.44,
+  "duration": 4.96
+ },
+ {
+  "text": "semiconductors. Massive trades have led",
+  "start": 431.44,
+  "duration": 6.0
+ },
+ {
+  "text": "on to massive moves and now everyone",
+  "start": 434.4,
+  "duration": 4.84
+ },
+ {
+  "text": "seems to be transacting. Again, Intel is",
+  "start": 437.44,
+  "duration": 4.16
+ },
+ {
+  "text": "very similar. Number one largest trade,",
+  "start": 439.24,
+  "duration": 4.2
+ },
+ {
+  "text": "number two largest trade up here and",
+  "start": 441.6,
+  "duration": 3.84
+ },
+ {
+  "text": "suddenly a cluster. And that suggests",
+  "start": 443.44,
+  "duration": 4.32
+ },
+ {
+  "text": "that we're going to be in for a pretty",
+  "start": 445.44,
+  "duration": 4.76
+ },
+ {
+  "text": "what volatile wild time and that",
+  "start": 447.76,
+  "duration": 5.32
+ },
+ {
+  "text": "probably the party has at least, you",
+  "start": 450.2,
+  "duration": 4.68
+ },
+ {
+  "text": "know, slowed when it comes to this. If",
+  "start": 453.08,
+  "duration": 4.24
+ },
+ {
+  "text": "it's in the press, it's in the price and",
+  "start": 454.88,
+  "duration": 4.16
+ },
+ {
+  "text": "I think you'd be hard pressed to go to",
+  "start": 457.32,
+  "duration": 3.48
+ },
+ {
+  "text": "anybody on the street that has any idea",
+  "start": 459.04,
+  "duration": 4.16
+ },
+ {
+  "text": "about markets and for them not to say I",
+  "start": 460.8,
+  "duration": 5.12
+ },
+ {
+  "text": "love semiconductors, I love AI, and I",
+  "start": 463.2,
+  "duration": 4.4
+ },
+ {
+  "text": "love something to do with hardware. They",
+  "start": 465.92,
+  "duration": 2.72
+ },
+ {
+  "text": "may not even know what they're talking",
+  "start": 467.6,
+  "duration": 2.28
+ },
+ {
+  "text": "about, but the fact is they're probably",
+  "start": 468.64,
+  "duration": 2.96
+ },
+ {
+  "text": "going to say those things. And this is",
+  "start": 469.88,
+  "duration": 3.2
+ },
+ {
+  "text": "when it gets most dangerous, when",
+  "start": 471.6,
+  "duration": 3.44
+ },
+ {
+  "text": "everybody's doing something. Speaking of",
+  "start": 473.08,
+  "duration": 3.36
+ },
+ {
+  "text": "something else that's going on, we've",
+  "start": 475.04,
+  "duration": 3.24
+ },
+ {
+  "text": "got KWEB here. It's been a while since",
+  "start": 476.44,
+  "duration": 3.36
+ },
+ {
+  "text": "we've seen some large transactions on",
+  "start": 478.28,
+  "duration": 4.16
+ },
+ {
+  "text": "this. This is Chinese tech in the US,",
+  "start": 479.8,
+  "duration": 4.76
+ },
+ {
+  "text": "and you can see here a couple of largest",
+  "start": 482.44,
+  "duration": 3.8
+ },
+ {
+  "text": "transactions coming through, certainly",
+  "start": 484.56,
+  "duration": 2.96
+ },
+ {
+  "text": "something we're monitoring along with",
+  "start": 486.24,
+  "duration": 3.48
+ },
+ {
+  "text": "price action. All right, so are we in",
+  "start": 487.52,
+  "duration": 4.56
+ },
+ {
+  "text": "historic runs? The answer is quite",
+  "start": 489.72,
+  "duration": 4.72
+ },
+ {
+  "text": "simply yes. Polycarp has put together a",
+  "start": 492.08,
+  "duration": 4.68
+ },
+ {
+  "text": "pretty good chart here based on daily",
+  "start": 494.44,
+  "duration": 5.24
+ },
+ {
+  "text": "RSI being over 80. You guys know that",
+  "start": 496.76,
+  "duration": 4.48
+ },
+ {
+  "text": "when this happens, we don't really pay",
+  "start": 499.68,
+  "duration": 3.76
+ },
+ {
+  "text": "attention to RSI too much, as it tends",
+  "start": 501.24,
+  "duration": 4.04
+ },
+ {
+  "text": "to give you a lot of false signals, but",
+  "start": 503.44,
+  "duration": 5.04
+ },
+ {
+  "text": "this is a massive overbuy that's going",
+  "start": 505.28,
+  "duration": 4.92
+ },
+ {
+  "text": "on right now. And what's happened in the",
+  "start": 508.48,
+  "duration": 3.08
+ },
+ {
+  "text": "past",
+  "start": 510.2,
+  "duration": 2.92
+ },
+ {
+  "text": "is that markets have sometimes rallied a",
+  "start": 511.56,
+  "duration": 3.599
+ },
+ {
+  "text": "little bit more post this event, but",
+  "start": 513.12,
+  "duration": 4.599
+ },
+ {
+  "text": "they've been very close to what becomes",
+  "start": 515.159,
+  "duration": 5.401
+ },
+ {
+  "text": "quite highly volatile. And ultimately,",
+  "start": 517.719,
+  "duration": 6.121
+ },
+ {
+  "text": "generally has led into price stabilizing",
+  "start": 520.56,
+  "duration": 5.32
+ },
+ {
+  "text": "or going lower. And this is more along",
+  "start": 523.84,
+  "duration": 3.68
+ },
+ {
+  "text": "those lines of the current structure.",
+  "start": 525.88,
+  "duration": 2.88
+ },
+ {
+  "text": "Remember, it kind of goes like this,",
+  "start": 527.52,
+  "duration": 4.72
+ },
+ {
+  "text": "plus 20%, crazy vol, and then something",
+  "start": 528.76,
+  "duration": 4.88
+ },
+ {
+  "text": "like that, and then it ends up picking",
+  "start": 532.24,
+  "duration": 3.2
+ },
+ {
+  "text": "up later. And that makes a lot of sense",
+  "start": 533.64,
+  "duration": 3.8
+ },
+ {
+  "text": "when we start to bring that back to some",
+  "start": 535.44,
+  "duration": 3.04
+ },
+ {
+  "text": "of the other things we're starting to",
+  "start": 537.44,
+  "duration": 3.68
+ },
+ {
+  "text": "see. This one here from Macro Charts",
+  "start": 538.48,
+  "duration": 5.88
+ },
+ {
+  "text": "actually shows that the overall S&P",
+  "start": 541.12,
+  "duration": 6.719
+ },
+ {
+  "text": "single stock put call skew has gotten",
+  "start": 544.36,
+  "duration": 5.64
+ },
+ {
+  "text": "crushed. And the last time we saw",
+  "start": 547.839,
+  "duration": 4.401
+ },
+ {
+  "text": "crushing like this was actually back in",
+  "start": 550.0,
+  "duration": 4.76
+ },
+ {
+  "text": "the beginning of January kind of into",
+  "start": 552.24,
+  "duration": 4.36
+ },
+ {
+  "text": "February, which obviously led into",
+  "start": 554.76,
+  "duration": 4.24
+ },
+ {
+  "text": "tariff crush. And at the same time,",
+  "start": 556.6,
+  "duration": 3.88
+ },
+ {
+  "text": "we've got it again. So, what is this?",
+  "start": 559.0,
+  "duration": 3.16
+ },
+ {
+  "text": "It's basically complacency by the",
+  "start": 560.48,
+  "duration": 3.96
+ },
+ {
+  "text": "market. Nobody really is interested in",
+  "start": 562.16,
+  "duration": 4.6
+ },
+ {
+  "text": "the put side on the S&P, and most people",
+  "start": 564.44,
+  "duration": 4.08
+ },
+ {
+  "text": "are just interested in the calls, which",
+  "start": 566.76,
+  "duration": 2.84
+ },
+ {
+  "text": "suggests that of course people are",
+  "start": 568.52,
+  "duration": 2.68
+ },
+ {
+  "text": "getting a little bit hyped. Now, is this",
+  "start": 569.6,
+  "duration": 3.08
+ },
+ {
+  "text": "exactly where you would expect it to",
+  "start": 571.2,
+  "duration": 4.0
+ },
+ {
+  "text": "happen? Yeah, I mean, based on the",
+  "start": 572.68,
+  "duration": 4.88
+ },
+ {
+  "text": "midterm election years here, uh you can",
+  "start": 575.2,
+  "duration": 4.36
+ },
+ {
+  "text": "see Polycarp's put it together a little",
+  "start": 577.56,
+  "duration": 4.4
+ },
+ {
+  "text": "bit of seasonality here by the sources.",
+  "start": 579.56,
+  "duration": 4.52
+ },
+ {
+  "text": "And you'll notice again, what tends to",
+  "start": 581.96,
+  "duration": 4.76
+ },
+ {
+  "text": "happen is this is pretty normal to be",
+  "start": 584.08,
+  "duration": 4.92
+ },
+ {
+  "text": "up. It's pretty much in line with what",
+  "start": 586.72,
+  "duration": 3.64
+ },
+ {
+  "text": "we've thought about this year, which has",
+  "start": 589.0,
+  "duration": 4.52
+ },
+ {
+  "text": "been deep in Q1, rally off that deep,",
+  "start": 590.36,
+  "duration": 6.2
+ },
+ {
+  "text": "and then stabilization ideally, and then",
+  "start": 593.52,
+  "duration": 5.04
+ },
+ {
+  "text": "maybe maybe a bit more of a decline.",
+  "start": 596.56,
+  "duration": 3.88
+ },
+ {
+  "text": "Now, why is that possible? Because",
+  "start": 598.56,
+  "duration": 4.0
+ },
+ {
+  "text": "mid-term election years, they tend to",
+  "start": 600.44,
+  "duration": 3.84
+ },
+ {
+  "text": "bring the volatility. Markets hate",
+  "start": 602.56,
+  "duration": 3.52
+ },
+ {
+  "text": "uncertainty. And that's something that",
+  "start": 604.28,
+  "duration": 3.04
+ },
+ {
+  "text": "they're going to be looking at, at least",
+  "start": 606.08,
+  "duration": 3.28
+ },
+ {
+  "text": "you would think. Although we are in, at",
+  "start": 607.32,
+  "duration": 5.12
+ },
+ {
+  "text": "this stage, a very very bullish earnings",
+  "start": 609.36,
+  "duration": 5.44
+ },
+ {
+  "text": "period. This has been absolutely just,",
+  "start": 612.44,
+  "duration": 3.96
+ },
+ {
+  "text": "you know, pretty much the best I've seen",
+  "start": 614.8,
+  "duration": 3.48
+ },
+ {
+  "text": "for a, you know, really ever when you",
+  "start": 616.4,
+  "duration": 4.72
+ },
+ {
+  "text": "thinking about just pure pure profit and",
+  "start": 618.28,
+  "duration": 5.4
+ },
+ {
+  "text": "pure beats from the biggest stocks, not",
+  "start": 621.12,
+  "duration": 4.2
+ },
+ {
+  "text": "not necessarily the rest of them. Now,",
+  "start": 623.68,
+  "duration": 3.32
+ },
+ {
+  "text": "let's have a look here at the top 10",
+  "start": 625.32,
+  "duration": 5.4
+ },
+ {
+  "text": "stocks now coming into, of course, 41%",
+  "start": 627.0,
+  "duration": 6.04
+ },
+ {
+  "text": "of the overall market. That's a lot of",
+  "start": 630.72,
+  "duration": 4.72
+ },
+ {
+  "text": "consolidation, but it's not necessarily",
+  "start": 633.04,
+  "duration": 4.68
+ },
+ {
+  "text": "a bad thing. You might say, \"Well, it's",
+  "start": 635.44,
+  "duration": 4.44
+ },
+ {
+  "text": "bad ultimately.\" Sure, but at the same",
+  "start": 637.72,
+  "duration": 3.68
+ },
+ {
+  "text": "time it's it's happened many times",
+  "start": 639.88,
+  "duration": 4.08
+ },
+ {
+  "text": "before. At one point in hit the history",
+  "start": 641.4,
+  "duration": 4.28
+ },
+ {
+  "text": "of the US, you had, of course, energy",
+  "start": 643.96,
+  "duration": 3.76
+ },
+ {
+  "text": "companies being massive. And what tends",
+  "start": 645.68,
+  "duration": 4.32
+ },
+ {
+  "text": "to happen is this is what occurs later",
+  "start": 647.72,
+  "duration": 4.32
+ },
+ {
+  "text": "cycle. You see a ton amount of",
+  "start": 650.0,
+  "duration": 4.28
+ },
+ {
+  "text": "concentration. Now, why are we getting",
+  "start": 652.04,
+  "duration": 3.56
+ },
+ {
+  "text": "upgrades across the board? Well,",
+  "start": 654.28,
+  "duration": 2.8
+ },
+ {
+  "text": "earnings have come through. Duality",
+  "start": 655.6,
+  "duration": 4.08
+ },
+ {
+  "text": "Research here, as you can see, plenty of",
+  "start": 657.08,
+  "duration": 4.08
+ },
+ {
+  "text": "upgrades across the board there for",
+  "start": 659.68,
+  "duration": 4.76
+ },
+ {
+  "text": "those. And Mandy Zoo as well has put",
+  "start": 661.16,
+  "duration": 5.16
+ },
+ {
+  "text": "together an interesting one here, saw",
+  "start": 664.44,
+  "duration": 4.96
+ },
+ {
+  "text": "stuff, macro charts on X.",
+  "start": 666.32,
+  "duration": 4.88
+ },
+ {
+  "text": "And it basically says again, inverted",
+  "start": 669.4,
+  "duration": 3.96
+ },
+ {
+  "text": "call skew is really high. So, all of",
+  "start": 671.2,
+  "duration": 3.6
+ },
+ {
+  "text": "these signals are basically saying we're",
+  "start": 673.36,
+  "duration": 3.6
+ },
+ {
+  "text": "pretty extreme. We've moved to these",
+  "start": 674.8,
+  "duration": 4.32
+ },
+ {
+  "text": "levels that are pretty wild. And",
+  "start": 676.96,
+  "duration": 4.04
+ },
+ {
+  "text": "effectively, we have a ton of",
+  "start": 679.12,
+  "duration": 5.24
+ },
+ {
+  "text": "transactions in semiconductors. And what",
+  "start": 681.0,
+  "duration": 5.36
+ },
+ {
+  "text": "is that? Well, it's a a kind of like a",
+  "start": 684.36,
+  "duration": 4.96
+ },
+ {
+  "text": "cocktail for this type of action on",
+  "start": 686.36,
+  "duration": 4.16
+ },
+ {
+  "text": "markets.",
+  "start": 689.32,
+  "duration": 2.68
+ },
+ {
+  "text": "That's exactly what we would usually",
+  "start": 690.52,
+  "duration": 3.88
+ },
+ {
+  "text": "expect. And it's not really so much our",
+  "start": 692.0,
+  "duration": 4.2
+ },
+ {
+  "text": "opinion, it's just what has happened in",
+  "start": 694.4,
+  "duration": 3.96
+ },
+ {
+  "text": "the past. And as you guys know, our",
+  "start": 696.2,
+  "duration": 3.84
+ },
+ {
+  "text": "opinion is not necessarily worth that",
+  "start": 698.36,
+  "duration": 3.76
+ },
+ {
+  "text": "much. What is worth a lot is following",
+  "start": 700.04,
+  "duration": 3.8
+ },
+ {
+  "text": "the data, following the hard",
+  "start": 702.12,
+  "duration": 4.0
+ },
+ {
+  "text": "information, and understanding market",
+  "start": 703.84,
+  "duration": 4.6
+ },
+ {
+  "text": "structure. When do we lose levels? When",
+  "start": 706.12,
+  "duration": 4.36
+ },
+ {
+  "text": "do we actually see something being",
+  "start": 708.44,
+  "duration": 4.28
+ },
+ {
+  "text": "broken to the downside or upside? So for",
+  "start": 710.48,
+  "duration": 3.84
+ },
+ {
+  "text": "now, the trends are still intact, but",
+  "start": 712.72,
+  "duration": 3.44
+ },
+ {
+  "text": "vol is back in, and I always pay",
+  "start": 714.32,
+  "duration": 4.4
+ },
+ {
+  "text": "attention when it's vol and it's bonds.",
+  "start": 716.16,
+  "duration": 4.4
+ },
+ {
+  "text": "So let's now move over to why this is",
+  "start": 718.72,
+  "duration": 3.36
+ },
+ {
+  "text": "affecting the markets. Well, first up,",
+  "start": 720.56,
+  "duration": 3.0
+ },
+ {
+  "text": "the US dollar here, the one of the",
+  "start": 722.08,
+  "duration": 3.16
+ },
+ {
+  "text": "biggest hedges in the world, has been",
+  "start": 723.56,
+  "duration": 4.04
+ },
+ {
+  "text": "moving kind of bullish in recent days.",
+  "start": 725.24,
+  "duration": 4.0
+ },
+ {
+  "text": "And the reason why it's been doing this",
+  "start": 727.6,
+  "duration": 3.32
+ },
+ {
+  "text": "is because of course yields across the",
+  "start": 729.24,
+  "duration": 3.4
+ },
+ {
+  "text": "world have been going up. Now, we'll do",
+  "start": 730.92,
+  "duration": 3.2
+ },
+ {
+  "text": "a bit of a special on yields on the",
+  "start": 732.64,
+  "duration": 3.56
+ },
+ {
+  "text": "weekend because we need to see weekly",
+  "start": 734.12,
+  "duration": 4.8
+ },
+ {
+  "text": "closures for things like the 30Y, which",
+  "start": 736.2,
+  "duration": 5.88
+ },
+ {
+  "text": "went to almost 5.2, became super widely",
+  "start": 738.92,
+  "duration": 4.92
+ },
+ {
+  "text": "spread, and then of course came back",
+  "start": 742.08,
+  "duration": 3.96
+ },
+ {
+  "text": "down. But we've also seen some pressure",
+  "start": 743.84,
+  "duration": 4.64
+ },
+ {
+  "text": "here on Japanese yields. Now, I don't",
+  "start": 746.04,
+  "duration": 3.64
+ },
+ {
+  "text": "think enough people are bringing this",
+  "start": 748.48,
+  "duration": 3.2
+ },
+ {
+  "text": "one up. say, \"Well, we've seen this for",
+  "start": 749.68,
+  "duration": 4.16
+ },
+ {
+  "text": "years, it's done nothing.\" That's pretty",
+  "start": 751.68,
+  "duration": 4.48
+ },
+ {
+  "text": "crazy. It's still accelerating. And what",
+  "start": 753.84,
+  "duration": 3.8
+ },
+ {
+  "text": "this is going to do is it's going to put",
+  "start": 756.16,
+  "duration": 4.4
+ },
+ {
+  "text": "pressure on of course that big floor",
+  "start": 757.64,
+  "duration": 4.56
+ },
+ {
+  "text": "that we've got here,",
+  "start": 760.56,
+  "duration": 4.32
+ },
+ {
+  "text": "which is 160. Now, if we get pressured",
+  "start": 762.2,
+  "duration": 5.2
+ },
+ {
+  "text": "on 160 to the US dollar yen, then all of",
+  "start": 764.88,
+  "duration": 4.36
+ },
+ {
+  "text": "a sudden what could we get? Intervention",
+  "start": 767.4,
+  "duration": 4.16
+ },
+ {
+  "text": "from central banks and starting to catch",
+  "start": 769.24,
+  "duration": 4.0
+ },
+ {
+  "text": "up a little bit with Japan what's going",
+  "start": 771.56,
+  "duration": 3.92
+ },
+ {
+  "text": "on here because again, you do not want",
+  "start": 773.24,
+  "duration": 5.04
+ },
+ {
+  "text": "to see some of these massive yields",
+  "start": 775.48,
+  "duration": 4.04
+ },
+ {
+  "text": "moving the way they are. I'm sure",
+  "start": 778.28,
+  "duration": 2.68
+ },
+ {
+  "text": "they're not too happy with what's going",
+  "start": 779.52,
+  "duration": 3.52
+ },
+ {
+  "text": "on here. 3.69%",
+  "start": 780.96,
+  "duration": 3.84
+ },
+ {
+  "text": "is not new, but take a look where we",
+  "start": 783.04,
+  "duration": 4.48
+ },
+ {
+  "text": "were just a few years ago, and then you",
+  "start": 784.8,
+  "duration": 4.32
+ },
+ {
+  "text": "start to think about the debt, you start",
+  "start": 787.52,
+  "duration": 2.84
+ },
+ {
+  "text": "to think about everything else, and you",
+  "start": 789.12,
+  "duration": 3.08
+ },
+ {
+  "text": "go, \"Wow, is this a ticking time bomb?\"",
+  "start": 790.36,
+  "duration": 3.72
+ },
+ {
+  "text": "It certainly could be, but again, when",
+  "start": 792.2,
+  "duration": 4.24
+ },
+ {
+  "text": "will the market care? It hasn't so far.",
+  "start": 794.08,
+  "duration": 4.0
+ },
+ {
+  "text": "So this is going to affect everything to",
+  "start": 796.44,
+  "duration": 3.32
+ },
+ {
+  "text": "do with treasuries, and we'll discuss it",
+  "start": 798.08,
+  "duration": 3.28
+ },
+ {
+  "text": "on the weekend as well. Now, let's have",
+  "start": 799.76,
+  "duration": 3.84
+ },
+ {
+  "text": "a look at the S&P. Has it taken the",
+  "start": 801.36,
+  "duration": 4.64
+ },
+ {
+  "text": "advance decline line down? No. Now, why",
+  "start": 803.6,
+  "duration": 4.28
+ },
+ {
+  "text": "is that important? Well, that's what we",
+  "start": 806.0,
+  "duration": 3.64
+ },
+ {
+  "text": "traditionally see when the market really",
+  "start": 807.88,
+  "duration": 3.88
+ },
+ {
+  "text": "starts to weaken properly. We did see it",
+  "start": 809.64,
+  "duration": 3.84
+ },
+ {
+  "text": "come down to the first level of support,",
+  "start": 811.76,
+  "duration": 4.24
+ },
+ {
+  "text": "and so far it's remained relatively",
+  "start": 813.48,
+  "duration": 3.88
+ },
+ {
+  "text": "resilient. Now, I'll just go back here",
+  "start": 816.0,
+  "duration": 3.48
+ },
+ {
+  "text": "for a second, so you can see the gap",
+  "start": 817.36,
+  "duration": 4.04
+ },
+ {
+  "text": "fill for this would be actually be the",
+  "start": 819.48,
+  "duration": 5.56
+ },
+ {
+  "text": "closure of 7,500. So, 7,500 is a huge",
+  "start": 821.4,
+  "duration": 5.88
+ },
+ {
+  "text": "psychological level plus call option",
+  "start": 825.04,
+  "duration": 4.16
+ },
+ {
+  "text": "level. We'll check it out in a moment.",
+  "start": 827.28,
+  "duration": 3.76
+ },
+ {
+  "text": "Let's have a look at the US 500, update",
+  "start": 829.2,
+  "duration": 3.92
+ },
+ {
+  "text": "the options high and low levels. You can",
+  "start": 831.04,
+  "duration": 4.72
+ },
+ {
+  "text": "see it's kind of bulling at this point",
+  "start": 833.12,
+  "duration": 4.32
+ },
+ {
+  "text": "with markets, you know, really just",
+  "start": 835.76,
+  "duration": 3.64
+ },
+ {
+  "text": "ignoring so many different issues that",
+  "start": 837.44,
+  "duration": 3.8
+ },
+ {
+  "text": "are going on. But from price action",
+  "start": 839.4,
+  "duration": 4.64
+ },
+ {
+  "text": "perspective, once it closed below above",
+  "start": 841.24,
+  "duration": 4.4
+ },
+ {
+  "text": "that 2-hour",
+  "start": 844.04,
+  "duration": 3.96
+ },
+ {
+  "text": "2-hour 50 exponential, broke the",
+  "start": 845.64,
+  "duration": 4.64
+ },
+ {
+  "text": "downward trend line, and then of course",
+  "start": 848.0,
+  "duration": 4.92
+ },
+ {
+  "text": "came back and tested it. Nice wicks here",
+  "start": 850.28,
+  "duration": 5.0
+ },
+ {
+  "text": "as well, big bullish wicks. That pushed",
+  "start": 852.92,
+  "duration": 5.44
+ },
+ {
+  "text": "the market up, and this is still the key",
+  "start": 855.28,
+  "duration": 5.32
+ },
+ {
+  "text": "support for the bears. So, unless they",
+  "start": 858.36,
+  "duration": 4.08
+ },
+ {
+  "text": "can get it below that level, it's really",
+  "start": 860.6,
+  "duration": 4.04
+ },
+ {
+  "text": "just a resilient market to the upside.",
+  "start": 862.44,
+  "duration": 4.08
+ },
+ {
+  "text": "Let's have a look at the S&P. Where are",
+  "start": 864.64,
+  "duration": 3.4
+ },
+ {
+  "text": "all the calls? They're all sitting at",
+  "start": 866.52,
+  "duration": 5.52
+ },
+ {
+  "text": "7,500. So, yeah, call level 7,500,",
+  "start": 868.04,
+  "duration": 5.88
+ },
+ {
+  "text": "massive zone for the S&P. It's going to",
+  "start": 872.04,
+  "duration": 4.08
+ },
+ {
+  "text": "be hard to get past it, and I don't know",
+  "start": 873.92,
+  "duration": 4.04
+ },
+ {
+  "text": "what's going on here, but by December,",
+  "start": 876.12,
+  "duration": 3.0
+ },
+ {
+  "text": "man, there's a lot of people that have",
+  "start": 877.96,
+  "duration": 3.48
+ },
+ {
+  "text": "8,000. Look at all these calls floating",
+  "start": 879.12,
+  "duration": 4.2
+ },
+ {
+  "text": "around 8,000 by the end of the year.",
+  "start": 881.44,
+  "duration": 4.24
+ },
+ {
+  "text": "They must be very keen on the market,",
+  "start": 883.32,
+  "duration": 4.12
+ },
+ {
+  "text": "you've got to say. What about the Qs?",
+  "start": 885.68,
+  "duration": 4.44
+ },
+ {
+  "text": "Same type of thing. We're moving up. 700",
+  "start": 887.44,
+  "duration": 4.32
+ },
+ {
+  "text": "was the put wall,",
+  "start": 890.12,
+  "duration": 3.52
+ },
+ {
+  "text": "and we saw it get hit, and the markets",
+  "start": 891.76,
+  "duration": 3.76
+ },
+ {
+  "text": "of course rallied off that area. At the",
+  "start": 893.64,
+  "duration": 4.4
+ },
+ {
+  "text": "moment, looks like 720-ish is kind of",
+  "start": 895.52,
+  "duration": 4.0
+ },
+ {
+  "text": "the call, which would line up well with",
+  "start": 898.04,
+  "duration": 4.04
+ },
+ {
+  "text": "7,500. So, the markets are in synergy,",
+  "start": 899.52,
+  "duration": 3.72
+ },
+ {
+  "text": "you know, in many ways. Things are",
+  "start": 902.08,
+  "duration": 2.8
+ },
+ {
+  "text": "moving the way you would expect. Now,",
+  "start": 903.24,
+  "duration": 3.92
+ },
+ {
+  "text": "from Nvidia's perspective, it was a",
+  "start": 904.88,
+  "duration": 3.88
+ },
+ {
+  "text": "great earnings, but the market still",
+  "start": 907.16,
+  "duration": 3.88
+ },
+ {
+  "text": "sold off even with all the upgrades. For",
+  "start": 908.76,
+  "duration": 4.44
+ },
+ {
+  "text": "now though, the market still is in a",
+  "start": 911.04,
+  "duration": 4.28
+ },
+ {
+  "text": "bullish trend, which we'll look at in",
+  "start": 913.2,
+  "duration": 4.44
+ },
+ {
+  "text": "the charts in a moment. Tesla-wise, a",
+  "start": 915.32,
+  "duration": 4.0
+ },
+ {
+  "text": "little bit of hype coming in here",
+  "start": 917.64,
+  "duration": 5.48
+ },
+ {
+  "text": "because of the SpaceX IPO and how that's",
+  "start": 919.32,
+  "duration": 5.64
+ },
+ {
+  "text": "all working. And people are getting",
+  "start": 923.12,
+  "duration": 3.76
+ },
+ {
+  "text": "hyped for IPOs. So again this year guys,",
+  "start": 924.96,
+  "duration": 4.64
+ },
+ {
+  "text": "it's IPOs, IPOs, IPOs. And actually the",
+  "start": 926.88,
+  "duration": 3.96
+ },
+ {
+  "text": "price action was a little bit better. So",
+  "start": 929.6,
+  "duration": 2.84
+ },
+ {
+  "text": "we'll look at that in a moment. Not much",
+  "start": 930.84,
+  "duration": 3.76
+ },
+ {
+  "text": "to go off with the calls. It's starting",
+  "start": 932.44,
+  "duration": 3.8
+ },
+ {
+  "text": "to enter back into positive gamma",
+  "start": 934.6,
+  "duration": 3.48
+ },
+ {
+  "text": "though, which means that the call that",
+  "start": 936.24,
+  "duration": 3.96
+ },
+ {
+  "text": "like the option side seems to be more",
+  "start": 938.08,
+  "duration": 4.56
+ },
+ {
+  "text": "driven towards the bulls at this stage.",
+  "start": 940.2,
+  "duration": 5.2
+ },
+ {
+  "text": "On IBIT and Bitcoin, nothing going on.",
+  "start": 942.64,
+  "duration": 4.84
+ },
+ {
+  "text": "Daily 200 guys, that's the level that",
+  "start": 945.4,
+  "duration": 3.88
+ },
+ {
+  "text": "we're really watching on this chart. All",
+  "start": 947.48,
+  "duration": 3.6
+ },
+ {
+  "text": "right, let's bring up firstly the move",
+  "start": 949.28,
+  "duration": 3.48
+ },
+ {
+  "text": "index and whether the bonds are freaking",
+  "start": 951.08,
+  "duration": 3.36
+ },
+ {
+  "text": "out. The answer is they're not freaking",
+  "start": 952.76,
+  "duration": 3.48
+ },
+ {
+  "text": "out, but they did take a higher high. So",
+  "start": 954.44,
+  "duration": 3.44
+ },
+ {
+  "text": "if this starts to accelerate, the",
+  "start": 956.24,
+  "duration": 4.4
+ },
+ {
+  "text": "market's going up, that is a no bueno.",
+  "start": 957.88,
+  "duration": 4.92
+ },
+ {
+  "text": "We do not want that. That is bad for the",
+  "start": 960.64,
+  "duration": 4.44
+ },
+ {
+  "text": "markets. Now at this stage coming down,",
+  "start": 962.8,
+  "duration": 4.12
+ },
+ {
+  "text": "it's pretty normal. You can't tell",
+  "start": 965.08,
+  "duration": 4.28
+ },
+ {
+  "text": "whether the low's in on the markets yet",
+  "start": 966.92,
+  "duration": 4.68
+ },
+ {
+  "text": "from this perspective, but it's a little",
+  "start": 969.36,
+  "duration": 4.36
+ },
+ {
+  "text": "bit of improvement along with yields",
+  "start": 971.6,
+  "duration": 4.0
+ },
+ {
+  "text": "coming down. And this has meant that of",
+  "start": 973.72,
+  "duration": 3.6
+ },
+ {
+  "text": "course the abundance that we talk about",
+  "start": 975.6,
+  "duration": 3.6
+ },
+ {
+  "text": "in these markets continues to kind of",
+  "start": 977.32,
+  "duration": 4.6
+ },
+ {
+  "text": "play through. We've seen IGV, slow and",
+  "start": 979.2,
+  "duration": 4.68
+ },
+ {
+  "text": "steady software sector of course",
+  "start": 981.92,
+  "duration": 4.12
+ },
+ {
+  "text": "improving in recent weeks. There are",
+  "start": 983.88,
+  "duration": 3.72
+ },
+ {
+  "text": "other sectors as well that are starting",
+  "start": 986.04,
+  "duration": 3.44
+ },
+ {
+  "text": "to move. Healthcare for the first time",
+  "start": 987.6,
+  "duration": 4.12
+ },
+ {
+  "text": "in ages has started to pick up a little",
+  "start": 989.48,
+  "duration": 4.68
+ },
+ {
+  "text": "bit here on the charts. And we've also",
+  "start": 991.72,
+  "duration": 5.04
+ },
+ {
+  "text": "seen of course some other ones as well",
+  "start": 994.16,
+  "duration": 5.28
+ },
+ {
+  "text": "such as metals bounce off that fib",
+  "start": 996.76,
+  "duration": 4.64
+ },
+ {
+  "text": "of the other day and start to pick up as",
+  "start": 999.44,
+  "duration": 4.04
+ },
+ {
+  "text": "well. So there's certain markets that",
+  "start": 1001.4,
+  "duration": 4.2
+ },
+ {
+  "text": "are that are moving. Over at our Market",
+  "start": 1003.48,
+  "duration": 4.88
+ },
+ {
+  "text": "Masters Club over on fxevolution.com,",
+  "start": 1005.6,
+  "duration": 4.32
+ },
+ {
+  "text": "we've also seen a few other sectors and",
+  "start": 1008.36,
+  "duration": 3.28
+ },
+ {
+  "text": "we do review all the sectors every week",
+  "start": 1009.92,
+  "duration": 3.8
+ },
+ {
+  "text": "there if you're interested. Memorial Day",
+  "start": 1011.64,
+  "duration": 4.0
+ },
+ {
+  "text": "sale, link in description guys. Now",
+  "start": 1013.72,
+  "duration": 4.48
+ },
+ {
+  "text": "let's have a look here over at the equal",
+  "start": 1015.64,
+  "duration": 4.4
+ },
+ {
+  "text": "weighted markets when it comes to",
+  "start": 1018.2,
+  "duration": 4.16
+ },
+ {
+  "text": "discretionary versus staples. We have",
+  "start": 1020.04,
+  "duration": 4.76
+ },
+ {
+  "text": "seen the last two sessions show that",
+  "start": 1022.36,
+  "duration": 4.2
+ },
+ {
+  "text": "risk is back on. Now this is basically",
+  "start": 1024.8,
+  "duration": 4.279
+ },
+ {
+  "text": "risk on. So is this you know, a new",
+  "start": 1026.56,
+  "duration": 4.48
+ },
+ {
+  "text": "trend? Not really. The trend has",
+  "start": 1029.079,
+  "duration": 3.601
+ },
+ {
+  "text": "actually been quite bad towards the",
+  "start": 1031.04,
+  "duration": 3.88
+ },
+ {
+  "text": "American consumer and it's just picked",
+  "start": 1032.68,
+  "duration": 4.72
+ },
+ {
+  "text": "up over the last two sessions. So again,",
+  "start": 1034.92,
+  "duration": 4.24
+ },
+ {
+  "text": "why did it do it? Well, it came down to",
+  "start": 1037.4,
+  "duration": 4.0
+ },
+ {
+  "text": "major key support and so far it's",
+  "start": 1039.16,
+  "duration": 3.96
+ },
+ {
+  "text": "rallying. If this turns and breaks",
+  "start": 1041.4,
+  "duration": 3.96
+ },
+ {
+  "text": "underneath this level, it is a very",
+  "start": 1043.12,
+  "duration": 4.6
+ },
+ {
+  "text": "worrying sign for the economy and",
+  "start": 1045.36,
+  "duration": 4.28
+ },
+ {
+  "text": "ultimately the economy will catch up",
+  "start": 1047.72,
+  "duration": 3.16
+ },
+ {
+  "text": "with the stock market, but they are",
+  "start": 1049.64,
+  "duration": 3.08
+ },
+ {
+  "text": "different things and they can take some",
+  "start": 1050.88,
+  "duration": 6.92
+ },
+ {
+  "text": "time. XLP, no break of 0.11 or 0.18. So,",
+  "start": 1052.72,
+  "duration": 7.2
+ },
+ {
+  "text": "this is going to be, of course, a big",
+  "start": 1057.8,
+  "duration": 4.32
+ },
+ {
+  "text": "key level we're watching and energy had",
+  "start": 1059.92,
+  "duration": 4.84
+ },
+ {
+  "text": "a bad session on it and stocks, as we",
+  "start": 1062.12,
+  "duration": 5.6
+ },
+ {
+  "text": "saw barrels actually drop from their",
+  "start": 1064.76,
+  "duration": 5.28
+ },
+ {
+  "text": "highs. So, look, energy has been",
+  "start": 1067.72,
+  "duration": 4.28
+ },
+ {
+  "text": "volatile. It hasn't been able to break",
+  "start": 1070.04,
+  "duration": 5.16
+ },
+ {
+  "text": "110. It's not necessarily",
+  "start": 1072.0,
+  "duration": 5.24
+ },
+ {
+  "text": "at the, you know, the end of the run",
+  "start": 1075.2,
+  "duration": 3.76
+ },
+ {
+  "text": "just yet. I actually think energy is",
+  "start": 1077.24,
+  "duration": 4.04
+ },
+ {
+  "text": "still a very interesting sector, uh but",
+  "start": 1078.96,
+  "duration": 4.48
+ },
+ {
+  "text": "we'll be watching very closely around",
+  "start": 1081.28,
+  "duration": 3.52
+ },
+ {
+  "text": "this level should be hit it over the",
+  "start": 1083.44,
+  "duration": 4.36
+ },
+ {
+  "text": "weekend, which is 94 plus also that",
+  "start": 1084.8,
+  "duration": 5.24
+ },
+ {
+  "text": "daily 50 exponential. Remember, we",
+  "start": 1087.8,
+  "duration": 4.32
+ },
+ {
+  "text": "weren't able to get higher highs, so",
+  "start": 1090.04,
+  "duration": 4.08
+ },
+ {
+  "text": "this will not be a strong, but we do",
+  "start": 1092.12,
+  "duration": 4.12
+ },
+ {
+  "text": "have some decent supports there. So, all",
+  "start": 1094.12,
+  "duration": 4.84
+ },
+ {
+  "text": "eyes on energy to see whether it starts",
+  "start": 1096.24,
+  "duration": 4.52
+ },
+ {
+  "text": "to improve. For the Nasdaq, it's",
+  "start": 1098.96,
+  "duration": 3.28
+ },
+ {
+  "text": "probably just the gap fill that most",
+  "start": 1100.76,
+  "duration": 3.2
+ },
+ {
+  "text": "people are watching, which is uh",
+  "start": 1102.24,
+  "duration": 3.92
+ },
+ {
+  "text": "basically the market getting close to",
+  "start": 1103.96,
+  "duration": 4.84
+ },
+ {
+  "text": "720, which just so happens to be, as you",
+  "start": 1106.16,
+  "duration": 4.72
+ },
+ {
+  "text": "guessed it, coal wall. Very strong",
+  "start": 1108.8,
+  "duration": 4.72
+ },
+ {
+  "text": "market, held the first level of demand.",
+  "start": 1110.88,
+  "duration": 3.96
+ },
+ {
+  "text": "A lot of people would think this took a",
+  "start": 1113.52,
+  "duration": 3.4
+ },
+ {
+  "text": "lower low. It didn't.",
+  "start": 1114.84,
+  "duration": 3.6
+ },
+ {
+  "text": "Well, it didn't in my opinion in terms",
+  "start": 1116.92,
+  "duration": 4.2
+ },
+ {
+  "text": "of broke broke structure because I think",
+  "start": 1118.44,
+  "duration": 4.48
+ },
+ {
+  "text": "that this was reacting to this level of",
+  "start": 1121.12,
+  "duration": 3.36
+ },
+ {
+  "text": "demand and that's kind of how it usually",
+  "start": 1122.92,
+  "duration": 4.24
+ },
+ {
+  "text": "plays. Uh did it start to weaken? Yes,",
+  "start": 1124.48,
+  "duration": 5.4
+ },
+ {
+  "text": "once we lost the main moving average on",
+  "start": 1127.16,
+  "duration": 4.92
+ },
+ {
+  "text": "the way up, then what that does is it",
+  "start": 1129.88,
+  "duration": 4.48
+ },
+ {
+  "text": "starts to put us into that structure",
+  "start": 1132.08,
+  "duration": 4.32
+ },
+ {
+  "text": "that we've seen before after huge",
+  "start": 1134.36,
+  "duration": 3.44
+ },
+ {
+  "text": "rallies. And this is kind of the point",
+  "start": 1136.4,
+  "duration": 2.52
+ },
+ {
+  "text": "where a lot of people lose their",
+  "start": 1137.8,
+  "duration": 3.08
+ },
+ {
+  "text": "confidence in markets because what I",
+  "start": 1138.92,
+  "duration": 4.44
+ },
+ {
+  "text": "mean by that is everyone is turned super",
+  "start": 1140.88,
+  "duration": 4.28
+ },
+ {
+  "text": "bullish and says it'll never end and you",
+  "start": 1143.36,
+  "duration": 3.56
+ },
+ {
+  "text": "know, all the normal stuff, but actually",
+  "start": 1145.16,
+  "duration": 3.92
+ },
+ {
+  "text": "the market said to you, well, maybe",
+  "start": 1146.92,
+  "duration": 3.48
+ },
+ {
+  "text": "we're here for a bit of a breather.",
+  "start": 1149.08,
+  "duration": 3.08
+ },
+ {
+  "text": "Remember, this is where you often do get",
+  "start": 1150.4,
+  "duration": 3.48
+ },
+ {
+  "text": "pits, at least based on history of",
+  "start": 1152.16,
+  "duration": 3.2
+ },
+ {
+  "text": "structure. That's all you can really go",
+  "start": 1153.88,
+  "duration": 3.32
+ },
+ {
+  "text": "off. Is the market kit and you dying in",
+  "start": 1155.36,
+  "duration": 3.88
+ },
+ {
+  "text": "terms of trend? No, it's not. It's just",
+  "start": 1157.2,
+  "duration": 4.12
+ },
+ {
+  "text": "becoming more volatile, which means that",
+  "start": 1159.24,
+  "duration": 4.0
+ },
+ {
+  "text": "somebody at least thinks, \"Hey, I'm",
+  "start": 1161.32,
+  "duration": 2.76
+ },
+ {
+  "text": "going to take a little bit off the",
+  "start": 1163.24,
+  "duration": 3.8
+ },
+ {
+  "text": "table.\" Cosby time, big rally, guys. Uh",
+  "start": 1164.08,
+  "duration": 5.68
+ },
+ {
+  "text": "this again did sell quite a lot, but it",
+  "start": 1167.04,
+  "duration": 4.8
+ },
+ {
+  "text": "didn't sell enough to make me think",
+  "start": 1169.76,
+  "duration": 4.92
+ },
+ {
+  "text": "absolute tops are in for it. The The S&D",
+  "start": 1171.84,
+  "duration": 4.44
+ },
+ {
+  "text": "K kind of did though, which we'll look",
+  "start": 1174.68,
+  "duration": 3.68
+ },
+ {
+  "text": "at in a moment. But Cosby, there's a big",
+  "start": 1176.28,
+  "duration": 4.68
+ },
+ {
+  "text": "volatility and this just means that",
+  "start": 1178.36,
+  "duration": 4.64
+ },
+ {
+  "text": "again, there's action. And what have we",
+  "start": 1180.96,
+  "duration": 4.28
+ },
+ {
+  "text": "seen? Huge, huge transactions go",
+  "start": 1183.0,
+  "duration": 5.92
+ },
+ {
+  "text": "through. S&D K, what a crazy stock. It",
+  "start": 1185.24,
+  "duration": 6.4
+ },
+ {
+  "text": "went down 20, it recovered 20. And this",
+  "start": 1188.92,
+  "duration": 4.68
+ },
+ {
+  "text": "is that that kind of buy the dip style",
+  "start": 1191.64,
+  "duration": 3.88
+ },
+ {
+  "text": "mentality that comes into markets at",
+  "start": 1193.6,
+  "duration": 4.16
+ },
+ {
+  "text": "during these types of rallies. No real",
+  "start": 1195.52,
+  "duration": 4.12
+ },
+ {
+  "text": "surprises that it's done that. I would",
+  "start": 1197.76,
+  "duration": 2.88
+ },
+ {
+  "text": "have probably thought it might have",
+  "start": 1199.64,
+  "duration": 4.08
+ },
+ {
+  "text": "slowed about 1,500, but I will still",
+  "start": 1200.64,
+  "duration": 4.44
+ },
+ {
+  "text": "think that this is very dangerous",
+  "start": 1203.72,
+  "duration": 3.32
+ },
+ {
+  "text": "position. And from my perspective",
+  "start": 1205.08,
+  "duration": 3.6
+ },
+ {
+  "text": "anyway, it's all about risk management",
+  "start": 1207.04,
+  "duration": 4.04
+ },
+ {
+  "text": "at this stage. So, S&D K, it's been the",
+  "start": 1208.68,
+  "duration": 4.24
+ },
+ {
+  "text": "stock that just keeps giving the balls.",
+  "start": 1211.08,
+  "duration": 4.0
+ },
+ {
+  "text": "And I think we'll probably focus on this",
+  "start": 1212.92,
+  "duration": 3.8
+ },
+ {
+  "text": "quite a lot over the next coming weeks",
+  "start": 1215.08,
+  "duration": 3.32
+ },
+ {
+  "text": "as I suspect it will continue to be",
+  "start": 1216.72,
+  "duration": 3.72
+ },
+ {
+  "text": "quite volatile. And that's taken D Ram",
+  "start": 1218.4,
+  "duration": 4.08
+ },
+ {
+  "text": "back up as well, which is pretty much",
+  "start": 1220.44,
+  "duration": 3.32
+ },
+ {
+  "text": "where everyone's looking. It's really",
+  "start": 1222.48,
+  "duration": 3.72
+ },
+ {
+  "text": "just been everyone's just going tech,",
+  "start": 1223.76,
+  "duration": 4.68
+ },
+ {
+  "text": "semiconductors, hardware stocks in",
+  "start": 1226.2,
+  "duration": 3.8
+ },
+ {
+  "text": "general. That's been what most people",
+  "start": 1228.44,
+  "duration": 3.08
+ },
+ {
+  "text": "have been watching, but there's other",
+  "start": 1230.0,
+  "duration": 3.0
+ },
+ {
+  "text": "stuff as well. When it comes to",
+  "start": 1231.52,
+  "duration": 3.52
+ },
+ {
+  "text": "semiconductors, we know there are tons",
+  "start": 1233.0,
+  "duration": 3.92
+ },
+ {
+  "text": "of transactions in this market. The",
+  "start": 1235.04,
+  "duration": 3.64
+ },
+ {
+  "text": "actual most transacted zone though,",
+  "start": 1236.92,
+  "duration": 3.84
+ },
+ {
+  "text": "interestingly, was the high. So, that's",
+  "start": 1238.68,
+  "duration": 5.12
+ },
+ {
+  "text": "going to be around 574. So, again, could",
+  "start": 1240.76,
+  "duration": 5.12
+ },
+ {
+  "text": "line up well with gap fills. I think",
+  "start": 1243.8,
+  "duration": 3.48
+ },
+ {
+  "text": "there's a lot of interesting things",
+  "start": 1245.88,
+  "duration": 4.4
+ },
+ {
+  "text": "going on around 7,500, 720 on the Qs,",
+  "start": 1247.28,
+  "duration": 4.56
+ },
+ {
+  "text": "and possibly this semi zone. So,",
+  "start": 1250.28,
+  "duration": 3.52
+ },
+ {
+  "text": "watching that very closely. But for now,",
+  "start": 1251.84,
+  "duration": 3.56
+ },
+ {
+  "text": "still bullish. Let's have a look here at",
+  "start": 1253.8,
+  "duration": 2.8
+ },
+ {
+  "text": "silver.",
+  "start": 1255.4,
+  "duration": 2.4
+ },
+ {
+  "text": "Nothing much going on in the silver",
+  "start": 1256.6,
+  "duration": 3.4
+ },
+ {
+  "text": "markets, and really not much going on in",
+  "start": 1257.8,
+  "duration": 4.16
+ },
+ {
+  "text": "the gold markets yet. It They could be",
+  "start": 1260.0,
+  "duration": 3.44
+ },
+ {
+  "text": "hooking up some inverse head and",
+  "start": 1261.96,
+  "duration": 3.0
+ },
+ {
+  "text": "shoulders, but then again, that is a",
+  "start": 1263.44,
+  "duration": 2.72
+ },
+ {
+  "text": "guess. You want to see actual",
+  "start": 1264.96,
+  "duration": 3.08
+ },
+ {
+  "text": "confirmation on charts. We haven't got",
+  "start": 1266.16,
+  "duration": 3.08
+ },
+ {
+  "text": "any of those types of things from the",
+  "start": 1268.04,
+  "duration": 3.36
+ },
+ {
+  "text": "technical side. And when we have a look",
+  "start": 1269.24,
+  "duration": 4.4
+ },
+ {
+  "text": "at the XJO here, we can kind of see that",
+  "start": 1271.4,
+  "duration": 3.84
+ },
+ {
+  "text": "the markets themselves have actually",
+  "start": 1273.64,
+  "duration": 3.52
+ },
+ {
+  "text": "pulled relatively well for a weekly",
+  "start": 1275.24,
+  "duration": 4.04
+ },
+ {
+  "text": "close, and that will be closing soon.",
+  "start": 1277.16,
+  "duration": 4.44
+ },
+ {
+  "text": "So, we had that doji, we had the market",
+  "start": 1279.28,
+  "duration": 4.68
+ },
+ {
+  "text": "looking kind of flaky, and then all of a",
+  "start": 1281.6,
+  "duration": 4.48
+ },
+ {
+  "text": "sudden it bounced back up. My thoughts",
+  "start": 1283.96,
+  "duration": 3.64
+ },
+ {
+  "text": "were it would probably go to about",
+  "start": 1286.08,
+  "duration": 4.52
+ },
+ {
+  "text": "8,400. It has bounced, but this is a",
+  "start": 1287.6,
+  "duration": 4.76
+ },
+ {
+  "text": "chart that until it really gets past",
+  "start": 1290.6,
+  "duration": 3.92
+ },
+ {
+  "text": "9,000 again, is not going to look too",
+  "start": 1292.36,
+  "duration": 3.88
+ },
+ {
+  "text": "good as been consolidating for quite",
+  "start": 1294.52,
+  "duration": 4.2
+ },
+ {
+  "text": "some time. Neither really bearish nor",
+  "start": 1296.24,
+  "duration": 4.32
+ },
+ {
+  "text": "really bullish on the XJO. It's It's",
+  "start": 1298.72,
+  "duration": 3.84
+ },
+ {
+  "text": "very neutral until those levels happen.",
+  "start": 1300.56,
+  "duration": 3.96
+ },
+ {
+  "text": "What about Bitcoin? Well, Bitcoin has",
+  "start": 1302.56,
+  "duration": 5.56
+ },
+ {
+  "text": "been slow, to say the least. It didn't",
+  "start": 1304.52,
+  "duration": 5.64
+ },
+ {
+  "text": "manage to hold that 20 moving average",
+  "start": 1308.12,
+  "duration": 5.24
+ },
+ {
+  "text": "daily. We know the 200 is is backing",
+  "start": 1310.16,
+  "duration": 4.68
+ },
+ {
+  "text": "this thing's trend every time it goes",
+  "start": 1313.36,
+  "duration": 3.4
+ },
+ {
+  "text": "up. So, it's really can we get through",
+  "start": 1314.84,
+  "duration": 4.96
+ },
+ {
+  "text": "the 200, take out 82,000, and then start",
+  "start": 1316.76,
+  "duration": 5.92
+ },
+ {
+  "text": "to move towards that 89 to 90k, or are",
+  "start": 1319.8,
+  "duration": 5.08
+ },
+ {
+  "text": "we just going to continue to, you know,",
+  "start": 1322.68,
+  "duration": 3.92
+ },
+ {
+  "text": "kind of languish? The other coins,",
+  "start": 1324.88,
+  "duration": 3.04
+ },
+ {
+  "text": "they're all struggling as well.",
+  "start": 1326.6,
+  "duration": 2.88
+ },
+ {
+  "text": "Obviously, it's Bitcoin, Bitcoin,",
+  "start": 1327.92,
+  "duration": 3.24
+ },
+ {
+  "text": "Bitcoin generally. And one of the key",
+  "start": 1329.48,
+  "duration": 4.2
+ },
+ {
+  "text": "levels we're watching is 8 78 6 as well",
+  "start": 1331.16,
+  "duration": 4.64
+ },
+ {
+  "text": "from small time frame structure. Because",
+  "start": 1333.68,
+  "duration": 3.84
+ },
+ {
+  "text": "at the moment, the small time frame is",
+  "start": 1335.8,
+  "duration": 4.04
+ },
+ {
+  "text": "actually down, and well, not super",
+  "start": 1337.52,
+  "duration": 4.52
+ },
+ {
+  "text": "small, but the smaller time frames, and",
+  "start": 1339.84,
+  "duration": 4.4
+ },
+ {
+  "text": "the bigger ones haven't actually shown",
+  "start": 1342.04,
+  "duration": 4.44
+ },
+ {
+  "text": "any type of technical pattern towards",
+  "start": 1344.24,
+  "duration": 4.8
+ },
+ {
+  "text": "the bullish actions just yet. Guys, if",
+  "start": 1346.48,
+  "duration": 4.48
+ },
+ {
+  "text": "you enjoyed today's video, then please",
+  "start": 1349.04,
+  "duration": 3.88
+ },
+ {
+  "text": "remember to subscribe. Make sure to stay",
+  "start": 1350.96,
+  "duration": 3.64
+ },
+ {
+  "text": "tuned for the weekend video as well,",
+  "start": 1352.92,
+  "duration": 3.04
+ },
+ {
+  "text": "where we'll do a bit of a dive into",
+  "start": 1354.6,
+  "duration": 3.24
+ },
+ {
+  "text": "what's going on in these bonds markets.",
+  "start": 1355.96,
+  "duration": 3.84
+ },
+ {
+  "text": "In general, you know, one of the things",
+  "start": 1357.84,
+  "duration": 4.44
+ },
+ {
+  "text": "I guess that we've been seeing recently",
+  "start": 1359.8,
+  "duration": 4.28
+ },
+ {
+  "text": "has We'll also do Tesla on the weekend",
+  "start": 1362.28,
+  "duration": 2.72
+ },
+ {
+  "text": "as well, because we want to see that",
+  "start": 1364.08,
+  "duration": 3.72
+ },
+ {
+  "text": "weekly close and check that out. But, in",
+  "start": 1365.0,
+  "duration": 4.44
+ },
+ {
+  "text": "general at the moment, guys, I think to",
+  "start": 1367.8,
+  "duration": 3.92
+ },
+ {
+  "text": "summarize these markets, it's do we have",
+  "start": 1369.44,
+  "duration": 4.16
+ },
+ {
+  "text": "a ton of allocations coming in from",
+  "start": 1371.72,
+  "duration": 5.12
+ },
+ {
+  "text": "retail? Yes. Do we have signs that the",
+  "start": 1373.6,
+  "duration": 5.28
+ },
+ {
+  "text": "party that is the trend has spread to",
+  "start": 1376.84,
+  "duration": 3.6
+ },
+ {
+  "text": "many, many places? If it's in the press,",
+  "start": 1378.88,
+  "duration": 3.92
+ },
+ {
+  "text": "it's in the price. I think it's yes, and",
+  "start": 1380.44,
+  "duration": 3.84
+ },
+ {
+  "text": "have we started to see extreme",
+  "start": 1382.8,
+  "duration": 2.92
+ },
+ {
+  "text": "volatility in the most important",
+  "start": 1384.28,
+  "duration": 3.52
+ },
+ {
+  "text": "sectors? I think all eyes have to be on",
+  "start": 1385.72,
+  "duration": 4.04
+ },
+ {
+  "text": "KOSPI, they all have to be on",
+  "start": 1387.8,
+  "duration": 3.56
+ },
+ {
+  "text": "semiconductors, and you have to be",
+  "start": 1389.76,
+  "duration": 3.32
+ },
+ {
+  "text": "watching those markets. The boffins",
+  "start": 1391.36,
+  "duration": 3.56
+ },
+ {
+  "text": "continue to upgrade, earnings has been",
+  "start": 1393.08,
+  "duration": 3.84
+ },
+ {
+  "text": "exceptional, but now that vol's entered",
+  "start": 1394.92,
+  "duration": 4.12
+ },
+ {
+  "text": "the chat, I think that could mean that",
+  "start": 1396.92,
+  "duration": 3.88
+ },
+ {
+  "text": "we start to see some very volatile",
+  "start": 1399.04,
+  "duration": 3.4
+ },
+ {
+  "text": "markets. So, that means subscribe to the",
+  "start": 1400.8,
+  "duration": 3.36
+ },
+ {
+  "text": "channel, smash that like button, and",
+  "start": 1402.44,
+  "duration": 3.4
+ },
+ {
+  "text": "again, if you're interested in attending",
+  "start": 1404.16,
+  "duration": 3.96
+ },
+ {
+  "text": "New Zealand Crypto Con in Auckland, we",
+  "start": 1405.84,
+  "duration": 4.8
+ },
+ {
+  "text": "will be there, booth 14. Also be doing",
+  "start": 1408.12,
+  "duration": 4.4
+ },
+ {
+  "text": "couple of speeches as I said, so make",
+  "start": 1410.64,
+  "duration": 4.28
+ },
+ {
+  "text": "sure to come down, say hi, 20% off in",
+  "start": 1412.52,
+  "duration": 3.8
+ },
+ {
+  "text": "the tickets in the description down",
+  "start": 1414.92,
+  "duration": 3.04
+ },
+ {
+  "text": "below. Thank you so much, guys. Bye for",
+  "start": 1416.32,
+  "duration": 3.96
+ },
+ {
+  "text": "now.",
+  "start": 1417.96,
+  "duration": 2.32
+ }
+]

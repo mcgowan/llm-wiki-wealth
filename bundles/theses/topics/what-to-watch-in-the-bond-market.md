@@ -92,3 +92,7 @@ through 2026-08-13.
 - [Wall Street Wakes Up?](../../fx-evolution/topics/wall-street-wakes-up-S54ET3cg-kk.md) — source episode — names LQD as the key tell while the AI-spend trade reprices
 - [Wall Street Is Quietly Doing This...](../../fx-evolution/topics/wall-street-is-quietly-doing-this-o-o14RP-xYk.md) — source episode — the Oracle CDS and Google century-bond evidence of name-specific credit stress
 - [We Have Not Seen This Since 2004...](../../fx-evolution/topics/we-have-not-seen-this-since-2004-vT9zfL2mpMs.md) — source episode — Treasuries at 2004 lows as the rates backdrop to the credit calm
+- [Are THE WORLDS DEBT Markets Breaking?](../../fx-evolution/topics/are-the-worlds-debt-markets-breaking-SrYITC5quRY.md) — shared-mechanism — AI-stocks-vs-junk-bond divergence is the thesis dashboard signal
+- [The Worlds Biggest Debt Markets Are Breaking…](../../fx-evolution/topics/the-worlds-biggest-debt-markets-are-breaking-H1oEUsYpzvU.md) — shared-mechanism — credit spreads and junk bonds as the systemic tripwire
+- [This Is Getting Out Of Control…](../../fx-evolution/topics/this-is-getting-out-of-control-Mxo0_ozEbVc.md) — shared-mechanism — the bond market as the framework's load-bearing signal
+- [Wall Street Sets The Trap…](../../fx-evolution/topics/wall-street-sets-the-trap-ZpHf0XTeS74.md) — shared-mechanism — high-yield spread spikes as the framework's load-bearing risk signal

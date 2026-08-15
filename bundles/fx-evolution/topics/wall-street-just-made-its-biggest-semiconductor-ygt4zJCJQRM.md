@@ -51,3 +51,5 @@ The channel's stance is "patience, react, don't predict": wait for Wall Street t
 
 - [We've Seen This Before... (sp500, nasdaq)](/topics/we-ve-seen-this-before-sp500-nasdaq-w4UXf9lI_SE.md) — shared mechanism — the record 2-year semi volume here is the same institutional repositioning seen in the record dark-pool print
 - [Things Just Got Serious… (SP500, Nasdaq)](/topics/things-just-got-serious-sp500-nasdaq-YsDNHDZbemA.md) — same-series continuation — next day the repositioning meets the rug pull: SK Hynix miss and the KOSPI waterfall
+- [This Is Not Normal… [SP500, Nasdaq]](/topics/this-is-not-normal-sp500-nasdaq-0szBBplN-rk.md) — continuation — yen carry-trade risk resurfaces amid the liquidation cycle
+- [The Last Time This Happened Markets Crashed...](/topics/the-last-time-this-happened-markets-crashed-BX6OMvFnYls.md) — shared-mechanism — recurring KOSPI unwinds and carry-trade stress episodes

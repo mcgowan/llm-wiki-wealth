@@ -58,3 +58,5 @@ The next six months are declared a bonds-watching regime: credit default swap br
 - [Things Just Got Serious… (SP500, Nasdaq)](/topics/things-just-got-serious-sp500-nasdaq-YsDNHDZbemA.md) — shared mechanism — both track Oracle CDS widening to post-GFC extremes
 - [The Debt-Fueled Bull (mid-2026)](../../theses/topics/debt-fueled-bull-mid-2026.md) — synthesized into — this episode feeds the cross-bundle mid-2026 thesis summary
 - [What to watch in the bond market](../../theses/topics/what-to-watch-in-the-bond-market.md) — synthesized into — this episode's credit signals feed the bond-market watchlist thesis
+- [Markets Just Made History, Again...](/topics/markets-just-made-history-again-DMANC-Jc5gk.md) — outcome — Alphabet's 100-year AI bond later trades at 90 cents
+- [This Is Starting To Look Worrying...](/topics/this-is-starting-to-look-worrying-_jUxqQB4sVs.md) — outcome — AI data-center debt worry becomes Oracle down 52% repricing

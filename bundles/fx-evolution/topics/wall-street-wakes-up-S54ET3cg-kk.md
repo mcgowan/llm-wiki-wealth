@@ -49,3 +49,5 @@ The video treats the next two weeks of Mag 7 earnings as the decisive catalyst: 
 - [This is going to get incredibly hard.](/topics/this-is-going-to-get-incredibly-hard-4Vx0_o-86E8.md) — same-series continuation — follows record $1.5T margin debt colliding with 30-year yields above 5%
 - [We've Seen This Before... (sp500, nasdaq)](/topics/we-ve-seen-this-before-sp500-nasdaq-w4UXf9lI_SE.md) — same-series continuation — two days later the AI-spend repricing culminates in the Mag 7 collapse and extreme bearish sentiment
 - [What to watch in the bond market](../../theses/topics/what-to-watch-in-the-bond-market.md) — synthesized into — this episode's credit signals feed the bond-market watchlist thesis
+- [This Is A Big Deal…](/topics/this-is-a-big-deal-Fil-NmUgY9Q.md) — outcome — the FCF-erosion warning lands as Google's first negative FCF
+- [Wall Street Starts To Ask Questions?](/topics/wall-street-starts-to-ask-questions-7XlmaFJQuqI.md) — outcome — AI ROI doubts land as Google posts negative free cash flow

@@ -55,3 +55,7 @@ The channel expects Q3–Q4 midterm-election-year volatility to intensify, with 
 - [WALL STREET WAKES UP?](/topics/wall-street-wakes-up-S54ET3cg-kk.md) — same-series continuation — next day the margin-debt/5% collision becomes the repricing: Tesla -15%, $100 oil, LQD the tell
 - [Michael Burry Doubles Down...](/topics/michael-burry-doubles-down-EsU_v5KW7jg.md) — shared mechanism — both hang the bear case on record margin-debt milestones ($1.5T here, the FINRA peak in August)
 - [The Debt-Fueled Bull (mid-2026)](../../theses/topics/debt-fueled-bull-mid-2026.md) — synthesized into — this episode feeds the cross-bundle mid-2026 thesis summary
+- [Are THE WORLDS DEBT Markets Breaking?](/topics/are-the-worlds-debt-markets-breaking-SrYITC5quRY.md) — outcome — 30-year sustained above 5% against record margin debt
+- [Flash Sells On Wall Street Often Mean This…](/topics/flash-sells-on-wall-street-often-mean-this-zmAgYLkGICA.md) — outcome — margin debt grows to $1.5T as 30-year yields hold 5%
+- [This Is Getting Out Of Control…](/topics/this-is-getting-out-of-control-Mxo0_ozEbVc.md) — outcome — yields sustain above 5% against record $1.5T margin debt
+- [Debt Markets Are On The Move…](/topics/debt-markets-are-on-the-move-eLe2rzUa-DY.md) — outcome — sustained 5% yields meet Wall Street punishing AI capex cash burn

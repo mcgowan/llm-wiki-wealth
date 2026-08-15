@@ -51,3 +51,4 @@ The channel expects continued kangaroo-market chop into the historically volatil
 
 - [Did Wall Street Just Trap Retail Investors?](/topics/did-wall-street-just-trap-retail-investors-Trso7W0ahok.md) — agreement — same trap mechanics from different weeks: SK Hynix squeezes burning whichever side crowded in last
 - [This Has Happened Before…](/topics/this-has-happened-before-WskRms0BAnk.md) — same-series continuation — follows the KOSPI capitulation that flushed the retail lows being squeezed here
+- [Retail Traders Go All In On Markets...](/topics/retail-traders-go-all-in-on-markets-WVl3vbmxGNg.md) — outcome — all-in retail gets flushed both ways in mass liquidation

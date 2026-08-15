@@ -56,3 +56,8 @@ The forward question is whether the metals move is the start of a new central-ba
 - [Wall Streets Biggest Bear Has A Warning...](/topics/wall-streets-biggest-bear-has-a-warning-onXJ5Pn6w4g.md) — same-series continuation — follows the episode weighing that same central-bank gold buying against Burry's crash warning
 - [Could This Really Happen?](/topics/could-this-really-happen-hgGZK02YAY4.md) — same-series continuation — the resumed central-bank bullion buying resolves into gold's breakout above 4,200
 - [We Need To Talk About This… Sp500, Nasdaq, TLT](/topics/we-need-to-talk-about-this-sp500-nasdaq-tlt-peEralRGbBo.md) — agreement — same late-cycle rotation into gold, argued from central-bank flows here and Treasury/SPR lows there
+- [The Worlds Biggest Hedge Wakes Up...](/topics/the-worlds-biggest-hedge-wakes-up-DHOLLarbQxg.md) — same-series continuation — the hedge rotates from dollar to gold by August
+- [Is This The Beginning Of Something Big?](/topics/is-this-the-beginning-of-something-big-EfpoEuSVteQ.md) — outcome — gold's bear-market free fall reverses on central-bank buying
+- [Have We Reached The Tipping Point?](/topics/have-we-reached-the-tipping-point-BKVuCRxh0Ts.md) — follow-up — dollar-debasement trade revives on August central-bank gold buying
+- [We Don't See This Often...](/topics/we-don-t-see-this-often-hdLCjzkip_k.md) — outcome — gold's crash into 4,000 reverses on central-bank buying
+- [Stock Market Expectations Are Getting Insane…](/topics/stock-market-expectations-are-getting-insane-i12WCJUE4zM.md) — outcome — China's record silver imports become central-bank buying and export curbs

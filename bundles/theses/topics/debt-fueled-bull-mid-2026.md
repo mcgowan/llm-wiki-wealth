@@ -136,3 +136,6 @@ parallel the host himself keeps drawing.
 - [Wall Streets Biggest Bear Has A Warning...](../../fx-evolution/topics/wall-streets-biggest-bear-has-a-warning-onXJ5Pn6w4g.md) — source episode — the bears-as-timing-markers theme and its "not topping yet" counterpoint
 - [We Need To Talk About This… Sp500, Nasdaq, TLT](../../fx-evolution/topics/we-need-to-talk-about-this-sp500-nasdaq-tlt-peEralRGbBo.md) — source episode — the rotation-into-gold-and-energy theme with Treasuries at 2004 lows
 - [What to watch in the bond market](/topics/what-to-watch-in-the-bond-market.md) — child thesis — unpacks the bond-market tripwire this framework leans on
+- [You Wouldn't Think This Could Happen Again...](../../fx-evolution/topics/you-wouldn-t-think-this-could-happen-again-dokuCRdyWJQ.md) — shared-mechanism — record margin debt past 2000/2007/2021 defines the thesis
+- [Flash Sells On Wall Street Often Mean This…](../../fx-evolution/topics/flash-sells-on-wall-street-often-mean-this-zmAgYLkGICA.md) — shared-mechanism — record leverage powering new highs, the synthesis thesis
+- [This Is A Big Deal…](../../fx-evolution/topics/this-is-a-big-deal-Fil-NmUgY9Q.md) — shared-mechanism — AI capex repriced through credit markets, the core thesis

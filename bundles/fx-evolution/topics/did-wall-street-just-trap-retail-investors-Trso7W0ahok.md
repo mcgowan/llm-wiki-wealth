@@ -57,3 +57,4 @@ Expected implied earnings moves ahead: TSMC ±6.5% and Netflix ±7.87%. The host
 - [Wall Streets Favourite Stocks Enter Bear Markets…](/topics/wall-streets-favourite-stocks-enter-bear-markets-YbLJ-ZielHA.md) — same-series continuation — follows semis/hardware entering bear markets while energy ripped
 - [Did things just get worse for Investors?](/topics/did-things-just-get-worse-for-investors-5_AvwktJIAg.md) — same-series continuation — next day Korea's rate hike turns those record margin balances into 1.2M margin-call accounts
 - [Wall Street Just Trapped Everyone…](/topics/wall-street-just-trapped-everyone-ZhAB73kVBFA.md) — agreement — same trap mechanics from different weeks: SK Hynix squeezes burning whichever side crowded in last
+- [Retail Traders Go All In On Markets...](/topics/retail-traders-go-all-in-on-markets-WVl3vbmxGNg.md) — outcome — record retail buying meets record margin balances and traps

@@ -52,3 +52,4 @@ The week's verdict rests on whether the first touch of the weekly 20 holds throu
 - [WALL STREET WAKES UP?](/topics/wall-street-wakes-up-S54ET3cg-kk.md) — same-series continuation — follows the Google/Tesla repricing session that kicked the Mag 7 leg off
 - [Wall Street Just Made Its Biggest Semiconductor Bet in 2 Years...](/topics/wall-street-just-made-its-biggest-semiconductor-ygt4zJCJQRM.md) — shared mechanism — the record semi dark-pool print here is the same institutional repositioning read as record 2-year semi volume
 - [This Market Is Disconnected...](/topics/this-market-is-disconnected-wvgNdHglQLY.md) — counterpoint — extreme bearish sentiment at the July lows here vs euphoric bullish flows at the August ATHs there
+- [Could This Really Happen?](/topics/could-this-really-happen-lWaei_4JSxU.md) — outcome — the predicted midterm-year drawdown hits big tech in July

@@ -52,3 +52,8 @@ The channel frames the coming sessions as decision time: the Nasdaq's 700 put wa
 - [Wall Street Spreads Are The Widest Ever…](/topics/wall-street-spreads-are-the-widest-ever-TKPfO7MeSDU.md) — shared mechanism — both flag clustered Hindenburg Omen readings under the rally
 - [Did things just get worse for Investors?](/topics/did-things-just-get-worse-for-investors-5_AvwktJIAg.md) — same-series continuation — follows the Korea rate hike that pushed 1.2M leveraged accounts into margin calls
 - [Wall Street Is At It Again... Are YOU Watching This?](/topics/wall-street-is-at-it-again-are-you-watching-this-1Ti9qWDdEHg.md) — same-series continuation — the -40% semi tape resolves into full capitulation with 0% of semis above their 20-day MA
+- [Wall Street Gets A New Record…](/topics/wall-street-gets-a-new-record-bLy7dLtRnSg.md) — outcome — TSMC earnings land yet memory names collapse 40%+
+- [YOU CAN’T UNSEE THIS…](/topics/you-cant-unsee-this-ozxv--dgLmw.md) — outcome — SpaceX erases $1T and breaks below its IPO price
+- [The Worlds Biggest Bear Is BACK...](/topics/the-worlds-biggest-bear-is-back-vd60nheAJgc.md) — outcome — the IPO-wave top call lands as SpaceX breaks issue price
+- [Wall Street Doesn't Do This Often...](/topics/wall-street-doesn-t-do-this-often-AKkidNgguIM.md) — outcome — the swelling SpaceX valuation collapses below IPO price
+- [Wall Street Doesn't Like This...](/topics/wall-street-doesn-t-like-this-cJWA1eGwOuI.md) — outcome — SpaceX wobble becomes $1 trillion wipeout below IPO price

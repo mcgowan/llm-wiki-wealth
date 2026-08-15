@@ -48,3 +48,6 @@ Near-term, everything routes through earnings: big banks (Citi, Goldman, JPM, Ba
 - [Wall Street Spreads Are The Widest Ever…](/topics/wall-street-spreads-are-the-widest-ever-TKPfO7MeSDU.md) — same-series continuation — the bear markets that closed the widest-ever EPS-vs-price gap
 - [Did Wall Street Just Trap Retail Investors?](/topics/did-wall-street-just-trap-retail-investors-Trso7W0ahok.md) — same-series continuation — next day the bear-market tape turns into IBM -25% vs SK Hynix +27% single-name whiplash
 - [Did things just get worse for Investors?](/topics/did-things-just-get-worse-for-investors-5_AvwktJIAg.md) — shared mechanism — both pin the damage on leveraged-retail liquidation in Korea, not systemic panic
+- [A New Number 1 From Wall Street…](/topics/a-new-number-1-from-wall-street-L7e12xETsSg.md) — outcome — June semiconductor breakdown matures into 30%+ hardware bear markets
+- [2 Massive Wall Street Moves Just Happened...](/topics/2-massive-wall-street-moves-just-happened-4U2ApEVNOLw.md) — shared-mechanism — Iran-linked blockade oil supply shocks hitting equities
+- [Historical Market Runs Tend To End Like This…](/topics/historical-market-runs-tend-to-end-like-this-vBVRQnc0Kow.md) — outcome — the distributed semiconductor trade lands in 30%+ bear markets
