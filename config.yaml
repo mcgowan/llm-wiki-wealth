@@ -1,0 +1,12 @@
+name: llm-wiki-wealth
+okf_version: '0.2'
+bundles_dir: bundles
+keep_raw: true
+bundles:
+  fx-evolution:
+    title: fx-evolution
+    description: fx-evolution
+  theses:
+    title: Theses
+    description: Cross-cutting investment theses synthesized from the source bundles
+      — market narratives that span many sources rather than per-source notes.
