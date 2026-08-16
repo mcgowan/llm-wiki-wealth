@@ -1,0 +1,2252 @@
+[
+ {
+  "start": 0.0,
+  "duration": 3.16,
+  "text": "Now we're seeing it with artificial"
+ },
+ {
+  "start": 1.4,
+  "duration": 3.72,
+  "text": "intelligence. When a technology becomes"
+ },
+ {
+  "start": 3.16,
+  "duration": 4.2,
+  "text": "powerful enough to change the course of"
+ },
+ {
+  "start": 5.12,
+  "duration": 4.52,
+  "text": "humanity, who should benefit most from"
+ },
+ {
+  "start": 7.36,
+  "duration": 3.88,
+  "text": "it? There's no on-off switch. It is"
+ },
+ {
+  "start": 9.64,
+  "duration": 3.6,
+  "text": "coming and accelerating. AI and"
+ },
+ {
+  "start": 11.24,
+  "duration": 3.64,
+  "text": "robotics, the supersonic tsunami. We"
+ },
+ {
+  "start": 13.24,
+  "duration": 3.92,
+  "text": "live in the physical world. What I want"
+ },
+ {
+  "start": 14.88,
+  "duration": 4.6,
+  "text": "is like automated manufacturing."
+ },
+ {
+  "start": 17.16,
+  "duration": 4.64,
+  "text": "Physical AI as a large category,"
+ },
+ {
+  "start": 19.48,
+  "duration": 5.32,
+  "text": "technology industry's first opportunity"
+ },
+ {
+  "start": 21.8,
+  "duration": 5.04,
+  "text": "to address a $50 trillion industry. The"
+ },
+ {
+  "start": 24.8,
+  "duration": 4.32,
+  "text": "AI race is not just a software"
+ },
+ {
+  "start": 26.84,
+  "duration": 5.24,
+  "text": "competition anymore. And the interesting"
+ },
+ {
+  "start": 29.12,
+  "duration": 5.96,
+  "text": "bit is that Elon Musk, Sam Altman, and"
+ },
+ {
+  "start": 32.08,
+  "duration": 5.4,
+  "text": "Jensen Huang all seem to know it. Three"
+ },
+ {
+  "start": 35.08,
+  "duration": 5.52,
+  "text": "different CEOs who have converged on the"
+ },
+ {
+  "start": 37.48,
+  "duration": 6.2,
+  "text": "same conclusion. The next prize isn't a"
+ },
+ {
+  "start": 40.6,
+  "duration": 4.8,
+  "text": "better model, it's a physical robot. I"
+ },
+ {
+  "start": 43.68,
+  "duration": 3.8,
+  "text": "want to take you through why each of"
+ },
+ {
+  "start": 45.4,
+  "duration": 4.16,
+  "text": "them got there, what they're building,"
+ },
+ {
+  "start": 47.48,
+  "duration": 4.52,
+  "text": "and why the physical world is the one"
+ },
+ {
+  "start": 49.56,
+  "duration": 5.24,
+  "text": "thing that doesn't get commoditized."
+ },
+ {
+  "start": 52.0,
+  "duration": 5.64,
+  "text": "Musk says it's Tesla's future. Altman"
+ },
+ {
+  "start": 54.8,
+  "duration": 4.84,
+  "text": "says it's funding. And Huang says it's"
+ },
+ {
+  "start": 57.64,
+  "duration": 4.08,
+  "text": "infrastructure. But strip away all of"
+ },
+ {
+  "start": 59.64,
+  "duration": 5.04,
+  "text": "that, and they're all making the same"
+ },
+ {
+  "start": 61.72,
+  "duration": 5.12,
+  "text": "bet. Three people who compete on almost"
+ },
+ {
+  "start": 64.68,
+  "duration": 4.88,
+  "text": "everything, model quality, compute,"
+ },
+ {
+  "start": 66.84,
+  "duration": 4.8,
+  "text": "autonomy, market share, have all arrived"
+ },
+ {
+  "start": 69.56,
+  "duration": 4.96,
+  "text": "at the same conclusion. The language"
+ },
+ {
+  "start": 71.64,
+  "duration": 5.8,
+  "text": "model war is winding down. The prize is"
+ },
+ {
+  "start": 74.52,
+  "duration": 5.76,
+  "text": "somewhere else entirely. Back to 2023,"
+ },
+ {
+  "start": 77.44,
+  "duration": 5.68,
+  "text": "that's where this starts. In 2023, the"
+ },
+ {
+  "start": 80.28,
+  "duration": 6.36,
+  "text": "AI world had one obsession. Who had the"
+ },
+ {
+  "start": 83.12,
+  "duration": 5.76,
+  "text": "best model? GPT-4 drops in March. Claude"
+ },
+ {
+  "start": 86.64,
+  "duration": 5.68,
+  "text": "comes out a few months later. Google"
+ },
+ {
+  "start": 88.88,
+  "duration": 5.64,
+  "text": "ships Gemini. Meta releases Llama. The"
+ },
+ {
+  "start": 92.32,
+  "duration": 4.36,
+  "text": "race looked like a straightforward"
+ },
+ {
+  "start": 94.52,
+  "duration": 4.52,
+  "text": "intelligence competition. Who can train"
+ },
+ {
+  "start": 96.68,
+  "duration": 4.8,
+  "text": "the most capable, most fluent, most"
+ },
+ {
+  "start": 99.04,
+  "duration": 5.04,
+  "text": "useful large language model? And every"
+ },
+ {
+  "start": 101.48,
+  "duration": 4.64,
+  "text": "major tech player poured money into that"
+ },
+ {
+  "start": 104.08,
+  "duration": 4.64,
+  "text": "question. Billions of dollars, tens of"
+ },
+ {
+  "start": 106.12,
+  "duration": 5.44,
+  "text": "thousands of GPU clusters. The entire"
+ },
+ {
+  "start": 108.72,
+  "duration": 5.12,
+  "text": "discourse was model benchmarks. Nvidia"
+ },
+ {
+  "start": 111.56,
+  "duration": 4.64,
+  "text": "CEO Jensen Huang was watching all of"
+ },
+ {
+  "start": 113.84,
+  "duration": 4.52,
+  "text": "this very carefully. Jensen understood"
+ },
+ {
+  "start": 116.2,
+  "duration": 4.64,
+  "text": "the dynamic clearly. He was winning"
+ },
+ {
+  "start": 118.36,
+  "duration": 4.64,
+  "text": "regardless of who won the model war."
+ },
+ {
+  "start": 120.84,
+  "duration": 4.56,
+  "text": "Nvidia sold the shovels while everyone"
+ },
+ {
+  "start": 123.0,
+  "duration": 5.28,
+  "text": "else rushed for gold. Every dollar"
+ },
+ {
+  "start": 125.4,
+  "duration": 5.4,
+  "text": "OpenAI spent on training, Nvidia got a"
+ },
+ {
+  "start": 128.28,
+  "duration": 5.12,
+  "text": "cut. Every dollar Google spent on Gemini"
+ },
+ {
+  "start": 130.8,
+  "duration": 4.92,
+  "text": "infrastructure, Nvidia got a cut. For"
+ },
+ {
+  "start": 133.4,
+  "duration": 6.24,
+  "text": "Jensen Huang, the model war was a"
+ },
+ {
+  "start": 135.72,
+  "duration": 5.52,
+  "text": "revenue bonanza, not a threat. By 2024,"
+ },
+ {
+  "start": 139.64,
+  "duration": 3.44,
+  "text": "the numbers were starting to point in a"
+ },
+ {
+  "start": 141.24,
+  "duration": 3.8,
+  "text": "different direction. You could see it in"
+ },
+ {
+  "start": 143.08,
+  "duration": 4.96,
+  "text": "the flow of capital and where the big"
+ },
+ {
+  "start": 145.04,
+  "duration": 6.919,
+  "text": "bets were being placed. Figure AI, a"
+ },
+ {
+  "start": 148.04,
+  "duration": 7.84,
+  "text": "humanoid robot startup, announced a $675"
+ },
+ {
+  "start": 151.959,
+  "duration": 6.321,
+  "text": "million series B round in February 2024."
+ },
+ {
+  "start": 155.88,
+  "duration": 4.48,
+  "text": "The investors included OpenAI and"
+ },
+ {
+  "start": 158.28,
+  "duration": 3.8,
+  "text": "Microsoft. Sam Altman, whose entire"
+ },
+ {
+  "start": 160.36,
+  "duration": 3.4,
+  "text": "company was built on the premise that"
+ },
+ {
+  "start": 162.08,
+  "duration": 4.6,
+  "text": "language models were the central"
+ },
+ {
+  "start": 163.76,
+  "duration": 4.8,
+  "text": "technology of the AI era, put his name"
+ },
+ {
+  "start": 166.68,
+  "duration": 3.96,
+  "text": "and his institution's money behind a"
+ },
+ {
+  "start": 168.56,
+  "duration": 4.44,
+  "text": "company building physical robots. The"
+ },
+ {
+  "start": 170.64,
+  "duration": 4.56,
+  "text": "CEO of the most powerful AI software"
+ },
+ {
+  "start": 173.0,
+  "duration": 5.4,
+  "text": "company in the world was funding"
+ },
+ {
+  "start": 175.2,
+  "duration": 5.64,
+  "text": "hardware, robots, physical labor. Then,"
+ },
+ {
+  "start": 178.4,
+  "duration": 4.92,
+  "text": "throughout 2024, Elon Musk kept bringing"
+ },
+ {
+  "start": 180.84,
+  "duration": 4.52,
+  "text": "up Optimus during Tesla's earning calls"
+ },
+ {
+  "start": 183.32,
+  "duration": 4.24,
+  "text": "with a level of emphasis that clearly"
+ },
+ {
+  "start": 185.36,
+  "duration": 4.2,
+  "text": "caught Wall Street off guard. Because,"
+ },
+ {
+  "start": 187.56,
+  "duration": 4.92,
+  "text": "by that point, Optimus stopped looking"
+ },
+ {
+  "start": 189.56,
+  "duration": 5.16,
+  "text": "like a side project for Tesla. In 2026,"
+ },
+ {
+  "start": 192.48,
+  "duration": 4.52,
+  "text": "Tesla's Fremont factory, the same"
+ },
+ {
+  "start": 194.72,
+  "duration": 5.0,
+  "text": "factory that makes Model S and Model X"
+ },
+ {
+  "start": 197.0,
+  "duration": 5.32,
+  "text": "cars, began being converted, not"
+ },
+ {
+  "start": 199.72,
+  "duration": 5.48,
+  "text": "expanded. Production of the Model X and"
+ },
+ {
+  "start": 202.32,
+  "duration": 6.04,
+  "text": "the Model S has ended here in early May"
+ },
+ {
+  "start": 205.2,
+  "duration": 4.6,
+  "text": "2026 to make room for Optimus Gen 3"
+ },
+ {
+  "start": 208.36,
+  "duration": 4.76,
+  "text": "manufacturing. That's a full"
+ },
+ {
+  "start": 209.8,
+  "duration": 6.04,
+  "text": "reallocation of a primary physical asset"
+ },
+ {
+  "start": 213.12,
+  "duration": 5.92,
+  "text": "for Tesla into humanoid robots. Jensen"
+ },
+ {
+  "start": 215.84,
+  "duration": 5.679,
+  "text": "Huang at GTC 2025 announced Project"
+ },
+ {
+  "start": 219.04,
+  "duration": 5.72,
+  "text": "Groot. Groot, a foundational model for"
+ },
+ {
+  "start": 221.519,
+  "duration": 5.401,
+  "text": "robots, an open, fully customizable"
+ },
+ {
+  "start": 224.76,
+  "duration": 4.6,
+  "text": "model specifically designed so that any"
+ },
+ {
+  "start": 226.92,
+  "duration": 4.56,
+  "text": "humanoid robot manufacturer could plug"
+ },
+ {
+  "start": 229.36,
+  "duration": 4.72,
+  "text": "in and immediately have a reasoning"
+ },
+ {
+  "start": 231.48,
+  "duration": 5.56,
+  "text": "layer, a skills layer, a world model."
+ },
+ {
+  "start": 234.08,
+  "duration": 5.4,
+  "text": "Johnson followed it with Groot N1.5 a"
+ },
+ {
+  "start": 237.04,
+  "duration": 4.72,
+  "text": "few months later, then Groot Dreams, a"
+ },
+ {
+  "start": 239.48,
+  "duration": 4.56,
+  "text": "synthetic data tool that collapsed the"
+ },
+ {
+  "start": 241.76,
+  "duration": 5.04,
+  "text": "time to generate robot training data"
+ },
+ {
+  "start": 244.04,
+  "duration": 6.6,
+  "text": "from months down to 36 hours. By March"
+ },
+ {
+  "start": 246.8,
+  "duration": 6.88,
+  "text": "2026, Groot N2 was ranked number one on"
+ },
+ {
+  "start": 250.64,
+  "duration": 5.16,
+  "text": "Malmo Spaces and Robo Arena, the two"
+ },
+ {
+  "start": 253.68,
+  "duration": 4.2,
+  "text": "main benchmarks for robot task"
+ },
+ {
+  "start": 255.8,
+  "duration": 4.04,
+  "text": "performance. This goes beyond a handful"
+ },
+ {
+  "start": 257.88,
+  "duration": 4.079,
+  "text": "of tech billionaires making ambitious"
+ },
+ {
+  "start": 259.84,
+  "duration": 4.84,
+  "text": "moves. They're all reaching to the same"
+ },
+ {
+  "start": 261.959,
+  "duration": 4.881,
+  "text": "shift in AI economics. And what they see"
+ },
+ {
+  "start": 264.68,
+  "duration": 4.96,
+  "text": "in the language model market right now"
+ },
+ {
+  "start": 266.84,
+  "duration": 5.04,
+  "text": "explains everything. The GPT-4 class of"
+ },
+ {
+  "start": 269.64,
+  "duration": 4.16,
+  "text": "capability, the ability to reason, to"
+ },
+ {
+  "start": 271.88,
+  "duration": 4.68,
+  "text": "write, to code, to summarize, to answer"
+ },
+ {
+  "start": 273.8,
+  "duration": 5.0,
+  "text": "complex questions is now available open"
+ },
+ {
+  "start": 276.56,
+  "duration": 4.92,
+  "text": "source. Like Llama, for example, Meta"
+ },
+ {
+  "start": 278.8,
+  "duration": 4.68,
+  "text": "gave it away. You can run a GPT-4 level"
+ },
+ {
+  "start": 281.48,
+  "duration": 3.92,
+  "text": "model on your laptop. When something"
+ },
+ {
+  "start": 283.48,
+  "duration": 3.88,
+  "text": "that took billions of dollars to produce"
+ },
+ {
+  "start": 285.4,
+  "duration": 4.68,
+  "text": "two years ago is now free and"
+ },
+ {
+  "start": 287.36,
+  "duration": 5.4,
+  "text": "downloadable, that is the definition of"
+ },
+ {
+  "start": 290.08,
+  "duration": 4.68,
+  "text": "commoditization. Model quality on its"
+ },
+ {
+  "start": 292.76,
+  "duration": 4.08,
+  "text": "own is no longer a defensible"
+ },
+ {
+  "start": 294.76,
+  "duration": 4.04,
+  "text": "competitive advantage. You cannot build"
+ },
+ {
+  "start": 296.84,
+  "duration": 4.36,
+  "text": "a multi-trillion-dollar business on"
+ },
+ {
+  "start": 298.8,
+  "duration": 4.68,
+  "text": "something every developer can download"
+ },
+ {
+  "start": 301.2,
+  "duration": 4.76,
+  "text": "for free. That's what Musk, Altman, and"
+ },
+ {
+  "start": 303.48,
+  "duration": 4.56,
+  "text": "Huang all recognized each from a"
+ },
+ {
+  "start": 305.96,
+  "duration": 4.76,
+  "text": "slightly different vantage point, each"
+ },
+ {
+  "start": 308.04,
+  "duration": 4.2,
+  "text": "arriving at the same place. In a moment,"
+ },
+ {
+  "start": 310.72,
+  "duration": 3.8,
+  "text": "I want to get into how each of them"
+ },
+ {
+  "start": 312.24,
+  "duration": 4.8,
+  "text": "arrived at that conclusion because the"
+ },
+ {
+  "start": 314.52,
+  "duration": 4.68,
+  "text": "logic is different for all three, and"
+ },
+ {
+  "start": 317.04,
+  "duration": 4.08,
+  "text": "the differences matter. But first, a"
+ },
+ {
+  "start": 319.2,
+  "duration": 4.0,
+  "text": "quick word on something. If you run a"
+ },
+ {
+  "start": 321.12,
+  "duration": 4.2,
+  "text": "business, the thing I keep coming back"
+ },
+ {
+  "start": 323.2,
+  "duration": 4.12,
+  "text": "to in conversations with business owners"
+ },
+ {
+  "start": 325.32,
+  "duration": 3.96,
+  "text": "is that YouTube is genuinely one of the"
+ },
+ {
+  "start": 327.32,
+  "duration": 3.88,
+  "text": "most underused client acquisition"
+ },
+ {
+  "start": 329.28,
+  "duration": 3.92,
+  "text": "channels out there. Most businesses are"
+ },
+ {
+  "start": 331.2,
+  "duration": 4.08,
+  "text": "on LinkedIn, Instagram, and maybe"
+ },
+ {
+  "start": 333.2,
+  "duration": 4.08,
+  "text": "running paid ads, but very few"
+ },
+ {
+  "start": 335.28,
+  "duration": 4.16,
+  "text": "businesses are building a YouTube"
+ },
+ {
+  "start": 337.28,
+  "duration": 4.0,
+  "text": "presence, which means the ones that do"
+ },
+ {
+  "start": 339.44,
+  "duration": 4.0,
+  "text": "have a YouTube presence tend to own"
+ },
+ {
+  "start": 341.28,
+  "duration": 4.36,
+  "text": "their niche pretty quickly. My team at"
+ },
+ {
+  "start": 343.44,
+  "duration": 5.24,
+  "text": "DC Social Media helps businesses set up"
+ },
+ {
+  "start": 345.64,
+  "duration": 4.76,
+  "text": "and run that whole operation end to end."
+ },
+ {
+  "start": 348.68,
+  "duration": 3.76,
+  "text": "If that's something worth a look, then"
+ },
+ {
+  "start": 350.4,
+  "duration": 3.96,
+  "text": "the link's in the description below."
+ },
+ {
+  "start": 352.44,
+  "duration": 4.16,
+  "text": "Right, back to the logic because the"
+ },
+ {
+  "start": 354.36,
+  "duration": 4.12,
+  "text": "path each of these three people took to"
+ },
+ {
+  "start": 356.6,
+  "duration": 3.56,
+  "text": "arrive at the same conclusion tells you"
+ },
+ {
+  "start": 358.48,
+  "duration": 4.52,
+  "text": "something useful about what they're"
+ },
+ {
+  "start": 360.16,
+  "duration": 4.64,
+  "text": "actually building. Musk recognized it"
+ },
+ {
+  "start": 363.0,
+  "duration": 4.92,
+  "text": "because he was never in the language"
+ },
+ {
+  "start": 364.8,
+  "duration": 5.08,
+  "text": "model war in the beginning. xAI and Grok"
+ },
+ {
+  "start": 367.92,
+  "duration": 3.96,
+  "text": "are functioning products, but the thing"
+ },
+ {
+  "start": 369.88,
+  "duration": 4.16,
+  "text": "Musk has been building for longer is a"
+ },
+ {
+  "start": 371.88,
+  "duration": 4.88,
+  "text": "data flywheel. Tesla's FSD, full"
+ },
+ {
+  "start": 374.04,
+  "duration": 4.96,
+  "text": "self-driving, has accumulated billions"
+ },
+ {
+  "start": 376.76,
+  "duration": 4.159,
+  "text": "of miles of driving data from roads"
+ },
+ {
+  "start": 379.0,
+  "duration": 4.04,
+  "text": "around the world. That data trained the"
+ },
+ {
+  "start": 380.919,
+  "duration": 3.601,
+  "text": "neural networks that run autopilot, and"
+ },
+ {
+  "start": 383.04,
+  "duration": 3.92,
+  "text": "those same networks are being"
+ },
+ {
+  "start": 384.52,
+  "duration": 4.28,
+  "text": "transferred to Optimus. The robot learns"
+ },
+ {
+  "start": 386.96,
+  "duration": 4.28,
+  "text": "to move through the world using the same"
+ },
+ {
+  "start": 388.8,
+  "duration": 5.32,
+  "text": "architecture that learns to move through"
+ },
+ {
+  "start": 391.24,
+  "duration": 5.6,
+  "text": "traffic. Musk is building a robot that"
+ },
+ {
+  "start": 394.12,
+  "duration": 5.2,
+  "text": "already knows how to perceive, decide,"
+ },
+ {
+  "start": 396.84,
+  "duration": 4.76,
+  "text": "and act in physical space because his"
+ },
+ {
+  "start": 399.32,
+  "duration": 4.24,
+  "text": "cars spent years teaching it. Altman"
+ },
+ {
+  "start": 401.6,
+  "duration": 4.6,
+  "text": "recognized it differently. OpenAI's"
+ },
+ {
+  "start": 403.56,
+  "duration": 5.28,
+  "text": "position was always more precarious than"
+ },
+ {
+  "start": 406.2,
+  "duration": 5.68,
+  "text": "it looked from the outside. Yes, ChatGPT"
+ },
+ {
+  "start": 408.84,
+  "duration": 5.0,
+  "text": "has a 100 million users. Yes, OpenAI has"
+ },
+ {
+  "start": 411.88,
+  "duration": 4.0,
+  "text": "a revenue run rate that makes it look"
+ },
+ {
+  "start": 413.84,
+  "duration": 4.64,
+  "text": "like a mature software business, but the"
+ },
+ {
+  "start": 415.88,
+  "duration": 5.16,
+  "text": "technology is replicable. Anthropic"
+ },
+ {
+  "start": 418.48,
+  "duration": 4.6,
+  "text": "replicates it, Google replicates it,"
+ },
+ {
+  "start": 421.04,
+  "duration": 5.08,
+  "text": "Meta gives a version of it away for"
+ },
+ {
+  "start": 423.08,
+  "duration": 5.08,
+  "text": "free. The question Sam had to be asking"
+ },
+ {
+  "start": 426.12,
+  "duration": 4.64,
+  "text": "was, what is the one thing that cannot"
+ },
+ {
+  "start": 428.16,
+  "duration": 4.759,
+  "text": "be replicated cheaply? The answer he"
+ },
+ {
+  "start": 430.76,
+  "duration": 4.56,
+  "text": "seems to have landed on is embodied"
+ },
+ {
+  "start": 432.919,
+  "duration": 5.041,
+  "text": "data. The data you get from robots doing"
+ },
+ {
+  "start": 435.32,
+  "duration": 5.24,
+  "text": "work in operating environments. That is"
+ },
+ {
+  "start": 437.96,
+  "duration": 5.44,
+  "text": "slow to generate, expensive to collect,"
+ },
+ {
+  "start": 440.56,
+  "duration": 5.16,
+  "text": "and impossible to synthesize at scale"
+ },
+ {
+  "start": 443.4,
+  "duration": 5.24,
+  "text": "until very recently anyway. Figure's AI"
+ },
+ {
+  "start": 445.72,
+  "duration": 4.88,
+  "text": "Helix VLA model, which stands for vision"
+ },
+ {
+  "start": 448.64,
+  "duration": 4.2,
+  "text": "language action, an AI model that"
+ },
+ {
+  "start": 450.6,
+  "duration": 5.24,
+  "text": "connects what the robot sees to what the"
+ },
+ {
+  "start": 452.84,
+  "duration": 5.6,
+  "text": "robot does, is built entirely on data"
+ },
+ {
+  "start": 455.84,
+  "duration": 5.079,
+  "text": "coming from robots operating in BMW"
+ },
+ {
+  "start": 458.44,
+  "duration": 4.04,
+  "text": "factories. That data cannot be scraped"
+ },
+ {
+  "start": 460.919,
+  "duration": 3.961,
+  "text": "from the internet. It can only be"
+ },
+ {
+  "start": 462.48,
+  "duration": 4.32,
+  "text": "generated by deploying physical machines"
+ },
+ {
+  "start": 464.88,
+  "duration": 4.84,
+  "text": "into the physical world and watching"
+ },
+ {
+  "start": 466.8,
+  "duration": 5.28,
+  "text": "what happens. Jensen recognized it as"
+ },
+ {
+  "start": 469.72,
+  "duration": 4.44,
+  "text": "infrastructure and surprisingly, which"
+ },
+ {
+  "start": 472.08,
+  "duration": 4.4,
+  "text": "is what Huang always does. He doesn't"
+ },
+ {
+  "start": 474.16,
+  "duration": 4.16,
+  "text": "pick winners in the application layer,"
+ },
+ {
+  "start": 476.48,
+  "duration": 5.32,
+  "text": "he builds the layer underneath all of"
+ },
+ {
+  "start": 478.32,
+  "duration": 5.68,
+  "text": "them. Groot is the CUDA of embodied AI."
+ },
+ {
+  "start": 481.8,
+  "duration": 5.12,
+  "text": "If you want to train or deploy humanoid"
+ },
+ {
+  "start": 484.0,
+  "duration": 5.6,
+  "text": "robot, Nvidia wants Groot to be the"
+ },
+ {
+  "start": 486.92,
+  "duration": 4.8,
+  "text": "default starting point. Jetson Thor is"
+ },
+ {
+  "start": 489.6,
+  "duration": 4.68,
+  "text": "the hardware platform these models run"
+ },
+ {
+  "start": 491.72,
+  "duration": 4.76,
+  "text": "on at the edge inside the robot with low"
+ },
+ {
+  "start": 494.28,
+  "duration": 4.68,
+  "text": "latency and low power consumption."
+ },
+ {
+  "start": 496.48,
+  "duration": 4.52,
+  "text": "Playbook is identical to what Nvidia did"
+ },
+ {
+  "start": 498.96,
+  "duration": 4.28,
+  "text": "with LLMs. Make the infrastructure so"
+ },
+ {
+  "start": 501.0,
+  "duration": 4.72,
+  "text": "good that everyone building in the space"
+ },
+ {
+  "start": 503.24,
+  "duration": 4.04,
+  "text": "ends up on your platform, then collect"
+ },
+ {
+  "start": 505.72,
+  "duration": 3.52,
+  "text": "the toll. We might still talk about"
+ },
+ {
+  "start": 507.28,
+  "duration": 4.84,
+  "text": "humanoid robots like they're a distant"
+ },
+ {
+  "start": 509.24,
+  "duration": 5.12,
+  "text": "sci-fi market, but the capital flows and"
+ },
+ {
+  "start": 512.12,
+  "duration": 4.84,
+  "text": "the pace of deployment suggests the"
+ },
+ {
+  "start": 514.36,
+  "duration": 4.6,
+  "text": "industry is moving much faster than you"
+ },
+ {
+  "start": 516.96,
+  "duration": 5.8,
+  "text": "might think. The robotics market is"
+ },
+ {
+  "start": 518.96,
+  "duration": 7.2,
+  "text": "modeled at around $205 billion by 2030,"
+ },
+ {
+  "start": 522.76,
+  "duration": 5.36,
+  "text": "growing at a 14% annualized growth rate."
+ },
+ {
+  "start": 526.16,
+  "duration": 3.76,
+  "text": "That sounds big until you compare it to"
+ },
+ {
+  "start": 528.12,
+  "duration": 3.96,
+  "text": "what these three people believe about"
+ },
+ {
+  "start": 529.92,
+  "duration": 4.44,
+  "text": "where the number eventually goes. Musk"
+ },
+ {
+  "start": 532.08,
+  "duration": 4.64,
+  "text": "has said, and I'll paraphrase, that a"
+ },
+ {
+  "start": 534.36,
+  "duration": 4.84,
+  "text": "humanoid robot is the most economically"
+ },
+ {
+  "start": 536.72,
+  "duration": 4.64,
+  "text": "valuable product that has ever existed"
+ },
+ {
+  "start": 539.2,
+  "duration": 4.76,
+  "text": "because a humanoid robot replaces human"
+ },
+ {
+  "start": 541.36,
+  "duration": 3.96,
+  "text": "labor across essentially any domain, be"
+ },
+ {
+  "start": 543.96,
+  "duration": 3.879,
+  "text": "it manufacturing, logistics,"
+ },
+ {
+  "start": 545.32,
+  "duration": 4.12,
+  "text": "construction, caregiving, food services,"
+ },
+ {
+  "start": 547.839,
+  "duration": 4.881,
+  "text": "you name it. If you model labor"
+ },
+ {
+  "start": 549.44,
+  "duration": 5.04,
+  "text": "replacement at even 5% of global GDP,"
+ },
+ {
+  "start": 552.72,
+  "duration": 3.2,
+  "text": "you're past $5 trillion."
+ },
+ {
+  "start": 554.48,
+  "duration": 3.44,
+  "text": "That's the order of magnitude they're"
+ },
+ {
+  "start": 555.92,
+  "duration": 3.84,
+  "text": "thinking about, not the near-term"
+ },
+ {
+  "start": 557.92,
+  "duration": 4.28,
+  "text": "robotics market, the long-term"
+ },
+ {
+  "start": 559.76,
+  "duration": 5.24,
+  "text": "displacement of human physical labor by"
+ },
+ {
+  "start": 562.2,
+  "duration": 5.4,
+  "text": "machines that can reason. Humanoid robot"
+ },
+ {
+  "start": 565.0,
+  "duration": 7.12,
+  "text": "sector funding went from around $1.5"
+ },
+ {
+  "start": 567.6,
+  "duration": 7.28,
+  "text": "billion in 2024 to $6.1 billion in 2025."
+ },
+ {
+  "start": 572.12,
+  "duration": 5.56,
+  "text": "A four times increase in a single year."
+ },
+ {
+  "start": 574.88,
+  "duration": 5.64,
+  "text": "Figure AI's valuation, a company that"
+ },
+ {
+  "start": 577.68,
+  "duration": 6.04,
+  "text": "didn't exist 5 years ago, hit 39 billion"
+ },
+ {
+  "start": 580.52,
+  "duration": 5.44,
+  "text": "in 2025. Not on revenues, on the belief"
+ },
+ {
+  "start": 583.72,
+  "duration": 4.6,
+  "text": "that whoever wins the embodied AI race"
+ },
+ {
+  "start": 585.96,
+  "duration": 4.16,
+  "text": "wins something very large. Three smart"
+ },
+ {
+  "start": 588.32,
+  "duration": 3.76,
+  "text": "people arrived at the same conclusion"
+ },
+ {
+  "start": 590.12,
+  "duration": 4.0,
+  "text": "through completely different paths, and"
+ },
+ {
+  "start": 592.08,
+  "duration": 3.68,
+  "text": "I think the path matters because it"
+ },
+ {
+  "start": 594.12,
+  "duration": 4.64,
+  "text": "tells you something about where the real"
+ },
+ {
+  "start": 595.76,
+  "duration": 4.16,
+  "text": "advantages are going to compound. If"
+ },
+ {
+  "start": 598.76,
+  "duration": 3.04,
+  "text": "you're trying to get your head around"
+ },
+ {
+  "start": 599.92,
+  "duration": 3.68,
+  "text": "how all of this fits together, the"
+ },
+ {
+  "start": 601.8,
+  "duration": 4.88,
+  "text": "chips, the models, the infrastructure,"
+ },
+ {
+  "start": 603.6,
+  "duration": 4.72,
+  "text": "the companies, course exactly on that."
+ },
+ {
+  "start": 606.68,
+  "duration": 3.6,
+  "text": "It's called the AI landscape, a clear"
+ },
+ {
+  "start": 608.32,
+  "duration": 4.68,
+  "text": "guide to key players, and it takes you"
+ },
+ {
+  "start": 610.28,
+  "duration": 4.92,
+  "text": "through the full stack layer by layer"
+ },
+ {
+  "start": 613.0,
+  "duration": 3.68,
+  "text": "from hardware to semiconductors, data"
+ },
+ {
+  "start": 615.2,
+  "duration": 3.76,
+  "text": "centers, cloud providers, frontier"
+ },
+ {
+  "start": 616.68,
+  "duration": 4.28,
+  "text": "models, and the applications being built"
+ },
+ {
+  "start": 618.96,
+  "duration": 4.64,
+  "text": "on top. The robotics piece and where"
+ },
+ {
+  "start": 620.96,
+  "duration": 5.0,
+  "text": "companies like Nvidia, Figure, and Tesla"
+ },
+ {
+  "start": 623.6,
+  "duration": 4.2,
+  "text": "sit in that picture is covered in there,"
+ },
+ {
+  "start": 625.96,
+  "duration": 3.8,
+  "text": "too. If you want a structured way to"
+ },
+ {
+  "start": 627.8,
+  "duration": 4.16,
+  "text": "actually understand the ecosystem rather"
+ },
+ {
+  "start": 629.76,
+  "duration": 4.52,
+  "text": "than just following the headlines, it's"
+ },
+ {
+  "start": 631.96,
+  "duration": 4.32,
+  "text": "worth taking a look. The link's in the"
+ },
+ {
+  "start": 634.28,
+  "duration": 4.24,
+  "text": "description below. Right, so back to the"
+ },
+ {
+  "start": 636.28,
+  "duration": 4.32,
+  "text": "question of how each of these three CEOs"
+ },
+ {
+  "start": 638.52,
+  "duration": 3.76,
+  "text": "arrived at the same place. The"
+ },
+ {
+  "start": 640.6,
+  "duration": 3.64,
+  "text": "interesting part is that they made the"
+ },
+ {
+  "start": 642.28,
+  "duration": 3.76,
+  "text": "same prediction at different times, from"
+ },
+ {
+  "start": 644.24,
+  "duration": 3.88,
+  "text": "different starting points, using"
+ },
+ {
+  "start": 646.04,
+  "duration": 4.04,
+  "text": "different logic. Musk got there through"
+ },
+ {
+  "start": 648.12,
+  "duration": 3.4,
+  "text": "manufacturing. He's been running"
+ },
+ {
+  "start": 650.08,
+  "duration": 3.16,
+  "text": "factories, thinking about production"
+ },
+ {
+  "start": 651.52,
+  "duration": 4.16,
+  "text": "lines, and worrying about the cost of"
+ },
+ {
+  "start": 653.24,
+  "duration": 4.48,
+  "text": "human labor relative to automation for"
+ },
+ {
+  "start": 655.68,
+  "duration": 5.32,
+  "text": "years. The transition from car factory"
+ },
+ {
+  "start": 657.72,
+  "duration": 6.04,
+  "text": "to robot factory is, to him, a natural"
+ },
+ {
+  "start": 661.0,
+  "duration": 5.24,
+  "text": "continuation. The insight was robots are"
+ },
+ {
+  "start": 663.76,
+  "duration": 4.8,
+  "text": "the end game, so build the best ones."
+ },
+ {
+  "start": 666.24,
+  "duration": 4.68,
+  "text": "The language model was always just the"
+ },
+ {
+  "start": 668.56,
+  "duration": 4.44,
+  "text": "brain he was going to plug into the body"
+ },
+ {
+  "start": 670.92,
+  "duration": 4.24,
+  "text": "he was already designing. Sam got there"
+ },
+ {
+  "start": 673.0,
+  "duration": 5.16,
+  "text": "through the Open AI relationship. The"
+ },
+ {
+  "start": 675.16,
+  "duration": 5.679,
+  "text": "original Figure AI collaboration before"
+ },
+ {
+  "start": 678.16,
+  "duration": 5.0,
+  "text": "the split in February 2025 was about"
+ },
+ {
+  "start": 680.839,
+  "duration": 4.601,
+  "text": "putting Open AI's reasoning models into"
+ },
+ {
+  "start": 683.16,
+  "duration": 4.4,
+  "text": "humanoid robots. That partnership ended,"
+ },
+ {
+  "start": 685.44,
+  "duration": 4.08,
+  "text": "and Figure moved to in-house AI"
+ },
+ {
+  "start": 687.56,
+  "duration": 4.2,
+  "text": "development, but the direction it"
+ },
+ {
+  "start": 689.52,
+  "duration": 5.08,
+  "text": "pointed at was durable. Language"
+ },
+ {
+  "start": 691.76,
+  "duration": 5.28,
+  "text": "capability alone is not a product, but a"
+ },
+ {
+  "start": 694.6,
+  "duration": 4.96,
+  "text": "component. Product is a thing that acts"
+ },
+ {
+  "start": 697.04,
+  "duration": 5.12,
+  "text": "in the world using that capability. If"
+ },
+ {
+  "start": 699.56,
+  "duration": 4.6,
+  "text": "you can reason, but not act, you are a"
+ },
+ {
+  "start": 702.16,
+  "duration": 4.6,
+  "text": "very expensive calculator. The action"
+ },
+ {
+  "start": 704.16,
+  "duration": 5.08,
+  "text": "layer, the physical world, is where the"
+ },
+ {
+  "start": 706.76,
+  "duration": 4.04,
+  "text": "value gets captured. Jensen got there"
+ },
+ {
+  "start": 709.24,
+  "duration": 3.68,
+  "text": "through the data problem. One of the"
+ },
+ {
+  "start": 710.8,
+  "duration": 4.04,
+  "text": "core challenges in robot learning is"
+ },
+ {
+  "start": 712.92,
+  "duration": 4.68,
+  "text": "generating enough training data."
+ },
+ {
+  "start": 714.84,
+  "duration": 5.24,
+  "text": "Text-based AI had the entire internet to"
+ },
+ {
+  "start": 717.6,
+  "duration": 4.28,
+  "text": "learn from. Robots have teleoperation"
+ },
+ {
+  "start": 720.08,
+  "duration": 4.08,
+  "text": "sessions and simulation environments"
+ },
+ {
+  "start": 721.88,
+  "duration": 4.64,
+  "text": "that don't quite match reality. Groot"
+ },
+ {
+  "start": 724.16,
+  "duration": 4.08,
+  "text": "streams existed because Wang's team"
+ },
+ {
+  "start": 726.52,
+  "duration": 4.24,
+  "text": "understood that the bottleneck to"
+ },
+ {
+  "start": 728.24,
+  "duration": 4.92,
+  "text": "embodied AI is the data. Collapse the"
+ },
+ {
+  "start": 730.76,
+  "duration": 4.28,
+  "text": "data problem and the rest scales. The"
+ },
+ {
+  "start": 733.16,
+  "duration": 4.24,
+  "text": "counter argument is interesting, so"
+ },
+ {
+  "start": 735.04,
+  "duration": 4.88,
+  "text": "let's take a look at three counters."
+ },
+ {
+  "start": 737.4,
+  "duration": 5.16,
+  "text": "Humanoid robots are still hard to deploy"
+ },
+ {
+  "start": 739.92,
+  "duration": 4.52,
+  "text": "at scale. Optimus production timelines"
+ },
+ {
+  "start": 742.56,
+  "duration": 4.48,
+  "text": "have already slipped. The original"
+ },
+ {
+  "start": 744.44,
+  "duration": 5.08,
+  "text": "targets Musk set were missed. Figure's"
+ },
+ {
+  "start": 747.04,
+  "duration": 6.12,
+  "text": "$39 billion valuation is priced for"
+ },
+ {
+  "start": 749.52,
+  "duration": 5.56,
+  "text": "100,000 robots deployed by 2029, and the"
+ },
+ {
+  "start": 753.16,
+  "duration": 4.28,
+  "text": "unit economics, the actual cost to"
+ },
+ {
+  "start": 755.08,
+  "duration": 4.64,
+  "text": "manufacture each robot versus the price"
+ },
+ {
+  "start": 757.44,
+  "duration": 5.16,
+  "text": "you can charge, are not yet publicly"
+ },
+ {
+  "start": 759.72,
+  "duration": 4.88,
+  "text": "confirmed as viable. Groot is an open"
+ },
+ {
+  "start": 762.6,
+  "duration": 4.04,
+  "text": "model, which means adoption depends on"
+ },
+ {
+  "start": 764.6,
+  "duration": 4.08,
+  "text": "third-party manufacturers choosing to"
+ },
+ {
+  "start": 766.64,
+  "duration": 3.64,
+  "text": "build on Nvidia's platform rather than"
+ },
+ {
+  "start": 768.68,
+  "duration": 4.04,
+  "text": "going their own direction. There's a"
+ },
+ {
+  "start": 770.28,
+  "duration": 4.88,
+  "text": "deeper challenge the enthusiasm skips"
+ },
+ {
+  "start": 772.72,
+  "duration": 4.24,
+  "text": "past. Robots that can pick objects off a"
+ },
+ {
+  "start": 775.16,
+  "duration": 3.88,
+  "text": "shelf in a controlled factory"
+ },
+ {
+  "start": 776.96,
+  "duration": 3.68,
+  "text": "environment still fail when the object"
+ },
+ {
+  "start": 779.04,
+  "duration": 3.92,
+  "text": "is slightly different, the lighting"
+ },
+ {
+  "start": 780.64,
+  "duration": 5.16,
+  "text": "changes, or the surface has unexpected"
+ },
+ {
+  "start": 782.96,
+  "duration": 5.4,
+  "text": "friction. The gap between demos in a BMW"
+ },
+ {
+  "start": 785.8,
+  "duration": 5.0,
+  "text": "factory and general-purpose humanoids"
+ },
+ {
+  "start": 788.36,
+  "duration": 4.68,
+  "text": "operating in your house is not one"
+ },
+ {
+  "start": 790.8,
+  "duration": 4.44,
+  "text": "engineering iteration away. Who knows,"
+ },
+ {
+  "start": 793.04,
+  "duration": 4.08,
+  "text": "it might be up to a decade away. That's"
+ },
+ {
+  "start": 795.24,
+  "duration": 4.52,
+  "text": "the argument the bears are making. The"
+ },
+ {
+  "start": 797.12,
+  "duration": 5.0,
+  "text": "physical world is unforgiving in ways"
+ },
+ {
+  "start": 799.76,
+  "duration": 4.28,
+  "text": "that language prediction is not. What's"
+ },
+ {
+  "start": 802.12,
+  "duration": 4.48,
+  "text": "more durable than the timeline question"
+ },
+ {
+  "start": 804.04,
+  "duration": 4.64,
+  "text": "is the underlying logic. If language"
+ },
+ {
+  "start": 806.6,
+  "duration": 4.12,
+  "text": "model capability is converging towards"
+ },
+ {
+  "start": 808.68,
+  "duration": 3.72,
+  "text": "commodity, and the open-source evidence"
+ },
+ {
+  "start": 810.72,
+  "duration": 4.32,
+  "text": "suggests it already has, then the"
+ },
+ {
+  "start": 812.4,
+  "duration": 5.12,
+  "text": "question for any major AI company is,"
+ },
+ {
+  "start": 815.04,
+  "duration": 4.76,
+  "text": "\"Where is the next non-commoditizable"
+ },
+ {
+  "start": 817.52,
+  "duration": 4.32,
+  "text": "advantage?\" The answer all three of"
+ },
+ {
+  "start": 819.8,
+  "duration": 4.2,
+  "text": "these people are betting on is embodied"
+ },
+ {
+  "start": 821.84,
+  "duration": 4.52,
+  "text": "data. The data you can only generate by"
+ },
+ {
+  "start": 824.0,
+  "duration": 4.8,
+  "text": "operating physical machines in the"
+ },
+ {
+  "start": 826.36,
+  "duration": 4.88,
+  "text": "world. That data is scarce, slow to"
+ },
+ {
+  "start": 828.8,
+  "duration": 4.72,
+  "text": "produce, and the thing that separates AI"
+ },
+ {
+  "start": 831.24,
+  "duration": 5.04,
+  "text": "systems that can function from AI"
+ },
+ {
+  "start": 833.52,
+  "duration": 5.28,
+  "text": "systems that can only predict text. And"
+ },
+ {
+  "start": 836.28,
+  "duration": 4.84,
+  "text": "what's actually being built right now on"
+ },
+ {
+  "start": 838.8,
+  "duration": 5.04,
+  "text": "the factory floor is worth diving into"
+ },
+ {
+  "start": 841.12,
+  "duration": 5.32,
+  "text": "for a moment. Optimus Gen 3 production"
+ },
+ {
+  "start": 843.84,
+  "duration": 6.2,
+  "text": "is targeted for late July or August"
+ },
+ {
+  "start": 846.44,
+  "duration": 5.8,
+  "text": "2026. Musk's stated ambition is a 1"
+ },
+ {
+  "start": 850.04,
+  "duration": 4.92,
+  "text": "million per unit capacity line at"
+ },
+ {
+  "start": 852.24,
+  "duration": 4.44,
+  "text": "Fremont by the end of 2026, which sounds"
+ },
+ {
+  "start": 854.96,
+  "duration": 3.84,
+  "text": "a bit ambitious, with a separate"
+ },
+ {
+  "start": 856.68,
+  "duration": 5.2,
+  "text": "Gigafactory facility currently under"
+ },
+ {
+  "start": 858.8,
+  "duration": 5.12,
+  "text": "construction targeting 10 million units"
+ },
+ {
+  "start": 861.88,
+  "duration": 3.72,
+  "text": "per year. Even if those numbers slip by"
+ },
+ {
+  "start": 863.92,
+  "duration": 2.88,
+  "text": "half, even 80%"
+ },
+ {
+  "start": 865.6,
+  "duration": 3.44,
+  "text": "you're talking about hundreds of"
+ },
+ {
+  "start": 866.8,
+  "duration": 4.56,
+  "text": "thousands of humanoid robots operating"
+ },
+ {
+  "start": 869.04,
+  "duration": 4.12,
+  "text": "inside Tesla's factory within a few"
+ },
+ {
+  "start": 871.36,
+  "duration": 4.56,
+  "text": "years. An embodied data collection"
+ },
+ {
+  "start": 873.16,
+  "duration": 4.8,
+  "text": "operation of that scale, which has never"
+ },
+ {
+  "start": 875.92,
+  "duration": 4.16,
+  "text": "existed before. Figure's deployments"
+ },
+ {
+  "start": 877.96,
+  "duration": 4.56,
+  "text": "look different. The BMW partnership in"
+ },
+ {
+  "start": 880.08,
+  "duration": 4.44,
+  "text": "South Carolina is more precise, a"
+ },
+ {
+  "start": 882.52,
+  "duration": 4.2,
+  "text": "specific set of tasks, a specific"
+ },
+ {
+  "start": 884.52,
+  "duration": 5.2,
+  "text": "factory environment, a smaller number of"
+ },
+ {
+  "start": 886.72,
+  "duration": 5.88,
+  "text": "robots. But Figure CEO Brett Adcock has"
+ },
+ {
+  "start": 889.72,
+  "duration": 5.119,
+  "text": "been explicit about the logic. Deploy in"
+ },
+ {
+  "start": 892.6,
+  "duration": 4.04,
+  "text": "the most controlled, highest value"
+ },
+ {
+  "start": 894.839,
+  "duration": 4.281,
+  "text": "environment you can find, collect the"
+ },
+ {
+  "start": 896.64,
+  "duration": 5.08,
+  "text": "data, improve the model, expand the"
+ },
+ {
+  "start": 899.12,
+  "duration": 5.28,
+  "text": "deployment. The $1 billion Series C"
+ },
+ {
+  "start": 901.72,
+  "duration": 6.28,
+  "text": "round that closed in September 2025 for"
+ },
+ {
+  "start": 904.4,
+  "duration": 5.76,
+  "text": "Figure at $39 billion was raised for"
+ },
+ {
+  "start": 908.0,
+  "duration": 4.0,
+  "text": "that scaling push. Manufacturing ramp,"
+ },
+ {
+  "start": 910.16,
+  "duration": 3.76,
+  "text": "AI training infrastructure, wider"
+ },
+ {
+  "start": 912.0,
+  "duration": 5.36,
+  "text": "deployment. The investors included"
+ },
+ {
+  "start": 913.92,
+  "duration": 5.4,
+  "text": "Nvidia, Intel, LG, Salesforce, and"
+ },
+ {
+  "start": 917.36,
+  "duration": 3.68,
+  "text": "Qualcomm. Let's have companies hedging"
+ },
+ {
+  "start": 919.32,
+  "duration": 4.04,
+  "text": "against the possibility that humanoid"
+ },
+ {
+  "start": 921.04,
+  "duration": 5.04,
+  "text": "robots become a major procurement"
+ },
+ {
+  "start": 923.36,
+  "duration": 4.76,
+  "text": "category within their lifetimes. Jensen"
+ },
+ {
+  "start": 926.08,
+  "duration": 4.76,
+  "text": "Huang has dramatically lowered the cost"
+ },
+ {
+  "start": 928.12,
+  "duration": 4.84,
+  "text": "of entry into embodied AI. A robotic"
+ },
+ {
+  "start": 930.84,
+  "duration": 5.12,
+  "text": "startup can now combine open-source"
+ },
+ {
+  "start": 932.96,
+  "duration": 5.48,
+  "text": "humanoid hardware if it is Jetson Thor"
+ },
+ {
+  "start": 935.96,
+  "duration": 4.64,
+  "text": "compute platform and grew foundational"
+ },
+ {
+  "start": 938.44,
+  "duration": 5.0,
+  "text": "models to reach capabilities that"
+ },
+ {
+  "start": 940.6,
+  "duration": 4.64,
+  "text": "previously required enormous internal AI"
+ },
+ {
+  "start": 943.44,
+  "duration": 3.72,
+  "text": "infrastructure. The trade-off is that"
+ },
+ {
+  "start": 945.24,
+  "duration": 4.36,
+  "text": "Nvidia is increasingly becoming the"
+ },
+ {
+  "start": 947.16,
+  "duration": 4.4,
+  "text": "default layer underneath the entire"
+ },
+ {
+  "start": 949.6,
+  "duration": 3.72,
+  "text": "robotics ecosystem. If you've made it"
+ },
+ {
+  "start": 951.56,
+  "duration": 3.92,
+  "text": "this far into a video about the"
+ },
+ {
+  "start": 953.32,
+  "duration": 3.84,
+  "text": "economics of embodied AI, you're"
+ },
+ {
+  "start": 955.48,
+  "duration": 4.04,
+  "text": "probably the kind of person this channel"
+ },
+ {
+  "start": 957.16,
+  "duration": 4.76,
+  "text": "is made for. Most people who watch"
+ },
+ {
+  "start": 959.52,
+  "duration": 4.6,
+  "text": "aren't subscribed. Simply subscribing is"
+ },
+ {
+  "start": 961.92,
+  "duration": 3.2,
+  "text": "the easiest way to support the channel."
+ },
+ {
+  "start": 964.12,
+  "duration": 3.56,
+  "text": "If you'd also like to support the"
+ },
+ {
+  "start": 965.12,
+  "duration": 4.36,
+  "text": "channel, you can become a member, which"
+ },
+ {
+  "start": 967.68,
+  "duration": 4.08,
+  "text": "supports me in getting these videos"
+ },
+ {
+  "start": 969.48,
+  "duration": 4.24,
+  "text": "edited more professionally over time."
+ },
+ {
+  "start": 971.76,
+  "duration": 4.68,
+  "text": "Thank you for your support. This next"
+ },
+ {
+  "start": 973.72,
+  "duration": 5.08,
+  "text": "thing is important. The LLM era produced"
+ },
+ {
+  "start": 976.44,
+  "duration": 5.24,
+  "text": "a lot of winners. Open AI, Anthropic,"
+ },
+ {
+  "start": 978.8,
+  "duration": 5.0,
+  "text": "Google with Gemini, Meta with Llama, a"
+ },
+ {
+  "start": 981.68,
+  "duration": 3.8,
+  "text": "genuinely distributed outcome where"
+ },
+ {
+  "start": 983.8,
+  "duration": 3.92,
+  "text": "multiple companies found durable"
+ },
+ {
+  "start": 985.48,
+  "duration": 4.24,
+  "text": "positions. The embodied AI era might"
+ },
+ {
+  "start": 987.72,
+  "duration": 4.44,
+  "text": "look different. Physical robots are"
+ },
+ {
+  "start": 989.72,
+  "duration": 4.6,
+  "text": "capital intensive in ways that software"
+ },
+ {
+  "start": 992.16,
+  "duration": 4.48,
+  "text": "models are not. You cannot download a"
+ },
+ {
+  "start": 994.32,
+  "duration": 4.56,
+  "text": "million Optimus units. You can't fork a"
+ },
+ {
+  "start": 996.64,
+  "duration": 4.56,
+  "text": "figure AI robot in the way you can fork"
+ },
+ {
+  "start": 998.88,
+  "duration": 5.24,
+  "text": "a Llama model. The hardware creates a"
+ },
+ {
+  "start": 1001.2,
+  "duration": 4.96,
+  "text": "natural concentration of the market that"
+ },
+ {
+  "start": 1004.12,
+  "duration": 4.2,
+  "text": "software never has, which means the"
+ },
+ {
+  "start": 1006.16,
+  "duration": 4.16,
+  "text": "embodied AI era might produce fewer"
+ },
+ {
+  "start": 1008.32,
+  "duration": 4.28,
+  "text": "winners and the winners might be more"
+ },
+ {
+  "start": 1010.32,
+  "duration": 4.24,
+  "text": "dominant for longer. Musk seems to"
+ },
+ {
+  "start": 1012.6,
+  "duration": 4.04,
+  "text": "understand this better than anyone. He"
+ },
+ {
+  "start": 1014.56,
+  "duration": 4.4,
+  "text": "talks about Optimus as existentially"
+ },
+ {
+  "start": 1016.64,
+  "duration": 4.44,
+  "text": "important. A company with a humanoid"
+ },
+ {
+  "start": 1018.96,
+  "duration": 5.119,
+  "text": "robot capable of performing general"
+ },
+ {
+  "start": 1021.08,
+  "duration": 5.32,
+  "text": "labor at scale is a company capable of"
+ },
+ {
+  "start": 1024.079,
+  "duration": 4.641,
+  "text": "doing anything. Every factory, every"
+ },
+ {
+  "start": 1026.4,
+  "duration": 4.08,
+  "text": "warehouse, the serviceable market is"
+ },
+ {
+  "start": 1028.72,
+  "duration": 3.8,
+  "text": "everything humans currently do with"
+ },
+ {
+  "start": 1030.48,
+  "duration": 4.64,
+  "text": "their bodies. That's the bet. That's why"
+ },
+ {
+  "start": 1032.52,
+  "duration": 4.319,
+  "text": "three people who have no obvious reason"
+ },
+ {
+  "start": 1035.12,
+  "duration": 4.12,
+  "text": "to agree on anything have all made the"
+ },
+ {
+  "start": 1036.839,
+  "duration": 4.841,
+  "text": "same move at the same time. The language"
+ },
+ {
+  "start": 1039.24,
+  "duration": 4.88,
+  "text": "model war was a fight over software. The"
+ },
+ {
+  "start": 1041.68,
+  "duration": 4.68,
+  "text": "embodied AI race is a fight over the"
+ },
+ {
+  "start": 1044.12,
+  "duration": 6.44,
+  "text": "physical world. The physical world"
+ },
+ {
+  "start": 1046.36,
+  "duration": 4.2,
+  "text": "doesn't get commoditized. Cheers."
+ }
+]

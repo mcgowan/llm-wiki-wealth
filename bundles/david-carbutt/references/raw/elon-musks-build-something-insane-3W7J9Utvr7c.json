@@ -1,0 +1,1407 @@
+[
+ {
+  "start": 0.0,
+  "duration": 4.96,
+  "text": "Ladies and gentlemen, today I'm reacting"
+ },
+ {
+  "start": 2.36,
+  "duration": 4.28,
+  "text": "to a clip from the Arc Invest team."
+ },
+ {
+  "start": 4.96,
+  "duration": 4.44,
+  "text": "They're making the case that compute"
+ },
+ {
+  "start": 6.64,
+  "duration": 5.28,
+  "text": "capacity is a real battleground in AI"
+ },
+ {
+  "start": 9.4,
+  "duration": 5.12,
+  "text": "over the next 3 years. Not the models,"
+ },
+ {
+  "start": 11.92,
+  "duration": 4.68,
+  "text": "not the software, not the UX, the raw"
+ },
+ {
+  "start": 14.52,
+  "duration": 4.48,
+  "text": "compute. The company that controls the"
+ },
+ {
+  "start": 16.6,
+  "duration": 4.44,
+  "text": "most there ends up in the strongest"
+ },
+ {
+  "start": 19.0,
+  "duration": 3.88,
+  "text": "position. We're about to hear from Sam"
+ },
+ {
+  "start": 21.04,
+  "duration": 4.44,
+  "text": "and his Uber analogy is the clearest"
+ },
+ {
+  "start": 22.88,
+  "duration": 6.64,
+  "text": "framing I've heard for what Elon Musk is"
+ },
+ {
+  "start": 25.48,
+  "duration": 6.24,
+  "text": "building across Tesla, SpaceX, and xAI."
+ },
+ {
+  "start": 29.52,
+  "duration": 4.6,
+  "text": "This is a cracking clip."
+ },
+ {
+  "start": 31.72,
+  "duration": 4.12,
+  "text": ">> What about your supercharger? Like how"
+ },
+ {
+  "start": 34.12,
+  "duration": 2.96,
+  "text": "much margin does Tesla put on the power"
+ },
+ {
+  "start": 35.84,
+  "duration": 2.84,
+  "text": "that goes through the supercharger? What"
+ },
+ {
+  "start": 37.08,
+  "duration": 3.36,
+  "text": "if they just gave everybody half off"
+ },
+ {
+  "start": 38.68,
+  "duration": 4.28,
+  "text": "supercharging if you let us run"
+ },
+ {
+  "start": 40.44,
+  "duration": 3.68,
+  "text": "inference on your car at night?"
+ },
+ {
+  "start": 42.96,
+  "duration": 3.24,
+  "text": ">> I think it's fair to say that there are"
+ },
+ {
+  "start": 44.12,
+  "duration": 3.96,
+  "text": "plenty of business model kind of like"
+ },
+ {
+  "start": 46.2,
+  "duration": 4.12,
+  "text": "optimizations they could do here that"
+ },
+ {
+  "start": 48.08,
+  "duration": 4.72,
+  "text": "kind of compensate people to encourage"
+ },
+ {
+  "start": 50.32,
+  "duration": 4.4,
+  "text": "them to opt in to allow their computers"
+ },
+ {
+  "start": 52.8,
+  "duration": 3.04,
+  "text": "to be used for this stuff."
+ },
+ {
+  "start": 54.72,
+  "duration": 3.28,
+  "text": "Uh it could lower your cost of"
+ },
+ {
+  "start": 55.84,
+  "duration": 4.16,
+  "text": "ownership. It could be credits to ride"
+ },
+ {
+  "start": 58.0,
+  "duration": 3.64,
+  "text": "on Tesla robotaxis. You know, there's"
+ },
+ {
+  "start": 60.0,
+  "duration": 3.48,
+  "text": "all kinds of ways they could do it."
+ },
+ {
+  "start": 61.64,
+  "duration": 4.0,
+  "text": ">> Okay, but I want to I want to layer in"
+ },
+ {
+  "start": 63.48,
+  "duration": 5.88,
+  "text": "something, Frank and Brett, want your"
+ },
+ {
+  "start": 65.64,
+  "duration": 5.08,
+  "text": "opinions here. I think we are still so"
+ },
+ {
+  "start": 69.36,
+  "duration": 3.76,
+  "text": "early"
+ },
+ {
+  "start": 70.72,
+  "duration": 5.92,
+  "text": "in this and it's like we're saying"
+ },
+ {
+  "start": 73.12,
+  "duration": 5.68,
+  "text": "people are compute constrained. But"
+ },
+ {
+  "start": 76.64,
+  "duration": 4.8,
+  "text": "I don't even think we've started to see"
+ },
+ {
+  "start": 78.8,
+  "duration": 6.12,
+  "text": "the degree to which constraints are"
+ },
+ {
+  "start": 81.44,
+  "duration": 5.8,
+  "text": "going to occur if you go out 3 years."
+ },
+ {
+  "start": 84.92,
+  "duration": 4.64,
+  "text": ">> So, Sam's point is that the compute"
+ },
+ {
+  "start": 87.24,
+  "duration": 4.04,
+  "text": "crunch right now is nothing compared to"
+ },
+ {
+  "start": 89.56,
+  "duration": 4.12,
+  "text": "what's coming. Think about how much AI"
+ },
+ {
+  "start": 91.28,
+  "duration": 4.64,
+  "text": "inference will be running in 3 years."
+ },
+ {
+  "start": 93.68,
+  "duration": 4.48,
+  "text": "Enterprise deployments, consumer apps,"
+ },
+ {
+  "start": 95.92,
+  "duration": 4.8,
+  "text": "all hitting peak demand at the same"
+ },
+ {
+  "start": 98.16,
+  "duration": 4.8,
+  "text": "time. The demand curve will be going"
+ },
+ {
+  "start": 100.72,
+  "duration": 5.44,
+  "text": "vertical, but the supply side can't"
+ },
+ {
+  "start": 102.96,
+  "duration": 5.24,
+  "text": "throw more money at GPU orders and fix"
+ },
+ {
+  "start": 106.16,
+  "duration": 3.92,
+  "text": "it as simply as that. Lead times are"
+ },
+ {
+  "start": 108.2,
+  "duration": 4.04,
+  "text": "long, energy infrastructures are a"
+ },
+ {
+  "start": 110.08,
+  "duration": 4.92,
+  "text": "bottleneck, data centers take years for"
+ },
+ {
+  "start": 112.24,
+  "duration": 5.2,
+  "text": "permits and then to build. There are no"
+ },
+ {
+  "start": 115.0,
+  "duration": 5.08,
+  "text": "simple fixes here. And then we come on"
+ },
+ {
+  "start": 117.44,
+  "duration": 4.36,
+  "text": "to the Tesla fleet angle, which Frank"
+ },
+ {
+  "start": 120.08,
+  "duration": 4.6,
+  "text": "raised. Tesla's got millions of cars"
+ },
+ {
+  "start": 121.8,
+  "duration": 5.56,
+  "text": "sitting idle every night, each one with"
+ },
+ {
+  "start": 124.68,
+  "duration": 4.64,
+  "text": "a custom AI computer in it. If you"
+ },
+ {
+  "start": 127.36,
+  "duration": 3.84,
+  "text": "coordinate that compute for an inference"
+ },
+ {
+  "start": 129.32,
+  "duration": 4.4,
+  "text": "during off-peak hours, essentially"
+ },
+ {
+  "start": 131.2,
+  "duration": 5.28,
+  "text": "turning driveways across America into a"
+ },
+ {
+  "start": 133.72,
+  "duration": 4.96,
+  "text": "distributed data center, the economics"
+ },
+ {
+  "start": 136.48,
+  "duration": 3.88,
+  "text": "are genuinely different from a lot of"
+ },
+ {
+  "start": 138.68,
+  "duration": 3.279,
+  "text": "what else we're seeing out there. And"
+ },
+ {
+  "start": 140.36,
+  "duration": 3.52,
+  "text": "that's because the hardware already"
+ },
+ {
+  "start": 141.959,
+  "duration": 3.961,
+  "text": "exists. Customers have already paid for"
+ },
+ {
+  "start": 143.88,
+  "duration": 4.24,
+  "text": "it. The marginal cost is just the"
+ },
+ {
+  "start": 145.92,
+  "duration": 4.56,
+  "text": "electricity and whatever incentive you"
+ },
+ {
+  "start": 148.12,
+  "duration": 4.56,
+  "text": "use to get owners to opt in. It's a"
+ },
+ {
+  "start": 150.48,
+  "duration": 4.36,
+  "text": "legitimately real mechanism, and nobody"
+ },
+ {
+  "start": 152.68,
+  "duration": 3.24,
+  "text": "else has this option."
+ },
+ {
+  "start": 154.84,
+  "duration": 3.56,
+  "text": ">> Right. And so, like, certainly you need"
+ },
+ {
+  "start": 155.92,
+  "duration": 4.88,
+  "text": "to cross the chasm and get there."
+ },
+ {
+  "start": 158.4,
+  "duration": 4.68,
+  "text": "But, and here's a very flawed analogy,"
+ },
+ {
+  "start": 160.8,
+  "duration": 4.04,
+  "text": "which, you know,"
+ },
+ {
+  "start": 163.08,
+  "duration": 6.2,
+  "text": "help me walk through it. But this this"
+ },
+ {
+  "start": 164.84,
+  "duration": 7.16,
+  "text": "reminds me a lot of Uber in like the"
+ },
+ {
+  "start": 169.28,
+  "duration": 4.84,
+  "text": "very early days in ride-hailing, where"
+ },
+ {
+  "start": 172.0,
+  "duration": 5.52,
+  "text": "it's like you have"
+ },
+ {
+  "start": 174.12,
+  "duration": 5.76,
+  "text": "all of these companies out there, and"
+ },
+ {
+  "start": 177.52,
+  "duration": 5.04,
+  "text": "it's like, okay, why would anyone win"
+ },
+ {
+  "start": 179.88,
+  "duration": 4.32,
+  "text": "this? And it's like, you can just Let's"
+ },
+ {
+  "start": 182.56,
+  "duration": 3.28,
+  "text": "say you want to start a new market. It's"
+ },
+ {
+  "start": 184.2,
+  "duration": 4.08,
+  "text": "like, do you want to have a thousand"
+ },
+ {
+  "start": 185.84,
+  "duration": 4.88,
+  "text": "locked-in customers, and then try and go"
+ },
+ {
+  "start": 188.28,
+  "duration": 5.32,
+  "text": "find drivers, or do you want to show up"
+ },
+ {
+  "start": 190.72,
+  "duration": 6.12,
+  "text": "to a new city with a thousand drivers,"
+ },
+ {
+  "start": 193.6,
+  "duration": 8.2,
+  "text": "and then build customers off of that?"
+ },
+ {
+  "start": 196.84,
+  "duration": 8.0,
+  "text": "And I think what Elon is seeing is it's"
+ },
+ {
+  "start": 201.8,
+  "duration": 6.36,
+  "text": "like, you can getting customers is going"
+ },
+ {
+  "start": 204.84,
+  "duration": 5.48,
+  "text": "to be if in three years out from now,"
+ },
+ {
+  "start": 208.16,
+  "duration": 4.84,
+  "text": "you have all of the drivers. And I'm"
+ },
+ {
+  "start": 210.32,
+  "duration": 4.919,
+  "text": "saying the drivers are compute slash"
+ },
+ {
+  "start": 213.0,
+  "duration": 6.04,
+  "text": "energy."
+ },
+ {
+  "start": 215.239,
+  "duration": 4.72,
+  "text": ">> Yes, I think that's valid. And with the"
+ },
+ {
+  "start": 219.04,
+  "duration": 4.199,
+  "text": "um"
+ },
+ {
+  "start": 219.959,
+  "duration": 5.801,
+  "text": "caveat that in order to afford the"
+ },
+ {
+  "start": 223.239,
+  "duration": 5.28,
+  "text": "compute, you need to convince the"
+ },
+ {
+  "start": 225.76,
+  "duration": 4.28,
+  "text": "financiers that you have a credible"
+ },
+ {
+  "start": 228.519,
+  "duration": 3.601,
+  "text": "enough thing you're going to present to"
+ },
+ {
+  "start": 230.04,
+  "duration": 4.08,
+  "text": "customers that it's worth investing in"
+ },
+ {
+  "start": 232.12,
+  "duration": 4.52,
+  "text": "the compute that's specific for your"
+ },
+ {
+  "start": 234.12,
+  "duration": 4.76,
+  "text": "stack. So, for Tesla"
+ },
+ {
+  "start": 236.64,
+  "duration": 5.0,
+  "text": "and SpaceX specifically,"
+ },
+ {
+  "start": 238.88,
+  "duration": 5.32,
+  "text": "um being able to demonstrate that, like"
+ },
+ {
+  "start": 241.64,
+  "duration": 4.64,
+  "text": "Frank said, they can do useful work on"
+ },
+ {
+  "start": 244.2,
+  "duration": 5.4,
+  "text": "kind of their custom chips"
+ },
+ {
+  "start": 246.28,
+  "duration": 4.6,
+  "text": "uh in a way that is compelling is an"
+ },
+ {
+  "start": 249.6,
+  "duration": 4.92,
+  "text": "open"
+ },
+ {
+  "start": 250.88,
+  "duration": 4.64,
+  "text": "engineering and productization question."
+ },
+ {
+  "start": 254.52,
+  "duration": 3.64,
+  "text": "Um"
+ },
+ {
+  "start": 255.52,
+  "duration": 4.48,
+  "text": "and I think that all of the signs that"
+ },
+ {
+  "start": 258.16,
+  "duration": 4.0,
+  "text": "we're seeing, as in"
+ },
+ {
+  "start": 260.0,
+  "duration": 3.08,
+  "text": "uh Anthropic signed up what it was it"
+ },
+ {
+  "start": 262.16,
+  "duration": 3.8,
+  "text": "like"
+ },
+ {
+  "start": 263.08,
+  "duration": 5.4,
+  "text": "9 billion in additional annualized"
+ },
+ {
+  "start": 265.96,
+  "duration": 3.88,
+  "text": "revenue over like 2 months. That's a"
+ },
+ {
+  "start": 268.48,
+  "duration": 3.32,
+  "text": "promise to people that they're going to"
+ },
+ {
+  "start": 269.84,
+  "duration": 3.84,
+  "text": "have compute to give to them, and people"
+ },
+ {
+  "start": 271.8,
+  "duration": 3.84,
+  "text": "are getting clipped off left and right"
+ },
+ {
+  "start": 273.68,
+  "duration": 3.96,
+  "text": "on the amount of compute they can use on"
+ },
+ {
+  "start": 275.64,
+  "duration": 2.96,
+  "text": "those products right now. Before we keep"
+ },
+ {
+  "start": 277.64,
+  "duration": 3.24,
+  "text": "going, I wanted"
+ },
+ {
+  "start": 278.6,
+  "duration": 4.4,
+  "text": ">> say something to anyone who's watching"
+ },
+ {
+  "start": 280.88,
+  "duration": 4.0,
+  "text": "and been sitting on the idea of starting"
+ },
+ {
+  "start": 283.0,
+  "duration": 4.04,
+  "text": "a YouTube channel. Here's what's"
+ },
+ {
+  "start": 284.88,
+  "duration": 4.28,
+  "text": "actually possible. Channels with small"
+ },
+ {
+  "start": 287.04,
+  "duration": 4.56,
+  "text": "audiences are generating consistent"
+ },
+ {
+  "start": 289.16,
+  "duration": 4.04,
+  "text": "income every single month. Not because"
+ },
+ {
+  "start": 291.6,
+  "duration": 3.6,
+  "text": "they got lucky, not because they went"
+ },
+ {
+  "start": 293.2,
+  "duration": 4.24,
+  "text": "viral, because they understood from the"
+ },
+ {
+  "start": 295.2,
+  "duration": 4.68,
+  "text": "start what their channel was supposed to"
+ },
+ {
+  "start": 297.44,
+  "duration": 3.72,
+  "text": "produce and built it that way. That's"
+ },
+ {
+  "start": 299.88,
+  "duration": 4.24,
+  "text": "the difference between a channel that"
+ },
+ {
+  "start": 301.16,
+  "duration": 4.36,
+  "text": "pays you and one that just exists. I"
+ },
+ {
+  "start": 304.12,
+  "duration": 4.08,
+  "text": "made a free training that shows you"
+ },
+ {
+  "start": 305.52,
+  "duration": 4.24,
+  "text": "exactly how to build the first kind, and"
+ },
+ {
+  "start": 308.2,
+  "duration": 3.16,
+  "text": "I want you to know what you're actually"
+ },
+ {
+  "start": 309.76,
+  "duration": 2.96,
+  "text": "getting before you click, because it's"
+ },
+ {
+  "start": 311.36,
+  "duration": 3.08,
+  "text": "genuinely one of the most valuable"
+ },
+ {
+  "start": 312.72,
+  "duration": 3.44,
+  "text": "things I've put together. In this"
+ },
+ {
+  "start": 314.44,
+  "duration": 4.2,
+  "text": "training, you'll discover how people are"
+ },
+ {
+  "start": 316.16,
+  "duration": 4.68,
+  "text": "making real money on YouTube right now"
+ },
+ {
+  "start": 318.64,
+  "duration": 4.6,
+  "text": "without needing a big audience, why the"
+ },
+ {
+  "start": 320.84,
+  "duration": 4.32,
+  "text": "first videos most creators make are"
+ },
+ {
+  "start": 323.24,
+  "duration": 4.08,
+  "text": "actually the wrong ones to be starting"
+ },
+ {
+  "start": 325.16,
+  "duration": 3.759,
+  "text": "with, and how to avoid that trap, and"
+ },
+ {
+  "start": 327.32,
+  "duration": 4.16,
+  "text": "how to figure out which monetization"
+ },
+ {
+  "start": 328.919,
+  "duration": 5.441,
+  "text": "path fits your channel before you ever"
+ },
+ {
+  "start": 331.48,
+  "duration": 4.16,
+  "text": "waste time going in the wrong direction."
+ },
+ {
+  "start": 334.36,
+  "duration": 4.52,
+  "text": "You'll finish this training knowing"
+ },
+ {
+  "start": 335.64,
+  "duration": 5.48,
+  "text": "exactly how to do what first, and more"
+ },
+ {
+  "start": 338.88,
+  "duration": 4.32,
+  "text": "importantly why, so that every video you"
+ },
+ {
+  "start": 341.12,
+  "duration": 4.28,
+  "text": "make from that point actually builds"
+ },
+ {
+  "start": 343.2,
+  "duration": 4.16,
+  "text": "towards something real. It's free. It's"
+ },
+ {
+  "start": 345.4,
+  "duration": 3.52,
+  "text": "the first link in the description. Click"
+ },
+ {
+  "start": 347.36,
+  "duration": 3.84,
+  "text": "it, enter your name and email, and"
+ },
+ {
+  "start": 348.92,
+  "duration": 4.36,
+  "text": "you'll have access to the full training"
+ },
+ {
+  "start": 351.2,
+  "duration": 5.0,
+  "text": "instantly. So, it takes a few seconds."
+ },
+ {
+  "start": 353.28,
+  "duration": 5.08,
+  "text": "Go and grab it. Now, back to the video."
+ },
+ {
+  "start": 356.2,
+  "duration": 4.4,
+  "text": "In the early days of ride-hailing,"
+ },
+ {
+  "start": 358.36,
+  "duration": 4.56,
+  "text": "supply was the hard problem. Getting"
+ },
+ {
+  "start": 360.6,
+  "duration": 4.36,
+  "text": "enough drivers in a new city before you"
+ },
+ {
+  "start": 362.92,
+  "duration": 4.72,
+  "text": "had customers. Companies that solved"
+ },
+ {
+  "start": 364.96,
+  "duration": 4.96,
+  "text": "supply first won. Customers always"
+ },
+ {
+  "start": 367.64,
+  "duration": 4.4,
+  "text": "followed. Sam saying AI compute works"
+ },
+ {
+  "start": 369.92,
+  "duration": 4.48,
+  "text": "the same way. Show up in 3 years with"
+ },
+ {
+  "start": 372.04,
+  "duration": 4.76,
+  "text": "the most capacity and the customers,"
+ },
+ {
+  "start": 374.4,
+  "duration": 4.88,
+  "text": "enterprises, developers, consumer apps,"
+ },
+ {
+  "start": 376.8,
+  "duration": 5.0,
+  "text": "you name it, will find you. You don't"
+ },
+ {
+  "start": 379.28,
+  "duration": 5.0,
+  "text": "have to chase them. Bret's evidence is"
+ },
+ {
+  "start": 381.8,
+  "duration": 4.96,
+  "text": "the 9 billion in annualized compute"
+ },
+ {
+  "start": 384.28,
+  "duration": 4.92,
+  "text": "revenue Anthropic committed over just"
+ },
+ {
+  "start": 386.76,
+  "duration": 4.68,
+  "text": "two months. That's Anthropic pre-selling"
+ },
+ {
+  "start": 389.2,
+  "duration": 4.719,
+  "text": "compute that barely exists yet, and"
+ },
+ {
+  "start": 391.44,
+  "duration": 4.44,
+  "text": "companies are still signing up and still"
+ },
+ {
+  "start": 393.919,
+  "duration": 4.401,
+  "text": "getting rationed. If you're a developer"
+ },
+ {
+  "start": 395.88,
+  "duration": 4.6,
+  "text": "building on Claude or GPT right now,"
+ },
+ {
+  "start": 398.32,
+  "duration": 4.56,
+  "text": "you're hitting hard caps on how much you"
+ },
+ {
+  "start": 400.48,
+  "duration": 5.2,
+  "text": "can use. That is legitimate extreme"
+ },
+ {
+  "start": 402.88,
+  "duration": 5.56,
+  "text": "which exists today at current demand."
+ },
+ {
+  "start": 405.68,
+  "duration": 4.64,
+  "text": "Scale up 10x, scale up 50x, which is"
+ },
+ {
+  "start": 408.44,
+  "duration": 3.52,
+  "text": "what 3 years of AI adoption could"
+ },
+ {
+  "start": 410.32,
+  "duration": 4.44,
+  "text": "actually look like, and whoever built"
+ },
+ {
+  "start": 411.96,
+  "duration": 5.08,
+  "text": "the supply position early ends up in an"
+ },
+ {
+  "start": 414.76,
+  "duration": 5.56,
+  "text": "extraordinarily strong position. And"
+ },
+ {
+  "start": 417.04,
+  "duration": 5.24,
+  "text": "that's what Elon Musk is betting on it."
+ },
+ {
+  "start": 420.32,
+  "duration": 4.52,
+  "text": ">> So, it's actually it's a great problem,"
+ },
+ {
+  "start": 422.28,
+  "duration": 5.24,
+  "text": "but it is a problem. And I think that"
+ },
+ {
+  "start": 424.84,
+  "duration": 4.28,
+  "text": "you will see that as in if I go to"
+ },
+ {
+  "start": 427.52,
+  "duration": 3.2,
+  "text": "Anthropic and I'm like, \"Oh, I'm getting"
+ },
+ {
+  "start": 429.12,
+  "duration": 4.32,
+  "text": "this, but it's not actually working for"
+ },
+ {
+  "start": 430.72,
+  "duration": 5.48,
+  "text": "me.\" I'm going to turn around and go to"
+ },
+ {
+  "start": 433.44,
+  "duration": 4.8,
+  "text": "SpaceX, xAI and say, \"Hey, can you"
+ },
+ {
+  "start": 436.2,
+  "duration": 3.68,
+  "text": "provide me with the utility I want here"
+ },
+ {
+  "start": 438.24,
+  "duration": 3.52,
+  "text": "or something resembling it and actually"
+ },
+ {
+  "start": 439.88,
+  "duration": 3.56,
+  "text": "deliver it to me?\" And xAI might be,"
+ },
+ {
+  "start": 441.76,
+  "duration": 4.12,
+  "text": "\"Yes, we have we have the compute"
+ },
+ {
+  "start": 443.44,
+  "duration": 5.2,
+  "text": "available to you.\" Um, and so, I do"
+ },
+ {
+  "start": 445.88,
+  "duration": 4.36,
+  "text": "think that the the ultimate constraint"
+ },
+ {
+  "start": 448.64,
+  "duration": 4.6,
+  "text": "here is the amount of compute that you"
+ },
+ {
+  "start": 450.24,
+  "duration": 4.24,
+  "text": "have, and Elon with"
+ },
+ {
+  "start": 453.24,
+  "duration": 3.84,
+  "text": "both the promise of future"
+ },
+ {
+  "start": 454.48,
+  "duration": 5.2,
+  "text": "productization, but also his, you know,"
+ },
+ {
+  "start": 457.08,
+  "duration": 4.44,
+  "text": "very deep pockets and relationships with"
+ },
+ {
+  "start": 459.68,
+  "duration": 3.36,
+  "text": "entities with even deeper pockets, I"
+ },
+ {
+  "start": 461.52,
+  "duration": 3.88,
+  "text": "think that there's a"
+ },
+ {
+  "start": 463.04,
+  "duration": 4.32,
+  "text": "reasonable case to be made that"
+ },
+ {
+  "start": 465.4,
+  "duration": 4.56,
+  "text": "they at least have an orthogonal angle"
+ },
+ {
+  "start": 467.36,
+  "duration": 4.64,
+  "text": "on on more compute that's growing in a"
+ },
+ {
+  "start": 469.96,
+  "duration": 3.2,
+  "text": "different trajectory than everybody"
+ },
+ {
+  "start": 472.0,
+  "duration": 3.16,
+  "text": "else."
+ },
+ {
+  "start": 473.16,
+  "duration": 4.36,
+  "text": "And with this custom chip thing, also"
+ },
+ {
+  "start": 475.16,
+  "duration": 4.12,
+  "text": "with a different architecture. And so,"
+ },
+ {
+  "start": 477.52,
+  "duration": 3.2,
+  "text": "they, you know, whatever they have, I do"
+ },
+ {
+  "start": 479.28,
+  "duration": 3.6,
+  "text": "think will be different and maybe"
+ },
+ {
+  "start": 480.72,
+  "duration": 5.52,
+  "text": "scaling more successfully than the"
+ },
+ {
+  "start": 482.88,
+  "duration": 5.44,
+  "text": "others. But it's a that's a 3-5 year"
+ },
+ {
+  "start": 486.24,
+  "duration": 2.56,
+  "text": "view. I think the next, you know, couple"
+ },
+ {
+  "start": 488.32,
+  "duration": 2.0,
+  "text": "years could be"
+ },
+ {
+  "start": 488.8,
+  "duration": 4.8,
+  "text": ">> Is it safe to say that that the"
+ },
+ {
+  "start": 490.32,
+  "duration": 6.0,
+  "text": "fail-safe for xAI is they can't"
+ },
+ {
+  "start": 493.6,
+  "duration": 4.8,
+  "text": "materially build a product around all of"
+ },
+ {
+  "start": 496.32,
+  "duration": 3.599,
+  "text": "the compute there they have in their"
+ },
+ {
+  "start": 498.4,
+  "duration": 3.96,
+  "text": "models. But then they're just able to"
+ },
+ {
+  "start": 499.919,
+  "duration": 5.441,
+  "text": "sell that compute to Anthropic and"
+ },
+ {
+  "start": 502.36,
+  "duration": 6.24,
+  "text": "companies that can figure out how to"
+ },
+ {
+  "start": 505.36,
+  "duration": 3.24,
+  "text": "productize AI."
+ },
+ {
+  "start": 509.96,
+  "duration": 2.639,
+  "text": ">> I think that's a possibility."
+ },
+ {
+  "start": 511.16,
+  "duration": 2.24,
+  "text": ">> that's the fail-safe for Tesla?"
+ },
+ {
+  "start": 512.599,
+  "duration": 3.041,
+  "text": ">> Not x"
+ },
+ {
+  "start": 513.4,
+  "duration": 3.04,
+  "text": ">> Not xAI as a separate entity, right?"
+ },
+ {
+  "start": 515.64,
+  "duration": 3.32,
+  "text": ">> Yeah, yeah."
+ },
+ {
+  "start": 516.44,
+  "duration": 5.64,
+  "text": "Well, but xAI is is a subsidiary of"
+ },
+ {
+  "start": 518.96,
+  "duration": 6.4,
+  "text": "SpaceX. And so, the SpaceX SpaceX"
+ },
+ {
+  "start": 522.08,
+  "duration": 6.36,
+  "text": "launching, they are going to launch AI"
+ },
+ {
+  "start": 525.36,
+  "duration": 6.4,
+  "text": "compute satellites. And with the ability"
+ },
+ {
+  "start": 528.44,
+  "duration": 6.16,
+  "text": "to have xAI directly deploy them or to"
+ },
+ {
+  "start": 531.76,
+  "duration": 6.96,
+  "text": "sell that compute capability to others."
+ },
+ {
+  "start": 534.6,
+  "duration": 5.64,
+  "text": "So, I would I I think it's likely, just"
+ },
+ {
+  "start": 538.72,
+  "duration": 2.88,
+  "text": "like with their launch vehicles, you"
+ },
+ {
+  "start": 540.24,
+  "duration": 3.76,
+  "text": "know, they don't use all of the launch"
+ },
+ {
+  "start": 541.6,
+  "duration": 3.8,
+  "text": "capacity themselves. They also launch"
+ },
+ {
+  "start": 544.0,
+  "duration": 3.32,
+  "text": "other people's kit, including"
+ },
+ {
+  "start": 545.4,
+  "duration": 3.96,
+  "text": "competitors. I think they will also"
+ },
+ {
+  "start": 547.32,
+  "duration": 3.24,
+  "text": "provide kind of like a"
+ },
+ {
+  "start": 549.36,
+  "duration": 3.24,
+  "text": ">> hosting capability for us."
+ },
+ {
+  "start": 550.56,
+  "duration": 4.12,
+  "text": ">> SpaceX has already driven launch costs"
+ },
+ {
+  "start": 552.6,
+  "duration": 5.16,
+  "text": "low enough that putting compute into"
+ },
+ {
+  "start": 554.68,
+  "duration": 4.76,
+  "text": "orbit is viable now. Lower latency for"
+ },
+ {
+  "start": 557.76,
+  "duration": 3.92,
+  "text": "certain applications, geographic"
+ },
+ {
+  "start": 559.44,
+  "duration": 4.24,
+  "text": "coverage no ground-based data center can"
+ },
+ {
+  "start": 561.68,
+  "duration": 4.76,
+  "text": "match, and a cost structure that keeps"
+ },
+ {
+  "start": 563.68,
+  "duration": 4.48,
+  "text": "improving as they reduce more hardware."
+ },
+ {
+  "start": 566.44,
+  "duration": 3.24,
+  "text": "That's a genuinely different"
+ },
+ {
+  "start": 568.16,
+  "duration": 4.24,
+  "text": "architecture, and it's not something"
+ },
+ {
+  "start": 569.68,
+  "duration": 4.8,
+  "text": "Anthropic or OpenAI can replicate."
+ },
+ {
+  "start": 572.4,
+  "duration": 4.16,
+  "text": "SpaceX already launches satellites for"
+ },
+ {
+  "start": 574.48,
+  "duration": 4.2,
+  "text": "competitors, including people trying to"
+ },
+ {
+  "start": 576.56,
+  "duration": 4.32,
+  "text": "build rival constellations. They'll put"
+ },
+ {
+  "start": 578.68,
+  "duration": 4.84,
+  "text": "your hardware into orbit even if you're"
+ },
+ {
+  "start": 580.88,
+  "duration": 4.96,
+  "text": "trying to beat Starlink. Bret thinks xAI"
+ },
+ {
+  "start": 583.52,
+  "duration": 4.0,
+  "text": "runs the same playbook with compute."
+ },
+ {
+  "start": 585.84,
+  "duration": 3.84,
+  "text": "Build the capacity for their own models,"
+ },
+ {
+  "start": 587.52,
+  "duration": 3.76,
+  "text": "sell the surplus to anyone willing to"
+ },
+ {
+  "start": 589.68,
+  "duration": 4.32,
+  "text": "pay. That's how you go from being a"
+ },
+ {
+  "start": 591.28,
+  "duration": 5.2,
+  "text": "model provider to being infrastructure."
+ },
+ {
+  "start": 594.0,
+  "duration": 5.24,
+  "text": "Right now, it's xAI versus Anthropic"
+ },
+ {
+  "start": 596.48,
+  "duration": 5.28,
+  "text": "versus OpenAI at the model layer, but if"
+ },
+ {
+  "start": 599.24,
+  "duration": 4.2,
+  "text": "xAI controls the compute layer too,"
+ },
+ {
+  "start": 601.76,
+  "duration": 4.08,
+  "text": "other companies could end up competing"
+ },
+ {
+  "start": 603.44,
+  "duration": 5.2,
+  "text": "with them on product while running on"
+ },
+ {
+  "start": 605.84,
+  "duration": 5.16,
+  "text": "the infrastructure. That's a hard spot"
+ },
+ {
+  "start": 608.64,
+  "duration": 4.24,
+  "text": "to be in. Supply wins. The company with"
+ },
+ {
+  "start": 611.0,
+  "duration": 4.04,
+  "text": "the most compute capacity controls the"
+ },
+ {
+  "start": 612.88,
+  "duration": 5.28,
+  "text": "choke point everything else depends on."
+ },
+ {
+  "start": 615.04,
+  "duration": 5.4,
+  "text": "Tesla's fleet, xAI's models, SpaceX's"
+ },
+ {
+  "start": 618.16,
+  "duration": 4.72,
+  "text": "satellites, that's a compute"
+ },
+ {
+  "start": 620.44,
+  "duration": 4.28,
+  "text": "accumulation play nobody else can"
+ },
+ {
+  "start": 622.88,
+  "duration": 3.64,
+  "text": "replicate. If you enjoyed this video or"
+ },
+ {
+  "start": 624.72,
+  "duration": 3.4,
+  "text": "found it of any value, please consider"
+ },
+ {
+  "start": 626.52,
+  "duration": 4.88,
+  "text": "hitting subscribe and I'll see you in"
+ },
+ {
+  "start": 628.12,
+  "duration": 3.28,
+  "text": "the next one. Cheers."
+ }
+]

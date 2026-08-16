@@ -1,0 +1,1612 @@
+[
+ {
+  "start": 0.0,
+  "duration": 6.44,
+  "text": "A $30,000 autonomous robo taxi with no"
+ },
+ {
+  "start": 3.76,
+  "duration": 5.24,
+  "text": "steering wheel, no driver, and a cost"
+ },
+ {
+  "start": 6.44,
+  "duration": 5.64,
+  "text": "per mile that's so low, it doesn't just"
+ },
+ {
+  "start": 9.0,
+  "duration": 5.64,
+  "text": "compare with Uber, it mathematically"
+ },
+ {
+  "start": 12.08,
+  "duration": 5.68,
+  "text": "eliminates them. And it's linked to why"
+ },
+ {
+  "start": 14.64,
+  "duration": 5.36,
+  "text": "I bought some lemonade stock this week."
+ },
+ {
+  "start": 17.76,
+  "duration": 5.2,
+  "text": "There's this moment in every platform"
+ },
+ {
+  "start": 20.0,
+  "duration": 5.56,
+  "text": "war where the incumbent looks completely"
+ },
+ {
+  "start": 22.96,
+  "duration": 5.28,
+  "text": "safe right up until the second they're"
+ },
+ {
+  "start": 25.56,
+  "duration": 4.92,
+  "text": "not. And I think we just hit that moment"
+ },
+ {
+  "start": 28.24,
+  "duration": 5.04,
+  "text": "because when you strip the driver out of"
+ },
+ {
+  "start": 30.48,
+  "duration": 5.64,
+  "text": "the equation, Uber's entire mode"
+ },
+ {
+  "start": 33.28,
+  "duration": 5.44,
+  "text": "evaporates overnight. So today, we're"
+ },
+ {
+  "start": 36.12,
+  "duration": 5.24,
+  "text": "breaking down the cost per mile numbers,"
+ },
+ {
+  "start": 38.72,
+  "duration": 5.12,
+  "text": "why Uber's network effects are a paper"
+ },
+ {
+  "start": 41.36,
+  "duration": 5.28,
+  "text": "fortress, and what the New York City"
+ },
+ {
+  "start": 43.84,
+  "duration": 4.76,
+  "text": "taxi medallion collapse can teach us"
+ },
+ {
+  "start": 46.64,
+  "duration": 4.8,
+  "text": "about what's coming, and the second"
+ },
+ {
+  "start": 48.6,
+  "duration": 5.28,
+  "text": "order chaos this unleashes on parking,"
+ },
+ {
+  "start": 51.44,
+  "duration": 4.68,
+  "text": "car ownership, and the entire auto"
+ },
+ {
+  "start": 53.88,
+  "duration": 4.52,
+  "text": "insurance industry. And I'll tell you"
+ },
+ {
+  "start": 56.12,
+  "duration": 5.08,
+  "text": "which side I land on by the end because"
+ },
+ {
+  "start": 58.4,
+  "duration": 5.08,
+  "text": "there's another side here, a smart one,"
+ },
+ {
+  "start": 61.2,
+  "duration": 4.36,
+  "text": "and I think you need to hear it. Of"
+ },
+ {
+  "start": 63.48,
+  "duration": 4.96,
+  "text": "course, none of this video is financial"
+ },
+ {
+  "start": 65.56,
+  "duration": 5.36,
+  "text": "advice. So first, the numbers because"
+ },
+ {
+  "start": 68.44,
+  "duration": 6.04,
+  "text": "this is where it starts. Uber's cost to"
+ },
+ {
+  "start": 70.92,
+  "duration": 5.6,
+  "text": "deliver a ride is somewhere around $2.50"
+ },
+ {
+  "start": 74.48,
+  "duration": 4.08,
+  "text": "per mile when you account for"
+ },
+ {
+  "start": 76.52,
+  "duration": 4.64,
+  "text": "everything: driver pay, platform"
+ },
+ {
+  "start": 78.56,
+  "duration": 5.24,
+  "text": "overhead, insurance, support costs. The"
+ },
+ {
+  "start": 81.16,
+  "duration": 6.04,
+  "text": "driver alone takes roughly 90 cents of"
+ },
+ {
+  "start": 83.8,
+  "duration": 5.24,
+  "text": "that. That's not a margin issue, that's"
+ },
+ {
+  "start": 87.2,
+  "duration": 5.04,
+  "text": "the business model. Uber is"
+ },
+ {
+  "start": 89.04,
+  "duration": 6.04,
+  "text": "fundamentally a labor marketplace with a"
+ },
+ {
+  "start": 92.24,
+  "duration": 5.88,
+  "text": "nice app on top. Tesla and Ark Invest"
+ },
+ {
+  "start": 95.08,
+  "duration": 6.64,
+  "text": "are projecting cyber cab operating costs"
+ },
+ {
+  "start": 98.12,
+  "duration": 6.28,
+  "text": "at about 40 cents per mile at scale, and"
+ },
+ {
+  "start": 101.72,
+  "duration": 5.68,
+  "text": "that's a conservative near-term number."
+ },
+ {
+  "start": 104.4,
+  "duration": 5.08,
+  "text": "By 2030, they think it gets to around 20"
+ },
+ {
+  "start": 107.4,
+  "duration": 5.2,
+  "text": "cents. Energy, maintenance, cleaning,"
+ },
+ {
+  "start": 109.48,
+  "duration": 6.0,
+  "text": "depreciation, insurance, all of it at 40"
+ },
+ {
+  "start": 112.6,
+  "duration": 4.32,
+  "text": "cents versus $2.50,"
+ },
+ {
+  "start": 115.48,
+  "duration": 3.72,
+  "text": "you're not looking at a competitive"
+ },
+ {
+  "start": 116.92,
+  "duration": 4.76,
+  "text": "advantage here. You're looking at a six"
+ },
+ {
+  "start": 119.2,
+  "duration": 5.48,
+  "text": "times cost difference, which isn't just"
+ },
+ {
+  "start": 121.68,
+  "duration": 5.6,
+  "text": "a wedge, it's a complete canyon. And"
+ },
+ {
+  "start": 124.68,
+  "duration": 4.439,
+  "text": "here's where I think the math actually"
+ },
+ {
+  "start": 127.28,
+  "duration": 4.08,
+  "text": "really gets uncomfortable. If Tesla"
+ },
+ {
+  "start": 129.119,
+  "duration": 4.361,
+  "text": "charges riders, let's say a dollar a"
+ },
+ {
+  "start": 131.36,
+  "duration": 4.84,
+  "text": "mile, which is half of what Uber"
+ },
+ {
+  "start": 133.48,
+  "duration": 5.84,
+  "text": "charges, they're still making 60 cent of"
+ },
+ {
+  "start": 136.2,
+  "duration": 4.72,
+  "text": "margin upon every mile, while Uber"
+ },
+ {
+  "start": 139.32,
+  "duration": 3.8,
+  "text": "physically can't match that price"
+ },
+ {
+  "start": 140.92,
+  "duration": 4.6,
+  "text": "without losing money on every single"
+ },
+ {
+  "start": 143.12,
+  "duration": 5.32,
+  "text": "trip. The driver cost in itself is an"
+ },
+ {
+  "start": 145.52,
+  "duration": 5.36,
+  "text": "absolute floor. Tesla doesn't have that"
+ },
+ {
+  "start": 148.44,
+  "duration": 6.2,
+  "text": "same floor. A cyber cab priced at"
+ },
+ {
+  "start": 150.88,
+  "duration": 7.16,
+  "text": "$30,000 running, let's say 8 hours a day"
+ },
+ {
+  "start": 154.64,
+  "duration": 5.56,
+  "text": "at 40 cent net margin per mile and 20"
+ },
+ {
+  "start": 158.04,
+  "duration": 4.16,
+  "text": "miles per hour average speed, that"
+ },
+ {
+  "start": 160.2,
+  "duration": 4.4,
+  "text": "vehicle is generating somewhere in the"
+ },
+ {
+  "start": 162.2,
+  "duration": 5.6,
+  "text": "neighborhood of $23,000"
+ },
+ {
+  "start": 164.6,
+  "duration": 5.2,
+  "text": "of gross profit per year. The vehicle"
+ },
+ {
+  "start": 167.8,
+  "duration": 5.52,
+  "text": "pays for itself in roughly a year and a"
+ },
+ {
+  "start": 169.8,
+  "duration": 4.88,
+  "text": "half. After that, it's pure cash flow."
+ },
+ {
+  "start": 173.32,
+  "duration": 4.2,
+  "text": "So, we're not actually looking at a car"
+ },
+ {
+  "start": 174.68,
+  "duration": 4.8,
+  "text": "here. We're looking at a cash machine on"
+ },
+ {
+  "start": 177.52,
+  "duration": 4.439,
+  "text": "wheels. Now, I know some of you are"
+ },
+ {
+  "start": 179.48,
+  "duration": 3.92,
+  "text": "thinking, well, Waymo exists. Waymo's"
+ },
+ {
+  "start": 181.959,
+  "duration": 3.961,
+  "text": "been doing this in San Francisco and"
+ },
+ {
+  "start": 183.4,
+  "duration": 5.839,
+  "text": "Phoenix for years and Uber is still"
+ },
+ {
+  "start": 185.92,
+  "duration": 5.2,
+  "text": "here. So, why is this different? That's"
+ },
+ {
+  "start": 189.239,
+  "duration": 3.681,
+  "text": "actually the strongest counterpoint, so"
+ },
+ {
+  "start": 191.12,
+  "duration": 5.08,
+  "text": "I don't want to just brush past it. The"
+ },
+ {
+  "start": 192.92,
+  "duration": 5.4,
+  "text": "gap between Waymo and Tesla is vertical"
+ },
+ {
+  "start": 196.2,
+  "duration": 4.6,
+  "text": "integration. Tesla makes the car,"
+ },
+ {
+  "start": 198.32,
+  "duration": 4.6,
+  "text": "Tesla's trained the AI, Tesla owns the"
+ },
+ {
+  "start": 200.8,
+  "duration": 4.719,
+  "text": "energy network, Tesla's building the"
+ },
+ {
+  "start": 202.92,
+  "duration": 4.64,
+  "text": "ride-hailing platform. When you own"
+ },
+ {
+  "start": 205.519,
+  "duration": 4.161,
+  "text": "every layer of the stack, your cost"
+ },
+ {
+  "start": 207.56,
+  "duration": 4.32,
+  "text": "structure is categorically different"
+ },
+ {
+  "start": 209.68,
+  "duration": 4.44,
+  "text": "from someone who licenses sensors and"
+ },
+ {
+  "start": 211.88,
+  "duration": 5.12,
+  "text": "maps from six different vendors and"
+ },
+ {
+  "start": 214.12,
+  "duration": 4.92,
+  "text": "builds cars on a third-party platform."
+ },
+ {
+  "start": 217.0,
+  "duration": 4.2,
+  "text": "And that's the thing Uber doesn't have a"
+ },
+ {
+  "start": 219.04,
+  "duration": 4.199,
+  "text": "response to. You can't out-integrate"
+ },
+ {
+  "start": 221.2,
+  "duration": 4.6,
+  "text": "Tesla by partnering with Waymo. You're"
+ },
+ {
+  "start": 223.239,
+  "duration": 4.881,
+  "text": "still depending on Waymo's economics,"
+ },
+ {
+  "start": 225.8,
+  "duration": 3.76,
+  "text": "which at this moment in time are worse"
+ },
+ {
+  "start": 228.12,
+  "duration": 4.28,
+  "text": "because their cars are so much more"
+ },
+ {
+  "start": 229.56,
+  "duration": 5.6,
+  "text": "expensive. So, that's side A and it's"
+ },
+ {
+  "start": 232.4,
+  "duration": 6.56,
+  "text": "compelling, almost airtight on paper in"
+ },
+ {
+  "start": 235.16,
+  "duration": 6.64,
+  "text": "my opinion, but here's side B. Tesla has"
+ },
+ {
+  "start": 238.96,
+  "duration": 4.48,
+  "text": "been promising full self-driving for,"
+ },
+ {
+  "start": 241.8,
+  "duration": 4.64,
+  "text": "and I say this with genuine affection"
+ },
+ {
+  "start": 243.44,
+  "duration": 5.96,
+  "text": "for the company, a very long time. Like"
+ },
+ {
+  "start": 246.44,
+  "duration": 4.32,
+  "text": "borderline embarrassing amount of time."
+ },
+ {
+  "start": 249.4,
+  "duration": 3.8,
+  "text": "Elon said we'd have a million robot"
+ },
+ {
+  "start": 250.76,
+  "duration": 5.12,
+  "text": "taxis on the road by 2020."
+ },
+ {
+  "start": 253.2,
+  "duration": 4.8,
+  "text": "We didn't. The first cybercabs are due"
+ },
+ {
+  "start": 255.88,
+  "duration": 5.52,
+  "text": "to be rolling off the line in Giga Texas"
+ },
+ {
+  "start": 258.0,
+  "duration": 5.76,
+  "text": "in April 2026. Production is ramping"
+ },
+ {
+  "start": 261.4,
+  "duration": 4.64,
+  "text": "slowly, and regulatory approval for a"
+ },
+ {
+  "start": 263.76,
+  "duration": 5.48,
+  "text": "steering wheel-free vehicle on public"
+ },
+ {
+  "start": 266.04,
+  "duration": 5.28,
+  "text": "roads at scale is still not done."
+ },
+ {
+  "start": 269.24,
+  "duration": 3.679,
+  "text": "California hasn't approved it. Most"
+ },
+ {
+  "start": 271.32,
+  "duration": 4.44,
+  "text": "states haven't approved it. And without"
+ },
+ {
+  "start": 272.919,
+  "duration": 5.201,
+  "text": "regulatory clearance, none of those unit"
+ },
+ {
+  "start": 275.76,
+  "duration": 5.04,
+  "text": "economics matter at all. The regulatory"
+ },
+ {
+  "start": 278.12,
+  "duration": 4.56,
+  "text": "piece is genuinely hard because a car"
+ },
+ {
+  "start": 280.8,
+  "duration": 4.28,
+  "text": "with no steering wheel and no driver"
+ },
+ {
+  "start": 282.68,
+  "duration": 4.76,
+  "text": "means there is no human fallback. Every"
+ },
+ {
+  "start": 285.08,
+  "duration": 4.64,
+  "text": "edge case, every weird sensor failure,"
+ },
+ {
+  "start": 287.44,
+  "duration": 4.36,
+  "text": "every kid running into the road, the"
+ },
+ {
+  "start": 289.72,
+  "duration": 4.4,
+  "text": "software handles it, and it handles it"
+ },
+ {
+  "start": 291.8,
+  "duration": 4.28,
+  "text": "alone. Regulators are not wrong to be"
+ },
+ {
+  "start": 294.12,
+  "duration": 4.76,
+  "text": "cautious here. The liability question"
+ },
+ {
+  "start": 296.08,
+  "duration": 3.839,
+  "text": "alone is enough to stall this for years."
+ },
+ {
+  "start": 298.88,
+  "duration": 2.88,
+  "text": "If you want to look at nightmare"
+ },
+ {
+  "start": 299.919,
+  "duration": 4.321,
+  "text": "regulators, take a look at the UK, for"
+ },
+ {
+  "start": 301.76,
+  "duration": 5.6,
+  "text": "example. But there's a commercial robot"
+ },
+ {
+  "start": 304.24,
+  "duration": 5.96,
+  "text": "taxi operating in Europe right now. Uber"
+ },
+ {
+  "start": 307.36,
+  "duration": 5.04,
+  "text": "and Pony.ai have just launched in Paris,"
+ },
+ {
+  "start": 310.2,
+  "duration": 3.96,
+  "text": "and the UK is still sitting on its hand"
+ },
+ {
+  "start": 312.4,
+  "duration": 3.92,
+  "text": "writing consultation documents about"
+ },
+ {
+  "start": 314.16,
+  "duration": 5.0,
+  "text": "autonomous vehicle frameworks, blah blah"
+ },
+ {
+  "start": 316.32,
+  "duration": 4.48,
+  "text": "blah. It's not the UK's finest hour, but"
+ },
+ {
+  "start": 319.16,
+  "duration": 3.96,
+  "text": "it also tells you something about how"
+ },
+ {
+  "start": 320.8,
+  "duration": 5.52,
+  "text": "slowly governments move even when the"
+ },
+ {
+  "start": 323.12,
+  "duration": 6.08,
+  "text": "tech is ready. The policy catches up at"
+ },
+ {
+  "start": 326.32,
+  "duration": 5.96,
+  "text": "its own pace. But here's why I still"
+ },
+ {
+  "start": 329.2,
+  "duration": 6.48,
+  "text": "lean toward the thesis being right even"
+ },
+ {
+  "start": 332.28,
+  "duration": 6.48,
+  "text": "with all of that. The New York City taxi"
+ },
+ {
+  "start": 335.68,
+  "duration": 5.52,
+  "text": "medallion story. In 2013, a New York"
+ },
+ {
+  "start": 338.76,
+  "duration": 6.08,
+  "text": "City taxi medallion, the license to"
+ },
+ {
+  "start": 341.2,
+  "duration": 6.2,
+  "text": "operate a cab, sold for about $1.3"
+ },
+ {
+  "start": 344.84,
+  "duration": 4.8,
+  "text": "million. dollars. companies were doing"
+ },
+ {
+  "start": 347.4,
+  "duration": 5.04,
+  "text": "fine. Their business was protected by"
+ },
+ {
+  "start": 349.64,
+  "duration": 4.76,
+  "text": "regulation, by geography, by the simple"
+ },
+ {
+  "start": 352.44,
+  "duration": 4.04,
+  "text": "fact that getting a taxi license was"
+ },
+ {
+  "start": 354.4,
+  "duration": 5.08,
+  "text": "nearly impossible. They had pricing"
+ },
+ {
+  "start": 356.48,
+  "duration": 5.92,
+  "text": "power, they had scale, they had brand"
+ },
+ {
+  "start": 359.48,
+  "duration": 5.8,
+  "text": "recognition. They looked untouchable."
+ },
+ {
+  "start": 362.4,
+  "duration": 5.32,
+  "text": "Uber launched in New York City in 2011."
+ },
+ {
+  "start": 365.28,
+  "duration": 5.96,
+  "text": "By 2017, those same medallions were"
+ },
+ {
+  "start": 367.72,
+  "duration": 7.4,
+  "text": "trading for just under $200,000."
+ },
+ {
+  "start": 371.24,
+  "duration": 5.76,
+  "text": "By 2019, some sold for $80,000. Drivers"
+ },
+ {
+  "start": 375.12,
+  "duration": 4.72,
+  "text": "who'd taken out million-dollar loans to"
+ },
+ {
+  "start": 377.0,
+  "duration": 5.8,
+  "text": "buy medallions were going bankrupt. It"
+ },
+ {
+  "start": 379.84,
+  "duration": 4.64,
+  "text": "was genuinely devastating. The collapse"
+ },
+ {
+  "start": 382.8,
+  "duration": 4.08,
+  "text": "didn't happen because Uber had better"
+ },
+ {
+  "start": 384.48,
+  "duration": 4.52,
+  "text": "technology. It happened because Uber"
+ },
+ {
+  "start": 386.88,
+  "duration": 3.96,
+  "text": "restructured the unit economics of the"
+ },
+ {
+  "start": 389.0,
+  "duration": 4.24,
+  "text": "trip. They made it cheaper and more"
+ },
+ {
+  "start": 390.84,
+  "duration": 4.04,
+  "text": "convenient. And once that happened, the"
+ },
+ {
+  "start": 393.24,
+  "duration": 4.08,
+  "text": "regulatory moat the taxi industry"
+ },
+ {
+  "start": 394.88,
+  "duration": 5.039,
+  "text": "thought was protecting them turned out"
+ },
+ {
+  "start": 397.32,
+  "duration": 4.84,
+  "text": "to be made of paper. Uber's situation"
+ },
+ {
+  "start": 399.919,
+  "duration": 5.161,
+  "text": "right now mirrors the taxi industry in"
+ },
+ {
+  "start": 402.16,
+  "duration": 4.8,
+  "text": "2013 more than most people want to"
+ },
+ {
+  "start": 405.08,
+  "duration": 4.56,
+  "text": "admit. And the argument that Uber's"
+ },
+ {
+  "start": 406.96,
+  "duration": 4.56,
+  "text": "network effect protects them falls apart"
+ },
+ {
+  "start": 409.64,
+  "duration": 4.32,
+  "text": "the moment you think about it"
+ },
+ {
+  "start": 411.52,
+  "duration": 5.0,
+  "text": "thoughtfully. Here's the network effects"
+ },
+ {
+  "start": 413.96,
+  "duration": 4.84,
+  "text": "argument. Uber has millions of drivers"
+ },
+ {
+  "start": 416.52,
+  "duration": 4.16,
+  "text": "and millions of riders. More drivers"
+ },
+ {
+  "start": 418.8,
+  "duration": 4.24,
+  "text": "means faster pickups, which attracts"
+ },
+ {
+  "start": 420.68,
+  "duration": 5.32,
+  "text": "more riders, which attracts more"
+ },
+ {
+  "start": 423.04,
+  "duration": 5.0,
+  "text": "drivers. Classic marketplace flywheel."
+ },
+ {
+  "start": 426.0,
+  "duration": 4.04,
+  "text": "And if you're building a competing"
+ },
+ {
+  "start": 428.04,
+  "duration": 4.28,
+  "text": "ride-hail app, you need to out-recruit"
+ },
+ {
+  "start": 430.04,
+  "duration": 4.72,
+  "text": "drivers and out-recruit riders"
+ },
+ {
+  "start": 432.32,
+  "duration": 3.96,
+  "text": "simultaneously. That is really hard."
+ },
+ {
+  "start": 434.76,
+  "duration": 3.4,
+  "text": "That's why Lyft has struggled to take"
+ },
+ {
+  "start": 436.28,
+  "duration": 4.04,
+  "text": "meaningful share from Uber for over a"
+ },
+ {
+  "start": 438.16,
+  "duration": 4.48,
+  "text": "decade. But when the vehicle is"
+ },
+ {
+  "start": 440.32,
+  "duration": 4.76,
+  "text": "autonomous, you don't recruit drivers"
+ },
+ {
+  "start": 442.64,
+  "duration": 4.88,
+  "text": "anymore. Tesla's fleet is the supply"
+ },
+ {
+  "start": 445.08,
+  "duration": 4.64,
+  "text": "side. They manufacture it. Tesla doesn't"
+ },
+ {
+  "start": 447.52,
+  "duration": 5.0,
+  "text": "need to convince a single human being to"
+ },
+ {
+  "start": 449.72,
+  "duration": 4.56,
+  "text": "drive for them. They just build cars."
+ },
+ {
+  "start": 452.52,
+  "duration": 3.96,
+  "text": "The entire network effect that Uber"
+ },
+ {
+  "start": 454.28,
+  "duration": 4.8,
+  "text": "spent 15 years and tens of billions of"
+ },
+ {
+  "start": 456.48,
+  "duration": 5.12,
+  "text": "dollars building, the supply side of it,"
+ },
+ {
+  "start": 459.08,
+  "duration": 4.68,
+  "text": "becomes irrelevant overnight. What Uber"
+ },
+ {
+  "start": 461.6,
+  "duration": 4.52,
+  "text": "is left with is the demand side, the"
+ },
+ {
+  "start": 463.76,
+  "duration": 4.04,
+  "text": "app, the brand, the rider relationships,"
+ },
+ {
+  "start": 466.12,
+  "duration": 3.8,
+  "text": "and that is worth something. But, how"
+ },
+ {
+  "start": 467.8,
+  "duration": 4.96,
+  "text": "much more is it worth than a competitor"
+ },
+ {
+  "start": 469.92,
+  "duration": 5.04,
+  "text": "with six times better unit economics and"
+ },
+ {
+  "start": 472.76,
+  "duration": 4.84,
+  "text": "a manufacturing moat? This is exactly"
+ },
+ {
+  "start": 474.96,
+  "duration": 4.88,
+  "text": "why I personally sold out of Uber stock"
+ },
+ {
+  "start": 477.6,
+  "duration": 3.88,
+  "text": "as soon as I truly understand Tesla's"
+ },
+ {
+  "start": 479.84,
+  "duration": 4.24,
+  "text": "potential here with their robo-taxi"
+ },
+ {
+  "start": 481.48,
+  "duration": 5.04,
+  "text": "dynamics in the late teenies years. The"
+ },
+ {
+  "start": 484.08,
+  "duration": 4.64,
+  "text": "parallel that keeps coming to mind is"
+ },
+ {
+  "start": 486.52,
+  "duration": 3.64,
+  "text": "BlackBerry. Not the iPhone launch"
+ },
+ {
+  "start": 488.72,
+  "duration": 3.8,
+  "text": "because that launch, the iPhone, was"
+ },
+ {
+  "start": 490.16,
+  "duration": 4.48,
+  "text": "more expensive and had fewer enterprise"
+ },
+ {
+  "start": 492.52,
+  "duration": 5.399,
+  "text": "features. BlackBerry still looked fine"
+ },
+ {
+  "start": 494.64,
+  "duration": 4.92,
+  "text": "in 2007. It was 2010 when the floor fell"
+ },
+ {
+  "start": 497.919,
+  "duration": 4.0,
+  "text": "out. The underlying preference had"
+ },
+ {
+  "start": 499.56,
+  "duration": 4.8,
+  "text": "shifted and the institutional protection"
+ },
+ {
+  "start": 501.919,
+  "duration": 4.481,
+  "text": "just slowed the fall by a few years."
+ },
+ {
+  "start": 504.36,
+  "duration": 4.72,
+  "text": "Now, I mentioned I bought Lemonade stock"
+ },
+ {
+  "start": 506.4,
+  "duration": 4.44,
+  "text": "this week, Lemonade Insurance, and I"
+ },
+ {
+  "start": 509.08,
+  "duration": 3.6,
+  "text": "want to explain the thinking. The"
+ },
+ {
+  "start": 510.84,
+  "duration": 4.04,
+  "text": "second-order implication most people"
+ },
+ {
+  "start": 512.68,
+  "duration": 4.68,
+  "text": "aren't talking about is what autonomous"
+ },
+ {
+  "start": 514.88,
+  "duration": 4.88,
+  "text": "vehicles do to the auto insurance"
+ },
+ {
+  "start": 517.36,
+  "duration": 6.239,
+  "text": "industry. Right now, in the US, auto"
+ },
+ {
+  "start": 519.76,
+  "duration": 5.56,
+  "text": "insurance is about $300 a year premiums,"
+ },
+ {
+  "start": 523.599,
+  "duration": 4.321,
+  "text": "and the entire underwriting model was"
+ },
+ {
+  "start": 525.32,
+  "duration": 5.88,
+  "text": "built on one assumption. Humans drive"
+ },
+ {
+  "start": 527.92,
+  "duration": 5.68,
+  "text": "cars, humans make mistakes, humans are"
+ },
+ {
+  "start": 531.2,
+  "duration": 4.88,
+  "text": "the risk variable. When the vehicle is"
+ },
+ {
+  "start": 533.6,
+  "duration": 3.92,
+  "text": "the driver, the risk profile completely"
+ },
+ {
+  "start": 536.08,
+  "duration": 3.4,
+  "text": "changes. You're not underwriting a"
+ },
+ {
+  "start": 537.52,
+  "duration": 4.16,
+  "text": "20-year-old male with two speeding"
+ },
+ {
+  "start": 539.48,
+  "duration": 4.52,
+  "text": "tickets anymore, you're underwriting"
+ },
+ {
+  "start": 541.68,
+  "duration": 5.2,
+  "text": "software with a known incident rate per"
+ },
+ {
+  "start": 544.0,
+  "duration": 4.36,
+  "text": "million miles. The actuarial models are"
+ },
+ {
+  "start": 546.88,
+  "duration": 3.24,
+  "text": "completely different. You almost"
+ },
+ {
+  "start": 548.36,
+  "duration": 3.88,
+  "text": "certainly need less insurance per"
+ },
+ {
+  "start": 550.12,
+  "duration": 4.76,
+  "text": "vehicle because the incident rates per"
+ },
+ {
+  "start": 552.24,
+  "duration": 4.84,
+  "text": "mile for autonomous vehicles is already"
+ },
+ {
+  "start": 554.88,
+  "duration": 3.959,
+  "text": "lower than human drivers in the"
+ },
+ {
+  "start": 557.08,
+  "duration": 3.88,
+  "text": "geographies where they operate."
+ },
+ {
+  "start": 558.839,
+  "duration": 4.761,
+  "text": "Traditional auto insurers, your"
+ },
+ {
+  "start": 560.96,
+  "duration": 5.24,
+  "text": "Progressives, your State Farms, have"
+ },
+ {
+  "start": 563.6,
+  "duration": 4.96,
+  "text": "massive legacy systems built around the"
+ },
+ {
+  "start": 566.2,
+  "duration": 3.92,
+  "text": "human driver model. They're slow,"
+ },
+ {
+  "start": 568.56,
+  "duration": 4.36,
+  "text": "they're expensive, they're going to be"
+ },
+ {
+  "start": 570.12,
+  "duration": 6.64,
+  "text": "very slow to reprice the risk correctly."
+ },
+ {
+  "start": 572.92,
+  "duration": 6.08,
+  "text": "Lemonade is a digital AI-native insurer."
+ },
+ {
+  "start": 576.76,
+  "duration": 3.84,
+  "text": "Their cost structure is fundamentally"
+ },
+ {
+  "start": 579.0,
+  "duration": 3.4,
+  "text": "different. And I think there's a world"
+ },
+ {
+  "start": 580.6,
+  "duration": 3.32,
+  "text": "where autonomous vehicle insurers"
+ },
+ {
+  "start": 582.4,
+  "duration": 3.84,
+  "text": "becomes a completely new product"
+ },
+ {
+  "start": 583.92,
+  "duration": 4.88,
+  "text": "category, and the incumbents are as"
+ },
+ {
+  "start": 586.24,
+  "duration": 5.16,
+  "text": "exposed as the taxi medallion holders"
+ },
+ {
+  "start": 588.8,
+  "duration": 4.96,
+  "text": "were. I could be early. I probably am."
+ },
+ {
+  "start": 591.4,
+  "duration": 5.04,
+  "text": "But the asymmetry is interesting enough"
+ },
+ {
+  "start": 593.76,
+  "duration": 4.88,
+  "text": "to take a small position now and let it"
+ },
+ {
+  "start": 596.44,
+  "duration": 4.96,
+  "text": "breathe. Okay, so here's the framework I"
+ },
+ {
+  "start": 598.64,
+  "duration": 4.92,
+  "text": "use to track when this actually happens."
+ },
+ {
+  "start": 601.4,
+  "duration": 4.12,
+  "text": "I call it the cost per mile tipping"
+ },
+ {
+  "start": 603.56,
+  "duration": 4.92,
+  "text": "point. Three variables: hardware"
+ },
+ {
+  "start": 605.52,
+  "duration": 5.08,
+  "text": "depreciation, energy cost, and human"
+ },
+ {
+  "start": 608.48,
+  "duration": 4.36,
+  "text": "labor overhead. As long as human labor"
+ },
+ {
+  "start": 610.6,
+  "duration": 4.96,
+  "text": "accounts for 50% to 70% of a"
+ },
+ {
+  "start": 612.84,
+  "duration": 5.8,
+  "text": "ride-sharing fare, companies like Uber"
+ },
+ {
+  "start": 615.56,
+  "duration": 6.88,
+  "text": "are bound by a hard price floor. The"
+ },
+ {
+  "start": 618.64,
+  "duration": 6.36,
+  "text": "driver has to eat. The driver has to pay"
+ },
+ {
+  "start": 622.44,
+  "duration": 5.08,
+  "text": "rent. You can't negotiate all of that"
+ },
+ {
+  "start": 625.0,
+  "duration": 4.28,
+  "text": "away. You can squeeze the margin, but"
+ },
+ {
+  "start": 627.52,
+  "duration": 4.44,
+  "text": "you can't eliminate the cost. By"
+ },
+ {
+  "start": 629.28,
+  "duration": 5.52,
+  "text": "removing the driver, Tesla drops below"
+ },
+ {
+  "start": 631.96,
+  "duration": 4.44,
+  "text": "that floor permanently, and there's a"
+ },
+ {
+  "start": 634.8,
+  "duration": 4.48,
+  "text": "specific specific number I want to watch"
+ },
+ {
+  "start": 636.4,
+  "duration": 5.28,
+  "text": "out for. Somewhere between 60 cents and"
+ },
+ {
+  "start": 639.28,
+  "duration": 4.16,
+  "text": "a dollar per mile. That's the range"
+ },
+ {
+  "start": 641.68,
+  "duration": 4.56,
+  "text": "where autonomous ride-hailing becomes"
+ },
+ {
+  "start": 643.44,
+  "duration": 5.56,
+  "text": "the obvious consumer choice, regardless"
+ },
+ {
+  "start": 646.24,
+  "duration": 4.8,
+  "text": "of brand loyalty. We don't know exactly"
+ },
+ {
+  "start": 649.0,
+  "duration": 4.36,
+  "text": "when Tesla hits that number at scale,"
+ },
+ {
+  "start": 651.04,
+  "duration": 5.2,
+  "text": "but once they do, the adoption curve, in"
+ },
+ {
+  "start": 653.36,
+  "duration": 5.84,
+  "text": "my opinion, isn't going to slope gently."
+ },
+ {
+  "start": 656.24,
+  "duration": 5.96,
+  "text": "It's going to go vertical. So, that Uber"
+ },
+ {
+  "start": 659.2,
+  "duration": 5.2,
+  "text": "Pony.ai launch in Paris, that's not Uber"
+ },
+ {
+  "start": 662.2,
+  "duration": 3.84,
+  "text": "winning the autonomous race. That's Uber"
+ },
+ {
+  "start": 664.4,
+  "duration": 3.48,
+  "text": "acknowledging they can't build this"
+ },
+ {
+  "start": 666.04,
+  "duration": 4.04,
+  "text": "themselves and hoping to rent the"
+ },
+ {
+  "start": 667.88,
+  "duration": 5.8,
+  "text": "technology from someone else. Every time"
+ },
+ {
+  "start": 670.08,
+  "duration": 6.08,
+  "text": "I ran the $30,000 car 40 cent per mile"
+ },
+ {
+  "start": 673.68,
+  "duration": 4.64,
+  "text": "number through my head, it doesn't feel"
+ },
+ {
+  "start": 676.16,
+  "duration": 4.0,
+  "text": "like a competitive product. It feels"
+ },
+ {
+  "start": 678.32,
+  "duration": 4.12,
+  "text": "like a restructuring of the entire"
+ },
+ {
+  "start": 680.16,
+  "duration": 4.64,
+  "text": "economics of personal transportation. A"
+ },
+ {
+  "start": 682.44,
+  "duration": 5.32,
+  "text": "restructuring of that magnitude doesn't"
+ },
+ {
+  "start": 684.8,
+  "duration": 4.84,
+  "text": "produce incremental winners and losers."
+ },
+ {
+  "start": 687.76,
+  "duration": 4.36,
+  "text": "They produce category collapses. The"
+ },
+ {
+  "start": 689.64,
+  "duration": 4.84,
+  "text": "second-order effects alone should give"
+ },
+ {
+  "start": 692.12,
+  "duration": 5.12,
+  "text": "you pause. Parking lots and garages"
+ },
+ {
+  "start": 694.48,
+  "duration": 5.16,
+  "text": "making up roughly 30% of urban real"
+ },
+ {
+  "start": 697.24,
+  "duration": 5.4,
+  "text": "estate in major cities. When you don't"
+ },
+ {
+  "start": 699.64,
+  "duration": 5.24,
+  "text": "need to park a car you don't own, that"
+ },
+ {
+  "start": 702.64,
+  "duration": 4.24,
+  "text": "land gets repurposed. Auto insurance as"
+ },
+ {
+  "start": 704.88,
+  "duration": 4.68,
+  "text": "a product category shrinks dramatically"
+ },
+ {
+  "start": 706.88,
+  "duration": 4.76,
+  "text": "as liability shifts from individuals to"
+ },
+ {
+  "start": 709.56,
+  "duration": 4.12,
+  "text": "fleet operators and personal car"
+ },
+ {
+  "start": 711.64,
+  "duration": 4.16,
+  "text": "ownership, the assumption that you need"
+ },
+ {
+  "start": 713.68,
+  "duration": 4.28,
+  "text": "a depreciating asset sitting on your"
+ },
+ {
+  "start": 715.8,
+  "duration": 4.24,
+  "text": "driveway starts to look like an"
+ },
+ {
+  "start": 717.96,
+  "duration": 4.16,
+  "text": "expensive habit rather than something"
+ },
+ {
+  "start": 720.04,
+  "duration": 3.92,
+  "text": "you really need. Buying a new car today"
+ },
+ {
+  "start": 722.12,
+  "duration": 4.32,
+  "text": "might genuinely be one of the worst"
+ },
+ {
+  "start": 723.96,
+  "duration": 4.28,
+  "text": "financial decisions of the decade. I'm"
+ },
+ {
+  "start": 726.44,
+  "duration": 4.4,
+  "text": "not saying don't do it, I'm just saying"
+ },
+ {
+  "start": 728.24,
+  "duration": 4.76,
+  "text": "run the numbers with your eyes open. I"
+ },
+ {
+  "start": 730.84,
+  "duration": 4.16,
+  "text": "don't know if Uber goes to zero, maybe"
+ },
+ {
+  "start": 733.0,
+  "duration": 3.92,
+  "text": "they survive as a software layer on top"
+ },
+ {
+  "start": 735.0,
+  "duration": 4.08,
+  "text": "of someone else's fleet. Maybe that's"
+ },
+ {
+  "start": 736.92,
+  "duration": 4.32,
+  "text": "worth 50 billion dollars, but in my"
+ },
+ {
+  "start": 739.08,
+  "duration": 4.6,
+  "text": "opinion and not financial advice, it's"
+ },
+ {
+  "start": 741.24,
+  "duration": 4.56,
+  "text": "not worth what it is today if this plays"
+ },
+ {
+  "start": 743.68,
+  "duration": 4.16,
+  "text": "out the way the numbers suggest it"
+ },
+ {
+  "start": 745.8,
+  "duration": 4.76,
+  "text": "should. The taxi medallion guys had the"
+ },
+ {
+  "start": 747.84,
+  "duration": 4.8,
+  "text": "same argument in 2013, the regulation"
+ },
+ {
+  "start": 750.56,
+  "duration": 3.96,
+  "text": "will protect us, the incumbents will"
+ },
+ {
+  "start": 752.64,
+  "duration": 3.92,
+  "text": "protect us, the switching costs will"
+ },
+ {
+  "start": 754.52,
+  "duration": 3.8,
+  "text": "protect us. They weren't wrong about any"
+ },
+ {
+  "start": 756.56,
+  "duration": 4.32,
+  "text": "of those things, they were just wrong"
+ },
+ {
+  "start": 758.32,
+  "duration": 4.2,
+  "text": "about how much protection was enough."
+ },
+ {
+  "start": 760.88,
+  "duration": 4.28,
+  "text": "Would you trust a steering wheel-less"
+ },
+ {
+  "start": 762.52,
+  "duration": 4.52,
+  "text": "cyber cab today? I want to know what you"
+ },
+ {
+  "start": 765.16,
+  "duration": 3.36,
+  "text": "think. If you're enjoying these deep"
+ },
+ {
+  "start": 767.04,
+  "duration": 3.56,
+  "text": "dive videos, please consider"
+ },
+ {
+  "start": 768.52,
+  "duration": 4.08,
+  "text": "subscribing. It helps you know you guys"
+ },
+ {
+  "start": 770.6,
+  "duration": 5.04,
+  "text": "want more high quality content like"
+ },
+ {
+  "start": 772.6,
+  "duration": 3.04,
+  "text": "this. Cheers."
+ }
+]

@@ -1,0 +1,4372 @@
+[
+ {
+  "start": 0.0,
+  "duration": 3.84,
+  "text": "In the last 48 hours, three of the"
+ },
+ {
+  "start": 1.76,
+  "duration": 3.76,
+  "text": "biggest deals in the history of AI just"
+ },
+ {
+  "start": 3.84,
+  "duration": 3.8,
+  "text": "happened. SpaceX officially filed for"
+ },
+ {
+  "start": 5.52,
+  "duration": 4.92,
+  "text": "the biggest IPO, and Anthropic signed an"
+ },
+ {
+  "start": 7.64,
+  "duration": 5.24,
+  "text": "unexpected deal to pay Elon Musk 1.25"
+ },
+ {
+  "start": 10.44,
+  "duration": 4.6,
+  "text": "billion dollars per month to use his"
+ },
+ {
+  "start": 12.88,
+  "duration": 4.12,
+  "text": "GPUs to train Claude. Two of the biggest"
+ },
+ {
+  "start": 15.04,
+  "duration": 3.6,
+  "text": "rivals in AI teaming up, and finally"
+ },
+ {
+  "start": 17.0,
+  "duration": 3.96,
+  "text": "Anthropic is now projected to be"
+ },
+ {
+  "start": 18.64,
+  "duration": 5.12,
+  "text": "profitable by the end of next month, the"
+ },
+ {
+  "start": 20.96,
+  "duration": 4.28,
+  "text": "first AI lab to do so beating OpenAI."
+ },
+ {
+  "start": 23.76,
+  "duration": 2.88,
+  "text": "Now, what most people don't realize is"
+ },
+ {
+  "start": 25.24,
+  "duration": 4.28,
+  "text": "that these three stories are very"
+ },
+ {
+  "start": 26.64,
+  "duration": 5.36,
+  "text": "closely interlinked. SpaceX is eyeing an"
+ },
+ {
+  "start": 29.52,
+  "duration": 4.56,
+  "text": "IPO offering two trillion dollar IPO as"
+ },
+ {
+  "start": 32.0,
+  "duration": 3.72,
+  "text": "soon as next month. They need to book"
+ },
+ {
+  "start": 34.08,
+  "duration": 3.44,
+  "text": "billions of dollars of revenue to look"
+ },
+ {
+  "start": 35.72,
+  "duration": 3.6,
+  "text": "good in front of investors. And"
+ },
+ {
+  "start": 37.52,
+  "duration": 3.52,
+  "text": "Anthropic, on the other hand, needs all"
+ },
+ {
+  "start": 39.32,
+  "duration": 3.6,
+  "text": "the compute they can get their hands on"
+ },
+ {
+  "start": 41.04,
+  "duration": 3.64,
+  "text": "to beat OpenAI. Now, the common thread"
+ },
+ {
+  "start": 42.92,
+  "duration": 4.2,
+  "text": "between these two rivals is Elon Musk"
+ },
+ {
+  "start": 44.68,
+  "duration": 4.92,
+  "text": "and Dario Amodei share a mutual disdain"
+ },
+ {
+  "start": 47.12,
+  "duration": 4.04,
+  "text": "for their enemy, OpenAI and Sam Altman."
+ },
+ {
+  "start": 49.6,
+  "duration": 3.16,
+  "text": "And this unlikely partnership gives them"
+ },
+ {
+  "start": 51.16,
+  "duration": 3.2,
+  "text": "a shot at taking the number one spot"
+ },
+ {
+  "start": 52.76,
+  "duration": 3.28,
+  "text": "away from them. We're going to get into"
+ },
+ {
+  "start": 54.36,
+  "duration": 3.52,
+  "text": "all the economics of the deal in the S-1"
+ },
+ {
+  "start": 56.04,
+  "duration": 3.24,
+  "text": "filings in today's episode and much"
+ },
+ {
+  "start": 57.88,
+  "duration": 3.04,
+  "text": "more. This is a pretty huge deal."
+ },
+ {
+  "start": 59.28,
+  "duration": 3.6,
+  "text": ">> And we were aware of the Colossus 1"
+ },
+ {
+  "start": 60.92,
+  "duration": 3.24,
+  "text": "partnership between SpaceX and"
+ },
+ {
+  "start": 62.88,
+  "duration": 3.36,
+  "text": "Anthropic. We knew that they were going"
+ },
+ {
+  "start": 64.16,
+  "duration": 4.12,
+  "text": "to take the entirety of Colossus 1. What"
+ },
+ {
+  "start": 66.24,
+  "duration": 3.96,
+  "text": "we learned here through the actual S-1"
+ },
+ {
+  "start": 68.28,
+  "duration": 3.12,
+  "text": "filing is that the deal extends even"
+ },
+ {
+  "start": 70.2,
+  "duration": 2.8,
+  "text": "further than that, and this is the"
+ },
+ {
+  "start": 71.4,
+  "duration": 3.72,
+  "text": "recent development. Within the S-1"
+ },
+ {
+  "start": 73.0,
+  "duration": 3.96,
+  "text": "filing was this tiny little paragraph"
+ },
+ {
+  "start": 75.12,
+  "duration": 3.44,
+  "text": "that said, \"Not only are they taking"
+ },
+ {
+  "start": 76.96,
+  "duration": 3.0,
+  "text": "Colossus 1, but they're also going to"
+ },
+ {
+  "start": 78.56,
+  "duration": 4.56,
+  "text": "lease part of Colossus 2.\" Like you"
+ },
+ {
+  "start": 79.96,
+  "duration": 5.72,
+  "text": "mentioned, for 1.25 billion dollars all"
+ },
+ {
+  "start": 83.12,
+  "duration": 3.8,
+  "text": "the way through May 2029, where if you"
+ },
+ {
+  "start": 85.68,
+  "duration": 4.56,
+  "text": "do the math on that, that's a"
+ },
+ {
+  "start": 86.92,
+  "duration": 5.52,
+  "text": "45-billion-dollar commitment to SpaceX"
+ },
+ {
+  "start": 90.24,
+  "duration": 3.48,
+  "text": "from Anthropic just prior to SpaceX"
+ },
+ {
+  "start": 92.44,
+  "duration": 4.24,
+  "text": "going public. This is huge for the"
+ },
+ {
+  "start": 93.72,
+  "duration": 4.12,
+  "text": "SpaceX revenue. Anthropic is rumored to"
+ },
+ {
+  "start": 96.68,
+  "duration": 2.56,
+  "text": "actually be profitable soon. We're going"
+ },
+ {
+  "start": 97.84,
+  "duration": 2.92,
+  "text": "to get into that a little bit later, but"
+ },
+ {
+  "start": 99.24,
+  "duration": 2.72,
+  "text": "the S-1 filing was really fascinating."
+ },
+ {
+  "start": 100.76,
+  "duration": 3.08,
+  "text": "What I mean, when you think about what"
+ },
+ {
+  "start": 101.96,
+  "duration": 3.8,
+  "text": "Anthropic needs versus what it gets,"
+ },
+ {
+  "start": 103.84,
+  "duration": 4.24,
+  "text": "right? They're competing directly with"
+ },
+ {
+  "start": 105.76,
+  "duration": 5.52,
+  "text": "OpenAI. The constraint is compute."
+ },
+ {
+  "start": 108.08,
+  "duration": 5.08,
+  "text": "Colossus 1 has 220,000"
+ },
+ {
+  "start": 111.28,
+  "duration": 4.36,
+  "text": "Nvidia GPUs, and this is a mix of a few"
+ },
+ {
+  "start": 113.16,
+  "duration": 4.8,
+  "text": "types, H100s, H200s, all pretty"
+ },
+ {
+  "start": 115.64,
+  "duration": 3.8,
+  "text": "cutting-edge GPUs, and that delivers 300"
+ },
+ {
+  "start": 117.96,
+  "duration": 3.52,
+  "text": "megawatts of power. The fact that they"
+ },
+ {
+  "start": 119.44,
+  "duration": 4.52,
+  "text": "now have access to Colossus 2 on top of"
+ },
+ {
+  "start": 121.48,
+  "duration": 4.36,
+  "text": "that is a huge competitive advantage,"
+ },
+ {
+  "start": 123.96,
+  "duration": 3.32,
+  "text": "and one that I don't think can be"
+ },
+ {
+  "start": 125.84,
+  "duration": 2.96,
+  "text": "overstated. And it seems like it makes"
+ },
+ {
+  "start": 127.28,
+  "duration": 3.399,
+  "text": "sense for both people, right? Like,"
+ },
+ {
+  "start": 128.8,
+  "duration": 3.72,
+  "text": "Elon's going on a roadshow. He's getting"
+ },
+ {
+  "start": 130.679,
+  "duration": 3.201,
+  "text": "ready to take SpaceX public. He wants"
+ },
+ {
+  "start": 132.52,
+  "duration": 2.8,
+  "text": "the market to know that SpaceX is an"
+ },
+ {
+  "start": 133.88,
+  "duration": 3.2,
+  "text": "incredibly strong company. They're"
+ },
+ {
+  "start": 135.32,
+  "duration": 3.92,
+  "text": "delivering revenue, and they just booked"
+ },
+ {
+  "start": 137.08,
+  "duration": 3.92,
+  "text": "45 billion of it for over the next"
+ },
+ {
+  "start": 139.24,
+  "duration": 4.68,
+  "text": "couple of years. Anthropic needs this"
+ },
+ {
+  "start": 141.0,
+  "duration": 4.56,
+  "text": "because not only does it create a lot of"
+ },
+ {
+  "start": 143.92,
+  "duration": 3.16,
+  "text": "compute usage that's available for them,"
+ },
+ {
+  "start": 145.56,
+  "duration": 3.64,
+  "text": "but it creates this really powerful"
+ },
+ {
+  "start": 147.08,
+  "duration": 3.84,
+  "text": "alliance that it's like there's the"
+ },
+ {
+  "start": 149.2,
+  "duration": 4.36,
+  "text": "funny saying that the enemy of my enemy"
+ },
+ {
+  "start": 150.92,
+  "duration": 3.96,
+  "text": "is my friend. Well, if Anthropic and"
+ },
+ {
+  "start": 153.56,
+  "duration": 2.48,
+  "text": "SpaceX are both competing against"
+ },
+ {
+  "start": 154.88,
+  "duration": 2.36,
+  "text": "OpenAI,"
+ },
+ {
+  "start": 156.04,
+  "duration": 2.16,
+  "text": "why not work together? And that's"
+ },
+ {
+  "start": 157.24,
+  "duration": 2.12,
+  "text": "exactly what they're doing here with"
+ },
+ {
+  "start": 158.2,
+  "duration": 3.16,
+  "text": "this deal. It's a pretty big deal."
+ },
+ {
+  "start": 159.36,
+  "duration": 3.36,
+  "text": ">> It's it's funny. I watched a recent"
+ },
+ {
+  "start": 161.36,
+  "duration": 4.28,
+  "text": "interview with Anthropic's CFO,"
+ },
+ {
+  "start": 162.72,
+  "duration": 4.2,
+  "text": "Christian Rau, and he was asked like,"
+ },
+ {
+  "start": 165.64,
+  "duration": 2.4,
+  "text": "\"How do you spend most of your time?\""
+ },
+ {
+  "start": 166.92,
+  "duration": 2.8,
+  "text": "Like, presuming that the answer was"
+ },
+ {
+  "start": 168.04,
+  "duration": 3.16,
+  "text": "going to be all on the finances of the"
+ },
+ {
+  "start": 169.72,
+  "duration": 3.56,
+  "text": "upcoming IPO that Anthropic's going to"
+ },
+ {
+  "start": 171.2,
+  "duration": 4.6,
+  "text": "do any answer but one line, which was,"
+ },
+ {
+  "start": 173.28,
+  "duration": 4.24,
+  "text": "\"I spend 70% of my time on compute. How"
+ },
+ {
+  "start": 175.8,
+  "duration": 3.159,
+  "text": "to acquire more compute, how to get more"
+ },
+ {
+  "start": 177.52,
+  "duration": 3.24,
+  "text": "compute, how to distribute all more"
+ },
+ {
+  "start": 178.959,
+  "duration": 4.321,
+  "text": "compute.\" And he was the guy that was"
+ },
+ {
+  "start": 180.76,
+  "duration": 4.479,
+  "text": "behind this deal. And the reason is is"
+ },
+ {
+  "start": 183.28,
+  "duration": 3.04,
+  "text": "is quite obvious. Anthropic needs all"
+ },
+ {
+  "start": 185.239,
+  "duration": 3.0,
+  "text": "the compute that they can get their"
+ },
+ {
+  "start": 186.32,
+  "duration": 4.0,
+  "text": "hands on to train and inference Claude."
+ },
+ {
+  "start": 188.239,
+  "duration": 3.441,
+  "text": "Now, the deal that we spoke about last"
+ },
+ {
+  "start": 190.32,
+  "duration": 3.16,
+  "text": "week was on Colossus 1, as you"
+ },
+ {
+  "start": 191.68,
+  "duration": 3.76,
+  "text": "mentioned. That was purely for"
+ },
+ {
+  "start": 193.48,
+  "duration": 3.24,
+  "text": "inference. So, Anthropic gets a lot of"
+ },
+ {
+  "start": 195.44,
+  "duration": 2.84,
+  "text": "requests for people who want to use"
+ },
+ {
+  "start": 196.72,
+  "duration": 3.48,
+  "text": "Claude, and they need to file those"
+ },
+ {
+  "start": 198.28,
+  "duration": 4.4,
+  "text": "requests and serve those requests. That"
+ },
+ {
+  "start": 200.2,
+  "duration": 5.68,
+  "text": "is what Colossus 1 deal was for. Now,"
+ },
+ {
+  "start": 202.68,
+  "duration": 6.08,
+  "text": "these new GPUs in Colossus, um, 2"
+ },
+ {
+  "start": 205.88,
+  "duration": 5.0,
+  "text": "specifically, they're all H100s and"
+ },
+ {
+  "start": 208.76,
+  "duration": 4.36,
+  "text": "H200s, as well as a bunch of like"
+ },
+ {
+  "start": 210.88,
+  "duration": 4.2,
+  "text": "cutting-edge GB200s and 300s. These are"
+ },
+ {
+  "start": 213.12,
+  "duration": 3.76,
+  "text": "like the bleeding-edge Nvidia stack, but"
+ },
+ {
+  "start": 215.08,
+  "duration": 5.12,
+  "text": "it's homogeneous, which means that the"
+ },
+ {
+  "start": 216.88,
+  "duration": 5.079,
+  "text": "entire stack is perfected for training"
+ },
+ {
+  "start": 220.2,
+  "duration": 3.44,
+  "text": "specifically. And that is something that"
+ },
+ {
+  "start": 221.959,
+  "duration": 3.041,
+  "text": "Claude needs to get more compute for."
+ },
+ {
+  "start": 223.64,
+  "duration": 3.72,
+  "text": "Like, there's two different architecture"
+ },
+ {
+  "start": 225.0,
+  "duration": 5.0,
+  "text": "styles, and this specific deal that was"
+ },
+ {
+  "start": 227.36,
+  "duration": 5.08,
+  "text": "signed, um, yesterday for $1.25 billion"
+ },
+ {
+  "start": 230.0,
+  "duration": 3.84,
+  "text": "dollars $15 billion dollars a year,"
+ },
+ {
+  "start": 232.44,
+  "duration": 3.36,
+  "text": "ends up being really advantageous to"
+ },
+ {
+  "start": 233.84,
+  "duration": 3.76,
+  "text": "training the next version of Claude or"
+ },
+ {
+  "start": 235.8,
+  "duration": 4.84,
+  "text": "Mythos or whatever comes after that."
+ },
+ {
+  "start": 237.6,
+  "duration": 5.4,
+  "text": "Now, some important nuances here. If you"
+ },
+ {
+  "start": 240.64,
+  "duration": 4.48,
+  "text": "look at this excerpt from the S1 filing,"
+ },
+ {
+  "start": 243.0,
+  "duration": 4.16,
+  "text": "you'll notice that right after there is"
+ },
+ {
+  "start": 245.12,
+  "duration": 4.96,
+  "text": "a termination clause that either party"
+ },
+ {
+  "start": 247.16,
+  "duration": 4.52,
+  "text": "could sign within 90 days notice. So,"
+ },
+ {
+  "start": 250.08,
+  "duration": 4.24,
+  "text": "really the guaranteed amount of money"
+ },
+ {
+  "start": 251.68,
+  "duration": 4.88,
+  "text": "that SpaceX is making for this at this"
+ },
+ {
+  "start": 254.32,
+  "duration": 4.24,
+  "text": "particular moment is around 3.75 billion"
+ },
+ {
+  "start": 256.56,
+  "duration": 4.36,
+  "text": "dollars, and each party has the right to"
+ },
+ {
+  "start": 258.56,
+  "duration": 3.68,
+  "text": "wave access. So, if Elon Musk decides,"
+ },
+ {
+  "start": 260.92,
+  "duration": 3.32,
+  "text": "\"I want to use this compute instead to"
+ },
+ {
+  "start": 262.24,
+  "duration": 4.0,
+  "text": "train Grok.\" He's able to kind of sign a"
+ },
+ {
+  "start": 264.24,
+  "duration": 4.04,
+  "text": "waiver or whatever and and let that go."
+ },
+ {
+  "start": 266.24,
+  "duration": 3.36,
+  "text": "And if Anthropic decides, \"I've actually"
+ },
+ {
+  "start": 268.28,
+  "duration": 2.92,
+  "text": "spun up my own data centers. I don't"
+ },
+ {
+  "start": 269.6,
+  "duration": 3.08,
+  "text": "need access to this anymore.\" They can"
+ },
+ {
+  "start": 271.2,
+  "duration": 3.2,
+  "text": "also do that. So, there's like it's kind"
+ },
+ {
+  "start": 272.68,
+  "duration": 3.76,
+  "text": "of like a we're committing, but we're"
+ },
+ {
+  "start": 274.4,
+  "duration": 4.64,
+  "text": "not really committing. And the other"
+ },
+ {
+  "start": 276.44,
+  "duration": 4.68,
+  "text": "side of this is this is the second major"
+ },
+ {
+  "start": 279.04,
+  "duration": 4.64,
+  "text": "deal, rather third major deal, that Elon"
+ },
+ {
+  "start": 281.12,
+  "duration": 4.76,
+  "text": "Musk has signed to become an AI compute"
+ },
+ {
+  "start": 283.68,
+  "duration": 4.2,
+  "text": "provider. And he even has a tweet here"
+ },
+ {
+  "start": 285.88,
+  "duration": 3.52,
+  "text": "where he confirms this. He says, \"We're"
+ },
+ {
+  "start": 287.88,
+  "duration": 3.48,
+  "text": "in discussions with other companies to"
+ },
+ {
+  "start": 289.4,
+  "duration": 3.72,
+  "text": "do the same. We've recently expanded our"
+ },
+ {
+  "start": 291.36,
+  "duration": 4.04,
+  "text": "offering to include AI compute as a"
+ },
+ {
+  "start": 293.12,
+  "duration": 3.56,
+  "text": "service at significant scale.\" And he's"
+ },
+ {
+  "start": 295.4,
+  "duration": 3.6,
+  "text": "doing this for a very specific reason,"
+ },
+ {
+  "start": 296.68,
+  "duration": 3.88,
+  "text": "which is like if you're going to value a"
+ },
+ {
+  "start": 299.0,
+  "duration": 3.64,
+  "text": "company at two trillion dollars for an"
+ },
+ {
+  "start": 300.56,
+  "duration": 4.56,
+  "text": "IPO as soon as like next month, you need"
+ },
+ {
+  "start": 302.64,
+  "duration": 3.88,
+  "text": "to have revenue on the books. Now, with"
+ },
+ {
+  "start": 305.12,
+  "duration": 3.6,
+  "text": "this deal, they're paying getting paid"
+ },
+ {
+  "start": 306.52,
+  "duration": 5.52,
+  "text": "15 billion dollars a year from Anthropic"
+ },
+ {
+  "start": 308.72,
+  "duration": 6.68,
+  "text": "alone. That is 80% of SpaceX's entire"
+ },
+ {
+  "start": 312.04,
+  "duration": 4.68,
+  "text": "revenue from last year, for 2025. So, it"
+ },
+ {
+  "start": 315.4,
+  "duration": 3.2,
+  "text": "looks pretty good from an investor"
+ },
+ {
+  "start": 316.72,
+  "duration": 3.4,
+  "text": "perspective that"
+ },
+ {
+  "start": 318.6,
+  "duration": 3.319,
+  "text": "this will be the case. But, he also did"
+ },
+ {
+  "start": 320.12,
+  "duration": 3.72,
+  "text": "a sneaky thing as well, Josh, that we"
+ },
+ {
+  "start": 321.919,
+  "duration": 3.321,
+  "text": "mentioned last week, which is he got"
+ },
+ {
+  "start": 323.84,
+  "duration": 4.56,
+  "text": "Anthropic to confirm that they're"
+ },
+ {
+  "start": 325.24,
+  "duration": 5.56,
+  "text": "exploring AI data centers in space,"
+ },
+ {
+  "start": 328.4,
+  "duration": 4.76,
+  "text": "which has been SpaceX's entire thesis"
+ },
+ {
+  "start": 330.8,
+  "duration": 4.32,
+  "text": "around a two trillion dollar valuation"
+ },
+ {
+  "start": 333.16,
+  "duration": 3.759,
+  "text": "for their IPO. So, if Anthropic, the"
+ },
+ {
+  "start": 335.12,
+  "duration": 4.4,
+  "text": "biggest AI lab in the entire world, is"
+ },
+ {
+  "start": 336.919,
+  "duration": 4.241,
+  "text": "committing to using some of these AI"
+ },
+ {
+  "start": 339.52,
+  "duration": 2.96,
+  "text": "space data centers,"
+ },
+ {
+  "start": 341.16,
+  "duration": 2.68,
+  "text": "it's not only confirms that it's a"
+ },
+ {
+  "start": 342.48,
+  "duration": 3.48,
+  "text": "feasible thing and not just like a"
+ },
+ {
+  "start": 343.84,
+  "duration": 3.04,
+  "text": "fantasy kind of like goal, but two, that"
+ },
+ {
+  "start": 345.96,
+  "duration": 2.6,
+  "text": "they're going to have one of the biggest"
+ },
+ {
+  "start": 346.88,
+  "duration": 3.08,
+  "text": "customers in the entire world buying"
+ },
+ {
+  "start": 348.56,
+  "duration": 3.44,
+  "text": "those loads, and that's good for the"
+ },
+ {
+  "start": 349.96,
+  "duration": 3.84,
+  "text": "idea. And I love the idea of SpaceX"
+ },
+ {
+  "start": 352.0,
+  "duration": 3.56,
+  "text": "being the compute provider. Like when we"
+ },
+ {
+  "start": 353.8,
+  "duration": 4.32,
+  "text": "think about what each company is best"
+ },
+ {
+  "start": 355.56,
+  "duration": 4.48,
+  "text": "at, it is very clear that SpaceX, xAI,"
+ },
+ {
+  "start": 358.12,
+  "duration": 3.72,
+  "text": "and X, that whole bundle, is best at"
+ },
+ {
+  "start": 360.04,
+  "duration": 4.28,
+  "text": "building hardware, is best at actually"
+ },
+ {
+  "start": 361.84,
+  "duration": 4.56,
+  "text": "deploying GPUs, creating difficult"
+ },
+ {
+  "start": 364.32,
+  "duration": 4.72,
+  "text": "things that scale, and that's a really"
+ },
+ {
+  "start": 366.4,
+  "duration": 4.48,
+  "text": "unique skill set that Elon has in"
+ },
+ {
+  "start": 369.04,
+  "duration": 3.0,
+  "text": "particular that other companies don't,"
+ },
+ {
+  "start": 370.88,
+  "duration": 4.64,
+  "text": "and I think that's the difference maker."
+ },
+ {
+  "start": 372.04,
+  "duration": 5.68,
+  "text": "So, I hope that this remains true, but"
+ },
+ {
+  "start": 375.52,
+  "duration": 4.68,
+  "text": "part of me thinks that it won't always"
+ },
+ {
+  "start": 377.72,
+  "duration": 4.44,
+  "text": "be the case because when SpaceX is"
+ },
+ {
+  "start": 380.2,
+  "duration": 3.52,
+  "text": "competing against these other companies,"
+ },
+ {
+  "start": 382.16,
+  "duration": 2.759,
+  "text": "which they are clearly doing with the"
+ },
+ {
+  "start": 383.72,
+  "duration": 3.4,
+  "text": "acquisition of Cursor, which we'll talk"
+ },
+ {
+  "start": 384.919,
+  "duration": 3.361,
+  "text": "about in a little bit, but also just the"
+ },
+ {
+  "start": 387.12,
+  "duration": 3.64,
+  "text": "kind of forward strides that they're"
+ },
+ {
+  "start": 388.28,
+  "duration": 4.44,
+  "text": "making with xAI and their 10 trillion"
+ },
+ {
+  "start": 390.76,
+  "duration": 3.92,
+  "text": "dollar or 10 trillion parameter model,"
+ },
+ {
+  "start": 392.72,
+  "duration": 3.72,
+  "text": "there's going to be a lot of kind of"
+ },
+ {
+  "start": 394.68,
+  "duration": 4.239,
+  "text": "competition, and I wonder if that"
+ },
+ {
+  "start": 396.44,
+  "duration": 4.2,
+  "text": "three-month option is more an option for"
+ },
+ {
+  "start": 398.919,
+  "duration": 3.801,
+  "text": "Elon to pull it back than it is for"
+ },
+ {
+  "start": 400.64,
+  "duration": 4.48,
+  "text": "Anthropic to stop spending, and it seems"
+ },
+ {
+  "start": 402.72,
+  "duration": 4.88,
+  "text": "like that's the case. Now, we also have"
+ },
+ {
+  "start": 405.12,
+  "duration": 4.48,
+  "text": "Anthropic updates, which are interesting"
+ },
+ {
+  "start": 407.6,
+  "duration": 2.96,
+  "text": "because Anthropic now is projected to"
+ },
+ {
+  "start": 409.6,
+  "duration": 3.52,
+  "text": "make"
+ },
+ {
+  "start": 410.56,
+  "duration": 4.48,
+  "text": "10.9 billion dollars in the second"
+ },
+ {
+  "start": 413.12,
+  "duration": 3.24,
+  "text": "quarter of this year, which is double"
+ },
+ {
+  "start": 415.04,
+  "duration": 3.04,
+  "text": "the estimates. It seems like every time"
+ },
+ {
+  "start": 416.36,
+  "duration": 3.92,
+  "text": "we talk about Anthropic, the market cap"
+ },
+ {
+  "start": 418.08,
+  "duration": 3.68,
+  "text": "is growing, the ARR is doubling, but"
+ },
+ {
+  "start": 420.28,
+  "duration": 4.08,
+  "text": "more importantly, they're projected to"
+ },
+ {
+  "start": 421.76,
+  "duration": 4.8,
+  "text": "make a profit of 550 million dollars."
+ },
+ {
+  "start": 424.36,
+  "duration": 3.92,
+  "text": "Now, this is shocking because none of"
+ },
+ {
+  "start": 426.56,
+  "duration": 3.4,
+  "text": "these hyper-scaling AI companies are"
+ },
+ {
+  "start": 428.28,
+  "duration": 2.92,
+  "text": "projected to make a profit outside of"
+ },
+ {
+  "start": 429.96,
+  "duration": 3.0,
+  "text": "the large established ones like Google"
+ },
+ {
+  "start": 431.2,
+  "duration": 3.08,
+  "text": "and Microsoft and those companies, but"
+ },
+ {
+  "start": 432.96,
+  "duration": 5.08,
+  "text": "for Anthropic to say that they're making"
+ },
+ {
+  "start": 434.28,
+  "duration": 5.32,
+  "text": "a profit seems one amazing, but two, a"
+ },
+ {
+  "start": 438.04,
+  "duration": 2.36,
+  "text": "little interesting because Ejas, you"
+ },
+ {
+  "start": 439.6,
+  "duration": 2.8,
+  "text": "mentioned to me before we were"
+ },
+ {
+  "start": 440.4,
+  "duration": 3.4,
+  "text": "recording, well, if you're making 550"
+ },
+ {
+  "start": 442.4,
+  "duration": 3.72,
+  "text": "million dollars in profit, why wouldn't"
+ },
+ {
+  "start": 443.8,
+  "duration": 5.28,
+  "text": "you just spend it on more computer?"
+ },
+ {
+  "start": 446.12,
+  "duration": 4.68,
+  "text": "Yep. Um so, my my take on this is they"
+ },
+ {
+  "start": 449.08,
+  "duration": 3.04,
+  "text": "may indeed turn a profit by the end of"
+ },
+ {
+  "start": 450.8,
+  "duration": 3.72,
+  "text": "next month, and they'll be the first AI"
+ },
+ {
+  "start": 452.12,
+  "duration": 3.48,
+  "text": "lab to do so, but by the end of the"
+ },
+ {
+  "start": 454.52,
+  "duration": 2.16,
+  "text": "year, they're still going to be net"
+ },
+ {
+  "start": 455.6,
+  "duration": 3.12,
+  "text": "negative. They're not going to turn a"
+ },
+ {
+  "start": 456.68,
+  "duration": 3.2,
+  "text": "profit. I If I had to guess, so Darius'"
+ },
+ {
+  "start": 458.72,
+  "duration": 4.32,
+  "text": "estimate is they're going to become"
+ },
+ {
+  "start": 459.88,
+  "duration": 4.92,
+  "text": "sustainably profitable in 2028. I think"
+ },
+ {
+  "start": 463.04,
+  "duration": 4.56,
+  "text": "that gets moved up to 20 sometime in"
+ },
+ {
+  "start": 464.8,
+  "duration": 5.2,
+  "text": "2027, but this year, no way. They They"
+ },
+ {
+  "start": 467.6,
+  "duration": 4.76,
+  "text": "It's too much of a opportunity cost to"
+ },
+ {
+  "start": 470.0,
+  "duration": 3.76,
+  "text": "not spend the money on compute and make"
+ },
+ {
+  "start": 472.36,
+  "duration": 2.92,
+  "text": "sure you have a convincing lead over"
+ },
+ {
+  "start": 473.76,
+  "duration": 3.44,
+  "text": "every other single"
+ },
+ {
+  "start": 475.28,
+  "duration": 4.88,
+  "text": "AI lab. Now, it's important to set some"
+ },
+ {
+  "start": 477.2,
+  "duration": 4.28,
+  "text": "context here. You see $10.9 billion in 3"
+ },
+ {
+  "start": 480.16,
+  "duration": 2.48,
+  "text": "months and you look at Anthropic's"
+ },
+ {
+  "start": 481.48,
+  "duration": 3.04,
+  "text": "success and you're like, \"Oh, yeah, that"
+ },
+ {
+  "start": 482.64,
+  "duration": 3.88,
+  "text": "makes sense.\" At the start of the year,"
+ },
+ {
+  "start": 484.52,
+  "duration": 4.44,
+  "text": "January 1st, Dario gave his projection"
+ },
+ {
+  "start": 486.52,
+  "duration": 4.6,
+  "text": "of what the ARR expectations were going"
+ },
+ {
+  "start": 488.96,
+  "duration": 5.0,
+  "text": "to be for Anthropic and it was $10"
+ },
+ {
+  "start": 491.12,
+  "duration": 5.76,
+  "text": "billion by the end of the year. And now"
+ },
+ {
+  "start": 493.96,
+  "duration": 4.64,
+  "text": "he's making more than that in 3 months."
+ },
+ {
+  "start": 496.88,
+  "duration": 4.039,
+  "text": "So, it's just insane growth. They're on"
+ },
+ {
+  "start": 498.6,
+  "duration": 4.16,
+  "text": "track for a $100 billion ARR by the end"
+ },
+ {
+  "start": 500.919,
+  "duration": 3.281,
+  "text": "of the year. And someone projected this"
+ },
+ {
+  "start": 502.76,
+  "duration": 3.24,
+  "text": "out, by the way. If they If they just"
+ },
+ {
+  "start": 504.2,
+  "duration": 5.08,
+  "text": "stay at the consistent rate that they"
+ },
+ {
+  "start": 506.0,
+  "duration": 6.52,
+  "text": "are at now, increasing ARR, by the end"
+ },
+ {
+  "start": 509.28,
+  "duration": 5.199,
+  "text": "of next year, so by the end of 2027,"
+ },
+ {
+  "start": 512.52,
+  "duration": 4.92,
+  "text": "they'll be more They'll be generating"
+ },
+ {
+  "start": 514.479,
+  "duration": 4.161,
+  "text": "more ARR than Google themselves. So, a"
+ },
+ {
+  "start": 517.44,
+  "duration": 2.64,
+  "text": "lot of people are like questioning the"
+ },
+ {
+  "start": 518.64,
+  "duration": 2.519,
+  "text": "valuations of the round of they're"
+ },
+ {
+  "start": 520.08,
+  "duration": 3.12,
+  "text": "raising right now. If you're earning"
+ },
+ {
+  "start": 521.159,
+  "duration": 3.641,
+  "text": "more money than one of the biggest Mac 7"
+ },
+ {
+  "start": 523.2,
+  "duration": 3.76,
+  "text": "companies ever, this kind of like"
+ },
+ {
+  "start": 524.8,
+  "duration": 4.039,
+  "text": "justifies it pretty significantly. So,"
+ },
+ {
+  "start": 526.96,
+  "duration": 3.4,
+  "text": "I'm excited to see whether this actually"
+ },
+ {
+  "start": 528.839,
+  "duration": 3.521,
+  "text": "ends up being the case. Anthropic's been"
+ },
+ {
+  "start": 530.36,
+  "duration": 3.0,
+  "text": "on a generational one right now, but I"
+ },
+ {
+  "start": 532.36,
+  "duration": 2.04,
+  "text": "do think they're going to be net"
+ },
+ {
+  "start": 533.36,
+  "duration": 2.76,
+  "text": "negative at the end of the year. They're"
+ },
+ {
+  "start": 534.4,
+  "duration": 3.04,
+  "text": "going to spend it on compute."
+ },
+ {
+  "start": 536.12,
+  "duration": 2.28,
+  "text": "All right. Well, we'll see. One thing"
+ },
+ {
+  "start": 537.44,
+  "duration": 3.24,
+  "text": "that we do have a little bit more"
+ },
+ {
+  "start": 538.4,
+  "duration": 4.64,
+  "text": "certainty on is the SpaceX numbers"
+ },
+ {
+  "start": 540.68,
+  "duration": 5.84,
+  "text": "because the S-1 is officially here. We"
+ },
+ {
+  "start": 543.04,
+  "duration": 4.2,
+  "text": "have the SpaceX S-1. It's a 308-page"
+ },
+ {
+  "start": 546.52,
+  "duration": 2.319,
+  "text": "document"
+ },
+ {
+  "start": 547.24,
+  "duration": 2.72,
+  "text": ">> And we read every single page, didn't"
+ },
+ {
+  "start": 548.839,
+  "duration": 3.361,
+  "text": "we, Josh?"
+ },
+ {
+  "start": 549.96,
+  "duration": 3.68,
+  "text": "Summarized by our favorite LLM because"
+ },
+ {
+  "start": 552.2,
+  "duration": 2.84,
+  "text": "that is a lot of reading to do"
+ },
+ {
+  "start": 553.64,
+  "duration": 3.24,
+  "text": "overnight. But [snorts] we have the key"
+ },
+ {
+  "start": 555.04,
+  "duration": 3.92,
+  "text": "highlights. We have the things that are"
+ },
+ {
+  "start": 556.88,
+  "duration": 3.56,
+  "text": "important. So, I think one of the most"
+ },
+ {
+  "start": 558.96,
+  "duration": 3.92,
+  "text": "important things for people who are"
+ },
+ {
+  "start": 560.44,
+  "duration": 4.0,
+  "text": "listening to this today, retail"
+ },
+ {
+  "start": 562.88,
+  "duration": 3.16,
+  "text": "investors, people who want access to the"
+ },
+ {
+  "start": 564.44,
+  "duration": 3.52,
+  "text": "SpaceX S-1,"
+ },
+ {
+  "start": 566.04,
+  "duration": 4.28,
+  "text": "we bring you good news. The traditional"
+ },
+ {
+  "start": 567.96,
+  "duration": 4.84,
+  "text": "IPO offers about 10% of their total"
+ },
+ {
+  "start": 570.32,
+  "duration": 5.48,
+  "text": "share float to the public. SpaceX is"
+ },
+ {
+  "start": 572.8,
+  "duration": 5.68,
+  "text": "tripling that. They're offering 30% of"
+ },
+ {
+  "start": 575.8,
+  "duration": 4.24,
+  "text": "all SpaceX stock to public markets. How"
+ },
+ {
+  "start": 578.48,
+  "duration": 3.4,
+  "text": "is this going to be distributed? Through"
+ },
+ {
+  "start": 580.04,
+  "duration": 4.8,
+  "text": "your local brokerage account. If you"
+ },
+ {
+  "start": 581.88,
+  "duration": 4.96,
+  "text": "have a brokerage with Robinhood or TD"
+ },
+ {
+  "start": 584.84,
+  "duration": 3.84,
+  "text": "Ameritrade or whatever it is, they will"
+ },
+ {
+  "start": 586.84,
+  "duration": 3.44,
+  "text": "have shares available for retail. And I"
+ },
+ {
+  "start": 588.68,
+  "duration": 2.68,
+  "text": "think that's the most important thing"
+ },
+ {
+  "start": 590.28,
+  "duration": 3.24,
+  "text": "that you could take away from this is"
+ },
+ {
+  "start": 591.36,
+  "duration": 4.52,
+  "text": "that you'll have the ability to actually"
+ },
+ {
+  "start": 593.52,
+  "duration": 4.48,
+  "text": "participate thanks to this very generous"
+ },
+ {
+  "start": 595.88,
+  "duration": 3.92,
+  "text": "offering of 30% of the share float. Now,"
+ },
+ {
+  "start": 598.0,
+  "duration": 4.84,
+  "text": "in terms of valuations,"
+ },
+ {
+  "start": 599.8,
+  "duration": 4.36,
+  "text": "1.75 trillion is the number. That's what"
+ },
+ {
+  "start": 602.84,
+  "duration": 3.44,
+  "text": "it's going to start at and they're"
+ },
+ {
+  "start": 604.16,
+  "duration": 4.52,
+  "text": "looking to raise $75 billion. This"
+ },
+ {
+  "start": 606.28,
+  "duration": 4.16,
+  "text": "creates basically the largest IPO in"
+ },
+ {
+  "start": 608.68,
+  "duration": 4.08,
+  "text": "history by like a pretty large margin,"
+ },
+ {
+  "start": 610.44,
+  "duration": 4.12,
+  "text": "maybe a factor of two. The largest"
+ },
+ {
+  "start": 612.76,
+  "duration": 4.12,
+  "text": "before this was Saudi Aramco. So, it's a"
+ },
+ {
+  "start": 614.56,
+  "duration": 3.4,
+  "text": "huge raise in money in terms of actual"
+ },
+ {
+  "start": 616.88,
+  "duration": 2.56,
+  "text": "capital they're going to bring in, in"
+ },
+ {
+  "start": 617.96,
+  "duration": 3.08,
+  "text": "terms of investors that they're going to"
+ },
+ {
+  "start": 619.44,
+  "duration": 3.8,
+  "text": "bring in. And then there's also this"
+ },
+ {
+  "start": 621.04,
+  "duration": 3.88,
+  "text": "interesting detail of the the selling"
+ },
+ {
+  "start": 623.24,
+  "duration": 4.0,
+  "text": "plan, which I understand is different"
+ },
+ {
+  "start": 624.92,
+  "duration": 4.32,
+  "text": "than traditional. So, there are a lot of"
+ },
+ {
+  "start": 627.24,
+  "duration": 4.04,
+  "text": "insiders at SpaceX, a lot of people who"
+ },
+ {
+  "start": 629.24,
+  "duration": 3.88,
+  "text": "have become very, very wealthy off of"
+ },
+ {
+  "start": 631.28,
+  "duration": 3.48,
+  "text": "SpaceX stock, but they're not all going"
+ },
+ {
+  "start": 633.12,
+  "duration": 2.92,
+  "text": "to be able to sell it on day one. There"
+ },
+ {
+  "start": 634.76,
+  "duration": 3.0,
+  "text": "are some interesting parameters here"
+ },
+ {
+  "start": 636.04,
+  "duration": 3.64,
+  "text": "that I know Ege as you were looking at"
+ },
+ {
+  "start": 637.76,
+  "duration": 3.36,
+  "text": "earlier, maybe you could cover on like"
+ },
+ {
+  "start": 639.68,
+  "duration": 2.96,
+  "text": "are we going to get dumped on as retail"
+ },
+ {
+  "start": 641.12,
+  "duration": 3.76,
+  "text": "investors or are there some safeguards"
+ },
+ {
+  "start": 642.64,
+  "duration": 4.84,
+  "text": "against this? Okay, so typically the way"
+ },
+ {
+  "start": 644.88,
+  "duration": 4.52,
+  "text": "that this works is you have a major IPO"
+ },
+ {
+  "start": 647.48,
+  "duration": 4.28,
+  "text": "and a bunch of the early investors are"
+ },
+ {
+  "start": 649.4,
+  "duration": 5.16,
+  "text": "subject to the same cliff terms, which"
+ },
+ {
+  "start": 651.76,
+  "duration": 5.48,
+  "text": "is a four-year cliff. So, typically you"
+ },
+ {
+  "start": 654.56,
+  "duration": 5.0,
+  "text": "wait six months to a year until a"
+ },
+ {
+  "start": 657.24,
+  "duration": 4.24,
+  "text": "portion of your shares that you acquired"
+ },
+ {
+  "start": 659.56,
+  "duration": 4.4,
+  "text": "through investment becomes unlocked and"
+ },
+ {
+  "start": 661.48,
+  "duration": 4.6,
+  "text": "you're able to sell them. Now, SpaceX is"
+ },
+ {
+  "start": 663.96,
+  "duration": 3.84,
+  "text": "pursuing a very unorthodox approach"
+ },
+ {
+  "start": 666.08,
+  "duration": 3.84,
+  "text": "where a bunch of investors, and they"
+ },
+ {
+  "start": 667.8,
+  "duration": 4.2,
+  "text": "haven't specified who, uh but it's"
+ },
+ {
+  "start": 669.92,
+  "duration": 4.48,
+  "text": "definitely not Elon, will get a portion"
+ },
+ {
+  "start": 672.0,
+  "duration": 5.88,
+  "text": "of shares unlocked after the first 30"
+ },
+ {
+  "start": 674.4,
+  "duration": 5.88,
+  "text": "days. So, after the first month. Now, if"
+ },
+ {
+  "start": 677.88,
+  "duration": 5.6,
+  "text": "by the end of the next month after that,"
+ },
+ {
+  "start": 680.28,
+  "duration": 7.24,
+  "text": "so two months later, if uh the SpaceX"
+ },
+ {
+  "start": 683.48,
+  "duration": 6.8,
+  "text": "IPO price is above 30% of its original"
+ },
+ {
+  "start": 687.52,
+  "duration": 5.28,
+  "text": "IPO price, so if it IPOs at 100 bucks,"
+ },
+ {
+  "start": 690.28,
+  "duration": 6.2,
+  "text": "it's above 130 bucks, they have the"
+ },
+ {
+  "start": 692.8,
+  "duration": 5.64,
+  "text": "eligibility to execute and sell another"
+ },
+ {
+  "start": 696.48,
+  "duration": 4.0,
+  "text": "percentage of their shares and so on and"
+ },
+ {
+  "start": 698.44,
+  "duration": 4.44,
+  "text": "so forth. And then there's an unlock"
+ },
+ {
+  "start": 700.48,
+  "duration": 4.72,
+  "text": "series over a series of like 40"
+ },
+ {
+  "start": 702.88,
+  "duration": 3.92,
+  "text": "consequential days. So, every 40 days"
+ },
+ {
+  "start": 705.2,
+  "duration": 2.72,
+  "text": "they're able to unlock more and more and"
+ },
+ {
+  "start": 706.8,
+  "duration": 3.16,
+  "text": "more. Now,"
+ },
+ {
+  "start": 707.92,
+  "duration": 3.32,
+  "text": "big question I had is why are you doing"
+ },
+ {
+  "start": 709.96,
+  "duration": 3.24,
+  "text": "this? It seems like, you know, you have"
+ },
+ {
+  "start": 711.24,
+  "duration": 3.76,
+  "text": "a bunch of investors that are making"
+ },
+ {
+  "start": 713.2,
+  "duration": 3.56,
+  "text": "like billions and billions of dollars"
+ },
+ {
+  "start": 715.0,
+  "duration": 3.56,
+  "text": "from this and so like you're giving them"
+ },
+ {
+  "start": 716.76,
+  "duration": 3.0,
+  "text": "an easier exit plan and maybe there's"
+ },
+ {
+  "start": 718.56,
+  "duration": 3.08,
+  "text": "some kind of reasoning behind that. I'm"
+ },
+ {
+  "start": 719.76,
+  "duration": 3.76,
+  "text": "not quite sure. Um and then the other"
+ },
+ {
+  "start": 721.64,
+  "duration": 4.16,
+  "text": "side of this is why is it happening so"
+ },
+ {
+  "start": 723.52,
+  "duration": 4.28,
+  "text": "soon? Like typically like you don't get"
+ },
+ {
+  "start": 725.8,
+  "duration": 4.04,
+  "text": "to see like big cliffs"
+ },
+ {
+  "start": 727.8,
+  "duration": 3.72,
+  "text": "uh only until after like 6 months. This"
+ },
+ {
+  "start": 729.84,
+  "duration": 3.0,
+  "text": "will like kind of like stagger it which"
+ },
+ {
+  "start": 731.52,
+  "duration": 3.36,
+  "text": "means that like you won't have like a"
+ },
+ {
+  "start": 732.84,
+  "duration": 3.56,
+  "text": "sudden like windfall and like a dump in"
+ },
+ {
+  "start": 734.88,
+  "duration": 2.6,
+  "text": "the stock price and maybe that's the"
+ },
+ {
+  "start": 736.4,
+  "duration": 2.96,
+  "text": "ultimate reason why they're doing it,"
+ },
+ {
+  "start": 737.48,
+  "duration": 4.64,
+  "text": "but also like why are you giving it so"
+ },
+ {
+  "start": 739.36,
+  "duration": 4.8,
+  "text": "soon is the question that I have. And"
+ },
+ {
+  "start": 742.12,
+  "duration": 3.84,
+  "text": "I was digging into this, Josh, and I"
+ },
+ {
+  "start": 744.16,
+  "duration": 4.24,
+  "text": "realized that there was a bunch of"
+ },
+ {
+  "start": 745.96,
+  "duration": 4.36,
+  "text": "concentrated investors that have made"
+ },
+ {
+  "start": 748.4,
+  "duration": 3.52,
+  "text": "quite a a significant back from this."
+ },
+ {
+  "start": 750.32,
+  "duration": 2.76,
+  "text": "And And one of them was uh this guy"
+ },
+ {
+  "start": 751.92,
+  "duration": 4.4,
+  "text": "called uh"
+ },
+ {
+  "start": 753.08,
+  "duration": 5.96,
+  "text": "Antonio Gracias, I believe. Um and he uh"
+ },
+ {
+  "start": 756.32,
+  "duration": 5.12,
+  "text": "basically invested in SpaceX through I"
+ },
+ {
+  "start": 759.04,
+  "duration": 4.799,
+  "text": "think it was 18 different vehicles which"
+ },
+ {
+  "start": 761.44,
+  "duration": 5.04,
+  "text": "gives him a total aggregate market uh"
+ },
+ {
+  "start": 763.839,
+  "duration": 4.841,
+  "text": "ownership of 7.3%"
+ },
+ {
+  "start": 766.48,
+  "duration": 3.92,
+  "text": "of SpaceX. So, you can imagine I I can't"
+ },
+ {
+  "start": 768.68,
+  "duration": 4.12,
+  "text": "even do the math on this, but like if he"
+ },
+ {
+  "start": 770.4,
+  "duration": 3.96,
+  "text": "like if it values at like a two to five"
+ },
+ {
+  "start": 772.8,
+  "duration": 3.32,
+  "text": "trillion dollar valuation over the next"
+ },
+ {
+  "start": 774.36,
+  "duration": 3.8,
+  "text": "year, that is a lot of money and you"
+ },
+ {
+  "start": 776.12,
+  "duration": 4.4,
+  "text": "probably do want to exit some of that."
+ },
+ {
+  "start": 778.16,
+  "duration": 3.64,
+  "text": "It's crazy. Yeah, I'm sure Well, also I"
+ },
+ {
+  "start": 780.52,
+  "duration": 3.12,
+  "text": "don't know if that's true. It's funny."
+ },
+ {
+  "start": 781.8,
+  "duration": 4.0,
+  "text": "For anyone who's read Elon's biography,"
+ },
+ {
+  "start": 783.64,
+  "duration": 4.04,
+  "text": "the Walter Isaacson one, Antonio Gracias"
+ },
+ {
+  "start": 785.8,
+  "duration": 4.0,
+  "text": "is his name actually. He's a very core"
+ },
+ {
+  "start": 787.68,
+  "duration": 4.08,
+  "text": "story or core person to the SpaceX story"
+ },
+ {
+  "start": 789.8,
+  "duration": 4.039,
+  "text": "because he was there from the very early"
+ },
+ {
+  "start": 791.76,
+  "duration": 4.079,
+  "text": "days. He was there for all the times"
+ },
+ {
+  "start": 793.839,
+  "duration": 3.481,
+  "text": "that Elon was dealing with issues. He's"
+ },
+ {
+  "start": 795.839,
+  "duration": 4.401,
+  "text": "part of one story that I loved and I"
+ },
+ {
+  "start": 797.32,
+  "duration": 4.88,
+  "text": "remember that um over the holiday break"
+ },
+ {
+  "start": 800.24,
+  "duration": 3.8,
+  "text": "they needed to"
+ },
+ {
+  "start": 802.2,
+  "duration": 4.08,
+  "text": "move compute. So, they actually hopped"
+ },
+ {
+  "start": 804.04,
+  "duration": 4.04,
+  "text": "in a private jet. They went to the data"
+ },
+ {
+  "start": 806.28,
+  "duration": 3.6,
+  "text": "center and they started ripping out the"
+ },
+ {
+  "start": 808.08,
+  "duration": 3.12,
+  "text": "compute for for Twitter when they first"
+ },
+ {
+  "start": 809.88,
+  "duration": 3.12,
+  "text": "bought it. So, there's"
+ },
+ {
+  "start": 811.2,
+  "duration": 3.72,
+  "text": "Antonio is this like core person who's"
+ },
+ {
+  "start": 813.0,
+  "duration": 3.16,
+  "text": "kind of pivotal in a lot of Elon's"
+ },
+ {
+  "start": 814.92,
+  "duration": 3.08,
+  "text": "companies. He's kind of his right-hand"
+ },
+ {
+  "start": 816.16,
+  "duration": 3.04,
+  "text": "man. He's part of the crack team of"
+ },
+ {
+  "start": 818.0,
+  "duration": 2.36,
+  "text": "people that gets deployed if there's"
+ },
+ {
+  "start": 819.2,
+  "duration": 4.48,
+  "text": "ever a serious problem that needs"
+ },
+ {
+  "start": 820.36,
+  "duration": 5.28,
+  "text": "fixing. And he now has 7.3% From what I"
+ },
+ {
+  "start": 823.68,
+  "duration": 3.76,
+  "text": "understand, a lot of the people who own"
+ },
+ {
+  "start": 825.64,
+  "duration": 3.4,
+  "text": "a lot of this equity will not really be"
+ },
+ {
+  "start": 827.44,
+  "duration": 3.84,
+  "text": "inclined to sell. I can't I mean,"
+ },
+ {
+  "start": 829.04,
+  "duration": 4.36,
+  "text": "Antonio's a very wealthy guy. He is very"
+ },
+ {
+  "start": 831.28,
+  "duration": 3.52,
+  "text": "loyal to Elon and I can't suspect he"
+ },
+ {
+  "start": 833.4,
+  "duration": 2.76,
+  "text": "would be selling a lot of it. It's a"
+ },
+ {
+  "start": 834.8,
+  "duration": 2.8,
+  "text": "really funny story, but it is going to"
+ },
+ {
+  "start": 836.16,
+  "duration": 2.32,
+  "text": "make a tremendous amount of people rich."
+ },
+ {
+  "start": 837.6,
+  "duration": 2.72,
+  "text": "When you think about any of the"
+ },
+ {
+  "start": 838.48,
+  "duration": 2.88,
+  "text": "employees, how many millionaires are"
+ },
+ {
+  "start": 840.32,
+  "duration": 2.36,
+  "text": "going to be minted from this?"
+ },
+ {
+  "start": 841.36,
+  "duration": 3.8,
+  "text": "Deca-millionaires are going to be minted"
+ },
+ {
+  "start": 842.68,
+  "duration": 4.48,
+  "text": "from this? It may be higher than any IPO"
+ },
+ {
+  "start": 845.16,
+  "duration": 4.08,
+  "text": "in history. So, the amount of wealth"
+ },
+ {
+  "start": 847.16,
+  "duration": 3.76,
+  "text": "that we're going to see kind of"
+ },
+ {
+  "start": 849.24,
+  "duration": 3.88,
+  "text": "showing itself in public markets is"
+ },
+ {
+  "start": 850.92,
+  "duration": 4.44,
+  "text": "going to be pretty large. And there's"
+ },
+ {
+  "start": 853.12,
+  "duration": 4.64,
+  "text": "one person in particular that may be the"
+ },
+ {
+  "start": 855.36,
+  "duration": 4.16,
+  "text": "biggest winner of this. And it's a"
+ },
+ {
+  "start": 857.76,
+  "duration": 4.6,
+  "text": "25-year-old kid."
+ },
+ {
+  "start": 859.52,
+  "duration": 4.64,
+  "text": ">> Yeah. Which is really insane. Um for"
+ },
+ {
+  "start": 862.36,
+  "duration": 3.72,
+  "text": "those people that aren't familiar,"
+ },
+ {
+  "start": 864.16,
+  "duration": 3.36,
+  "text": "there's this guy named Michael Truel, I"
+ },
+ {
+  "start": 866.08,
+  "duration": 5.0,
+  "text": "believe is how you pronounce his name."
+ },
+ {
+  "start": 867.52,
+  "duration": 5.6,
+  "text": "He's the founder of Cursor. Now, Cursor,"
+ },
+ {
+  "start": 871.08,
+  "duration": 3.08,
+  "text": "as we know from a few weeks ago,"
+ },
+ {
+  "start": 873.12,
+  "duration": 2.719,
+  "text": "was"
+ },
+ {
+  "start": 874.16,
+  "duration": 2.96,
+  "text": "optionally acquired by SpaceX, meaning"
+ },
+ {
+  "start": 875.839,
+  "duration": 3.561,
+  "text": "they invested a certain amount of money"
+ },
+ {
+  "start": 877.12,
+  "duration": 4.88,
+  "text": "into the company with the option to"
+ },
+ {
+  "start": 879.4,
+  "duration": 4.48,
+  "text": "purchase Cursor for a set amount. That"
+ },
+ {
+  "start": 882.0,
+  "duration": 3.92,
+  "text": "set amount is $60 billion"
+ },
+ {
+  "start": 883.88,
+  "duration": 3.76,
+  "text": "and it seems now as if we've received"
+ },
+ {
+  "start": 885.92,
+  "duration": 3.36,
+  "text": "pretty much close to confirmation that"
+ },
+ {
+  "start": 887.64,
+  "duration": 4.72,
+  "text": "this deal is going to go through. So,"
+ },
+ {
+  "start": 889.28,
+  "duration": 4.52,
+  "text": "the CEO of a $60 billion company who's"
+ },
+ {
+  "start": 892.36,
+  "duration": 3.56,
+  "text": "25 years old is about to get a pretty"
+ },
+ {
+  "start": 893.8,
+  "duration": 4.039,
+  "text": "sweet payday. And more importantly,"
+ },
+ {
+  "start": 895.92,
+  "duration": 4.48,
+  "text": "SpaceX and the xAI team is going to"
+ },
+ {
+  "start": 897.839,
+  "duration": 3.921,
+  "text": "acquire a pretty badass harness for the"
+ },
+ {
+  "start": 900.4,
+  "duration": 2.56,
+  "text": "AI. And I think this is where a lot of"
+ },
+ {
+  "start": 901.76,
+  "duration": 2.84,
+  "text": "that value comes from. For those not"
+ },
+ {
+  "start": 902.96,
+  "duration": 3.0,
+  "text": "familiar with harnesses, it's kind of"
+ },
+ {
+  "start": 904.6,
+  "duration": 3.68,
+  "text": "like you can imagine it the the"
+ },
+ {
+  "start": 905.96,
+  "duration": 4.52,
+  "text": "surrounding infrastructure around an LLM"
+ },
+ {
+  "start": 908.28,
+  "duration": 5.559,
+  "text": "that includes memory, operating systems,"
+ },
+ {
+  "start": 910.48,
+  "duration": 5.52,
+  "text": "and it turns a raw model like ChatGPT"
+ },
+ {
+  "start": 913.839,
+  "duration": 3.321,
+  "text": "into something like Codex. That's much"
+ },
+ {
+  "start": 916.0,
+  "duration": 2.48,
+  "text": "larger and much more powerful. So,"
+ },
+ {
+  "start": 917.16,
+  "duration": 3.6,
+  "text": "that's kind of what they've been"
+ },
+ {
+  "start": 918.48,
+  "duration": 3.8,
+  "text": "planning on and it seems like Cursor"
+ },
+ {
+  "start": 920.76,
+  "duration": 3.88,
+  "text": "themselves as a company has been doing"
+ },
+ {
+  "start": 922.28,
+  "duration": 5.12,
+  "text": "pretty freaking great recently. It is my"
+ },
+ {
+  "start": 924.64,
+  "duration": 5.24,
+  "text": "favorite comeback story ever. Cursor for"
+ },
+ {
+  "start": 927.4,
+  "duration": 4.76,
+  "text": "the longest time, 2 years exactly, were"
+ },
+ {
+  "start": 929.88,
+  "duration": 4.52,
+  "text": "criticized as the most valuable business"
+ },
+ {
+  "start": 932.16,
+  "duration": 4.08,
+  "text": "ever. They were called an AI wrapper,"
+ },
+ {
+  "start": 934.4,
+  "duration": 2.88,
+  "text": "wrapper around all the frontier LLMs,"
+ },
+ {
+  "start": 936.24,
+  "duration": 3.12,
+  "text": "and they're going to get replaced as"
+ },
+ {
+  "start": 937.28,
+  "duration": 5.24,
+  "text": "soon as Claude creates like a better"
+ },
+ {
+  "start": 939.36,
+  "duration": 5.16,
+  "text": "harness. What ended up happening is"
+ },
+ {
+  "start": 942.52,
+  "duration": 3.84,
+  "text": "Cursor's moat, which is like agent"
+ },
+ {
+  "start": 944.52,
+  "duration": 3.4,
+  "text": "orchestration, like making sure all your"
+ },
+ {
+  "start": 946.36,
+  "duration": 3.84,
+  "text": "prompts make sense, routing the right"
+ },
+ {
+  "start": 947.92,
+  "duration": 4.6,
+  "text": "prompts in the correct way, is all kind"
+ },
+ {
+  "start": 950.2,
+  "duration": 3.88,
+  "text": "of infrastructure or IDE that it's kind"
+ },
+ {
+  "start": 952.52,
+  "duration": 5.12,
+  "text": "of like muscle memory that surrounds"
+ },
+ {
+  "start": 954.08,
+  "duration": 5.76,
+  "text": "your AI model. Is the moat itself. And"
+ },
+ {
+  "start": 957.64,
+  "duration": 5.4,
+  "text": "Sam Altman, in fact, said about 2 weeks"
+ },
+ {
+  "start": 959.84,
+  "duration": 5.6,
+  "text": "ago that the harness and the AI model,"
+ },
+ {
+  "start": 963.04,
+  "duration": 3.92,
+  "text": "the foundational model itself, are one"
+ },
+ {
+  "start": 965.44,
+  "duration": 3.12,
+  "text": "and the same, and they like pay"
+ },
+ {
+  "start": 966.96,
+  "duration": 3.8,
+  "text": "effectively the same amount of time and"
+ },
+ {
+  "start": 968.56,
+  "duration": 4.04,
+  "text": "effort to training and building both."
+ },
+ {
+  "start": 970.76,
+  "duration": 4.28,
+  "text": "Now, what Elon Musk is doing is very"
+ },
+ {
+  "start": 972.6,
+  "duration": 5.2,
+  "text": "smart. He has signed a deal officiated"
+ },
+ {
+  "start": 975.04,
+  "duration": 6.2,
+  "text": "yesterday or whenever that says, \"Within"
+ },
+ {
+  "start": 977.8,
+  "duration": 5.92,
+  "text": "30 days of the SpaceX IPO, I will"
+ },
+ {
+  "start": 981.24,
+  "duration": 4.44,
+  "text": "acquire Cursor for $60 billion.\" That's"
+ },
+ {
+  "start": 983.72,
+  "duration": 3.2,
+  "text": "like a document that is being signed."
+ },
+ {
+  "start": 985.68,
+  "duration": 2.72,
+  "text": "And so, like you said, that makes"
+ },
+ {
+  "start": 986.92,
+  "duration": 4.04,
+  "text": "Michael Troll probably the youngest"
+ },
+ {
+  "start": 988.4,
+  "duration": 5.16,
+  "text": "billionaire ever. But, the point is"
+ },
+ {
+  "start": 990.96,
+  "duration": 5.84,
+  "text": "he now gets to acquire that harness and"
+ },
+ {
+  "start": 993.56,
+  "duration": 5.48,
+  "text": "use it on Grok to make it a frontier AI"
+ },
+ {
+  "start": 996.8,
+  "duration": 4.0,
+  "text": "coding model. So, I say this in in maybe"
+ },
+ {
+  "start": 999.04,
+  "duration": 4.24,
+  "text": "this tweet or like some of my other"
+ },
+ {
+  "start": 1000.8,
+  "duration": 5.2,
+  "text": "tweets that Cursor is effectively"
+ },
+ {
+  "start": 1003.28,
+  "duration": 4.76,
+  "text": "becoming a frontier AI lab with the one"
+ },
+ {
+  "start": 1006.0,
+  "duration": 4.56,
+  "text": "of the few AI labs that can take a shot"
+ },
+ {
+  "start": 1008.04,
+  "duration": 5.4,
+  "text": "at joining Anthropic and OpenAI at the"
+ },
+ {
+  "start": 1010.56,
+  "duration": 5.68,
+  "text": "table as a number one product. And I"
+ },
+ {
+  "start": 1013.44,
+  "duration": 5.2,
+  "text": "have the evidence to prove it, actually."
+ },
+ {
+  "start": 1016.24,
+  "duration": 5.28,
+  "text": "If you look at the recent benchmarks on"
+ },
+ {
+  "start": 1018.64,
+  "duration": 4.36,
+  "text": "Cursor, which fairly rates all the top"
+ },
+ {
+  "start": 1021.52,
+  "duration": 3.559,
+  "text": "models because everyone uses the top"
+ },
+ {
+  "start": 1023.0,
+  "duration": 4.4,
+  "text": "models on their platform, you'll notice"
+ },
+ {
+  "start": 1025.079,
+  "duration": 4.561,
+  "text": "that Composer 2.5, which is a model that"
+ },
+ {
+  "start": 1027.4,
+  "duration": 5.64,
+  "text": "they released this week, that by the way"
+ },
+ {
+  "start": 1029.64,
+  "duration": 5.4,
+  "text": "was trained on a old open-source model,"
+ },
+ {
+  "start": 1033.04,
+  "duration": 4.84,
+  "text": "Kimmy K 2.5, not even the latest, not"
+ },
+ {
+  "start": 1035.04,
+  "duration": 5.52,
+  "text": "even 2.6, an open-source model using"
+ },
+ {
+  "start": 1037.88,
+  "duration": 5.4,
+  "text": "their harness ended up being not only"
+ },
+ {
+  "start": 1040.56,
+  "duration": 5.24,
+  "text": "equivalent to the quality of Opus 4.7"
+ },
+ {
+  "start": 1043.28,
+  "duration": 4.48,
+  "text": "and GPT 5.5 extra high, but also a"
+ },
+ {
+  "start": 1045.8,
+  "duration": 4.32,
+  "text": "fraction of the cost. Eight times"
+ },
+ {
+  "start": 1047.76,
+  "duration": 4.76,
+  "text": "cheaper than OpenAI, 12 times cheaper"
+ },
+ {
+  "start": 1050.12,
+  "duration": 4.04,
+  "text": "than uh Anthropic. Um and if you look"
+ },
+ {
+  "start": 1052.52,
+  "duration": 2.88,
+  "text": "down here, sorry, I I don't mean to dunk"
+ },
+ {
+  "start": 1054.16,
+  "duration": 4.04,
+  "text": "on you, but we did an episode on them"
+ },
+ {
+  "start": 1055.4,
+  "duration": 4.68,
+  "text": "yesterday. Gemini 3.5 flash from Google,"
+ },
+ {
+  "start": 1058.2,
+  "duration": 4.0,
+  "text": "who's spent billions and billions of"
+ },
+ {
+  "start": 1060.08,
+  "duration": 3.64,
+  "text": "dollars on this, ended up ranking not"
+ },
+ {
+  "start": 1062.2,
+  "duration": 3.32,
+  "text": "only more expensive, but much, much"
+ },
+ {
+  "start": 1063.72,
+  "duration": 3.6,
+  "text": "less. So, uh Cohere is having an"
+ },
+ {
+  "start": 1065.52,
+  "duration": 3.0,
+  "text": "absolute win, and I'm I'm proud of them,"
+ },
+ {
+  "start": 1067.32,
+  "duration": 2.52,
+  "text": "to be honest. It's It's pretty cool."
+ },
+ {
+  "start": 1068.52,
+  "duration": 3.68,
+  "text": "Hey, you know what model's not on this"
+ },
+ {
+  "start": 1069.84,
+  "duration": 4.48,
+  "text": "list that would top it? Cloud Mythos."
+ },
+ {
+  "start": 1072.2,
+  "duration": 4.08,
+  "text": "Remember that one? The one that got"
+ },
+ {
+  "start": 1074.32,
+  "duration": 3.76,
+  "text": "released to the private only? Not too"
+ },
+ {
+  "start": 1076.28,
+  "duration": 2.96,
+  "text": "dangerous to be released to the public?"
+ },
+ {
+  "start": 1078.08,
+  "duration": 2.96,
+  "text": "Well, we have some updates on Cloud"
+ },
+ {
+  "start": 1079.24,
+  "duration": 3.4,
+  "text": "Mythos because people have been getting"
+ },
+ {
+  "start": 1081.04,
+  "duration": 4.12,
+  "text": "active, and they've been making some"
+ },
+ {
+  "start": 1082.64,
+  "duration": 4.4,
+  "text": "pretty serious progress as it relates to"
+ },
+ {
+  "start": 1085.16,
+  "duration": 4.72,
+  "text": "cybersecurity and exploiting this time"
+ },
+ {
+  "start": 1087.04,
+  "duration": 4.36,
+  "text": "in the case of Apple computer. Now, I"
+ },
+ {
+  "start": 1089.88,
+  "duration": 4.28,
+  "text": "love Apple, you love Apple, we're all"
+ },
+ {
+  "start": 1091.4,
+  "duration": 4.64,
+  "text": "using MacBooks. M5 is the most recent,"
+ },
+ {
+  "start": 1094.16,
+  "duration": 3.48,
+  "text": "cutting-edge chip, one of the best chips"
+ },
+ {
+  "start": 1096.04,
+  "duration": 3.12,
+  "text": "in the world for a laptop right now. I"
+ },
+ {
+  "start": 1097.64,
+  "duration": 2.84,
+  "text": "don't think money can buy anything more"
+ },
+ {
+  "start": 1099.16,
+  "duration": 3.4,
+  "text": "powerful."
+ },
+ {
+  "start": 1100.48,
+  "duration": 4.68,
+  "text": "Cloud Mythos hacked it. Cloud Mythos was"
+ },
+ {
+  "start": 1102.56,
+  "duration": 5.52,
+  "text": "able to exploit Apple's brand new"
+ },
+ {
+  "start": 1105.16,
+  "duration": 4.32,
+  "text": "silicon chip, and it only took 5 days."
+ },
+ {
+  "start": 1108.08,
+  "duration": 5.28,
+  "text": "And if I'm remembering this correctly,"
+ },
+ {
+  "start": 1109.48,
+  "duration": 5.08,
+  "text": "it took only like $35,000. It wasn't a"
+ },
+ {
+  "start": 1113.36,
+  "duration": 3.96,
+  "text": "tremendous amount of money. And for"
+ },
+ {
+  "start": 1114.56,
+  "duration": 4.36,
+  "text": "reference, if you are someone who has a"
+ },
+ {
+  "start": 1117.32,
+  "duration": 3.16,
+  "text": "zero-day exploit, this is an exploit"
+ },
+ {
+  "start": 1118.92,
+  "duration": 2.76,
+  "text": "that hasn't been discovered by Apple."
+ },
+ {
+  "start": 1120.48,
+  "duration": 3.8,
+  "text": "And if you have something like that for"
+ },
+ {
+  "start": 1121.68,
+  "duration": 4.16,
+  "text": "an iPhone, those exploits sell for tens"
+ },
+ {
+  "start": 1124.28,
+  "duration": 4.4,
+  "text": "of millions of dollars. These are the"
+ },
+ {
+  "start": 1125.84,
+  "duration": 5.0,
+  "text": "crown jewels in the dark gray markets"
+ },
+ {
+  "start": 1128.68,
+  "duration": 3.6,
+  "text": "for hacking people because Apple devices"
+ },
+ {
+  "start": 1130.84,
+  "duration": 3.52,
+  "text": "are so"
+ },
+ {
+  "start": 1132.28,
+  "duration": 4.4,
+  "text": "abundant and so readily accessible for"
+ },
+ {
+  "start": 1134.36,
+  "duration": 3.44,
+  "text": "people who are generally"
+ },
+ {
+  "start": 1136.68,
+  "duration": 2.84,
+  "text": "generally people who you would want to"
+ },
+ {
+  "start": 1137.8,
+  "duration": 2.8,
+  "text": "attack. So, these exploits sell for"
+ },
+ {
+  "start": 1139.52,
+  "duration": 2.84,
+  "text": "tremendous amount of money. The fact"
+ },
+ {
+  "start": 1140.6,
+  "duration": 4.64,
+  "text": "that a research firm was able to"
+ },
+ {
+  "start": 1142.36,
+  "duration": 6.68,
+  "text": "generate a brand new zero-day in 5 days"
+ },
+ {
+  "start": 1145.24,
+  "duration": 6.48,
+  "text": "on the newest hardware for $35,000 seems"
+ },
+ {
+  "start": 1149.04,
+  "duration": 4.04,
+  "text": "like a pretty big deal. And, you know,"
+ },
+ {
+  "start": 1151.72,
+  "duration": 2.76,
+  "text": "originally we were talking about Mythos"
+ },
+ {
+  "start": 1153.08,
+  "duration": 2.56,
+  "text": "and how it was kind of a bummer that"
+ },
+ {
+  "start": 1154.48,
+  "duration": 2.88,
+  "text": "they didn't release it and we kind of"
+ },
+ {
+  "start": 1155.64,
+  "duration": 3.36,
+  "text": "assumed that it was because they were"
+ },
+ {
+  "start": 1157.36,
+  "duration": 3.44,
+  "text": "just compute constrained."
+ },
+ {
+  "start": 1159.0,
+  "duration": 3.96,
+  "text": "While that might be true, it also seems"
+ },
+ {
+  "start": 1160.8,
+  "duration": 4.56,
+  "text": "that Mythos actually is as powerful as"
+ },
+ {
+  "start": 1162.96,
+  "duration": 4.32,
+  "text": "they say it was. Yeah, so um it's"
+ },
+ {
+  "start": 1165.36,
+  "duration": 4.28,
+  "text": "actually not true about the the compute"
+ },
+ {
+  "start": 1167.28,
+  "duration": 4.96,
+  "text": "constraint and it came uh confirmed from"
+ },
+ {
+  "start": 1169.64,
+  "duration": 4.12,
+  "text": "the head of the Frontier Red Team, their"
+ },
+ {
+  "start": 1172.24,
+  "duration": 3.28,
+  "text": "security team, which basically battle"
+ },
+ {
+  "start": 1173.76,
+  "duration": 2.88,
+  "text": "test a lot of their new models. He"
+ },
+ {
+  "start": 1175.52,
+  "duration": 2.6,
+  "text": "confirmed he said, \"The reason why we"
+ },
+ {
+  "start": 1176.64,
+  "duration": 3.64,
+  "text": "haven't released Mythos is because it"
+ },
+ {
+  "start": 1178.12,
+  "duration": 4.0,
+  "text": "walks the walk. It is very dangerous and"
+ },
+ {
+  "start": 1180.28,
+  "duration": 3.32,
+  "text": "could be used as a threat and so we're"
+ },
+ {
+  "start": 1182.12,
+  "duration": 2.84,
+  "text": "giving it to anyone and everyone to"
+ },
+ {
+  "start": 1183.6,
+  "duration": 4.12,
+  "text": "defend their security systems.\" Now,"
+ },
+ {
+  "start": 1184.96,
+  "duration": 4.12,
+  "text": "Apple very famously has never had kind"
+ },
+ {
+  "start": 1187.72,
+  "duration": 3.92,
+  "text": "of an operating system that has been"
+ },
+ {
+  "start": 1189.08,
+  "duration": 4.88,
+  "text": "largely hacked or exploited in that way"
+ },
+ {
+  "start": 1191.64,
+  "duration": 3.6,
+  "text": "and MIE is the defense system which"
+ },
+ {
+  "start": 1193.96,
+  "duration": 3.28,
+  "text": "we're referencing here that Cloud Mythos"
+ },
+ {
+  "start": 1195.24,
+  "duration": 3.72,
+  "text": "found an exploit for. Um I want to get"
+ },
+ {
+  "start": 1197.24,
+  "duration": 3.6,
+  "text": "into a few details about this because it"
+ },
+ {
+  "start": 1198.96,
+  "duration": 4.24,
+  "text": "it's a very unique story. So, basically"
+ },
+ {
+  "start": 1200.84,
+  "duration": 4.56,
+  "text": "Apple spent $2 billion"
+ },
+ {
+  "start": 1203.2,
+  "duration": 4.2,
+  "text": "collectively over the last 5 years"
+ },
+ {
+  "start": 1205.4,
+  "duration": 4.56,
+  "text": "building this defense system. And the"
+ },
+ {
+  "start": 1207.4,
+  "duration": 5.08,
+  "text": "irony is Mythos didn't actually uh"
+ },
+ {
+  "start": 1209.96,
+  "duration": 4.52,
+  "text": "exploit this system itself. It found a"
+ },
+ {
+  "start": 1212.48,
+  "duration": 5.36,
+  "text": "completely new attack vector which"
+ },
+ {
+  "start": 1214.48,
+  "duration": 5.44,
+  "text": "circumvented the entire thing. So, it"
+ },
+ {
+  "start": 1217.84,
+  "duration": 3.96,
+  "text": "found a new attack vector that humans"
+ },
+ {
+  "start": 1219.92,
+  "duration": 3.72,
+  "text": "themselves hadn't thought of. Uh it was"
+ },
+ {
+  "start": 1221.8,
+  "duration": 3.72,
+  "text": "a version of like poisoning the data"
+ },
+ {
+  "start": 1223.64,
+  "duration": 3.64,
+  "text": "that went through the memory which meant"
+ },
+ {
+  "start": 1225.52,
+  "duration": 3.28,
+  "text": "that it kind of like opened up a gap for"
+ },
+ {
+  "start": 1227.28,
+  "duration": 3.12,
+  "text": "them to be able to kind of like pull"
+ },
+ {
+  "start": 1228.8,
+  "duration": 3.88,
+  "text": "specific kernels. It gets very"
+ },
+ {
+  "start": 1230.4,
+  "duration": 5.08,
+  "text": "technically complex, but the point is it"
+ },
+ {
+  "start": 1232.68,
+  "duration": 6.12,
+  "text": "took 5 days, three people on a team,"
+ },
+ {
+  "start": 1235.48,
+  "duration": 6.24,
+  "text": "and $35,000 worth of API costs. Now, it"
+ },
+ {
+  "start": 1238.8,
+  "duration": 7.64,
+  "text": "was such an important exploit that the"
+ },
+ {
+  "start": 1241.72,
+  "duration": 7.56,
+  "text": "team printed the exploit onto 55 pages"
+ },
+ {
+  "start": 1246.44,
+  "duration": 4.6,
+  "text": "and walked it to the Apple HQ in San"
+ },
+ {
+  "start": 1249.28,
+  "duration": 3.68,
+  "text": "Francisco."
+ },
+ {
+  "start": 1251.04,
+  "duration": 3.52,
+  "text": ">> Because they couldn't risk putting it on"
+ },
+ {
+  "start": 1252.96,
+  "duration": 3.04,
+  "text": "a thumb drive or an email attachment and"
+ },
+ {
+  "start": 1254.56,
+  "duration": 2.92,
+  "text": "emailing it to them. That's how"
+ },
+ {
+  "start": 1256.0,
+  "duration": 2.88,
+  "text": "important it was. We're going analog"
+ },
+ {
+  "start": 1257.48,
+  "duration": 3.0,
+  "text": "just to kind of deliver this latest"
+ },
+ {
+  "start": 1258.88,
+  "duration": 3.84,
+  "text": "thing. So, the point I want to make here"
+ },
+ {
+  "start": 1260.48,
+  "duration": 4.16,
+  "text": "is that um the narrative is kind of"
+ },
+ {
+  "start": 1262.72,
+  "duration": 4.2,
+  "text": "flip-flopped between Mythos is like is"
+ },
+ {
+  "start": 1264.64,
+  "duration": 3.88,
+  "text": "it good? Is it not good? GPT-5.5 seems"
+ },
+ {
+  "start": 1266.92,
+  "duration": 3.48,
+  "text": "to be as good at coding and can do the"
+ },
+ {
+  "start": 1268.52,
+  "duration": 2.96,
+  "text": "same things. The answer is simply no."
+ },
+ {
+  "start": 1270.4,
+  "duration": 2.72,
+  "text": "There's a reason why the government has"
+ },
+ {
+  "start": 1271.48,
+  "duration": 3.76,
+  "text": "put a stop on it. There's a reason why a"
+ },
+ {
+  "start": 1273.12,
+  "duration": 3.72,
+  "text": "lot of these companies and partners have"
+ },
+ {
+  "start": 1275.24,
+  "duration": 2.84,
+  "text": "add some of their case studies and said"
+ },
+ {
+  "start": 1276.84,
+  "duration": 2.72,
+  "text": "like, \"Listen, this thing has found"
+ },
+ {
+  "start": 1278.08,
+  "duration": 3.04,
+  "text": "vulnerabilities that no other model has"
+ },
+ {
+  "start": 1279.56,
+  "duration": 3.04,
+  "text": "ever found.\" And so it walks the walk"
+ },
+ {
+  "start": 1281.12,
+  "duration": 3.6,
+  "text": "and I I just want to kind of point out"
+ },
+ {
+  "start": 1282.6,
+  "duration": 4.64,
+  "text": "that like we are probably closer to AGI"
+ },
+ {
+  "start": 1284.72,
+  "duration": 3.72,
+  "text": "than uh we give credit for. It's just"
+ },
+ {
+  "start": 1287.24,
+  "duration": 2.8,
+  "text": "appearing in different vectors and"
+ },
+ {
+  "start": 1288.44,
+  "duration": 2.16,
+  "text": "cybersecurity is the first one for it to"
+ },
+ {
+  "start": 1290.04,
+  "duration": 1.72,
+  "text": "do so."
+ },
+ {
+  "start": 1290.6,
+  "duration": 2.8,
+  "text": ">> Okay, so we have we're going to speed"
+ },
+ {
+  "start": 1291.76,
+  "duration": 3.36,
+  "text": "run the remaining topics of this"
+ },
+ {
+  "start": 1293.4,
+  "duration": 2.52,
+  "text": "starting with the China summit."
+ },
+ {
+  "start": 1295.12,
+  "duration": 2.56,
+  "text": ">> Now each of us I know you've been"
+ },
+ {
+  "start": 1295.92,
+  "duration": 3.28,
+  "text": "following the Chinese summit a lot."
+ },
+ {
+  "start": 1297.68,
+  "duration": 3.88,
+  "text": "There's a lot of updates that we have."
+ },
+ {
+  "start": 1299.2,
+  "duration": 4.2,
+  "text": "If you'll remember last week Elon,"
+ },
+ {
+  "start": 1301.56,
+  "duration": 3.76,
+  "text": "Jensen, and Donald Trump were all on Air"
+ },
+ {
+  "start": 1303.4,
+  "duration": 3.52,
+  "text": "Force One flying together along with a"
+ },
+ {
+  "start": 1305.32,
+  "duration": 3.8,
+  "text": "bunch of prominent business leaders."
+ },
+ {
+  "start": 1306.92,
+  "duration": 3.92,
+  "text": "Basically the leaders in every major"
+ },
+ {
+  "start": 1309.12,
+  "duration": 3.92,
+  "text": "economic sector in the United States."
+ },
+ {
+  "start": 1310.84,
+  "duration": 3.48,
+  "text": "They all converged into China to meet"
+ },
+ {
+  "start": 1313.04,
+  "duration": 2.6,
+  "text": "with Xi Jinping and the Chinese"
+ },
+ {
+  "start": 1314.32,
+  "duration": 3.2,
+  "text": "Communist Party to see what types of"
+ },
+ {
+  "start": 1315.64,
+  "duration": 3.16,
+  "text": "deals they could work out broadly"
+ },
+ {
+  "start": 1317.52,
+  "duration": 3.8,
+  "text": "throughout the economy but also"
+ },
+ {
+  "start": 1318.8,
+  "duration": 4.84,
+  "text": "specifically with AI and just this week"
+ },
+ {
+  "start": 1321.32,
+  "duration": 4.72,
+  "text": "we have some updates on how that went."
+ },
+ {
+  "start": 1323.64,
+  "duration": 4.4,
+  "text": "Yes. Okay, so this is a bit of a"
+ },
+ {
+  "start": 1326.04,
+  "duration": 4.48,
+  "text": "heartbreaking story but also it should"
+ },
+ {
+  "start": 1328.04,
+  "duration": 5.48,
+  "text": "be a concerning one especially for the"
+ },
+ {
+  "start": 1330.52,
+  "duration": 6.24,
+  "text": "rivalry between China and the US. So,"
+ },
+ {
+  "start": 1333.52,
+  "duration": 6.4,
+  "text": "one of the biggest pointers on the"
+ },
+ {
+  "start": 1336.76,
+  "duration": 7.84,
+  "text": "agenda when America visited was let's"
+ },
+ {
+  "start": 1339.92,
+  "duration": 6.92,
+  "text": "get China approved to buy American GPUs."
+ },
+ {
+  "start": 1344.6,
+  "duration": 4.12,
+  "text": "Now previously America banned China from"
+ },
+ {
+  "start": 1346.84,
+  "duration": 3.56,
+  "text": "buying these GPUs purely because they"
+ },
+ {
+  "start": 1348.72,
+  "duration": 3.0,
+  "text": "didn't want China to get ahead of the AI"
+ },
+ {
+  "start": 1350.4,
+  "duration": 3.64,
+  "text": "race. And so they've banned them for"
+ },
+ {
+  "start": 1351.72,
+  "duration": 4.96,
+  "text": "roughly like the last I want to say six"
+ },
+ {
+  "start": 1354.04,
+  "duration": 4.64,
+  "text": "months. Now Jensen Huang of Nvidia was"
+ },
+ {
+  "start": 1356.68,
+  "duration": 4.56,
+  "text": "hurting from this because China"
+ },
+ {
+  "start": 1358.68,
+  "duration": 4.04,
+  "text": "accounted for roughly 20% of profit"
+ },
+ {
+  "start": 1361.24,
+  "duration": 3.24,
+  "text": "which immediately got wiped out when"
+ },
+ {
+  "start": 1362.72,
+  "duration": 3.56,
+  "text": "Trump banned the entire thing. So he"
+ },
+ {
+  "start": 1364.48,
+  "duration": 3.48,
+  "text": "went on this trip with Trump. He was"
+ },
+ {
+  "start": 1366.28,
+  "duration": 3.84,
+  "text": "going to like negotiate and figure this"
+ },
+ {
+  "start": 1367.96,
+  "duration": 4.76,
+  "text": "out. And let me tell you, the news was"
+ },
+ {
+  "start": 1370.12,
+  "duration": 4.64,
+  "text": "really good. Breaking news, we have like"
+ },
+ {
+  "start": 1372.72,
+  "duration": 4.92,
+  "text": "unlocked the ability to sell GPUs to"
+ },
+ {
+  "start": 1374.76,
+  "duration": 5.32,
+  "text": "China except worry hit almost"
+ },
+ {
+  "start": 1377.64,
+  "duration": 4.84,
+  "text": "immediately which was Trump said, \"We've"
+ },
+ {
+  "start": 1380.08,
+  "duration": 4.52,
+  "text": "have it but uh China hasn't officially"
+ },
+ {
+  "start": 1382.48,
+  "duration": 4.28,
+  "text": "bought any of the Nvidia chips that"
+ },
+ {
+  "start": 1384.6,
+  "duration": 4.52,
+  "text": "we're offering to sell them. And then"
+ },
+ {
+  "start": 1386.76,
+  "duration": 5.52,
+  "text": "just yesterday, Jensen Huang confirmed"
+ },
+ {
+  "start": 1389.12,
+  "duration": 5.8,
+  "text": "that Nvidia has largely conceded China's"
+ },
+ {
+  "start": 1392.28,
+  "duration": 5.76,
+  "text": "AI chip market to Huawei, which is a"
+ },
+ {
+  "start": 1394.92,
+  "duration": 5.2,
+  "text": "Chinese company that since the 6 months"
+ },
+ {
+  "start": 1398.04,
+  "duration": 4.44,
+  "text": "that we banned them, have created their"
+ },
+ {
+  "start": 1400.12,
+  "duration": 5.0,
+  "text": "own bleeding-edge GPUs, which have now"
+ },
+ {
+  "start": 1402.48,
+  "duration": 5.8,
+  "text": "replaced the need for Nvidia GPUs. And"
+ },
+ {
+  "start": 1405.12,
+  "duration": 6.16,
+  "text": "the China uh government specifically put"
+ },
+ {
+  "start": 1408.28,
+  "duration": 6.28,
+  "text": "in a mandate, a doctrine, which said any"
+ },
+ {
+  "start": 1411.28,
+  "duration": 6.24,
+  "text": "superintelligent Chinese AI lab cannot"
+ },
+ {
+  "start": 1414.56,
+  "duration": 5.4,
+  "text": "use or operate on Nvidia's GPU stack."
+ },
+ {
+  "start": 1417.52,
+  "duration": 4.48,
+  "text": "They must use Chinese GPUs, and that has"
+ },
+ {
+  "start": 1419.96,
+  "duration": 3.92,
+  "text": "been a forcing function to get China"
+ },
+ {
+  "start": 1422.0,
+  "duration": 4.68,
+  "text": "up-to-date. Now, the reason why this is"
+ },
+ {
+  "start": 1423.88,
+  "duration": 4.36,
+  "text": "very harrowing and worrying is"
+ },
+ {
+  "start": 1426.68,
+  "duration": 3.56,
+  "text": "previously, America was ahead of the"
+ },
+ {
+  "start": 1428.24,
+  "duration": 3.92,
+  "text": "race for GPU infrastructure and having"
+ },
+ {
+  "start": 1430.24,
+  "duration": 4.0,
+  "text": "frontier models because they could train"
+ },
+ {
+  "start": 1432.16,
+  "duration": 4.16,
+  "text": "on their frontier GPU infrastructure."
+ },
+ {
+  "start": 1434.24,
+  "duration": 3.76,
+  "text": ">> Yeah. America still has the lead here,"
+ },
+ {
+  "start": 1436.32,
+  "duration": 3.76,
+  "text": "but China has caught up aggressively."
+ },
+ {
+  "start": 1438.0,
+  "duration": 4.44,
+  "text": "Whereas the gap was like pretty wide,"
+ },
+ {
+  "start": 1440.08,
+  "duration": 5.6,
+  "text": "it's now like very, very close, and"
+ },
+ {
+  "start": 1442.44,
+  "duration": 5.32,
+  "text": "China has the scale. They have all the"
+ },
+ {
+  "start": 1445.68,
+  "duration": 3.32,
+  "text": "lithium and uh substrate resources to"
+ },
+ {
+  "start": 1447.76,
+  "duration": 3.56,
+  "text": "build all this. They're rebuilding their"
+ },
+ {
+  "start": 1449.0,
+  "duration": 3.88,
+  "text": "own ASML, and they have all the energy"
+ },
+ {
+  "start": 1451.32,
+  "duration": 3.92,
+  "text": "in the world. In fact, three times more"
+ },
+ {
+  "start": 1452.88,
+  "duration": 4.2,
+  "text": "than America to power all these GPUs."
+ },
+ {
+  "start": 1455.24,
+  "duration": 3.24,
+  "text": "So, it's a concerning position to be in,"
+ },
+ {
+  "start": 1457.08,
+  "duration": 3.32,
+  "text": "especially since America is still"
+ },
+ {
+  "start": 1458.48,
+  "duration": 3.52,
+  "text": "catching up on energy and building data"
+ },
+ {
+  "start": 1460.4,
+  "duration": 3.44,
+  "text": "centers and all the stuff that China"
+ },
+ {
+  "start": 1462.0,
+  "duration": 3.8,
+  "text": "already has. So, that's why it's a bit"
+ },
+ {
+  "start": 1463.84,
+  "duration": 3.52,
+  "text": "of a sad story, to be honest."
+ },
+ {
+  "start": 1465.8,
+  "duration": 3.04,
+  "text": "Yeah, it's um it's tough. It's going to"
+ },
+ {
+  "start": 1467.36,
+  "duration": 2.56,
+  "text": "be interesting to see the further"
+ },
+ {
+  "start": 1468.84,
+  "duration": 3.48,
+  "text": "second-order effects that come from"
+ },
+ {
+  "start": 1469.92,
+  "duration": 4.52,
+  "text": "this. I hope they can figure it out. We"
+ },
+ {
+  "start": 1472.32,
+  "duration": 4.44,
+  "text": "have two more updates remaining. The"
+ },
+ {
+  "start": 1474.44,
+  "duration": 5.4,
+  "text": "first is an IPO that might surprise"
+ },
+ {
+  "start": 1476.76,
+  "duration": 6.32,
+  "text": "people on the timing. OpenAI may have an"
+ },
+ {
+  "start": 1479.84,
+  "duration": 4.32,
+  "text": "IPO filed as early as Friday. Wow. When"
+ },
+ {
+  "start": 1483.08,
+  "duration": 3.28,
+  "text": "you're listening to this, actually,"
+ },
+ {
+  "start": 1484.16,
+  "duration": 3.36,
+  "text": "there may be an S-1 for OpenAI, which is"
+ },
+ {
+  "start": 1486.36,
+  "duration": 2.8,
+  "text": "surprising because it feels like for"
+ },
+ {
+  "start": 1487.52,
+  "duration": 3.76,
+  "text": "SpaceX, we've kind of known it was"
+ },
+ {
+  "start": 1489.16,
+  "duration": 3.6,
+  "text": "coming for the last year or two. OpenAI,"
+ },
+ {
+  "start": 1491.28,
+  "duration": 3.4,
+  "text": "this is pretty soon for them, and you"
+ },
+ {
+  "start": 1492.76,
+  "duration": 4.36,
+  "text": "have to imagine there is this rush to"
+ },
+ {
+  "start": 1494.68,
+  "duration": 4.32,
+  "text": "get to the starting line because there"
+ },
+ {
+  "start": 1497.12,
+  "duration": 3.92,
+  "text": "is a tremendous amount of money that"
+ },
+ {
+  "start": 1499.0,
+  "duration": 3.68,
+  "text": "these IPOs are going to absorb and if"
+ },
+ {
+  "start": 1501.04,
+  "duration": 3.36,
+  "text": "you get there sooner odds are you will"
+ },
+ {
+  "start": 1502.68,
+  "duration": 3.64,
+  "text": "have more of an opportunity to absorb"
+ },
+ {
+  "start": 1504.4,
+  "duration": 4.0,
+  "text": "that money. Open AI is clearly taking"
+ },
+ {
+  "start": 1506.32,
+  "duration": 4.96,
+  "text": "advantage of this and they are seemingly"
+ },
+ {
+  "start": 1508.4,
+  "duration": 4.2,
+  "text": "going to try to go public very soon. If"
+ },
+ {
+  "start": 1511.28,
+  "duration": 2.72,
+  "text": "we get an S1 filing on Friday, that'd be"
+ },
+ {
+  "start": 1512.6,
+  "duration": 2.36,
+  "text": "pretty crazy. But what's exciting from"
+ },
+ {
+  "start": 1514.0,
+  "duration": 3.0,
+  "text": "this is we'll see a lot of the"
+ },
+ {
+  "start": 1514.96,
+  "duration": 3.16,
+  "text": "internals, we'll see and have a much"
+ },
+ {
+  "start": 1517.0,
+  "duration": 2.8,
+  "text": "better understanding of how Open AI"
+ },
+ {
+  "start": 1518.12,
+  "duration": 3.36,
+  "text": "works, what the priorities are, what the"
+ },
+ {
+  "start": 1519.8,
+  "duration": 3.12,
+  "text": "internal deal structures are. That's"
+ },
+ {
+  "start": 1521.48,
+  "duration": 3.08,
+  "text": "going to be really exciting. And then"
+ },
+ {
+  "start": 1522.92,
+  "duration": 3.6,
+  "text": "the final bit of news is on the other"
+ },
+ {
+  "start": 1524.56,
+  "duration": 3.64,
+  "text": "lab, the other main one that we talk"
+ },
+ {
+  "start": 1526.52,
+  "duration": 4.56,
+  "text": "about all the time, Anthropic. You'll"
+ },
+ {
+  "start": 1528.2,
+  "duration": 6.32,
+  "text": "note that this post has 26.1"
+ },
+ {
+  "start": 1531.08,
+  "duration": 6.0,
+  "text": "million views. That's like a tremendous"
+ },
+ {
+  "start": 1534.52,
+  "duration": 4.32,
+  "text": "amount of views for a post on someone"
+ },
+ {
+  "start": 1537.08,
+  "duration": 3.28,
+  "text": "announcing their new place of"
+ },
+ {
+  "start": 1538.84,
+  "duration": 3.2,
+  "text": "employment. So for those who aren't"
+ },
+ {
+  "start": 1540.36,
+  "duration": 3.8,
+  "text": "familiar, Andrej Karpathy, he is one of"
+ },
+ {
+  "start": 1542.04,
+  "duration": 4.4,
+  "text": "the godfathers of AI,"
+ },
+ {
+  "start": 1544.16,
+  "duration": 3.72,
+  "text": "co-founder of Open AI. He basically led"
+ },
+ {
+  "start": 1546.44,
+  "duration": 3.72,
+  "text": "the full self-driving program at Tesla"
+ },
+ {
+  "start": 1547.88,
+  "duration": 4.2,
+  "text": "for many years and then took a break to"
+ },
+ {
+  "start": 1550.16,
+  "duration": 4.0,
+  "text": "work on education, to work on his own"
+ },
+ {
+  "start": 1552.08,
+  "duration": 3.92,
+  "text": "little startup, but is now announcing"
+ },
+ {
+  "start": 1554.16,
+  "duration": 4.52,
+  "text": "the return and he is coming back to"
+ },
+ {
+  "start": 1556.0,
+  "duration": 4.0,
+  "text": "Anthropic. And from what I understand,"
+ },
+ {
+  "start": 1558.68,
+  "duration": 5.16,
+  "text": "he will be working at the R&D"
+ },
+ {
+  "start": 1560.0,
+  "duration": 6.48,
+  "text": "department, working on how to get Claude"
+ },
+ {
+  "start": 1563.84,
+  "duration": 4.48,
+  "text": "to make a better version of Claude and"
+ },
+ {
+  "start": 1566.48,
+  "duration": 2.96,
+  "text": "tighten that loop and improve things. So"
+ },
+ {
+  "start": 1568.32,
+  "duration": 2.84,
+  "text": "when I saw this news, I got very"
+ },
+ {
+  "start": 1569.44,
+  "duration": 3.28,
+  "text": "excited. We see the first supplies from"
+ },
+ {
+  "start": 1571.16,
+  "duration": 4.12,
+  "text": "Boris Turani, he's the guy who created"
+ },
+ {
+  "start": 1572.72,
+  "duration": 4.44,
+  "text": "Claude code. Um this seems like a huge"
+ },
+ {
+  "start": 1575.28,
+  "duration": 3.36,
+  "text": "win for Anthropic and I can't see it any"
+ },
+ {
+  "start": 1577.16,
+  "duration": 3.12,
+  "text": "other way. Because last week, I mean"
+ },
+ {
+  "start": 1578.64,
+  "duration": 3.6,
+  "text": "when you think about last week, Elon"
+ },
+ {
+  "start": 1580.28,
+  "duration": 3.56,
+  "text": "gave them his pledge of support by"
+ },
+ {
+  "start": 1582.24,
+  "duration": 3.52,
+  "text": "saying, \"Okay, Anthropic's actually"
+ },
+ {
+  "start": 1583.84,
+  "duration": 4.32,
+  "text": "doing this for good. Anthropic actually"
+ },
+ {
+  "start": 1585.76,
+  "duration": 3.44,
+  "text": "wants to do the right thing.\" And now"
+ },
+ {
+  "start": 1588.16,
+  "duration": 2.48,
+  "text": "this week we have Andrej Karpathy"
+ },
+ {
+  "start": 1589.2,
+  "duration": 2.12,
+  "text": "joining. This is like a huge couple of"
+ },
+ {
+  "start": 1590.64,
+  "duration": 3.64,
+  "text": "weeks for Anthropic."
+ },
+ {
+  "start": 1591.32,
+  "duration": 5.96,
+  "text": ">> There's a lot of crap that is spouted in"
+ },
+ {
+  "start": 1594.28,
+  "duration": 5.84,
+  "text": "the AI rivalry and the entire sector."
+ },
+ {
+  "start": 1597.28,
+  "duration": 5.48,
+  "text": "One of the best litmus tests is what"
+ },
+ {
+  "start": 1600.12,
+  "duration": 4.8,
+  "text": "Andrej Karpathy says about your company."
+ },
+ {
+  "start": 1602.76,
+  "duration": 3.68,
+  "text": "And there is no greater approval than"
+ },
+ {
+  "start": 1604.92,
+  "duration": 4.44,
+  "text": "Andrej Karpathy ditching what he's"
+ },
+ {
+  "start": 1606.44,
+  "duration": 4.28,
+  "text": "building to go work at your company. Um"
+ },
+ {
+  "start": 1609.36,
+  "duration": 2.96,
+  "text": "he's working in the R&D department as"
+ },
+ {
+  "start": 1610.72,
+  "duration": 3.4,
+  "text": "you said, specifically on reinforcement"
+ },
+ {
+  "start": 1612.32,
+  "duration": 4.44,
+  "text": "learning. Why I'm so bullish about this"
+ },
+ {
+  "start": 1614.12,
+  "duration": 4.6,
+  "text": "is he already built and made a prototype"
+ },
+ {
+  "start": 1616.76,
+  "duration": 3.52,
+  "text": "of this, the autonomous research project"
+ },
+ {
+  "start": 1618.72,
+  "duration": 3.44,
+  "text": "that he had, where he had a bunch of"
+ },
+ {
+  "start": 1620.28,
+  "duration": 4.2,
+  "text": "models basically kind of build a better"
+ },
+ {
+  "start": 1622.16,
+  "duration": 4.12,
+  "text": "version of itself whilst he slept. And"
+ },
+ {
+  "start": 1624.48,
+  "duration": 4.68,
+  "text": "the discovery that he had through"
+ },
+ {
+  "start": 1626.28,
+  "duration": 5.84,
+  "text": "running a few loops of this was the"
+ },
+ {
+  "start": 1629.16,
+  "duration": 4.72,
+  "text": "autonomous AAI agent had discovered new"
+ },
+ {
+  "start": 1632.12,
+  "duration": 3.96,
+  "text": "ways of training itself than Andrej"
+ },
+ {
+  "start": 1633.88,
+  "duration": 4.04,
+  "text": "Karpathy himself couldn't have thought"
+ },
+ {
+  "start": 1636.08,
+  "duration": 4.2,
+  "text": "of. And he's been in this game for over"
+ },
+ {
+  "start": 1637.92,
+  "duration": 3.76,
+  "text": "a decade at the top of his field. So,"
+ },
+ {
+  "start": 1640.28,
+  "duration": 3.12,
+  "text": "I'm very bullish for Anthropic in"
+ },
+ {
+  "start": 1641.68,
+  "duration": 3.84,
+  "text": "general. They've had an amazing week"
+ },
+ {
+  "start": 1643.4,
+  "duration": 3.36,
+  "text": "with signing this new compute deal,"
+ },
+ {
+  "start": 1645.52,
+  "duration": 2.88,
+  "text": "potentially turning profitable by the"
+ },
+ {
+  "start": 1646.76,
+  "duration": 3.32,
+  "text": "end of next month, and hiring one of the"
+ },
+ {
+  "start": 1648.4,
+  "duration": 3.6,
+  "text": "best guys in the entire world, my"
+ },
+ {
+  "start": 1650.08,
+  "duration": 3.2,
+  "text": "opinion only. Um it's been a great week"
+ },
+ {
+  "start": 1652.0,
+  "duration": 3.8,
+  "text": "for them, and obviously it's going to be"
+ },
+ {
+  "start": 1653.28,
+  "duration": 5.12,
+  "text": "a very big month in terms of like IPO"
+ },
+ {
+  "start": 1655.8,
+  "duration": 5.44,
+  "text": "filings and potentially a SpaceX IPO"
+ },
+ {
+  "start": 1658.4,
+  "duration": 4.64,
+  "text": "next month. So, that is all the news"
+ },
+ {
+  "start": 1661.24,
+  "duration": 4.76,
+  "text": "for this week. Uh three of the biggest"
+ },
+ {
+  "start": 1663.04,
+  "duration": 4.08,
+  "text": "deals signed um this week alone, and"
+ },
+ {
+  "start": 1666.0,
+  "duration": 3.76,
+  "text": "it's going to come into effect over the"
+ },
+ {
+  "start": 1667.12,
+  "duration": 5.16,
+  "text": "next couple of months. I can't get my"
+ },
+ {
+  "start": 1669.76,
+  "duration": 4.64,
+  "text": "head around the amount of capital that"
+ },
+ {
+  "start": 1672.28,
+  "duration": 3.28,
+  "text": "is going to be absorbed into this market"
+ },
+ {
+  "start": 1674.4,
+  "duration": 3.68,
+  "text": "that is going to come online through"
+ },
+ {
+  "start": 1675.56,
+  "duration": 4.04,
+  "text": "these like weird unlocks from SpaceX. It"
+ },
+ {
+  "start": 1678.08,
+  "duration": 3.08,
+  "text": "is going to be a crazy time in the"
+ },
+ {
+  "start": 1679.6,
+  "duration": 2.84,
+  "text": "market. Probably going to we probably"
+ },
+ {
+  "start": 1681.16,
+  "duration": 3.44,
+  "text": "need to do like an investment episode at"
+ },
+ {
+  "start": 1682.44,
+  "duration": 2.92,
+  "text": "some point, Josh. Excitement is"
+ },
+ {
+  "start": 1684.6,
+  "duration": 2.08,
+  "text": "guaranteed"
+ },
+ {
+  "start": 1685.36,
+  "duration": 3.32,
+  "text": ">> Yes. no matter what. There is going to"
+ },
+ {
+  "start": 1686.68,
+  "duration": 4.0,
+  "text": "be a lot of volatility, a lot of news, a"
+ },
+ {
+  "start": 1688.68,
+  "duration": 2.92,
+  "text": "lot of chaos, and I think this line from"
+ },
+ {
+  "start": 1690.68,
+  "duration": 2.44,
+  "text": "Andre"
+ },
+ {
+  "start": 1691.6,
+  "duration": 3.16,
+  "text": "Andre's post sums it up the best where"
+ },
+ {
+  "start": 1693.12,
+  "duration": 3.4,
+  "text": "he just says, \"I think the next few"
+ },
+ {
+  "start": 1694.76,
+  "duration": 4.32,
+  "text": "years at the frontier of LLMs will be"
+ },
+ {
+  "start": 1696.52,
+  "duration": 3.88,
+  "text": "especially formative.\" And that's that's"
+ },
+ {
+  "start": 1699.08,
+  "duration": 3.04,
+  "text": "years. That's not months. That's not"
+ },
+ {
+  "start": 1700.4,
+  "duration": 3.56,
+  "text": "weeks. This is going to play out over a"
+ },
+ {
+  "start": 1702.12,
+  "duration": 3.76,
+  "text": "long period of time. There's going to be"
+ },
+ {
+  "start": 1703.96,
+  "duration": 3.88,
+  "text": "a lot of volatility along the way, but"
+ },
+ {
+  "start": 1705.88,
+  "duration": 3.8,
+  "text": "the rate of acceleration just seems to"
+ },
+ {
+  "start": 1707.84,
+  "duration": 3.44,
+  "text": "continue to speed up, and that's what"
+ },
+ {
+  "start": 1709.68,
+  "duration": 3.24,
+  "text": "he's hellbent on doing. That's what all"
+ },
+ {
+  "start": 1711.28,
+  "duration": 3.0,
+  "text": "of the news is kind of focused on doing"
+ },
+ {
+  "start": 1712.92,
+  "duration": 2.84,
+  "text": "is just increasing the rate of"
+ },
+ {
+  "start": 1714.28,
+  "duration": 2.76,
+  "text": "acceleration, increasing the rate of"
+ },
+ {
+  "start": 1715.76,
+  "duration": 2.72,
+  "text": "intelligence, the amount of tokens we're"
+ },
+ {
+  "start": 1717.04,
+  "duration": 3.88,
+  "text": "able to generate. And it's all really"
+ },
+ {
+  "start": 1718.48,
+  "duration": 3.28,
+  "text": "exciting. So, that is [music] a week. If"
+ },
+ {
+  "start": 1720.92,
+  "duration": 2.6,
+  "text": "you've made it this far,"
+ },
+ {
+  "start": 1721.76,
+  "duration": 3.16,
+  "text": "congratulations. You're caught up on all"
+ },
+ {
+  "start": 1723.52,
+  "duration": 2.12,
+  "text": "of the news. Thank you so much for"
+ },
+ {
+  "start": 1724.92,
+  "duration": 1.92,
+  "text": "watching. If you [music] enjoyed the"
+ },
+ {
+  "start": 1725.64,
+  "duration": 2.88,
+  "text": "episode, don't forget to share it with a"
+ },
+ {
+  "start": 1726.84,
+  "duration": 3.88,
+  "text": "friend. Don't forget to leave a comment"
+ },
+ {
+  "start": 1728.52,
+  "duration": 3.2,
+  "text": "if you enjoyed. Subscribe. Give us"
+ },
+ {
+  "start": 1730.72,
+  "duration": 2.44,
+  "text": "five-star rating on your favorite"
+ },
+ {
+  "start": 1731.72,
+  "duration": 3.32,
+  "text": "podcast player. And without [music]"
+ },
+ {
+  "start": 1733.16,
+  "duration": 4.92,
+  "text": "further ado, we will see you guys next"
+ },
+ {
+  "start": 1735.04,
+  "duration": 3.04,
+  "text": "week. See you guys."
+ },
+ {
+  "start": 1738.389,
+  "duration": 2.02,
+  "text": ">> [music]"
+ }
+]

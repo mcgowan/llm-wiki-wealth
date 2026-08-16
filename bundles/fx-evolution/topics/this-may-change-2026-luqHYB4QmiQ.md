@@ -60,3 +60,4 @@ The channel enters 2026 macro-bullish but short-term conservative: the January s
 - [This Is A Big Deal…](/topics/this-is-a-big-deal-Fil-NmUgY9Q.md) — continuation — early Oracle CDS widening becomes a full blowout
 - [Wall Street Are Back At It Again...](/topics/wall-street-are-back-at-it-again-XfhT8pB1RZY.md) — continuation — failed Santa rally resolves into positive first five days
 - [Wall Street Sets The Trap…](/topics/wall-street-sets-the-trap-ZpHf0XTeS74.md) — outcome — junk-spread complacency breaks with high-yield spikes to new highs
+- [What to watch in the bond market](../../theses/topics/what-to-watch-in-the-bond-market.md) — synthesis — this episode is a source for the thesis

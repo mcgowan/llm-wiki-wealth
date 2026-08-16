@@ -1,0 +1,3112 @@
+[
+ {
+  "start": 0.0,
+  "duration": 3.68,
+  "text": "So, it's been another milestone year for"
+ },
+ {
+  "start": 1.28,
+  "duration": 4.0,
+  "text": "SpaceX so far. We're making great"
+ },
+ {
+  "start": 3.68,
+  "duration": 3.64,
+  "text": "progress developing"
+ },
+ {
+  "start": 5.28,
+  "duration": 4.4,
+  "text": "a fully and rapidly reusable reliable"
+ },
+ {
+  "start": 7.32,
+  "duration": 3.96,
+  "text": "rocket with Starship."
+ },
+ {
+  "start": 9.68,
+  "duration": 4.92,
+  "text": "We're connecting in millions more people"
+ },
+ {
+  "start": 11.28,
+  "duration": 5.32,
+  "text": "globally across 170 markets with fast"
+ },
+ {
+  "start": 14.6,
+  "duration": 4.36,
+  "text": "reliable Starlink internet."
+ },
+ {
+  "start": 16.6,
+  "duration": 4.24,
+  "text": "We're building AI compute capacity at"
+ },
+ {
+  "start": 18.96,
+  "duration": 3.24,
+  "text": "scale faster than anyone else, we"
+ },
+ {
+  "start": 20.84,
+  "duration": 3.04,
+  "text": "believe."
+ },
+ {
+  "start": 22.2,
+  "duration": 3.52,
+  "text": "And we're significantly improving our AI"
+ },
+ {
+  "start": 23.88,
+  "duration": 3.36,
+  "text": "models, most notably with the release of"
+ },
+ {
+  "start": 25.72,
+  "duration": 3.88,
+  "text": "Grok 1.5"
+ },
+ {
+  "start": 27.24,
+  "duration": 5.359,
+  "text": "last month. And now I'll I'll dive into"
+ },
+ {
+  "start": 29.6,
+  "duration": 5.04,
+  "text": "each of those topics separately."
+ },
+ {
+  "start": 32.599,
+  "duration": 5.081,
+  "text": "So, with Starship, we completed two"
+ },
+ {
+  "start": 34.64,
+  "duration": 5.92,
+  "text": "successful flights of Starship B3 in the"
+ },
+ {
+  "start": 37.68,
+  "duration": 4.68,
+  "text": "past 90 days. Flight 13 demonstrated"
+ },
+ {
+  "start": 40.56,
+  "duration": 3.52,
+  "text": "core capabilities necessary to achieve"
+ },
+ {
+  "start": 42.36,
+  "duration": 3.44,
+  "text": "an orbital mission and return to"
+ },
+ {
+  "start": 44.08,
+  "duration": 3.4,
+  "text": "Starbase for catch."
+ },
+ {
+  "start": 45.8,
+  "duration": 5.0,
+  "text": "And on flight 14 will be our first"
+ },
+ {
+  "start": 47.48,
+  "duration": 4.88,
+  "text": "flight to fly our version 3"
+ },
+ {
+  "start": 50.8,
+  "duration": 4.6,
+  "text": "Starlink satellites, our communication"
+ },
+ {
+  "start": 52.36,
+  "duration": 4.16,
+  "text": "satellites, to operational orbit."
+ },
+ {
+  "start": 55.4,
+  "duration": 3.2,
+  "text": "We"
+ },
+ {
+  "start": 56.52,
+  "duration": 5.04,
+  "text": "we'll try to actually catch the first"
+ },
+ {
+  "start": 58.6,
+  "duration": 3.88,
+  "text": "and the second stage of Starlink B3 this"
+ },
+ {
+  "start": 61.56,
+  "duration": 2.84,
+  "text": "year."
+ },
+ {
+  "start": 62.48,
+  "duration": 3.8,
+  "text": "And we could possibly catch the ship as"
+ },
+ {
+  "start": 64.4,
+  "duration": 4.16,
+  "text": "soon as the next flight. And it's it's"
+ },
+ {
+  "start": 66.28,
+  "duration": 4.32,
+  "text": "difficult to actually"
+ },
+ {
+  "start": 68.56,
+  "duration": 4.72,
+  "text": "explain to most people just the the"
+ },
+ {
+  "start": 70.6,
+  "duration": 3.48,
+  "text": "incredible significance of Starship."
+ },
+ {
+  "start": 73.28,
+  "duration": 2.28,
+  "text": "And"
+ },
+ {
+  "start": 74.08,
+  "duration": 3.64,
+  "text": "I think perhaps describing it in terms"
+ },
+ {
+  "start": 75.56,
+  "duration": 5.16,
+  "text": "of tonnage to orbit is"
+ },
+ {
+  "start": 77.72,
+  "duration": 4.28,
+  "text": "a good way to appreciate the magnitude"
+ },
+ {
+  "start": 80.72,
+  "duration": 2.96,
+  "text": "of of"
+ },
+ {
+  "start": 82.0,
+  "duration": 3.88,
+  "text": "the impact Starship will have on the"
+ },
+ {
+  "start": 83.68,
+  "duration": 3.4,
+  "text": "future of civilization."
+ },
+ {
+  "start": 85.88,
+  "duration": 4.88,
+  "text": "So,"
+ },
+ {
+  "start": 87.08,
+  "duration": 8.84,
+  "text": "and right now we deliver call it roughly"
+ },
+ {
+  "start": 90.76,
+  "duration": 7.48,
+  "text": "2,500 tons a year to orbit via Falcon."
+ },
+ {
+  "start": 95.92,
+  "duration": 4.04,
+  "text": "And this is a this is a big number by"
+ },
+ {
+  "start": 98.24,
+  "duration": 5.24,
+  "text": "normal standards. The rest of the world,"
+ },
+ {
+  "start": 99.96,
+  "duration": 5.6,
+  "text": "I think, delivers around 300 tons."
+ },
+ {
+  "start": 103.48,
+  "duration": 5.92,
+  "text": "So, we deliver"
+ },
+ {
+  "start": 105.56,
+  "duration": 6.76,
+  "text": "you know, 80 to 90% of total Earth mass"
+ },
+ {
+  "start": 109.4,
+  "duration": 4.68,
+  "text": "to orbit per year with with Falcon."
+ },
+ {
+  "start": 112.32,
+  "duration": 3.32,
+  "text": "Now, with with Starship, our"
+ },
+ {
+  "start": 114.08,
+  "duration": 3.2,
+  "text": "aspirations, and I think we will achieve"
+ },
+ {
+  "start": 115.64,
+  "duration": 3.28,
+  "text": "these aspirations"
+ },
+ {
+  "start": 117.28,
+  "duration": 2.84,
+  "text": "are to"
+ },
+ {
+  "start": 118.92,
+  "duration": 3.32,
+  "text": "deliver"
+ },
+ {
+  "start": 120.12,
+  "duration": 3.08,
+  "text": "well over a million tons to orbit per"
+ },
+ {
+  "start": 122.24,
+  "duration": 3.16,
+  "text": "year"
+ },
+ {
+  "start": 123.2,
+  "duration": 4.839,
+  "text": "and probably ultimately"
+ },
+ {
+  "start": 125.4,
+  "duration": 4.88,
+  "text": "10 million tons per year."
+ },
+ {
+  "start": 128.039,
+  "duration": 3.881,
+  "text": "So that this is this is not like if you"
+ },
+ {
+  "start": 130.28,
+  "duration": 4.04,
+  "text": "had a chart"
+ },
+ {
+  "start": 131.92,
+  "duration": 4.36,
+  "text": "where you plotted things you would need"
+ },
+ {
+  "start": 134.32,
+  "duration": 4.24,
+  "text": "a very very big table to put the chart"
+ },
+ {
+  "start": 136.28,
+  "duration": 3.36,
+  "text": "on to see"
+ },
+ {
+  "start": 138.56,
+  "duration": 3.36,
+  "text": "to even"
+ },
+ {
+  "start": 139.64,
+  "duration": 3.76,
+  "text": "see any of our competitors on that chart"
+ },
+ {
+  "start": 141.92,
+  "duration": 3.12,
+  "text": "and to make it"
+ },
+ {
+  "start": 143.4,
+  "duration": 4.16,
+  "text": "so our next biggest competitor was one"
+ },
+ {
+  "start": 145.04,
+  "duration": 4.16,
+  "text": "pixel high on the bar chart."
+ },
+ {
+  "start": 147.56,
+  "duration": 5.28,
+  "text": "You would still need a very big bar"
+ },
+ {
+  "start": 149.2,
+  "duration": 4.92,
+  "text": "chart to represent the SpaceX Starship"
+ },
+ {
+  "start": 152.84,
+  "duration": 2.36,
+  "text": "vehicle."
+ },
+ {
+  "start": 154.12,
+  "duration": 3.36,
+  "text": "And and it's worth noting that we"
+ },
+ {
+  "start": 155.2,
+  "duration": 4.8,
+  "text": "actually here encourage our competitors"
+ },
+ {
+  "start": 157.48,
+  "duration": 4.08,
+  "text": "to copy us. We do nothing to slow them"
+ },
+ {
+  "start": 160.0,
+  "duration": 4.16,
+  "text": "down. We actually launch competing"
+ },
+ {
+  "start": 161.56,
+  "duration": 4.68,
+  "text": "satellite constellations at fair prices,"
+ },
+ {
+  "start": 164.16,
+  "duration": 4.24,
+  "text": "the same price we charge everyone."
+ },
+ {
+  "start": 166.24,
+  "duration": 4.4,
+  "text": "So we we we do encourage our competitors"
+ },
+ {
+  "start": 168.4,
+  "duration": 4.8,
+  "text": "to copy us, but it's quite difficult to"
+ },
+ {
+  "start": 170.64,
+  "duration": 4.28,
+  "text": "copy something like Starship."
+ },
+ {
+  "start": 173.2,
+  "duration": 4.4,
+  "text": "But we we don't we"
+ },
+ {
+  "start": 174.92,
+  "duration": 3.8,
+  "text": "you know, use patents as"
+ },
+ {
+  "start": 177.6,
+  "duration": 3.0,
+  "text": "you know,"
+ },
+ {
+  "start": 178.72,
+  "duration": 3.2,
+  "text": "sort of a land mine exercise to stop"
+ },
+ {
+  "start": 180.6,
+  "duration": 2.4,
+  "text": "people from copying us. We actively"
+ },
+ {
+  "start": 181.92,
+  "duration": 2.64,
+  "text": "encourage it."
+ },
+ {
+  "start": 183.0,
+  "duration": 2.8,
+  "text": "So"
+ },
+ {
+  "start": 184.56,
+  "duration": 3.679,
+  "text": "anyways, but when you think about it in"
+ },
+ {
+  "start": 185.8,
+  "duration": 4.64,
+  "text": "that you know, go from"
+ },
+ {
+  "start": 188.239,
+  "duration": 4.041,
+  "text": "2,500 tons a year to"
+ },
+ {
+  "start": 190.44,
+  "duration": 3.92,
+  "text": "you know, a million potentially 10"
+ },
+ {
+  "start": 192.28,
+  "duration": 3.08,
+  "text": "million tons per year. It's it's really"
+ },
+ {
+  "start": 194.36,
+  "duration": 3.12,
+  "text": "a pro"
+ },
+ {
+  "start": 195.36,
+  "duration": 3.92,
+  "text": "ridiculously profound difference."
+ },
+ {
+  "start": 197.48,
+  "duration": 3.72,
+  "text": "Regarding Starlink"
+ },
+ {
+  "start": 199.28,
+  "duration": 4.32,
+  "text": "it's also worth"
+ },
+ {
+  "start": 201.2,
+  "duration": 3.44,
+  "text": "just noting that the Starlink V3"
+ },
+ {
+  "start": 203.6,
+  "duration": 2.84,
+  "text": "satellite"
+ },
+ {
+  "start": 204.64,
+  "duration": 4.48,
+  "text": "is about an order of magnitude more"
+ },
+ {
+  "start": 206.44,
+  "duration": 4.64,
+  "text": "capable than the Starlink V2 satellite,"
+ },
+ {
+  "start": 209.12,
+  "duration": 3.399,
+  "text": "which is was already a very capable"
+ },
+ {
+  "start": 211.08,
+  "duration": 4.36,
+  "text": "satellite."
+ },
+ {
+  "start": 212.519,
+  "duration": 4.681,
+  "text": "And and we expect launch"
+ },
+ {
+  "start": 215.44,
+  "duration": 3.76,
+  "text": "about an order of magnitude more"
+ },
+ {
+  "start": 217.2,
+  "duration": 3.2,
+  "text": "Starlink V3 satellites."
+ },
+ {
+  "start": 219.2,
+  "duration": 2.68,
+  "text": "So"
+ },
+ {
+  "start": 220.4,
+  "duration": 3.72,
+  "text": "that that would mean"
+ },
+ {
+  "start": 221.88,
+  "duration": 4.96,
+  "text": "a roughly two order of magnitude"
+ },
+ {
+  "start": 224.12,
+  "duration": 5.839,
+  "text": "increase in the delivered bandwidth."
+ },
+ {
+  "start": 226.84,
+  "duration": 5.24,
+  "text": "Even if our monetization per bit"
+ },
+ {
+  "start": 229.959,
+  "duration": 4.561,
+  "text": "dropped by a factor of 10, that would"
+ },
+ {
+  "start": 232.08,
+  "duration": 4.08,
+  "text": "still mean a 10x increase in the revenue"
+ },
+ {
+  "start": 234.52,
+  "duration": 2.52,
+  "text": "of Starlink."
+ },
+ {
+  "start": 236.16,
+  "duration": 3.96,
+  "text": "So, I think people are really"
+ },
+ {
+  "start": 237.04,
+  "duration": 4.8,
+  "text": "underestimating Starlink here. So,"
+ },
+ {
+  "start": 240.12,
+  "duration": 3.24,
+  "text": "this is a"
+ },
+ {
+  "start": 241.84,
+  "duration": 2.64,
+  "text": "This is a big deal. It's kind of hard"
+ },
+ {
+  "start": 243.36,
+  "duration": 3.32,
+  "text": "for people to wrap their minds around"
+ },
+ {
+  "start": 244.48,
+  "duration": 4.8,
+  "text": "this, but it's not out of the question"
+ },
+ {
+  "start": 246.68,
+  "duration": 6.2,
+  "text": "that at some point Starlink will deliver"
+ },
+ {
+  "start": 249.28,
+  "duration": 4.92,
+  "text": "a majority of the world's internet."
+ },
+ {
+  "start": 252.88,
+  "duration": 3.12,
+  "text": "At least in countries where we're"
+ },
+ {
+  "start": 254.2,
+  "duration": 3.56,
+  "text": "allowed to operate, which is the vast"
+ },
+ {
+  "start": 256.0,
+  "duration": 4.32,
+  "text": "majority of countries. Um"
+ },
+ {
+  "start": 257.76,
+  "duration": 4.64,
+  "text": "so, this is a you know, or bear in mind,"
+ },
+ {
+  "start": 260.32,
+  "duration": 4.8,
+  "text": "and it's not in the infinite future."
+ },
+ {
+  "start": 262.4,
+  "duration": 6.48,
+  "text": "It's you know, less than 10 years."
+ },
+ {
+  "start": 265.12,
+  "duration": 5.52,
+  "text": "So, and and with the advent of AI and"
+ },
+ {
+  "start": 268.88,
+  "duration": 3.0,
+  "text": "humanoid robotics and"
+ },
+ {
+  "start": 270.64,
+  "duration": 3.44,
+  "text": "you know, vehicle robotics and just a"
+ },
+ {
+  "start": 271.88,
+  "duration": 4.24,
+  "text": "massive number of robots, the appetite"
+ },
+ {
+  "start": 274.08,
+  "duration": 3.96,
+  "text": "for bandwidth will be much greater than"
+ },
+ {
+  "start": 276.12,
+  "duration": 2.92,
+  "text": "it has been in the past. You think of a"
+ },
+ {
+  "start": 278.04,
+  "duration": 4.04,
+  "text": "human"
+ },
+ {
+  "start": 279.04,
+  "duration": 5.6,
+  "text": "consuming perhaps or producing perhaps"
+ },
+ {
+  "start": 282.08,
+  "duration": 5.0,
+  "text": "about a few hundred bits per second of"
+ },
+ {
+  "start": 284.64,
+  "duration": 3.48,
+  "text": "output. And and actually the average"
+ },
+ {
+  "start": 287.08,
+  "duration": 3.12,
+  "text": "human is"
+ },
+ {
+  "start": 288.12,
+  "duration": 3.76,
+  "text": "outputting less than one bit per second"
+ },
+ {
+  "start": 290.2,
+  "duration": 4.28,
+  "text": "over the course of of a day, which is"
+ },
+ {
+  "start": 291.88,
+  "duration": 4.92,
+  "text": "86,400 seconds."
+ },
+ {
+  "start": 294.48,
+  "duration": 4.8,
+  "text": "Now, computers"
+ },
+ {
+  "start": 296.8,
+  "duration": 5.28,
+  "text": "you know, can easily do billions of bits"
+ },
+ {
+  "start": 299.28,
+  "duration": 5.0,
+  "text": "per second continuously over over a"
+ },
+ {
+  "start": 302.08,
+  "duration": 4.24,
+  "text": "24-hour period. So, this is why I I"
+ },
+ {
+  "start": 304.28,
+  "duration": 4.12,
+  "text": "would expect the appetite for bandwidth"
+ },
+ {
+  "start": 306.32,
+  "duration": 4.28,
+  "text": "to grow dramatically with the growth of"
+ },
+ {
+  "start": 308.4,
+  "duration": 3.68,
+  "text": "AI and robotics."
+ },
+ {
+  "start": 310.6,
+  "duration": 3.04,
+  "text": "And and really I think Starlink is the"
+ },
+ {
+  "start": 312.08,
+  "duration": 4.32,
+  "text": "only thing that can actually"
+ },
+ {
+  "start": 313.64,
+  "duration": 5.56,
+  "text": "service that bandwidth. Regarding AI,"
+ },
+ {
+  "start": 316.4,
+  "duration": 5.68,
+  "text": "we're making rapid progress on"
+ },
+ {
+  "start": 319.2,
+  "duration": 6.96,
+  "text": "on Grok. Grok 4.5 was a huge"
+ },
+ {
+  "start": 322.08,
+  "duration": 6.92,
+  "text": "improvement, and we have Grok 4.6 coming"
+ },
+ {
+  "start": 326.16,
+  "duration": 5.8,
+  "text": "out probably next week. And then Grok"
+ },
+ {
+  "start": 329.0,
+  "duration": 4.76,
+  "text": "4.7 is"
+ },
+ {
+  "start": 331.96,
+  "duration": 4.84,
+  "text": "about three or four weeks from today."
+ },
+ {
+  "start": 333.76,
+  "duration": 5.92,
+  "text": "And we expect the cadence of AI"
+ },
+ {
+  "start": 336.8,
+  "duration": 5.68,
+  "text": "development to improve dramatically."
+ },
+ {
+  "start": 339.68,
+  "duration": 3.72,
+  "text": "And then with with Grok 5, which should"
+ },
+ {
+  "start": 342.48,
+  "duration": 2.64,
+  "text": "be"
+ },
+ {
+  "start": 343.4,
+  "duration": 4.2,
+  "text": "out before the end of this year, we We"
+ },
+ {
+  "start": 345.12,
+  "duration": 4.48,
+  "text": "be incorporating the entire corpus of"
+ },
+ {
+  "start": 347.6,
+  "duration": 2.88,
+  "text": "SpaceX data. Basically, all the data"
+ },
+ {
+  "start": 349.6,
+  "duration": 2.68,
+  "text": "that"
+ },
+ {
+  "start": 350.48,
+  "duration": 3.68,
+  "text": "SpaceX has ever"
+ },
+ {
+  "start": 352.28,
+  "duration": 3.56,
+  "text": "produced, which is a tremendous amount"
+ },
+ {
+  "start": 354.16,
+  "duration": 4.2,
+  "text": "over the course of a quarter century,"
+ },
+ {
+  "start": 355.84,
+  "duration": 4.0,
+  "text": "will be incorporated into Grok training."
+ },
+ {
+  "start": 358.36,
+  "duration": 3.08,
+  "text": "And we we think this will make Grok by"
+ },
+ {
+  "start": 359.84,
+  "duration": 3.48,
+  "text": "far the best engineer."
+ },
+ {
+  "start": 361.44,
+  "duration": 3.96,
+  "text": "In addition, of course, we are providing"
+ },
+ {
+  "start": 363.32,
+  "duration": 3.68,
+  "text": "compute to others."
+ },
+ {
+  "start": 365.4,
+  "duration": 4.2,
+  "text": "And we are"
+ },
+ {
+  "start": 367.0,
+  "duration": 4.32,
+  "text": "we are building and deploying compute I"
+ },
+ {
+  "start": 369.6,
+  "duration": 3.8,
+  "text": "think faster Our rate of growth"
+ },
+ {
+  "start": 371.32,
+  "duration": 4.28,
+  "text": "certainly is faster than anyone else."
+ },
+ {
+  "start": 373.4,
+  "duration": 4.4,
+  "text": "And our efficiency of compute deployment"
+ },
+ {
+  "start": 375.6,
+  "duration": 4.6,
+  "text": "I think is also the highest."
+ },
+ {
+  "start": 377.8,
+  "duration": 6.68,
+  "text": "So we we expect to end this year with"
+ },
+ {
+  "start": 380.2,
+  "duration": 7.48,
+  "text": "over 2 GW of compute. And"
+ },
+ {
+  "start": 384.48,
+  "duration": 5.0,
+  "text": "probably our cumulative compute online"
+ },
+ {
+  "start": 387.68,
+  "duration": 5.239,
+  "text": "by the end of next year"
+ },
+ {
+  "start": 389.48,
+  "duration": 5.8,
+  "text": "will be several times higher. So it it"
+ },
+ {
+  "start": 392.919,
+  "duration": 4.921,
+  "text": "you know, it may"
+ },
+ {
+  "start": 395.28,
+  "duration": 4.48,
+  "text": "let's say be closer to 10 GW of compute"
+ },
+ {
+  "start": 397.84,
+  "duration": 3.52,
+  "text": "than 5 GW of compute is a way to think"
+ },
+ {
+  "start": 399.76,
+  "duration": 3.0,
+  "text": "about it."
+ },
+ {
+  "start": 401.36,
+  "duration": 4.28,
+  "text": "And going forward, we've decided to"
+ },
+ {
+  "start": 402.76,
+  "duration": 4.8,
+  "text": "build exclusively on Nvidia"
+ },
+ {
+  "start": 405.64,
+  "duration": 4.32,
+  "text": "because we think the"
+ },
+ {
+  "start": 407.56,
+  "duration": 4.28,
+  "text": "the Bear Rubin architecture is is the"
+ },
+ {
+  "start": 409.96,
+  "duration": 3.959,
+  "text": "best architecture. We think it's the"
+ },
+ {
+  "start": 411.84,
+  "duration": 4.64,
+  "text": "best AI computer."
+ },
+ {
+  "start": 413.919,
+  "duration": 4.281,
+  "text": "And and we greatly value our close"
+ },
+ {
+  "start": 416.48,
+  "duration": 5.24,
+  "text": "cooperation and partnership on many"
+ },
+ {
+  "start": 418.2,
+  "duration": 5.0,
+  "text": "levels with Nvidia. So"
+ },
+ {
+  "start": 421.72,
+  "duration": 3.12,
+  "text": "we're we're exclusive to Nvidia. And"
+ },
+ {
+  "start": 423.2,
+  "duration": 2.84,
+  "text": "this new capacity coming online will"
+ },
+ {
+  "start": 424.84,
+  "duration": 2.72,
+  "text": "obviously further benefit the"
+ },
+ {
+  "start": 426.04,
+  "duration": 3.96,
+  "text": "development of Grok"
+ },
+ {
+  "start": 427.56,
+  "duration": 5.0,
+  "text": "as well our Corsair acquisition, which"
+ },
+ {
+  "start": 430.0,
+  "duration": 3.919,
+  "text": "should close quite soon. I think we've"
+ },
+ {
+  "start": 432.56,
+  "duration": 3.359,
+  "text": "we're through almost all of the"
+ },
+ {
+  "start": 433.919,
+  "duration": 5.161,
+  "text": "regulatory hurdles."
+ },
+ {
+  "start": 435.919,
+  "duration": 5.521,
+  "text": "And then with respect to the Star Mind"
+ },
+ {
+  "start": 439.08,
+  "duration": 3.64,
+  "text": "Bear Rubin NVL72"
+ },
+ {
+  "start": 441.44,
+  "duration": 4.12,
+  "text": "computer,"
+ },
+ {
+  "start": 442.72,
+  "duration": 5.52,
+  "text": "this is not some sort of"
+ },
+ {
+  "start": 445.56,
+  "duration": 5.72,
+  "text": "far future distant thing. We expect to"
+ },
+ {
+  "start": 448.24,
+  "duration": 5.24,
+  "text": "start launching these next year."
+ },
+ {
+  "start": 451.28,
+  "duration": 4.68,
+  "text": "And we think the design of"
+ },
+ {
+  "start": 453.48,
+  "duration": 2.48,
+  "text": "the"
+ },
+ {
+  "start": 456.04,
+  "duration": 4.0,
+  "text": "NVL72 VR"
+ },
+ {
+  "start": 458.28,
+  "duration": 4.28,
+  "text": "computer is"
+ },
+ {
+  "start": 460.04,
+  "duration": 5.6,
+  "text": "a much better design than is typical"
+ },
+ {
+  "start": 462.56,
+  "duration": 5.6,
+  "text": "that that say having a standard rack"
+ },
+ {
+  "start": 465.64,
+  "duration": 4.48,
+  "text": "rack style design. And so, we expect"
+ },
+ {
+  "start": 468.16,
+  "duration": 3.88,
+  "text": "actually to deploy this on the ground as"
+ },
+ {
+  "start": 470.12,
+  "duration": 3.52,
+  "text": "well as in orbit."
+ },
+ {
+  "start": 472.04,
+  "duration": 5.24,
+  "text": "Because we think it's going to be a"
+ },
+ {
+  "start": 473.64,
+  "duration": 5.4,
+  "text": "radical simplification of the normal"
+ },
+ {
+  "start": 477.28,
+  "duration": 3.84,
+  "text": "NBL 72 rack."
+ },
+ {
+  "start": 479.04,
+  "duration": 3.92,
+  "text": "It will cost less. It'll"
+ },
+ {
+  "start": 481.12,
+  "duration": 3.04,
+  "text": "be more effective. And so, if we're"
+ },
+ {
+  "start": 482.96,
+  "duration": 3.08,
+  "text": "going to put it in space, we want to put"
+ },
+ {
+  "start": 484.16,
+  "duration": 3.52,
+  "text": "it on the ground. In conclusion, the"
+ },
+ {
+  "start": 486.04,
+  "duration": 2.76,
+  "text": "SpaceX team is solving some of the"
+ },
+ {
+  "start": 487.68,
+  "duration": 2.96,
+  "text": "hardest engineering problems in the"
+ },
+ {
+  "start": 488.8,
+  "duration": 3.52,
+  "text": "history of humanity."
+ },
+ {
+  "start": 490.64,
+  "duration": 4.08,
+  "text": "And and we're suc- I think the team is"
+ },
+ {
+  "start": 492.32,
+  "duration": 3.64,
+  "text": "succeeding because I think we've got,"
+ },
+ {
+  "start": 494.72,
+  "duration": 3.32,
+  "text": "you know,"
+ },
+ {
+  "start": 495.96,
+  "duration": 5.24,
+  "text": "in a lot of ways the the smartest and"
+ },
+ {
+  "start": 498.04,
+  "duration": 5.64,
+  "text": "most dedicated team of of humans that"
+ },
+ {
+  "start": 501.2,
+  "duration": 3.36,
+  "text": "has ever existed. I'm incredibly proud"
+ },
+ {
+  "start": 503.68,
+  "duration": 3.239,
+  "text": "to"
+ },
+ {
+  "start": 504.56,
+  "duration": 3.84,
+  "text": "work with such a team and"
+ },
+ {
+  "start": 506.919,
+  "duration": 3.601,
+  "text": "and I'd like to thank the team for their"
+ },
+ {
+  "start": 508.4,
+  "duration": 4.12,
+  "text": "incredible hard work."
+ },
+ {
+  "start": 510.52,
+  "duration": 3.6,
+  "text": "And and also thank you to investors who"
+ },
+ {
+  "start": 512.52,
+  "duration": 4.36,
+  "text": "have supported us along the way. In"
+ },
+ {
+  "start": 514.12,
+  "duration": 3.96,
+  "text": "order to secure a large amount of"
+ },
+ {
+  "start": 516.88,
+  "duration": 3.279,
+  "text": "enterprise revenue, you have to"
+ },
+ {
+  "start": 518.08,
+  "duration": 4.48,
+  "text": "demonstrate and and very high"
+ },
+ {
+  "start": 520.159,
+  "duration": 4.041,
+  "text": "reliability, very high uptime. And in"
+ },
+ {
+  "start": 522.56,
+  "duration": 3.16,
+  "text": "the early days, Starlink did not have"
+ },
+ {
+  "start": 524.2,
+  "duration": 2.76,
+  "text": "high uptime. And there's a lot of"
+ },
+ {
+  "start": 525.72,
+  "duration": 3.4,
+  "text": "enterprise customers, most enterprise"
+ },
+ {
+  "start": 526.96,
+  "duration": 3.72,
+  "text": "customers I'd say that still have that"
+ },
+ {
+  "start": 529.12,
+  "duration": 4.44,
+  "text": "maybe early Starlink experience where it"
+ },
+ {
+  "start": 530.68,
+  "duration": 4.4,
+  "text": "was a little patchy. So, we we actually"
+ },
+ {
+  "start": 533.56,
+  "duration": 3.44,
+  "text": "we're we're building up a a large"
+ },
+ {
+  "start": 535.08,
+  "duration": 3.68,
+  "text": "enterprise sales team just to go out"
+ },
+ {
+  "start": 537.0,
+  "duration": 4.36,
+  "text": "there, meet with enterprise, you know,"
+ },
+ {
+  "start": 538.76,
+  "duration": 5.24,
+  "text": "big corporate and government customers,"
+ },
+ {
+  "start": 541.36,
+  "duration": 5.96,
+  "text": "show them the incredible uptime and low"
+ },
+ {
+  "start": 544.0,
+  "duration": 4.56,
+  "text": "latency of the Starlink system today so"
+ },
+ {
+  "start": 547.32,
+  "duration": 4.12,
+  "text": "they they they realize that they can"
+ },
+ {
+  "start": 548.56,
+  "duration": 4.92,
+  "text": "they can actually treat Starlink as a"
+ },
+ {
+  "start": 551.44,
+  "duration": 4.36,
+  "text": "primary provider, not sort of as a"
+ },
+ {
+  "start": 553.48,
+  "duration": 3.64,
+  "text": "backup provider. This requires just"
+ },
+ {
+  "start": 555.8,
+  "duration": 3.0,
+  "text": "going out there, talking to people,"
+ },
+ {
+  "start": 557.12,
+  "duration": 2.92,
+  "text": "educating them about the the current"
+ },
+ {
+  "start": 558.8,
+  "duration": 3.88,
+  "text": "state of the Starlink system and where"
+ },
+ {
+  "start": 560.04,
+  "duration": 4.6,
+  "text": "it's going. And uh I would expect"
+ },
+ {
+  "start": 562.68,
+  "duration": 4.36,
+  "text": "enterprise revenue to to substantially"
+ },
+ {
+  "start": 564.64,
+  "duration": 6.28,
+  "text": "exceed consumer revenue."
+ },
+ {
+  "start": 567.04,
+  "duration": 7.0,
+  "text": "So, we're actually aiming to far exceed"
+ },
+ {
+  "start": 570.92,
+  "duration": 6.28,
+  "text": "that gigawatt number in terms of power"
+ },
+ {
+  "start": 574.04,
+  "duration": 5.96,
+  "text": "online, power cooling, and electrical"
+ },
+ {
+  "start": 577.2,
+  "duration": 4.28,
+  "text": "equipment. So, our"
+ },
+ {
+  "start": 580.0,
+  "duration": 4.08,
+  "text": "turn it target is to actually have 20"
+ },
+ {
+  "start": 581.48,
+  "duration": 4.44,
+  "text": "gigawatts at the power and cooling"
+ },
+ {
+  "start": 584.08,
+  "duration": 2.72,
+  "text": "level online by the end of next year."
+ },
+ {
+  "start": 585.92,
+  "duration": 2.8,
+  "text": "Now, I don't think we're going to"
+ },
+ {
+  "start": 586.8,
+  "duration": 2.84,
+  "text": "achieve 20 20 gigawatts, but we want to"
+ },
+ {
+  "start": 588.72,
+  "duration": 2.8,
+  "text": "have"
+ },
+ {
+  "start": 589.64,
+  "duration": 3.56,
+  "text": "a series of projects that cumulatively"
+ },
+ {
+  "start": 591.52,
+  "duration": 3.56,
+  "text": "comes to 20 gigawatts by the end of next"
+ },
+ {
+  "start": 593.2,
+  "duration": 4.12,
+  "text": "year. Some of them won't pan out exactly"
+ },
+ {
+  "start": 595.08,
+  "duration": 4.08,
+  "text": "on time, but I would expect that we"
+ },
+ {
+  "start": 597.32,
+  "duration": 2.76,
+  "text": "still probably have at the power plant"
+ },
+ {
+  "start": 599.16,
+  "duration": 3.96,
+  "text": "level"
+ },
+ {
+  "start": 600.08,
+  "duration": 4.96,
+  "text": "something close to 15 gigawatts. So,"
+ },
+ {
+  "start": 603.12,
+  "duration": 3.16,
+  "text": "assuming that, you know, maybe a quarter"
+ },
+ {
+  "start": 605.04,
+  "duration": 4.4,
+  "text": "of the projects take longer than"
+ },
+ {
+  "start": 606.28,
+  "duration": 5.0,
+  "text": "expected. So, our our goal is to have"
+ },
+ {
+  "start": 609.44,
+  "duration": 4.32,
+  "text": "far more power, cooling, and electrical"
+ },
+ {
+  "start": 611.28,
+  "duration": 3.88,
+  "text": "equipment than we have GPUs. That that's"
+ },
+ {
+  "start": 613.76,
+  "duration": 3.84,
+  "text": "like logical thing to do given the"
+ },
+ {
+  "start": 615.16,
+  "duration": 4.04,
+  "text": "relative expense of GPUs versus balance"
+ },
+ {
+  "start": 617.6,
+  "duration": 3.72,
+  "text": "of system."
+ },
+ {
+  "start": 619.2,
+  "duration": 4.0,
+  "text": "SpaceX as a company is incredibly good"
+ },
+ {
+  "start": 621.32,
+  "duration": 4.32,
+  "text": "at hardware. In fact, I'd say probably"
+ },
+ {
+  "start": 623.2,
+  "duration": 4.16,
+  "text": "outside of China, SpaceX and Tesla are"
+ },
+ {
+  "start": 625.64,
+  "duration": 3.04,
+  "text": "the two best companies on Earth at"
+ },
+ {
+  "start": 627.36,
+  "duration": 2.76,
+  "text": "hardware."
+ },
+ {
+  "start": 628.68,
+  "duration": 4.44,
+  "text": "But, we're taking a small amount of the"
+ },
+ {
+  "start": 630.12,
+  "duration": 5.04,
+  "text": "expertise that we use for rockets and"
+ },
+ {
+  "start": 633.12,
+  "duration": 4.2,
+  "text": "satellites and applying that to scary"
+ },
+ {
+  "start": 635.16,
+  "duration": 4.16,
+  "text": "terrestrial data centers. And we're"
+ },
+ {
+  "start": 637.32,
+  "duration": 4.36,
+  "text": "we're finding that even a small amount"
+ },
+ {
+  "start": 639.32,
+  "duration": 4.24,
+  "text": "of what we've learned building rockets,"
+ },
+ {
+  "start": 641.68,
+  "duration": 3.68,
+  "text": "which are incredibly difficult, applied"
+ },
+ {
+  "start": 643.56,
+  "duration": 3.32,
+  "text": "to data centers have yields tremendous"
+ },
+ {
+  "start": 645.36,
+  "duration": 3.72,
+  "text": "dividends."
+ },
+ {
+  "start": 646.88,
+  "duration": 4.16,
+  "text": "So, so yeah, we we we expect to have far"
+ },
+ {
+  "start": 649.08,
+  "duration": 2.96,
+  "text": "in excess of"
+ },
+ {
+  "start": 651.04,
+  "duration": 2.96,
+  "text": "Yeah, the power and cooling that's"
+ },
+ {
+  "start": 652.04,
+  "duration": 3.56,
+  "text": "needed. And then,"
+ },
+ {
+  "start": 654.0,
+  "duration": 4.24,
+  "text": "our our understanding with Nvidia is"
+ },
+ {
+  "start": 655.6,
+  "duration": 4.76,
+  "text": "that we we we will receive a a very"
+ },
+ {
+  "start": 658.24,
+  "duration": 3.36,
+  "text": "significant percentage of their GPUs"
+ },
+ {
+  "start": 660.36,
+  "duration": 2.32,
+  "text": "next year."
+ },
+ {
+  "start": 661.6,
+  "duration": 2.92,
+  "text": "I mean, you can think about satellites"
+ },
+ {
+  "start": 662.68,
+  "duration": 3.72,
+  "text": "as being robots, autonomous, and they do"
+ },
+ {
+  "start": 664.52,
+  "duration": 3.08,
+  "text": "not need servicing."
+ },
+ {
+  "start": 666.4,
+  "duration": 2.28,
+  "text": "So,"
+ },
+ {
+  "start": 667.6,
+  "duration": 3.6,
+  "text": "and then,"
+ },
+ {
+  "start": 668.68,
+  "duration": 3.96,
+  "text": "you know, in the sort of"
+ },
+ {
+  "start": 671.2,
+  "duration": 2.92,
+  "text": "what may seem the far future, but will"
+ },
+ {
+  "start": 672.64,
+  "duration": 4.04,
+  "text": "come faster than you think, you know,"
+ },
+ {
+  "start": 674.12,
+  "duration": 4.2,
+  "text": "using robots on the moon to scale up"
+ },
+ {
+  "start": 676.68,
+  "duration": 3.24,
+  "text": "manufacturing on the moon, which it"
+ },
+ {
+  "start": 678.32,
+  "duration": 3.08,
+  "text": "sounds like super sci-fi right now, but"
+ },
+ {
+  "start": 679.92,
+  "duration": 3.919,
+  "text": "it's going to happen."
+ },
+ {
+  "start": 681.4,
+  "duration": 4.96,
+  "text": "Will enable us to to"
+ },
+ {
+  "start": 683.839,
+  "duration": 3.721,
+  "text": "build the mass accelerator on the moon."
+ },
+ {
+  "start": 686.36,
+  "duration": 3.92,
+  "text": "And if you have a mass accelerator on"
+ },
+ {
+  "start": 687.56,
+  "duration": 4.6,
+  "text": "the moon, and and you have solar and"
+ },
+ {
+  "start": 690.28,
+  "duration": 4.48,
+  "text": "radiator production on the moon,"
+ },
+ {
+  "start": 692.16,
+  "duration": 5.0,
+  "text": "you can you you can"
+ },
+ {
+  "start": 694.76,
+  "duration": 5.0,
+  "text": "you can probably scale to"
+ },
+ {
+  "start": 697.16,
+  "duration": 4.84,
+  "text": "a thousand times the economy of Earth in"
+ },
+ {
+  "start": 699.76,
+  "duration": 3.64,
+  "text": "terms of intelligence launched to space,"
+ },
+ {
+  "start": 702.0,
+  "duration": 4.04,
+  "text": "but probably,"
+ },
+ {
+  "start": 703.4,
+  "duration": 4.36,
+  "text": "you know, maybe even a million times."
+ },
+ {
+  "start": 706.04,
+  "duration": 3.32,
+  "text": "So,"
+ },
+ {
+  "start": 707.76,
+  "duration": 3.52,
+  "text": "you know, we are going to land a lot of"
+ },
+ {
+  "start": 709.36,
+  "duration": 2.92,
+  "text": "tonnage on the moon."
+ },
+ {
+  "start": 711.28,
+  "duration": 2.4,
+  "text": "We're going to build the factories on"
+ },
+ {
+  "start": 712.28,
+  "duration": 2.48,
+  "text": "the moon. The robots will be helpful"
+ },
+ {
+  "start": 713.68,
+  "duration": 2.2,
+  "text": "with that."
+ },
+ {
+  "start": 714.76,
+  "duration": 2.8,
+  "text": "And then it's like, well, how much"
+ },
+ {
+  "start": 715.88,
+  "duration": 5.08,
+  "text": "intelligence would you like"
+ },
+ {
+  "start": 717.56,
+  "duration": 6.0,
+  "text": "as we, you know, grow towards being a a"
+ },
+ {
+  "start": 720.96,
+  "duration": 4.76,
+  "text": "Kardashev Type II scale civilization."
+ },
+ {
+  "start": 723.56,
+  "duration": 3.84,
+  "text": ">> Yeah, I'll add a little bit to that. As"
+ },
+ {
+  "start": 725.72,
+  "duration": 5.08,
+  "text": "Bret mentioned, we are expecting to"
+ },
+ {
+  "start": 727.4,
+  "duration": 4.64,
+  "text": "reach a 100 billion plus ARR in December"
+ },
+ {
+  "start": 730.8,
+  "duration": 3.2,
+  "text": "of this year."
+ },
+ {
+  "start": 732.04,
+  "duration": 3.36,
+  "text": "It's it's probably also worth mentioning"
+ },
+ {
+  "start": 734.0,
+  "duration": 3.28,
+  "text": "that our internal projections for"
+ },
+ {
+  "start": 735.4,
+  "duration": 3.36,
+  "text": "reaching a trillion"
+ },
+ {
+  "start": 737.28,
+  "duration": 4.08,
+  "text": "uh dollars in revenue, not ARR, but"
+ },
+ {
+  "start": 738.76,
+  "duration": 4.24,
+  "text": "revenue, have moved up from 2031 to"
+ },
+ {
+  "start": 741.36,
+  "duration": 4.24,
+  "text": "2030."
+ },
+ {
+  "start": 743.0,
+  "duration": 4.8,
+  "text": "So, prior to the IPO uh financial"
+ },
+ {
+  "start": 745.6,
+  "duration": 5.08,
+  "text": "projections we had were reaching a"
+ },
+ {
+  "start": 747.8,
+  "duration": 6.0,
+  "text": "trillion dollars in in revenue in 2031."
+ },
+ {
+  "start": 750.68,
+  "duration": 4.4,
+  "text": "We now expect that to be in in 2030, and"
+ },
+ {
+  "start": 753.8,
+  "duration": 3.48,
+  "text": "there's a non-zero chance of that being"
+ },
+ {
+  "start": 755.08,
+  "duration": 3.64,
+  "text": "in 2029."
+ },
+ {
+  "start": 757.28,
+  "duration": 3.12,
+  "text": ">> Actually, Flight 13, I was a little"
+ },
+ {
+  "start": 758.72,
+  "duration": 3.44,
+  "text": "worried about that Flight 13, you know,"
+ },
+ {
+  "start": 760.4,
+  "duration": 3.64,
+  "text": "cuz you think of Apollo 13, like things"
+ },
+ {
+  "start": 762.16,
+  "duration": 2.96,
+  "text": "went wrong on that flight, you know, but"
+ },
+ {
+  "start": 764.04,
+  "duration": 3.28,
+  "text": "but this actually this flight actually"
+ },
+ {
+  "start": 765.12,
+  "duration": 4.8,
+  "text": "went incredibly well. The heat shield"
+ },
+ {
+  "start": 767.32,
+  "duration": 4.96,
+  "text": "appears to be very robust. The"
+ },
+ {
+  "start": 769.92,
+  "duration": 5.68,
+  "text": "ship is still floating in the ocean,"
+ },
+ {
+  "start": 772.28,
+  "duration": 5.48,
+  "text": "and we expect to recover the ship and"
+ },
+ {
+  "start": 775.6,
+  "duration": 3.52,
+  "text": "bring it back for analysis."
+ },
+ {
+  "start": 777.76,
+  "duration": 3.6,
+  "text": "So,"
+ },
+ {
+  "start": 779.12,
+  "duration": 4.44,
+  "text": "I'd say things look look very good,"
+ },
+ {
+  "start": 781.36,
+  "duration": 4.56,
+  "text": "and and that's why we, assuming we"
+ },
+ {
+  "start": 783.56,
+  "duration": 5.0,
+  "text": "receive regulatory regulatory approval"
+ },
+ {
+  "start": 785.92,
+  "duration": 5.04,
+  "text": "to do so, will attempt to catch the ship"
+ },
+ {
+  "start": 788.56,
+  "duration": 4.48,
+  "text": "with the tower on the next flight, which"
+ },
+ {
+  "start": 790.96,
+  "duration": 3.16,
+  "text": "is tentatively scheduled for the end of"
+ },
+ {
+  "start": 793.04,
+  "duration": 3.68,
+  "text": "this month."
+ },
+ {
+  "start": 794.12,
+  "duration": 4.32,
+  "text": "We expect the cadence of flights to be"
+ },
+ {
+  "start": 796.72,
+  "duration": 4.0,
+  "text": "increasing rapidly,"
+ },
+ {
+  "start": 798.44,
+  "duration": 5.16,
+  "text": "and probably a year from now, we will be"
+ },
+ {
+  "start": 800.72,
+  "duration": 4.36,
+  "text": "doing at least one flight a day,"
+ },
+ {
+  "start": 803.6,
+  "duration": 3.16,
+  "text": "possibly more."
+ },
+ {
+  "start": 805.08,
+  "duration": 3.56,
+  "text": ">> Thanks so much for taking my question."
+ },
+ {
+  "start": 806.76,
+  "duration": 4.48,
+  "text": "Elon, can you elaborate on the key"
+ },
+ {
+  "start": 808.64,
+  "duration": 5.6,
+  "text": "unlocks from leveraging your rocket and"
+ },
+ {
+  "start": 811.24,
+  "duration": 6.12,
+  "text": "satellite expertise just in accelerating"
+ },
+ {
+  "start": 814.24,
+  "duration": 6.36,
+  "text": "the pace of compute buildout? And then"
+ },
+ {
+  "start": 817.36,
+  "duration": 5.48,
+  "text": "totally appreciate the $6.7 billion in"
+ },
+ {
+  "start": 820.6,
+  "duration": 4.28,
+  "text": "incremental compute deals. Can you talk"
+ },
+ {
+  "start": 822.84,
+  "duration": 5.24,
+  "text": "more about the tail you expect the"
+ },
+ {
+  "start": 824.88,
+  "duration": 5.0,
+  "text": "supply-demand environment to persist"
+ },
+ {
+  "start": 828.08,
+  "duration": 4.68,
+  "text": "going forward and whether you'll be able"
+ },
+ {
+  "start": 829.88,
+  "duration": 4.88,
+  "text": "to keep this kind of premium pricing for"
+ },
+ {
+  "start": 832.76,
+  "duration": 3.32,
+  "text": "these deals and its sustainability."
+ },
+ {
+  "start": 834.76,
+  "duration": 4.32,
+  "text": ">> Rocket science is literally our daily"
+ },
+ {
+  "start": 836.08,
+  "duration": 5.28,
+  "text": "business. Rocket science is a idiomatic"
+ },
+ {
+  "start": 839.08,
+  "duration": 4.08,
+  "text": "expression for extreme"
+ },
+ {
+  "start": 841.36,
+  "duration": 4.48,
+  "text": "technological difficulty and and there's"
+ },
+ {
+  "start": 843.16,
+  "duration": 3.8,
+  "text": "a reason for it because the the thing"
+ },
+ {
+  "start": 845.84,
+  "duration": 2.92,
+  "text": "Let me tell you what what rockets"
+ },
+ {
+  "start": 846.96,
+  "duration": 3.2,
+  "text": "desperately want to do every flight."
+ },
+ {
+  "start": 848.76,
+  "duration": 3.84,
+  "text": "They desperately want to blow themselves"
+ },
+ {
+  "start": 850.16,
+  "duration": 4.36,
+  "text": "into tiny pieces. And then the"
+ },
+ {
+  "start": 852.6,
+  "duration": 3.2,
+  "text": "engineering struggle is to convince the"
+ },
+ {
+  "start": 854.52,
+  "duration": 2.92,
+  "text": "rocket not to blow itself into tiny"
+ },
+ {
+  "start": 855.8,
+  "duration": 3.72,
+  "text": "pieces and actually deliver payload"
+ },
+ {
+  "start": 857.44,
+  "duration": 3.52,
+  "text": "orbit. But you'll note that, you know,"
+ },
+ {
+  "start": 859.52,
+  "duration": 2.72,
+  "text": "some of our competitors do in fact blow"
+ },
+ {
+  "start": 860.96,
+  "duration": 2.72,
+  "text": "their rockets up. This is not a"
+ },
+ {
+  "start": 862.24,
+  "duration": 3.44,
+  "text": "reflection on their This does not mean"
+ },
+ {
+  "start": 863.68,
+  "duration": 3.36,
+  "text": "they're they're incapable. In fact, I"
+ },
+ {
+  "start": 865.68,
+  "duration": 3.24,
+  "text": "think our our competitors are very smart"
+ },
+ {
+  "start": 867.04,
+  "duration": 3.56,
+  "text": "people, but despite being very smart,"
+ },
+ {
+  "start": 868.92,
+  "duration": 4.32,
+  "text": "their rockets still blow up."
+ },
+ {
+  "start": 870.6,
+  "duration": 5.96,
+  "text": "So now if you apply a small amount of"
+ },
+ {
+  "start": 873.24,
+  "duration": 6.16,
+  "text": "the engineering skill that goes into"
+ },
+ {
+  "start": 876.56,
+  "duration": 5.2,
+  "text": "making gigantic rockets"
+ },
+ {
+  "start": 879.4,
+  "duration": 5.6,
+  "text": "reach orbit on a regular basis and"
+ },
+ {
+  "start": 881.76,
+  "duration": 6.36,
+  "text": "reliably to terrestrial data centers,"
+ },
+ {
+  "start": 885.0,
+  "duration": 4.64,
+  "text": "this is like frankly, the Yankees New"
+ },
+ {
+  "start": 888.12,
+  "duration": 4.2,
+  "text": "York Yankees going in and playing a"
+ },
+ {
+  "start": 889.64,
+  "duration": 4.28,
+  "text": "little league team. This is like the"
+ },
+ {
+  "start": 892.32,
+  "duration": 4.04,
+  "text": "terrestrial data centers are a trivial"
+ },
+ {
+  "start": 893.92,
+  "duration": 5.28,
+  "text": "problem compared to making gigantic"
+ },
+ {
+  "start": 896.36,
+  "duration": 5.36,
+  "text": "reusable rockets and which are launched"
+ },
+ {
+  "start": 899.2,
+  "duration": 3.88,
+  "text": "frequently. And the Starlink satellites"
+ },
+ {
+  "start": 901.72,
+  "duration": 3.44,
+  "text": "also are"
+ },
+ {
+  "start": 903.08,
+  "duration": 3.68,
+  "text": "like alien level technology. There's"
+ },
+ {
+  "start": 905.16,
+  "duration": 4.08,
+  "text": "still nothing that compares to our"
+ },
+ {
+  "start": 906.76,
+  "duration": 5.24,
+  "text": "Starlink V2 satellites and our V3"
+ },
+ {
+  "start": 909.24,
+  "duration": 5.32,
+  "text": "satellites are really more than order of"
+ },
+ {
+  "start": 912.0,
+  "duration": 4.28,
+  "text": "magnitude better than our V2 satellites."
+ },
+ {
+  "start": 914.56,
+  "duration": 2.96,
+  "text": "So you take a small"
+ },
+ {
+  "start": 916.28,
+  "duration": 2.76,
+  "text": "percentage of that engineering applied"
+ },
+ {
+  "start": 917.52,
+  "duration": 4.12,
+  "text": "to terrestrial data centers and you get"
+ },
+ {
+  "start": 919.04,
+  "duration": 3.6,
+  "text": "an amazing outcome. So that's what we're"
+ },
+ {
+  "start": 921.64,
+  "duration": 3.76,
+  "text": "seeing."
+ },
+ {
+  "start": 922.64,
+  "duration": 4.36,
+  "text": "Now, from a monetization standpoint, the"
+ },
+ {
+  "start": 925.4,
+  "duration": 3.64,
+  "text": "if you say like what's my best guess for"
+ },
+ {
+  "start": 927.0,
+  "duration": 4.24,
+  "text": "monetization per watt"
+ },
+ {
+  "start": 929.04,
+  "duration": 4.36,
+  "text": "of say Rubins,"
+ },
+ {
+  "start": 931.24,
+  "duration": 4.56,
+  "text": "my guess is what what would be somewhere"
+ },
+ {
+  "start": 933.4,
+  "duration": 3.64,
+  "text": "between 30 and 50 dollars."
+ },
+ {
+  "start": 935.8,
+  "duration": 3.36,
+  "text": "What what we're obviously what we're"
+ },
+ {
+  "start": 937.04,
+  "duration": 4.84,
+  "text": "seeing with AI is that the intelligence"
+ },
+ {
+  "start": 939.16,
+  "duration": 4.88,
+  "text": "per watt is increasing rapidly."
+ },
+ {
+  "start": 941.88,
+  "duration": 5.0,
+  "text": "So, that means the usefulness per watt"
+ },
+ {
+  "start": 944.04,
+  "duration": 5.4,
+  "text": "is increasing rapidly. And I I think"
+ },
+ {
+  "start": 946.88,
+  "duration": 5.36,
+  "text": "anyone who's a close follower of the AI"
+ },
+ {
+  "start": 949.44,
+  "duration": 4.56,
+  "text": "arena, you you start seeing"
+ },
+ {
+  "start": 952.24,
+  "duration": 3.32,
+  "text": "smaller and smaller models do more and"
+ },
+ {
+  "start": 954.0,
+  "duration": 3.48,
+  "text": "more amazing things."
+ },
+ {
+  "start": 955.56,
+  "duration": 4.24,
+  "text": "There's an argument that"
+ },
+ {
+  "start": 957.48,
+  "duration": 7.16,
+  "text": "we may get to the point where even an"
+ },
+ {
+  "start": 959.8,
+  "duration": 8.36,
+  "text": "H100 is able to deliver useful AI that's"
+ },
+ {
+  "start": 964.64,
+  "duration": 5.48,
+  "text": "comparable to a human engineer."
+ },
+ {
+  "start": 968.16,
+  "duration": 4.24,
+  "text": "Based on current trends, I think that's"
+ },
+ {
+  "start": 970.12,
+  "duration": 3.88,
+  "text": "that's not an impossible outcome."
+ },
+ {
+  "start": 972.4,
+  "duration": 3.76,
+  "text": "So, then it's like how useful would that"
+ },
+ {
+  "start": 974.0,
+  "duration": 4.44,
+  "text": "be? I think the usefulness that would be"
+ },
+ {
+  "start": 976.16,
+  "duration": 4.0,
+  "text": "is going to be extremely high. If you"
+ },
+ {
+  "start": 978.44,
+  "duration": 3.24,
+  "text": "think of like what where was AI 12"
+ },
+ {
+  "start": 980.16,
+  "duration": 2.92,
+  "text": "months ago? 12 months ago would have"
+ },
+ {
+  "start": 981.68,
+  "duration": 4.08,
+  "text": "been August last year. That would have"
+ },
+ {
+  "start": 983.08,
+  "duration": 4.32,
+  "text": "been before the advent of Claude 4.5,"
+ },
+ {
+  "start": 985.76,
+  "duration": 4.28,
+  "text": "which I think is should be considered"
+ },
+ {
+  "start": 987.4,
+  "duration": 4.88,
+  "text": "one of the the milestone"
+ },
+ {
+  "start": 990.04,
+  "duration": 4.44,
+  "text": "and a credit to Anthropic. It was I"
+ },
+ {
+  "start": 992.28,
+  "duration": 4.52,
+  "text": "would say a shock to the system was how"
+ },
+ {
+  "start": 994.48,
+  "duration": 4.44,
+  "text": "good Claude Claude 4.5 was."
+ },
+ {
+  "start": 996.8,
+  "duration": 4.0,
+  "text": "And that was, you know, 10 months ago"
+ },
+ {
+  "start": 998.92,
+  "duration": 3.56,
+  "text": "basically. And if you say, \"Well, what"
+ },
+ {
+  "start": 1000.8,
+  "duration": 3.24,
+  "text": "about an AI"
+ },
+ {
+  "start": 1002.48,
+  "duration": 2.6,
+  "text": "2 years ago?\" I think, \"Well, an AI 2"
+ },
+ {
+  "start": 1004.04,
+  "duration": 3.0,
+  "text": "years ago feels like something that"
+ },
+ {
+  "start": 1005.08,
+  "duration": 2.64,
+  "text": "should be in a museum, okay? We're going"
+ },
+ {
+  "start": 1007.04,
+  "duration": 2.72,
+  "text": "to like you're not going to believe"
+ },
+ {
+  "start": 1007.72,
+  "duration": 3.84,
+  "text": "this, but 2 years ago this was AI.\""
+ },
+ {
+  "start": 1009.76,
+  "duration": 3.16,
+  "text": "This is a relic."
+ },
+ {
+  "start": 1011.56,
+  "duration": 3.72,
+  "text": "So,"
+ },
+ {
+  "start": 1012.92,
+  "duration": 4.28,
+  "text": "I think you know,"
+ },
+ {
+  "start": 1015.28,
+  "duration": 3.4,
+  "text": "by the end of next year, it's not clear"
+ },
+ {
+  "start": 1017.2,
+  "duration": 3.92,
+  "text": "to me that"
+ },
+ {
+  "start": 1018.68,
+  "duration": 4.48,
+  "text": "that that there's anything that I that"
+ },
+ {
+  "start": 1021.12,
+  "duration": 3.6,
+  "text": "digital at least that AI won't be able"
+ },
+ {
+  "start": 1023.16,
+  "duration": 3.12,
+  "text": "to do"
+ },
+ {
+  "start": 1024.72,
+  "duration": 3.16,
+  "text": "based on current rate of improvement."
+ },
+ {
+  "start": 1026.28,
+  "duration": 3.6,
+  "text": "Then look at the"
+ },
+ {
+  "start": 1027.88,
+  "duration": 5.04,
+  "text": "rate at which"
+ },
+ {
+  "start": 1029.88,
+  "duration": 4.319,
+  "text": "logic and memory is being produced. And"
+ },
+ {
+  "start": 1032.92,
+  "duration": 2.8,
+  "text": "one must always consider the limiting"
+ },
+ {
+  "start": 1034.199,
+  "duration": 3.041,
+  "text": "factor here. Limiting factor currently"
+ },
+ {
+  "start": 1035.72,
+  "duration": 2.84,
+  "text": "is memory."
+ },
+ {
+  "start": 1037.24,
+  "duration": 3.8,
+  "text": "The memory"
+ },
+ {
+  "start": 1038.56,
+  "duration": 5.32,
+  "text": "memory output is increasing"
+ },
+ {
+  "start": 1041.04,
+  "duration": 4.88,
+  "text": "by around 20% per year."
+ },
+ {
+  "start": 1043.88,
+  "duration": 4.12,
+  "text": "Now normally that would be"
+ },
+ {
+  "start": 1045.92,
+  "duration": 4.68,
+  "text": "fantastically"
+ },
+ {
+  "start": 1048.0,
+  "duration": 5.88,
+  "text": "fast and and and amazing"
+ },
+ {
+  "start": 1050.6,
+  "duration": 5.76,
+  "text": "for any large mature industry."
+ },
+ {
+  "start": 1053.88,
+  "duration": 4.32,
+  "text": "But but ask yourself is the demand"
+ },
+ {
+  "start": 1056.36,
+  "duration": 3.88,
+  "text": "increasing by 20% a year? No, the demand"
+ },
+ {
+  "start": 1058.2,
+  "duration": 4.24,
+  "text": "is increasing by 200% a year, maybe"
+ },
+ {
+  "start": 1060.24,
+  "duration": 3.68,
+  "text": "higher. So so if you've got demand"
+ },
+ {
+  "start": 1062.44,
+  "duration": 4.0,
+  "text": "increasing"
+ },
+ {
+  "start": 1063.92,
+  "duration": 5.0,
+  "text": "much faster than supply"
+ },
+ {
+  "start": 1066.44,
+  "duration": 3.32,
+  "text": "then economics 101 would suggest that"
+ },
+ {
+  "start": 1068.92,
+  "duration": 3.48,
+  "text": "the"
+ },
+ {
+  "start": 1069.76,
+  "duration": 4.28,
+  "text": "the price increases."
+ },
+ {
+  "start": 1072.4,
+  "duration": 3.72,
+  "text": "It does not decrease. I think it may be"
+ },
+ {
+  "start": 1074.04,
+  "duration": 3.92,
+  "text": "higher than that. I probably will be"
+ },
+ {
+  "start": 1076.12,
+  "duration": 3.64,
+  "text": "higher than that."
+ },
+ {
+  "start": 1077.96,
+  "duration": 5.36,
+  "text": "I think the breakdown probably similar"
+ },
+ {
+  "start": 1079.76,
+  "duration": 6.36,
+  "text": "to what we we shared pre-IPO. It's just"
+ },
+ {
+  "start": 1083.32,
+  "duration": 5.92,
+  "text": "happening a year's a year sooner"
+ },
+ {
+  "start": 1086.12,
+  "duration": 4.28,
+  "text": "and we do expect a very rapid increase"
+ },
+ {
+  "start": 1089.24,
+  "duration": 3.92,
+  "text": "in"
+ },
+ {
+  "start": 1090.4,
+  "duration": 4.72,
+  "text": "revenue from Starlink communications"
+ },
+ {
+  "start": 1093.16,
+  "duration": 4.72,
+  "text": "from the V3 satellite."
+ },
+ {
+  "start": 1095.12,
+  "duration": 4.68,
+  "text": "Because like like said we're it's"
+ },
+ {
+  "start": 1097.88,
+  "duration": 3.72,
+  "text": "more than 10 times the capability of the"
+ },
+ {
+  "start": 1099.8,
+  "duration": 4.28,
+  "text": "V2 satellite and we'll be"
+ },
+ {
+  "start": 1101.6,
+  "duration": 5.0,
+  "text": "launching 10 times as many and and we"
+ },
+ {
+  "start": 1104.08,
+  "duration": 4.36,
+  "text": "have the direct to sell constellation"
+ },
+ {
+  "start": 1106.6,
+  "duration": 4.4,
+  "text": "going up as well."
+ },
+ {
+  "start": 1108.44,
+  "duration": 4.56,
+  "text": "So you know so so so so so if you're"
+ },
+ {
+  "start": 1111.0,
+  "duration": 3.92,
+  "text": "looking at the sort of historical growth"
+ },
+ {
+  "start": 1113.0,
+  "duration": 4.68,
+  "text": "of Starlink"
+ },
+ {
+  "start": 1114.92,
+  "duration": 5.32,
+  "text": "based on B2 but but we have a step"
+ },
+ {
+  "start": 1117.68,
+  "duration": 6.16,
+  "text": "change a massive step change happening"
+ },
+ {
+  "start": 1120.24,
+  "duration": 4.76,
+  "text": "with the V3 satellite. But the you know"
+ },
+ {
+  "start": 1123.84,
+  "duration": 2.28,
+  "text": "obviously if if somebody's trying to"
+ },
+ {
+  "start": 1125.0,
+  "duration": 3.12,
+  "text": "create a financial model some of these"
+ },
+ {
+  "start": 1126.12,
+  "duration": 4.36,
+  "text": "questions are you have to plug them in"
+ },
+ {
+  "start": 1128.12,
+  "duration": 4.96,
+  "text": "plug in some number here. So for for"
+ },
+ {
+  "start": 1130.48,
+  "duration": 4.16,
+  "text": "Grok training we we do expect the the"
+ },
+ {
+  "start": 1133.08,
+  "duration": 3.56,
+  "text": "percentage of compute that we use"
+ },
+ {
+  "start": 1134.64,
+  "duration": 4.88,
+  "text": "generally for Grok training to"
+ },
+ {
+  "start": 1136.64,
+  "duration": 5.2,
+  "text": "to decrease over time and to have far"
+ },
+ {
+  "start": 1139.52,
+  "duration": 5.16,
+  "text": "more of the compute used for inference"
+ },
+ {
+  "start": 1141.84,
+  "duration": 4.68,
+  "text": "or to you know for for renting training"
+ },
+ {
+  "start": 1144.68,
+  "duration": 4.48,
+  "text": "inference compute to others."
+ },
+ {
+  "start": 1146.52,
+  "duration": 3.52,
+  "text": "So I would expect maybe"
+ },
+ {
+  "start": 1149.16,
+  "duration": 3.44,
+  "text": "you know"
+ },
+ {
+  "start": 1150.04,
+  "duration": 3.96,
+  "text": "10% of our compute to be used for Grok"
+ },
+ {
+  "start": 1152.6,
+  "duration": 4.68,
+  "text": "training, something like that. You know,"
+ },
+ {
+  "start": 1154.0,
+  "duration": 5.76,
+  "text": "instead of having to deploy these these"
+ },
+ {
+  "start": 1157.28,
+  "duration": 6.0,
+  "text": "very expensive and difficult to locate"
+ },
+ {
+  "start": 1159.76,
+  "duration": 5.6,
+  "text": "large cellular base stations, we we we"
+ },
+ {
+  "start": 1163.28,
+  "duration": 5.2,
+  "text": "feel reasonably confident that we can"
+ },
+ {
+  "start": 1165.36,
+  "duration": 4.96,
+  "text": "deploy a large number of sort of"
+ },
+ {
+  "start": 1168.48,
+  "duration": 3.28,
+  "text": "small small stations essentially that"
+ },
+ {
+  "start": 1170.32,
+  "duration": 4.04,
+  "text": "they're really just Starlink dishes that"
+ },
+ {
+  "start": 1171.76,
+  "duration": 5.16,
+  "text": "also provide connectivity in the mobile"
+ },
+ {
+  "start": 1174.36,
+  "duration": 4.56,
+  "text": "spectrum bands and have them be all over"
+ },
+ {
+  "start": 1176.92,
+  "duration": 4.04,
+  "text": "the place. And this the Starlink"
+ },
+ {
+  "start": 1178.92,
+  "duration": 4.08,
+  "text": "antennas are located in"
+ },
+ {
+  "start": 1180.96,
+  "duration": 3.8,
+  "text": "in on the roofs of of houses and"
+ },
+ {
+  "start": 1183.0,
+  "duration": 2.96,
+  "text": "businesses. So, they're"
+ },
+ {
+  "start": 1184.76,
+  "duration": 2.08,
+  "text": "you know, that it's it's that they've"
+ },
+ {
+  "start": 1185.96,
+  "duration": 2.52,
+  "text": "got a"
+ },
+ {
+  "start": 1186.84,
+  "duration": 3.36,
+  "text": "a sort of a clear view"
+ },
+ {
+  "start": 1188.48,
+  "duration": 3.6,
+  "text": "to you know, for for providing"
+ },
+ {
+  "start": 1190.2,
+  "duration": 3.64,
+  "text": "connectivity directly to the cell to"
+ },
+ {
+  "start": 1192.08,
+  "duration": 3.44,
+  "text": "cell phones on the ground."
+ },
+ {
+  "start": 1193.84,
+  "duration": 3.88,
+  "text": "And and in fact, providing connectivity"
+ },
+ {
+  "start": 1195.52,
+  "duration": 3.8,
+  "text": "that is we think probably better and"
+ },
+ {
+  "start": 1197.72,
+  "duration": 4.04,
+  "text": "higher bandwidth than what is currently"
+ },
+ {
+  "start": 1199.32,
+  "duration": 4.8,
+  "text": "available from cellular providers."
+ },
+ {
+  "start": 1201.76,
+  "duration": 5.56,
+  "text": "For is is Starship we'll we'll obviously"
+ },
+ {
+  "start": 1204.12,
+  "duration": 5.64,
+  "text": "we need to make Starship super reliable"
+ },
+ {
+  "start": 1207.32,
+  "duration": 4.6,
+  "text": "for satellites before we put any people"
+ },
+ {
+  "start": 1209.76,
+  "duration": 3.96,
+  "text": "on board. But but we we are expecting to"
+ },
+ {
+  "start": 1211.92,
+  "duration": 4.24,
+  "text": "have a very high launch rate and must"
+ },
+ {
+  "start": 1213.72,
+  "duration": 4.96,
+  "text": "achieve a level of safety needed for"
+ },
+ {
+  "start": 1216.16,
+  "duration": 4.16,
+  "text": "humans very quickly, probably by the end"
+ },
+ {
+  "start": 1218.68,
+  "duration": 3.72,
+  "text": "of next year."
+ },
+ {
+  "start": 1220.32,
+  "duration": 3.96,
+  "text": "I think we'll leave that to we'll"
+ },
+ {
+  "start": 1222.4,
+  "duration": 3.36,
+  "text": "probably make some announcement or"
+ },
+ {
+  "start": 1224.28,
+  "duration": 3.24,
+  "text": "discussion of that outside of the"
+ },
+ {
+  "start": 1225.76,
+  "duration": 4.36,
+  "text": "earnings call. But we don't want to jump"
+ },
+ {
+  "start": 1227.52,
+  "duration": 4.36,
+  "text": "the gun on regulators for the closing"
+ },
+ {
+  "start": 1230.12,
+  "duration": 3.08,
+  "text": "the acquisition. So, we're trying to get"
+ },
+ {
+  "start": 1231.88,
+  "duration": 3.08,
+  "text": "the acquisition closed as quickly as"
+ },
+ {
+  "start": 1233.2,
+  "duration": 3.36,
+  "text": "possible. We'd need a"
+ },
+ {
+  "start": 1234.96,
+  "duration": 3.8,
+  "text": "some critical mass of"
+ },
+ {
+  "start": 1236.56,
+  "duration": 3.92,
+  "text": "V3 satellites, probably at least on on"
+ },
+ {
+  "start": 1238.76,
+  "duration": 2.84,
+  "text": "the order of about a thousand."
+ },
+ {
+  "start": 1240.48,
+  "duration": 3.92,
+  "text": "But"
+ },
+ {
+  "start": 1241.6,
+  "duration": 5.36,
+  "text": "probably that's"
+ },
+ {
+  "start": 1244.4,
+  "duration": 4.64,
+  "text": "you know, I mean, approximately second"
+ },
+ {
+  "start": 1246.96,
+  "duration": 4.64,
+  "text": "quarter next year it would be I think"
+ },
+ {
+  "start": 1249.04,
+  "duration": 3.92,
+  "text": "when we'd get get to that point."
+ },
+ {
+  "start": 1251.6,
+  "duration": 3.04,
+  "text": "Look, I don't I don't want to jinx it or"
+ },
+ {
+  "start": 1252.96,
+  "duration": 3.92,
+  "text": "anything, but"
+ },
+ {
+  "start": 1254.64,
+  "duration": 4.88,
+  "text": "I I think I think we're I think I'd"
+ },
+ {
+  "start": 1256.88,
+  "duration": 4.84,
+  "text": "consider the heat shield problem solved"
+ },
+ {
+  "start": 1259.52,
+  "duration": 4.12,
+  "text": "at this point."
+ },
+ {
+  "start": 1261.72,
+  "duration": 3.96,
+  "text": "Now, we we want to"
+ },
+ {
+  "start": 1263.64,
+  "duration": 3.84,
+  "text": "take a close look at the"
+ },
+ {
+  "start": 1265.68,
+  "duration": 4.2,
+  "text": "ship that's currently floating in the"
+ },
+ {
+  "start": 1267.48,
+  "duration": 4.96,
+  "text": "ocean. Well, all indications from data"
+ },
+ {
+  "start": 1269.88,
+  "duration": 5.4,
+  "text": "and and our visual inspection"
+ },
+ {
+  "start": 1272.44,
+  "duration": 4.04,
+  "text": "suggest that the that that we have"
+ },
+ {
+  "start": 1275.28,
+  "duration": 2.48,
+  "text": "we have solved that the heat shield"
+ },
+ {
+  "start": 1276.48,
+  "duration": 2.84,
+  "text": "problem,"
+ },
+ {
+  "start": 1277.76,
+  "duration": 2.8,
+  "text": "which is the arguably the single biggest"
+ },
+ {
+  "start": 1279.32,
+  "duration": 2.24,
+  "text": "problem."
+ },
+ {
+  "start": 1280.56,
+  "duration": 2.4,
+  "text": "That doesn't mean we won't make"
+ },
+ {
+  "start": 1281.56,
+  "duration": 3.8,
+  "text": "improvements the heat shield of course"
+ },
+ {
+  "start": 1282.96,
+  "duration": 4.0,
+  "text": "we'll make continue to make improvements"
+ },
+ {
+  "start": 1285.36,
+  "duration": 3.64,
+  "text": "to the heat shield, but I would say that"
+ },
+ {
+  "start": 1286.96,
+  "duration": 4.04,
+  "text": "we do not see any technical obstacles at"
+ },
+ {
+  "start": 1289.0,
+  "duration": 4.64,
+  "text": "this point to achieving full and rapid"
+ },
+ {
+  "start": 1291.0,
+  "duration": 2.64,
+  "text": "reusability."
+ }
+]

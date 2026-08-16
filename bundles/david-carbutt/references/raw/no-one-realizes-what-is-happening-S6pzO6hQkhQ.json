@@ -1,0 +1,3402 @@
+[
+ {
+  "start": 0.0,
+  "duration": 6.12,
+  "text": "What's the actual competitive edge in"
+ },
+ {
+  "start": 2.64,
+  "duration": 5.68,
+  "text": "the AI era? You might say it's the model"
+ },
+ {
+  "start": 6.12,
+  "duration": 4.64,
+  "text": "or the algorithm or you might say it's"
+ },
+ {
+  "start": 8.32,
+  "duration": 5.04,
+  "text": "the data, but Alex Karp would say it's"
+ },
+ {
+  "start": 10.76,
+  "duration": 5.08,
+  "text": "something much more specific and"
+ },
+ {
+  "start": 13.36,
+  "duration": 4.44,
+  "text": "something much harder to copy. I want to"
+ },
+ {
+  "start": 15.84,
+  "duration": 4.08,
+  "text": "walk you through three clips from some"
+ },
+ {
+  "start": 17.8,
+  "duration": 4.56,
+  "text": "of the sharpest voices in tech and"
+ },
+ {
+  "start": 19.92,
+  "duration": 4.8,
+  "text": "markets right now. We've got Alex Karp"
+ },
+ {
+  "start": 22.36,
+  "duration": 4.84,
+  "text": "on data sovereignty and why most AI"
+ },
+ {
+  "start": 24.72,
+  "duration": 4.32,
+  "text": "deployments are secretly working against"
+ },
+ {
+  "start": 27.2,
+  "duration": 4.36,
+  "text": "the companies buying them. We've then"
+ },
+ {
+  "start": 29.04,
+  "duration": 5.04,
+  "text": "got Cathie Wood on SpaceX and their"
+ },
+ {
+  "start": 31.56,
+  "duration": 4.96,
+  "text": "advantages and then legendary investor"
+ },
+ {
+  "start": 34.08,
+  "duration": 5.8,
+  "text": "Bill Ackman on the investing model that"
+ },
+ {
+  "start": 36.52,
+  "duration": 4.92,
+  "text": "makes sense of all of this AI growth."
+ },
+ {
+  "start": 39.88,
+  "duration": 2.96,
+  "text": "Let's get into it."
+ },
+ {
+  "start": 41.44,
+  "duration": 2.92,
+  "text": ">> Power is just going through many phases."
+ },
+ {
+  "start": 42.84,
+  "duration": 2.92,
+  "text": "First we didn't have videos and we"
+ },
+ {
+  "start": 44.36,
+  "duration": 4.16,
+  "text": "couldn't do videos and it was dental"
+ },
+ {
+  "start": 45.76,
+  "duration": 4.0,
+  "text": "music. And now it's kind of rocking."
+ },
+ {
+  "start": 48.52,
+  "duration": 3.24,
+  "text": "I don't know. I don't know what that"
+ },
+ {
+  "start": 49.76,
+  "duration": 2.76,
+  "text": "means, but it's definitely better than"
+ },
+ {
+  "start": 51.76,
+  "duration": 3.48,
+  "text": "the"
+ },
+ {
+  "start": 52.52,
+  "duration": 4.32,
+  "text": "waiting for the drill to hit your tooth."
+ },
+ {
+  "start": 55.24,
+  "duration": 2.92,
+  "text": "Um"
+ },
+ {
+  "start": 56.84,
+  "duration": 3.64,
+  "text": "I think one of the interesting things"
+ },
+ {
+  "start": 58.16,
+  "duration": 4.0,
+  "text": "about Silicon Valley or first of all, it"
+ },
+ {
+  "start": 60.48,
+  "duration": 3.88,
+  "text": "is Silicon Valley."
+ },
+ {
+  "start": 62.16,
+  "duration": 3.16,
+  "text": "It's still Silicon Valley as much as we"
+ },
+ {
+  "start": 64.36,
+  "duration": 3.48,
+  "text": "would"
+ },
+ {
+  "start": 65.32,
+  "duration": 4.6,
+  "text": "like it to"
+ },
+ {
+  "start": 67.84,
+  "duration": 3.96,
+  "text": "go all over the world. It's very seems"
+ },
+ {
+  "start": 69.92,
+  "duration": 5.36,
+  "text": "to be very specific and it's where we"
+ },
+ {
+  "start": 71.8,
+  "duration": 5.92,
+  "text": "started and I love to come home. Um"
+ },
+ {
+  "start": 75.28,
+  "duration": 6.44,
+  "text": "But then the obvious thing is every"
+ },
+ {
+  "start": 77.72,
+  "duration": 6.4,
+  "text": "single company has some kind of secret"
+ },
+ {
+  "start": 81.72,
+  "duration": 4.8,
+  "text": "that they're trying to eviscerate. Uh"
+ },
+ {
+  "start": 84.12,
+  "duration": 4.4,
+  "text": "and in enterprise sales, that's mostly"
+ },
+ {
+  "start": 86.52,
+  "duration": 3.88,
+  "text": "been a sales secret like"
+ },
+ {
+  "start": 88.52,
+  "duration": 4.12,
+  "text": "you think you're buying a widget, but"
+ },
+ {
+  "start": 90.4,
+  "duration": 3.52,
+  "text": "it's buying you. You think you're"
+ },
+ {
+  "start": 92.64,
+  "duration": 2.4,
+  "text": "getting a steak dinner, but you're"
+ },
+ {
+  "start": 93.92,
+  "duration": 2.92,
+  "text": "paying."
+ },
+ {
+  "start": 95.04,
+  "duration": 3.2,
+  "text": "Um and then"
+ },
+ {
+  "start": 96.84,
+  "duration": 4.24,
+  "text": "so I was thinking, well, what is our"
+ },
+ {
+  "start": 98.24,
+  "duration": 4.32,
+  "text": "current secret we're hiding? And uh I"
+ },
+ {
+  "start": 101.08,
+  "duration": 3.8,
+  "text": "have one."
+ },
+ {
+  "start": 102.56,
+  "duration": 4.32,
+  "text": "Uh our sales team obviously everyone"
+ },
+ {
+  "start": 104.88,
+  "duration": 3.68,
+  "text": "knows we barely have sales and"
+ },
+ {
+  "start": 106.88,
+  "duration": 4.48,
+  "text": "Sameer and his"
+ },
+ {
+  "start": 108.56,
+  "duration": 5.0,
+  "text": "partner running they're the his wife was"
+ },
+ {
+  "start": 111.36,
+  "duration": 4.44,
+  "text": "actually asking, \"Does Karp really think"
+ },
+ {
+  "start": 113.56,
+  "duration": 4.44,
+  "text": "I'm an idiot?\" And it's like, \"No, I"
+ },
+ {
+  "start": 115.8,
+  "duration": 4.32,
+  "text": "don't.\" Uh and we do have sales, but we"
+ },
+ {
+  "start": 118.0,
+  "duration": 4.52,
+  "text": "actually have the biggest sales and most"
+ },
+ {
+  "start": 120.12,
+  "duration": 3.88,
+  "text": "effective sales force in the world uh"
+ },
+ {
+  "start": 122.52,
+  "duration": 2.8,
+  "text": "that we never talk about. And that's one"
+ },
+ {
+  "start": 124.0,
+  "duration": 3.08,
+  "text": "of the main reasons we're bringing here."
+ },
+ {
+  "start": 125.32,
+  "duration": 4.92,
+  "text": "We're hoping that before, during, or"
+ },
+ {
+  "start": 127.08,
+  "duration": 4.64,
+  "text": "after you'll go to a large language"
+ },
+ {
+  "start": 130.24,
+  "duration": 3.96,
+  "text": "model company"
+ },
+ {
+  "start": 131.72,
+  "duration": 4.04,
+  "text": "and learn that they don't care about you"
+ },
+ {
+  "start": 134.2,
+  "duration": 3.44,
+  "text": "at all."
+ },
+ {
+  "start": 135.76,
+  "duration": 4.199,
+  "text": "And no matter how bad this conference"
+ },
+ {
+  "start": 137.64,
+  "duration": 4.56,
+  "text": "is, we can never sell you like they're"
+ },
+ {
+  "start": 139.959,
+  "duration": 4.0,
+  "text": "going to sell you, which is we're going"
+ },
+ {
+  "start": 142.2,
+  "duration": 3.52,
+  "text": "to give you something that makes you"
+ },
+ {
+  "start": 143.959,
+  "duration": 3.681,
+  "text": "feel smart while your business goes out"
+ },
+ {
+  "start": 145.72,
+  "duration": 3.92,
+  "text": "of business, that doesn't actually work"
+ },
+ {
+  "start": 147.64,
+  "duration": 4.56,
+  "text": "unless you have an ontology, Foundry,"
+ },
+ {
+  "start": 149.64,
+  "duration": 3.92,
+  "text": "Apollo, or something useful."
+ },
+ {
+  "start": 152.2,
+  "duration": 4.12,
+  "text": "We're going to show you we're smarter"
+ },
+ {
+  "start": 153.56,
+  "duration": 5.44,
+  "text": "than you, which they may not be. And"
+ },
+ {
+  "start": 156.32,
+  "duration": 4.92,
+  "text": "you're going to go home feeling poorer"
+ },
+ {
+  "start": 159.0,
+  "duration": 4.12,
+  "text": "and less safe, and you buy the product"
+ },
+ {
+  "start": 161.24,
+  "duration": 2.96,
+  "text": "and you're going to pay a lot in tokens,"
+ },
+ {
+  "start": 163.12,
+  "duration": 3.04,
+  "text": "and it's going to be very hard to"
+ },
+ {
+  "start": 164.2,
+  "duration": 4.6,
+  "text": "understand how it helps you."
+ },
+ {
+  "start": 166.16,
+  "duration": 4.68,
+  "text": "But investors are going to know you're"
+ },
+ {
+  "start": 168.8,
+  "duration": 3.64,
+  "text": "you're smart."
+ },
+ {
+  "start": 170.84,
+  "duration": 2.48,
+  "text": "That's our sales secret."
+ },
+ {
+  "start": 172.44,
+  "duration": 3.28,
+  "text": "Uh"
+ },
+ {
+  "start": 173.32,
+  "duration": 4.76,
+  "text": "please feel free to go and learn about"
+ },
+ {
+  "start": 175.72,
+  "duration": 4.32,
+  "text": "that, and then what you will find is"
+ },
+ {
+  "start": 178.08,
+  "duration": 6.2,
+  "text": "there are a myriad of problems that"
+ },
+ {
+  "start": 180.04,
+  "duration": 6.479,
+  "text": "these very, very important models solve,"
+ },
+ {
+  "start": 184.28,
+  "duration": 4.6,
+  "text": "and there are even bigger problems that"
+ },
+ {
+  "start": 186.519,
+  "duration": 4.321,
+  "text": "they create. And what are we in the"
+ },
+ {
+  "start": 188.88,
+  "duration": 4.8,
+  "text": "business of? We're in the business of"
+ },
+ {
+  "start": 190.84,
+  "duration": 5.76,
+  "text": "giving you the ability to solve those"
+ },
+ {
+  "start": 193.68,
+  "duration": 4.52,
+  "text": "problems for yourself and own the means"
+ },
+ {
+  "start": 196.6,
+  "duration": 3.88,
+  "text": "of production."
+ },
+ {
+  "start": 198.2,
+  "duration": 4.16,
+  "text": "Uh and what are those problems? Well,"
+ },
+ {
+  "start": 200.48,
+  "duration": 3.92,
+  "text": "you can write code or cheaper, faster,"
+ },
+ {
+  "start": 202.36,
+  "duration": 3.72,
+  "text": "but what does the code base look like?"
+ },
+ {
+  "start": 204.4,
+  "duration": 3.76,
+  "text": "Who does it? How do you make your"
+ },
+ {
+  "start": 206.08,
+  "duration": 4.04,
+  "text": "engineers into afford deployed engineers"
+ },
+ {
+  "start": 208.16,
+  "duration": 4.359,
+  "text": "as opposed to people just writing code?"
+ },
+ {
+  "start": 210.12,
+  "duration": 4.8,
+  "text": "How do you deploy that code in a secure,"
+ },
+ {
+  "start": 212.519,
+  "duration": 4.641,
+  "text": "safe, fast way? How do you manage that"
+ },
+ {
+  "start": 214.92,
+  "duration": 4.319,
+  "text": "asset so it's actually an asset? Asset"
+ },
+ {
+  "start": 217.16,
+  "duration": 4.04,
+  "text": "is defined by it's valuable. What is"
+ },
+ {
+  "start": 219.239,
+  "duration": 3.561,
+  "text": "valuable? Something that you own, that"
+ },
+ {
+  "start": 221.2,
+  "duration": 3.88,
+  "text": "you have, that no one else has, that"
+ },
+ {
+  "start": 222.8,
+  "duration": 5.0,
+  "text": "can't be outsourced. How is your data"
+ },
+ {
+  "start": 225.08,
+  "duration": 5.159,
+  "text": "yours? What part of the stack belongs to"
+ },
+ {
+  "start": 227.8,
+  "duration": 6.16,
+  "text": "a public cloud? What part of the stack"
+ },
+ {
+  "start": 230.239,
+  "duration": 5.801,
+  "text": "do you not share, i.e. you own the exact"
+ },
+ {
+  "start": 233.96,
+  "duration": 3.28,
+  "text": "part of the data that creates the alpha"
+ },
+ {
+  "start": 236.04,
+  "duration": 3.84,
+  "text": "that you do not share with your"
+ },
+ {
+  "start": 237.24,
+  "duration": 4.2,
+  "text": "competitor or anyone else. Your problem"
+ },
+ {
+  "start": 239.88,
+  "duration": 4.76,
+  "text": "is exactly the same problem the"
+ },
+ {
+  "start": 241.44,
+  "duration": 5.68,
+  "text": "Ukrainians have, the French have, the"
+ },
+ {
+  "start": 244.64,
+  "duration": 5.8,
+  "text": "Department of War has, which is you have"
+ },
+ {
+  "start": 247.12,
+  "duration": 6.6,
+  "text": "personal, private, very specific data"
+ },
+ {
+  "start": 250.44,
+  "duration": 5.44,
+  "text": "that will and must belong that must"
+ },
+ {
+  "start": 253.72,
+  "duration": 4.239,
+  "text": "belong to you. That things trained on"
+ },
+ {
+  "start": 255.88,
+  "duration": 4.359,
+  "text": "that data have to belong to you. While"
+ },
+ {
+  "start": 257.959,
+  "duration": 4.481,
+  "text": "simultaneously using public sources. How"
+ },
+ {
+  "start": 260.239,
+  "duration": 4.161,
+  "text": "do you manage the code inside that? Who"
+ },
+ {
+  "start": 262.44,
+  "duration": 4.04,
+  "text": "manages it? Who owns that asset? How do"
+ },
+ {
+  "start": 264.4,
+  "duration": 3.8,
+  "text": "you deploy it? How do you divide? How do"
+ },
+ {
+  "start": 266.48,
+  "duration": 3.64,
+  "text": "you define"
+ },
+ {
+  "start": 268.2,
+  "duration": 3.719,
+  "text": "and understand your company? The parts"
+ },
+ {
+  "start": 270.12,
+  "duration": 4.799,
+  "text": "that How do you find vulnerabilities in"
+ },
+ {
+  "start": 271.919,
+  "duration": 5.321,
+  "text": "your company? Uh of course, models are"
+ },
+ {
+  "start": 274.919,
+  "duration": 4.161,
+  "text": "very useful for that, but can they do it"
+ },
+ {
+  "start": 277.24,
+  "duration": 3.76,
+  "text": "at the pace you want? Can they fix the"
+ },
+ {
+  "start": 279.08,
+  "duration": 4.6,
+  "text": "vulnerabilities? Who owns that"
+ },
+ {
+  "start": 281.0,
+  "duration": 5.24,
+  "text": "information? How How do you quantify it?"
+ },
+ {
+  "start": 283.68,
+  "duration": 4.12,
+  "text": "Does you owning it mean the person down"
+ },
+ {
+  "start": 286.24,
+  "duration": 4.48,
+  "text": "the street owns it?"
+ },
+ {
+  "start": 287.8,
+  "duration": 4.96,
+  "text": "These are the problems that we solved"
+ },
+ {
+  "start": 290.72,
+  "duration": 5.48,
+  "text": "for the intelligence community and the"
+ },
+ {
+  "start": 292.76,
+  "duration": 6.44,
+  "text": "defense community globally, from Ukraine"
+ },
+ {
+  "start": 296.2,
+  "duration": 4.64,
+  "text": "to Israel to America."
+ },
+ {
+  "start": 299.2,
+  "duration": 3.8,
+  "text": "You can decide which ones you like and"
+ },
+ {
+  "start": 300.84,
+  "duration": 3.72,
+  "text": "revere. We're very proud of our clients."
+ },
+ {
+  "start": 303.0,
+  "duration": 3.2,
+  "text": "We're very proud that we stick up for"
+ },
+ {
+  "start": 304.56,
+  "duration": 3.24,
+  "text": "America."
+ },
+ {
+  "start": 306.2,
+  "duration": 4.64,
+  "text": "I'm very proud of the people who hate"
+ },
+ {
+  "start": 307.8,
+  "duration": 6.08,
+  "text": "Palantir and make Very proud of it. Put"
+ },
+ {
+  "start": 310.84,
+  "duration": 4.64,
+  "text": "a list of them up there, please. Uh you"
+ },
+ {
+  "start": 313.88,
+  "duration": 2.96,
+  "text": "would be proud, most of you, too, to be"
+ },
+ {
+  "start": 315.48,
+  "duration": 3.28,
+  "text": "on our side when you look at the people"
+ },
+ {
+  "start": 316.84,
+  "duration": 3.84,
+  "text": "don't like us. May not love it. You'll"
+ },
+ {
+  "start": 318.76,
+  "duration": 3.4,
+  "text": "love us a lot more after you visit the"
+ },
+ {
+  "start": 320.68,
+  "duration": 4.28,
+  "text": "labs and you look at the people who hate"
+ },
+ {
+  "start": 322.16,
+  "duration": 5.8,
+  "text": "us. Um and I encourage you to do it."
+ },
+ {
+  "start": 324.96,
+  "duration": 6.0,
+  "text": "But, these structural challenges were"
+ },
+ {
+  "start": 327.96,
+  "duration": 5.84,
+  "text": "exactly the structural challenges that"
+ },
+ {
+  "start": 330.96,
+  "duration": 4.48,
+  "text": "we solved at scale. And we're in the"
+ },
+ {
+  "start": 333.8,
+  "duration": 4.04,
+  "text": "business of transferring that to you."
+ },
+ {
+  "start": 335.44,
+  "duration": 4.24,
+  "text": "Now, why do we do that? Well, I mean, we"
+ },
+ {
+  "start": 337.84,
+  "duration": 3.96,
+  "text": "think we're likable, but we obviously do"
+ },
+ {
+  "start": 339.68,
+  "duration": 3.48,
+  "text": "it because it's a Pareto optimal"
+ },
+ {
+  "start": 341.8,
+  "duration": 2.8,
+  "text": "situation."
+ },
+ {
+  "start": 343.16,
+  "duration": 4.28,
+  "text": "These problems are real. They've been"
+ },
+ {
+  "start": 344.6,
+  "duration": 5.12,
+  "text": "exposed. We do very well by solving for"
+ },
+ {
+  "start": 347.44,
+  "duration": 4.32,
+  "text": "you. We can do them natively, meaning we"
+ },
+ {
+  "start": 349.72,
+  "duration": 4.6,
+  "text": "get to keep our culture, our way of"
+ },
+ {
+  "start": 351.76,
+  "duration": 4.64,
+  "text": "being, our way of working, the way we"
+ },
+ {
+  "start": 354.32,
+  "duration": 4.92,
+  "text": "like to live and work, and you get to"
+ },
+ {
+  "start": 356.4,
+  "duration": 4.92,
+  "text": "keep the same thing, too, at scale."
+ },
+ {
+  "start": 359.24,
+  "duration": 4.92,
+  "text": "And that's essentially what Palantir is"
+ },
+ {
+  "start": 361.32,
+  "duration": 5.56,
+  "text": "doing. It's the reason why we're doing"
+ },
+ {
+  "start": 364.16,
+  "duration": 5.76,
+  "text": "so well, especially in the US commercial"
+ },
+ {
+  "start": 366.88,
+  "duration": 5.64,
+  "text": "context, and it's the reason why you are"
+ },
+ {
+  "start": 369.92,
+  "duration": 5.2,
+  "text": "going to fly. And the flying part is"
+ },
+ {
+  "start": 372.52,
+  "duration": 4.84,
+  "text": "really interesting because you fly"
+ },
+ {
+  "start": 375.12,
+  "duration": 5.32,
+  "text": "precisely because"
+ },
+ {
+  "start": 377.36,
+  "duration": 5.72,
+  "text": "everything I just said is both true and"
+ },
+ {
+  "start": 380.44,
+  "duration": 4.479,
+  "text": "specific and not accepted."
+ },
+ {
+  "start": 383.08,
+  "duration": 3.48,
+  "text": "And that's how you do very well. And"
+ },
+ {
+  "start": 384.919,
+  "duration": 4.321,
+  "text": "that's what we're transferring to you."
+ },
+ {
+  "start": 386.56,
+  "duration": 4.92,
+  "text": "And so, you know, and we also just, by"
+ },
+ {
+  "start": 389.24,
+  "duration": 4.679,
+  "text": "and large, with exceptions,"
+ },
+ {
+  "start": 391.48,
+  "duration": 5.12,
+  "text": "but very few, really actually like our"
+ },
+ {
+  "start": 393.919,
+  "duration": 2.681,
+  "text": "customers."
+ },
+ {
+  "start": 396.96,
+  "duration": 3.56,
+  "text": "Which most people don't."
+ },
+ {
+  "start": 398.919,
+  "duration": 3.281,
+  "text": "Many of you guys, I mean, I don't mean"
+ },
+ {
+  "start": 400.52,
+  "duration": 3.88,
+  "text": "people in this room, but definitely the"
+ },
+ {
+  "start": 402.2,
+  "duration": 5.04,
+  "text": "Valley. Um"
+ },
+ {
+  "start": 404.4,
+  "duration": 4.92,
+  "text": "And that ends up being a compounding and"
+ },
+ {
+  "start": 407.24,
+  "duration": 3.64,
+  "text": "very important asset. So, with that,"
+ },
+ {
+  "start": 409.32,
+  "duration": 3.4,
+  "text": "welcome. You're going to see a lot of"
+ },
+ {
+  "start": 410.88,
+  "duration": 4.88,
+  "text": "actual things that work."
+ },
+ {
+  "start": 412.72,
+  "duration": 5.28,
+  "text": "Uh I we do very little kind of show, but"
+ },
+ {
+  "start": 415.76,
+  "duration": 4.36,
+  "text": "don't, you know, tell, but don't show,"
+ },
+ {
+  "start": 418.0,
+  "duration": 3.6,
+  "text": "and you can trade notes here, and it's"
+ },
+ {
+  "start": 420.12,
+  "duration": 2.72,
+  "text": "always a lot of fun, and I'm very glad"
+ },
+ {
+  "start": 421.6,
+  "duration": 3.48,
+  "text": "you guys came. Thank you."
+ },
+ {
+  "start": 422.84,
+  "duration": 3.96,
+  "text": ">> Alex Karp is describing a trap that many"
+ },
+ {
+  "start": 425.08,
+  "duration": 3.88,
+  "text": "enterprise software companies are"
+ },
+ {
+  "start": 426.8,
+  "duration": 4.72,
+  "text": "springing onto their customers right"
+ },
+ {
+  "start": 428.96,
+  "duration": 4.959,
+  "text": "now. So, Karp's argument is actually"
+ },
+ {
+  "start": 431.52,
+  "duration": 3.96,
+  "text": "pretty savage when you pull it apart."
+ },
+ {
+  "start": 433.919,
+  "duration": 3.801,
+  "text": "He's saying that the big AI model"
+ },
+ {
+  "start": 435.48,
+  "duration": 4.68,
+  "text": "companies, the ones selling you API"
+ },
+ {
+  "start": 437.72,
+  "duration": 4.4,
+  "text": "access and chat interfaces, have built a"
+ },
+ {
+  "start": 440.16,
+  "duration": 4.12,
+  "text": "product that makes you feel like you're"
+ },
+ {
+  "start": 442.12,
+  "duration": 4.2,
+  "text": "doing something. It makes you feel"
+ },
+ {
+  "start": 444.28,
+  "duration": 3.639,
+  "text": "smart. It makes you feel modern. And"
+ },
+ {
+  "start": 446.32,
+  "duration": 3.88,
+  "text": "then, when you actually try to"
+ },
+ {
+  "start": 447.919,
+  "duration": 4.401,
+  "text": "operationalize it, try to build your"
+ },
+ {
+  "start": 450.2,
+  "duration": 3.88,
+  "text": "real business on top of it, you realize"
+ },
+ {
+  "start": 452.32,
+  "duration": 4.92,
+  "text": "the thing doesn't integrate with your"
+ },
+ {
+  "start": 454.08,
+  "duration": 5.839,
+  "text": "actual data or your actual systems."
+ },
+ {
+  "start": 457.24,
+  "duration": 5.76,
+  "text": "Palantir's pitch is the exact opposite"
+ },
+ {
+  "start": 459.919,
+  "duration": 5.521,
+  "text": "of that. They're saying your data is the"
+ },
+ {
+  "start": 463.0,
+  "duration": 4.8,
+  "text": "competitive edge and the only way AI"
+ },
+ {
+  "start": 465.44,
+  "duration": 4.72,
+  "text": "makes your business better is if the AI"
+ },
+ {
+  "start": 467.8,
+  "duration": 5.16,
+  "text": "is trained on your data, deployed in"
+ },
+ {
+  "start": 470.16,
+  "duration": 4.52,
+  "text": "your environment, and then owned by you."
+ },
+ {
+  "start": 472.96,
+  "duration": 4.0,
+  "text": "That's what Palantir has been doing for"
+ },
+ {
+  "start": 474.68,
+  "duration": 4.64,
+  "text": "intelligent agencies for many years,"
+ },
+ {
+  "start": 476.96,
+  "duration": 4.92,
+  "text": "helping organizations with extremely"
+ },
+ {
+  "start": 479.32,
+  "duration": 4.92,
+  "text": "sensitive, extremely specific data"
+ },
+ {
+  "start": 481.88,
+  "duration": 4.92,
+  "text": "actually use that data without giving"
+ },
+ {
+  "start": 484.24,
+  "duration": 4.72,
+  "text": "that data away. And now they're selling"
+ },
+ {
+  "start": 486.8,
+  "duration": 4.92,
+  "text": "that same capability to commercial"
+ },
+ {
+  "start": 488.96,
+  "duration": 5.4,
+  "text": "enterprises. Alex keeps using this"
+ },
+ {
+  "start": 491.72,
+  "duration": 4.24,
+  "text": "phrase, \"Own the means of production.\""
+ },
+ {
+  "start": 494.36,
+  "duration": 3.72,
+  "text": "And what he's saying is that if your AI"
+ },
+ {
+  "start": 495.96,
+  "duration": 4.44,
+  "text": "runs on someone else's infrastructure,"
+ },
+ {
+  "start": 498.08,
+  "duration": 5.08,
+  "text": "trained on someone else's data mix, the"
+ },
+ {
+  "start": 500.4,
+  "duration": 4.92,
+  "text": "thing generating your alpha isn't really"
+ },
+ {
+  "start": 503.16,
+  "duration": 4.72,
+  "text": "yours. Your competitor has access to the"
+ },
+ {
+  "start": 505.32,
+  "duration": 5.16,
+  "text": "same model. The edge basically"
+ },
+ {
+  "start": 507.88,
+  "duration": 5.039,
+  "text": "evaporates. You've automated yourself"
+ },
+ {
+  "start": 510.48,
+  "duration": 4.36,
+  "text": "into a commodity. I think he's right"
+ },
+ {
+  "start": 512.919,
+  "duration": 4.521,
+  "text": "about the dynamic, but the question"
+ },
+ {
+  "start": 514.84,
+  "duration": 5.04,
+  "text": "worth asking is, when we plug into this"
+ },
+ {
+  "start": 517.44,
+  "duration": 5.039,
+  "text": "AI system, what are we actually giving"
+ },
+ {
+  "start": 519.88,
+  "duration": 5.04,
+  "text": "away? And who else benefits from what we"
+ },
+ {
+  "start": 522.479,
+  "duration": 4.881,
+  "text": "hand over? Alex Karp's been shouting"
+ },
+ {
+  "start": 524.92,
+  "duration": 4.76,
+  "text": "this for years. The difference is now"
+ },
+ {
+  "start": 527.36,
+  "duration": 4.44,
+  "text": "that more customers are starting to feel"
+ },
+ {
+  "start": 529.68,
+  "duration": 3.72,
+  "text": "the problem firsthand. Quick word on"
+ },
+ {
+  "start": 531.8,
+  "duration": 4.0,
+  "text": "something, if you run a service"
+ },
+ {
+  "start": 533.4,
+  "duration": 4.64,
+  "text": "business, the dynamic Alex Karp is"
+ },
+ {
+  "start": 535.8,
+  "duration": 4.48,
+  "text": "describing applies directly to how you"
+ },
+ {
+  "start": 538.04,
+  "duration": 4.12,
+  "text": "build your clients' trust, too. Many"
+ },
+ {
+  "start": 540.28,
+  "duration": 4.2,
+  "text": "service businesses are still relying on"
+ },
+ {
+  "start": 542.16,
+  "duration": 4.88,
+  "text": "referrals and hoping their reputation"
+ },
+ {
+  "start": 544.48,
+  "duration": 4.6,
+  "text": "carries them. Utilizing YouTube creates"
+ },
+ {
+  "start": 547.04,
+  "duration": 3.72,
+  "text": "a different model. By the time a"
+ },
+ {
+  "start": 549.08,
+  "duration": 3.56,
+  "text": "prospect reaches out, they've already"
+ },
+ {
+  "start": 550.76,
+  "duration": 4.4,
+  "text": "watched an hour of how you think, how"
+ },
+ {
+  "start": 552.64,
+  "duration": 4.44,
+  "text": "you analyze, and how you make decisions"
+ },
+ {
+  "start": 555.16,
+  "duration": 4.04,
+  "text": "because they've seen your videos. So,"
+ },
+ {
+  "start": 557.08,
+  "duration": 4.44,
+  "text": "the trust is built before the first"
+ },
+ {
+  "start": 559.2,
+  "duration": 4.36,
+  "text": "call. This means businesses that have"
+ },
+ {
+  "start": 561.52,
+  "duration": 4.12,
+  "text": "YouTube channels find it easy to close"
+ },
+ {
+  "start": 563.56,
+  "duration": 3.88,
+  "text": "the warm leads that come flooding in"
+ },
+ {
+  "start": 565.64,
+  "duration": 4.04,
+  "text": "from people who watched their videos. My"
+ },
+ {
+  "start": 567.44,
+  "duration": 4.56,
+  "text": "team at DC Social Media runs the whole"
+ },
+ {
+  "start": 569.68,
+  "duration": 4.6,
+  "text": "YouTube operation for service businesses"
+ },
+ {
+  "start": 572.0,
+  "duration": 4.24,
+  "text": "end to end. If you think this could be"
+ },
+ {
+  "start": 574.28,
+  "duration": 4.04,
+  "text": "valuable to yourself, there's a link in"
+ },
+ {
+  "start": 576.24,
+  "duration": 3.96,
+  "text": "the description to find out more. So,"
+ },
+ {
+  "start": 578.32,
+  "duration": 4.0,
+  "text": "you Alex Karp's essentially arguing that"
+ },
+ {
+  "start": 580.2,
+  "duration": 4.28,
+  "text": "most companies are buying the wrong"
+ },
+ {
+  "start": 582.32,
+  "duration": 4.24,
+  "text": "thing and SpaceX is a company that"
+ },
+ {
+  "start": 584.48,
+  "duration": 4.28,
+  "text": "clearly figured out what the right thing"
+ },
+ {
+  "start": 586.56,
+  "duration": 4.96,
+  "text": "is. Cathie Wood's just made the case for"
+ },
+ {
+  "start": 588.76,
+  "duration": 3.2,
+  "text": "why the market is still pricing SpaceX"
+ },
+ {
+  "start": 591.52,
+  "duration": 2.32,
+  "text": "wrong."
+ },
+ {
+  "start": 591.96,
+  "duration": 4.56,
+  "text": ">> So, speaking of of screaming past and"
+ },
+ {
+  "start": 593.84,
+  "duration": 4.04,
+  "text": "and it's ascending rapidly, um one of"
+ },
+ {
+  "start": 596.52,
+  "duration": 4.44,
+  "text": "the companies that probably the most"
+ },
+ {
+  "start": 597.88,
+  "duration": 4.96,
+  "text": "notable one here, uh SpaceX is um you"
+ },
+ {
+  "start": 600.96,
+  "duration": 3.72,
+  "text": "know, filed, we've all read it, filing,"
+ },
+ {
+  "start": 602.84,
+  "duration": 4.68,
+  "text": "it's preparing to list."
+ },
+ {
+  "start": 604.68,
+  "duration": 6.24,
+  "text": "Cathie, you've had a lot of experience"
+ },
+ {
+  "start": 607.52,
+  "duration": 6.64,
+  "text": "investing alongside Elon in his various"
+ },
+ {
+  "start": 610.92,
+  "duration": 5.32,
+  "text": "enterprises, uh and uh and here we have"
+ },
+ {
+  "start": 614.16,
+  "duration": 4.92,
+  "text": "another one about to go. How do you"
+ },
+ {
+  "start": 616.24,
+  "duration": 3.52,
+  "text": "think about kind of this company that is"
+ },
+ {
+  "start": 619.08,
+  "duration": 4.96,
+  "text": "um"
+ },
+ {
+  "start": 619.76,
+  "duration": 6.68,
+  "text": "clearly has amazing ambitions and um"
+ },
+ {
+  "start": 624.04,
+  "duration": 4.68,
+  "text": "it may be received into a public market"
+ },
+ {
+  "start": 626.44,
+  "duration": 4.04,
+  "text": "that is that is looking at a revenue"
+ },
+ {
+  "start": 628.72,
+  "duration": 3.24,
+  "text": "base versus a valuation base that is"
+ },
+ {
+  "start": 630.48,
+  "duration": 3.04,
+  "text": "very different from what they're used"
+ },
+ {
+  "start": 631.96,
+  "duration": 2.92,
+  "text": "to. How do you think it'll be received"
+ },
+ {
+  "start": 633.52,
+  "duration": 2.2,
+  "text": "and how do you think people should think"
+ },
+ {
+  "start": 634.88,
+  "duration": 4.04,
+  "text": "about it?"
+ },
+ {
+  "start": 635.72,
+  "duration": 5.56,
+  "text": ">> Well, judging from the kind of demand"
+ },
+ {
+  "start": 638.92,
+  "duration": 5.0,
+  "text": "for SpaceX that we've seen in the"
+ },
+ {
+  "start": 641.28,
+  "duration": 5.84,
+  "text": "private markets, uh"
+ },
+ {
+  "start": 643.92,
+  "duration": 7.16,
+  "text": "I think it well exceeds the what is it,"
+ },
+ {
+  "start": 647.12,
+  "duration": 6.84,
+  "text": "75, 85 billion uh offering."
+ },
+ {
+  "start": 651.08,
+  "duration": 5.32,
+  "text": "Uh and so, just like we've seen with"
+ },
+ {
+  "start": 653.96,
+  "duration": 5.32,
+  "text": "another with other offerings, I think we"
+ },
+ {
+  "start": 656.4,
+  "duration": 5.64,
+  "text": "will see a burst out of the gate, uh"
+ },
+ {
+  "start": 659.28,
+  "duration": 6.08,
+  "text": "especially if uh if anyone's tuning into"
+ },
+ {
+  "start": 662.04,
+  "duration": 5.84,
+  "text": "our models and our thinking about uh the"
+ },
+ {
+  "start": 665.36,
+  "duration": 6.16,
+  "text": "impact of uh"
+ },
+ {
+  "start": 667.88,
+  "duration": 6.32,
+  "text": "Starlink and orbital data centers and"
+ },
+ {
+  "start": 671.52,
+  "duration": 5.64,
+  "text": "the moon and then ultimately Mars and"
+ },
+ {
+  "start": 674.2,
+  "duration": 6.24,
+  "text": "and so forth. Uh so, we have that"
+ },
+ {
+  "start": 677.16,
+  "duration": 5.28,
+  "text": "long-term uh time horizon. Uh and then"
+ },
+ {
+  "start": 680.44,
+  "duration": 5.08,
+  "text": "it's going to be very interesting. At"
+ },
+ {
+  "start": 682.44,
+  "duration": 5.36,
+  "text": "some point, it will reach a level and we"
+ },
+ {
+  "start": 685.52,
+  "duration": 4.96,
+  "text": "don't know what that is and it might"
+ },
+ {
+  "start": 687.8,
+  "duration": 5.72,
+  "text": "happen very quickly where you will have"
+ },
+ {
+  "start": 690.48,
+  "duration": 4.4,
+  "text": "more traditional players in uh in the"
+ },
+ {
+  "start": 693.52,
+  "duration": 2.44,
+  "text": "markets"
+ },
+ {
+  "start": 694.88,
+  "duration": 4.32,
+  "text": "uh uh"
+ },
+ {
+  "start": 695.96,
+  "duration": 4.48,
+  "text": "using valuation as a reason to sort of"
+ },
+ {
+  "start": 699.2,
+  "duration": 3.0,
+  "text": "bash"
+ },
+ {
+  "start": 700.44,
+  "duration": 3.76,
+  "text": "bash the stock."
+ },
+ {
+  "start": 702.2,
+  "duration": 3.68,
+  "text": "Um we've already seen it. Uh Morningstar"
+ },
+ {
+  "start": 704.2,
+  "duration": 3.88,
+  "text": "apparently came out and said it's worth"
+ },
+ {
+  "start": 705.88,
+  "duration": 4.64,
+  "text": "half a half as much as this."
+ },
+ {
+  "start": 708.08,
+  "duration": 4.88,
+  "text": "Uh and of course we've got uh you know a"
+ },
+ {
+  "start": 710.52,
+  "duration": 5.68,
+  "text": "very different story. Uh and the reason"
+ },
+ {
+  "start": 712.96,
+  "duration": 5.44,
+  "text": "we do is because we have five analysts"
+ },
+ {
+  "start": 716.2,
+  "duration": 5.56,
+  "text": "working on this. This is the the"
+ },
+ {
+  "start": 718.4,
+  "duration": 6.64,
+  "text": "convergence uh story of our lifetime."
+ },
+ {
+  "start": 721.76,
+  "duration": 4.92,
+  "text": "Even Elon nine months ago started using"
+ },
+ {
+  "start": 725.04,
+  "duration": 5.8,
+  "text": "this concept of wait a minute, my"
+ },
+ {
+  "start": 726.68,
+  "duration": 6.68,
+  "text": "companies are converging uh uh more and"
+ },
+ {
+  "start": 730.84,
+  "duration": 4.76,
+  "text": "more quickly than I thought they were"
+ },
+ {
+  "start": 733.36,
+  "duration": 4.68,
+  "text": "uh because obviously he had this orbital"
+ },
+ {
+  "start": 735.6,
+  "duration": 5.24,
+  "text": "data center in mind. So I think you'll"
+ },
+ {
+  "start": 738.04,
+  "duration": 4.56,
+  "text": "get that initial burst and we'll"
+ },
+ {
+  "start": 740.84,
+  "duration": 4.92,
+  "text": "certainly be out there educating"
+ },
+ {
+  "start": 742.6,
+  "duration": 5.0,
+  "text": "educating educating about and we'll see"
+ },
+ {
+  "start": 745.76,
+  "duration": 5.92,
+  "text": "what happens. The fact that it's going"
+ },
+ {
+  "start": 747.6,
+  "duration": 6.16,
+  "text": "to get in the indexes as quickly as as"
+ },
+ {
+  "start": 751.68,
+  "duration": 5.44,
+  "text": "seems to be the case. Uh"
+ },
+ {
+  "start": 753.76,
+  "duration": 6.16,
+  "text": "the index providers are are discarding"
+ },
+ {
+  "start": 757.12,
+  "duration": 4.28,
+  "text": "their previous guidelines for for uh"
+ },
+ {
+  "start": 759.92,
+  "duration": 5.48,
+  "text": "for SpaceX."
+ },
+ {
+  "start": 761.4,
+  "duration": 7.24,
+  "text": "Uh it depends how big of the index uh"
+ },
+ {
+  "start": 765.4,
+  "duration": 6.439,
+  "text": "indexes SpaceX will represent. That will"
+ },
+ {
+  "start": 768.64,
+  "duration": 5.68,
+  "text": "bring in natural institutional support"
+ },
+ {
+  "start": 771.839,
+  "duration": 5.601,
+  "text": "especially from those uh institutions"
+ },
+ {
+  "start": 774.32,
+  "duration": 5.72,
+  "text": "who don't get as much as they want at"
+ },
+ {
+  "start": 777.44,
+  "duration": 4.2,
+  "text": "the outset. So I do think there's a lot"
+ },
+ {
+  "start": 780.04,
+  "duration": 5.04,
+  "text": "of support"
+ },
+ {
+  "start": 781.64,
+  "duration": 5.4,
+  "text": "that way but at some point uh you know"
+ },
+ {
+  "start": 785.08,
+  "duration": 4.24,
+  "text": "we will have the bear stories out there"
+ },
+ {
+  "start": 787.04,
+  "duration": 3.72,
+  "text": "just like we have with Tesla and all of"
+ },
+ {
+  "start": 789.32,
+  "duration": 2.12,
+  "text": "the other stocks"
+ },
+ {
+  "start": 790.76,
+  "duration": 2.72,
+  "text": "uh"
+ },
+ {
+  "start": 791.44,
+  "duration": 4.08,
+  "text": "we own practically."
+ },
+ {
+  "start": 793.48,
+  "duration": 4.88,
+  "text": ">> Yeah. Yeah, disruptive innovation is by"
+ },
+ {
+  "start": 795.52,
+  "duration": 4.4,
+  "text": "its nature both volatile and"
+ },
+ {
+  "start": 798.36,
+  "duration": 4.72,
+  "text": "easily misunderstood. That's why it's"
+ },
+ {
+  "start": 799.92,
+  "duration": 4.64,
+  "text": "disruptive. Um and you can think of you"
+ },
+ {
+  "start": 803.08,
+  "duration": 3.759,
+  "text": "can imagine"
+ },
+ {
+  "start": 804.56,
+  "duration": 4.32,
+  "text": "the the The the market kind of like does"
+ },
+ {
+  "start": 806.839,
+  "duration": 4.201,
+  "text": "companies it's like this is the company"
+ },
+ {
+  "start": 808.88,
+  "duration": 4.24,
+  "text": "that we can see in the rearview mirror."
+ },
+ {
+  "start": 811.04,
+  "duration": 4.04,
+  "text": "This is the next year, which the company"
+ },
+ {
+  "start": 813.12,
+  "duration": 3.92,
+  "text": "is telling us what it's going to do. And"
+ },
+ {
+  "start": 815.08,
+  "duration": 3.12,
+  "text": "then after that next year, basically, we"
+ },
+ {
+  "start": 817.04,
+  "duration": 2.0,
+  "text": "just"
+ },
+ {
+  "start": 818.2,
+  "duration": 2.68,
+  "text": "I"
+ },
+ {
+  "start": 819.04,
+  "duration": 4.68,
+  "text": "cause things to fall back down to like"
+ },
+ {
+  "start": 820.88,
+  "duration": 5.84,
+  "text": "normal average. You know, and that"
+ },
+ {
+  "start": 823.72,
+  "duration": 4.96,
+  "text": "approach to SpaceX would you know, I'm"
+ },
+ {
+  "start": 826.72,
+  "duration": 4.2,
+  "text": "sure people will take that approach, and"
+ },
+ {
+  "start": 828.68,
+  "duration": 3.08,
+  "text": "it will dramatically"
+ },
+ {
+  "start": 830.92,
+  "duration": 2.84,
+  "text": "um"
+ },
+ {
+  "start": 831.76,
+  "duration": 5.56,
+  "text": "reduce your expectations for value in"
+ },
+ {
+  "start": 833.76,
+  "duration": 6.56,
+  "text": "SpaceX versus kind of like understanding"
+ },
+ {
+  "start": 837.32,
+  "duration": 6.12,
+  "text": "that the company has, as far as we can"
+ },
+ {
+  "start": 840.32,
+  "duration": 6.0,
+  "text": "understand and model, um the opportunity"
+ },
+ {
+  "start": 843.44,
+  "duration": 4.16,
+  "text": "for a very, very high return on invested"
+ },
+ {
+  "start": 846.32,
+  "duration": 3.04,
+  "text": "capital. The reason they're coming to"
+ },
+ {
+  "start": 847.6,
+  "duration": 2.96,
+  "text": "the capital market, it's like they need"
+ },
+ {
+  "start": 849.36,
+  "duration": 3.36,
+  "text": "to build rockets. If they build the"
+ },
+ {
+  "start": 850.56,
+  "duration": 3.88,
+  "text": "Starship rocket, launch costs can fall"
+ },
+ {
+  "start": 852.72,
+  "duration": 3.12,
+  "text": "from, you know, a thousand-ish per"
+ },
+ {
+  "start": 854.44,
+  "duration": 3.32,
+  "text": "kilogram to less than a hundred per"
+ },
+ {
+  "start": 855.84,
+  "duration": 3.96,
+  "text": "kilogram. If they have a hundred dollars"
+ },
+ {
+  "start": 857.76,
+  "duration": 4.48,
+  "text": "a kilogram rockets, then they can pack"
+ },
+ {
+  "start": 859.8,
+  "duration": 5.0,
+  "text": "them full of satellites. One Starship"
+ },
+ {
+  "start": 862.24,
+  "duration": 5.28,
+  "text": "full of satellites can generate them"
+ },
+ {
+  "start": 864.8,
+  "duration": 4.84,
+  "text": "roughly a billion dollars of revenue"
+ },
+ {
+  "start": 867.52,
+  "duration": 4.48,
+  "text": "per year for five years. Uh you know,"
+ },
+ {
+  "start": 869.64,
+  "duration": 5.04,
+  "text": "and so kind of like they can repeat that"
+ },
+ {
+  "start": 872.0,
+  "duration": 4.24,
+  "text": "action until kind of they saturate the"
+ },
+ {
+  "start": 874.68,
+  "duration": 3.04,
+  "text": "lower orbit constellation."
+ },
+ {
+  "start": 876.24,
+  "duration": 4.28,
+  "text": ">> And and they own"
+ },
+ {
+  "start": 877.72,
+  "duration": 5.0,
+  "text": "they own the market. They they own that"
+ },
+ {
+  "start": 880.52,
+  "duration": 4.24,
+  "text": "market, right? They have a 10-year lead"
+ },
+ {
+  "start": 882.72,
+  "duration": 4.16,
+  "text": "on everyone."
+ },
+ {
+  "start": 884.76,
+  "duration": 4.0,
+  "text": ">> And that's the and that's the reason why"
+ },
+ {
+  "start": 886.88,
+  "duration": 3.44,
+  "text": "it's rational that people say, \"Well,"
+ },
+ {
+  "start": 888.76,
+  "duration": 3.4,
+  "text": "there's growth this year, but then after"
+ },
+ {
+  "start": 890.32,
+  "duration": 4.04,
+  "text": "that, I'm just going to decay it.\" It's"
+ },
+ {
+  "start": 892.16,
+  "duration": 5.679,
+  "text": "cuz in most circumstances, if companies"
+ },
+ {
+  "start": 894.36,
+  "duration": 5.92,
+  "text": "are printing very amazing gross profits"
+ },
+ {
+  "start": 897.839,
+  "duration": 4.041,
+  "text": "and return on capital, it means a sea of"
+ },
+ {
+  "start": 900.28,
+  "duration": 3.84,
+  "text": "competitors is going to come in and eat"
+ },
+ {
+  "start": 901.88,
+  "duration": 4.56,
+  "text": "all that up. And so, it when that"
+ },
+ {
+  "start": 904.12,
+  "duration": 4.68,
+  "text": "happens, then naturally your metrics"
+ },
+ {
+  "start": 906.44,
+  "duration": 5.44,
+  "text": "decay because you you have are fighting"
+ },
+ {
+  "start": 908.8,
+  "duration": 6.2,
+  "text": "off all the competitors. But SpaceX has"
+ },
+ {
+  "start": 911.88,
+  "duration": 5.12,
+  "text": "there's no other credible competitor for"
+ },
+ {
+  "start": 915.0,
+  "duration": 4.6,
+  "text": "rocket launch services at the cost that"
+ },
+ {
+  "start": 917.0,
+  "duration": 5.2,
+  "text": "they can do it. Uh and the and the most"
+ },
+ {
+  "start": 919.6,
+  "duration": 4.4,
+  "text": "the you know, closest thing, they just"
+ },
+ {
+  "start": 922.2,
+  "duration": 3.96,
+  "text": "exploded the rocket to a million billion"
+ },
+ {
+  "start": 924.0,
+  "duration": 3.76,
+  "text": "smithereens just last week. That I don't"
+ },
+ {
+  "start": 926.16,
+  "duration": 4.0,
+  "text": "think that was actually good for SpaceX,"
+ },
+ {
+  "start": 927.76,
+  "duration": 5.48,
+  "text": "but I do think it's just a sign of how"
+ },
+ {
+  "start": 930.16,
+  "duration": 5.68,
+  "text": "hard rocket engineering is. Um, and so"
+ },
+ {
+  "start": 933.24,
+  "duration": 4.44,
+  "text": "it's a unique company at a unique time"
+ },
+ {
+  "start": 935.84,
+  "duration": 3.6,
+  "text": "in the market. Um,"
+ },
+ {
+  "start": 937.68,
+  "duration": 3.56,
+  "text": "and you know, we'll see, but I think"
+ },
+ {
+  "start": 939.44,
+  "duration": 3.76,
+  "text": "it'll be a really exciting show."
+ },
+ {
+  "start": 941.24,
+  "duration": 3.92,
+  "text": ">> So, Brett Winton in that clip makes it"
+ },
+ {
+  "start": 943.2,
+  "duration": 4.36,
+  "text": "this point. If Starship works as"
+ },
+ {
+  "start": 945.16,
+  "duration": 5.24,
+  "text": "designed and the trajectory so far"
+ },
+ {
+  "start": 947.56,
+  "duration": 6.2,
+  "text": "suggests it will, launch costs fall from"
+ },
+ {
+  "start": 950.4,
+  "duration": 6.88,
+  "text": "roughly $1,000 per kilogram to something"
+ },
+ {
+  "start": 953.76,
+  "duration": 5.76,
+  "text": "under 100 bucks. That's a 10x plus cost"
+ },
+ {
+  "start": 957.28,
+  "duration": 4.0,
+  "text": "reduction and the implication is that a"
+ },
+ {
+  "start": 959.52,
+  "duration": 3.8,
+  "text": "single Starship full of Starlink"
+ },
+ {
+  "start": 961.28,
+  "duration": 5.32,
+  "text": "satellites could generate something like"
+ },
+ {
+  "start": 963.32,
+  "duration": 5.68,
+  "text": "a billion dollars a year in revenue for"
+ },
+ {
+  "start": 966.6,
+  "duration": 4.04,
+  "text": "five years per launch. If you run the"
+ },
+ {
+  "start": 969.0,
+  "duration": 3.24,
+  "text": "math on that, you start to see why"
+ },
+ {
+  "start": 970.64,
+  "duration": 3.96,
+  "text": "Cathie Wood thinks the standard bear"
+ },
+ {
+  "start": 972.24,
+  "duration": 5.4,
+  "text": "case misses the point entirely with"
+ },
+ {
+  "start": 974.6,
+  "duration": 4.92,
+  "text": "SpaceX. The bear case is simple. SpaceX"
+ },
+ {
+  "start": 977.64,
+  "duration": 4.0,
+  "text": "has great growth now, but eventually"
+ },
+ {
+  "start": 979.52,
+  "duration": 4.08,
+  "text": "competitors will show up, margins will"
+ },
+ {
+  "start": 981.64,
+  "duration": 4.199,
+  "text": "get competed away, and the stock will"
+ },
+ {
+  "start": 983.6,
+  "duration": 4.36,
+  "text": "decay to something resembling a normal"
+ },
+ {
+  "start": 985.839,
+  "duration": 3.921,
+  "text": "aerospace company. That's how markets"
+ },
+ {
+  "start": 987.96,
+  "duration": 4.04,
+  "text": "usually work. Build something valuable,"
+ },
+ {
+  "start": 989.76,
+  "duration": 4.4,
+  "text": "competitors copy it, and their edge"
+ },
+ {
+  "start": 992.0,
+  "duration": 3.96,
+  "text": "disappears. Cathie's counterargument is"
+ },
+ {
+  "start": 994.16,
+  "duration": 4.8,
+  "text": "that the barrier here isn't intellectual"
+ },
+ {
+  "start": 995.96,
+  "duration": 5.4,
+  "text": "property or a clear product design. It's"
+ },
+ {
+  "start": 998.96,
+  "duration": 4.76,
+  "text": "a decade of flight data, supply chain"
+ },
+ {
+  "start": 1001.36,
+  "duration": 4.68,
+  "text": "development, and launch infrastructure"
+ },
+ {
+  "start": 1003.72,
+  "duration": 4.88,
+  "text": "that you literally cannot buy your way"
+ },
+ {
+  "start": 1006.04,
+  "duration": 5.24,
+  "text": "into. Blue Origin, for example, has"
+ },
+ {
+  "start": 1008.6,
+  "duration": 4.76,
+  "text": "spent billions and is still way behind."
+ },
+ {
+  "start": 1011.28,
+  "duration": 4.4,
+  "text": "Cathie also raised the orbital data"
+ },
+ {
+  "start": 1013.36,
+  "duration": 4.92,
+  "text": "center angle. If you've got cheap launch"
+ },
+ {
+  "start": 1015.68,
+  "duration": 4.24,
+  "text": "costs and a functioning Starlink"
+ },
+ {
+  "start": 1018.28,
+  "duration": 3.96,
+  "text": "constellation, you've basically got the"
+ },
+ {
+  "start": 1019.92,
+  "duration": 4.44,
+  "text": "infrastructure for compute in orbit"
+ },
+ {
+  "start": 1022.24,
+  "duration": 4.92,
+  "text": "already. It's a logical extension of"
+ },
+ {
+  "start": 1024.36,
+  "duration": 5.4,
+  "text": "everything SpaceX is building. Question"
+ },
+ {
+  "start": 1027.16,
+  "duration": 5.2,
+  "text": "really is timing, and timing is exactly"
+ },
+ {
+  "start": 1029.76,
+  "duration": 4.88,
+  "text": "what a traditional five-year DCF model"
+ },
+ {
+  "start": 1032.36,
+  "duration": 5.0,
+  "text": "can't handle very well. So, Cathie's"
+ },
+ {
+  "start": 1034.64,
+  "duration": 4.799,
+  "text": "argument is all about time horizon. That"
+ },
+ {
+  "start": 1037.36,
+  "duration": 4.12,
+  "text": "SpaceX rewards investors who can think"
+ },
+ {
+  "start": 1039.439,
+  "duration": 3.801,
+  "text": "further out than the market typically"
+ },
+ {
+  "start": 1041.48,
+  "duration": 3.88,
+  "text": "does. Bill Ackman actually has a"
+ },
+ {
+  "start": 1043.24,
+  "duration": 4.959,
+  "text": "specific approach for exactly this and"
+ },
+ {
+  "start": 1045.36,
+  "duration": 4.84,
+  "text": "he applied it directly to SpaceX in the"
+ },
+ {
+  "start": 1048.199,
+  "duration": 3.721,
+  "text": "next clip. Before I get into that, I"
+ },
+ {
+  "start": 1050.2,
+  "duration": 4.04,
+  "text": "want to get into how Ackman actually"
+ },
+ {
+  "start": 1051.92,
+  "duration": 3.64,
+  "text": "underwrites an investment like this. But"
+ },
+ {
+  "start": 1054.24,
+  "duration": 2.72,
+  "text": "first, if you want to actually"
+ },
+ {
+  "start": 1055.56,
+  "duration": 3.16,
+  "text": "understand why the orbital"
+ },
+ {
+  "start": 1056.96,
+  "duration": 3.84,
+  "text": "infrastructure layer matters, not just"
+ },
+ {
+  "start": 1058.72,
+  "duration": 4.4,
+  "text": "for SpaceX, but for where AI compute"
+ },
+ {
+  "start": 1060.8,
+  "duration": 4.48,
+  "text": "goes next, I put together a course"
+ },
+ {
+  "start": 1063.12,
+  "duration": 4.16,
+  "text": "called the AI landscape. It maps full"
+ },
+ {
+  "start": 1065.28,
+  "duration": 4.44,
+  "text": "stack from chips and data centers"
+ },
+ {
+  "start": 1067.28,
+  "duration": 4.84,
+  "text": "through to frontier models and physical"
+ },
+ {
+  "start": 1069.72,
+  "duration": 5.2,
+  "text": "AI systems. The SpaceX orbital data"
+ },
+ {
+  "start": 1072.12,
+  "duration": 4.68,
+  "text": "center thesis is one of those ideas that"
+ },
+ {
+  "start": 1074.92,
+  "duration": 3.84,
+  "text": "really only clicks when you understand"
+ },
+ {
+  "start": 1076.8,
+  "duration": 3.96,
+  "text": "how the infrastructure layers connect to"
+ },
+ {
+  "start": 1078.76,
+  "duration": 4.76,
+  "text": "each other. The course is designed to"
+ },
+ {
+  "start": 1080.76,
+  "duration": 5.16,
+  "text": "give you that full picture. Links in the"
+ },
+ {
+  "start": 1083.52,
+  "duration": 4.48,
+  "text": "description if you're interested. So, in"
+ },
+ {
+  "start": 1085.92,
+  "duration": 3.4,
+  "text": "this third clip, Bill Ackman breaks down"
+ },
+ {
+  "start": 1088.0,
+  "duration": 3.72,
+  "text": "how he actually underwrites an"
+ },
+ {
+  "start": 1089.32,
+  "duration": 3.8,
+  "text": "investment in a company like SpaceX and"
+ },
+ {
+  "start": 1091.72,
+  "duration": 4.16,
+  "text": "why he thinks you have to approach it"
+ },
+ {
+  "start": 1093.12,
+  "duration": 3.88,
+  "text": "the same way as you'd approach a venture"
+ },
+ {
+  "start": 1095.88,
+  "duration": 3.44,
+  "text": "capital bet."
+ },
+ {
+  "start": 1097.0,
+  "duration": 3.48,
+  "text": ">> Is there any way to underwrite and you"
+ },
+ {
+  "start": 1099.32,
+  "duration": 2.56,
+  "text": "know, I don't want to pick on specific"
+ },
+ {
+  "start": 1100.48,
+  "duration": 2.88,
+  "text": "companies, but we have the three that"
+ },
+ {
+  "start": 1101.88,
+  "duration": 3.36,
+  "text": "are going public and then you have like"
+ },
+ {
+  "start": 1103.36,
+  "duration": 4.12,
+  "text": "a Palantir, let's say."
+ },
+ {
+  "start": 1105.24,
+  "duration": 5.68,
+  "text": "And these things have become very"
+ },
+ {
+  "start": 1107.48,
+  "duration": 6.04,
+  "text": "popular in pop culture, in maxing"
+ },
+ {
+  "start": 1110.92,
+  "duration": 4.64,
+  "text": "on subreddits, on, you know, the"
+ },
+ {
+  "start": 1113.52,
+  "duration": 4.76,
+  "text": "public's consciousness, high net worth"
+ },
+ {
+  "start": 1115.56,
+  "duration": 4.92,
+  "text": "individuals wanting to buy into SPVs"
+ },
+ {
+  "start": 1118.28,
+  "duration": 3.72,
+  "text": "that are double"
+ },
+ {
+  "start": 1120.48,
+  "duration": 2.8,
+  "text": "loaded and then getting wiped off the"
+ },
+ {
+  "start": 1122.0,
+  "duration": 4.68,
+  "text": "cap tables."
+ },
+ {
+  "start": 1123.28,
+  "duration": 5.72,
+  "text": "Is there any way to underwrite 100 times"
+ },
+ {
+  "start": 1126.68,
+  "duration": 4.2,
+  "text": "revenue, 50 times revenue, 150 times"
+ },
+ {
+  "start": 1129.0,
+  "duration": 3.76,
+  "text": "revenue in these companies or are these"
+ },
+ {
+  "start": 1130.88,
+  "duration": 3.56,
+  "text": "just tremendously overvalued because of"
+ },
+ {
+  "start": 1132.76,
+  "duration": 3.68,
+  "text": "the demand side?"
+ },
+ {
+  "start": 1134.44,
+  "duration": 4.8,
+  "text": ">> I think you underwrite a SpaceX the way"
+ },
+ {
+  "start": 1136.44,
+  "duration": 3.44,
+  "text": "you underwrite a venture capital"
+ },
+ {
+  "start": 1139.24,
+  "duration": 2.52,
+  "text": "investment."
+ },
+ {
+  "start": 1139.88,
+  "duration": 4.08,
+  "text": ">> Interesting. Explain that. Unpack it."
+ },
+ {
+  "start": 1141.76,
+  "duration": 4.32,
+  "text": ">> So, everyone here invests in venture,"
+ },
+ {
+  "start": 1143.96,
+  "duration": 3.88,
+  "text": "right? You know, you bet on, you know,"
+ },
+ {
+  "start": 1146.08,
+  "duration": 2.72,
+  "text": "who's running it, right? The talent is"
+ },
+ {
+  "start": 1147.84,
+  "duration": 3.64,
+  "text": "enormous."
+ },
+ {
+  "start": 1148.8,
+  "duration": 3.88,
+  "text": "Um, it's people who they taught me"
+ },
+ {
+  "start": 1151.48,
+  "duration": 4.12,
+  "text": "I had a professor at business school he"
+ },
+ {
+  "start": 1152.68,
+  "duration": 4.64,
+  "text": "said people opportunity contacts deal."
+ },
+ {
+  "start": 1155.6,
+  "duration": 3.48,
+  "text": "So on people SpaceX"
+ },
+ {
+  "start": 1157.32,
+  "duration": 3.04,
+  "text": ">> one of one"
+ },
+ {
+  "start": 1159.08,
+  "duration": 2.48,
+  "text": ">> opportunity"
+ },
+ {
+  "start": 1160.36,
+  "duration": 3.84,
+  "text": ">> one of one"
+ },
+ {
+  "start": 1161.56,
+  "duration": 4.84,
+  "text": ">> context you know incredible and actually"
+ },
+ {
+  "start": 1164.2,
+  "duration": 3.2,
+  "text": "you know feel bad for Blue Origin but"
+ },
+ {
+  "start": 1166.4,
+  "duration": 3.08,
+  "text": "not"
+ },
+ {
+  "start": 1167.4,
+  "duration": 4.12,
+  "text": "harmful to SpaceX the fact that you know"
+ },
+ {
+  "start": 1169.48,
+  "duration": 3.6,
+  "text": "they're they're they get way behind"
+ },
+ {
+  "start": 1171.52,
+  "duration": 3.56,
+  "text": ">> then you get to deal"
+ },
+ {
+  "start": 1173.08,
+  "duration": 3.76,
+  "text": ">> okay that's the more complicated"
+ },
+ {
+  "start": 1175.08,
+  "duration": 3.08,
+  "text": "question for SpaceX again we don't know"
+ },
+ {
+  "start": 1176.84,
+  "duration": 3.64,
+  "text": "what the valuation is going to be but if"
+ },
+ {
+  "start": 1178.16,
+  "duration": 3.4,
+  "text": "it's a billion a trillion 750 billion"
+ },
+ {
+  "start": 1180.48,
+  "duration": 3.04,
+  "text": "dollars"
+ },
+ {
+  "start": 1181.56,
+  "duration": 3.44,
+  "text": "then you say okay well let's think five"
+ },
+ {
+  "start": 1183.52,
+  "duration": 3.8,
+  "text": "years out what does this company look"
+ },
+ {
+  "start": 1185.0,
+  "duration": 4.72,
+  "text": "like you know what is Starlink what's"
+ },
+ {
+  "start": 1187.32,
+  "duration": 4.0,
+  "text": "the trajectory of Starlink"
+ },
+ {
+  "start": 1189.72,
+  "duration": 3.84,
+  "text": "you know SpaceX is you know near"
+ },
+ {
+  "start": 1191.32,
+  "duration": 3.28,
+  "text": "monopoly in terms of low cost space"
+ },
+ {
+  "start": 1193.56,
+  "duration": 3.04,
+  "text": "launch that's going to become"
+ },
+ {
+  "start": 1194.6,
+  "duration": 2.96,
+  "text": "increasingly important and even Amazon"
+ },
+ {
+  "start": 1196.6,
+  "duration": 2.84,
+  "text": "is going to have to become an even"
+ },
+ {
+  "start": 1197.56,
+  "duration": 5.12,
+  "text": "bigger customer because they're not you"
+ },
+ {
+  "start": 1199.44,
+  "duration": 5.2,
+  "text": "know Blue Origin's you know and and time"
+ },
+ {
+  "start": 1202.68,
+  "duration": 4.12,
+  "text": "I would say has become increasingly"
+ },
+ {
+  "start": 1204.64,
+  "duration": 4.0,
+  "text": "valuable in the AI era right you you"
+ },
+ {
+  "start": 1206.8,
+  "duration": 3.4,
+  "text": "delay a model we were talking David and"
+ },
+ {
+  "start": 1208.64,
+  "duration": 3.72,
+  "text": "I were talking about the administration"
+ },
+ {
+  "start": 1210.2,
+  "duration": 3.52,
+  "text": "and and his kind of stepping in for the"
+ },
+ {
+  "start": 1212.36,
+  "duration": 2.8,
+  "text": "president not to sign that executive"
+ },
+ {
+  "start": 1213.72,
+  "duration": 2.16,
+  "text": "order just kind of slow us down"
+ },
+ {
+  "start": 1215.16,
+  "duration": 2.96,
+  "text": ">> allegedly"
+ },
+ {
+  "start": 1215.88,
+  "duration": 3.64,
+  "text": ">> you lose a month you lose a couple of"
+ },
+ {
+  "start": 1218.12,
+  "duration": 2.96,
+  "text": "months today and it means a lot so I"
+ },
+ {
+  "start": 1219.52,
+  "duration": 3.28,
+  "text": "think the only question I have and I"
+ },
+ {
+  "start": 1221.08,
+  "duration": 3.32,
+  "text": "haven't done the math I you know I I"
+ },
+ {
+  "start": 1222.8,
+  "duration": 4.72,
+  "text": "actually invested in X"
+ },
+ {
+  "start": 1224.4,
+  "duration": 4.88,
+  "text": "I invested in XAI I'm in an SPV"
+ },
+ {
+  "start": 1227.52,
+  "duration": 4.16,
+  "text": "Ron Baron said Bill you got to invest in"
+ },
+ {
+  "start": 1229.28,
+  "duration": 4.2,
+  "text": "SpaceX so I so I'm I'm I'm in it so now"
+ },
+ {
+  "start": 1231.68,
+  "duration": 3.12,
+  "text": "I have so obviously I'm rooting for kind"
+ },
+ {
+  "start": 1233.48,
+  "duration": 3.16,
+  "text": "of a good outcome"
+ },
+ {
+  "start": 1234.8,
+  "duration": 2.4,
+  "text": "I just doesn't I haven't done the"
+ },
+ {
+  "start": 1236.64,
+  "duration": 3.52,
+  "text": "you have to"
+ },
+ {
+  "start": 1237.2,
+  "duration": 3.48,
+  "text": ">> what about Anthropic OpenAI and Palantir"
+ },
+ {
+  "start": 1240.16,
+  "duration": 3.24,
+  "text": ">> okay"
+ },
+ {
+  "start": 1240.68,
+  "duration": 4.24,
+  "text": ">> sorry Anthropic OpenAI and Palantir also"
+ },
+ {
+  "start": 1243.4,
+  "duration": 3.0,
+  "text": "fall into this category do you"
+ },
+ {
+  "start": 1244.92,
+  "duration": 3.28,
+  "text": "underwrite those as venture investments"
+ },
+ {
+  "start": 1246.4,
+  "duration": 2.32,
+  "text": "as well and have you done the the work"
+ },
+ {
+  "start": 1248.2,
+  "duration": 2.52,
+  "text": "on those"
+ },
+ {
+  "start": 1248.72,
+  "duration": 4.72,
+  "text": ">> they're venture investments that do what"
+ },
+ {
+  "start": 1250.72,
+  "duration": 5.36,
+  "text": "what's helpful is they're not seed or"
+ },
+ {
+  "start": 1253.44,
+  "duration": 4.16,
+  "text": "series A right they're they're"
+ },
+ {
+  "start": 1256.08,
+  "duration": 2.96,
+  "text": "you know theory but they're still like"
+ },
+ {
+  "start": 1257.6,
+  "duration": 2.88,
+  "text": "venture investments these companies have"
+ },
+ {
+  "start": 1259.04,
+  "duration": 3.28,
+  "text": "proven they can generate a lot of"
+ },
+ {
+  "start": 1260.48,
+  "duration": 4.04,
+  "text": "revenues and actually I was just saying"
+ },
+ {
+  "start": 1262.32,
+  "duration": 5.08,
+  "text": "on Sarah I thought she had a very very"
+ },
+ {
+  "start": 1264.52,
+  "duration": 5.24,
+  "text": "thoughtful explanation on how they think"
+ },
+ {
+  "start": 1267.4,
+  "duration": 4.6,
+  "text": "about committing capital, right? And And"
+ },
+ {
+  "start": 1269.76,
+  "duration": 4.56,
+  "text": "that's the thing I haven't heard from on"
+ },
+ {
+  "start": 1272.0,
+  "duration": 4.0,
+  "text": "OpenAI, which is why if I were OpenAI,"
+ },
+ {
+  "start": 1274.32,
+  "duration": 3.52,
+  "text": "I'd be getting that message out because"
+ },
+ {
+  "start": 1276.0,
+  "duration": 3.08,
+  "text": "you know, from the outside you're like,"
+ },
+ {
+  "start": 1277.84,
+  "duration": 2.16,
+  "text": "it's a pretty interesting business"
+ },
+ {
+  "start": 1279.08,
+  "duration": 2.52,
+  "text": "model. You've got a company that's"
+ },
+ {
+  "start": 1280.0,
+  "duration": 3.48,
+  "text": "spending making capital commitments that"
+ },
+ {
+  "start": 1281.6,
+  "duration": 3.64,
+  "text": "are massively in excess of you know,"
+ },
+ {
+  "start": 1283.48,
+  "duration": 3.48,
+  "text": "revenues. And how do you do that and get"
+ },
+ {
+  "start": 1285.24,
+  "duration": 2.68,
+  "text": "you know, it's it's degree of difficulty"
+ },
+ {
+  "start": 1286.96,
+  "duration": 3.72,
+  "text": "I would say is hard."
+ },
+ {
+  "start": 1287.92,
+  "duration": 5.0,
+  "text": ">> Your perch on the boards of let's call"
+ },
+ {
+  "start": 1290.68,
+  "duration": 4.6,
+  "text": "it these more traditional Fortune 500"
+ },
+ {
+  "start": 1292.92,
+  "duration": 4.6,
+  "text": "type businesses and your conversations"
+ },
+ {
+  "start": 1295.28,
+  "duration": 4.52,
+  "text": "with those CEOs, how are they thinking"
+ },
+ {
+  "start": 1297.52,
+  "duration": 5.36,
+  "text": "about AI? Is it something that they're"
+ },
+ {
+  "start": 1299.8,
+  "duration": 5.0,
+  "text": "tipping into into with pilots? Are they"
+ },
+ {
+  "start": 1302.88,
+  "duration": 3.96,
+  "text": "doing transformation initiatives? Do"
+ },
+ {
+  "start": 1304.8,
+  "duration": 4.2,
+  "text": "they think this doesn't really apply to"
+ },
+ {
+  "start": 1306.84,
+  "duration": 3.76,
+  "text": "us? We'll deal with it later. What"
+ },
+ {
+  "start": 1309.0,
+  "duration": 3.0,
+  "text": "What's your sense of how they're"
+ },
+ {
+  "start": 1310.6,
+  "duration": 4.6,
+  "text": "adopting or bracing AI?"
+ },
+ {
+  "start": 1312.0,
+  "duration": 5.12,
+  "text": ">> say every CEO in America today is like,"
+ },
+ {
+  "start": 1315.2,
+  "duration": 4.4,
+  "text": "how do I use AI? How How does it apply"
+ },
+ {
+  "start": 1317.12,
+  "duration": 3.4,
+  "text": "to my business? How is it a threat? Uh"
+ },
+ {
+  "start": 1319.6,
+  "duration": 2.32,
+  "text": "they've got to find an internal"
+ },
+ {
+  "start": 1320.52,
+  "duration": 2.44,
+  "text": "champion. They maybe have to recruit"
+ },
+ {
+  "start": 1321.92,
+  "duration": 2.76,
+  "text": "someone from the outside. I would say"
+ },
+ {
+  "start": 1322.96,
+  "duration": 3.6,
+  "text": "it's on the hierarchy of things they"
+ },
+ {
+  "start": 1324.68,
+  "duration": 3.96,
+  "text": "worry about, it's probably number one as"
+ },
+ {
+  "start": 1326.56,
+  "duration": 4.0,
+  "text": "both an opportunity and a threat. So, if"
+ },
+ {
+  "start": 1328.64,
+  "duration": 3.76,
+  "text": "you're not paying attention to it,"
+ },
+ {
+  "start": 1330.56,
+  "duration": 3.88,
+  "text": "you'll I mean, your board is going to"
+ },
+ {
+  "start": 1332.4,
+  "duration": 3.36,
+  "text": "be, you know, asking you with first"
+ },
+ {
+  "start": 1334.44,
+  "duration": 3.12,
+  "text": "question every meeting about what you"
+ },
+ {
+  "start": 1335.76,
+  "duration": 3.44,
+  "text": "know, what how we dealing with the AI"
+ },
+ {
+  "start": 1337.56,
+  "duration": 3.72,
+  "text": "threat? How are we dealing with the AI"
+ },
+ {
+  "start": 1339.2,
+  "duration": 2.4,
+  "text": "opportunity? So, it's absolutely top of"
+ },
+ {
+  "start": 1341.28,
+  "duration": 1.84,
+  "text": "mind."
+ },
+ {
+  "start": 1341.6,
+  "duration": 3.68,
+  "text": ">> Bill reveals that the hardest part of"
+ },
+ {
+  "start": 1343.12,
+  "duration": 5.2,
+  "text": "investing in companies like SpaceX and"
+ },
+ {
+  "start": 1345.28,
+  "duration": 5.64,
+  "text": "Palantir is the deal, not the vision,"
+ },
+ {
+  "start": 1348.32,
+  "duration": 5.64,
+  "text": "not the team, not the market. Ackman"
+ },
+ {
+  "start": 1350.92,
+  "duration": 6.56,
+  "text": "lays out this four-factor venture play:"
+ },
+ {
+  "start": 1353.96,
+  "duration": 5.28,
+  "text": "people, opportunity, context, and deal."
+ },
+ {
+  "start": 1357.48,
+  "duration": 4.32,
+  "text": "And his point is that SpaceX scores"
+ },
+ {
+  "start": 1359.24,
+  "duration": 4.4,
+  "text": "basically perfect on the first three."
+ },
+ {
+  "start": 1361.8,
+  "duration": 4.48,
+  "text": "Elon Musk is running it, he's a one of"
+ },
+ {
+  "start": 1363.64,
+  "duration": 5.28,
+  "text": "one. The opportunity in low-cost orbital"
+ },
+ {
+  "start": 1366.28,
+  "duration": 4.96,
+  "text": "launch and Starlink again is a one of"
+ },
+ {
+  "start": 1368.92,
+  "duration": 5.08,
+  "text": "one. And the competitive context with"
+ },
+ {
+  "start": 1371.24,
+  "duration": 5.48,
+  "text": "Blue Origin way behind and no other"
+ },
+ {
+  "start": 1374.0,
+  "duration": 4.72,
+  "text": "credible rival. But the fourth factor,"
+ },
+ {
+  "start": 1376.72,
+  "duration": 3.8,
+  "text": "the deal, is where it gets a bit"
+ },
+ {
+  "start": 1378.72,
+  "duration": 4.76,
+  "text": "complicated. At whatever valuation"
+ },
+ {
+  "start": 1380.52,
+  "duration": 6.2,
+  "text": "SpaceX comes to market at, does the math"
+ },
+ {
+  "start": 1383.48,
+  "duration": 5.96,
+  "text": "work over a five-year horizon? And that,"
+ },
+ {
+  "start": 1386.72,
+  "duration": 4.68,
+  "text": "Blackman admits, he hasn't fully figured"
+ },
+ {
+  "start": 1389.44,
+  "duration": 3.68,
+  "text": "out. The thing I find useful about this"
+ },
+ {
+  "start": 1391.4,
+  "duration": 4.24,
+  "text": "framework is that it forces you to"
+ },
+ {
+  "start": 1393.12,
+  "duration": 4.56,
+  "text": "disaggregate the question. Many retail"
+ },
+ {
+  "start": 1395.64,
+  "duration": 4.32,
+  "text": "investors who get excited about SpaceX"
+ },
+ {
+  "start": 1397.68,
+  "duration": 4.56,
+  "text": "or Palantir are really responding to"
+ },
+ {
+  "start": 1399.96,
+  "duration": 4.6,
+  "text": "people, the people opportunity that Elon"
+ },
+ {
+  "start": 1402.24,
+  "duration": 4.84,
+  "text": "Musk, the Alex Karp, the incredible"
+ },
+ {
+  "start": 1404.56,
+  "duration": 5.2,
+  "text": "mission, and the incredible technology."
+ },
+ {
+  "start": 1407.08,
+  "duration": 4.36,
+  "text": "But, it can also make you a bit sloppy"
+ },
+ {
+  "start": 1409.76,
+  "duration": 4.04,
+  "text": "about the deal. You could buy the right"
+ },
+ {
+  "start": 1411.44,
+  "duration": 4.72,
+  "text": "company at the wrong price and still"
+ },
+ {
+  "start": 1413.8,
+  "duration": 4.88,
+  "text": "have a bad outcome. The framework"
+ },
+ {
+  "start": 1416.16,
+  "duration": 4.04,
+  "text": "doesn't say ignore valuation, it says"
+ },
+ {
+  "start": 1418.68,
+  "duration": 3.8,
+  "text": "think about it last and after you've"
+ },
+ {
+  "start": 1420.2,
+  "duration": 4.2,
+  "text": "confirmed everything else holds up."
+ },
+ {
+  "start": 1422.48,
+  "duration": 3.92,
+  "text": "Ackman's comment about AI I think is"
+ },
+ {
+  "start": 1424.4,
+  "duration": 4.8,
+  "text": "also worth digging into, too. He says"
+ },
+ {
+  "start": 1426.4,
+  "duration": 4.6,
+  "text": "every CEO in America right now has AI as"
+ },
+ {
+  "start": 1429.2,
+  "duration": 4.96,
+  "text": "the number one thing on their priority"
+ },
+ {
+  "start": 1431.0,
+  "duration": 5.28,
+  "text": "list, both as an opportunity and as a"
+ },
+ {
+  "start": 1434.16,
+  "duration": 4.72,
+  "text": "threat. And that cuts both ways for"
+ },
+ {
+  "start": 1436.28,
+  "duration": 4.84,
+  "text": "companies like Palantir and SpaceX. On"
+ },
+ {
+  "start": 1438.88,
+  "duration": 4.24,
+  "text": "the one hand, the urgency is pretty"
+ },
+ {
+  "start": 1441.12,
+  "duration": 4.48,
+  "text": "real, and on the other hand, uh urgency"
+ },
+ {
+  "start": 1443.12,
+  "duration": 5.2,
+  "text": "makes people sloppy buyers. When boards"
+ },
+ {
+  "start": 1445.6,
+  "duration": 4.64,
+  "text": "are demanding AI progress and CEOs are"
+ },
+ {
+  "start": 1448.32,
+  "duration": 3.96,
+  "text": "under pressure to show results, that's"
+ },
+ {
+  "start": 1450.24,
+  "duration": 4.44,
+  "text": "exactly the environment where Karp's"
+ },
+ {
+  "start": 1452.28,
+  "duration": 4.48,
+  "text": "trap lies. The demand for solutions that"
+ },
+ {
+  "start": 1454.68,
+  "duration": 4.72,
+  "text": "look good in a presentation is highest"
+ },
+ {
+  "start": 1456.76,
+  "duration": 4.92,
+  "text": "when the pressure to act is highest. If"
+ },
+ {
+  "start": 1459.4,
+  "duration": 3.96,
+  "text": "this video was worth your time, please"
+ },
+ {
+  "start": 1461.68,
+  "duration": 3.52,
+  "text": "consider subscribing. Most people"
+ },
+ {
+  "start": 1463.36,
+  "duration": 3.76,
+  "text": "watching right now aren't, and if you've"
+ },
+ {
+  "start": 1465.2,
+  "duration": 4.16,
+  "text": "just sat through three reaction segments"
+ },
+ {
+  "start": 1467.12,
+  "duration": 4.52,
+  "text": "on Karp, Cathie Wood, and Ackman, this"
+ },
+ {
+  "start": 1469.36,
+  "duration": 4.0,
+  "text": "channel is probably built for you, and"
+ },
+ {
+  "start": 1471.64,
+  "duration": 3.4,
+  "text": "subscribing is the only reliable way to"
+ },
+ {
+  "start": 1473.36,
+  "duration": 3.52,
+  "text": "make sure you actually see the next"
+ },
+ {
+  "start": 1475.04,
+  "duration": 3.56,
+  "text": "video when it comes out. Thanks for your"
+ },
+ {
+  "start": 1476.88,
+  "duration": 4.24,
+  "text": "support. I'll see you in the next one."
+ },
+ {
+  "start": 1478.6,
+  "duration": 2.52,
+  "text": "Cheers."
+ }
+]

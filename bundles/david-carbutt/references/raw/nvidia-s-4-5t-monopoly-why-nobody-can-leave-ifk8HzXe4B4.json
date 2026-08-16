@@ -1,0 +1,1357 @@
+[
+ {
+  "start": 0.0,
+  "duration": 6.12,
+  "text": "The story of the biggest wealth creation"
+ },
+ {
+  "start": 2.64,
+  "duration": 5.84,
+  "text": "in tech history doesn't start with AI."
+ },
+ {
+  "start": 6.12,
+  "duration": 4.68,
+  "text": "It starts with a gold rush and the guy"
+ },
+ {
+  "start": 8.48,
+  "duration": 4.72,
+  "text": "who got wealthier than the miners wasn't"
+ },
+ {
+  "start": 10.8,
+  "duration": 4.44,
+  "text": "the one digging. Nvidia doesn't build"
+ },
+ {
+  "start": 13.2,
+  "duration": 4.0,
+  "text": "the AI that writes your emails or"
+ },
+ {
+  "start": 15.24,
+  "duration": 4.84,
+  "text": "generates your images. They build the"
+ },
+ {
+  "start": 17.2,
+  "duration": 5.6,
+  "text": "factories that those AIs literally can't"
+ },
+ {
+  "start": 20.08,
+  "duration": 5.72,
+  "text": "exist without, which is a completely"
+ },
+ {
+  "start": 22.8,
+  "duration": 4.52,
+  "text": "different and more powerful position to"
+ },
+ {
+  "start": 25.8,
+  "duration": 3.76,
+  "text": "be in. What we're going to break down"
+ },
+ {
+  "start": 27.32,
+  "duration": 4.52,
+  "text": "today is exactly why that distinction"
+ },
+ {
+  "start": 29.56,
+  "duration": 5.0,
+  "text": "makes Jensen Huang's company worth"
+ },
+ {
+  "start": 31.84,
+  "duration": 5.44,
+  "text": "trillions and we're going to do it using"
+ },
+ {
+  "start": 34.56,
+  "duration": 4.68,
+  "text": "a stadium full of middle schoolers. The"
+ },
+ {
+  "start": 37.28,
+  "duration": 4.8,
+  "text": "bull case is more durable than the"
+ },
+ {
+  "start": 39.24,
+  "duration": 5.08,
+  "text": "valuation skeptics admit. The bear case"
+ },
+ {
+  "start": 42.08,
+  "duration": 5.08,
+  "text": "is more specific than the cheerleaders"
+ },
+ {
+  "start": 44.32,
+  "duration": 4.8,
+  "text": "acknowledge. Both deserve a proper run"
+ },
+ {
+  "start": 47.16,
+  "duration": 4.04,
+  "text": "through. The stadium analogy is the"
+ },
+ {
+  "start": 49.12,
+  "duration": 4.64,
+  "text": "fastest way to understand what Nvidia"
+ },
+ {
+  "start": 51.2,
+  "duration": 6.44,
+  "text": "actually built. Picture a professor,"
+ },
+ {
+  "start": 53.76,
+  "duration": 6.16,
+  "text": "brilliant PhD from MIT. He can solve any"
+ },
+ {
+  "start": 57.64,
+  "duration": 4.48,
+  "text": "math problem you put in front of him."
+ },
+ {
+  "start": 59.92,
+  "duration": 4.639,
+  "text": "Complex stuff, integrals, differential"
+ },
+ {
+  "start": 62.12,
+  "duration": 5.36,
+  "text": "equations. You hand him a problem, he"
+ },
+ {
+  "start": 64.559,
+  "duration": 5.721,
+  "text": "sits down, thinks hard, and gives you"
+ },
+ {
+  "start": 67.48,
+  "duration": 6.08,
+  "text": "the perfect answer. That's your laptop"
+ },
+ {
+  "start": 70.28,
+  "duration": 5.92,
+  "text": "processor. One incredibly smart brain"
+ },
+ {
+  "start": 73.56,
+  "duration": 5.28,
+  "text": "working sequentially, solving one hard"
+ },
+ {
+  "start": 76.2,
+  "duration": 4.2,
+  "text": "problem at a time. Now, picture"
+ },
+ {
+  "start": 78.84,
+  "duration": 5.68,
+  "text": "something completely different. A"
+ },
+ {
+  "start": 80.4,
+  "duration": 5.72,
+  "text": "stadium, 80,000 seats. You fill it with"
+ },
+ {
+  "start": 84.52,
+  "duration": 3.64,
+  "text": "middle schoolers. None of them are"
+ },
+ {
+  "start": 86.12,
+  "duration": 4.72,
+  "text": "geniuses. They can do addition,"
+ },
+ {
+  "start": 88.16,
+  "duration": 5.4,
+  "text": "subtraction, basic multiplication, but"
+ },
+ {
+  "start": 90.84,
+  "duration": 4.8,
+  "text": "they're all working at the same time."
+ },
+ {
+  "start": 93.56,
+  "duration": 5.24,
+  "text": "You hand them each a tiny piece of a"
+ },
+ {
+  "start": 95.64,
+  "duration": 5.04,
+  "text": "problem. Simultaneously, all 80,000 of"
+ },
+ {
+  "start": 98.8,
+  "duration": 4.12,
+  "text": "them are cranking through their little"
+ },
+ {
+  "start": 100.68,
+  "duration": 4.96,
+  "text": "slice, and within seconds, you've"
+ },
+ {
+  "start": 102.92,
+  "duration": 6.16,
+  "text": "processed a large volume of calculation"
+ },
+ {
+  "start": 105.64,
+  "duration": 6.72,
+  "text": "in parallel. That's what Nvidia built."
+ },
+ {
+  "start": 109.08,
+  "duration": 5.76,
+  "text": "That's what a GPU is. Not one professor,"
+ },
+ {
+  "start": 112.36,
+  "duration": 4.96,
+  "text": "a stadium packed with middle schoolers."
+ },
+ {
+  "start": 114.84,
+  "duration": 4.4,
+  "text": "AI doesn't need professors. AI is"
+ },
+ {
+  "start": 117.32,
+  "duration": 4.36,
+  "text": "essentially doing one thing over and"
+ },
+ {
+  "start": 119.24,
+  "duration": 4.96,
+  "text": "over at massive scale, multiplying"
+ },
+ {
+  "start": 121.68,
+  "duration": 4.92,
+  "text": "numbers together in a matrix, the same"
+ },
+ {
+  "start": 124.2,
+  "duration": 4.559,
+  "text": "simple operation billions of times"
+ },
+ {
+  "start": 126.6,
+  "duration": 4.4,
+  "text": "simultaneously. The professor would take"
+ },
+ {
+  "start": 128.759,
+  "duration": 4.801,
+  "text": "years. The stadium takes just"
+ },
+ {
+  "start": 131.0,
+  "duration": 5.28,
+  "text": "milliseconds. Jensen Huang figured this"
+ },
+ {
+  "start": 133.56,
+  "duration": 5.56,
+  "text": "out and not recently. Nvidia's been"
+ },
+ {
+  "start": 136.28,
+  "duration": 4.52,
+  "text": "building GPUs for gaming for decades."
+ },
+ {
+  "start": 139.12,
+  "duration": 4.56,
+  "text": "The middle schoolers were calculating"
+ },
+ {
+  "start": 140.8,
+  "duration": 5.52,
+  "text": "what color each pixel should be 60 times"
+ },
+ {
+  "start": 143.68,
+  "duration": 5.08,
+  "text": "per second across your entire screen."
+ },
+ {
+  "start": 146.32,
+  "duration": 5.28,
+  "text": "Parallel processing for entertainment."
+ },
+ {
+  "start": 148.76,
+  "duration": 5.04,
+  "text": "Then, AI researchers realized training a"
+ },
+ {
+  "start": 151.6,
+  "duration": 4.8,
+  "text": "neural network is the same type of math"
+ },
+ {
+  "start": 153.8,
+  "duration": 5.44,
+  "text": "as rendering pixels. The stadium built"
+ },
+ {
+  "start": 156.4,
+  "duration": 5.64,
+  "text": "for gaming was exactly what AI needed."
+ },
+ {
+  "start": 159.24,
+  "duration": 5.52,
+  "text": "That 20-year head start is the most"
+ },
+ {
+  "start": 162.04,
+  "duration": 5.08,
+  "text": "important fact in the bull case. The"
+ },
+ {
+  "start": 164.76,
+  "duration": 5.0,
+  "text": "numbers tell the story directly."
+ },
+ {
+  "start": 167.12,
+  "duration": 5.64,
+  "text": "Nvidia's full fiscal year revenue came"
+ },
+ {
+  "start": 169.76,
+  "duration": 6.24,
+  "text": "in at $216 billion,"
+ },
+ {
+  "start": 172.76,
+  "duration": 6.48,
+  "text": "up 65% year over year. Their data center"
+ },
+ {
+  "start": 176.0,
+  "duration": 5.12,
+  "text": "segment alone, the H100s, the B200s"
+ },
+ {
+  "start": 179.24,
+  "duration": 6.0,
+  "text": "going to Google, Amazon, Meta,"
+ },
+ {
+  "start": 181.12,
+  "duration": 6.64,
+  "text": "Microsoft, etc., was about $194 billion"
+ },
+ {
+  "start": 185.24,
+  "duration": 4.68,
+  "text": "of that. So, that's 90% of the revenue"
+ },
+ {
+  "start": 187.76,
+  "duration": 3.96,
+  "text": "coming from one category. And the capex"
+ },
+ {
+  "start": 189.92,
+  "duration": 4.2,
+  "text": "these hyperscalers are committing to AI"
+ },
+ {
+  "start": 191.72,
+  "duration": 5.28,
+  "text": "infrastructure this year is approaching"
+ },
+ {
+  "start": 194.12,
+  "duration": 6.56,
+  "text": "somewhere around $600, $700 billion"
+ },
+ {
+  "start": 197.0,
+  "duration": 6.24,
+  "text": "combined just this year. And this is the"
+ },
+ {
+  "start": 200.68,
+  "duration": 4.88,
+  "text": "picks and shovels picture. It's the gold"
+ },
+ {
+  "start": 203.24,
+  "duration": 4.88,
+  "text": "rush happening and Nvidia is selling"
+ },
+ {
+  "start": 205.56,
+  "duration": 4.2,
+  "text": "those shovels. The miners have basically"
+ },
+ {
+  "start": 208.12,
+  "duration": 4.36,
+  "text": "just announced they're spending $700"
+ },
+ {
+  "start": 209.76,
+  "duration": 5.32,
+  "text": "billion on shovels this year. So, the"
+ },
+ {
+  "start": 212.48,
+  "duration": 4.6,
+  "text": "market cap of Nvidia when filming this"
+ },
+ {
+  "start": 215.08,
+  "duration": 3.96,
+  "text": "video is around four, four and a half"
+ },
+ {
+  "start": 217.08,
+  "duration": 3.84,
+  "text": "trillion dollars, the most valuable"
+ },
+ {
+  "start": 219.04,
+  "duration": 3.32,
+  "text": "company on the planet, more valuable"
+ },
+ {
+  "start": 220.92,
+  "duration": 3.56,
+  "text": "than Apple, more valuable than"
+ },
+ {
+  "start": 222.36,
+  "duration": 6.16,
+  "text": "Microsoft, more valuable than Saudi"
+ },
+ {
+  "start": 224.48,
+  "duration": 5.72,
+  "text": "Aramco at peak oil prices. Nvidia isn't"
+ },
+ {
+  "start": 228.52,
+  "duration": 4.12,
+  "text": "just selling hardware. The part that"
+ },
+ {
+  "start": 230.2,
+  "duration": 5.08,
+  "text": "gets overlooked in most Nvidia coverage"
+ },
+ {
+  "start": 232.64,
+  "duration": 5.16,
+  "text": "is that the GPU is only half of what"
+ },
+ {
+  "start": 235.28,
+  "duration": 4.64,
+  "text": "they sell. The other half is CUDA, a"
+ },
+ {
+  "start": 237.8,
+  "duration": 4.88,
+  "text": "software platform developers use to"
+ },
+ {
+  "start": 239.92,
+  "duration": 5.92,
+  "text": "program Nvidia's hardware, launched in"
+ },
+ {
+  "start": 242.68,
+  "duration": 5.36,
+  "text": "2006, 2007, and they spent years making"
+ },
+ {
+  "start": 245.84,
+  "duration": 4.08,
+  "text": "it the default toolkit for anyone doing"
+ },
+ {
+  "start": 248.04,
+  "duration": 4.44,
+  "text": "serious computation. Every AI"
+ },
+ {
+  "start": 249.92,
+  "duration": 4.76,
+  "text": "researcher, every graduate student,"
+ },
+ {
+  "start": 252.48,
+  "duration": 5.08,
+  "text": "every lab in the world learned to write"
+ },
+ {
+  "start": 254.68,
+  "duration": 5.08,
+  "text": "code in CUDA. It became the language of"
+ },
+ {
+  "start": 257.56,
+  "duration": 4.44,
+  "text": "parallel computing. When the AI boom"
+ },
+ {
+  "start": 259.76,
+  "duration": 4.76,
+  "text": "happened, there was really only one"
+ },
+ {
+  "start": 262.0,
+  "duration": 4.48,
+  "text": "platform everyone already knew."
+ },
+ {
+  "start": 264.52,
+  "duration": 4.12,
+  "text": "Switching away from Nvidia doesn't just"
+ },
+ {
+  "start": 266.48,
+  "duration": 4.6,
+  "text": "mean buying different hardware, it means"
+ },
+ {
+  "start": 268.64,
+  "duration": 4.84,
+  "text": "retraining your entire engineering team,"
+ },
+ {
+  "start": 271.08,
+  "duration": 4.96,
+  "text": "rewriting your codebase, rebuilding your"
+ },
+ {
+  "start": 273.48,
+  "duration": 5.24,
+  "text": "tooling stack. That's expensive and"
+ },
+ {
+  "start": 276.04,
+  "duration": 4.96,
+  "text": "painful. The hardware is the shovel."
+ },
+ {
+  "start": 278.72,
+  "duration": 4.84,
+  "text": "CUDA is the fact that every mining town"
+ },
+ {
+  "start": 281.0,
+  "duration": 5.4,
+  "text": "was built around Nvidia supply depot,"
+ },
+ {
+  "start": 283.56,
+  "duration": 5.48,
+  "text": "and retooling costs a fortune. That's a"
+ },
+ {
+  "start": 286.4,
+  "duration": 4.76,
+  "text": "20-year software advantage and the"
+ },
+ {
+  "start": 289.04,
+  "duration": 4.08,
+  "text": "switching costs that come with it."
+ },
+ {
+  "start": 291.16,
+  "duration": 3.96,
+  "text": "Building that from scratch today would"
+ },
+ {
+  "start": 293.12,
+  "duration": 4.6,
+  "text": "take a decade, and you still wouldn't"
+ },
+ {
+  "start": 295.12,
+  "duration": 4.8,
+  "text": "have the installed base. Then, there's"
+ },
+ {
+  "start": 297.72,
+  "duration": 5.48,
+  "text": "the data center math. Nvidia's gross"
+ },
+ {
+  "start": 299.92,
+  "duration": 5.48,
+  "text": "margins have been running at around 75%,"
+ },
+ {
+  "start": 303.2,
+  "duration": 5.2,
+  "text": "close to software margins on physical"
+ },
+ {
+  "start": 305.4,
+  "duration": 5.36,
+  "text": "hardware, almost unheard of on physical"
+ },
+ {
+  "start": 308.4,
+  "duration": 4.2,
+  "text": "products. And the reason is pricing"
+ },
+ {
+  "start": 310.76,
+  "duration": 4.2,
+  "text": "power. When you're the only stadium"
+ },
+ {
+  "start": 312.6,
+  "duration": 4.84,
+  "text": "builder in a town that suddenly needs 10"
+ },
+ {
+  "start": 314.96,
+  "duration": 5.0,
+  "text": "stadiums, you get to charge what you"
+ },
+ {
+  "start": 317.44,
+  "duration": 5.2,
+  "text": "want. The bull argument, a 20-year"
+ },
+ {
+  "start": 319.96,
+  "duration": 5.04,
+  "text": "software advantage, a hardware lead that"
+ },
+ {
+  "start": 322.64,
+  "duration": 5.24,
+  "text": "compounds, and customer spending that's"
+ },
+ {
+  "start": 325.0,
+  "duration": 4.76,
+  "text": "accelerating rather than decelerating."
+ },
+ {
+  "start": 327.88,
+  "duration": 4.76,
+  "text": "So then, we have the bear case. The bear"
+ },
+ {
+  "start": 329.76,
+  "duration": 5.72,
+  "text": "case has serious backers and it deserves"
+ },
+ {
+  "start": 332.64,
+  "duration": 5.28,
+  "text": "a proper looking over as well. It starts"
+ },
+ {
+  "start": 335.48,
+  "duration": 5.2,
+  "text": "with one sentence. The biggest customers"
+ },
+ {
+  "start": 337.92,
+  "duration": 5.2,
+  "text": "are also the biggest competitors. Google"
+ },
+ {
+  "start": 340.68,
+  "duration": 4.48,
+  "text": "has TPUs built internally for nearly a"
+ },
+ {
+  "start": 343.12,
+  "duration": 4.6,
+  "text": "decade. Amazon has Traenion and"
+ },
+ {
+  "start": 345.16,
+  "duration": 4.84,
+  "text": "Inferentia. And Microsoft and Meta are"
+ },
+ {
+  "start": 347.72,
+  "duration": 4.2,
+  "text": "also doing the same. Every single one of"
+ },
+ {
+  "start": 350.0,
+  "duration": 4.08,
+  "text": "Nvidia's largest customers is"
+ },
+ {
+  "start": 351.92,
+  "duration": 4.96,
+  "text": "simultaneously deploying the capability"
+ },
+ {
+  "start": 354.08,
+  "duration": 4.92,
+  "text": "to replace Nvidia's hardware for some"
+ },
+ {
+  "start": 356.88,
+  "duration": 3.6,
+  "text": "portion of their workload. None of them"
+ },
+ {
+  "start": 359.0,
+  "duration": 3.96,
+  "text": "are close to replacing Nvidia for"
+ },
+ {
+  "start": 360.48,
+  "duration": 5.16,
+  "text": "cutting-edge model training. The H100s"
+ },
+ {
+  "start": 362.96,
+  "duration": 4.44,
+  "text": "and B200s are still significantly ahead"
+ },
+ {
+  "start": 365.64,
+  "duration": 3.8,
+  "text": "on raw performance for the hardest"
+ },
+ {
+  "start": 367.4,
+  "duration": 3.92,
+  "text": "tasks. Training a new model from scratch"
+ },
+ {
+  "start": 369.44,
+  "duration": 4.0,
+  "text": "is only part of the equation. Once a"
+ },
+ {
+  "start": 371.32,
+  "duration": 3.76,
+  "text": "model is trained, you need to run it"
+ },
+ {
+  "start": 373.44,
+  "duration": 4.64,
+  "text": "every time someone asks ChatGPT a"
+ },
+ {
+  "start": 375.08,
+  "duration": 5.12,
+  "text": "question, that's inference. Inference is"
+ },
+ {
+  "start": 378.08,
+  "duration": 5.16,
+  "text": "a much larger market than training for"
+ },
+ {
+  "start": 380.2,
+  "duration": 5.2,
+  "text": "raw volume of compute, and inference is"
+ },
+ {
+  "start": 383.24,
+  "duration": 4.0,
+  "text": "an easier hardware problem. The custom"
+ },
+ {
+  "start": 385.4,
+  "duration": 3.56,
+  "text": "chips are catching up faster on"
+ },
+ {
+  "start": 387.24,
+  "duration": 3.56,
+  "text": "inference than on training. So, the"
+ },
+ {
+  "start": 388.96,
+  "duration": 3.56,
+  "text": "scenario bears a worried about."
+ },
+ {
+  "start": 390.8,
+  "duration": 3.92,
+  "text": "Hyperscalers keep buying Nvidia for"
+ },
+ {
+  "start": 392.52,
+  "duration": 4.32,
+  "text": "frontier training runs, but gradually"
+ },
+ {
+  "start": 394.72,
+  "duration": 4.72,
+  "text": "swifts more inference workloads to their"
+ },
+ {
+  "start": 396.84,
+  "duration": 4.96,
+  "text": "own chips. Over time, that erodes the"
+ },
+ {
+  "start": 399.44,
+  "duration": 4.36,
+  "text": "revenue base. Not overnight, but"
+ },
+ {
+  "start": 401.8,
+  "duration": 4.48,
+  "text": "directionally. The second piece of the"
+ },
+ {
+  "start": 403.8,
+  "duration": 4.92,
+  "text": "bear argument, the $4 trillion market"
+ },
+ {
+  "start": 406.28,
+  "duration": 5.0,
+  "text": "cap implies a level of continued"
+ },
+ {
+  "start": 408.72,
+  "duration": 4.44,
+  "text": "dominance with almost no historical"
+ },
+ {
+  "start": 411.28,
+  "duration": 5.04,
+  "text": "precedent. Intel was dominant in"
+ },
+ {
+  "start": 413.16,
+  "duration": 5.48,
+  "text": "processors for decades, then AMD and ARM"
+ },
+ {
+  "start": 416.32,
+  "duration": 4.92,
+  "text": "slowly chipped, no pun intended, away."
+ },
+ {
+  "start": 418.64,
+  "duration": 4.72,
+  "text": "And then, Apple just built their own."
+ },
+ {
+  "start": 421.24,
+  "duration": 4.72,
+  "text": "The history of semiconductor leadership"
+ },
+ {
+  "start": 423.36,
+  "duration": 5.28,
+  "text": "is not a story of permanent winners. At"
+ },
+ {
+  "start": 425.96,
+  "duration": 4.8,
+  "text": "a $4, $4.5 trillion market cap, the"
+ },
+ {
+  "start": 428.64,
+  "duration": 3.68,
+  "text": "bear's argument is you're paying for"
+ },
+ {
+  "start": 430.76,
+  "duration": 3.12,
+  "text": "protection. You're paying for the"
+ },
+ {
+  "start": 432.32,
+  "duration": 4.24,
+  "text": "scenario where CUDA remains the"
+ },
+ {
+  "start": 433.88,
+  "duration": 4.88,
+  "text": "standard, custom silicon never properly"
+ },
+ {
+  "start": 436.56,
+  "duration": 4.76,
+  "text": "catches up, and no new architecture"
+ },
+ {
+  "start": 438.76,
+  "duration": 3.88,
+  "text": "disrupts parallel processing, and AI"
+ },
+ {
+  "start": 441.32,
+  "duration": 3.96,
+  "text": "infrastructure spending keeps"
+ },
+ {
+  "start": 442.64,
+  "duration": 5.04,
+  "text": "compounding. If any of those goes wrong,"
+ },
+ {
+  "start": 445.28,
+  "duration": 3.92,
+  "text": "the stock could reprice sharply. Of"
+ },
+ {
+  "start": 447.68,
+  "duration": 3.8,
+  "text": "course, please do not take any of this"
+ },
+ {
+  "start": 449.2,
+  "duration": 3.96,
+  "text": "as financial advice. The custom silicon"
+ },
+ {
+  "start": 451.48,
+  "duration": 3.8,
+  "text": "efforts are progressing, the"
+ },
+ {
+  "start": 453.16,
+  "duration": 4.4,
+  "text": "concentration risk is structural, and"
+ },
+ {
+  "start": 455.28,
+  "duration": 4.48,
+  "text": "the valuation math is unforgiving."
+ },
+ {
+  "start": 457.56,
+  "duration": 4.36,
+  "text": "That's the scenario worth stress"
+ },
+ {
+  "start": 459.76,
+  "duration": 4.24,
+  "text": "testing. The reason serious investors"
+ },
+ {
+  "start": 461.92,
+  "duration": 4.44,
+  "text": "land on opposite sides of this is that"
+ },
+ {
+  "start": 464.0,
+  "duration": 4.84,
+  "text": "both arguments do rest on some solid"
+ },
+ {
+  "start": 466.36,
+  "duration": 4.04,
+  "text": "ground. The revenue is clearly there,"
+ },
+ {
+  "start": 468.84,
+  "duration": 3.32,
+  "text": "the margins, well, they're definitely"
+ },
+ {
+  "start": 470.4,
+  "duration": 3.64,
+  "text": "there, and the growth rate is"
+ },
+ {
+  "start": 472.16,
+  "duration": 3.6,
+  "text": "continuing, and none of it is"
+ },
+ {
+  "start": 474.04,
+  "duration": 3.68,
+  "text": "manufactured. The bull case isn't a"
+ },
+ {
+  "start": 475.76,
+  "duration": 3.8,
+  "text": "dream, and the bear case isn't just"
+ },
+ {
+  "start": 477.72,
+  "duration": 3.48,
+  "text": "fear-mongering. The custom silicon"
+ },
+ {
+  "start": 479.56,
+  "duration": 4.24,
+  "text": "efforts are progressing, and the"
+ },
+ {
+  "start": 481.2,
+  "duration": 5.08,
+  "text": "concentration risk is a fact. Both"
+ },
+ {
+  "start": 483.8,
+  "duration": 4.64,
+  "text": "arguments are built on real evidence,"
+ },
+ {
+  "start": 486.28,
+  "duration": 4.04,
+  "text": "which makes the Nvidia question a"
+ },
+ {
+  "start": 488.44,
+  "duration": 4.56,
+  "text": "difficult one to call. The picks and"
+ },
+ {
+  "start": 490.32,
+  "duration": 5.24,
+  "text": "shovels analogy has one weakness. In"
+ },
+ {
+  "start": 493.0,
+  "duration": 4.52,
+  "text": "1849 during the gold rush, the shovel"
+ },
+ {
+  "start": 495.56,
+  "duration": 4.0,
+  "text": "sellers weren't priced at four and a"
+ },
+ {
+  "start": 497.52,
+  "duration": 4.08,
+  "text": "half trillion dollars. The analogy works"
+ },
+ {
+  "start": 499.56,
+  "duration": 3.92,
+  "text": "for understanding the business model. It"
+ },
+ {
+  "start": 501.6,
+  "duration": 3.52,
+  "text": "doesn't tell you whether the stock is"
+ },
+ {
+  "start": 503.48,
+  "duration": 4.48,
+  "text": "cheap or expensive. The picks and"
+ },
+ {
+  "start": 505.12,
+  "duration": 5.92,
+  "text": "shovels analogy has one more weakness"
+ },
+ {
+  "start": 507.96,
+  "duration": 4.88,
+  "text": "also worth explaining. In 1849 during"
+ },
+ {
+  "start": 511.04,
+  "duration": 3.76,
+  "text": "the gold rush, the miners were"
+ },
+ {
+  "start": 512.84,
+  "duration": 3.56,
+  "text": "customers. What if the miners get rich"
+ },
+ {
+  "start": 514.8,
+  "duration": 3.96,
+  "text": "enough that they start making their own"
+ },
+ {
+  "start": 516.4,
+  "duration": 4.68,
+  "text": "picks? That's what Google and Amazon are"
+ },
+ {
+  "start": 518.76,
+  "duration": 4.12,
+  "text": "doing. They got rich enough from mining"
+ },
+ {
+  "start": 521.08,
+  "duration": 4.12,
+  "text": "that they're now vertically integrating"
+ },
+ {
+  "start": 522.88,
+  "duration": 4.72,
+  "text": "into the shovel business. And at a $4.5"
+ },
+ {
+  "start": 525.2,
+  "duration": 4.44,
+  "text": "trillion market cap, the price assumes"
+ },
+ {
+  "start": 527.6,
+  "duration": 3.76,
+  "text": "Nvidia keeps full control of the"
+ },
+ {
+  "start": 529.64,
+  "duration": 3.88,
+  "text": "infrastructure layer even as their"
+ },
+ {
+  "start": 531.36,
+  "duration": 4.48,
+  "text": "biggest customers pour billions [snorts]"
+ },
+ {
+  "start": 533.52,
+  "duration": 4.28,
+  "text": "into building alternatives. That's one"
+ },
+ {
+  "start": 535.84,
+  "duration": 4.52,
+  "text": "of the specific things you're betting"
+ },
+ {
+  "start": 537.8,
+  "duration": 5.6,
+  "text": "on, and it's worth saying plainly. The"
+ },
+ {
+  "start": 540.36,
+  "duration": 5.64,
+  "text": "position I land on is specifically this."
+ },
+ {
+  "start": 543.4,
+  "duration": 4.32,
+  "text": "Best business, uncertain price. Nvidia's"
+ },
+ {
+  "start": 546.0,
+  "duration": 4.44,
+  "text": "business is extraordinary by any"
+ },
+ {
+  "start": 547.72,
+  "duration": 5.16,
+  "text": "measure. The CUDA ecosystem is real, the"
+ },
+ {
+  "start": 550.44,
+  "duration": 4.48,
+  "text": "revenue is real, the growth is"
+ },
+ {
+  "start": 552.88,
+  "duration": 3.72,
+  "text": "unbelievable. And if you'd asked me two"
+ },
+ {
+  "start": 554.92,
+  "duration": 5.0,
+  "text": "years ago whether any company could hit"
+ },
+ {
+  "start": 556.6,
+  "duration": 5.08,
+  "text": "a $200 billion plus run rate this fast,"
+ },
+ {
+  "start": 559.92,
+  "duration": 3.64,
+  "text": "I would have been a bit skeptical. The"
+ },
+ {
+  "start": 561.68,
+  "duration": 4.0,
+  "text": "challenge for Nvidia is to hold onto"
+ },
+ {
+  "start": 563.56,
+  "duration": 4.84,
+  "text": "their training, inference, and software"
+ },
+ {
+  "start": 565.68,
+  "duration": 4.16,
+  "text": "dominance for the next 10 or 20 years."
+ },
+ {
+  "start": 568.4,
+  "duration": 4.68,
+  "text": "So, what I think might be a leading"
+ },
+ {
+  "start": 569.84,
+  "duration": 4.88,
+  "text": "indicator is to see if margins compress"
+ },
+ {
+  "start": 573.08,
+  "duration": 4.04,
+  "text": "as inference becomes a bigger part of"
+ },
+ {
+  "start": 574.72,
+  "duration": 4.76,
+  "text": "the business over the next five years."
+ },
+ {
+  "start": 577.12,
+  "duration": 4.72,
+  "text": "That alone could be a big indicator on a"
+ },
+ {
+  "start": 579.48,
+  "duration": 3.96,
+  "text": "shifting market dynamic. What I do feel"
+ },
+ {
+  "start": 581.84,
+  "duration": 4.0,
+  "text": "confident about is that the picks and"
+ },
+ {
+  "start": 583.44,
+  "duration": 5.56,
+  "text": "shovels layer of AI is where the money"
+ },
+ {
+  "start": 585.84,
+  "duration": 5.76,
+  "text": "is right now. Nearly $700 billion of"
+ },
+ {
+  "start": 589.0,
+  "duration": 5.24,
+  "text": "committed hyperscaler capex this year"
+ },
+ {
+  "start": 591.6,
+  "duration": 4.72,
+  "text": "alone. That money is going to Nvidia and"
+ },
+ {
+  "start": 594.24,
+  "duration": 3.88,
+  "text": "to some extent AMD, which is a company"
+ },
+ {
+  "start": 596.32,
+  "duration": 3.64,
+  "text": "I'm very excited about, and to the power"
+ },
+ {
+  "start": 598.12,
+  "duration": 3.68,
+  "text": "grid companies, to the cooling systems,"
+ },
+ {
+  "start": 599.96,
+  "duration": 3.92,
+  "text": "to the networking hardware. The factory"
+ },
+ {
+  "start": 601.8,
+  "duration": 4.76,
+  "text": "floor of AI is getting built out at a"
+ },
+ {
+  "start": 603.88,
+  "duration": 5.28,
+  "text": "scale that hasn't fully landed in"
+ },
+ {
+  "start": 606.56,
+  "duration": 5.52,
+  "text": "mainstream coverage yet. Your laptop as"
+ },
+ {
+  "start": 609.16,
+  "duration": 5.08,
+  "text": "a professor GPT-5 was trained in the"
+ },
+ {
+  "start": 612.08,
+  "duration": 4.04,
+  "text": "stadium. Right now, Nvidia is the only"
+ },
+ {
+  "start": 614.24,
+  "duration": 4.36,
+  "text": "company that's been building stadiums"
+ },
+ {
+  "start": 616.12,
+  "duration": 5.04,
+  "text": "long enough to do it at a scale that the"
+ },
+ {
+  "start": 618.6,
+  "duration": 4.88,
+  "text": "AI labs need. That 20-year head start is"
+ },
+ {
+  "start": 621.16,
+  "duration": 4.72,
+  "text": "worth a significant premium. The picks"
+ },
+ {
+  "start": 623.48,
+  "duration": 3.96,
+  "text": "and shovels position is extraordinary."
+ },
+ {
+  "start": 625.88,
+  "duration": 4.04,
+  "text": "Whether the guy selling the shovels"
+ },
+ {
+  "start": 627.44,
+  "duration": 4.36,
+  "text": "stays the only guy selling shovels,"
+ },
+ {
+  "start": 629.92,
+  "duration": 4.16,
+  "text": "that's the bet you're making when you"
+ },
+ {
+  "start": 631.8,
+  "duration": 4.2,
+  "text": "buy this stock. If you found this video"
+ },
+ {
+  "start": 634.08,
+  "duration": 5.64,
+  "text": "value, why don't you consider hitting"
+ },
+ {
+  "start": 636.0,
+  "duration": 3.72,
+  "text": "subscribe. Cheers."
+ }
+]

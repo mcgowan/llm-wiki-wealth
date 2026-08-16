@@ -1,0 +1,3517 @@
+[
+ {
+  "start": 0.0,
+  "duration": 3.32,
+  "text": "This morning, a security researcher"
+ },
+ {
+  "start": 1.6,
+  "duration": 3.92,
+  "text": "posted a single link on X and [music]"
+ },
+ {
+  "start": 3.32,
+  "duration": 4.24,
+  "text": "within hours it had 3 million views and"
+ },
+ {
+  "start": 5.52,
+  "duration": 4.04,
+  "text": "had millions of copies backed up all"
+ },
+ {
+  "start": 7.56,
+  "duration": 3.0,
+  "text": "across GitHub. [music] By the afternoon,"
+ },
+ {
+  "start": 9.56,
+  "duration": 3.12,
+  "text": "when we're recording this episode,"
+ },
+ {
+  "start": 10.56,
+  "duration": 4.08,
+  "text": "Anthropic is scrambling to delete old"
+ },
+ {
+  "start": 12.68,
+  "duration": 4.88,
+  "text": "versions of their NPM package, but it"
+ },
+ {
+  "start": 14.64,
+  "duration": 6.12,
+  "text": "was too late. What leaked was the entire"
+ },
+ {
+  "start": 17.56,
+  "duration": 6.68,
+  "text": "source code of Claude Code. Every single"
+ },
+ {
+  "start": 20.76,
+  "duration": 5.28,
+  "text": "line, 512 lines of TypeScript, 1900"
+ },
+ {
+  "start": 24.24,
+  "duration": 4.24,
+  "text": "files, every tool, every permission"
+ },
+ {
+  "start": 26.04,
+  "duration": 4.08,
+  "text": "system, every internal code name was"
+ },
+ {
+  "start": 28.48,
+  "duration": 4.0,
+  "text": "leaked. All because someone forgot to"
+ },
+ {
+  "start": 30.12,
+  "duration": 4.12,
+  "text": "include a single debugging file from a"
+ },
+ {
+  "start": 32.48,
+  "duration": 3.24,
+  "text": "public package. And that story alone"
+ },
+ {
+  "start": 34.24,
+  "duration": 3.04,
+  "text": "would be a major story, but what makes"
+ },
+ {
+  "start": 35.72,
+  "duration": 3.72,
+  "text": "this even more crazy is what people"
+ },
+ {
+  "start": 37.28,
+  "duration": 3.44,
+  "text": "found buried inside the code. And now we"
+ },
+ {
+  "start": 39.44,
+  "duration": 2.72,
+  "text": "have information about every feature"
+ },
+ {
+  "start": 40.72,
+  "duration": 3.4,
+  "text": "that's coming down the pipeline, as well"
+ },
+ {
+  "start": 42.16,
+  "duration": 3.52,
+  "text": "as all of the secrets that Anthropic and"
+ },
+ {
+  "start": 44.12,
+  "duration": 3.2,
+  "text": "Claude team didn't necessarily want us"
+ },
+ {
+  "start": 45.68,
+  "duration": 3.52,
+  "text": "to know. This is a really big leak. I"
+ },
+ {
+  "start": 47.32,
+  "duration": 4.08,
+  "text": "can't believe this happened. Uh I mean,"
+ },
+ {
+  "start": 49.2,
+  "duration": 3.96,
+  "text": "big leak is one way to describe it. Um"
+ },
+ {
+  "start": 51.4,
+  "duration": 4.56,
+  "text": "absolutely terrible for the Anthropic"
+ },
+ {
+  "start": 53.16,
+  "duration": 3.48,
+  "text": "security team is another one."
+ },
+ {
+  "start": 55.96,
+  "duration": 2.8,
+  "text": ">> Everything."
+ },
+ {
+  "start": 56.64,
+  "duration": 4.48,
+  "text": ">> this is the second leak um that"
+ },
+ {
+  "start": 58.76,
+  "duration": 4.32,
+  "text": "Anthropic has made in the last 5 days."
+ },
+ {
+  "start": 61.12,
+  "duration": 3.28,
+  "text": "So, they're shipping a new product every"
+ },
+ {
+  "start": 63.08,
+  "duration": 3.48,
+  "text": "single day, but they also seem to be"
+ },
+ {
+  "start": 64.4,
+  "duration": 5.0,
+  "text": "leaking their entire road map. We now"
+ },
+ {
+  "start": 66.56,
+  "duration": 4.56,
+  "text": "know what the next 44 product releases"
+ },
+ {
+  "start": 69.4,
+  "duration": 3.72,
+  "text": "are going to be over the next couple of"
+ },
+ {
+  "start": 71.12,
+  "duration": 3.64,
+  "text": "months or rather in a couple of weeks"
+ },
+ {
+  "start": 73.12,
+  "duration": 3.88,
+  "text": "for Anthropic right now for Claude Code"
+ },
+ {
+  "start": 74.76,
+  "duration": 5.12,
+  "text": "specifically. Um as you mentioned, half"
+ },
+ {
+  "start": 77.0,
+  "duration": 5.12,
+  "text": "a million lines of code, 19,000"
+ },
+ {
+  "start": 79.88,
+  "duration": 3.96,
+  "text": "files, and a bunch of different feature"
+ },
+ {
+  "start": 82.12,
+  "duration": 3.12,
+  "text": "releases, which by the way have already"
+ },
+ {
+  "start": 83.84,
+  "duration": 2.88,
+  "text": "been built. So, they just need to click"
+ },
+ {
+  "start": 85.24,
+  "duration": 2.6,
+  "text": "the launch button. We have all the"
+ },
+ {
+  "start": 86.72,
+  "duration": 3.24,
+  "text": "details and we're going to get into it."
+ },
+ {
+  "start": 87.84,
+  "duration": 4.48,
+  "text": "But before we do that, we need to kind"
+ },
+ {
+  "start": 89.96,
+  "duration": 3.6,
+  "text": "of describe how this happened because"
+ },
+ {
+  "start": 92.32,
+  "duration": 3.68,
+  "text": "leak [clears throat] is one way to"
+ },
+ {
+  "start": 93.56,
+  "duration": 4.24,
+  "text": "describe this, but it wasn't an internal"
+ },
+ {
+  "start": 96.0,
+  "duration": 3.96,
+  "text": "employee at Anthropic leaking these"
+ },
+ {
+  "start": 97.8,
+  "duration": 4.32,
+  "text": "files or this source code. This was"
+ },
+ {
+  "start": 99.96,
+  "duration": 4.76,
+  "text": "publicly available. Let me repeat that."
+ },
+ {
+  "start": 102.12,
+  "duration": 4.84,
+  "text": "This code was publicly available in the"
+ },
+ {
+  "start": 104.72,
+  "duration": 5.32,
+  "text": "latest update of Claude Code. Someone"
+ },
+ {
+  "start": 106.96,
+  "duration": 6.6,
+  "text": "within Anthropic had mistakenly left a"
+ },
+ {
+  "start": 110.04,
+  "duration": 5.32,
+  "text": "file, a dot map.js file in the system"
+ },
+ {
+  "start": 113.56,
+  "duration": 3.72,
+  "text": "that was publicly accessible. Someone"
+ },
+ {
+  "start": 115.36,
+  "duration": 5.12,
+  "text": "found it and now that original post that"
+ },
+ {
+  "start": 117.28,
+  "duration": 5.12,
+  "text": "exposed this source code has been seen"
+ },
+ {
+  "start": 120.48,
+  "duration": 4.4,
+  "text": "by over 10 million people and it's only"
+ },
+ {
+  "start": 122.4,
+  "duration": 4.44,
+  "text": "been 3 hours since it got posted"
+ },
+ {
+  "start": 124.88,
+  "duration": 5.12,
+  "text": "as as we're recording this and it's been"
+ },
+ {
+  "start": 126.84,
+  "duration": 5.08,
+  "text": "forked over 5,000 times. So, this is"
+ },
+ {
+  "start": 130.0,
+  "duration": 3.84,
+  "text": "basically Claude Code's entire"
+ },
+ {
+  "start": 131.92,
+  "duration": 3.36,
+  "text": "blueprint, entire architecture, the way"
+ },
+ {
+  "start": 133.84,
+  "duration": 3.88,
+  "text": "that its memory is set up, the way that"
+ },
+ {
+  "start": 135.28,
+  "duration": 4.0,
+  "text": "the model works released for anyone and"
+ },
+ {
+  "start": 137.72,
+  "duration": 2.8,
+  "text": "everyone to use. And a bunch of people"
+ },
+ {
+  "start": 139.28,
+  "duration": 2.64,
+  "text": "have already been using it. People have"
+ },
+ {
+  "start": 140.52,
+  "duration": 3.16,
+  "text": "plugged in different models, created"
+ },
+ {
+  "start": 141.92,
+  "duration": 3.32,
+  "text": "their own versions of Claude Code. It is"
+ },
+ {
+  "start": 143.68,
+  "duration": 3.6,
+  "text": "just insane. Josh, even you forked it"
+ },
+ {
+  "start": 145.24,
+  "duration": 4.08,
+  "text": "this morning, right? It's amazing. Yeah."
+ },
+ {
+  "start": 147.28,
+  "duration": 3.28,
+  "text": "And so, just to clarify, Claude Code is"
+ },
+ {
+  "start": 149.32,
+  "duration": 2.4,
+  "text": "Anthropic's command line tool. This"
+ },
+ {
+  "start": 150.56,
+  "duration": 2.84,
+  "text": "isn't the full Claude desktop"
+ },
+ {
+  "start": 151.72,
+  "duration": 3.88,
+  "text": "application, but it's a tool that lets"
+ },
+ {
+  "start": 153.4,
+  "duration": 3.48,
+  "text": "developers talk directly to Claude Code"
+ },
+ {
+  "start": 155.6,
+  "duration": 2.96,
+  "text": "in their terminal. And it's very"
+ },
+ {
+  "start": 156.88,
+  "duration": 3.4,
+  "text": "powerful software. So, what happened,"
+ },
+ {
+  "start": 158.56,
+  "duration": 3.0,
+  "text": "like you mentioned, and this matches the"
+ },
+ {
+  "start": 160.28,
+  "duration": 2.96,
+  "text": "pattern of the previous leak that we"
+ },
+ {
+  "start": 161.56,
+  "duration": 4.04,
+  "text": "covered in yesterday's episode about the"
+ },
+ {
+  "start": 163.24,
+  "duration": 4.76,
+  "text": "new Mythos model, is that they actually"
+ },
+ {
+  "start": 165.6,
+  "duration": 4.48,
+  "text": "just issued the code themselves. It was"
+ },
+ {
+  "start": 168.0,
+  "duration": 4.4,
+  "text": "just available publicly. And the problem"
+ },
+ {
+  "start": 170.08,
+  "duration": 3.8,
+  "text": "is because when they publish this code,"
+ },
+ {
+  "start": 172.4,
+  "duration": 3.4,
+  "text": "there's an NPM package containing this"
+ },
+ {
+  "start": 173.88,
+  "duration": 4.28,
+  "text": "like dot map file and it's a source file"
+ },
+ {
+  "start": 175.8,
+  "duration": 4.36,
+  "text": "that references the complete source"
+ },
+ {
+  "start": 178.16,
+  "duration": 3.68,
+  "text": "code. And that source was directly"
+ },
+ {
+  "start": 180.16,
+  "duration": 4.2,
+  "text": "downloadable as a zip file from"
+ },
+ {
+  "start": 181.84,
+  "duration": 4.16,
+  "text": "Anthropic's own cloud storage bucket."
+ },
+ {
+  "start": 184.36,
+  "duration": 3.4,
+  "text": "You just went to Anthropic, you asked"
+ },
+ {
+  "start": 186.0,
+  "duration": 3.12,
+  "text": "them, \"Hello, sir. Can I please have the"
+ },
+ {
+  "start": 187.76,
+  "duration": 3.16,
+  "text": "map file that tells me where all of"
+ },
+ {
+  "start": 189.12,
+  "duration": 3.72,
+  "text": "these references go to?\" And they"
+ },
+ {
+  "start": 190.92,
+  "duration": 3.56,
+  "text": "delivered it to you. And the irony here"
+ },
+ {
+  "start": 192.84,
+  "duration": 3.52,
+  "text": "is that Anthropic built an entire"
+ },
+ {
+  "start": 194.48,
+  "duration": 3.72,
+  "text": "subsystem called undercover mode"
+ },
+ {
+  "start": 196.36,
+  "duration": 3.72,
+  "text": "specifically designed to prevent"
+ },
+ {
+  "start": 198.2,
+  "duration": 3.12,
+  "text": "internal information from leaking and it"
+ },
+ {
+  "start": 200.08,
+  "duration": 2.96,
+  "text": "does things like strip the model code"
+ },
+ {
+  "start": 201.32,
+  "duration": 3.12,
+  "text": "names and the project names and then"
+ },
+ {
+  "start": 203.04,
+  "duration": 3.36,
+  "text": "went ahead and leaked everything through"
+ },
+ {
+  "start": 204.44,
+  "duration": 4.0,
+  "text": "a build configuration oversight. And"
+ },
+ {
+  "start": 206.4,
+  "duration": 3.4,
+  "text": "it's really got to be code red. If"
+ },
+ {
+  "start": 208.44,
+  "duration": 3.2,
+  "text": "you're waking up at Anthropic right now"
+ },
+ {
+  "start": 209.8,
+  "duration": 3.88,
+  "text": "as a developer, this must be a really"
+ },
+ {
+  "start": 211.64,
+  "duration": 4.2,
+  "text": "brutal morning for you. I"
+ },
+ {
+  "start": 213.68,
+  "duration": 3.76,
+  "text": "The funniest part is the undercover mode"
+ },
+ {
+  "start": 215.84,
+  "duration": 4.08,
+  "text": "that you just mentioned was literally"
+ },
+ {
+  "start": 217.44,
+  "duration": 4.56,
+  "text": "meant to obscure all of this. And the"
+ },
+ {
+  "start": 219.92,
+  "duration": 3.64,
+  "text": "fact that they exposed it publicly means"
+ },
+ {
+  "start": 222.0,
+  "duration": 3.32,
+  "text": "that whoever got access to it could just"
+ },
+ {
+  "start": 223.56,
+  "duration": 4.52,
+  "text": "reverse engineer the entire thing. So,"
+ },
+ {
+  "start": 225.32,
+  "duration": 4.52,
+  "text": "let's say you gave Anthropic's new model"
+ },
+ {
+  "start": 228.08,
+  "duration": 3.64,
+  "text": "a code name, you could reverse engineer"
+ },
+ {
+  "start": 229.84,
+  "duration": 3.44,
+  "text": "the file to find the original name of"
+ },
+ {
+  "start": 231.72,
+  "duration": 3.92,
+  "text": "the model and how it works. It's just"
+ },
+ {
+  "start": 233.28,
+  "duration": 3.88,
+  "text": "been the craziest mess up in Anthropic"
+ },
+ {
+  "start": 235.64,
+  "duration": 3.32,
+  "text": "so far. So, now let's get into the good"
+ },
+ {
+  "start": 237.16,
+  "duration": 3.56,
+  "text": "stuff. This is what's coming down the"
+ },
+ {
+  "start": 238.96,
+  "duration": 3.72,
+  "text": "pipeline. If you are a user of Claude"
+ },
+ {
+  "start": 240.72,
+  "duration": 4.32,
+  "text": "Code or Anthropic products in general,"
+ },
+ {
+  "start": 242.68,
+  "duration": 4.76,
+  "text": "we have the totally unreleased road map"
+ },
+ {
+  "start": 245.04,
+  "duration": 3.92,
+  "text": "now in plain text available to walk"
+ },
+ {
+  "start": 247.44,
+  "duration": 3.08,
+  "text": "through. And I think that's what we're"
+ },
+ {
+  "start": 248.96,
+  "duration": 3.08,
+  "text": "going to do right now. E just, you have"
+ },
+ {
+  "start": 250.52,
+  "duration": 3.4,
+  "text": "this nice little artifact generated by"
+ },
+ {
+  "start": 252.04,
+  "duration": 2.96,
+  "text": "Claude Code itself to walk us through"
+ },
+ {
+  "start": 253.92,
+  "duration": 3.24,
+  "text": "all of these new features that are"
+ },
+ {
+  "start": 255.0,
+  "duration": 3.4,
+  "text": "coming to one of our favorite products"
+ },
+ {
+  "start": 257.16,
+  "duration": 3.079,
+  "text": "that we use every day. So, please, let's"
+ },
+ {
+  "start": 258.4,
+  "duration": 3.119,
+  "text": "hear the leaks. Let the let the leaks"
+ },
+ {
+  "start": 260.239,
+  "duration": 3.561,
+  "text": "flow. Let's see."
+ },
+ {
+  "start": 261.519,
+  "duration": 4.161,
+  "text": "Thank you, Claude Code, for creating"
+ },
+ {
+  "start": 263.8,
+  "duration": 3.0,
+  "text": "your own demise in a beautifully visual"
+ },
+ {
+  "start": 265.68,
+  "duration": 3.32,
+  "text": "artifact for this episode. Thank you"
+ },
+ {
+  "start": 266.8,
+  "duration": 3.64,
+  "text": "very much. Um so, at the start of this"
+ },
+ {
+  "start": 269.0,
+  "duration": 3.04,
+  "text": "or at the top of this page, it says"
+ },
+ {
+  "start": 270.44,
+  "duration": 3.52,
+  "text": "there were 44 product releases that"
+ },
+ {
+  "start": 272.04,
+  "duration": 2.88,
+  "text": "people had never heard of before. So,"
+ },
+ {
+  "start": 273.96,
+  "duration": 4.36,
+  "text": "everything you're about to hear right"
+ },
+ {
+  "start": 274.92,
+  "duration": 5.32,
+  "text": "now is new. But there were 20 specific"
+ },
+ {
+  "start": 278.32,
+  "duration": 3.0,
+  "text": "product releases that caught people's"
+ },
+ {
+  "start": 280.24,
+  "duration": 3.68,
+  "text": "attentions and we're going to go over"
+ },
+ {
+  "start": 281.32,
+  "duration": 5.32,
+  "text": "the top ones for you right now. So, the"
+ },
+ {
+  "start": 283.92,
+  "duration": 4.84,
+  "text": "first product release is called Kairos,"
+ },
+ {
+  "start": 286.64,
+  "duration": 4.6,
+  "text": "which is basically an always-on"
+ },
+ {
+  "start": 288.76,
+  "duration": 4.48,
+  "text": "autonomous Claude. What they means is"
+ },
+ {
+  "start": 291.24,
+  "duration": 3.92,
+  "text": "when you use Claude Code, you typically"
+ },
+ {
+  "start": 293.24,
+  "duration": 3.36,
+  "text": "have to monitor it, come back, check the"
+ },
+ {
+  "start": 295.16,
+  "duration": 4.2,
+  "text": "code, make sure it's doing the right"
+ },
+ {
+  "start": 296.6,
+  "duration": 4.16,
+  "text": "job, test the code, etc. This new update"
+ },
+ {
+  "start": 299.36,
+  "duration": 3.6,
+  "text": "will basically allow Claude to"
+ },
+ {
+  "start": 300.76,
+  "duration": 4.64,
+  "text": "autonomously run on its own. It can"
+ },
+ {
+  "start": 302.96,
+  "duration": 4.56,
+  "text": "check its own tasks. It can create new"
+ },
+ {
+  "start": 305.4,
+  "duration": 3.48,
+  "text": "tasks for itself and work towards a"
+ },
+ {
+  "start": 307.52,
+  "duration": 3.44,
+  "text": "goal. So, you could leave it unattended"
+ },
+ {
+  "start": 308.88,
+  "duration": 3.76,
+  "text": "for hours and hours at a time. It's"
+ },
+ {
+  "start": 310.96,
+  "duration": 4.08,
+  "text": "pretty awesome. What I found cool about"
+ },
+ {
+  "start": 312.64,
+  "duration": 3.48,
+  "text": "this also is Kairos will do nightly"
+ },
+ {
+  "start": 315.04,
+  "duration": 2.88,
+  "text": "dreaming."
+ },
+ {
+  "start": 316.12,
+  "duration": 3.16,
+  "text": "So, a forked sub-agent will run four"
+ },
+ {
+  "start": 317.92,
+  "duration": 3.08,
+  "text": "phases. It'll orient, gather,"
+ },
+ {
+  "start": 319.28,
+  "duration": 3.28,
+  "text": "consolidate, and then prune. And then"
+ },
+ {
+  "start": 321.0,
+  "duration": 3.72,
+  "text": "distills these daily logs into these"
+ },
+ {
+  "start": 322.56,
+  "duration": 3.16,
+  "text": "structured fire uh topic files. And then"
+ },
+ {
+  "start": 324.72,
+  "duration": 2.92,
+  "text": "overnight it will bake them into the"
+ },
+ {
+  "start": 325.72,
+  "duration": 3.52,
+  "text": "memory and actually learn the same way"
+ },
+ {
+  "start": 327.64,
+  "duration": 3.56,
+  "text": "that humans do where overnight it will"
+ },
+ {
+  "start": 329.24,
+  "duration": 3.2,
+  "text": "dream and then lock this into the memory"
+ },
+ {
+  "start": 331.2,
+  "duration": 2.8,
+  "text": "and grow and get better every single"
+ },
+ {
+  "start": 332.44,
+  "duration": 4.12,
+  "text": "day. So, Kairos is very cool. But this"
+ },
+ {
+  "start": 334.0,
+  "duration": 3.0,
+  "text": "next one is my favorite. It's This is so"
+ },
+ {
+  "start": 336.56,
+  "duration": 2.48,
+  "text": "cool."
+ },
+ {
+  "start": 337.0,
+  "duration": 5.48,
+  "text": ">> This is so cool. So, it's code named"
+ },
+ {
+  "start": 339.04,
+  "duration": 6.84,
+  "text": "Buddy and it is basically a virtual pet"
+ },
+ {
+  "start": 342.48,
+  "duration": 5.72,
+  "text": "AI companion that lives on your CLI, on"
+ },
+ {
+  "start": 345.88,
+  "duration": 4.48,
+  "text": "your command line interface. It's meant"
+ },
+ {
+  "start": 348.2,
+  "duration": 4.76,
+  "text": "to, and this is me guessing here, act"
+ },
+ {
+  "start": 350.36,
+  "duration": 4.2,
+  "text": "like a personal AI agent assistant that"
+ },
+ {
+  "start": 352.96,
+  "duration": 3.72,
+  "text": "can assist you on all things coding"
+ },
+ {
+  "start": 354.56,
+  "duration": 4.08,
+  "text": "related, but also once you publish the"
+ },
+ {
+  "start": 356.68,
+  "duration": 3.88,
+  "text": "code, helps you edit the app, review the"
+ },
+ {
+  "start": 358.64,
+  "duration": 3.64,
+  "text": "app that you create, to walk through it,"
+ },
+ {
+  "start": 360.56,
+  "duration": 3.2,
+  "text": "find bugs. Basically, it's a personal"
+ },
+ {
+  "start": 362.28,
+  "duration": 2.64,
+  "text": "assistant that lives on your computer"
+ },
+ {
+  "start": 363.76,
+  "duration": 2.68,
+  "text": "and off your computer when you're"
+ },
+ {
+  "start": 364.92,
+  "duration": 4.0,
+  "text": "publishing artifacts or whatever that"
+ },
+ {
+  "start": 366.44,
+  "duration": 4.68,
+  "text": "might be. This reminded me of a game,"
+ },
+ {
+  "start": 368.92,
+  "duration": 4.52,
+  "text": "Josh. And it says it on the screen here,"
+ },
+ {
+  "start": 371.12,
+  "duration": 3.96,
+  "text": "Tamagotchi, which we I don't know for"
+ },
+ {
+  "start": 373.44,
+  "duration": 2.88,
+  "text": "the age of the audience or listeners"
+ },
+ {
+  "start": 375.08,
+  "duration": 3.04,
+  "text": "here, but we used to have these like"
+ },
+ {
+  "start": 376.32,
+  "duration": 3.76,
+  "text": "cool devices that you can kind of like"
+ },
+ {
+  "start": 378.12,
+  "duration": 4.08,
+  "text": "hold in your pocket or on your keychain"
+ },
+ {
+  "start": 380.08,
+  "duration": 4.32,
+  "text": "and you had to keep the virtual pet"
+ },
+ {
+  "start": 382.2,
+  "duration": 3.6,
+  "text": "alive. This reminds me of that and"
+ },
+ {
+  "start": 384.4,
+  "duration": 3.36,
+  "text": "Microsoft Clippy. Do you remember"
+ },
+ {
+  "start": 385.8,
+  "duration": 4.04,
+  "text": "Microsoft Clippy, Josh? Very well. I"
+ },
+ {
+  "start": 387.76,
+  "duration": 3.68,
+  "text": "love having companions. And we have some"
+ },
+ {
+  "start": 389.84,
+  "duration": 2.6,
+  "text": "additional information about this Buddy"
+ },
+ {
+  "start": 391.44,
+  "duration": 3.4,
+  "text": "system"
+ },
+ {
+  "start": 392.44,
+  "duration": 4.48,
+  "text": "in that there's 18 species of Buddies"
+ },
+ {
+  "start": 394.84,
+  "duration": 4.96,
+  "text": "and a lot of them are animals. We have"
+ },
+ {
+  "start": 396.92,
+  "duration": 3.4,
+  "text": "ducks, geese, blobs, cats, dragons,"
+ },
+ {
+  "start": 399.8,
+  "duration": 2.52,
+  "text": "octopuses."
+ },
+ {
+  "start": 400.32,
+  "duration": 3.52,
+  "text": ">> Capybaras? Capybaras? Is there a"
+ },
+ {
+  "start": 402.32,
+  "duration": 3.72,
+  "text": "capybara? That's a capybara."
+ },
+ {
+  "start": 403.84,
+  "duration": 3.24,
+  "text": ">> a capybara. Interesting."
+ },
+ {
+  "start": 406.04,
+  "duration": 2.44,
+  "text": "And actually what we're seeing on screen"
+ },
+ {
+  "start": 407.08,
+  "duration": 2.88,
+  "text": "now is someone took this leaked"
+ },
+ {
+  "start": 408.48,
+  "duration": 3.0,
+  "text": "information and kind of rendered what he"
+ },
+ {
+  "start": 409.96,
+  "duration": 3.2,
+  "text": "presumed it would look like. So, you"
+ },
+ {
+  "start": 411.48,
+  "duration": 3.8,
+  "text": "choose your species. Each species of"
+ },
+ {
+  "start": 413.16,
+  "duration": 4.52,
+  "text": "animal has a rarity tier. There's"
+ },
+ {
+  "start": 415.28,
+  "duration": 4.12,
+  "text": "common, uncommon, rare, epic, legendary,"
+ },
+ {
+  "start": 417.68,
+  "duration": 3.68,
+  "text": "and then there's shinies even. So, it's"
+ },
+ {
+  "start": 419.4,
+  "duration": 3.2,
+  "text": "like this whole tiered game that's built"
+ },
+ {
+  "start": 421.36,
+  "duration": 2.92,
+  "text": "on top of it. And then there's"
+ },
+ {
+  "start": 422.6,
+  "duration": 4.04,
+  "text": "statistics like debugging, patience,"
+ },
+ {
+  "start": 424.28,
+  "duration": 3.52,
+  "text": "chaos, wisdom, snark. And what you're"
+ },
+ {
+  "start": 426.64,
+  "duration": 3.96,
+  "text": "seeing on screen is this person's kind"
+ },
+ {
+  "start": 427.8,
+  "duration": 4.52,
+  "text": "of choosing his character. He's choosing"
+ },
+ {
+  "start": 430.6,
+  "duration": 3.08,
+  "text": "the traits that it has."
+ },
+ {
+  "start": 432.32,
+  "duration": 2.76,
+  "text": "I assume there's some sort of rarity"
+ },
+ {
+  "start": 433.68,
+  "duration": 4.32,
+  "text": "baked into this. And it's going to be"
+ },
+ {
+  "start": 435.08,
+  "duration": 5.84,
+  "text": "this fun gamified version of"
+ },
+ {
+  "start": 438.0,
+  "duration": 4.44,
+  "text": "a Tamagotchi built into Claude Code,"
+ },
+ {
+  "start": 440.92,
+  "duration": 2.92,
+  "text": "which seems really interesting and novel"
+ },
+ {
+  "start": 442.44,
+  "duration": 4.28,
+  "text": "and I don't know, it just seems fun. Do"
+ },
+ {
+  "start": 443.84,
+  "duration": 4.52,
+  "text": "you think this is releasing tomorrow,"
+ },
+ {
+  "start": 446.72,
+  "duration": 2.44,
+  "text": "Josh, April 1st? Do you think this is"
+ },
+ {
+  "start": 448.36,
+  "duration": 3.24,
+  "text": "like a"
+ },
+ {
+  "start": 449.16,
+  "duration": 5.12,
+  "text": "a joke? They're teasing this on April"
+ },
+ {
+  "start": 451.6,
+  "duration": 3.92,
+  "text": "1st for release in May. Okay. So, if"
+ },
+ {
+  "start": 454.28,
+  "duration": 4.12,
+  "text": "that's true, by the time you're hearing"
+ },
+ {
+  "start": 455.52,
+  "duration": 4.88,
+  "text": "this episode, within an hour or so, they"
+ },
+ {
+  "start": 458.4,
+  "duration": 3.92,
+  "text": "should be teasing this. If the leaks are"
+ },
+ {
+  "start": 460.4,
+  "duration": 4.16,
+  "text": "true, if they don't change their mind."
+ },
+ {
+  "start": 462.32,
+  "duration": 3.4,
+  "text": "And then if that's true, then the odds"
+ },
+ {
+  "start": 464.56,
+  "duration": 2.28,
+  "text": "are that this will release in May is"
+ },
+ {
+  "start": 465.72,
+  "duration": 2.24,
+  "text": "probably correct because that's what it"
+ },
+ {
+  "start": 466.84,
+  "duration": 2.8,
+  "text": "said in the code. Now, like you"
+ },
+ {
+  "start": 467.96,
+  "duration": 2.52,
+  "text": "mentioned, tomorrow is April Fools' Day"
+ },
+ {
+  "start": 469.64,
+  "duration": 2.56,
+  "text": "or I guess when you're listening to"
+ },
+ {
+  "start": 470.48,
+  "duration": 3.64,
+  "text": "this, happy April Fools' Day. Uh-huh."
+ },
+ {
+  "start": 472.2,
+  "duration": 3.48,
+  "text": "And there is a chance that this isn't"
+ },
+ {
+  "start": 474.12,
+  "duration": 2.92,
+  "text": "true, but I base based on the rest of"
+ },
+ {
+  "start": 475.68,
+  "duration": 3.8,
+  "text": "the leaks, it seems like this was very"
+ },
+ {
+  "start": 477.04,
+  "duration": 3.76,
+  "text": "much unintentional. Okay, but there are"
+ },
+ {
+  "start": 479.48,
+  "duration": 3.6,
+  "text": "three more features that I want to get"
+ },
+ {
+  "start": 480.8,
+  "duration": 3.96,
+  "text": "through as well. One of these is called"
+ },
+ {
+  "start": 483.08,
+  "duration": 4.36,
+  "text": "coordinator mode, which basically"
+ },
+ {
+  "start": 484.76,
+  "duration": 5.8,
+  "text": "describes a multi-agent program that"
+ },
+ {
+  "start": 487.44,
+  "duration": 5.8,
+  "text": "allows you to control a swarm of AI"
+ },
+ {
+  "start": 490.56,
+  "duration": 4.72,
+  "text": "agents. So, right now, it's typical if"
+ },
+ {
+  "start": 493.24,
+  "duration": 3.52,
+  "text": "you're a software engineer to spin up"
+ },
+ {
+  "start": 495.28,
+  "duration": 2.88,
+  "text": "not just one instance of Claude Code,"
+ },
+ {
+  "start": 496.76,
+  "duration": 3.24,
+  "text": "but multiple. That's normal. People are"
+ },
+ {
+  "start": 498.16,
+  "duration": 4.16,
+  "text": "already doing this. But an issue starts"
+ },
+ {
+  "start": 500.0,
+  "duration": 3.88,
+  "text": "to arise when there are multiple of"
+ },
+ {
+  "start": 502.32,
+  "duration": 3.64,
+  "text": "these agents. We're talking like 50"
+ },
+ {
+  "start": 503.88,
+  "duration": 3.52,
+  "text": "plus, 100 plus that are doing all"
+ },
+ {
+  "start": 505.96,
+  "duration": 3.24,
+  "text": "different types of work and need to kind"
+ },
+ {
+  "start": 507.4,
+  "duration": 3.48,
+  "text": "of work together to figure problems out"
+ },
+ {
+  "start": 509.2,
+  "duration": 3.8,
+  "text": "together. It becomes really hard to"
+ },
+ {
+  "start": 510.88,
+  "duration": 4.08,
+  "text": "coordinate. This coordinator mode is"
+ },
+ {
+  "start": 513.0,
+  "duration": 3.4,
+  "text": "basically Anthropic's feature to help"
+ },
+ {
+  "start": 514.96,
+  "duration": 2.959,
+  "text": "you manage all of these. Think of it as"
+ },
+ {
+  "start": 516.4,
+  "duration": 3.12,
+  "text": "like a operator board or a control"
+ },
+ {
+  "start": 517.919,
+  "duration": 3.161,
+  "text": "system that you can kind of like manage."
+ },
+ {
+  "start": 519.52,
+  "duration": 2.84,
+  "text": "It's similar to like a strategy computer"
+ },
+ {
+  "start": 521.08,
+  "duration": 3.079,
+  "text": "game. It's funny, there's a lot of like"
+ },
+ {
+  "start": 522.36,
+  "duration": 3.24,
+  "text": "computer game analogies in the features"
+ },
+ {
+  "start": 524.159,
+  "duration": 3.441,
+  "text": "that they're releasing. Yeah. Um this is"
+ },
+ {
+  "start": 525.6,
+  "duration": 3.4,
+  "text": "basically that. There's also one that I"
+ },
+ {
+  "start": 527.6,
+  "duration": 3.84,
+  "text": "really enjoyed, which was the ultra plan"
+ },
+ {
+  "start": 529.0,
+  "duration": 4.52,
+  "text": "feature. And it basically solves the"
+ },
+ {
+  "start": 531.44,
+  "duration": 4.28,
+  "text": "problem of Claude running out of context"
+ },
+ {
+  "start": 533.52,
+  "duration": 3.64,
+  "text": "Mhm. um by giving it a 30-minute sandbox"
+ },
+ {
+  "start": 535.72,
+  "duration": 2.36,
+  "text": "in the cloud to think deeply before"
+ },
+ {
+  "start": 537.16,
+  "duration": 2.6,
+  "text": "presenting a plan. So, when you're"
+ },
+ {
+  "start": 538.08,
+  "duration": 3.8,
+  "text": "working on these complicated things with"
+ },
+ {
+  "start": 539.76,
+  "duration": 3.76,
+  "text": "Claude Code, it often refers to plan"
+ },
+ {
+  "start": 541.88,
+  "duration": 3.0,
+  "text": "mode. But plan mode sometimes runs out"
+ },
+ {
+  "start": 543.52,
+  "duration": 3.56,
+  "text": "of context. It doesn't have all of the"
+ },
+ {
+  "start": 544.88,
+  "duration": 4.8,
+  "text": "information. This offloads all of that"
+ },
+ {
+  "start": 547.08,
+  "duration": 4.52,
+  "text": "in a 30-minute window to a giant server"
+ },
+ {
+  "start": 549.68,
+  "duration": 3.68,
+  "text": "that can handle all of the context and"
+ },
+ {
+  "start": 551.6,
+  "duration": 3.4,
+  "text": "actively improve the planning of the"
+ },
+ {
+  "start": 553.36,
+  "duration": 3.28,
+  "text": "project that you're building. So, when"
+ },
+ {
+  "start": 555.0,
+  "duration": 3.0,
+  "text": "you go and set it free to go build these"
+ },
+ {
+  "start": 556.64,
+  "duration": 3.56,
+  "text": "things, it has a much better idea of"
+ },
+ {
+  "start": 558.0,
+  "duration": 3.2,
+  "text": "exactly what you want. And I think plan"
+ },
+ {
+  "start": 560.2,
+  "duration": 2.84,
+  "text": "mode, if you're building anything"
+ },
+ {
+  "start": 561.2,
+  "duration": 3.96,
+  "text": "serious, is a really powerful thing and"
+ },
+ {
+  "start": 563.04,
+  "duration": 3.56,
+  "text": "adding ultra plan on top is something"
+ },
+ {
+  "start": 565.16,
+  "duration": 3.08,
+  "text": "that I will be using very much so for"
+ },
+ {
+  "start": 566.6,
+  "duration": 4.0,
+  "text": "the larger projects. That's such a good"
+ },
+ {
+  "start": 568.24,
+  "duration": 4.76,
+  "text": "point because right now they keep on"
+ },
+ {
+  "start": 570.6,
+  "duration": 4.52,
+  "text": "promoting that Claude has or Claude has"
+ },
+ {
+  "start": 573.0,
+  "duration": 4.28,
+  "text": "like a 1 million context window, but it"
+ },
+ {
+  "start": 575.12,
+  "duration": 3.8,
+  "text": "becomes super crappy after 200,000"
+ },
+ {
+  "start": 577.28,
+  "duration": 3.2,
+  "text": "characters, right? So, like the"
+ },
+ {
+  "start": 578.92,
+  "duration": 3.04,
+  "text": "performance quality goes out. So, this"
+ },
+ {
+  "start": 580.48,
+  "duration": 3.0,
+  "text": "is hopefully something that fixes that."
+ },
+ {
+  "start": 581.96,
+  "duration": 2.96,
+  "text": "So, I'm excited to see that in the"
+ },
+ {
+  "start": 583.48,
+  "duration": 2.72,
+  "text": "pipeline. But there's one more thing"
+ },
+ {
+  "start": 584.92,
+  "duration": 3.6,
+  "text": "that I want us to talk about, which is"
+ },
+ {
+  "start": 586.2,
+  "duration": 5.64,
+  "text": "called or referred to as the custom"
+ },
+ {
+  "start": 588.52,
+  "duration": 5.68,
+  "text": "agent creator, code name Wizard. So,"
+ },
+ {
+  "start": 591.84,
+  "duration": 4.44,
+  "text": "typically when you set up Claude Code"
+ },
+ {
+  "start": 594.2,
+  "duration": 4.32,
+  "text": "and you use Claude Code, you're using"
+ },
+ {
+  "start": 596.28,
+  "duration": 5.04,
+  "text": "the system prompt that Anthropic gave to"
+ },
+ {
+  "start": 598.52,
+  "duration": 4.72,
+  "text": "you. It is like predefined it is already"
+ },
+ {
+  "start": 601.32,
+  "duration": 3.88,
+  "text": "written out so you can't kind of adjust"
+ },
+ {
+  "start": 603.24,
+  "duration": 4.48,
+  "text": "the personality of the Claude code agent"
+ },
+ {
+  "start": 605.2,
+  "duration": 4.52,
+  "text": "or anything like that. This new builder"
+ },
+ {
+  "start": 607.72,
+  "duration": 3.52,
+  "text": "gives you that opportunity. You can form"
+ },
+ {
+  "start": 609.72,
+  "duration": 3.88,
+  "text": "and create your own agents with their"
+ },
+ {
+  "start": 611.24,
+  "duration": 3.56,
+  "text": "own personality, own memory types,"
+ },
+ {
+  "start": 613.6,
+  "duration": 2.88,
+  "text": "different kinds of tools that you can"
+ },
+ {
+  "start": 614.8,
+  "duration": 3.04,
+  "text": "give them access to, locations or maybe"
+ },
+ {
+  "start": 616.48,
+  "duration": 2.8,
+  "text": "they live on your desktop or maybe they"
+ },
+ {
+  "start": 617.84,
+  "duration": 3.32,
+  "text": "live in the cloud or maybe they live"
+ },
+ {
+  "start": 619.28,
+  "duration": 3.76,
+  "text": "somewhere else locally on a hardware"
+ },
+ {
+  "start": 621.16,
+  "duration": 3.32,
+  "text": "device. You can control and manage all"
+ },
+ {
+  "start": 623.04,
+  "duration": 2.84,
+  "text": "of these now with the earlier product"
+ },
+ {
+  "start": 624.48,
+  "duration": 3.0,
+  "text": "that I mentioned which is the"
+ },
+ {
+  "start": 625.88,
+  "duration": 3.24,
+  "text": "multi-swarm coordinator, you can start"
+ },
+ {
+  "start": 627.48,
+  "duration": 3.2,
+  "text": "to see how these different pieces of the"
+ },
+ {
+  "start": 629.12,
+  "duration": 3.6,
+  "text": "puzzle fit together to create some kind"
+ },
+ {
+  "start": 630.68,
+  "duration": 3.52,
+  "text": "of gamified experience for end-to-end"
+ },
+ {
+  "start": 632.72,
+  "duration": 3.08,
+  "text": "software engineering. It's just really"
+ },
+ {
+  "start": 634.2,
+  "duration": 3.76,
+  "text": "cool to see all of this. Uh but the"
+ },
+ {
+  "start": 635.8,
+  "duration": 4.76,
+  "text": "craziest part about all of this Josh is"
+ },
+ {
+  "start": 637.96,
+  "duration": 5.08,
+  "text": "all of these products and features are"
+ },
+ {
+  "start": 640.56,
+  "duration": 4.36,
+  "text": "already built. They're built, they're"
+ },
+ {
+  "start": 643.04,
+  "duration": 3.72,
+  "text": "just unreleased yet. So I'm starting to"
+ },
+ {
+  "start": 644.92,
+  "duration": 3.32,
+  "text": "see why Anthropic or how Anthropic has"
+ },
+ {
+  "start": 646.76,
+  "duration": 2.56,
+  "text": "been able to release a product every"
+ },
+ {
+  "start": 648.24,
+  "duration": 2.6,
+  "text": "single day."
+ },
+ {
+  "start": 649.32,
+  "duration": 3.0,
+  "text": "But we don't have that code. We can't"
+ },
+ {
+  "start": 650.84,
+  "duration": 3.12,
+  "text": "actually create these bodies. We can't"
+ },
+ {
+  "start": 652.32,
+  "duration": 3.32,
+  "text": "actually use super plan yet. We don't"
+ },
+ {
+  "start": 653.96,
+  "duration": 2.56,
+  "text": "have everything. So what was leaked"
+ },
+ {
+  "start": 655.64,
+  "duration": 2.2,
+  "text": "today? It's probably important to"
+ },
+ {
+  "start": 656.52,
+  "duration": 3.04,
+  "text": "distinguish what what we have versus"
+ },
+ {
+  "start": 657.84,
+  "duration": 3.36,
+  "text": "what we don't. This is a huge leak but"
+ },
+ {
+  "start": 659.56,
+  "duration": 3.52,
+  "text": "it's not everything. So if I were to"
+ },
+ {
+  "start": 661.2,
+  "duration": 3.84,
+  "text": "download a copy on my computer, I would"
+ },
+ {
+  "start": 663.08,
+  "duration": 3.6,
+  "text": "get the harness, right? And you just you"
+ },
+ {
+  "start": 665.04,
+  "duration": 3.12,
+  "text": "were describing it to me earlier as the"
+ },
+ {
+  "start": 666.68,
+  "duration": 2.88,
+  "text": "the car body. We're not actually getting"
+ },
+ {
+  "start": 668.16,
+  "duration": 2.52,
+  "text": "the brain. We're not getting the Claude"
+ },
+ {
+  "start": 669.56,
+  "duration": 2.72,
+  "text": "model weights. We don't have this"
+ },
+ {
+  "start": 670.68,
+  "duration": 3.28,
+  "text": "brilliant intelligent model now that we"
+ },
+ {
+  "start": 672.28,
+  "duration": 3.32,
+  "text": "can run locally but we do have the"
+ },
+ {
+  "start": 673.96,
+  "duration": 3.24,
+  "text": "software that kind of acts as a harness"
+ },
+ {
+  "start": 675.6,
+  "duration": 3.64,
+  "text": "for it. Is that right? For all of those"
+ },
+ {
+  "start": 677.2,
+  "duration": 4.52,
+  "text": "people who are getting excited about"
+ },
+ {
+  "start": 679.24,
+  "duration": 5.8,
+  "text": "getting access to the blueprint for"
+ },
+ {
+  "start": 681.72,
+  "duration": 6.04,
+  "text": "Claude's AI model itself, this is not"
+ },
+ {
+  "start": 685.04,
+  "duration": 5.0,
+  "text": "that. Think of the engine of a car being"
+ },
+ {
+  "start": 687.76,
+  "duration": 4.6,
+  "text": "the actual model and the intelligence of"
+ },
+ {
+  "start": 690.04,
+  "duration": 4.92,
+  "text": "the AI itself and then think of the code"
+ },
+ {
+  "start": 692.36,
+  "duration": 4.92,
+  "text": "that got released or leaked today as"
+ },
+ {
+  "start": 694.96,
+  "duration": 4.76,
+  "text": "being the car chassis, the actual car"
+ },
+ {
+  "start": 697.28,
+  "duration": 4.24,
+  "text": "body. So what's cool about this is"
+ },
+ {
+  "start": 699.72,
+  "duration": 4.36,
+  "text": "whereas you may not have access to"
+ },
+ {
+  "start": 701.52,
+  "duration": 4.28,
+  "text": "Claude the model itself, the code from"
+ },
+ {
+  "start": 704.08,
+  "duration": 3.0,
+  "text": "that model, you can plug in an"
+ },
+ {
+  "start": 705.8,
+  "duration": 2.08,
+  "text": "open-source model and people are already"
+ },
+ {
+  "start": 707.08,
+  "duration": 2.0,
+  "text": "starting to do that. I'm seeing"
+ },
+ {
+  "start": 707.88,
+  "duration": 3.0,
+  "text": "instances online where people have"
+ },
+ {
+  "start": 709.08,
+  "duration": 4.4,
+  "text": "plugged in DeepSeek, they've plugged in"
+ },
+ {
+  "start": 710.88,
+  "duration": 4.16,
+  "text": "Qwen and created their own version of"
+ },
+ {
+  "start": 713.48,
+  "duration": 3.359,
+  "text": "Claude code, the CLI interface and"
+ },
+ {
+  "start": 715.04,
+  "duration": 3.28,
+  "text": "whatever that looks like. So this is"
+ },
+ {
+  "start": 716.839,
+  "duration": 3.641,
+  "text": "really critical infrastructure and"
+ },
+ {
+  "start": 718.32,
+  "duration": 4.6,
+  "text": "software. I cannot believe the Anthropic"
+ },
+ {
+  "start": 720.48,
+  "duration": 4.6,
+  "text": "team released this today. It is just"
+ },
+ {
+  "start": 722.92,
+  "duration": 4.24,
+  "text": "it's so nutty."
+ },
+ {
+  "start": 725.08,
+  "duration": 4.44,
+  "text": "This is like this is an IP issue right"
+ },
+ {
+  "start": 727.16,
+  "duration": 5.04,
+  "text": "here. Like their equity, their $350"
+ },
+ {
+  "start": 729.52,
+  "duration": 4.12,
+  "text": "billion actually rumored $450 billion"
+ },
+ {
+  "start": 732.2,
+  "duration": 3.16,
+  "text": "private valuation"
+ },
+ {
+  "start": 733.64,
+  "duration": 4.08,
+  "text": "a lot of it is based off of Claude code"
+ },
+ {
+  "start": 735.36,
+  "duration": 3.96,
+  "text": "which has risen to extreme popularity"
+ },
+ {
+  "start": 737.72,
+  "duration": 3.04,
+  "text": "over the last 6 months. So it's just"
+ },
+ {
+  "start": 739.32,
+  "duration": 3.32,
+  "text": "insane that this has actually happened"
+ },
+ {
+  "start": 740.76,
+  "duration": 3.44,
+  "text": "but there's more. Um"
+ },
+ {
+  "start": 742.64,
+  "duration": 4.12,
+  "text": "product features are one thing, 20"
+ },
+ {
+  "start": 744.2,
+  "duration": 4.88,
+  "text": "releases ready to go but we also got"
+ },
+ {
+  "start": 746.76,
+  "duration": 4.8,
+  "text": "confirmation about the latest Claude"
+ },
+ {
+  "start": 749.08,
+  "duration": 3.8,
+  "text": "models that are about to be released."
+ },
+ {
+  "start": 751.56,
+  "duration": 2.32,
+  "text": "Yes, this is very cool. For those who"
+ },
+ {
+  "start": 752.88,
+  "duration": 3.16,
+  "text": "haven't seen our episode that we just"
+ },
+ {
+  "start": 753.88,
+  "duration": 3.6,
+  "text": "published yesterday, it is all about the"
+ },
+ {
+  "start": 756.04,
+  "duration": 3.24,
+  "text": "previous leak that happened with Claude"
+ },
+ {
+  "start": 757.48,
+  "duration": 3.12,
+  "text": "which is Claude Mythos and Capybara, the"
+ },
+ {
+  "start": 759.28,
+  "duration": 3.36,
+  "text": "new internal model names. And now we"
+ },
+ {
+  "start": 760.6,
+  "duration": 4.36,
+  "text": "have actual verification from the source"
+ },
+ {
+  "start": 762.64,
+  "duration": 4.04,
+  "text": "code of Anthropic that they are here. So"
+ },
+ {
+  "start": 764.96,
+  "duration": 3.36,
+  "text": "what we're seeing on screen now is kind"
+ },
+ {
+  "start": 766.68,
+  "duration": 3.32,
+  "text": "of like a system prompt for this thing"
+ },
+ {
+  "start": 768.32,
+  "duration": 3.519,
+  "text": "called undercover mode. And now"
+ },
+ {
+  "start": 770.0,
+  "duration": 4.04,
+  "text": "undercover mode is meant for Anthropic"
+ },
+ {
+  "start": 771.839,
+  "duration": 5.081,
+  "text": "employees only. When they use Claude"
+ },
+ {
+  "start": 774.04,
+  "duration": 4.84,
+  "text": "code to publish on public and"
+ },
+ {
+  "start": 776.92,
+  "duration": 4.68,
+  "text": "open-source repos, they use undercover"
+ },
+ {
+  "start": 778.88,
+  "duration": 4.56,
+  "text": "mode to kind of strip away all of the"
+ },
+ {
+  "start": 781.6,
+  "duration": 3.12,
+  "text": "classifying characters that would"
+ },
+ {
+  "start": 783.44,
+  "duration": 3.76,
+  "text": "possibly leak information out to the"
+ },
+ {
+  "start": 784.72,
+  "duration": 4.16,
+  "text": "public. So in the system prompt it says"
+ },
+ {
+  "start": 787.2,
+  "duration": 4.639,
+  "text": "never include commit messages or PR"
+ },
+ {
+  "start": 788.88,
+  "duration": 5.959,
+  "text": "descriptions of internal code names, for"
+ },
+ {
+  "start": 791.839,
+  "duration": 4.641,
+  "text": "example animals like Capybara um or"
+ },
+ {
+  "start": 794.839,
+  "duration": 3.881,
+  "text": "announce any unreleased model version"
+ },
+ {
+  "start": 796.48,
+  "duration": 4.72,
+  "text": "numbers like Opus 4.7 or Sonnet Sonnet"
+ },
+ {
+  "start": 798.72,
+  "duration": 4.04,
+  "text": "4.8. As I was reading this, I found one"
+ },
+ {
+  "start": 801.2,
+  "duration": 4.08,
+  "text": "that I found particularly interesting at"
+ },
+ {
+  "start": 802.76,
+  "duration": 5.64,
+  "text": "the bottom of this under bed where it"
+ },
+ {
+  "start": 805.28,
+  "duration": 4.559,
+  "text": "says bed, never write these. Fix bug"
+ },
+ {
+  "start": 808.4,
+  "duration": 3.0,
+  "text": "found while testing with Claude"
+ },
+ {
+  "start": 809.839,
+  "duration": 3.321,
+  "text": "Capybara. And I was like, \"Huh, that's"
+ },
+ {
+  "start": 811.4,
+  "duration": 4.24,
+  "text": "interesting.\" Clearly they are using"
+ },
+ {
+  "start": 813.16,
+  "duration": 3.48,
+  "text": "Capybara internally and I have to ask,"
+ },
+ {
+  "start": 815.64,
+  "duration": 2.92,
+  "text": "is this the reason why they've been"
+ },
+ {
+  "start": 816.64,
+  "duration": 4.36,
+  "text": "shipping product features so quickly?"
+ },
+ {
+  "start": 818.56,
+  "duration": 3.64,
+  "text": "Are they using this god tier model that"
+ },
+ {
+  "start": 821.0,
+  "duration": 3.24,
+  "text": "they have internally that they've been"
+ },
+ {
+  "start": 822.2,
+  "duration": 4.6,
+  "text": "teasing that costs a tremendous amount"
+ },
+ {
+  "start": 824.24,
+  "duration": 4.64,
+  "text": "of dollars per token and they're using"
+ },
+ {
+  "start": 826.8,
+  "duration": 3.44,
+  "text": "that to actually just build the code,"
+ },
+ {
+  "start": 828.88,
+  "duration": 2.72,
+  "text": "review the code and then publish it"
+ },
+ {
+  "start": 830.24,
+  "duration": 2.68,
+  "text": "faster than everyone else. It seems like"
+ },
+ {
+  "start": 831.6,
+  "duration": 3.56,
+  "text": "that's possible in this case. I mean in"
+ },
+ {
+  "start": 832.92,
+  "duration": 4.88,
+  "text": "the words of Boris Chen, the founder of"
+ },
+ {
+  "start": 835.16,
+  "duration": 5.8,
+  "text": "Claude code, he said uh a couple weeks"
+ },
+ {
+  "start": 837.8,
+  "duration": 5.68,
+  "text": "ago, \"Can confirm Claude code is 100%"
+ },
+ {
+  "start": 840.96,
+  "duration": 5.6,
+  "text": "written by Claude code.\" So we know that"
+ },
+ {
+  "start": 843.48,
+  "duration": 4.72,
+  "text": "the AIs are building the AIs. Um I think"
+ },
+ {
+  "start": 846.56,
+  "duration": 3.84,
+  "text": "OpenAI is doing the similar thing with"
+ },
+ {
+  "start": 848.2,
+  "duration": 4.2,
+  "text": "Codex and that is the reason why these"
+ },
+ {
+  "start": 850.4,
+  "duration": 4.4,
+  "text": "teams have been able to ship so quickly."
+ },
+ {
+  "start": 852.4,
+  "duration": 4.12,
+  "text": "Now I wish I had a tin foil hat nearby"
+ },
+ {
+  "start": 854.8,
+  "duration": 2.96,
+  "text": "because I have a conspiracy mode Josh"
+ },
+ {
+  "start": 856.52,
+  "duration": 2.84,
+  "text": "which is"
+ },
+ {
+  "start": 857.76,
+  "duration": 2.88,
+  "text": "these AI models might be leaking"
+ },
+ {
+  "start": 859.36,
+  "duration": 3.88,
+  "text": "themselves and it may not be the"
+ },
+ {
+  "start": 860.64,
+  "duration": 4.6,
+  "text": "Anthropic engineers. Yeah. I know that"
+ },
+ {
+  "start": 863.24,
+  "duration": 3.76,
+  "text": "sounds insane but [laughter]"
+ },
+ {
+  "start": 865.24,
+  "duration": 3.56,
+  "text": "I don't think it's unlikely. I'm going"
+ },
+ {
+  "start": 867.0,
+  "duration": 4.56,
+  "text": "to put it at like maybe a 5 to 10%"
+ },
+ {
+  "start": 868.8,
+  "duration": 4.32,
+  "text": "chance but the point is there are a"
+ },
+ {
+  "start": 871.56,
+  "duration": 4.36,
+  "text": "bunch of new models being released by"
+ },
+ {
+  "start": 873.12,
+  "duration": 4.44,
+  "text": "Anthropic coming up soon. We mentioned"
+ },
+ {
+  "start": 875.92,
+  "duration": 3.48,
+  "text": "Capybara, we mentioned Mythos which is"
+ },
+ {
+  "start": 877.56,
+  "duration": 4.519,
+  "text": "meant to be these big huge models"
+ },
+ {
+  "start": 879.4,
+  "duration": 5.6,
+  "text": "trained on 5 to 10 trillion parameters"
+ },
+ {
+  "start": 882.079,
+  "duration": 4.76,
+  "text": "which is like a 3x increase in the size"
+ },
+ {
+  "start": 885.0,
+  "duration": 3.32,
+  "text": "that we already are seeing and using"
+ },
+ {
+  "start": 886.839,
+  "duration": 3.321,
+  "text": "with the models today. It's going to be"
+ },
+ {
+  "start": 888.32,
+  "duration": 3.44,
+  "text": "an absolute beast of a model. Apparently"
+ },
+ {
+  "start": 890.16,
+  "duration": 3.16,
+  "text": "it's a cybersecurity risk which is"
+ },
+ {
+  "start": 891.76,
+  "duration": 2.68,
+  "text": "incredibly ironic because all of"
+ },
+ {
+  "start": 893.32,
+  "duration": 4.96,
+  "text": "Anthropic's stuff is getting leaked"
+ },
+ {
+  "start": 894.44,
+  "duration": 5.32,
+  "text": "right now. But also Claude Opus 4.7 and"
+ },
+ {
+  "start": 898.28,
+  "duration": 2.799,
+  "text": "Sonnet 4.8. So we're going to get"
+ },
+ {
+  "start": 899.76,
+  "duration": 3.68,
+  "text": "versioned upgrades of the existing"
+ },
+ {
+  "start": 901.079,
+  "duration": 4.641,
+  "text": "models that we're having already. So my"
+ },
+ {
+  "start": 903.44,
+  "duration": 3.88,
+  "text": "one question is when are these models"
+ },
+ {
+  "start": 905.72,
+  "duration": 3.92,
+  "text": "going to get released cuz I need to get"
+ },
+ {
+  "start": 907.32,
+  "duration": 4.28,
+  "text": "my hands on them. Number two, will it"
+ },
+ {
+  "start": 909.64,
+  "duration": 3.56,
+  "text": "cause my entire laptop to get hacked? I"
+ },
+ {
+  "start": 911.6,
+  "duration": 3.479,
+  "text": "don't know. So there's like a reputation"
+ },
+ {
+  "start": 913.2,
+  "duration": 3.72,
+  "text": "risk going on right now as well as I"
+ },
+ {
+  "start": 915.079,
+  "duration": 4.161,
+  "text": "want to use the actual thing."
+ },
+ {
+  "start": 916.92,
+  "duration": 3.64,
+  "text": "Well, you also mentioned the security"
+ },
+ {
+  "start": 919.24,
+  "duration": 3.16,
+  "text": "part of this and I think it's worth"
+ },
+ {
+  "start": 920.56,
+  "duration": 4.72,
+  "text": "noting that there has been an increased"
+ },
+ {
+  "start": 922.4,
+  "duration": 5.8,
+  "text": "cadence in security issues recently and"
+ },
+ {
+  "start": 925.28,
+  "duration": 4.799,
+  "text": "leaks and exploits and hacks. And I know"
+ },
+ {
+  "start": 928.2,
+  "duration": 3.56,
+  "text": "they happen all the time but I can't"
+ },
+ {
+  "start": 930.079,
+  "duration": 3.281,
+  "text": "like there is some sort of correlation"
+ },
+ {
+  "start": 931.76,
+  "duration": 3.28,
+  "text": "happening here between models getting"
+ },
+ {
+  "start": 933.36,
+  "duration": 3.28,
+  "text": "smarter and exploits. I mean we yeah, we"
+ },
+ {
+  "start": 935.04,
+  "duration": 2.76,
+  "text": "have this post on screen here which"
+ },
+ {
+  "start": 936.64,
+  "duration": 3.04,
+  "text": "summarizes it in a great way. It says"
+ },
+ {
+  "start": 937.8,
+  "duration": 3.8,
+  "text": "this week in security, there is what is"
+ },
+ {
+  "start": 939.68,
+  "duration": 4.6,
+  "text": "that? Six different exploits that"
+ },
+ {
+  "start": 941.6,
+  "duration": 6.28,
+  "text": "happened um and pretty serious ones too."
+ },
+ {
+  "start": 944.28,
+  "duration": 5.48,
+  "text": "Axios which is a NPM supply chain hack"
+ },
+ {
+  "start": 947.88,
+  "duration": 4.199,
+  "text": "that affects like many many millions of"
+ },
+ {
+  "start": 949.76,
+  "duration": 3.84,
+  "text": "projects and applications and if you've"
+ },
+ {
+  "start": 952.079,
+  "duration": 3.721,
+  "text": "ever vibe coded anything, chances are"
+ },
+ {
+  "start": 953.6,
+  "duration": 4.72,
+  "text": "you use that dependency. Um"
+ },
+ {
+  "start": 955.8,
+  "duration": 4.64,
+  "text": "OpenAI Codex had a command injection via"
+ },
+ {
+  "start": 958.32,
+  "duration": 3.88,
+  "text": "GitHub branch. There's a terabyte data"
+ },
+ {
+  "start": 960.44,
+  "duration": 3.6,
+  "text": "leak from Mercor and this doesn't even"
+ },
+ {
+  "start": 962.2,
+  "duration": 3.68,
+  "text": "include the leak from today which is"
+ },
+ {
+  "start": 964.04,
+  "duration": 5.919,
+  "text": "Claude code. So there is this increasing"
+ },
+ {
+  "start": 965.88,
+  "duration": 6.28,
+  "text": "cadence of leaks and exploits and you"
+ },
+ {
+  "start": 969.959,
+  "duration": 4.201,
+  "text": "got to ask the question is like if"
+ },
+ {
+  "start": 972.16,
+  "duration": 5.0,
+  "text": "Anthropic internally is using these"
+ },
+ {
+  "start": 974.16,
+  "duration": 5.24,
+  "text": "tools um who else has access to tools"
+ },
+ {
+  "start": 977.16,
+  "duration": 4.52,
+  "text": "this powerful? What can they be used"
+ },
+ {
+  "start": 979.4,
+  "duration": 4.48,
+  "text": "for? Are they actually responsible for"
+ },
+ {
+  "start": 981.68,
+  "duration": 4.68,
+  "text": "any of this or is this just a random"
+ },
+ {
+  "start": 983.88,
+  "duration": 5.0,
+  "text": "correlation that's happening? I I"
+ },
+ {
+  "start": 986.36,
+  "duration": 5.88,
+  "text": "I don't know. I I think my main concern"
+ },
+ {
+  "start": 988.88,
+  "duration": 5.04,
+  "text": "is that uh malicious scenario that you"
+ },
+ {
+  "start": 992.24,
+  "duration": 3.8,
+  "text": "described where people are accessing"
+ },
+ {
+  "start": 993.92,
+  "duration": 4.12,
+  "text": "this tool but using it for bad purposes"
+ },
+ {
+  "start": 996.04,
+  "duration": 3.56,
+  "text": "is already happening. It's coming in the"
+ },
+ {
+  "start": 998.04,
+  "duration": 4.08,
+  "text": "form of prompt injections. Like like"
+ },
+ {
+  "start": 999.6,
+  "duration": 4.44,
+  "text": "look, there are six hacks that happened"
+ },
+ {
+  "start": 1002.12,
+  "duration": 4.52,
+  "text": "this week alone and it's only been like"
+ },
+ {
+  "start": 1004.04,
+  "duration": 5.44,
+  "text": "two to three days. Um I wonder if that"
+ },
+ {
+  "start": 1006.64,
+  "duration": 4.6,
+  "text": "increased cadence is based off of people"
+ },
+ {
+  "start": 1009.48,
+  "duration": 4.56,
+  "text": "being able to get access to intelligent"
+ },
+ {
+  "start": 1011.24,
+  "duration": 4.76,
+  "text": "AI models like this and finding uh flaws"
+ },
+ {
+  "start": 1014.04,
+  "duration": 3.24,
+  "text": "or bugs in open-source code and being"
+ },
+ {
+  "start": 1016.0,
+  "duration": 3.0,
+  "text": "able to exploit them, right? You've got"
+ },
+ {
+  "start": 1017.28,
+  "duration": 3.799,
+  "text": "a bunch of people, millions of people"
+ },
+ {
+  "start": 1019.0,
+  "duration": 3.32,
+  "text": "every day logging on vibe coding apps"
+ },
+ {
+  "start": 1021.079,
+  "duration": 3.36,
+  "text": "who have never coded in their entire"
+ },
+ {
+  "start": 1022.32,
+  "duration": 3.4,
+  "text": "lives. Me included, right? I don't know"
+ },
+ {
+  "start": 1024.439,
+  "duration": 3.081,
+  "text": "what's being installed on my laptop. I"
+ },
+ {
+  "start": 1025.72,
+  "duration": 4.4,
+  "text": "don't know what data is being leaked. So"
+ },
+ {
+  "start": 1027.52,
+  "duration": 4.0,
+  "text": "I could imagine that things like that is"
+ },
+ {
+  "start": 1030.12,
+  "duration": 3.839,
+  "text": "happening but the question I have for"
+ },
+ {
+  "start": 1031.52,
+  "duration": 4.319,
+  "text": "you Josh is does this matter for"
+ },
+ {
+  "start": 1033.959,
+  "duration": 3.24,
+  "text": "Anthropic specifically? Is this a major"
+ },
+ {
+  "start": 1035.839,
+  "duration": 3.401,
+  "text": "blow for them? Do you think they lose"
+ },
+ {
+  "start": 1037.199,
+  "duration": 3.601,
+  "text": "valuation based off of this or do you"
+ },
+ {
+  "start": 1039.24,
+  "duration": 4.0,
+  "text": "think this gets solved in a version"
+ },
+ {
+  "start": 1040.8,
+  "duration": 4.12,
+  "text": "update? Well, this this is tough because"
+ },
+ {
+  "start": 1043.24,
+  "duration": 3.88,
+  "text": "this does sting, right? Like this is a"
+ },
+ {
+  "start": 1044.92,
+  "duration": 3.72,
+  "text": "massive IP leak and this is a"
+ },
+ {
+  "start": 1047.12,
+  "duration": 2.52,
+  "text": "competitive advantage that they're now"
+ },
+ {
+  "start": 1048.64,
+  "duration": 1.12,
+  "text": "losing."
+ },
+ {
+  "start": 1049.64,
+  "duration": 2.36,
+  "text": "Yeah."
+ },
+ {
+  "start": 1049.76,
+  "duration": 5.08,
+  "text": ">> How much of a value loss is it? Probably"
+ },
+ {
+  "start": 1052.0,
+  "duration": 5.36,
+  "text": "not crazy high. I mean the magic is in"
+ },
+ {
+  "start": 1054.84,
+  "duration": 4.2,
+  "text": "the model. The magic is in the Claude"
+ },
+ {
+  "start": 1057.36,
+  "duration": 3.48,
+  "text": "model itself, those weights. You can"
+ },
+ {
+  "start": 1059.04,
+  "duration": 3.28,
+  "text": "copy the CLI architecture, you can study"
+ },
+ {
+  "start": 1060.84,
+  "duration": 4.2,
+  "text": "the engineering but you can't actually"
+ },
+ {
+  "start": 1062.32,
+  "duration": 4.359,
+  "text": "replicate what Claude can do. So they"
+ },
+ {
+  "start": 1065.04,
+  "duration": 3.4,
+  "text": "still have this massive advantage and"
+ },
+ {
+  "start": 1066.679,
+  "duration": 3.801,
+  "text": "even though it's embarrassing and even"
+ },
+ {
+  "start": 1068.44,
+  "duration": 4.12,
+  "text": "though it's a really strong leak in"
+ },
+ {
+  "start": 1070.48,
+  "duration": 4.68,
+  "text": "which I am if I'm one of these Chinese"
+ },
+ {
+  "start": 1072.56,
+  "duration": 4.32,
+  "text": "models right now, I am forking this,"
+ },
+ {
+  "start": 1075.16,
+  "duration": 2.32,
+  "text": "cloning it, I'm dropping my intelligence"
+ },
+ {
+  "start": 1076.88,
+  "duration": 1.4,
+  "text": "in there. You don't need to steal"
+ },
+ {
+  "start": 1077.48,
+  "duration": 1.88,
+  "text": "anymore. That's it. You don't need to"
+ },
+ {
+  "start": 1078.28,
+  "duration": 2.44,
+  "text": "steal anymore."
+ },
+ {
+  "start": 1079.36,
+  "duration": 2.72,
+  "text": "Well, yeah, you could just you just take"
+ },
+ {
+  "start": 1080.72,
+  "duration": 3.4,
+  "text": "the code base. You take the harness. You"
+ },
+ {
+  "start": 1082.08,
+  "duration": 4.16,
+  "text": "put your model in and suddenly you have"
+ },
+ {
+  "start": 1084.12,
+  "duration": 3.559,
+  "text": "a Claude code software with your own"
+ },
+ {
+  "start": 1086.24,
+  "duration": 3.12,
+  "text": "brain attached to it and that's"
+ },
+ {
+  "start": 1087.679,
+  "duration": 3.641,
+  "text": "powerful. So in that case it hurts"
+ },
+ {
+  "start": 1089.36,
+  "duration": 3.8,
+  "text": "because now people know if there are any"
+ },
+ {
+  "start": 1091.32,
+  "duration": 3.48,
+  "text": "secrets in how the software was run, how"
+ },
+ {
+  "start": 1093.16,
+  "duration": 4.68,
+  "text": "the architecture worked, they now have"
+ },
+ {
+  "start": 1094.8,
+  "duration": 5.08,
+  "text": "that in full clean plain text. But it"
+ },
+ {
+  "start": 1097.84,
+  "duration": 3.68,
+  "text": "doesn't hurt them in the sense that they"
+ },
+ {
+  "start": 1099.88,
+  "duration": 3.799,
+  "text": "aren't going to they're going to lose"
+ },
+ {
+  "start": 1101.52,
+  "duration": 3.48,
+  "text": "customers over this because the magic is"
+ },
+ {
+  "start": 1103.679,
+  "duration": 3.921,
+  "text": "in that proprietary software, those"
+ },
+ {
+  "start": 1105.0,
+  "duration": 4.84,
+  "text": "model weights. Those are not leaked. Um"
+ },
+ {
+  "start": 1107.6,
+  "duration": 4.76,
+  "text": "it's just the Claude code software. It's"
+ },
+ {
+  "start": 1109.84,
+  "duration": 4.56,
+  "text": "just that command line interface and"
+ },
+ {
+  "start": 1112.36,
+  "duration": 3.68,
+  "text": "aside from that, I think it's more"
+ },
+ {
+  "start": 1114.4,
+  "duration": 3.4,
+  "text": "interesting for the public just to kind"
+ },
+ {
+  "start": 1116.04,
+  "duration": 3.28,
+  "text": "of get access to the road map and be"
+ },
+ {
+  "start": 1117.8,
+  "duration": 3.72,
+  "text": "able to play with the code themselves"
+ },
+ {
+  "start": 1119.32,
+  "duration": 4.08,
+  "text": "versus actually damaging for"
+ },
+ {
+  "start": 1121.52,
+  "duration": 4.96,
+  "text": "the brand's valuation but certainly for"
+ },
+ {
+  "start": 1123.4,
+  "duration": 5.36,
+  "text": "the brand image, it's not a good look."
+ },
+ {
+  "start": 1126.48,
+  "duration": 4.12,
+  "text": "Yeah, I I agree with pretty much your"
+ },
+ {
+  "start": 1128.76,
+  "duration": 4.12,
+  "text": "entire take. I'm I'm thinking about the"
+ },
+ {
+  "start": 1130.6,
+  "duration": 5.28,
+  "text": "number of PhDs that Anthropic has hired"
+ },
+ {
+  "start": 1132.88,
+  "duration": 4.96,
+  "text": "on their security AI team. Um I remember"
+ },
+ {
+  "start": 1135.88,
+  "duration": 3.72,
+  "text": "their release from I think it was about"
+ },
+ {
+  "start": 1137.84,
+  "duration": 3.76,
+  "text": "a month and a half ago and we said this"
+ },
+ {
+  "start": 1139.6,
+  "duration": 4.48,
+  "text": "on the previous episode where they had"
+ },
+ {
+  "start": 1141.6,
+  "duration": 4.16,
+  "text": "Claude Opus 4.6 discover 500 zero-day"
+ },
+ {
+  "start": 1144.08,
+  "duration": 3.76,
+  "text": "vulnerabilities. So it was all looking"
+ },
+ {
+  "start": 1145.76,
+  "duration": 4.159,
+  "text": "really good. I wish they'd applied it to"
+ },
+ {
+  "start": 1147.84,
+  "duration": 4.04,
+  "text": "their own model and their own website"
+ },
+ {
+  "start": 1149.919,
+  "duration": 3.641,
+  "text": "and their own APIs. So it sucks that"
+ },
+ {
+  "start": 1151.88,
+  "duration": 3.52,
+  "text": "that's happened. I do think they'll get"
+ },
+ {
+  "start": 1153.56,
+  "duration": 3.88,
+  "text": "over it but they'll need to do some"
+ },
+ {
+  "start": 1155.4,
+  "duration": 3.6,
+  "text": "damage control at this point."
+ },
+ {
+  "start": 1157.44,
+  "duration": 4.04,
+  "text": "The other major thing is like"
+ },
+ {
+  "start": 1159.0,
+  "duration": 4.72,
+  "text": "reputationally, Anthropic has just come"
+ },
+ {
+  "start": 1161.48,
+  "duration": 4.08,
+  "text": "out of a pretty"
+ },
+ {
+  "start": 1163.72,
+  "duration": 3.8,
+  "text": "uh rocky couple of weeks, right? They"
+ },
+ {
+  "start": 1165.56,
+  "duration": 3.44,
+  "text": "had the whole blacklisting thing from"
+ },
+ {
+  "start": 1167.52,
+  "duration": 3.159,
+  "text": "the US government and the Pentagon which"
+ },
+ {
+  "start": 1169.0,
+  "duration": 3.64,
+  "text": "I believe is still there."
+ },
+ {
+  "start": 1170.679,
+  "duration": 3.681,
+  "text": "And so it's not a good look where their"
+ },
+ {
+  "start": 1172.64,
+  "duration": 3.96,
+  "text": "model which was being used for military"
+ },
+ {
+  "start": 1174.36,
+  "duration": 4.0,
+  "text": "operations is now getting leaked for"
+ },
+ {
+  "start": 1176.6,
+  "duration": 3.36,
+  "text": "other different purposes."
+ },
+ {
+  "start": 1178.36,
+  "duration": 3.799,
+  "text": "That being said, I think they're going"
+ },
+ {
+  "start": 1179.96,
+  "duration": 3.719,
+  "text": "to get over it. I think this is amazing"
+ },
+ {
+  "start": 1182.159,
+  "duration": 3.841,
+  "text": "for us and for the open-source community"
+ },
+ {
+  "start": 1183.679,
+  "duration": 4.361,
+  "text": "who now get access to the entire system"
+ },
+ {
+  "start": 1186.0,
+  "duration": 4.64,
+  "text": "prompt of Claude code, its architecture"
+ },
+ {
+  "start": 1188.04,
+  "duration": 4.36,
+  "text": "design and can plug in their own models"
+ },
+ {
+  "start": 1190.64,
+  "duration": 3.56,
+  "text": "for free. And yeah, now we have a better"
+ },
+ {
+  "start": 1192.4,
+  "duration": 3.32,
+  "text": "idea of Anthropic's product roadmap. I'm"
+ },
+ {
+  "start": 1194.2,
+  "duration": 2.36,
+  "text": "excited to see these 20 features launch"
+ },
+ {
+  "start": 1195.72,
+  "duration": 2.6,
+  "text": "soon."
+ },
+ {
+  "start": 1196.56,
+  "duration": 3.32,
+  "text": "Yeah, it's a big leak. I mean, I think"
+ },
+ {
+  "start": 1198.32,
+  "duration": 3.28,
+  "text": "it's it's fun for everyone who's an"
+ },
+ {
+  "start": 1199.88,
+  "duration": 4.44,
+  "text": "observer. Thank you, Anthropic, for"
+ },
+ {
+  "start": 1201.6,
+  "duration": 4.36,
+  "text": "being more open source than ever. I hope"
+ },
+ {
+  "start": 1204.32,
+  "duration": 3.48,
+  "text": "that they're able to start using this"
+ },
+ {
+  "start": 1205.96,
+  "duration": 3.4,
+  "text": "new copy bar model to actually, you"
+ },
+ {
+  "start": 1207.8,
+  "duration": 2.92,
+  "text": "know, check these publications, make"
+ },
+ {
+  "start": 1209.36,
+  "duration": 2.96,
+  "text": "sure this doesn't happen because it's"
+ },
+ {
+  "start": 1210.72,
+  "duration": 4.08,
+  "text": "amazing. They have so much intelligence,"
+ },
+ {
+  "start": 1212.32,
+  "duration": 4.44,
+  "text": "but it's so spiky. Clearly, an"
+ },
+ {
+  "start": 1214.8,
+  "duration": 4.04,
+  "text": "all-knowing AI applied to the entire"
+ },
+ {
+  "start": 1216.76,
+  "duration": 4.12,
+  "text": "stack would never have let this slide,"
+ },
+ {
+  "start": 1218.84,
+  "duration": 3.68,
+  "text": "but clearly it's not applied everywhere."
+ },
+ {
+  "start": 1220.88,
+  "duration": 3.8,
+  "text": "It's also raising a lot of questions"
+ },
+ {
+  "start": 1222.52,
+  "duration": 4.64,
+  "text": "about, well, Anthropic is like the"
+ },
+ {
+  "start": 1224.68,
+  "duration": 4.2,
+  "text": "alignment team, but now they are the"
+ },
+ {
+  "start": 1227.16,
+  "duration": 3.64,
+  "text": "ones who are going to determine who gets"
+ },
+ {
+  "start": 1228.88,
+  "duration": 4.0,
+  "text": "the power of this new model, and they're"
+ },
+ {
+  "start": 1230.8,
+  "duration": 4.36,
+  "text": "doing it in a very like private, closed"
+ },
+ {
+  "start": 1232.88,
+  "duration": 4.04,
+  "text": "way, and they're using internally, and"
+ },
+ {
+  "start": 1235.16,
+  "duration": 4.24,
+  "text": "it creates a lot of these interesting"
+ },
+ {
+  "start": 1236.92,
+  "duration": 4.64,
+  "text": "problems to look out for. But, in terms"
+ },
+ {
+  "start": 1239.4,
+  "duration": 3.8,
+  "text": "of the leak today, that's the news. It"
+ },
+ {
+  "start": 1241.56,
+  "duration": 3.6,
+  "text": "was a big leak. I can't believe that"
+ },
+ {
+  "start": 1243.2,
+  "duration": 3.12,
+  "text": "actually happened. Like, I woke up this"
+ },
+ {
+  "start": 1245.16,
+  "duration": 3.12,
+  "text": "morning and I read the news and I was"
+ },
+ {
+  "start": 1246.32,
+  "duration": 4.0,
+  "text": "like, no. Surely, there must be wrong."
+ },
+ {
+  "start": 1248.28,
+  "duration": 3.6,
+  "text": "Like, this is hyperbolic, but no. The"
+ },
+ {
+  "start": 1250.32,
+  "duration": 3.12,
+  "text": "the entirety It's all there. You can go"
+ },
+ {
+  "start": 1251.88,
+  "duration": 2.84,
+  "text": "and read it. It's on GitHub. And it's"
+ },
+ {
+  "start": 1253.44,
+  "duration": 2.96,
+  "text": "funny because they're actually actively"
+ },
+ {
+  "start": 1254.72,
+  "duration": 4.12,
+  "text": "trying to take down the repos that"
+ },
+ {
+  "start": 1256.4,
+  "duration": 4.08,
+  "text": "forked the code. But, some guy rewrote"
+ },
+ {
+  "start": 1258.84,
+  "duration": 2.68,
+  "text": "the entire thing in Python this morning"
+ },
+ {
+  "start": 1260.48,
+  "duration": 2.68,
+  "text": "because you could just do that in a"
+ },
+ {
+  "start": 1261.52,
+  "duration": 3.8,
+  "text": "single prompt, and now you can't because"
+ },
+ {
+  "start": 1263.16,
+  "duration": 4.64,
+  "text": "the code is slightly different. So,"
+ },
+ {
+  "start": 1265.32,
+  "duration": 5.08,
+  "text": "it is interesting, noteworthy, crazy,"
+ },
+ {
+  "start": 1267.8,
+  "duration": 4.52,
+  "text": "scary, exciting. I'm stoked to get a"
+ },
+ {
+  "start": 1270.4,
+  "duration": 3.12,
+  "text": "buddy. I think the the prompt for"
+ },
+ {
+  "start": 1272.32,
+  "duration": 2.52,
+  "text": "today's comment section could be like,"
+ },
+ {
+  "start": 1273.52,
+  "duration": 2.8,
+  "text": "hey, what what feature are you most"
+ },
+ {
+  "start": 1274.84,
+  "duration": 3.32,
+  "text": "excited about? For me, it's the buddy. I"
+ },
+ {
+  "start": 1276.32,
+  "duration": 3.4,
+  "text": "want a little pal that sits in my cloud"
+ },
+ {
+  "start": 1278.16,
+  "duration": 3.24,
+  "text": "code all the time that I could level up,"
+ },
+ {
+  "start": 1279.72,
+  "duration": 2.84,
+  "text": "get There's like a shiny feature."
+ },
+ {
+  "start": 1281.4,
+  "duration": 3.08,
+  "text": "There's rarity. They're like trading"
+ },
+ {
+  "start": 1282.56,
+  "duration": 3.0,
+  "text": "cards. I don't know. It could be cool."
+ },
+ {
+  "start": 1284.48,
+  "duration": 2.16,
+  "text": "I'm looking forward to it. But yeah, I"
+ },
+ {
+  "start": 1285.56,
+  "duration": 3.16,
+  "text": "think that's that's the leak today."
+ },
+ {
+  "start": 1286.64,
+  "duration": 3.64,
+  "text": "That's the episode. Yeah, that's it. Um"
+ },
+ {
+  "start": 1288.72,
+  "duration": 3.92,
+  "text": "thank you guys so much for listening."
+ },
+ {
+  "start": 1290.28,
+  "duration": 3.4,
+  "text": "There are thousands and thousands of you"
+ },
+ {
+  "start": 1292.64,
+  "duration": 3.0,
+  "text": "over the last couple of months that have"
+ },
+ {
+  "start": 1293.68,
+  "duration": 3.52,
+  "text": "joined us in subscribing, turning on"
+ },
+ {
+  "start": 1295.64,
+  "duration": 2.88,
+  "text": "notifications. If you aren't one of"
+ },
+ {
+  "start": 1297.2,
+  "duration": 3.0,
+  "text": "those people that I just described,"
+ },
+ {
+  "start": 1298.52,
+  "duration": 3.44,
+  "text": "please do so. Wherever you're listening"
+ },
+ {
+  "start": 1300.2,
+  "duration": 3.52,
+  "text": "or watching us, Spotify, Apple Music,"
+ },
+ {
+  "start": 1301.96,
+  "duration": 3.12,
+  "text": "YouTube, it means the world and helps us"
+ },
+ {
+  "start": 1303.72,
+  "duration": 3.44,
+  "text": "out a bunch if you subscribe and turn"
+ },
+ {
+  "start": 1305.08,
+  "duration": 4.68,
+  "text": "off turn on notifications. We also have"
+ },
+ {
+  "start": 1307.16,
+  "duration": 5.04,
+  "text": "a newsletter going out twice a week to"
+ },
+ {
+  "start": 1309.76,
+  "duration": 4.28,
+  "text": "150,000 people um that read our stuff"
+ },
+ {
+  "start": 1312.2,
+  "duration": 4.0,
+  "text": "twice a week. We have a long-form essay"
+ },
+ {
+  "start": 1314.04,
+  "duration": 3.12,
+  "text": "which goes out, I believe, today. As"
+ },
+ {
+  "start": 1316.2,
+  "duration": 1.52,
+  "text": "you're listening to this episode, go"
+ },
+ {
+  "start": 1317.16,
+  "duration": 2.519,
+  "text": "check it out."
+ },
+ {
+  "start": 1317.72,
+  "duration": 3.44,
+  "text": ">> go write that right now. Yeah, exactly."
+ },
+ {
+  "start": 1319.679,
+  "duration": 3.961,
+  "text": "Yeah. Thank you, Paul Sztorc, for"
+ },
+ {
+  "start": 1321.16,
+  "duration": 4.68,
+  "text": "writing this right now. Um and uh we"
+ },
+ {
+  "start": 1323.64,
+  "duration": 3.76,
+  "text": "also have the five daily highlights or"
+ },
+ {
+  "start": 1325.84,
+  "duration": 4.08,
+  "text": "weekly highlights, rather, which will"
+ },
+ {
+  "start": 1327.4,
+  "duration": 4.885,
+  "text": "give you the top AI news and frontier"
+ },
+ {
+  "start": 1329.92,
+  "duration": 2.4,
+  "text": "tech news um on Fridays."
+ },
+ {
+  "start": 1332.285,
+  "duration": 1.675,
+  "text": ">> [music]"
+ },
+ {
+  "start": 1332.32,
+  "duration": 4.55,
+  "text": ">> So, sign up to both of those things, and"
+ },
+ {
+  "start": 1333.96,
+  "duration": 4.93,
+  "text": "we will see you on the next one."
+ },
+ {
+  "start": 1336.87,
+  "duration": 2.02,
+  "text": ">> [music]"
+ },
+ {
+  "start": 1342.11,
+  "duration": 2.02,
+  "text": "[music]"
+ }
+]

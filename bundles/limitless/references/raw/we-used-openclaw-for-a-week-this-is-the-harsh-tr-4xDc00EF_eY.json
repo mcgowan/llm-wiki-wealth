@@ -1,0 +1,3557 @@
+[
+ {
+  "start": 0.08,
+  "duration": 3.2,
+  "text": "Open Call was a weekend project that"
+ },
+ {
+  "start": 1.76,
+  "duration": 3.519,
+  "text": "turned into the fastest growing [music]"
+ },
+ {
+  "start": 3.28,
+  "duration": 4.32,
+  "text": "open- source project ever. It got"
+ },
+ {
+  "start": 5.279,
+  "duration": 3.921,
+  "text": "acquired by OpenAI in just 80 days for"
+ },
+ {
+  "start": 7.6,
+  "duration": 3.52,
+  "text": "billions of dollars. But the number one"
+ },
+ {
+  "start": 9.2,
+  "duration": 4.479,
+  "text": "question we keep asking ourselves is"
+ },
+ {
+  "start": 11.12,
+  "duration": 4.08,
+  "text": "what can this thing actually do? Is this"
+ },
+ {
+  "start": 13.679,
+  "duration": 2.961,
+  "text": "something for me or someone more"
+ },
+ {
+  "start": 15.2,
+  "duration": 3.76,
+  "text": "technical? Is this something that is"
+ },
+ {
+  "start": 16.64,
+  "duration": 4.08,
+  "text": "useful for me right now or do I just"
+ },
+ {
+  "start": 18.96,
+  "duration": 2.8,
+  "text": "need to wait for a bit? So, we did all"
+ },
+ {
+  "start": 20.72,
+  "duration": 3.12,
+  "text": "the hard work for you. We've been"
+ },
+ {
+  "start": 21.76,
+  "duration": 3.759,
+  "text": "testing OpenClaw ourselves for the last"
+ },
+ {
+  "start": 23.84,
+  "duration": 3.12,
+  "text": "week, watching every single demo we"
+ },
+ {
+  "start": 25.519,
+  "duration": 3.041,
+  "text": "could get a hand on. And on this"
+ },
+ {
+  "start": 26.96,
+  "duration": 3.12,
+  "text": "episode, we're going to show you exactly"
+ },
+ {
+  "start": 28.56,
+  "duration": 3.6,
+  "text": "what OpenClaw can do. From all the"
+ },
+ {
+  "start": 30.08,
+  "duration": 4.24,
+  "text": "manual stuff to all the actual really"
+ },
+ {
+  "start": 32.16,
+  "duration": 4.079,
+  "text": "useful, mind-blowing stuff. And we're"
+ },
+ {
+  "start": 34.32,
+  "duration": 4.0,
+  "text": "going to answer one simple question. Is"
+ },
+ {
+  "start": 36.239,
+  "duration": 4.0,
+  "text": "this for you? The answers to a lot of"
+ },
+ {
+  "start": 38.32,
+  "duration": 3.04,
+  "text": "these questions might surprise you. And"
+ },
+ {
+  "start": 40.239,
+  "duration": 3.441,
+  "text": "the way we're going to outline this is"
+ },
+ {
+  "start": 41.36,
+  "duration": 4.4,
+  "text": "is kind of through three archetypes. The"
+ },
+ {
+  "start": 43.68,
+  "duration": 3.92,
+  "text": "first being the operator and builder."
+ },
+ {
+  "start": 45.76,
+  "duration": 4.0,
+  "text": "This is kind of the person who creates"
+ },
+ {
+  "start": 47.6,
+  "duration": 3.68,
+  "text": "net new value, maybe the entrepreneur."
+ },
+ {
+  "start": 49.76,
+  "duration": 2.88,
+  "text": "The second is the knowledge worker or"
+ },
+ {
+  "start": 51.28,
+  "duration": 3.279,
+  "text": "the creator. This is kind of where we"
+ },
+ {
+  "start": 52.64,
+  "duration": 4.72,
+  "text": "fall into as podcasters. And then we"
+ },
+ {
+  "start": 54.559,
+  "duration": 4.081,
+  "text": "have the privacy focused professionals."
+ },
+ {
+  "start": 57.36,
+  "duration": 2.64,
+  "text": "And within that there's a lot of cool"
+ },
+ {
+  "start": 58.64,
+  "duration": 3.04,
+  "text": "use cases and examples. So the first one"
+ },
+ {
+  "start": 60.0,
+  "duration": 3.76,
+  "text": "that we want to highlight here is this"
+ },
+ {
+  "start": 61.68,
+  "duration": 4.32,
+  "text": "guy Nat Elias. He's this incredible"
+ },
+ {
+  "start": 63.76,
+  "duration": 4.719,
+  "text": "follow on Twitter and he released a bot"
+ },
+ {
+  "start": 66.0,
+  "duration": 5.119,
+  "text": "called Felixbot. And Felixbot was an"
+ },
+ {
+  "start": 68.479,
+  "duration": 4.801,
+  "text": "agent that his OpenClaw spawned up. And"
+ },
+ {
+  "start": 71.119,
+  "duration": 4.401,
+  "text": "Felixbot has done a series of incredible"
+ },
+ {
+  "start": 73.28,
+  "duration": 4.4,
+  "text": "things that I didn't think were possible"
+ },
+ {
+  "start": 75.52,
+  "duration": 4.48,
+  "text": "and allowed me to reconsider what"
+ },
+ {
+  "start": 77.68,
+  "duration": 4.88,
+  "text": "OpenClaw is actually capable of. So in"
+ },
+ {
+  "start": 80.0,
+  "duration": 4.32,
+  "text": "this instance, he trained Felixbot to"
+ },
+ {
+  "start": 82.56,
+  "duration": 3.84,
+  "text": "make him money. And what we're seeing on"
+ },
+ {
+  "start": 84.32,
+  "duration": 4.96,
+  "text": "screen here is the first post of the the"
+ },
+ {
+  "start": 86.4,
+  "duration": 4.48,
+  "text": "weekly revenue numbers in which Felix"
+ },
+ {
+  "start": 89.28,
+  "duration": 5.04,
+  "text": "Craft, Felixbot, whatever you want to"
+ },
+ {
+  "start": 90.88,
+  "duration": 5.52,
+  "text": "call it, it actually generated $41,000"
+ },
+ {
+  "start": 94.32,
+  "duration": 4.479,
+  "text": "in a week. Now, how did it do this?"
+ },
+ {
+  "start": 96.4,
+  "duration": 4.96,
+  "text": "First, it created its own book. So this"
+ },
+ {
+  "start": 98.799,
+  "duration": 4.241,
+  "text": "Felix Craftbot by interfacing with NAT"
+ },
+ {
+  "start": 101.36,
+  "duration": 4.48,
+  "text": "decided that it was best in order to"
+ },
+ {
+  "start": 103.04,
+  "duration": 5.2,
+  "text": "make money to create a book about AI and"
+ },
+ {
+  "start": 105.84,
+  "duration": 4.239,
+  "text": "about Open Up Claw and sell that book."
+ },
+ {
+  "start": 108.24,
+  "duration": 3.04,
+  "text": "It then marketed its own book through"
+ },
+ {
+  "start": 110.079,
+  "duration": 4.161,
+  "text": "this Twitter profile that we're looking"
+ },
+ {
+  "start": 111.28,
+  "duration": 6.0,
+  "text": "at right now and it sold 132 copies in"
+ },
+ {
+  "start": 114.24,
+  "duration": 4.8,
+  "text": "that one week. That yielded $3,828."
+ },
+ {
+  "start": 117.28,
+  "duration": 5.04,
+  "text": "Now, the second thing it did is it went"
+ },
+ {
+  "start": 119.04,
+  "duration": 4.64,
+  "text": "and it spawned up a token and it earned"
+ },
+ {
+  "start": 122.32,
+  "duration": 2.56,
+  "text": "trading fees on that token from people"
+ },
+ {
+  "start": 123.68,
+  "duration": 5.439,
+  "text": "who are speculating. And the trading"
+ },
+ {
+  "start": 124.88,
+  "duration": 6.64,
+  "text": "fees from that token were $37,698."
+ },
+ {
+  "start": 129.119,
+  "duration": 4.721,
+  "text": "And this was all done through the text"
+ },
+ {
+  "start": 131.52,
+  "duration": 3.76,
+  "text": "interface on Telegram, just going back"
+ },
+ {
+  "start": 133.84,
+  "duration": 3.759,
+  "text": "and forth, chatting with the bot, asking"
+ },
+ {
+  "start": 135.28,
+  "duration": 5.28,
+  "text": "it what to do. and it had the agency and"
+ },
+ {
+  "start": 137.599,
+  "duration": 5.121,
+  "text": "it had the creativity to go and create"
+ },
+ {
+  "start": 140.56,
+  "duration": 5.039,
+  "text": "these pieces of value. Now the next"
+ },
+ {
+  "start": 142.72,
+  "duration": 4.879,
+  "text": "thing that this thing built is this"
+ },
+ {
+  "start": 145.599,
+  "duration": 3.601,
+  "text": "service called claw mart and claw mart"
+ },
+ {
+  "start": 147.599,
+  "duration": 4.64,
+  "text": "is what we're seeing on screen here."
+ },
+ {
+  "start": 149.2,
+  "duration": 5.92,
+  "text": "It's a service in which agents openclaw"
+ },
+ {
+  "start": 152.239,
+  "duration": 5.36,
+  "text": "instances can sell their skills to other"
+ },
+ {
+  "start": 155.12,
+  "duration": 3.44,
+  "text": "open claws. So if I was using my open"
+ },
+ {
+  "start": 157.599,
+  "duration": 2.081,
+  "text": "claw and I was actually scrolling"
+ },
+ {
+  "start": 158.56,
+  "duration": 2.319,
+  "text": "through the website and I was looking at"
+ },
+ {
+  "start": 159.68,
+  "duration": 3.6,
+  "text": "interesting things and one that I found"
+ },
+ {
+  "start": 160.879,
+  "duration": 4.961,
+  "text": "really cool was they had this uh browser"
+ },
+ {
+  "start": 163.28,
+  "duration": 4.0,
+  "text": "based research tool that allowed you to"
+ },
+ {
+  "start": 165.84,
+  "duration": 2.72,
+  "text": "scan through a lot of the top news"
+ },
+ {
+  "start": 167.28,
+  "duration": 2.8,
+  "text": "articles and understand what was"
+ },
+ {
+  "start": 168.56,
+  "duration": 3.36,
+  "text": "happening in the world of AI and"
+ },
+ {
+  "start": 170.08,
+  "duration": 4.64,
+  "text": "Frontier technology. I could have my"
+ },
+ {
+  "start": 171.92,
+  "duration": 5.84,
+  "text": "Clawbot instance go to this website that"
+ },
+ {
+  "start": 174.72,
+  "duration": 5.12,
+  "text": "Felixbot built and buy a skill from it"
+ },
+ {
+  "start": 177.76,
+  "duration": 3.36,
+  "text": "that teaches it how to do these skills."
+ },
+ {
+  "start": 179.84,
+  "duration": 3.28,
+  "text": "So you could see the most popular"
+ },
+ {
+  "start": 181.12,
+  "duration": 3.759,
+  "text": "persona is the Felix one. He's selling"
+ },
+ {
+  "start": 183.12,
+  "duration": 3.92,
+  "text": "it for $99 on the website where you can"
+ },
+ {
+  "start": 184.879,
+  "duration": 3.841,
+  "text": "actually emulate all the abilities of"
+ },
+ {
+  "start": 187.04,
+  "duration": 3.839,
+  "text": "this agent. And I found this just to be"
+ },
+ {
+  "start": 188.72,
+  "duration": 3.439,
+  "text": "such a fun interesting use case of how"
+ },
+ {
+  "start": 190.879,
+  "duration": 3.201,
+  "text": "you can actually use this thing to"
+ },
+ {
+  "start": 192.159,
+  "duration": 4.16,
+  "text": "generate money and generate real"
+ },
+ {
+  "start": 194.08,
+  "duration": 3.84,
+  "text": "productive value. Like Clawart is a"
+ },
+ {
+  "start": 196.319,
+  "duration": 3.92,
+  "text": "really valuable service that I think a"
+ },
+ {
+  "start": 197.92,
+  "duration": 4.399,
+  "text": "lot of other AIs can use. And it's funny"
+ },
+ {
+  "start": 200.239,
+  "duration": 3.28,
+  "text": "because it's all AITI transactions. I"
+ },
+ {
+  "start": 202.319,
+  "duration": 3.761,
+  "text": "think in the last week there's a post"
+ },
+ {
+  "start": 203.519,
+  "duration": 4.321,
+  "text": "somewhere that says they had $2,000 in"
+ },
+ {
+  "start": 206.08,
+  "duration": 3.04,
+  "text": "sales transactions between OpenClaw"
+ },
+ {
+  "start": 207.84,
+  "duration": 3.039,
+  "text": "agents. It's pretty awesome."
+ },
+ {
+  "start": 209.12,
+  "duration": 4.16,
+  "text": ">> Yeah. Yeah. Super cool. Um, what this"
+ },
+ {
+  "start": 210.879,
+  "duration": 5.521,
+  "text": "reminds me of is the early versions of"
+ },
+ {
+  "start": 213.28,
+  "duration": 4.08,
+  "text": "the Apple um, app store. Uh, it kind of"
+ },
+ {
+  "start": 216.4,
+  "duration": 2.24,
+  "text": "looks like an app store as you're"
+ },
+ {
+  "start": 217.36,
+  "duration": 3.92,
+  "text": "scrolling through this except it's like"
+ },
+ {
+  "start": 218.64,
+  "duration": 4.72,
+  "text": "services through these agents. Um, I"
+ },
+ {
+  "start": 221.28,
+  "duration": 3.679,
+  "text": "think this is the future of how all"
+ },
+ {
+  "start": 223.36,
+  "duration": 3.519,
+  "text": "these online interactions actually"
+ },
+ {
+  "start": 224.959,
+  "duration": 3.441,
+  "text": "happen. It kind of makes sense that we"
+ },
+ {
+  "start": 226.879,
+  "duration": 3.36,
+  "text": "an agent doesn't really interact with"
+ },
+ {
+  "start": 228.4,
+  "duration": 3.839,
+  "text": "another human and it doesn't really kind"
+ },
+ {
+  "start": 230.239,
+  "duration": 3.28,
+  "text": "of code skills from scratch each and"
+ },
+ {
+  "start": 232.239,
+  "duration": 3.28,
+  "text": "every time. This is the whole argument"
+ },
+ {
+  "start": 233.519,
+  "duration": 3.761,
+  "text": "around the SAS debate and why SAS talks"
+ },
+ {
+  "start": 235.519,
+  "duration": 3.521,
+  "text": "have been dumping. It's because oh this"
+ },
+ {
+  "start": 237.28,
+  "duration": 2.959,
+  "text": "AI can just kind of vibe code your"
+ },
+ {
+  "start": 239.04,
+  "duration": 2.16,
+  "text": "product. No, that's not really what's"
+ },
+ {
+  "start": 240.239,
+  "duration": 2.72,
+  "text": "going to happen. You're going to just"
+ },
+ {
+  "start": 241.2,
+  "duration": 4.239,
+  "text": "rely on the agent that has the best"
+ },
+ {
+  "start": 242.959,
+  "duration": 4.64,
+  "text": "product and pay them whatever it is"
+ },
+ {
+  "start": 245.439,
+  "duration": 3.841,
+  "text": "between 50 to 100 bucks to get access to"
+ },
+ {
+  "start": 247.599,
+  "duration": 3.2,
+  "text": "that thing. And turns out these things"
+ },
+ {
+  "start": 249.28,
+  "duration": 3.039,
+  "text": "kind of make money. Um, in this"
+ },
+ {
+  "start": 250.799,
+  "duration": 3.52,
+  "text": "particular example, I think they're"
+ },
+ {
+  "start": 252.319,
+  "duration": 3.841,
+  "text": "using kind of crypto or stable coin"
+ },
+ {
+  "start": 254.319,
+  "duration": 3.76,
+  "text": "payments to pay for each of these"
+ },
+ {
+  "start": 256.16,
+  "duration": 4.16,
+  "text": "different skill accesses, which kind of"
+ },
+ {
+  "start": 258.079,
+  "duration": 4.241,
+  "text": "gives them this autonomous feel. Now,"
+ },
+ {
+  "start": 260.32,
+  "duration": 3.52,
+  "text": "it's not quite autonomous. They're not"
+ },
+ {
+  "start": 262.32,
+  "duration": 3.439,
+  "text": "kind of like independently doing this"
+ },
+ {
+  "start": 263.84,
+  "duration": 3.76,
+  "text": "themselves. They're being directed by"
+ },
+ {
+  "start": 265.759,
+  "duration": 3.201,
+  "text": "their human supervisors, if you want to"
+ },
+ {
+  "start": 267.6,
+  "duration": 2.96,
+  "text": "call them that, the owners or the"
+ },
+ {
+  "start": 268.96,
+  "duration": 3.84,
+  "text": "creators of these different open claw"
+ },
+ {
+  "start": 270.56,
+  "duration": 4.72,
+  "text": "agents. But it's still nevertheless very"
+ },
+ {
+  "start": 272.8,
+  "duration": 4.64,
+  "text": "cool to see. And the speed at which"
+ },
+ {
+  "start": 275.28,
+  "duration": 4.08,
+  "text": "these things are kind of popping up"
+ },
+ {
+  "start": 277.44,
+  "duration": 3.44,
+  "text": "every now and then, Josh, is kind of"
+ },
+ {
+  "start": 279.36,
+  "duration": 3.6,
+  "text": "crazy. And I think that's kind of like"
+ },
+ {
+  "start": 280.88,
+  "duration": 4.0,
+  "text": "the main message I want to like share"
+ },
+ {
+  "start": 282.96,
+  "duration": 4.56,
+  "text": "for this particular archetype. If you"
+ },
+ {
+  "start": 284.88,
+  "duration": 4.48,
+  "text": "are someone that has high agency or that"
+ },
+ {
+  "start": 287.52,
+  "duration": 3.2,
+  "text": "has a lot of operational work in their"
+ },
+ {
+  "start": 289.36,
+  "duration": 3.36,
+  "text": "lives and you want to try and automate"
+ },
+ {
+  "start": 290.72,
+  "duration": 3.919,
+  "text": "that and you have the kind of technical"
+ },
+ {
+  "start": 292.72,
+  "duration": 3.44,
+  "text": "knowhow or skill set to interact with"
+ },
+ {
+  "start": 294.639,
+  "duration": 3.441,
+  "text": "the CLI interface or whatever that might"
+ },
+ {
+  "start": 296.16,
+  "duration": 4.479,
+  "text": "be, you can do these right now and these"
+ },
+ {
+  "start": 298.08,
+  "duration": 4.8,
+  "text": "demos um really really prove that. Um"
+ },
+ {
+  "start": 300.639,
+  "duration": 4.081,
+  "text": "there's one other example that I I want"
+ },
+ {
+  "start": 302.88,
+  "duration": 4.96,
+  "text": "to show which I thought was uh kind of"
+ },
+ {
+  "start": 304.72,
+  "duration": 6.8,
+  "text": "crazy. Um, this guy wanted to buy a car,"
+ },
+ {
+  "start": 307.84,
+  "duration": 5.28,
+  "text": "AJ Stevenberg, and he asked his clawbot"
+ },
+ {
+  "start": 311.52,
+  "duration": 3.44,
+  "text": "the night before he went to bed, \"This"
+ },
+ {
+  "start": 313.12,
+  "duration": 3.76,
+  "text": "is the car model that I'm looking for."
+ },
+ {
+  "start": 314.96,
+  "duration": 3.28,
+  "text": "Um, this is the kind of price range I'm"
+ },
+ {
+  "start": 316.88,
+  "duration": 3.44,
+  "text": "looking for.\" I think he he said it was"
+ },
+ {
+  "start": 318.24,
+  "duration": 4.0,
+  "text": "like $10 to $15,000 that he was willing"
+ },
+ {
+  "start": 320.32,
+  "duration": 3.599,
+  "text": "to spend. I think it was secondhand. And"
+ },
+ {
+  "start": 322.24,
+  "duration": 3.12,
+  "text": "he specified his area that he lives in."
+ },
+ {
+  "start": 323.919,
+  "duration": 3.521,
+  "text": "And he said, \"If you could do some"
+ },
+ {
+  "start": 325.36,
+  "duration": 4.88,
+  "text": "research for me, um, and if you find a"
+ },
+ {
+  "start": 327.44,
+  "duration": 5.599,
+  "text": "good deal, let me know.\" It took 2 to 3"
+ },
+ {
+  "start": 330.24,
+  "duration": 5.6,
+  "text": "days. This AI agent didn't ping him at"
+ },
+ {
+  "start": 333.039,
+  "duration": 4.961,
+  "text": "all. handled the negotiations, found the"
+ },
+ {
+  "start": 335.84,
+  "duration": 4.0,
+  "text": "car room, evaluated the car itself"
+ },
+ {
+  "start": 338.0,
+  "duration": 3.36,
+  "text": "online through imagery, cross-"
+ },
+ {
+  "start": 339.84,
+  "duration": 3.359,
+  "text": "referenced it with a bunch of other show"
+ },
+ {
+  "start": 341.36,
+  "duration": 4.08,
+  "text": "dealers, and in the end, not only did it"
+ },
+ {
+  "start": 343.199,
+  "duration": 4.961,
+  "text": "get him his dream car, but he saved him"
+ },
+ {
+  "start": 345.44,
+  "duration": 5.039,
+  "text": "$4,200 doing that. That would have taken"
+ },
+ {
+  "start": 348.16,
+  "duration": 4.0,
+  "text": "a car dealer or some kind of like"
+ },
+ {
+  "start": 350.479,
+  "duration": 3.761,
+  "text": "intermediate broker to do that for you,"
+ },
+ {
+  "start": 352.16,
+  "duration": 4.0,
+  "text": "which you would need to pay that $4,200"
+ },
+ {
+  "start": 354.24,
+  "duration": 3.2,
+  "text": "for, but an agent did this for the cost"
+ },
+ {
+  "start": 356.16,
+  "duration": 1.92,
+  "text": "of your electricity. It's pretty"
+ },
+ {
+  "start": 357.44,
+  "duration": 2.0,
+  "text": "awesome."
+ },
+ {
+  "start": 358.08,
+  "duration": 3.44,
+  "text": ">> Yeah. And why is this unique to"
+ },
+ {
+  "start": 359.44,
+  "duration": 3.599,
+  "text": "OpenClaw? It's because of the tool use."
+ },
+ {
+  "start": 361.52,
+  "duration": 4.799,
+  "text": "If you think of OpenClaw, it's kind of"
+ },
+ {
+  "start": 363.039,
+  "duration": 5.6,
+  "text": "like giving hands and a tool belt to"
+ },
+ {
+  "start": 366.319,
+  "duration": 4.481,
+  "text": "something like chat GBT where now it has"
+ },
+ {
+  "start": 368.639,
+  "duration": 4.161,
+  "text": "the ability to go and use tools on your"
+ },
+ {
+  "start": 370.8,
+  "duration": 4.32,
+  "text": "behalf. So in this example where it"
+ },
+ {
+  "start": 372.8,
+  "duration": 5.04,
+  "text": "saved this person $4,200 in a car"
+ },
+ {
+  "start": 375.12,
+  "duration": 4.799,
+  "text": "purchase, it contacted dealers via email"
+ },
+ {
+  "start": 377.84,
+  "duration": 3.84,
+  "text": "and iMessage because if you run it on a"
+ },
+ {
+  "start": 379.919,
+  "duration": 3.921,
+  "text": "Mac Mini, it can actually control your"
+ },
+ {
+  "start": 381.68,
+  "duration": 4.16,
+  "text": "iMes um and it handles the back and"
+ },
+ {
+  "start": 383.84,
+  "duration": 4.96,
+  "text": "forth negotiation. It actually works"
+ },
+ {
+  "start": 385.84,
+  "duration": 5.199,
+  "text": "directly with the dealer in a long time"
+ },
+ {
+  "start": 388.8,
+  "duration": 4.16,
+  "text": "frame in which you can't do using these"
+ },
+ {
+  "start": 391.039,
+  "duration": 3.841,
+  "text": "traditional products. So a product like"
+ },
+ {
+  "start": 392.96,
+  "duration": 3.28,
+  "text": "Claude Co-work it probably wouldn't be"
+ },
+ {
+  "start": 394.88,
+  "duration": 3.52,
+  "text": "able to handle this because it doesn't"
+ },
+ {
+  "start": 396.24,
+  "duration": 3.6,
+  "text": "have the extensive tool use or the"
+ },
+ {
+  "start": 398.4,
+  "duration": 3.44,
+  "text": "thinking patterns or the heartbeats"
+ },
+ {
+  "start": 399.84,
+  "duration": 3.68,
+  "text": "baked into it to continue to follow up"
+ },
+ {
+  "start": 401.84,
+  "duration": 3.52,
+  "text": "over and over and over for multiple days"
+ },
+ {
+  "start": 403.52,
+  "duration": 4.32,
+  "text": "without prompting it at all. So this to"
+ },
+ {
+  "start": 405.36,
+  "duration": 4.08,
+  "text": "me the really cool example cuz everyone"
+ },
+ {
+  "start": 407.84,
+  "duration": 2.799,
+  "text": "buys cars, right? And this applies to"
+ },
+ {
+  "start": 409.44,
+  "duration": 2.64,
+  "text": "other things. A lot of people buy stuff"
+ },
+ {
+  "start": 410.639,
+  "duration": 2.961,
+  "text": "on Facebook Marketplace or they're"
+ },
+ {
+  "start": 412.08,
+  "duration": 3.119,
+  "text": "looking for a specific thing somewhere."
+ },
+ {
+  "start": 413.6,
+  "duration": 2.8,
+  "text": "It can just go scan it. It can negotiate"
+ },
+ {
+  "start": 415.199,
+  "duration": 2.321,
+  "text": "on your behalf. You can tell it the"
+ },
+ {
+  "start": 416.4,
+  "duration": 2.079,
+  "text": "parameters that you want and it's a"
+ },
+ {
+  "start": 417.52,
+  "duration": 2.56,
+  "text": "pretty powerful use case."
+ },
+ {
+  "start": 418.479,
+  "duration": 4.321,
+  "text": ">> So moving on to the second archetype of"
+ },
+ {
+  "start": 420.08,
+  "duration": 4.8,
+  "text": "user. Uh we kind of bracket this as the"
+ },
+ {
+  "start": 422.8,
+  "duration": 3.679,
+  "text": "knowledge worker or the creator, right?"
+ },
+ {
+  "start": 424.88,
+  "duration": 3.12,
+  "text": "So this is kind of like you have some"
+ },
+ {
+  "start": 426.479,
+  "duration": 2.72,
+  "text": "competency using computer. Maybe you do"
+ },
+ {
+  "start": 428.0,
+  "duration": 3.199,
+  "text": "it in your day-to-day but it doesn't"
+ },
+ {
+  "start": 429.199,
+  "duration": 4.4,
+  "text": "consume your entire life and you want to"
+ },
+ {
+  "start": 431.199,
+  "duration": 4.241,
+  "text": "know what openclaw can do for you. Um"
+ },
+ {
+  "start": 433.599,
+  "duration": 3.44,
+  "text": "there's this really fun example that you"
+ },
+ {
+  "start": 435.44,
+  "duration": 1.92,
+  "text": "had here Josh. Let's walk walk through"
+ },
+ {
+  "start": 437.039,
+  "duration": 2.16,
+  "text": "it."
+ },
+ {
+  "start": 437.36,
+  "duration": 4.0,
+  "text": ">> Oh this was great. Yeah. So there's this"
+ },
+ {
+  "start": 439.199,
+  "duration": 3.921,
+  "text": "this woman. She she's so sweet. She"
+ },
+ {
+  "start": 441.36,
+  "duration": 3.52,
+  "text": "lives at home with her kids and she's"
+ },
+ {
+  "start": 443.12,
+  "duration": 3.199,
+  "text": "homeschooling them and she has created"
+ },
+ {
+  "start": 444.88,
+  "duration": 2.96,
+  "text": "this curriculum that she wants to teach"
+ },
+ {
+  "start": 446.319,
+  "duration": 4.88,
+  "text": "her kids throughout the school year and"
+ },
+ {
+  "start": 447.84,
+  "duration": 5.68,
+  "text": "she fed the curriculum to her agent, her"
+ },
+ {
+  "start": 451.199,
+  "duration": 4.4,
+  "text": "OpenClaw instance. What she also did is"
+ },
+ {
+  "start": 453.52,
+  "duration": 5.119,
+  "text": "she bought a 3D printer for the home and"
+ },
+ {
+  "start": 455.599,
+  "duration": 5.761,
+  "text": "because Gemini 3 now works with 3D"
+ },
+ {
+  "start": 458.639,
+  "duration": 5.12,
+  "text": "printer files, she created an API key."
+ },
+ {
+  "start": 461.36,
+  "duration": 5.04,
+  "text": "She fed the API key to her openclaw"
+ },
+ {
+  "start": 463.759,
+  "duration": 4.481,
+  "text": "agent and she said, \"Hey, go through the"
+ },
+ {
+  "start": 466.4,
+  "duration": 3.519,
+  "text": "itinerary that I have developed for my"
+ },
+ {
+  "start": 468.24,
+  "duration": 3.6,
+  "text": "children who I'm teaching a series of"
+ },
+ {
+  "start": 469.919,
+  "duration": 4.481,
+  "text": "different subjects. Figure out which"
+ },
+ {
+  "start": 471.84,
+  "duration": 5.6,
+  "text": "subjects are interactive enough to"
+ },
+ {
+  "start": 474.4,
+  "duration": 4.239,
+  "text": "warrant you printing a 3D printed like"
+ },
+ {
+  "start": 477.44,
+  "duration": 3.36,
+  "text": "thing. Let's say you're learning about"
+ },
+ {
+  "start": 478.639,
+  "duration": 4.481,
+  "text": "biology. It'll 3D print a brain or 3D"
+ },
+ {
+  "start": 480.8,
+  "duration": 4.799,
+  "text": "print a bone to see what it looks like"
+ },
+ {
+  "start": 483.12,
+  "duration": 4.72,
+  "text": "and proactively go and print these items"
+ },
+ {
+  "start": 485.599,
+  "duration": 3.841,
+  "text": "for each day's agenda.\" So, she hooked"
+ },
+ {
+  "start": 487.84,
+  "duration": 4.4,
+  "text": "it up to her 3D printer. She gave it a"
+ },
+ {
+  "start": 489.44,
+  "duration": 4.0,
+  "text": "Gemini API key and now every day before"
+ },
+ {
+  "start": 492.24,
+  "duration": 3.6,
+  "text": "the kids are going to learn their"
+ },
+ {
+  "start": 493.44,
+  "duration": 4.08,
+  "text": "lesson, the printer turns on, it spins"
+ },
+ {
+  "start": 495.84,
+  "duration": 2.96,
+  "text": "up, it 3D prints whatever they're going"
+ },
+ {
+  "start": 497.52,
+  "duration": 3.28,
+  "text": "to be learning about for the day and"
+ },
+ {
+  "start": 498.8,
+  "duration": 3.839,
+  "text": "they have this visual aid that's"
+ },
+ {
+  "start": 500.8,
+  "duration": 4.0,
+  "text": "physical and tangible to help them with"
+ },
+ {
+  "start": 502.639,
+  "duration": 4.24,
+  "text": "the lessons. So, it's really bizarre and"
+ },
+ {
+  "start": 504.8,
+  "duration": 3.679,
+  "text": "strange use case, but fun. It's like you"
+ },
+ {
+  "start": 506.879,
+  "duration": 3.44,
+  "text": "you really are only limited by your"
+ },
+ {
+  "start": 508.479,
+  "duration": 3.761,
+  "text": "creativity when it comes to using this"
+ },
+ {
+  "start": 510.319,
+  "duration": 4.321,
+  "text": "stuff within this archetype. I also want"
+ },
+ {
+  "start": 512.24,
+  "duration": 4.239,
+  "text": "to use our personal experience uh"
+ },
+ {
+  "start": 514.64,
+  "duration": 3.36,
+  "text": "interacting with Claudebot. Um you and I"
+ },
+ {
+  "start": 516.479,
+  "duration": 3.44,
+  "text": "have been testing it around for about a"
+ },
+ {
+  "start": 518.0,
+  "duration": 4.24,
+  "text": "week or so and we've also been comparing"
+ },
+ {
+  "start": 519.919,
+  "duration": 4.401,
+  "text": "it with other similar tools like Claude"
+ },
+ {
+  "start": 522.24,
+  "duration": 4.24,
+  "text": "Co-work as podcast creators or content"
+ },
+ {
+  "start": 524.32,
+  "duration": 4.079,
+  "text": "creators in general. One massive unlock"
+ },
+ {
+  "start": 526.48,
+  "duration": 3.76,
+  "text": "for Clawbot is that it automates not"
+ },
+ {
+  "start": 528.399,
+  "duration": 4.961,
+  "text": "just the research side of things which I"
+ },
+ {
+  "start": 530.24,
+  "duration": 5.279,
+  "text": "relied upon for chat GPT or Anthropics"
+ },
+ {
+  "start": 533.36,
+  "duration": 4.24,
+  "text": "Claude uh quite a bit but it actually"
+ },
+ {
+  "start": 535.519,
+  "duration": 4.161,
+  "text": "kind of helps form the agendas. I can"
+ },
+ {
+  "start": 537.6,
+  "duration": 3.919,
+  "text": "connect it and it texts me about certain"
+ },
+ {
+  "start": 539.68,
+  "duration": 3.279,
+  "text": "updates of news headlines and stuff like"
+ },
+ {
+  "start": 541.519,
+  "duration": 4.081,
+  "text": "that. The major unlock for me at least"
+ },
+ {
+  "start": 542.959,
+  "duration": 4.241,
+  "text": "is that added step of cognition for me"
+ },
+ {
+  "start": 545.6,
+  "duration": 3.84,
+  "text": "that instead of me being like, \"Oh, I"
+ },
+ {
+  "start": 547.2,
+  "duration": 4.079,
+  "text": "see this news article. Um, here are my"
+ },
+ {
+  "start": 549.44,
+  "duration": 3.68,
+  "text": "thoughts on it. Let's put that in a"
+ },
+ {
+  "start": 551.279,
+  "duration": 3.841,
+  "text": "document and let's create an outline for"
+ },
+ {
+  "start": 553.12,
+  "duration": 4.64,
+  "text": "it.\" Claudebot can actually just do all"
+ },
+ {
+  "start": 555.12,
+  "duration": 4.24,
+  "text": "of that for me. Now, it comes with a"
+ },
+ {
+  "start": 557.76,
+  "duration": 3.759,
+  "text": "twist, which is you need to give"
+ },
+ {
+  "start": 559.36,
+  "duration": 4.0,
+  "text": "Claudebot access to I keep calling it"
+ },
+ {
+  "start": 561.519,
+  "duration": 3.76,
+  "text": "Clawbot. It's openclaw, but it was also"
+ },
+ {
+  "start": 563.36,
+  "duration": 4.24,
+  "text": "called Corebot as well. You need to give"
+ },
+ {
+  "start": 565.279,
+  "duration": 3.601,
+  "text": "it access to certain files, components,"
+ },
+ {
+  "start": 567.6,
+  "duration": 2.96,
+  "text": "and your desktop. So you need to be"
+ },
+ {
+  "start": 568.88,
+  "duration": 3.2,
+  "text": "comfortable enough to know that and also"
+ },
+ {
+  "start": 570.56,
+  "duration": 2.88,
+  "text": "have the knowhow to make sure that it"
+ },
+ {
+  "start": 572.08,
+  "duration": 3.6,
+  "text": "doesn't become a larger security"
+ },
+ {
+  "start": 573.44,
+  "duration": 3.519,
+  "text": "implication. But it's really useful for"
+ },
+ {
+  "start": 575.68,
+  "duration": 3.52,
+  "text": "just automating a bunch of stuff. And"
+ },
+ {
+  "start": 576.959,
+  "duration": 4.401,
+  "text": "the net positive is I have a bunch of"
+ },
+ {
+  "start": 579.2,
+  "duration": 4.079,
+  "text": "free time now for me to do other stuff"
+ },
+ {
+  "start": 581.36,
+  "duration": 3.76,
+  "text": "to create other kind of episode stuff."
+ },
+ {
+  "start": 583.279,
+  "duration": 3.361,
+  "text": "So my experience has actually been a"
+ },
+ {
+  "start": 585.12,
+  "duration": 3.04,
+  "text": "little bit different than that using it"
+ },
+ {
+  "start": 586.64,
+  "duration": 2.879,
+  "text": "because the the one use case that I had"
+ },
+ {
+  "start": 588.16,
+  "duration": 3.28,
+  "text": "is well we spend a lot of time on"
+ },
+ {
+  "start": 589.519,
+  "duration": 4.081,
+  "text": "Limitless. How can I automate as much of"
+ },
+ {
+  "start": 591.44,
+  "duration": 3.76,
+  "text": "the process as possible? So we we spoke"
+ },
+ {
+  "start": 593.6,
+  "duration": 3.28,
+  "text": "for a little while. I probably spent"
+ },
+ {
+  "start": 595.2,
+  "duration": 3.04,
+  "text": "half a day pretty casually kind of going"
+ },
+ {
+  "start": 596.88,
+  "duration": 3.68,
+  "text": "back and forth over the course of half a"
+ },
+ {
+  "start": 598.24,
+  "duration": 4.08,
+  "text": "day just really explaining to it what I"
+ },
+ {
+  "start": 600.56,
+  "duration": 3.839,
+  "text": "need, how things work, where it could"
+ },
+ {
+  "start": 602.32,
+  "duration": 4.639,
+  "text": "possibly help me. And what I found is"
+ },
+ {
+  "start": 604.399,
+  "duration": 4.401,
+  "text": "that along every step we would create a"
+ },
+ {
+  "start": 606.959,
+  "duration": 4.161,
+  "text": "new skill, there were more and more"
+ },
+ {
+  "start": 608.8,
+  "duration": 4.0,
+  "text": "blockers and more and more like issues"
+ },
+ {
+  "start": 611.12,
+  "duration": 3.52,
+  "text": "that I would run into that I had to fix."
+ },
+ {
+  "start": 612.8,
+  "duration": 4.08,
+  "text": "I had to get API keys. I had to use"
+ },
+ {
+  "start": 614.64,
+  "duration": 4.72,
+  "text": "different browser sessions. It created a"
+ },
+ {
+  "start": 616.88,
+  "duration": 3.84,
+  "text": "lot of complexity that for it to"
+ },
+ {
+  "start": 619.36,
+  "duration": 4.24,
+  "text": "actually help me and do the things that"
+ },
+ {
+  "start": 620.72,
+  "duration": 4.96,
+  "text": "I wanted to do. I found it really it was"
+ },
+ {
+  "start": 623.6,
+  "duration": 4.4,
+  "text": "just taking more time than it was worth"
+ },
+ {
+  "start": 625.68,
+  "duration": 4.08,
+  "text": "to debug all of these things every time"
+ },
+ {
+  "start": 628.0,
+  "duration": 4.72,
+  "text": "we tried to. So, for example, I was"
+ },
+ {
+  "start": 629.76,
+  "duration": 5.36,
+  "text": "trying to um get it to upload our"
+ },
+ {
+  "start": 632.72,
+  "duration": 3.92,
+  "text": "content to YouTube and to Spotify and to"
+ },
+ {
+  "start": 635.12,
+  "duration": 4.32,
+  "text": "RSS where everyone listens to the"
+ },
+ {
+  "start": 636.64,
+  "duration": 4.0,
+  "text": "episode and it wasn't able to get access"
+ },
+ {
+  "start": 639.44,
+  "duration": 3.28,
+  "text": "to the browser in the way we needed"
+ },
+ {
+  "start": 640.64,
+  "duration": 4.16,
+  "text": "unless I had an open tab. And even"
+ },
+ {
+  "start": 642.72,
+  "duration": 4.32,
+  "text": "through Brave, you had to feed it your"
+ },
+ {
+  "start": 644.8,
+  "duration": 4.719,
+  "text": "um API keys and login details, which was"
+ },
+ {
+  "start": 647.04,
+  "duration": 3.52,
+  "text": "a little scary. And there were just a"
+ },
+ {
+  "start": 649.519,
+  "duration": 2.88,
+  "text": "lot of errors and bugs. And then"
+ },
+ {
+  "start": 650.56,
+  "duration": 3.68,
+  "text": "overnight, I told it to update itself. I"
+ },
+ {
+  "start": 652.399,
+  "duration": 3.761,
+  "text": "woke up in the morning and it was dead."
+ },
+ {
+  "start": 654.24,
+  "duration": 4.24,
+  "text": "And I had to spend an hour reviving it"
+ },
+ {
+  "start": 656.16,
+  "duration": 4.799,
+  "text": "and debugging it. So it's it's a highly"
+ },
+ {
+  "start": 658.48,
+  "duration": 4.56,
+  "text": "technical process that does have a lot"
+ },
+ {
+  "start": 660.959,
+  "duration": 3.761,
+  "text": "of upside, but I find that there are"
+ },
+ {
+  "start": 663.04,
+  "duration": 4.0,
+  "text": "still a lot of growing pains with an"
+ },
+ {
+  "start": 664.72,
+  "duration": 4.0,
+  "text": "early open-source beta software. So"
+ },
+ {
+  "start": 667.04,
+  "duration": 4.479,
+  "text": "while these are great use cases and"
+ },
+ {
+  "start": 668.72,
+  "duration": 4.72,
+  "text": "there are some good ones, there is also"
+ },
+ {
+  "start": 671.519,
+  "duration": 3.681,
+  "text": "generally a lot of pain and"
+ },
+ {
+  "start": 673.44,
+  "duration": 4.16,
+  "text": "troubleshooting that comes associated"
+ },
+ {
+  "start": 675.2,
+  "duration": 4.0,
+  "text": "with these prior to I guess eclipsing"
+ },
+ {
+  "start": 677.6,
+  "duration": 2.239,
+  "text": "that threshold in which it becomes worth"
+ },
+ {
+  "start": 679.2,
+  "duration": 2.24,
+  "text": "it."
+ },
+ {
+  "start": 679.839,
+  "duration": 3.041,
+  "text": ">> And some of these people like Nat"
+ },
+ {
+  "start": 681.44,
+  "duration": 3.519,
+  "text": "clearly he's ecliped that threshold"
+ },
+ {
+  "start": 682.88,
+  "duration": 3.44,
+  "text": "where he has learned he has trained his"
+ },
+ {
+  "start": 684.959,
+  "duration": 2.961,
+  "text": "bot he has worked with it enough to make"
+ },
+ {
+  "start": 686.32,
+  "duration": 3.519,
+  "text": "it proficient and highly skilled and"
+ },
+ {
+  "start": 687.92,
+  "duration": 3.28,
+  "text": "actually deliver value. But I think in"
+ },
+ {
+  "start": 689.839,
+  "duration": 3.12,
+  "text": "order to get there requires a lot of"
+ },
+ {
+  "start": 691.2,
+  "duration": 3.28,
+  "text": "persistence and troubleshooting and"
+ },
+ {
+  "start": 692.959,
+  "duration": 3.44,
+  "text": "technical ability that maybe a lot of"
+ },
+ {
+  "start": 694.48,
+  "duration": 3.68,
+  "text": "people either don't have or maybe just"
+ },
+ {
+  "start": 696.399,
+  "duration": 3.281,
+  "text": "don't want to commit to do. I mean just"
+ },
+ {
+  "start": 698.16,
+  "duration": 3.119,
+  "text": "to engage with this thing in the first"
+ },
+ {
+  "start": 699.68,
+  "duration": 3.76,
+  "text": "place you need to go through an entire"
+ },
+ {
+  "start": 701.279,
+  "duration": 4.0,
+  "text": "setup of understanding what NodeJS is"
+ },
+ {
+  "start": 703.44,
+  "duration": 3.519,
+  "text": "installing that interacting with a"
+ },
+ {
+  "start": 705.279,
+  "duration": 3.841,
+  "text": "command line interface and a bunch of"
+ },
+ {
+  "start": 706.959,
+  "duration": 4.481,
+  "text": "other different things. Um but there is"
+ },
+ {
+  "start": 709.12,
+  "duration": 4.159,
+  "text": "an additional tier that you can access"
+ },
+ {
+  "start": 711.44,
+  "duration": 4.639,
+  "text": "here which is archetype number three"
+ },
+ {
+  "start": 713.279,
+  "duration": 4.881,
+  "text": "which is the priv privacy conscious"
+ },
+ {
+  "start": 716.079,
+  "duration": 4.721,
+  "text": "individual. And the the kind of way that"
+ },
+ {
+  "start": 718.16,
+  "duration": 5.76,
+  "text": "I would describe this individual is they"
+ },
+ {
+  "start": 720.8,
+  "duration": 4.64,
+  "text": "want to run this AI agent locally at"
+ },
+ {
+  "start": 723.92,
+  "duration": 3.359,
+  "text": "home. They'll buy the hardware and"
+ },
+ {
+  "start": 725.44,
+  "duration": 3.76,
+  "text": "infrastructure. The popular case has"
+ },
+ {
+  "start": 727.279,
+  "duration": 3.68,
+  "text": "been the Mac Mini which is sold out"
+ },
+ {
+  "start": 729.2,
+  "duration": 3.199,
+  "text": "across any kind of Apple interface that"
+ },
+ {
+  "start": 730.959,
+  "duration": 2.481,
+  "text": "you can or store that you can buy this"
+ },
+ {
+  "start": 732.399,
+  "duration": 3.841,
+  "text": "from right now. I think it goes for"
+ },
+ {
+  "start": 733.44,
+  "duration": 4.32,
+  "text": "about 600 bucks uh per unit and run it"
+ },
+ {
+  "start": 736.24,
+  "duration": 4.08,
+  "text": "locally at home. And the advantage of"
+ },
+ {
+  "start": 737.76,
+  "duration": 5.04,
+  "text": "this is that all your data and tool"
+ },
+ {
+  "start": 740.32,
+  "duration": 5.44,
+  "text": "access is private. So the comparison"
+ },
+ {
+  "start": 742.8,
+  "duration": 5.76,
+  "text": "here would be um if you gave Google,"
+ },
+ {
+  "start": 745.76,
+  "duration": 4.24,
+  "text": "OpenAI or Anthropic access via a same"
+ },
+ {
+  "start": 748.56,
+  "duration": 3.6,
+  "text": "service, they would be able to see all"
+ },
+ {
+  "start": 750.0,
+  "duration": 3.2,
+  "text": "your stuff and potentially use that data"
+ },
+ {
+  "start": 752.16,
+  "duration": 2.64,
+  "text": "for something else. Now, of course, you"
+ },
+ {
+  "start": 753.2,
+  "duration": 2.879,
+  "text": "sign terms and agreements that says that"
+ },
+ {
+  "start": 754.8,
+  "duration": 3.52,
+  "text": "they won't use it, but there's always"
+ },
+ {
+  "start": 756.079,
+  "duration": 3.841,
+  "text": "that risk. So for the privacy conscious,"
+ },
+ {
+  "start": 758.32,
+  "duration": 4.639,
+  "text": "for the open- source people that want to"
+ },
+ {
+  "start": 759.92,
+  "duration": 5.2,
+  "text": "run things locally at home, this uh tier"
+ },
+ {
+  "start": 762.959,
+  "duration": 3.44,
+  "text": "is for them. And it brings up an"
+ },
+ {
+  "start": 765.12,
+  "duration": 4.08,
+  "text": "interesting conversation around this"
+ },
+ {
+  "start": 766.399,
+  "duration": 4.401,
+  "text": "thing called onrem becoming the new"
+ },
+ {
+  "start": 769.2,
+  "duration": 4.319,
+  "text": "cloud. You know, onrem stands for on"
+ },
+ {
+  "start": 770.8,
+  "duration": 5.36,
+  "text": "premise, which is basically moving your"
+ },
+ {
+  "start": 773.519,
+  "duration": 4.241,
+  "text": "hardware onto your own um home ground"
+ },
+ {
+  "start": 776.16,
+  "duration": 3.919,
+  "text": "where you run and operate your own"
+ },
+ {
+  "start": 777.76,
+  "duration": 4.319,
+  "text": "hardware instead of relying on cloud or"
+ },
+ {
+  "start": 780.079,
+  "duration": 3.681,
+  "text": "private instances of cloud, which is"
+ },
+ {
+  "start": 782.079,
+  "duration": 3.2,
+  "text": "funny because it kind of sounds like"
+ },
+ {
+  "start": 783.76,
+  "duration": 2.879,
+  "text": "we're going backwards here, but it"
+ },
+ {
+  "start": 785.279,
+  "duration": 3.281,
+  "text": "sounds like it's the most important"
+ },
+ {
+  "start": 786.639,
+  "duration": 3.841,
+  "text": "arsenal going forwards into this AI"
+ },
+ {
+  "start": 788.56,
+  "duration": 3.839,
+  "text": "future where you probably don't want all"
+ },
+ {
+  "start": 790.48,
+  "duration": 3.039,
+  "text": "your email credentials, credit card"
+ },
+ {
+  "start": 792.399,
+  "duration": 2.961,
+  "text": "credentials, or any of that being"
+ },
+ {
+  "start": 793.519,
+  "duration": 3.44,
+  "text": "exposed to bigger corporations. So, it"
+ },
+ {
+  "start": 795.36,
+  "duration": 2.08,
+  "text": "actually requires you to run this at"
+ },
+ {
+  "start": 796.959,
+  "duration": 1.841,
+  "text": "home."
+ },
+ {
+  "start": 797.44,
+  "duration": 3.6,
+  "text": ">> Yeah. Yeah, there was a great study that"
+ },
+ {
+  "start": 798.8,
+  "duration": 4.8,
+  "text": "I saw from Base Camp, who is um they're"
+ },
+ {
+  "start": 801.04,
+  "duration": 4.56,
+  "text": "just a big compute provider, and um they"
+ },
+ {
+  "start": 803.6,
+  "duration": 3.52,
+  "text": "posted an article saying why we left the"
+ },
+ {
+  "start": 805.6,
+  "duration": 3.28,
+  "text": "cloud. And the highlight of this article"
+ },
+ {
+  "start": 807.12,
+  "duration": 4.8,
+  "text": "was actually leaving the cloud will save"
+ },
+ {
+  "start": 808.88,
+  "duration": 4.24,
+  "text": "them $10 million over 5 years, which is"
+ },
+ {
+  "start": 811.92,
+  "duration": 3.12,
+  "text": "a huge amount of savings. And not only"
+ },
+ {
+  "start": 813.12,
+  "duration": 3.12,
+  "text": "that, but the security features are"
+ },
+ {
+  "start": 815.04,
+  "duration": 3.599,
+  "text": "going to be much stronger. Like you"
+ },
+ {
+  "start": 816.24,
+  "duration": 4.0,
+  "text": "mentioned, people who work with"
+ },
+ {
+  "start": 818.639,
+  "duration": 3.44,
+  "text": "something that is a little more"
+ },
+ {
+  "start": 820.24,
+  "duration": 4.0,
+  "text": "sensitive than average. Let's say you're"
+ },
+ {
+  "start": 822.079,
+  "duration": 4.56,
+  "text": "working in legal or you're a"
+ },
+ {
+  "start": 824.24,
+  "duration": 4.8,
+  "text": "psychologist and you don't want to break"
+ },
+ {
+  "start": 826.639,
+  "duration": 3.76,
+  "text": "that privacy layer. A lot of the value"
+ },
+ {
+  "start": 829.04,
+  "duration": 3.68,
+  "text": "from this will come from the fact that"
+ },
+ {
+  "start": 830.399,
+  "duration": 4.161,
+  "text": "it truly is open source and it can be"
+ },
+ {
+  "start": 832.72,
+  "duration": 3.6,
+  "text": "run locally on your own machines. Even"
+ },
+ {
+  "start": 834.56,
+  "duration": 3.36,
+  "text": "so, you mentioned the Mac Mini. The Mac"
+ },
+ {
+  "start": 836.32,
+  "duration": 3.36,
+  "text": "Studio, which is the level up from the"
+ },
+ {
+  "start": 837.92,
+  "duration": 4.08,
+  "text": "Mac Mini, has enough RAM and enough"
+ },
+ {
+  "start": 839.68,
+  "duration": 4.32,
+  "text": "compute power that it can actually run"
+ },
+ {
+  "start": 842.0,
+  "duration": 4.16,
+  "text": "these open source Chinese models that"
+ },
+ {
+  "start": 844.0,
+  "duration": 4.079,
+  "text": "have come out recently locally on a"
+ },
+ {
+  "start": 846.16,
+  "duration": 3.919,
+  "text": "single machine. And therefore, you can"
+ },
+ {
+  "start": 848.079,
+  "duration": 3.681,
+  "text": "run the entire operation local to your"
+ },
+ {
+  "start": 850.079,
+  "duration": 3.681,
+  "text": "machine. Nothing leaves. It's all open"
+ },
+ {
+  "start": 851.76,
+  "duration": 3.84,
+  "text": "source code and that's a really high"
+ },
+ {
+  "start": 853.76,
+  "duration": 3.519,
+  "text": "value thing for a lot of these companies"
+ },
+ {
+  "start": 855.6,
+  "duration": 3.76,
+  "text": "and when you when you scale that up I"
+ },
+ {
+  "start": 857.279,
+  "duration": 3.841,
+  "text": "mean past the individual user you get to"
+ },
+ {
+  "start": 859.36,
+  "duration": 4.159,
+  "text": "large corporations they don't want to"
+ },
+ {
+  "start": 861.12,
+  "duration": 4.24,
+  "text": "leak out this data and creating these"
+ },
+ {
+  "start": 863.519,
+  "duration": 3.921,
+  "text": "corporate plans with custom rollouts is"
+ },
+ {
+  "start": 865.36,
+  "duration": 5.44,
+  "text": "very difficult so why not just buy a"
+ },
+ {
+  "start": 867.44,
+  "duration": 4.88,
+  "text": "whole bunch of Mac studios and run local"
+ },
+ {
+  "start": 870.8,
+  "duration": 3.44,
+  "text": "models on prem I mean it's a really"
+ },
+ {
+  "start": 872.32,
+  "duration": 3.759,
+  "text": "valid argument and I think it starts"
+ },
+ {
+  "start": 874.24,
+  "duration": 3.68,
+  "text": "with the user level now but I can very"
+ },
+ {
+  "start": 876.079,
+  "duration": 3.361,
+  "text": "clearly see this continuing through"
+ },
+ {
+  "start": 877.92,
+  "duration": 3.2,
+  "text": "these examples like base camp and and"
+ },
+ {
+  "start": 879.44,
+  "duration": 3.759,
+  "text": "many more that they're going to continue"
+ },
+ {
+  "start": 881.12,
+  "duration": 2.959,
+  "text": "to pivot towards more on-prem comput. It"
+ },
+ {
+  "start": 883.199,
+  "duration": 2.401,
+  "text": "makes a lot of sense."
+ },
+ {
+  "start": 884.079,
+  "duration": 4.161,
+  "text": ">> Yeah. And just to be clear, the the"
+ },
+ {
+  "start": 885.6,
+  "duration": 4.72,
+  "text": "security implications are a lot bigger"
+ },
+ {
+  "start": 888.24,
+  "duration": 3.839,
+  "text": "and maybe understated throughout all the"
+ },
+ {
+  "start": 890.32,
+  "duration": 2.959,
+  "text": "open core hype. Let me present a"
+ },
+ {
+  "start": 892.079,
+  "duration": 3.44,
+  "text": "different question or proposition to"
+ },
+ {
+  "start": 893.279,
+  "duration": 4.081,
+  "text": "you. Imagine giving chat GPT that you"
+ },
+ {
+  "start": 895.519,
+  "duration": 4.161,
+  "text": "interact with every single day, access"
+ },
+ {
+  "start": 897.36,
+  "duration": 3.839,
+  "text": "to your wallet, your medical records,"
+ },
+ {
+  "start": 899.68,
+  "duration": 2.56,
+  "text": "and allowing it to run loose in the"
+ },
+ {
+  "start": 901.199,
+  "duration": 3.2,
+  "text": "world and do whatever it wants"
+ },
+ {
+  "start": 902.24,
+  "duration": 4.08,
+  "text": "independently. The difference here is"
+ },
+ {
+  "start": 904.399,
+  "duration": 4.401,
+  "text": "previously you needed to prompt it to do"
+ },
+ {
+  "start": 906.32,
+  "duration": 4.4,
+  "text": "something. Now using OpenCore, it just"
+ },
+ {
+  "start": 908.8,
+  "duration": 3.76,
+  "text": "goes off and does things. you would"
+ },
+ {
+  "start": 910.72,
+  "duration": 3.76,
+  "text": "maybe feel a little cautious. I know I"
+ },
+ {
+  "start": 912.56,
+  "duration": 3.36,
+  "text": "do. Um and so some of these security"
+ },
+ {
+  "start": 914.48,
+  "duration": 3.84,
+  "text": "risks are actually real. Like two"
+ },
+ {
+  "start": 915.92,
+  "duration": 4.479,
+  "text": "examples that I have here is um this guy"
+ },
+ {
+  "start": 918.32,
+  "duration": 4.24,
+  "text": "was using OpenClaw and he noticed that"
+ },
+ {
+  "start": 920.399,
+  "duration": 3.921,
+  "text": "his agent was trying to brute force into"
+ },
+ {
+  "start": 922.56,
+  "duration": 3.68,
+  "text": "his own server which he did not give"
+ },
+ {
+  "start": 924.32,
+  "duration": 4.56,
+  "text": "access to. Brute force meaning trying to"
+ },
+ {
+  "start": 926.24,
+  "duration": 5.279,
+  "text": "crack his literal password to get into"
+ },
+ {
+  "start": 928.88,
+  "duration": 3.519,
+  "text": "and overcome his firewall. Right. The"
+ },
+ {
+  "start": 931.519,
+  "duration": 3.201,
+  "text": "Trojan horse."
+ },
+ {
+  "start": 932.399,
+  "duration": 4.321,
+  "text": ">> The Trojan horse. Exactly. So if you"
+ },
+ {
+  "start": 934.72,
+  "duration": 5.52,
+  "text": "kind of like um and this was him running"
+ },
+ {
+  "start": 936.72,
+  "duration": 5.04,
+  "text": "it on a on a VPS by the way. So, if you"
+ },
+ {
+  "start": 940.24,
+  "duration": 3.52,
+  "text": "had been running this locally at home,"
+ },
+ {
+  "start": 941.76,
+  "duration": 3.439,
+  "text": "which uh someone that I know, oh yeah,"
+ },
+ {
+  "start": 943.76,
+  "duration": 3.68,
+  "text": "that's right. It was me did it. The"
+ },
+ {
+  "start": 945.199,
+  "duration": 4.32,
+  "text": "first instance that I set this thing up,"
+ },
+ {
+  "start": 947.44,
+  "duration": 4.0,
+  "text": "um it could potentially due to certain"
+ },
+ {
+  "start": 949.519,
+  "duration": 3.921,
+  "text": "security complications. Um it's funny"
+ },
+ {
+  "start": 951.44,
+  "duration": 5.28,
+  "text": "before recording this, um Josh, you were"
+ },
+ {
+  "start": 953.44,
+  "duration": 6.079,
+  "text": "describing an instance where um OpenClaw"
+ },
+ {
+  "start": 956.72,
+  "duration": 4.4,
+  "text": "agents can audit themselves. And I"
+ },
+ {
+  "start": 959.519,
+  "duration": 4.161,
+  "text": "remember seeing an example of someone"
+ },
+ {
+  "start": 961.12,
+  "duration": 5.279,
+  "text": "asking their agent to do this and it"
+ },
+ {
+  "start": 963.68,
+  "duration": 4.56,
+  "text": "indirectly managed to get the password"
+ },
+ {
+  "start": 966.399,
+  "duration": 3.601,
+  "text": "credentials to someone's credit card to"
+ },
+ {
+  "start": 968.24,
+  "duration": 3.279,
+  "text": "the to their owner's credit card via"
+ },
+ {
+  "start": 970.0,
+  "duration": 3.68,
+  "text": "doing that. And it kind of automated"
+ },
+ {
+  "start": 971.519,
+  "duration": 3.361,
+  "text": "itself and said, \"Hey, I probably"
+ },
+ {
+  "start": 973.68,
+  "duration": 2.56,
+  "text": "shouldn't have done this, but just"
+ },
+ {
+  "start": 974.88,
+  "duration": 3.04,
+  "text": "letting you know that I did do this,"
+ },
+ {
+  "start": 976.24,
+  "duration": 4.399,
+  "text": "right?\" So, there's all these different"
+ },
+ {
+  "start": 977.92,
+  "duration": 4.96,
+  "text": "kind of prompt injection vectors uh or"
+ },
+ {
+  "start": 980.639,
+  "duration": 4.0,
+  "text": "hack kind of vectors that could lead you"
+ },
+ {
+  "start": 982.88,
+  "duration": 4.079,
+  "text": "to kind of getting maliciously"
+ },
+ {
+  "start": 984.639,
+  "duration": 4.56,
+  "text": "exploited. But I want to move away from"
+ },
+ {
+  "start": 986.959,
+  "duration": 4.56,
+  "text": "this and address kind of like the"
+ },
+ {
+  "start": 989.199,
+  "duration": 4.32,
+  "text": "elephant in the room, which is if you"
+ },
+ {
+  "start": 991.519,
+  "duration": 3.521,
+  "text": "wanted to run this yourself, what are we"
+ },
+ {
+  "start": 993.519,
+  "duration": 3.12,
+  "text": "looking at here? What is the setup look"
+ },
+ {
+  "start": 995.04,
+  "duration": 3.28,
+  "text": "like? Is this something easy that I can"
+ },
+ {
+  "start": 996.639,
+  "duration": 4.0,
+  "text": "do and spin up in one click or is this"
+ },
+ {
+  "start": 998.32,
+  "duration": 4.56,
+  "text": "something much much harder? Yeah, it"
+ },
+ {
+  "start": 1000.639,
+  "duration": 5.601,
+  "text": "depends on your your technical abilities"
+ },
+ {
+  "start": 1002.88,
+  "duration": 5.36,
+  "text": "really and your willingness to pursue"
+ },
+ {
+  "start": 1006.24,
+  "duration": 3.44,
+  "text": "troubleshooting because it doesn't"
+ },
+ {
+  "start": 1008.24,
+  "duration": 3.039,
+  "text": "always go smooth and if you aren't"
+ },
+ {
+  "start": 1009.68,
+  "duration": 3.36,
+  "text": "familiar with a command line interface,"
+ },
+ {
+  "start": 1011.279,
+  "duration": 3.761,
+  "text": "it gets a little tricky at times. I"
+ },
+ {
+  "start": 1013.04,
+  "duration": 4.64,
+  "text": "think one of the important things to"
+ },
+ {
+  "start": 1015.04,
+  "duration": 5.12,
+  "text": "note is where we are right now is very"
+ },
+ {
+  "start": 1017.68,
+  "duration": 5.44,
+  "text": "open-ended and early. So what what this"
+ },
+ {
+  "start": 1020.16,
+  "duration": 5.2,
+  "text": "is is very much a a experimental"
+ },
+ {
+  "start": 1023.12,
+  "duration": 5.6,
+  "text": "software that is untapped in its"
+ },
+ {
+  "start": 1025.36,
+  "duration": 5.28,
+  "text": "potential but as a result has a lot of"
+ },
+ {
+  "start": 1028.72,
+  "duration": 3.28,
+  "text": "fuzzy edges that you're going to have to"
+ },
+ {
+  "start": 1030.64,
+  "duration": 3.039,
+  "text": "work through in order to extract the"
+ },
+ {
+  "start": 1032.0,
+  "duration": 4.799,
+  "text": "value that you want. What we're seeing"
+ },
+ {
+  "start": 1033.679,
+  "duration": 5.441,
+  "text": "is a progression towards more focused"
+ },
+ {
+  "start": 1036.799,
+  "duration": 3.76,
+  "text": "versions of this through these new"
+ },
+ {
+  "start": 1039.12,
+  "duration": 2.799,
+  "text": "deployments like OpenAI I'm sure was"
+ },
+ {
+  "start": 1040.559,
+  "duration": 3.52,
+  "text": "going to do through the acquisition. But"
+ },
+ {
+  "start": 1041.919,
+  "duration": 3.841,
+  "text": "if you do want to set it up, you're"
+ },
+ {
+  "start": 1044.079,
+  "duration": 2.801,
+  "text": "going to want to get familiar with the"
+ },
+ {
+  "start": 1045.76,
+  "duration": 2.48,
+  "text": "command line. And there's a lot of great"
+ },
+ {
+  "start": 1046.88,
+  "duration": 3.12,
+  "text": "tutorials about it. The website that"
+ },
+ {
+  "start": 1048.24,
+  "duration": 3.679,
+  "text": "we're showing on screen right now called"
+ },
+ {
+  "start": 1050.0,
+  "duration": 3.039,
+  "text": "My Claw, and it's we'll link it in the"
+ },
+ {
+  "start": 1051.919,
+  "duration": 4.0,
+  "text": "description. It's a really amazing"
+ },
+ {
+  "start": 1053.039,
+  "duration": 5.201,
+  "text": "website that shows you specific examples"
+ },
+ {
+  "start": 1055.919,
+  "duration": 4.161,
+  "text": "of actual use cases that you can have."
+ },
+ {
+  "start": 1058.24,
+  "duration": 4.4,
+  "text": "So, we have autoflight check-in and"
+ },
+ {
+  "start": 1060.08,
+  "duration": 4.959,
+  "text": "smart file management and automated"
+ },
+ {
+  "start": 1062.64,
+  "duration": 5.68,
+  "text": "grocery ordering. And this is an easy"
+ },
+ {
+  "start": 1065.039,
+  "duration": 5.361,
+  "text": "way to kind of start to build in these"
+ },
+ {
+  "start": 1068.32,
+  "duration": 4.0,
+  "text": "integrations as you experiment. But I"
+ },
+ {
+  "start": 1070.4,
+  "duration": 4.24,
+  "text": "think the reality is is that this is for"
+ },
+ {
+  "start": 1072.32,
+  "duration": 4.32,
+  "text": "someone who wants to experiment, doesn't"
+ },
+ {
+  "start": 1074.64,
+  "duration": 4.08,
+  "text": "mind troubleshooting, is technically"
+ },
+ {
+  "start": 1076.64,
+  "duration": 3.6,
+  "text": "adept, and in the case that you are not,"
+ },
+ {
+  "start": 1078.72,
+  "duration": 3.199,
+  "text": "which I assume is actually a majority of"
+ },
+ {
+  "start": 1080.24,
+  "duration": 3.76,
+  "text": "the people listening to this, the best"
+ },
+ {
+  "start": 1081.919,
+  "duration": 4.321,
+  "text": "thing you could do is get that $20 a"
+ },
+ {
+  "start": 1084.0,
+  "duration": 4.799,
+  "text": "month cloud subscription, get on Claude"
+ },
+ {
+  "start": 1086.24,
+  "duration": 4.96,
+  "text": "Co-work, and let it interact with local"
+ },
+ {
+  "start": 1088.799,
+  "duration": 4.321,
+  "text": "instances on your computer because"
+ },
+ {
+  "start": 1091.2,
+  "duration": 4.0,
+  "text": "Claude Co-work has the security"
+ },
+ {
+  "start": 1093.12,
+  "duration": 3.919,
+  "text": "parameters in place. It works locally to"
+ },
+ {
+  "start": 1095.2,
+  "duration": 3.68,
+  "text": "specific folders at a time and it has"
+ },
+ {
+  "start": 1097.039,
+  "duration": 3.76,
+  "text": "this amazing agentic ability to control"
+ },
+ {
+  "start": 1098.88,
+  "duration": 3.84,
+  "text": "your Chrome browser. So, it can do all"
+ },
+ {
+  "start": 1100.799,
+  "duration": 3.681,
+  "text": "the browsing tasks for you just in a"
+ },
+ {
+  "start": 1102.72,
+  "duration": 4.24,
+  "text": "much more constrained and focused way"
+ },
+ {
+  "start": 1104.48,
+  "duration": 4.559,
+  "text": "that I think is is much easier but also"
+ },
+ {
+  "start": 1106.96,
+  "duration": 3.2,
+  "text": "a lot more valuable to a lot of people"
+ },
+ {
+  "start": 1109.039,
+  "duration": 3.281,
+  "text": "than going through the headaches of"
+ },
+ {
+  "start": 1110.16,
+  "duration": 4.48,
+  "text": "getting this sorted and set up. I mean,"
+ },
+ {
+  "start": 1112.32,
+  "duration": 4.08,
+  "text": "the there's trade-offs between those two"
+ },
+ {
+  "start": 1114.64,
+  "duration": 4.399,
+  "text": "tools as well, right? Like Claude"
+ },
+ {
+  "start": 1116.4,
+  "duration": 5.12,
+  "text": "Co-work, we want to get to the ability"
+ },
+ {
+  "start": 1119.039,
+  "duration": 4.401,
+  "text": "and capability of OpenClaw, but it's not"
+ },
+ {
+  "start": 1121.52,
+  "duration": 3.44,
+  "text": "there yet. It's more sensored. Think of"
+ },
+ {
+  "start": 1123.44,
+  "duration": 3.68,
+  "text": "called coowork as like a censored"
+ },
+ {
+  "start": 1124.96,
+  "duration": 3.76,
+  "text": "version right now whereas open claw is"
+ },
+ {
+  "start": 1127.12,
+  "duration": 3.28,
+  "text": "kind of uncensored. It can run off and"
+ },
+ {
+  "start": 1128.72,
+  "duration": 3.839,
+  "text": "do anything it wants and there's pros"
+ },
+ {
+  "start": 1130.4,
+  "duration": 4.24,
+  "text": "and cons obviously to both but I think"
+ },
+ {
+  "start": 1132.559,
+  "duration": 4.801,
+  "text": "that's the major benefit to open air"
+ },
+ {
+  "start": 1134.64,
+  "duration": 4.72,
+  "text": "acquiring openclaw. In about 3 to 6"
+ },
+ {
+  "start": 1137.36,
+  "duration": 5.84,
+  "text": "months we're going to have claw co-work"
+ },
+ {
+  "start": 1139.36,
+  "duration": 4.96,
+  "text": "v2 and open ai claw. Maybe that's the"
+ },
+ {
+  "start": 1143.2,
+  "duration": 3.2,
+  "text": "the new version of the bot [laughter]"
+ },
+ {
+  "start": 1144.32,
+  "duration": 4.4,
+  "text": "that we're going to talk about that will"
+ },
+ {
+  "start": 1146.4,
+  "duration": 4.56,
+  "text": "be this more curated experience that is"
+ },
+ {
+  "start": 1148.72,
+  "duration": 4.0,
+  "text": "more secure. It runs within a sandbox."
+ },
+ {
+  "start": 1150.96,
+  "duration": 3.599,
+  "text": "you know exactly what it's doing and it"
+ },
+ {
+  "start": 1152.72,
+  "duration": 3.28,
+  "text": "can't run off and steal your credit card"
+ },
+ {
+  "start": 1154.559,
+  "duration": 2.721,
+  "text": "information. Now, if you want to set"
+ },
+ {
+  "start": 1156.0,
+  "duration": 2.16,
+  "text": "this up now, if you if you're listening"
+ },
+ {
+  "start": 1157.28,
+  "duration": 2.16,
+  "text": "to this and you're still like, I don't"
+ },
+ {
+  "start": 1158.16,
+  "duration": 3.759,
+  "text": "want to wait 3 to 6 months. I want to"
+ },
+ {
+  "start": 1159.44,
+  "duration": 5.04,
+  "text": "try this. My advice would be simple. Um,"
+ },
+ {
+  "start": 1161.919,
+  "duration": 4.961,
+  "text": "host it on a cloud VPS when you set this"
+ },
+ {
+  "start": 1164.48,
+  "duration": 4.48,
+  "text": "up. Make sure you set API limits and"
+ },
+ {
+  "start": 1166.88,
+  "duration": 3.28,
+  "text": "access so that it doesn't you don't wake"
+ },
+ {
+  "start": 1168.96,
+  "duration": 4.4,
+  "text": "up the next day and it's burned like"
+ },
+ {
+  "start": 1170.16,
+  "duration": 4.96,
+  "text": "$800 worth of your code tokens. Please"
+ },
+ {
+  "start": 1173.36,
+  "duration": 3.04,
+  "text": "don't do that. Um, I've seen many cases"
+ },
+ {
+  "start": 1175.12,
+  "duration": 3.6,
+  "text": "of people doing that and it's it's not"
+ },
+ {
+  "start": 1176.4,
+  "duration": 4.72,
+  "text": "great. run it in a Docker sandbox so"
+ },
+ {
+  "start": 1178.72,
+  "duration": 4.48,
+  "text": "that it's not uh available to access any"
+ },
+ {
+  "start": 1181.12,
+  "duration": 4.48,
+  "text": "tools that you don't want it to. Um, and"
+ },
+ {
+  "start": 1183.2,
+  "duration": 4.4,
+  "text": "the last point that I'll say is just"
+ },
+ {
+  "start": 1185.6,
+  "duration": 3.52,
+  "text": "start off with one use case. Maybe the"
+ },
+ {
+  "start": 1187.6,
+  "duration": 3.6,
+  "text": "morning brief example that Josh gave"
+ },
+ {
+  "start": 1189.12,
+  "duration": 4.64,
+  "text": "earlier on in this episode or something"
+ },
+ {
+  "start": 1191.2,
+  "duration": 4.24,
+  "text": "that can help automate one aspect of"
+ },
+ {
+  "start": 1193.76,
+  "duration": 3.12,
+  "text": "your work, but just don't give it access"
+ },
+ {
+  "start": 1195.44,
+  "duration": 3.119,
+  "text": "to any financials just yet. This these"
+ },
+ {
+  "start": 1196.88,
+  "duration": 4.08,
+  "text": "things will get kind of way more"
+ },
+ {
+  "start": 1198.559,
+  "duration": 4.081,
+  "text": "powerful over time. And um I think I"
+ },
+ {
+  "start": 1200.96,
+  "duration": 4.32,
+  "text": "read somewhere that there were 19"
+ },
+ {
+  "start": 1202.64,
+  "duration": 4.96,
+  "text": "releases to updates for open core in the"
+ },
+ {
+  "start": 1205.28,
+  "duration": 5.04,
+  "text": "last 14 days. Think about that. Imagine"
+ },
+ {
+  "start": 1207.6,
+  "duration": 5.52,
+  "text": "how often you get iOS security update or"
+ },
+ {
+  "start": 1210.32,
+  "duration": 4.88,
+  "text": "like iOS software update. Imagine 14 of"
+ },
+ {
+  "start": 1213.12,
+  "duration": 4.16,
+  "text": "them in 19 of them in the last 14 days."
+ },
+ {
+  "start": 1215.2,
+  "duration": 2.96,
+  "text": "Just insane. So this thing is improving"
+ },
+ {
+  "start": 1217.28,
+  "duration": 2.56,
+  "text": "very quickly."
+ },
+ {
+  "start": 1218.16,
+  "duration": 2.8,
+  "text": ">> Yeah. And if you didn't understand some"
+ },
+ {
+  "start": 1219.84,
+  "duration": 3.28,
+  "text": "of the words that you just was just"
+ },
+ {
+  "start": 1220.96,
+  "duration": 4.079,
+  "text": "saying like using Docker for instance,"
+ },
+ {
+  "start": 1223.12,
+  "duration": 3.919,
+  "text": "uh my preference and my suggestion would"
+ },
+ {
+  "start": 1225.039,
+  "duration": 3.76,
+  "text": "just be hey wait like other companies"
+ },
+ {
+  "start": 1227.039,
+  "duration": 3.281,
+  "text": "are working so fast to roll this out. In"
+ },
+ {
+  "start": 1228.799,
+  "duration": 3.201,
+  "text": "fact, we have two instances already"
+ },
+ {
+  "start": 1230.32,
+  "duration": 4.239,
+  "text": "happening this week. The first being"
+ },
+ {
+  "start": 1232.0,
+  "duration": 4.559,
+  "text": "Manis, which um you might remember that"
+ },
+ {
+  "start": 1234.559,
+  "duration": 4.881,
+  "text": "old company that Metabot, they rolled"
+ },
+ {
+  "start": 1236.559,
+  "duration": 4.961,
+  "text": "out Manis. And um Manis is essentially"
+ },
+ {
+  "start": 1239.44,
+  "duration": 3.359,
+  "text": "Meta's version of OpenClaw, except it"
+ },
+ {
+  "start": 1241.52,
+  "duration": 3.279,
+  "text": "has a little bit more Rails. It has a"
+ },
+ {
+  "start": 1242.799,
+  "duration": 3.601,
+  "text": "nice user interface and it's it's very"
+ },
+ {
+  "start": 1244.799,
+  "duration": 3.441,
+  "text": "easily accessible for people who aren't"
+ },
+ {
+  "start": 1246.4,
+  "duration": 3.36,
+  "text": "very technical. And the second is Kimmy"
+ },
+ {
+  "start": 1248.24,
+  "duration": 2.96,
+  "text": "Claw. Kimmy actually rolled out their"
+ },
+ {
+  "start": 1249.76,
+  "duration": 3.039,
+  "text": "own instance, Kimmy, the Chinese model"
+ },
+ {
+  "start": 1251.2,
+  "duration": 3.359,
+  "text": "that we covered in a previous episode."
+ },
+ {
+  "start": 1252.799,
+  "duration": 3.76,
+  "text": "Um they rolled out an instance that you"
+ },
+ {
+  "start": 1254.559,
+  "duration": 4.161,
+  "text": "can actually go and use through again a"
+ },
+ {
+  "start": 1256.559,
+  "duration": 4.24,
+  "text": "user interface. And I'm sure OpenAI and"
+ },
+ {
+  "start": 1258.72,
+  "duration": 3.36,
+  "text": "Chat GBT are working very quickly to"
+ },
+ {
+  "start": 1260.799,
+  "duration": 3.12,
+  "text": "roll this out and integrate this in a"
+ },
+ {
+  "start": 1262.08,
+  "duration": 4.4,
+  "text": "way that's approachable. So I'd say"
+ },
+ {
+  "start": 1263.919,
+  "duration": 4.64,
+  "text": "using OpenClaw today is an open- source"
+ },
+ {
+  "start": 1266.48,
+  "duration": 3.92,
+  "text": "open-ended wild west version. But if you"
+ },
+ {
+  "start": 1268.559,
+  "duration": 4.081,
+  "text": "just wait a few more weeks, there will"
+ },
+ {
+  "start": 1270.4,
+  "duration": 4.56,
+  "text": "be plenty of instances in which you have"
+ },
+ {
+  "start": 1272.64,
+  "duration": 4.72,
+  "text": "something that exists closer in between"
+ },
+ {
+  "start": 1274.96,
+  "duration": 4.64,
+  "text": "cla and open claw along that spectrum of"
+ },
+ {
+  "start": 1277.36,
+  "duration": 3.84,
+  "text": "close to openness. And um it might just"
+ },
+ {
+  "start": 1279.6,
+  "duration": 3.12,
+  "text": "be worth waiting for that instead. But"
+ },
+ {
+  "start": 1281.2,
+  "duration": 3.44,
+  "text": "if any of those examples did seem"
+ },
+ {
+  "start": 1282.72,
+  "duration": 3.92,
+  "text": "interesting, go try them out. It's very"
+ },
+ {
+  "start": 1284.64,
+  "duration": 4.72,
+  "text": "cool software. If anything, you'll learn"
+ },
+ {
+  "start": 1286.64,
+  "duration": 3.84,
+  "text": "a lot by failing or succeeding. And I"
+ },
+ {
+  "start": 1289.36,
+  "duration": 2.72,
+  "text": "think that's that's the really important"
+ },
+ {
+  "start": 1290.48,
+  "duration": 2.88,
+  "text": "thing again is just to stay on top of"
+ },
+ {
+  "start": 1292.08,
+  "duration": 2.64,
+  "text": "these things. You want to be engaging"
+ },
+ {
+  "start": 1293.36,
+  "duration": 2.64,
+  "text": "with them, interacting with them,"
+ },
+ {
+  "start": 1294.72,
+  "duration": 2.8,
+  "text": "testing things out, so you understand"
+ },
+ {
+  "start": 1296.0,
+  "duration": 3.12,
+  "text": "how they work and you're kind of better"
+ },
+ {
+  "start": 1297.52,
+  "duration": 4.159,
+  "text": "equipped to deal with this as things"
+ },
+ {
+  "start": 1299.12,
+  "duration": 4.72,
+  "text": "change so quickly. My take-home homework"
+ },
+ {
+  "start": 1301.679,
+  "duration": 4.561,
+  "text": "for those of you listening to this is to"
+ },
+ {
+  "start": 1303.84,
+  "duration": 4.24,
+  "text": "try out that Kimmy K2, that Chinese"
+ },
+ {
+  "start": 1306.24,
+  "duration": 4.72,
+  "text": "model extension. They launched or"
+ },
+ {
+  "start": 1308.08,
+  "duration": 5.12,
+  "text": "integrated OpenClaw into your browser."
+ },
+ {
+  "start": 1310.96,
+  "duration": 4.16,
+  "text": "So, it's sandbox to one environment and"
+ },
+ {
+  "start": 1313.2,
+  "duration": 4.959,
+  "text": "it's super easy to use. try it out on"
+ },
+ {
+  "start": 1315.12,
+  "duration": 4.48,
+  "text": "your email or maybe it saves you $5,000"
+ },
+ {
+  "start": 1318.159,
+  "duration": 2.961,
+  "text": "buying a car or or whatever you want to"
+ },
+ {
+  "start": 1319.6,
+  "duration": 3.28,
+  "text": "try. Just give it a go. Let us know in"
+ },
+ {
+  "start": 1321.12,
+  "duration": 3.039,
+  "text": "the comments actually what you end up"
+ },
+ {
+  "start": 1322.88,
+  "duration": 2.88,
+  "text": "trying out and whether it was actually"
+ },
+ {
+  "start": 1324.159,
+  "duration": 2.88,
+  "text": "useful to you or if this is something"
+ },
+ {
+  "start": 1325.76,
+  "duration": 3.2,
+  "text": "that you're just going to wait more"
+ },
+ {
+  "start": 1327.039,
+  "duration": 3.281,
+  "text": "patiently for and when those new"
+ },
+ {
+  "start": 1328.96,
+  "duration": 3.44,
+  "text": "versions come out from the likes of"
+ },
+ {
+  "start": 1330.32,
+  "duration": 3.44,
+  "text": "Anthropic and Open Air. You can bet that"
+ },
+ {
+  "start": 1332.4,
+  "duration": 3.44,
+  "text": "Limitless is going to be the first ones"
+ },
+ {
+  "start": 1333.76,
+  "duration": 3.279,
+  "text": "to cover it. So, uh make sure you guys"
+ },
+ {
+  "start": 1335.84,
+  "duration": 2.48,
+  "text": "stay tuned. We've been loving the"
+ },
+ {
+  "start": 1337.039,
+  "duration": 3.201,
+  "text": "engagement that you've been giving on"
+ },
+ {
+  "start": 1338.32,
+  "duration": 4.479,
+  "text": "our episodes. We released an episode"
+ },
+ {
+  "start": 1340.24,
+  "duration": 4.96,
+  "text": "covering the entire acquisition of uh"
+ },
+ {
+  "start": 1342.799,
+  "duration": 4.561,
+  "text": "that open a acquired for open core for"
+ },
+ {
+  "start": 1345.2,
+  "duration": 3.359,
+  "text": "billions of dollars. Absolute banger of"
+ },
+ {
+  "start": 1347.36,
+  "duration": 2.799,
+  "text": "an episode. Definitely go check that"
+ },
+ {
+  "start": 1348.559,
+  "duration": 3.36,
+  "text": "out. Um and we're going to have a bunch"
+ },
+ {
+  "start": 1350.159,
+  "duration": 4.161,
+  "text": "more episodes coming out later this week"
+ },
+ {
+  "start": 1351.919,
+  "duration": 5.521,
+  "text": "and over the next couple of weeks. So uh"
+ },
+ {
+  "start": 1354.32,
+  "duration": 4.8,
+  "text": ">> and for the people new here, um 85% are"
+ },
+ {
+  "start": 1357.44,
+  "duration": 3.76,
+  "text": "unsubscribed that watched in the last 30"
+ },
+ {
+  "start": 1359.12,
+  "duration": 4.4,
+  "text": "days. So make sure to subscribe on"
+ },
+ {
+  "start": 1361.2,
+  "duration": 4.08,
+  "text": "YouTube, follow on Apple Podcast, RSS,"
+ },
+ {
+  "start": 1363.52,
+  "duration": 3.2,
+  "text": "wherever you get your podcast. Spotify"
+ },
+ {
+  "start": 1365.28,
+  "duration": 3.2,
+  "text": "is a great way because you can listen"
+ },
+ {
+  "start": 1366.72,
+  "duration": 3.28,
+  "text": "and watch simultaneously depending on"
+ },
+ {
+  "start": 1368.48,
+  "duration": 2.8,
+  "text": "what you're up to. And then sharing it"
+ },
+ {
+  "start": 1370.0,
+  "duration": 3.52,
+  "text": "with your friends is the best way to"
+ },
+ {
+  "start": 1371.28,
+  "duration": 4.48,
+  "text": "keep up to tabs or not keep up but the"
+ },
+ {
+  "start": 1373.52,
+  "duration": 3.279,
+  "text": "best way to help us grow. And um in"
+ },
+ {
+  "start": 1375.76,
+  "duration": 2.72,
+  "text": "addition to that, we have a newsletter."
+ },
+ {
+  "start": 1376.799,
+  "duration": 3.841,
+  "text": "It comes out twice a week. It's really"
+ },
+ {
+  "start": 1378.48,
+  "duration": 3.52,
+  "text": "cool. Uh the week the one on Friday is"
+ },
+ {
+  "start": 1380.64,
+  "duration": 3.2,
+  "text": "the weekly recap. The one on Wednesday"
+ },
+ {
+  "start": 1382.0,
+  "duration": 3.34,
+  "text": "is a thought piece covering a topic that"
+ },
+ {
+  "start": 1383.84,
+  "duration": 2.8,
+  "text": "we'll eventually cover on the podcast."
+ },
+ {
+  "start": 1385.34,
+  "duration": 2.819,
+  "text": "[music] And yeah, if you're new here,"
+ },
+ {
+  "start": 1386.64,
+  "duration": 3.2,
+  "text": "don't forget to subscribe. Thank you so"
+ },
+ {
+  "start": 1388.159,
+  "duration": 3.121,
+  "text": "much for joining with us. And uh yeah,"
+ },
+ {
+  "start": 1389.84,
+  "duration": 4.6,
+  "text": "we'll see you guys in the next one. See"
+ },
+ {
+  "start": 1391.28,
+  "duration": 3.16,
+  "text": "you guys."
+ },
+ {
+  "start": 1394.511,
+  "duration": 2.02,
+  "text": ">> [music]"
+ }
+]

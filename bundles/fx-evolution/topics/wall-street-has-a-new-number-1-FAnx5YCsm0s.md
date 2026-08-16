@@ -58,3 +58,5 @@ Atkinson leans toward the longer-bull-market camp — potentially into 2027 — 
 - [We Need To Talk About This… Sp500, Nasdaq, TLT](/topics/we-need-to-talk-about-this-sp500-nasdaq-tlt-peEralRGbBo.md) — same-series continuation — follows the Treasury/SPR-lows episode that framed this as a pivotal CPI week
 - [Is This Going To Continue For Markets?](/topics/is-this-going-to-continue-for-markets-zRhysXNGawA.md) — outcome — seller-heavy housing signal matures into peak inventory
 - [Wall Street Doesn't Like This...](/topics/wall-street-doesn-t-like-this-cJWA1eGwOuI.md) — counterpoint — June oil freefall versus August record USO accumulation print
+- [The AI Hardware Cycle Top Watch](../../theses/topics/ai-hardware-cycle-2026.md) — synthesis — this episode is a source for the thesis
+- [The Great Rotation of 2026](../../theses/topics/the-great-rotation-2026.md) — synthesis — this episode is a source for the thesis

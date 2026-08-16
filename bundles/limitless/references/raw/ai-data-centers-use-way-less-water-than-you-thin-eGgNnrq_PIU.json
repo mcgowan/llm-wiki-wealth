@@ -1,0 +1,3357 @@
+[
+ {
+  "start": 0.08,
+  "duration": 3.92,
+  "text": "You've all heard the headlines. AI is"
+ },
+ {
+  "start": 2.159,
+  "duration": 3.761,
+  "text": "draining our water supply. [music] Data"
+ },
+ {
+  "start": 4.0,
+  "duration": 4.72,
+  "text": "centers are stealing drinking water from"
+ },
+ {
+  "start": 5.92,
+  "duration": 5.2,
+  "text": "the communities. Chat GBT is literally"
+ },
+ {
+  "start": 8.72,
+  "duration": 5.6,
+  "text": "drying up the planet. It sounds"
+ },
+ {
+  "start": 11.12,
+  "duration": 4.96,
+  "text": "terrifying and it's also completely"
+ },
+ {
+  "start": 14.32,
+  "duration": 3.6,
+  "text": "fake. Today, we're going to bust one of"
+ },
+ {
+  "start": 16.08,
+  "duration": 3.68,
+  "text": "the biggest myths on the internet and"
+ },
+ {
+  "start": 17.92,
+  "duration": 4.32,
+  "text": "walk through the actual numbers, which"
+ },
+ {
+  "start": 19.76,
+  "duration": 5.2,
+  "text": "reveal something crazy. That the world's"
+ },
+ {
+  "start": 22.24,
+  "duration": 6.32,
+  "text": "largest data center uses about as much"
+ },
+ {
+  "start": 24.96,
+  "duration": 4.96,
+  "text": "water as two burger joints. We're going"
+ },
+ {
+  "start": 28.56,
+  "duration": 2.959,
+  "text": "to walk you through exactly how much"
+ },
+ {
+  "start": 29.92,
+  "duration": 3.68,
+  "text": "water is needed for the biggest data"
+ },
+ {
+  "start": 31.519,
+  "duration": 4.321,
+  "text": "center in the world, Colossus 2, and why"
+ },
+ {
+  "start": 33.6,
+  "duration": 4.639,
+  "text": "the majority of water used is only a"
+ },
+ {
+  "start": 35.84,
+  "duration": 4.719,
+  "text": "fraction of the water used by your local"
+ },
+ {
+  "start": 38.239,
+  "duration": 3.921,
+  "text": "golf club that your friends go to every"
+ },
+ {
+  "start": 40.559,
+  "duration": 3.601,
+  "text": "weekend. So, part of the feedback that"
+ },
+ {
+  "start": 42.16,
+  "duration": 3.68,
+  "text": "we've seen as we become more of a a"
+ },
+ {
+  "start": 44.16,
+  "duration": 3.2,
+  "text": "presence, a platform in the world of AI,"
+ },
+ {
+  "start": 45.84,
+  "duration": 3.36,
+  "text": "is that there's a lot of narratives that"
+ },
+ {
+  "start": 47.36,
+  "duration": 3.6,
+  "text": "try to take down progress. And the"
+ },
+ {
+  "start": 49.2,
+  "duration": 3.519,
+  "text": "newest and hottest topic has been the"
+ },
+ {
+  "start": 50.96,
+  "duration": 3.599,
+  "text": "topic of water consumption. To the point"
+ },
+ {
+  "start": 52.719,
+  "duration": 3.52,
+  "text": "where when I talk about with my friends"
+ },
+ {
+  "start": 54.559,
+  "duration": 3.441,
+  "text": "about what I'm working on and what I'm"
+ },
+ {
+  "start": 56.239,
+  "duration": 4.16,
+  "text": "interested in, that frequently comes up"
+ },
+ {
+  "start": 58.0,
+  "duration": 3.76,
+  "text": "as the first rebuttal. It's like this is"
+ },
+ {
+  "start": 60.399,
+  "duration": 3.601,
+  "text": "horrible for the environment. It's using"
+ },
+ {
+  "start": 61.76,
+  "duration": 3.679,
+  "text": "so much water, so much energy. And this"
+ },
+ {
+  "start": 64.0,
+  "duration": 3.36,
+  "text": "episode, we're going to focus on the"
+ },
+ {
+  "start": 65.439,
+  "duration": 3.521,
+  "text": "water, particularly around the public"
+ },
+ {
+  "start": 67.36,
+  "duration": 4.56,
+  "text": "perception versus comparing it to the"
+ },
+ {
+  "start": 68.96,
+  "duration": 4.24,
+  "text": "reality and how far off it really is."
+ },
+ {
+  "start": 71.92,
+  "duration": 3.199,
+  "text": "We're seeing on the screen a few"
+ },
+ {
+  "start": 73.2,
+  "duration": 3.68,
+  "text": "headlines of people from Utah, very"
+ },
+ {
+  "start": 75.119,
+  "duration": 3.36,
+  "text": "viral publications and headlines that"
+ },
+ {
+  "start": 76.88,
+  "duration": 3.84,
+  "text": "have been talking about this, but the"
+ },
+ {
+  "start": 78.479,
+  "duration": 4.32,
+  "text": "reality is is it's simply not true. So,"
+ },
+ {
+  "start": 80.72,
+  "duration": 4.16,
+  "text": "we're going to methodically and in a"
+ },
+ {
+  "start": 82.799,
+  "duration": 4.241,
+  "text": "very fun way kind of dissect how wrong"
+ },
+ {
+  "start": 84.88,
+  "duration": 3.919,
+  "text": "this actually is. Starting with the book"
+ },
+ {
+  "start": 87.04,
+  "duration": 4.399,
+  "text": "that kind of spawned it all. The"
+ },
+ {
+  "start": 88.799,
+  "duration": 4.481,
+  "text": "author's name is Karen How. Um, no pun"
+ },
+ {
+  "start": 91.439,
+  "duration": 2.72,
+  "text": "intended. She really like Karen Karen"
+ },
+ {
+  "start": 93.28,
+  "duration": 3.04,
+  "text": "seems like a [laughter] very fitting"
+ },
+ {
+  "start": 94.159,
+  "duration": 4.081,
+  "text": "name as an author called the Empire of"
+ },
+ {
+  "start": 96.32,
+  "duration": 4.72,
+  "text": "AI claiming a Google data center will"
+ },
+ {
+  "start": 98.24,
+  "duration": 5.76,
+  "text": "use 1,000 times the water of an 88,000"
+ },
+ {
+  "start": 101.04,
+  "duration": 5.68,
+  "text": "person city. Studies projecting AI will"
+ },
+ {
+  "start": 104.0,
+  "duration": 5.759,
+  "text": "consume 1.7 trillion gallons of fresh"
+ },
+ {
+  "start": 106.72,
+  "duration": 4.16,
+  "text": "water by 2027. So these claims are a bit"
+ },
+ {
+  "start": 109.759,
+  "duration": 3.201,
+  "text": "outrageous, but this has been the"
+ },
+ {
+  "start": 110.88,
+  "duration": 4.08,
+  "text": "narrative that people have been using as"
+ },
+ {
+  "start": 112.96,
+  "duration": 5.36,
+  "text": "they discuss their rebuttals against why"
+ },
+ {
+  "start": 114.96,
+  "duration": 4.72,
+  "text": "AI should exist. And this simply is not"
+ },
+ {
+  "start": 118.32,
+  "duration": 3.04,
+  "text": "true. And I guess this is kind of where"
+ },
+ {
+  "start": 119.68,
+  "duration": 4.079,
+  "text": "we got skeptical. We were like, okay,"
+ },
+ {
+  "start": 121.36,
+  "duration": 4.399,
+  "text": "1.7 trillion gallons, a thousand times"
+ },
+ {
+  "start": 123.759,
+  "duration": 3.68,
+  "text": "more than an 88,000 person city. These"
+ },
+ {
+  "start": 125.759,
+  "duration": 3.28,
+  "text": "numbers are outrageously large, but"
+ },
+ {
+  "start": 127.439,
+  "duration": 3.761,
+  "text": "they're being pedled around as if it is"
+ },
+ {
+  "start": 129.039,
+  "duration": 5.441,
+  "text": "truth in these large publications."
+ },
+ {
+  "start": 131.2,
+  "duration": 5.52,
+  "text": ">> The thing is, um, like we work in the AI"
+ },
+ {
+  "start": 134.48,
+  "duration": 3.726,
+  "text": "space, Josh, so trillion dollars,"
+ },
+ {
+  "start": 136.72,
+  "duration": 3.36,
+  "text": "trillions, we're kind of like used"
+ },
+ {
+  "start": 138.206,
+  "duration": 3.714,
+  "text": "[laughter] to itillion trillion there."
+ },
+ {
+  "start": 140.08,
+  "duration": 4.72,
+  "text": ">> Yeah. Right. But what I wasn't used to"
+ },
+ {
+  "start": 141.92,
+  "duration": 4.72,
+  "text": "is a trillion gallons of water. And I"
+ },
+ {
+  "start": 144.8,
+  "duration": 3.28,
+  "text": "was, the first thought I had to my head"
+ },
+ {
+  "start": 146.64,
+  "duration": 3.84,
+  "text": "was,"
+ },
+ {
+  "start": 148.08,
+  "duration": 5.519,
+  "text": ">> what is this compared to? like I I don't"
+ },
+ {
+  "start": 150.48,
+  "duration": 5.6,
+  "text": "I can't quite comprehend um how much"
+ },
+ {
+  "start": 153.599,
+  "duration": 4.961,
+  "text": "water this is and how much water is used"
+ },
+ {
+  "start": 156.08,
+  "duration": 4.879,
+  "text": "in other industries that aren't AI"
+ },
+ {
+  "start": 158.56,
+  "duration": 5.6,
+  "text": "adjacent. So I started getting skeptical"
+ },
+ {
+  "start": 160.959,
+  "duration": 6.0,
+  "text": "and I came across what I think now is"
+ },
+ {
+  "start": 164.16,
+  "duration": 5.92,
+  "text": "the most important bit of journalism"
+ },
+ {
+  "start": 166.959,
+  "duration": 5.201,
+  "text": "done on data centers by uh these guys at"
+ },
+ {
+  "start": 170.08,
+  "duration": 4.4,
+  "text": "semi analysis. They they are a crazy"
+ },
+ {
+  "start": 172.16,
+  "duration": 6.0,
+  "text": "team of researchers that kind of like"
+ },
+ {
+  "start": 174.48,
+  "duration": 5.68,
+  "text": "dig into uh all the boring nitty-gritty"
+ },
+ {
+  "start": 178.16,
+  "duration": 4.88,
+  "text": "hard data center stuff to bring us the"
+ },
+ {
+  "start": 180.16,
+  "duration": 6.32,
+  "text": "facts about uh lots of different things"
+ },
+ {
+  "start": 183.04,
+  "duration": 5.36,
+  "text": "including how much water is consumed at"
+ },
+ {
+  "start": 186.48,
+  "duration": 4.479,
+  "text": "the data center level. And the"
+ },
+ {
+  "start": 188.4,
+  "duration": 5.44,
+  "text": "revealings are um super interesting. But"
+ },
+ {
+  "start": 190.959,
+  "duration": 4.481,
+  "text": "what I loved most about this um is Josh"
+ },
+ {
+  "start": 193.84,
+  "duration": 4.64,
+  "text": "is that not only is it really"
+ },
+ {
+  "start": 195.44,
+  "duration": 4.64,
+  "text": "informative, it's also hilarious because"
+ },
+ {
+  "start": 198.48,
+  "duration": 2.32,
+  "text": ">> it was great."
+ },
+ {
+  "start": 200.08,
+  "duration": 2.96,
+  "text": "so much,"
+ },
+ {
+  "start": 200.8,
+  "duration": 3.76,
+  "text": ">> right? They've compared data center"
+ },
+ {
+  "start": 203.04,
+  "duration": 4.64,
+  "text": "water usage"
+ },
+ {
+  "start": 204.56,
+  "duration": 6.16,
+  "text": ">> to burger restaurants specifically uh in"
+ },
+ {
+  "start": 207.68,
+  "duration": 5.279,
+  "text": "and out. So, for some context here, they"
+ },
+ {
+  "start": 210.72,
+  "duration": 5.12,
+  "text": "took the largest data center in the"
+ },
+ {
+  "start": 212.959,
+  "duration": 5.441,
+  "text": "world, which is Elon Musk's Colossus 2."
+ },
+ {
+  "start": 215.84,
+  "duration": 4.64,
+  "text": "It's a a data center based in Memphis,"
+ },
+ {
+  "start": 218.4,
+  "duration": 3.759,
+  "text": "and it is the first data center to reach"
+ },
+ {
+  "start": 220.48,
+  "duration": 3.28,
+  "text": "a gigawatt of compute. We actually"
+ },
+ {
+  "start": 222.159,
+  "duration": 2.881,
+  "text": "mentioned this on yesterday's episode."
+ },
+ {
+  "start": 223.76,
+  "duration": 2.96,
+  "text": "If you haven't seen it, definitely go"
+ },
+ {
+  "start": 225.04,
+  "duration": 3.839,
+  "text": "check that out. It's super cool. Um, so"
+ },
+ {
+  "start": 226.72,
+  "duration": 4.32,
+  "text": "we're talking about $18 billion worth of"
+ },
+ {
+  "start": 228.879,
+  "duration": 4.08,
+  "text": "GPUs here, Josh. So, as you can imagine,"
+ },
+ {
+  "start": 231.04,
+  "duration": 4.24,
+  "text": "it's probably using a lot of water,"
+ },
+ {
+  "start": 232.959,
+  "duration": 4.48,
+  "text": "right? So, the math that they uncovered"
+ },
+ {
+  "start": 235.28,
+  "duration": 5.12,
+  "text": "was the most revealing part. So,"
+ },
+ {
+  "start": 237.439,
+  "duration": 5.121,
+  "text": "Colossus 2 has an annual water footprint"
+ },
+ {
+  "start": 240.4,
+  "duration": 5.44,
+  "text": "of 346"
+ },
+ {
+  "start": 242.56,
+  "duration": 5.039,
+  "text": "million gallons of water per year."
+ },
+ {
+  "start": 245.84,
+  "duration": 4.08,
+  "text": ">> Guess how much the average In-N-Out"
+ },
+ {
+  "start": 247.599,
+  "duration": 5.28,
+  "text": "store consumes per year."
+ },
+ {
+  "start": 249.92,
+  "duration": 6.559,
+  "text": ">> A lot."
+ },
+ {
+  "start": 252.879,
+  "duration": 4.161,
+  "text": ">> 147 million gallons per year. So per"
+ },
+ {
+  "start": 256.479,
+  "duration": 2.961,
+  "text": "store."
+ },
+ {
+  "start": 257.04,
+  "duration": 4.96,
+  "text": ">> Per store. Sorry. Yeah. Per store. Yes."
+ },
+ {
+  "start": 259.44,
+  "duration": 4.88,
+  "text": "So that means that the largest data"
+ },
+ {
+  "start": 262.0,
+  "duration": 4.72,
+  "text": "center in the entire world currently"
+ },
+ {
+  "start": 264.32,
+  "duration": 5.12,
+  "text": "today that everyone's complaining about"
+ },
+ {
+  "start": 266.72,
+  "duration": 5.36,
+  "text": "consumes the same amount of water as two"
+ },
+ {
+  "start": 269.44,
+  "duration": 5.008,
+  "text": "and a half In-N-Out stores. Why aren't"
+ },
+ {
+  "start": 272.08,
+  "duration": 3.36,
+  "text": "we protesting In-N-Out? This is"
+ },
+ {
+  "start": 274.448,
+  "duration": 2.912,
+  "text": "[clears throat] this is super"
+ },
+ {
+  "start": 275.44,
+  "duration": 3.039,
+  "text": "fascinating to me. And it gets even"
+ },
+ {
+  "start": 277.36,
+  "duration": 3.44,
+  "text": "better than this. If you think that's"
+ },
+ {
+  "start": 278.479,
+  "duration": 4.321,
+  "text": "funny, it gets even better. So um"
+ },
+ {
+  "start": 280.8,
+  "duration": 3.679,
+  "text": "basically the report looked at tokens"
+ },
+ {
+  "start": 282.8,
+  "duration": 4.0,
+  "text": "per burger. So, we were able to get a"
+ },
+ {
+  "start": 284.479,
+  "duration": 2.881,
+  "text": "metric for how you can actually justify"
+ },
+ {
+  "start": 286.8,
+  "duration": 3.119,
+  "text": "output."
+ },
+ {
+  "start": 287.36,
+  "duration": 3.839,
+  "text": ">> Wait, wait, run that unit by me again."
+ },
+ {
+  "start": 289.919,
+  "duration": 2.72,
+  "text": ">> We are breaking the news right here on"
+ },
+ {
+  "start": 291.199,
+  "duration": 3.921,
+  "text": "Limitless. We are measuring water"
+ },
+ {
+  "start": 292.639,
+  "duration": 4.881,
+  "text": "efficiency by tokens per burger. And a"
+ },
+ {
+  "start": 295.12,
+  "duration": 6.56,
+  "text": "single burger's water footprint is about"
+ },
+ {
+  "start": 297.52,
+  "duration": 7.2,
+  "text": "245 gallons of water. That equals 2.7"
+ },
+ {
+  "start": 301.68,
+  "duration": 5.84,
+  "text": "billion AI output tokens, which roughly"
+ },
+ {
+  "start": 304.72,
+  "duration": 7.28,
+  "text": "equates to one burger being equivalent"
+ },
+ {
+  "start": 307.52,
+  "duration": 6.72,
+  "text": "to using Grock 30 times a day for 668"
+ },
+ {
+  "start": 312.0,
+  "duration": 4.88,
+  "text": "years. So [laughter] the numbers are"
+ },
+ {
+  "start": 314.24,
+  "duration": 5.04,
+  "text": "just absolutely astronomical."
+ },
+ {
+  "start": 316.88,
+  "duration": 4.48,
+  "text": "Wait before before I'm done. Wait, I one"
+ },
+ {
+  "start": 319.28,
+  "duration": 4.8,
+  "text": "more thing. One final conclusion to"
+ },
+ {
+  "start": 321.36,
+  "duration": 4.8,
+  "text": "this. There are over 400 in-n-outs."
+ },
+ {
+  "start": 324.08,
+  "duration": 4.32,
+  "text": "There's so many of them. And there's"
+ },
+ {
+  "start": 326.16,
+  "duration": 4.72,
+  "text": "what maybe 10 AI data centers. So the"
+ },
+ {
+  "start": 328.4,
+  "duration": 4.239,
+  "text": "scale and the magnitude at which they"
+ },
+ {
+  "start": 330.88,
+  "duration": 3.28,
+  "text": "they are wrong. It's just so"
+ },
+ {
+  "start": 332.639,
+  "duration": 2.641,
+  "text": "astronomical. It was I found it really"
+ },
+ {
+  "start": 334.16,
+  "duration": 3.039,
+  "text": "funny. Like once you actually get into"
+ },
+ {
+  "start": 335.28,
+  "duration": 3.759,
+  "text": "the numbers, you realize this is so not"
+ },
+ {
+  "start": 337.199,
+  "duration": 3.201,
+  "text": "a problem that it's not even funny."
+ },
+ {
+  "start": 339.039,
+  "duration": 3.841,
+  "text": ">> Wait, dude. So this is you're telling me"
+ },
+ {
+  "start": 340.4,
+  "duration": 4.72,
+  "text": "so this is incredibly clickbaity"
+ },
+ {
+  "start": 342.88,
+  "duration": 5.52,
+  "text": "basically um the figures are"
+ },
+ {
+  "start": 345.12,
+  "duration": 4.96,
+  "text": "astronomically wrong and if you compare"
+ },
+ {
+  "start": 348.4,
+  "duration": 3.28,
+  "text": "it to just a casual restaurant we're"
+ },
+ {
+  "start": 350.08,
+  "duration": 3.44,
+  "text": "talking about burgers only here by the"
+ },
+ {
+  "start": 351.68,
+  "duration": 4.239,
+  "text": "way we're not talking about the fries"
+ },
+ {
+  "start": 353.52,
+  "duration": 3.92,
+  "text": "sides and everything else the milkshakes"
+ },
+ {
+  "start": 355.919,
+  "duration": 3.601,
+  "text": "go knows how much more the milkshakes"
+ },
+ {
+  "start": 357.44,
+  "duration": 3.84,
+  "text": "use we're just talking about the burgers"
+ },
+ {
+  "start": 359.52,
+  "duration": 4.0,
+  "text": "including like their restaurant output"
+ },
+ {
+  "start": 361.28,
+  "duration": 4.479,
+  "text": "and the supply chain for this so the"
+ },
+ {
+  "start": 363.52,
+  "duration": 4.32,
+  "text": "fact of the matter is this problem isn't"
+ },
+ {
+  "start": 365.759,
+  "duration": 4.0,
+  "text": "really a problem it's actually massively"
+ },
+ {
+  "start": 367.84,
+  "duration": 5.199,
+  "text": "overblown but what I'm curious about"
+ },
+ {
+  "start": 369.759,
+  "duration": 5.28,
+  "text": "Josh is like, okay, is this a realistic"
+ },
+ {
+  "start": 373.039,
+  "duration": 3.921,
+  "text": "take? Like I know that data centers use"
+ },
+ {
+  "start": 375.039,
+  "duration": 3.761,
+  "text": "a lot of water. How are they using it?"
+ },
+ {
+  "start": 376.96,
+  "duration": 4.48,
+  "text": "And like how much of this is renewable"
+ },
+ {
+  "start": 378.8,
+  "duration": 4.32,
+  "text": "versus is actually burned and evaporated"
+ },
+ {
+  "start": 381.44,
+  "duration": 3.12,
+  "text": "into the air and we never get it back."
+ },
+ {
+  "start": 383.12,
+  "duration": 2.96,
+  "text": "Like what's the comparison here?"
+ },
+ {
+  "start": 384.56,
+  "duration": 3.04,
+  "text": ">> Yes. Yes. Yes. Yes. Okay. So the truth"
+ },
+ {
+  "start": 386.08,
+  "duration": 3.2,
+  "text": "they are using lots of water. There's"
+ },
+ {
+  "start": 387.6,
+  "duration": 2.719,
+  "text": "hundreds of millions of gallons per year"
+ },
+ {
+  "start": 389.28,
+  "duration": 2.96,
+  "text": "that are going through these data"
+ },
+ {
+  "start": 390.319,
+  "duration": 3.921,
+  "text": "centers. Some of it gets lost, a lot of"
+ },
+ {
+  "start": 392.24,
+  "duration": 3.6,
+  "text": "it gets preserved. And the way they do"
+ },
+ {
+  "start": 394.24,
+  "duration": 3.28,
+  "text": "it is there's two types of cooling."
+ },
+ {
+  "start": 395.84,
+  "duration": 3.6,
+  "text": "There's dry cooling and then there's"
+ },
+ {
+  "start": 397.52,
+  "duration": 3.84,
+  "text": "adabatic cooling which is the process"
+ },
+ {
+  "start": 399.44,
+  "duration": 3.52,
+  "text": "where air cools down without exchanging"
+ },
+ {
+  "start": 401.36,
+  "duration": 3.36,
+  "text": "heat with its surroundings. So if you"
+ },
+ {
+  "start": 402.96,
+  "duration": 3.519,
+  "text": "remember the old iPhone episode that we"
+ },
+ {
+  "start": 404.72,
+  "duration": 3.44,
+  "text": "did that talked about vapor chamber, you"
+ },
+ {
+  "start": 406.479,
+  "duration": 3.681,
+  "text": "can imagine scaling a vapor chamber to"
+ },
+ {
+  "start": 408.16,
+  "duration": 3.759,
+  "text": "the size of an industrial data center"
+ },
+ {
+  "start": 410.16,
+  "duration": 3.84,
+  "text": "and that's roughly how the adabatic"
+ },
+ {
+  "start": 411.919,
+  "duration": 3.921,
+  "text": "cooling works. So it evaporates the"
+ },
+ {
+  "start": 414.0,
+  "duration": 3.759,
+  "text": "water, the water leaves the system and"
+ },
+ {
+  "start": 415.84,
+  "duration": 4.0,
+  "text": "that's where they lose about 267 million"
+ },
+ {
+  "start": 417.759,
+  "duration": 4.16,
+  "text": "gallons per year. And then the second"
+ },
+ {
+  "start": 419.84,
+  "duration": 3.68,
+  "text": "loss function is the flush and"
+ },
+ {
+  "start": 421.919,
+  "duration": 3.441,
+  "text": "discharge. So, one thing that I learned"
+ },
+ {
+  "start": 423.52,
+  "duration": 2.959,
+  "text": "in preparing for this episode is that"
+ },
+ {
+  "start": 425.36,
+  "duration": 3.04,
+  "text": "they I mean there's a lot of mineral"
+ },
+ {
+  "start": 426.479,
+  "duration": 4.72,
+  "text": "buildup in the water that they use and"
+ },
+ {
+  "start": 428.4,
+  "duration": 4.56,
+  "text": "67 million of those get discharged as"
+ },
+ {
+  "start": 431.199,
+  "duration": 3.761,
+  "text": "waste water per year. But those are the"
+ },
+ {
+  "start": 432.96,
+  "duration": 4.48,
+  "text": "two ways they do it. It's it's dry and"
+ },
+ {
+  "start": 434.96,
+  "duration": 5.44,
+  "text": "it's adabatic and there are promises in"
+ },
+ {
+  "start": 437.44,
+  "duration": 5.039,
+  "text": "2027 and 2028 from a lot of the major AI"
+ },
+ {
+  "start": 440.4,
+  "duration": 5.199,
+  "text": "labs to decrease this waste to about"
+ },
+ {
+  "start": 442.479,
+  "duration": 6.081,
+  "text": "95%. Uh currently it sits about 90%. So"
+ },
+ {
+  "start": 445.599,
+  "duration": 3.841,
+  "text": "90% gets recycled, 10% gets lost. those"
+ },
+ {
+  "start": 448.56,
+  "duration": 3.359,
+  "text": "numbers are going to increase"
+ },
+ {
+  "start": 449.44,
+  "duration": 4.24,
+  "text": "incrementally until about 2030 when the"
+ },
+ {
+  "start": 451.919,
+  "duration": 3.84,
+  "text": "number is actually net positive."
+ },
+ {
+  "start": 453.68,
+  "duration": 4.079,
+  "text": ">> Okay, so it sounds like the the"
+ },
+ {
+  "start": 455.759,
+  "duration": 4.0,
+  "text": "classical way of thinking about how data"
+ },
+ {
+  "start": 457.759,
+  "duration": 4.56,
+  "text": "centers get cooled is you run a bunch of"
+ },
+ {
+  "start": 459.759,
+  "duration": 4.72,
+  "text": "water in pipes through all these"
+ },
+ {
+  "start": 462.319,
+  "duration": 4.081,
+  "text": "different GPUs and it removes the heat"
+ },
+ {
+  "start": 464.479,
+  "duration": 4.401,
+  "text": "from these GPUs so that they they're"
+ },
+ {
+  "start": 466.4,
+  "duration": 4.639,
+  "text": "able to perform at optimal levels,"
+ },
+ {
+  "start": 468.88,
+  "duration": 5.36,
+  "text": "right? Um and part of this water"
+ },
+ {
+  "start": 471.039,
+  "duration": 5.121,
+  "text": "evaporates never to be seen again and"
+ },
+ {
+  "start": 474.24,
+  "duration": 4.56,
+  "text": "some of this water gets kind of recycled"
+ },
+ {
+  "start": 476.16,
+  "duration": 3.92,
+  "text": "over and over again. And the adabatic"
+ },
+ {
+  "start": 478.8,
+  "duration": 3.2,
+  "text": "system, I think this is what you said,"
+ },
+ {
+  "start": 480.08,
+  "duration": 3.6,
+  "text": "is kind of a hybrid of both of these"
+ },
+ {
+  "start": 482.0,
+  "duration": 3.84,
+  "text": "things. But most importantly, it's more"
+ },
+ {
+  "start": 483.68,
+  "duration": 3.84,
+  "text": "of a closed loop system. So we kind of"
+ },
+ {
+  "start": 485.84,
+  "duration": 4.639,
+  "text": "got like the majority of the water being"
+ },
+ {
+  "start": 487.52,
+  "duration": 5.92,
+  "text": "renewed. So there's a comparison between"
+ },
+ {
+  "start": 490.479,
+  "duration": 5.521,
+  "text": "water being renewed and water being"
+ },
+ {
+  "start": 493.44,
+  "duration": 3.759,
+  "text": "consumed, which means lost forever. Do I"
+ },
+ {
+  "start": 496.0,
+  "duration": 2.879,
+  "text": "have that right?"
+ },
+ {
+  "start": 497.199,
+  "duration": 3.28,
+  "text": ">> Yeah. So there's you could think of a"
+ },
+ {
+  "start": 498.879,
+  "duration": 3.44,
+  "text": "closed loop system, going back to that"
+ },
+ {
+  "start": 500.479,
+  "duration": 4.0,
+  "text": "vapor chamber. If a vapor chamber is"
+ },
+ {
+  "start": 502.319,
+  "duration": 4.241,
+  "text": "100% efficient at being closed loop"
+ },
+ {
+  "start": 504.479,
+  "duration": 3.601,
+  "text": "where water reaches the processor, it"
+ },
+ {
+  "start": 506.56,
+  "duration": 3.44,
+  "text": "heats up, it evaporates. As it"
+ },
+ {
+  "start": 508.08,
+  "duration": 4.24,
+  "text": "evaporates, it dissipates the heat. This"
+ },
+ {
+  "start": 510.0,
+  "duration": 3.76,
+  "text": "is that at scale, although with some"
+ },
+ {
+  "start": 512.32,
+  "duration": 3.04,
+  "text": "sort of a loss function at the end where"
+ },
+ {
+  "start": 513.76,
+  "duration": 3.44,
+  "text": "some of that evaporated water does"
+ },
+ {
+  "start": 515.36,
+  "duration": 3.599,
+  "text": "currently exit the system, it sits now"
+ },
+ {
+  "start": 517.2,
+  "duration": 2.24,
+  "text": "at about 10% and that's where that loss"
+ },
+ {
+  "start": 518.959,
+  "duration": 2.56,
+  "text": "comes from."
+ },
+ {
+  "start": 519.44,
+  "duration": 3.519,
+  "text": ">> But I'm guessing it's not 1.7 trillion"
+ },
+ {
+  "start": 521.519,
+  "duration": 4.88,
+  "text": "gallons of water a year. [laughter]"
+ },
+ {
+  "start": 522.959,
+  "duration": 4.721,
+  "text": ">> It's a a far cry from the 1.7 trillion"
+ },
+ {
+  "start": 526.399,
+  "duration": 2.801,
+  "text": "number. And then there's there's a"
+ },
+ {
+  "start": 527.68,
+  "duration": 2.8,
+  "text": "second aspect to this that gets a lot of"
+ },
+ {
+  "start": 529.2,
+  "duration": 3.199,
+  "text": "criticism which is the actual power"
+ },
+ {
+  "start": 530.48,
+  "duration": 3.52,
+  "text": "generation. How much water gets used in"
+ },
+ {
+  "start": 532.399,
+  "duration": 3.921,
+  "text": "the generation of energy through these"
+ },
+ {
+  "start": 534.0,
+  "duration": 4.24,
+  "text": "turbines that are natural gas some solar"
+ },
+ {
+  "start": 536.32,
+  "duration": 4.56,
+  "text": "and the answer to that is in the case of"
+ },
+ {
+  "start": 538.24,
+  "duration": 4.0,
+  "text": "Colossus 2 0%. There is no meaningful"
+ },
+ {
+  "start": 540.88,
+  "duration": 3.68,
+  "text": "water consumption for power generation"
+ },
+ {
+  "start": 542.24,
+  "duration": 4.48,
+  "text": "at all. The entirety of it comes from"
+ },
+ {
+  "start": 544.56,
+  "duration": 4.64,
+  "text": "cooling the GPU system which is closed"
+ },
+ {
+  "start": 546.72,
+  "duration": 4.72,
+  "text": "loop and done with water. So maybe maybe"
+ },
+ {
+  "start": 549.2,
+  "duration": 4.4,
+  "text": "we just go into where that 1.77 trillion"
+ },
+ {
+  "start": 551.44,
+  "duration": 4.16,
+  "text": "number even came from because this is"
+ },
+ {
+  "start": 553.6,
+  "duration": 3.359,
+  "text": "the source of a lot of the the narrative"
+ },
+ {
+  "start": 555.6,
+  "duration": 2.08,
+  "text": "that we've seen play out over the last"
+ },
+ {
+  "start": 556.959,
+  "duration": 3.761,
+  "text": "few weeks."
+ },
+ {
+  "start": 557.68,
+  "duration": 5.839,
+  "text": ">> Exactly. So I'm showing all of you folks"
+ },
+ {
+  "start": 560.72,
+  "duration": 6.559,
+  "text": "who are watching uh a scientific paper"
+ },
+ {
+  "start": 563.519,
+  "duration": 4.641,
+  "text": "from UC Riverside titled making AI less"
+ },
+ {
+  "start": 567.279,
+  "duration": 2.401,
+  "text": "thirsty."
+ },
+ {
+  "start": 568.16,
+  "duration": 2.239,
+  "text": ">> When you say scientific, you have to do"
+ },
+ {
+  "start": 569.68,
+  "duration": 3.68,
+  "text": "air quotes though."
+ },
+ {
+  "start": 570.399,
+  "duration": 5.201,
+  "text": ">> Yeah. Sorry. Sorry. Pseudo science. um"
+ },
+ {
+  "start": 573.36,
+  "duration": 4.64,
+  "text": "from this university called making AI"
+ },
+ {
+  "start": 575.6,
+  "duration": 5.52,
+  "text": "less thirsty uncovering and addressing"
+ },
+ {
+  "start": 578.0,
+  "duration": 6.8,
+  "text": "the secret water footprint of AI models."
+ },
+ {
+  "start": 581.12,
+  "duration": 5.6,
+  "text": "Now this paper is the source of a lot of"
+ },
+ {
+  "start": 584.8,
+  "duration": 3.44,
+  "text": "the clickbait headlines and Tik Toks"
+ },
+ {
+  "start": 586.72,
+  "duration": 4.799,
+  "text": "that you watch online. It's this one"
+ },
+ {
+  "start": 588.24,
+  "duration": 5.52,
+  "text": "number. 1.7 trillion gallons of water"
+ },
+ {
+  "start": 591.519,
+  "duration": 5.201,
+  "text": "will be consumed by AI data centers"
+ },
+ {
+  "start": 593.76,
+  "duration": 4.56,
+  "text": "alone by 2027. That's around the corner"
+ },
+ {
+  "start": 596.72,
+  "duration": 3.2,
+  "text": "that we're talking about next year here,"
+ },
+ {
+  "start": 598.32,
+  "duration": 2.8,
+  "text": "right? And so a bunch of people kind of"
+ },
+ {
+  "start": 599.92,
+  "duration": 2.479,
+  "text": "like threw up their hands and started"
+ },
+ {
+  "start": 601.12,
+  "duration": 3.52,
+  "text": "protesting data centers because they"
+ },
+ {
+  "start": 602.399,
+  "duration": 3.601,
+  "text": "were like that is so much water we're"
+ },
+ {
+  "start": 604.64,
+  "duration": 3.199,
+  "text": "not going to be we humans aren't going"
+ },
+ {
+  "start": 606.0,
+  "duration": 4.88,
+  "text": "to be left with enough water to consume"
+ },
+ {
+  "start": 607.839,
+  "duration": 6.24,
+  "text": "ourselves. But here's what this study"
+ },
+ {
+  "start": 610.88,
+  "duration": 5.519,
+  "text": "actually says. It claims 1.7 trillion"
+ },
+ {
+  "start": 614.079,
+  "duration": 4.641,
+  "text": "gallons of water are used for"
+ },
+ {
+  "start": 616.399,
+  "duration": 5.601,
+  "text": "withdrawal. That's a fancy term of"
+ },
+ {
+  "start": 618.72,
+  "duration": 5.92,
+  "text": "saying recycled. So imagine like the"
+ },
+ {
+  "start": 622.0,
+  "duration": 4.88,
+  "text": "water being taken used to cool down the"
+ },
+ {
+  "start": 624.64,
+  "duration": 4.96,
+  "text": "systems, the GPUs that we just mentioned"
+ },
+ {
+  "start": 626.88,
+  "duration": 4.88,
+  "text": "and then recycled again and again and"
+ },
+ {
+  "start": 629.6,
+  "duration": 3.76,
+  "text": "again. So it's not net new water we're"
+ },
+ {
+  "start": 631.76,
+  "duration": 3.68,
+  "text": "talking about here. Josh, do you want to"
+ },
+ {
+  "start": 633.36,
+  "duration": 4.24,
+  "text": "know the actual consumption that is"
+ },
+ {
+  "start": 635.44,
+  "duration": 3.839,
+  "text": "being like permanently removed the ones"
+ },
+ {
+  "start": 637.6,
+  "duration": 2.239,
+  "text": "that we should be trying to protest? It"
+ },
+ {
+  "start": 639.279,
+  "duration": 2.161,
+  "text": "is"
+ },
+ {
+  "start": 639.839,
+  "duration": 3.12,
+  "text": ">> I mean based on that it's it's what it's"
+ },
+ {
+  "start": 641.44,
+  "duration": 5.36,
+  "text": "at least a full order of magnitude off"
+ },
+ {
+  "start": 642.959,
+  "duration": 6.32,
+  "text": "than what is projected. No, it's 100 to"
+ },
+ {
+  "start": 646.8,
+  "duration": 5.44,
+  "text": "158 billion, not trillion, billion"
+ },
+ {
+  "start": 649.279,
+  "duration": 4.641,
+  "text": "gallons of water. That's 10%. Actually,"
+ },
+ {
+  "start": 652.24,
+  "duration": 4.24,
+  "text": "it's less than 10% if you take the lower"
+ },
+ {
+  "start": 653.92,
+  "duration": 4.0,
+  "text": "bound of the reported number. So, the"
+ },
+ {
+  "start": 656.48,
+  "duration": 3.599,
+  "text": "water that's actually being used by the"
+ },
+ {
+  "start": 657.92,
+  "duration": 4.56,
+  "text": "data centers is only kind of like 10 to"
+ },
+ {
+  "start": 660.079,
+  "duration": 3.76,
+  "text": "15% of that. And okay, so some people"
+ },
+ {
+  "start": 662.48,
+  "duration": 3.12,
+  "text": "then go like, what about the drinking"
+ },
+ {
+  "start": 663.839,
+  "duration": 3.841,
+  "text": "water? Like what percentage of that is"
+ },
+ {
+  "start": 665.6,
+  "duration": 5.04,
+  "text": "being affected from the study that was"
+ },
+ {
+  "start": 667.68,
+  "duration": 5.36,
+  "text": "being made? It's only 3%. headline"
+ },
+ {
+  "start": 670.64,
+  "duration": 4.319,
+  "text": "number. So, everyone took 1.7 trillion"
+ },
+ {
+  "start": 673.04,
+  "duration": 4.0,
+  "text": "gallons of water and assumed all of that"
+ },
+ {
+  "start": 674.959,
+  "duration": 4.081,
+  "text": "water was being wasted, never to be seen"
+ },
+ {
+  "start": 677.04,
+  "duration": 4.16,
+  "text": "again, used again, and it was pulling"
+ },
+ {
+  "start": 679.04,
+  "duration": 3.84,
+  "text": "from other resources when that strictly"
+ },
+ {
+  "start": 681.2,
+  "duration": 2.96,
+  "text": "isn't being true. So, the point I'm I'm"
+ },
+ {
+  "start": 682.88,
+  "duration": 3.92,
+  "text": "making, and I'm going to reiterate it"
+ },
+ {
+  "start": 684.16,
+  "duration": 4.72,
+  "text": "again, the water, the 1.7 trillion"
+ },
+ {
+  "start": 686.8,
+  "duration": 3.68,
+  "text": "gallons of water isn't being consumed."
+ },
+ {
+  "start": 688.88,
+  "duration": 3.92,
+  "text": "Think of it like this, like imagine"
+ },
+ {
+  "start": 690.48,
+  "duration": 4.4,
+  "text": "diverting a river to run through a mill."
+ },
+ {
+  "start": 692.8,
+  "duration": 3.68,
+  "text": "We do that today, right? And it flows"
+ },
+ {
+  "start": 694.88,
+  "duration": 4.24,
+  "text": "back into the river. That's called"
+ },
+ {
+  "start": 696.48,
+  "duration": 4.479,
+  "text": "withdrawal. That's the 1.7 trillion U"
+ },
+ {
+  "start": 699.12,
+  "duration": 4.56,
+  "text": "number that I'm pulling out here. So"
+ },
+ {
+  "start": 700.959,
+  "duration": 6.241,
+  "text": "most of the power plant water is being"
+ },
+ {
+  "start": 703.68,
+  "duration": 5.68,
+  "text": "reused over and over again. Um so that's"
+ },
+ {
+  "start": 707.2,
+  "duration": 4.24,
+  "text": "only the first major kind of bit of"
+ },
+ {
+  "start": 709.36,
+  "duration": 3.44,
+  "text": "pseudocience that we needed to bust. But"
+ },
+ {
+  "start": 711.44,
+  "duration": 4.0,
+  "text": "there's this second thing and Josh you"
+ },
+ {
+  "start": 712.8,
+  "duration": 5.44,
+  "text": "mentioned it earlier from ironically"
+ },
+ {
+  "start": 715.44,
+  "duration": 3.28,
+  "text": "Karen How who wrote this famous book"
+ },
+ {
+  "start": 718.24,
+  "duration": 1.52,
+  "text": "called"
+ },
+ {
+  "start": 718.72,
+  "duration": 3.04,
+  "text": ">> favorite author"
+ },
+ {
+  "start": 719.76,
+  "duration": 3.36,
+  "text": ">> called the empire of air. Let me let me"
+ },
+ {
+  "start": 721.76,
+  "duration": 4.4,
+  "text": "get this up here so everyone can see"
+ },
+ {
+  "start": 723.12,
+  "duration": 6.24,
+  "text": "this book. It has been uh rated over"
+ },
+ {
+  "start": 726.16,
+  "duration": 5.76,
+  "text": "1,300 times on Amazon. Uh but more"
+ },
+ {
+  "start": 729.36,
+  "duration": 4.88,
+  "text": "importantly, it has been quoted directly"
+ },
+ {
+  "start": 731.92,
+  "duration": 4.719,
+  "text": "by The Economist, the New York Times,"
+ },
+ {
+  "start": 734.24,
+  "duration": 6.0,
+  "text": "and so much more. Uh for this specific"
+ },
+ {
+  "start": 736.639,
+  "duration": 6.161,
+  "text": "stat, it says Google's data center will"
+ },
+ {
+  "start": 740.24,
+  "duration": 6.08,
+  "text": "use a thousand times the water of an"
+ },
+ {
+  "start": 742.8,
+  "duration": 6.0,
+  "text": "88,000 person city. Uh guess what? It"
+ },
+ {
+  "start": 746.32,
+  "duration": 5.199,
+  "text": "was off by a factor of not a thousand"
+ },
+ {
+  "start": 748.8,
+  "duration": 4.88,
+  "text": "times, 4,500"
+ },
+ {
+  "start": 751.519,
+  "duration": 4.641,
+  "text": "times. Josh, can you run me down these"
+ },
+ {
+  "start": 753.68,
+  "duration": 4.159,
+  "text": "stats? Cuz it's just insane, dude."
+ },
+ {
+  "start": 756.16,
+  "duration": 3.04,
+  "text": ">> No, that that actually makes me sick."
+ },
+ {
+  "start": 757.839,
+  "duration": 2.721,
+  "text": "It's horrible. So, instead of comparing"
+ },
+ {
+  "start": 759.2,
+  "duration": 4.079,
+  "text": "it to Google, we're going to start with"
+ },
+ {
+  "start": 760.56,
+  "duration": 4.0,
+  "text": "golf courses because that's it's just if"
+ },
+ {
+  "start": 763.279,
+  "duration": 2.401,
+  "text": "you want if you want to come at it, you"
+ },
+ {
+  "start": 764.56,
+  "duration": 3.519,
+  "text": "got to start with the golf course. The"
+ },
+ {
+  "start": 765.68,
+  "duration": 4.88,
+  "text": "average golf course 312 gallons um"
+ },
+ {
+  "start": 768.079,
+  "duration": 4.56,
+  "text": "312,000 gallons of water. Desert golf"
+ },
+ {
+  "start": 770.56,
+  "duration": 4.959,
+  "text": "course is 1 to 2 million. A Google data"
+ },
+ {
+  "start": 772.639,
+  "duration": 5.601,
+  "text": "center in Virginia is 400,000. Now, what"
+ },
+ {
+  "start": 775.519,
+  "duration": 6.559,
+  "text": "does that 400,000 give you? um that"
+ },
+ {
+  "start": 778.24,
+  "duration": 5.52,
+  "text": "powers Gmail, Google Drive, YouTube, the"
+ },
+ {
+  "start": 782.078,
+  "duration": 3.602,
+  "text": "[laughter] entire G Suite for billions"
+ },
+ {
+  "start": 783.76,
+  "duration": 4.319,
+  "text": "of people around the world with the"
+ },
+ {
+  "start": 785.68,
+  "duration": 4.8,
+  "text": "equivalent of 1.2 golf courses worth of"
+ },
+ {
+  "start": 788.079,
+  "duration": 5.601,
+  "text": "water for billions of people. Google's"
+ },
+ {
+  "start": 790.48,
+  "duration": 6.96,
+  "text": "global data center that powers 4 billion"
+ },
+ {
+  "start": 793.68,
+  "duration": 6.8,
+  "text": "accounts equals 43 golf courses. And in"
+ },
+ {
+  "start": 797.44,
+  "duration": 4.72,
+  "text": "the state of Arizona, there are 370. So"
+ },
+ {
+  "start": 800.48,
+  "duration": 3.84,
+  "text": "if you're if you're comparing apples to"
+ },
+ {
+  "start": 802.16,
+  "duration": 4.56,
+  "text": "apples here, that is the lof's"
+ },
+ {
+  "start": 804.32,
+  "duration": 4.16,
+  "text": "comparison. And it's it's just so off."
+ },
+ {
+  "start": 806.72,
+  "duration": 3.44,
+  "text": "Um, this this essay that was reported,"
+ },
+ {
+  "start": 808.48,
+  "duration": 3.28,
+  "text": "this book that was published, it's off"
+ },
+ {
+  "start": 810.16,
+  "duration": 4.0,
+  "text": "by like several orders of magnitude."
+ },
+ {
+  "start": 811.76,
+  "duration": 4.079,
+  "text": "It's not even close. I mean, I I'm"
+ },
+ {
+  "start": 814.16,
+  "duration": 3.04,
+  "text": "looking at some of the things that they"
+ },
+ {
+  "start": 815.839,
+  "duration": 2.641,
+  "text": "got wrong because someone did a"
+ },
+ {
+  "start": 817.2,
+  "duration": 2.96,
+  "text": "breakdown of this book that's been"
+ },
+ {
+  "start": 818.48,
+  "duration": 3.76,
+  "text": "quoted so many times and that's behind"
+ },
+ {
+  "start": 820.16,
+  "duration": 5.44,
+  "text": "all these headlines. Um, the book"
+ },
+ {
+  "start": 822.24,
+  "duration": 5.36,
+  "text": "reported 5 million L as the city's"
+ },
+ {
+  "start": 825.6,
+  "duration": 3.679,
+  "text": "annual water use. But that was"
+ },
+ {
+  "start": 827.6,
+  "duration": 6.08,
+  "text": "misconstrued. What she actually meant"
+ },
+ {
+  "start": 829.279,
+  "duration": 6.0,
+  "text": "was 5 billion cubic meters. for for for"
+ },
+ {
+  "start": 833.68,
+  "duration": 3.12,
+  "text": "understanding here that"
+ },
+ {
+  "start": 835.279,
+  "duration": 2.24,
+  "text": ">> liters and cubic meters are very"
+ },
+ {
+  "start": 836.8,
+  "duration": 2.479,
+  "text": "different things."
+ },
+ {
+  "start": 837.519,
+  "duration": 4.081,
+  "text": ">> Very very different things. So she"
+ },
+ {
+  "start": 839.279,
+  "duration": 4.721,
+  "text": "confused liters with cubic meters which"
+ },
+ {
+  "start": 841.6,
+  "duration": 4.88,
+  "text": "is already a,000x error. But then she"
+ },
+ {
+  "start": 844.0,
+  "duration": 4.88,
+  "text": "said the data center would actually use"
+ },
+ {
+  "start": 846.48,
+  "duration": 4.799,
+  "text": "3% of the municipal water system not"
+ },
+ {
+  "start": 848.88,
+  "duration": 4.24,
+  "text": "a,000x. That's where we led to the"
+ },
+ {
+  "start": 851.279,
+  "duration": 4.8,
+  "text": "4,500x"
+ },
+ {
+  "start": 853.12,
+  "duration": 6.48,
+  "text": "factor off that she was. So basically,"
+ },
+ {
+  "start": 856.079,
+  "duration": 5.281,
+  "text": "it is an absolute like incorrect piece"
+ },
+ {
+  "start": 859.6,
+  "duration": 3.84,
+  "text": "of reporting that has been spread by"
+ },
+ {
+  "start": 861.36,
+  "duration": 3.599,
+  "text": "some of the most important and popular"
+ },
+ {
+  "start": 863.44,
+  "duration": 3.36,
+  "text": "media publications that we've seen."
+ },
+ {
+  "start": 864.959,
+  "duration": 4.801,
+  "text": "Josh, I I want to I want to kind of take"
+ },
+ {
+  "start": 866.8,
+  "duration": 4.159,
+  "text": "your um your golf course thing a little"
+ },
+ {
+  "start": 869.76,
+  "duration": 2.079,
+  "text": "further because I actually quite like"
+ },
+ {
+  "start": 870.959,
+  "duration": 1.841,
+  "text": "that. Let's just"
+ },
+ {
+  "start": 871.839,
+  "duration": 1.44,
+  "text": ">> Okay, we'll keep going on the golf"
+ },
+ {
+  "start": 872.8,
+  "duration": 1.92,
+  "text": "course."
+ },
+ {
+  "start": 873.279,
+  "duration": 2.881,
+  "text": ">> Okay, so what's the number one state"
+ },
+ {
+  "start": 874.72,
+  "duration": 4.559,
+  "text": "that's been getting a lot of protests"
+ },
+ {
+  "start": 876.16,
+  "duration": 5.28,
+  "text": "about data centers? Arizona."
+ },
+ {
+  "start": 879.279,
+  "duration": 6.481,
+  "text": ">> Let's just look at the golf courses in"
+ },
+ {
+  "start": 881.44,
+  "duration": 6.88,
+  "text": "Arizona. Arizona has 370 golf courses."
+ },
+ {
+  "start": 885.76,
+  "duration": 4.72,
+  "text": "Each golf course consumes about 1 to two"
+ },
+ {
+  "start": 888.32,
+  "duration": 3.84,
+  "text": "million gallons of water per day. So"
+ },
+ {
+  "start": 890.48,
+  "duration": 4.24,
+  "text": "that's around"
+ },
+ {
+  "start": 892.16,
+  "duration": 4.32,
+  "text": ">> 400 to 800 million gallons per day for"
+ },
+ {
+  "start": 894.72,
+  "duration": 4.08,
+  "text": "Arizona golf course, right? For all"
+ },
+ {
+  "start": 896.48,
+  "duration": 5.599,
+  "text": "Arizona golf course. Um if you compare"
+ },
+ {
+  "start": 898.8,
+  "duration": 6.64,
+  "text": "that to data centers that consume 95"
+ },
+ {
+  "start": 902.079,
+  "duration": 6.401,
+  "text": "million gallons or rather 0.12%"
+ },
+ {
+  "start": 905.44,
+  "duration": 5.04,
+  "text": "of county water, that's like just in"
+ },
+ {
+  "start": 908.48,
+  "duration": 4.719,
+  "text": "Arizona alone. So golf courses in"
+ },
+ {
+  "start": 910.48,
+  "duration": 5.12,
+  "text": "Arizona 29 billion gallons per year and"
+ },
+ {
+  "start": 913.199,
+  "duration": 4.0,
+  "text": "a data center the biggest one in Arizona"
+ },
+ {
+  "start": 915.6,
+  "duration": 6.0,
+  "text": "or actually collectively all of these"
+ },
+ {
+  "start": 917.199,
+  "duration": 7.841,
+  "text": "actually my correction is just 0.12% of"
+ },
+ {
+  "start": 921.6,
+  "duration": 5.2,
+  "text": "that 900 million gallons per year. So"
+ },
+ {
+  "start": 925.04,
+  "duration": 3.84,
+  "text": "it's obvious that there's just a lot of"
+ },
+ {
+  "start": 926.8,
+  "duration": 3.76,
+  "text": "misinformation out there and I think"
+ },
+ {
+  "start": 928.88,
+  "duration": 4.24,
+  "text": "it's really important to just bust this"
+ },
+ {
+  "start": 930.56,
+  "duration": 4.399,
+  "text": "wide open completely. It's just wrong."
+ },
+ {
+  "start": 933.12,
+  "duration": 4.32,
+  "text": "And part of me thinks that a lot of the"
+ },
+ {
+  "start": 934.959,
+  "duration": 4.801,
+  "text": "hatred, if I'm being honest, Josh, I"
+ },
+ {
+  "start": 937.44,
+  "duration": 5.04,
+  "text": "think comes from people kind of equating"
+ },
+ {
+  "start": 939.76,
+  "duration": 4.879,
+  "text": "AI to enriching people that they don't"
+ },
+ {
+  "start": 942.48,
+  "duration": 3.919,
+  "text": "maybe like. Like, I get it. Like, AI"
+ },
+ {
+  "start": 944.639,
+  "duration": 4.401,
+  "text": "will be used as a tool to enrich"
+ },
+ {
+  "start": 946.399,
+  "duration": 4.641,
+  "text": "billionaires even further. Um, it's so"
+ },
+ {
+  "start": 949.04,
+  "duration": 3.28,
+  "text": "wasteful. I don't use it. But what"
+ },
+ {
+  "start": 951.04,
+  "duration": 3.68,
+  "text": "people don't realize is the average"
+ },
+ {
+  "start": 952.32,
+  "duration": 3.6,
+  "text": "activity that you do on a weekend or the"
+ },
+ {
+  "start": 954.72,
+  "duration": 4.96,
+  "text": "average bit of food that you might"
+ },
+ {
+  "start": 955.92,
+  "duration": 5.599,
+  "text": "consume, buying a burger, 668 years"
+ },
+ {
+  "start": 959.68,
+  "duration": 3.92,
+  "text": "straight of using Grock 30 times a day."
+ },
+ {
+  "start": 961.519,
+  "duration": 4.481,
+  "text": "People don't do that that often. It's"
+ },
+ {
+  "start": 963.6,
+  "duration": 2.72,
+  "text": "just it's important to level set in my"
+ },
+ {
+  "start": 966.0,
+  "duration": 1.759,
+  "text": "opinion."
+ },
+ {
+  "start": 966.32,
+  "duration": 3.199,
+  "text": ">> Yeah, there are a lot of valid"
+ },
+ {
+  "start": 967.759,
+  "duration": 3.52,
+  "text": "criticisms. This is unfortunately not"
+ },
+ {
+  "start": 969.519,
+  "duration": 4.161,
+  "text": "one of them, but there are some"
+ },
+ {
+  "start": 971.279,
+  "duration": 5.12,
+  "text": "instances in which it does or it has in"
+ },
+ {
+  "start": 973.68,
+  "duration": 4.56,
+  "text": "the past actually affected the localized"
+ },
+ {
+  "start": 976.399,
+  "duration": 3.521,
+  "text": "effects where very small towns have"
+ },
+ {
+  "start": 978.24,
+  "duration": 4.48,
+  "text": "actually felt an impact of this. They"
+ },
+ {
+  "start": 979.92,
+  "duration": 5.2,
+  "text": "date most recently back to 2022. There"
+ },
+ {
+  "start": 982.72,
+  "duration": 4.799,
+  "text": "actually hasn't been many site sources"
+ },
+ {
+  "start": 985.12,
+  "duration": 3.44,
+  "text": "recently that have determined that it is"
+ },
+ {
+  "start": 987.519,
+  "duration": 2.32,
+  "text": "making a problem, but there have been"
+ },
+ {
+  "start": 988.56,
+  "duration": 3.36,
+  "text": "some instances. The first one was in"
+ },
+ {
+  "start": 989.839,
+  "duration": 3.92,
+  "text": "Oregon where a Google data center"
+ },
+ {
+  "start": 991.92,
+  "duration": 4.159,
+  "text": "consumed 29% of the town's local water"
+ },
+ {
+  "start": 993.759,
+  "duration": 4.241,
+  "text": "supply. There's another one from 2019 in"
+ },
+ {
+  "start": 996.079,
+  "duration": 4.161,
+  "text": "Virginia, Virginia famously. That's"
+ },
+ {
+  "start": 998.0,
+  "duration": 3.519,
+  "text": "where a lot of the internet data center"
+ },
+ {
+  "start": 1000.24,
+  "duration": 3.519,
+  "text": "runs. I think a majority of the data"
+ },
+ {
+  "start": 1001.519,
+  "duration": 5.921,
+  "text": "center is run from these Virginia AWS"
+ },
+ {
+  "start": 1003.759,
+  "duration": 6.801,
+  "text": "servers. Uh it consumes 63% of Loaden"
+ },
+ {
+  "start": 1007.44,
+  "duration": 5.6,
+  "text": "County in Virginia in 2019. But since"
+ },
+ {
+  "start": 1010.56,
+  "duration": 3.92,
+  "text": "then, there really hasn't been that much"
+ },
+ {
+  "start": 1013.04,
+  "duration": 3.039,
+  "text": "of an interference with the local water"
+ },
+ {
+  "start": 1014.48,
+  "duration": 3.44,
+  "text": "supply. And there have been solutions"
+ },
+ {
+  "start": 1016.079,
+  "duration": 5.281,
+  "text": "proposed from the companies who are most"
+ },
+ {
+  "start": 1017.92,
+  "duration": 5.12,
+  "text": "responsible for creating that strain and"
+ },
+ {
+  "start": 1021.36,
+  "duration": 3.76,
+  "text": "that is Google, Amazon, Meta and"
+ },
+ {
+  "start": 1023.04,
+  "duration": 4.639,
+  "text": "Microsoft who all committed to be water"
+ },
+ {
+  "start": 1025.12,
+  "duration": 4.079,
+  "text": "positive by 2030 using new cooling"
+ },
+ {
+  "start": 1027.679,
+  "duration": 3.12,
+  "text": "techniques. So that vapor chamber that"
+ },
+ {
+  "start": 1029.199,
+  "duration": 3.681,
+  "text": "we were talking about earlier will be"
+ },
+ {
+  "start": 1030.799,
+  "duration": 4.081,
+  "text": "done at an industrial scale and will"
+ },
+ {
+  "start": 1032.88,
+  "duration": 4.959,
+  "text": "actually be able to pres um preserve"
+ },
+ {
+  "start": 1034.88,
+  "duration": 4.48,
+  "text": "100% of the closed loop water supply and"
+ },
+ {
+  "start": 1037.839,
+  "duration": 3.84,
+  "text": "I think that's going to be a really big"
+ },
+ {
+  "start": 1039.36,
+  "duration": 4.24,
+  "text": "deal. That paired with direct to chip"
+ },
+ {
+  "start": 1041.679,
+  "duration": 3.12,
+  "text": "cooling is also going to make a big"
+ },
+ {
+  "start": 1043.6,
+  "duration": 3.28,
+  "text": "difference. If you remember our Vera"
+ },
+ {
+  "start": 1044.799,
+  "duration": 3.76,
+  "text": "Rubin episode where we talked about how"
+ },
+ {
+  "start": 1046.88,
+  "duration": 3.039,
+  "text": "the new chips are cooled, the actual"
+ },
+ {
+  "start": 1048.559,
+  "duration": 4.801,
+  "text": "cooling temperature, if I remember"
+ },
+ {
+  "start": 1049.919,
+  "duration": 5.12,
+  "text": "right, it was like 115° F that it could"
+ },
+ {
+  "start": 1053.36,
+  "duration": 3.84,
+  "text": "be. So now you could actually cool these"
+ },
+ {
+  "start": 1055.039,
+  "duration": 4.481,
+  "text": "chips with hot water. It requires much"
+ },
+ {
+  "start": 1057.2,
+  "duration": 4.0,
+  "text": "less um air cooling is getting a little"
+ },
+ {
+  "start": 1059.52,
+  "duration": 3.44,
+  "text": "more interesting. There's a lot of"
+ },
+ {
+  "start": 1061.2,
+  "duration": 3.359,
+  "text": "solutions um coming along the way that"
+ },
+ {
+  "start": 1062.96,
+  "duration": 3.04,
+  "text": "will make this a lot more resource or a"
+ },
+ {
+  "start": 1064.559,
+  "duration": 3.601,
+  "text": "lot less resource intensive."
+ },
+ {
+  "start": 1066.0,
+  "duration": 6.24,
+  "text": ">> Cool. So, if I were to summarize some"
+ },
+ {
+  "start": 1068.16,
+  "duration": 5.519,
+  "text": "takeaways for this mythbusting episode,"
+ },
+ {
+  "start": 1072.24,
+  "duration": 3.76,
+  "text": "um there's a few that come to mind."
+ },
+ {
+  "start": 1073.679,
+  "duration": 4.161,
+  "text": "Number one, the the numbers just don't"
+ },
+ {
+  "start": 1076.0,
+  "duration": 3.919,
+  "text": "support the panic that people are"
+ },
+ {
+  "start": 1077.84,
+  "duration": 4.16,
+  "text": "putting out there. Like the fact is AI"
+ },
+ {
+  "start": 1079.919,
+  "duration": 4.88,
+  "text": "data centers currently today, and it"
+ },
+ {
+  "start": 1082.0,
+  "duration": 5.12,
+  "text": "might change later, use a fraction of"
+ },
+ {
+  "start": 1084.799,
+  "duration": 4.88,
+  "text": "what golf courses, agriculture, the"
+ },
+ {
+  "start": 1087.12,
+  "duration": 5.12,
+  "text": "t-shirt that you're wearing consumes to"
+ },
+ {
+  "start": 1089.679,
+  "duration": 4.321,
+  "text": "produce. So, even if we tripled AI water"
+ },
+ {
+  "start": 1092.24,
+  "duration": 4.16,
+  "text": "usage today, it would still pretty much"
+ },
+ {
+  "start": 1094.0,
+  "duration": 6.16,
+  "text": "be a rounding error. Number two, the"
+ },
+ {
+  "start": 1096.4,
+  "duration": 6.88,
+  "text": "context matters. You can't confuse 1,000"
+ },
+ {
+  "start": 1100.16,
+  "duration": 6.96,
+  "text": "LERs with 5 billion or whatever the"
+ },
+ {
+  "start": 1103.28,
+  "duration": 6.24,
+  "text": "number was um cubic meters of water. Um"
+ },
+ {
+  "start": 1107.12,
+  "duration": 4.4,
+  "text": "that is super important and comparing"
+ },
+ {
+  "start": 1109.52,
+  "duration": 3.84,
+  "text": "water consumption for AI data centers"
+ },
+ {
+  "start": 1111.52,
+  "duration": 3.2,
+  "text": "and your average burger joint might just"
+ },
+ {
+  "start": 1113.36,
+  "duration": 2.64,
+  "text": "be the comparison that you need to kind"
+ },
+ {
+  "start": 1114.72,
+  "duration": 2.959,
+  "text": "of like set you straight and be like,"
+ },
+ {
+  "start": 1116.0,
+  "duration": 3.44,
+  "text": "okay, well maybe this isn't that"
+ },
+ {
+  "start": 1117.679,
+  "duration": 3.281,
+  "text": "important going forwards. And then the"
+ },
+ {
+  "start": 1119.44,
+  "duration": 4.8,
+  "text": "third thing which I think is kind of"
+ },
+ {
+  "start": 1120.96,
+  "duration": 5.28,
+  "text": "under spoken about quite a lot is I"
+ },
+ {
+  "start": 1124.24,
+  "duration": 3.84,
+  "text": "think if I were to guess we're moving"
+ },
+ {
+  "start": 1126.24,
+  "duration": 5.04,
+  "text": "towards a world where we end up actually"
+ },
+ {
+  "start": 1128.08,
+  "duration": 4.88,
+  "text": "using less water for data centers right"
+ },
+ {
+  "start": 1131.28,
+  "duration": 3.279,
+  "text": "part of it is due to like the different"
+ },
+ {
+  "start": 1132.96,
+  "duration": 4.0,
+  "text": "systems like the adiabatic system that"
+ },
+ {
+  "start": 1134.559,
+  "duration": 4.081,
+  "text": "you mentioned Josh but also like I think"
+ },
+ {
+  "start": 1136.96,
+  "duration": 4.32,
+  "text": "a lot of these AI companies are going to"
+ },
+ {
+  "start": 1138.64,
+  "duration": 5.12,
+  "text": "start building water recycling plants to"
+ },
+ {
+  "start": 1141.28,
+  "duration": 4.16,
+  "text": "kind of push that 90% water renewability"
+ },
+ {
+  "start": 1143.76,
+  "duration": 3.919,
+  "text": "figure that we mentioned earlier much"
+ },
+ {
+  "start": 1145.44,
+  "duration": 4.8,
+  "text": "much higher. I think Colossus 2 and Elon"
+ },
+ {
+  "start": 1147.679,
+  "duration": 4.561,
+  "text": "is doing that uh right now for Colossus"
+ },
+ {
+  "start": 1150.24,
+  "duration": 4.319,
+  "text": "3 actually. They're building out a water"
+ },
+ {
+  "start": 1152.24,
+  "duration": 5.12,
+  "text": "recycling plant. So I think overall this"
+ },
+ {
+  "start": 1154.559,
+  "duration": 4.321,
+  "text": "is a nothing burger, pardon the pun. Um"
+ },
+ {
+  "start": 1157.36,
+  "duration": 2.48,
+  "text": "and we're going to look back on this."
+ },
+ {
+  "start": 1158.88,
+  "duration": 2.56,
+  "text": "Yeah, we're going to look back on this"
+ },
+ {
+  "start": 1159.84,
+  "duration": 4.24,
+  "text": "in the future and realize that we're"
+ },
+ {
+  "start": 1161.44,
+  "duration": 4.4,
+  "text": "consuming water in much faster ways in"
+ },
+ {
+  "start": 1164.08,
+  "duration": 4.56,
+  "text": "so many other industries that we aren't"
+ },
+ {
+  "start": 1165.84,
+  "duration": 5.28,
+  "text": "currently protesting. So keep quiet, eat"
+ },
+ {
+  "start": 1168.64,
+  "duration": 4.159,
+  "text": "your burger, and let the AI flow."
+ },
+ {
+  "start": 1171.12,
+  "duration": 3.6,
+  "text": ">> So if you had to guess what the next"
+ },
+ {
+  "start": 1172.799,
+  "duration": 3.12,
+  "text": "narrative would be, uh that has a"
+ },
+ {
+  "start": 1174.72,
+  "duration": 2.8,
+  "text": "negative spin on it. Do you have any"
+ },
+ {
+  "start": 1175.919,
+  "duration": 3.441,
+  "text": "ideas? I think my answer is going to be"
+ },
+ {
+  "start": 1177.52,
+  "duration": 3.6,
+  "text": "energy. I think they're going to start"
+ },
+ {
+  "start": 1179.36,
+  "duration": 3.84,
+  "text": "to converge on"
+ },
+ {
+  "start": 1181.12,
+  "duration": 4.64,
+  "text": ">> the correct argument, which is the"
+ },
+ {
+  "start": 1183.2,
+  "duration": 4.88,
+  "text": "energy consumption on a localized scale"
+ },
+ {
+  "start": 1185.76,
+  "duration": 4.88,
+  "text": ">> starting to actually impact the cost per"
+ },
+ {
+  "start": 1188.08,
+  "duration": 4.16,
+  "text": "kilowatt of the average person's home."
+ },
+ {
+  "start": 1190.64,
+  "duration": 3.12,
+  "text": "And how does that get offloaded? Well, a"
+ },
+ {
+  "start": 1192.24,
+  "duration": 4.799,
+  "text": "lot more natural gas turbines, a lot"
+ },
+ {
+  "start": 1193.76,
+  "duration": 4.64,
+  "text": "more solar panels, and the process of"
+ },
+ {
+  "start": 1197.039,
+  "duration": 3.361,
+  "text": "scaling that up is happening, but it's"
+ },
+ {
+  "start": 1198.4,
+  "duration": 4.08,
+  "text": "happening slower than the scale at which"
+ },
+ {
+  "start": 1200.4,
+  "duration": 4.08,
+  "text": "they're consuming. So when you take a"
+ },
+ {
+  "start": 1202.48,
+  "duration": 4.64,
+  "text": "gigawatt data center like Colossus 2"
+ },
+ {
+  "start": 1204.48,
+  "duration": 4.72,
+  "text": "that is consuming the equivalent"
+ },
+ {
+  "start": 1207.12,
+  "duration": 4.16,
+  "text": "collective output of San Francisco"
+ },
+ {
+  "start": 1209.2,
+  "duration": 4.479,
+  "text": "localized to a small town in Tennessee,"
+ },
+ {
+  "start": 1211.28,
+  "duration": 4.32,
+  "text": "there are impacts there that are real."
+ },
+ {
+  "start": 1213.679,
+  "duration": 4.0,
+  "text": "Um it's just a matter of time until"
+ },
+ {
+  "start": 1215.6,
+  "duration": 3.52,
+  "text": "those those kind of get uncovered and"
+ },
+ {
+  "start": 1217.679,
+  "duration": 3.601,
+  "text": "then get dealt with. I mean they are"
+ },
+ {
+  "start": 1219.12,
+  "duration": 4.16,
+  "text": "dealing with it quickly. Um but there is"
+ },
+ {
+  "start": 1221.28,
+  "duration": 3.279,
+  "text": "a real strain happening on some grids"
+ },
+ {
+  "start": 1223.28,
+  "duration": 3.519,
+  "text": "that are localized to where these data"
+ },
+ {
+  "start": 1224.559,
+  "duration": 4.24,
+  "text": "centers exist. I agree with you and I"
+ },
+ {
+  "start": 1226.799,
+  "duration": 4.24,
+  "text": "actually think the numbers that will be"
+ },
+ {
+  "start": 1228.799,
+  "duration": 4.721,
+  "text": "quoted on headlines about that"
+ },
+ {
+  "start": 1231.039,
+  "duration": 5.281,
+  "text": "specifically will actually be closer to"
+ },
+ {
+  "start": 1233.52,
+  "duration": 5.44,
+  "text": "home and to the point because it's"
+ },
+ {
+  "start": 1236.32,
+  "duration": 4.479,
+  "text": "simple enough to kind of scale uh new"
+ },
+ {
+  "start": 1238.96,
+  "duration": 4.32,
+  "text": "water techniques to kind of cool stuff"
+ },
+ {
+  "start": 1240.799,
+  "duration": 4.24,
+  "text": "down. Like we reported on a previous"
+ },
+ {
+  "start": 1243.28,
+  "duration": 3.519,
+  "text": "episode I think like two weeks ago that"
+ },
+ {
+  "start": 1245.039,
+  "duration": 3.921,
+  "text": "they're not even using cold water"
+ },
+ {
+  "start": 1246.799,
+  "duration": 4.641,
+  "text": "anymore. They're using warm water 45"
+ },
+ {
+  "start": 1248.96,
+  "duration": 4.88,
+  "text": "degrees Celsius or Fahrenheit which is"
+ },
+ {
+  "start": 1251.44,
+  "duration": 4.64,
+  "text": "super warm. I think it's like 90° F to"
+ },
+ {
+  "start": 1253.84,
+  "duration": 3.92,
+  "text": "cool these systems down. I think it's a"
+ },
+ {
+  "start": 1256.08,
+  "duration": 3.36,
+  "text": "different game with energy where we"
+ },
+ {
+  "start": 1257.76,
+  "duration": 4.399,
+  "text": "actually do have limited constraint. It"
+ },
+ {
+  "start": 1259.44,
+  "duration": 4.8,
+  "text": "takes so much more work and expertise to"
+ },
+ {
+  "start": 1262.159,
+  "duration": 4.721,
+  "text": "scale that and we're going to have to"
+ },
+ {
+  "start": 1264.24,
+  "duration": 5.04,
+  "text": "tap into like town supply or city"
+ },
+ {
+  "start": 1266.88,
+  "duration": 3.279,
+  "text": "supply. So I agree with you. I uh I'm"
+ },
+ {
+  "start": 1269.28,
+  "duration": 2.48,
+  "text": "looking forward to kind of like"
+ },
+ {
+  "start": 1270.159,
+  "duration": 2.721,
+  "text": "unpicking that one in the future."
+ },
+ {
+  "start": 1271.76,
+  "duration": 2.799,
+  "text": ">> Yeah, we'd be good at this. We should"
+ },
+ {
+  "start": 1272.88,
+  "duration": 4.32,
+  "text": "design the next SCO up against our own"
+ },
+ {
+  "start": 1274.559,
+  "duration": 4.48,
+  "text": "industry. I think that would be"
+ },
+ {
+  "start": 1277.2,
+  "duration": 4.64,
+  "text": ">> much better to consult with the experts"
+ },
+ {
+  "start": 1279.039,
+  "duration": 4.321,
+  "text": "prior to prior to doing this next time."
+ },
+ {
+  "start": 1281.84,
+  "duration": 3.44,
+  "text": ">> Um, but yeah, I guess that concludes the"
+ },
+ {
+  "start": 1283.36,
+  "duration": 3.679,
+  "text": "uh the Mythbusters episode on the first"
+ },
+ {
+  "start": 1285.28,
+  "duration": 4.399,
+  "text": "one that we'll be dealing with, which is"
+ },
+ {
+  "start": 1287.039,
+  "duration": 5.041,
+  "text": "the water consumption and the the new"
+ },
+ {
+  "start": 1289.679,
+  "duration": 5.441,
+  "text": "metric that is burgers or tokens per"
+ },
+ {
+  "start": 1292.08,
+  "duration": 5.92,
+  "text": "burger. And in the the case of our"
+ },
+ {
+  "start": 1295.12,
+  "duration": 4.24,
+  "text": "tokens per burger metric, the uh cost is"
+ },
+ {
+  "start": 1298.0,
+  "duration": 4.08,
+  "text": "very low. And I don't think this is"
+ },
+ {
+  "start": 1299.36,
+  "duration": 4.16,
+  "text": "anything to actually worry about. Um,"
+ },
+ {
+  "start": 1302.08,
+  "duration": 2.8,
+  "text": "that's the end of the episode, but I'm"
+ },
+ {
+  "start": 1303.52,
+  "duration": 3.44,
+  "text": "actually curious whether you guys"
+ },
+ {
+  "start": 1304.88,
+  "duration": 4.56,
+  "text": "enjoyed this. We hope you guys learned"
+ },
+ {
+  "start": 1306.96,
+  "duration": 3.839,
+  "text": "something new from this. Um, Josh and I"
+ },
+ {
+  "start": 1309.44,
+  "duration": 2.56,
+  "text": "kind of like went back and forth on this"
+ },
+ {
+  "start": 1310.799,
+  "duration": 3.441,
+  "text": "whether we should do this episode. We"
+ },
+ {
+  "start": 1312.0,
+  "duration": 4.32,
+  "text": "realize like a mythbusting series could"
+ },
+ {
+  "start": 1314.24,
+  "duration": 3.679,
+  "text": "be really cool because there's just a"
+ },
+ {
+  "start": 1316.32,
+  "duration": 3.12,
+  "text": "lot of myths and false claims out there"
+ },
+ {
+  "start": 1317.919,
+  "duration": 3.12,
+  "text": "and we face it every day. We try and"
+ },
+ {
+  "start": 1319.44,
+  "duration": 2.64,
+  "text": "unpack it, spend all of our time"
+ },
+ {
+  "start": 1321.039,
+  "duration": 2.64,
+  "text": "figuring this stuff out."
+ },
+ {
+  "start": 1322.08,
+  "duration": 1.92,
+  "text": ">> And I love that show growing up. It was"
+ },
+ {
+  "start": 1323.679,
+  "duration": 2.081,
+  "text": "great."
+ },
+ {
+  "start": 1324.0,
+  "duration": 3.6,
+  "text": ">> Yes. Same. Same. Actually, dude, maybe"
+ },
+ {
+  "start": 1325.76,
+  "duration": 3.919,
+  "text": "we need to we need to come back with"
+ },
+ {
+  "start": 1327.6,
+  "duration": 3.92,
+  "text": "some glasses for the next Mythbusting"
+ },
+ {
+  "start": 1329.679,
+  "duration": 3.761,
+  "text": "episode. Maybe a trench coat, like a"
+ },
+ {
+  "start": 1331.52,
+  "duration": 3.6,
+  "text": "fedora. Maybe really lean into it."
+ },
+ {
+  "start": 1333.44,
+  "duration": 3.2,
+  "text": ">> I'll bring my magnifying glass."
+ },
+ {
+  "start": 1335.12,
+  "duration": 2.64,
+  "text": ">> Exactly. Um, but yeah, if you found this"
+ },
+ {
+  "start": 1336.64,
+  "duration": 2.64,
+  "text": "informative, if you found this"
+ },
+ {
+  "start": 1337.76,
+  "duration": 4.64,
+  "text": "interesting, and you aren't subscribed"
+ },
+ {
+  "start": 1339.28,
+  "duration": 4.399,
+  "text": "to us, which apparently is around 70 to"
+ },
+ {
+  "start": 1342.4,
+  "duration": 2.88,
+  "text": "80% of you, please."
+ },
+ {
+  "start": 1343.679,
+  "duration": 3.36,
+  "text": ">> It's a percentage that is far too high."
+ },
+ {
+  "start": 1345.28,
+  "duration": 3.6,
+  "text": "It's way too high. It It is actually"
+ },
+ {
+  "start": 1347.039,
+  "duration": 3.441,
+  "text": "almost as high as these false headlines"
+ },
+ {
+  "start": 1348.88,
+  "duration": 4.72,
+  "text": "that we keep seeing about water usage"
+ },
+ {
+  "start": 1350.48,
+  "duration": 5.36,
+  "text": "for data centers. So, if that if we're"
+ },
+ {
+  "start": 1353.6,
+  "duration": 3.6,
+  "text": "describing you currently, it takes two"
+ },
+ {
+  "start": 1355.84,
+  "duration": 2.959,
+  "text": "seconds. Please subscribe. Please turn"
+ },
+ {
+  "start": 1357.2,
+  "duration": 3.839,
+  "text": "on notifications. If you're listening to"
+ },
+ {
+  "start": 1358.799,
+  "duration": 3.681,
+  "text": "this on Spotify, Apple Music, or"
+ },
+ {
+  "start": 1361.039,
+  "duration": 2.88,
+  "text": "wherever the hell you listen to this on,"
+ },
+ {
+  "start": 1362.48,
+  "duration": 3.04,
+  "text": "please also do the same and give us a"
+ },
+ {
+  "start": 1363.919,
+  "duration": 4.321,
+  "text": "rating. It helps us out massively and"
+ },
+ {
+  "start": 1365.52,
+  "duration": 4.24,
+  "text": "puts us vid puts our videos out to way"
+ },
+ {
+  "start": 1368.24,
+  "duration": 4.08,
+  "text": "more people so that we get more eyeballs"
+ },
+ {
+  "start": 1369.76,
+  "duration": 4.88,
+  "text": "on this and we can keep producing better"
+ },
+ {
+  "start": 1372.32,
+  "duration": 3.599,
+  "text": "videos for you. Um, I think that's it,"
+ },
+ {
+  "start": 1374.64,
+  "duration": 2.72,
+  "text": "Josh. Anything from you?"
+ },
+ {
+  "start": 1375.919,
+  "duration": 3.201,
+  "text": ">> Yeah, and just a small reminder about"
+ },
+ {
+  "start": 1377.36,
+  "duration": 3.76,
+  "text": "the newsletter. Today, we just dropped a"
+ },
+ {
+  "start": 1379.12,
+  "duration": 3.6,
+  "text": "new piece that coincided with the"
+ },
+ {
+  "start": 1381.12,
+  "duration": 3.28,
+  "text": "roundup, which was a weekly roundup of"
+ },
+ {
+  "start": 1382.72,
+  "duration": 3.52,
+  "text": "the five most important noteworthy"
+ },
+ {
+  "start": 1384.4,
+  "duration": 3.92,
+  "text": "things that you want to be informed on."
+ },
+ {
+  "start": 1386.24,
+  "duration": 3.36,
+  "text": "Um, we post that twice a week. Once"
+ },
+ {
+  "start": 1388.32,
+  "duration": 2.96,
+  "text": "every Wednesday, once every Friday."
+ },
+ {
+  "start": 1389.6,
+  "duration": 3.76,
+  "text": "One's a thought piece, one's a recap."
+ },
+ {
+  "start": 1391.28,
+  "duration": 4.0,
+  "text": "So, you can join 100,000 other people"
+ },
+ {
+  "start": 1393.36,
+  "duration": 3.116,
+  "text": "who are also subscribed getting the info"
+ },
+ {
+  "start": 1395.28,
+  "duration": 1.759,
+  "text": "prior to these episodes dropping."
+ },
+ {
+  "start": 1396.476,
+  "duration": 2.083,
+  "text": "[music]"
+ },
+ {
+  "start": 1397.039,
+  "duration": 3.041,
+  "text": "And I think that that concludes it. That"
+ },
+ {
+  "start": 1398.559,
+  "duration": 2.801,
+  "text": "just wraps it up. So, thank you so much"
+ },
+ {
+  "start": 1400.08,
+  "duration": 3.52,
+  "text": "for watching as always, and [music] we"
+ },
+ {
+  "start": 1401.36,
+  "duration": 5.559,
+  "text": "will see you guys in the next episode."
+ },
+ {
+  "start": 1403.6,
+  "duration": 3.319,
+  "text": "See you guys."
+ },
+ {
+  "start": 1407.611,
+  "duration": 2.02,
+  "text": "[music]"
+ }
+]

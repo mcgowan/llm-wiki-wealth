@@ -1,0 +1,2522 @@
+[
+ {
+  "start": 0.0,
+  "duration": 5.84,
+  "text": "Okay, so we've got three interesting"
+ },
+ {
+  "start": 2.4,
+  "duration": 5.64,
+  "text": "clips on AI today. The first two are"
+ },
+ {
+  "start": 5.84,
+  "duration": 4.96,
+  "text": "telling a similar story but from two"
+ },
+ {
+  "start": 8.04,
+  "duration": 5.52,
+  "text": "different angles. And then in the end,"
+ },
+ {
+  "start": 10.8,
+  "duration": 6.16,
+  "text": "an interesting clip from Nvidia's latest"
+ },
+ {
+  "start": 13.56,
+  "duration": 5.84,
+  "text": "move. First up, Box CEO Aaron Levie goes"
+ },
+ {
+  "start": 16.96,
+  "duration": 5.2,
+  "text": "on CNBC and makes the case that AI"
+ },
+ {
+  "start": 19.4,
+  "duration": 5.44,
+  "text": "agents make workers more productive."
+ },
+ {
+  "start": 22.16,
+  "duration": 4.4,
+  "text": "Companies get more output, not smaller"
+ },
+ {
+  "start": 24.84,
+  "duration": 3.52,
+  "text": "head counts. This is something I'm"
+ },
+ {
+  "start": 26.56,
+  "duration": 3.56,
+  "text": "particularly optimistic about. And then"
+ },
+ {
+  "start": 28.36,
+  "duration": 5.04,
+  "text": "we flip to the Moonshots podcast where"
+ },
+ {
+  "start": 30.12,
+  "duration": 5.16,
+  "text": "Alex Fein the street level version of"
+ },
+ {
+  "start": 33.4,
+  "duration": 3.44,
+  "text": "that same moment. What it actually looks"
+ },
+ {
+  "start": 35.28,
+  "duration": 3.96,
+  "text": "like when regular people and"
+ },
+ {
+  "start": 36.84,
+  "duration": 4.92,
+  "text": "entrepreneurs get their hands on this"
+ },
+ {
+  "start": 39.24,
+  "duration": 5.12,
+  "text": "technology and start building. And the"
+ },
+ {
+  "start": 41.76,
+  "duration": 4.28,
+  "text": "final clip is some big news from Nvidia."
+ },
+ {
+  "start": 44.36,
+  "duration": 4.48,
+  "text": "They're going to release an open source"
+ },
+ {
+  "start": 46.04,
+  "duration": 5.2,
+  "text": "AI agent platform to compete for"
+ },
+ {
+  "start": 48.84,
+  "duration": 4.92,
+  "text": "enterprise customers that don't fully"
+ },
+ {
+  "start": 51.24,
+  "duration": 4.88,
+  "text": "trust Open Core. Interesting."
+ },
+ {
+  "start": 53.76,
+  "duration": 4.16,
+  "text": ">> Box CEO Aaron Levie, well, just look at"
+ },
+ {
+  "start": 56.12,
+  "duration": 4.24,
+  "text": "the story we brought our viewers from"
+ },
+ {
+  "start": 57.92,
+  "duration": 4.12,
+  "text": "Morgan Stanley. Morgan is now saying,"
+ },
+ {
+  "start": 60.36,
+  "duration": 3.6,
+  "text": "\"Show us your abilities.\" They're"
+ },
+ {
+  "start": 62.04,
+  "duration": 4.68,
+  "text": "they're looking at people's, you know,"
+ },
+ {
+  "start": 63.96,
+  "duration": 5.08,
+  "text": "their job performance and ostensibly"
+ },
+ {
+  "start": 66.72,
+  "duration": 4.24,
+  "text": "maybe they might be replaced Aaron with"
+ },
+ {
+  "start": 69.04,
+  "duration": 3.2,
+  "text": "an AI agent. Is that what you're seeing"
+ },
+ {
+  "start": 70.96,
+  "duration": 3.48,
+  "text": "more and more from the enterprise"
+ },
+ {
+  "start": 72.24,
+  "duration": 3.84,
+  "text": "customers you have?"
+ },
+ {
+  "start": 74.44,
+  "duration": 3.72,
+  "text": ">> Um I would sort of frame it pretty"
+ },
+ {
+  "start": 76.08,
+  "duration": 4.48,
+  "text": "pretty differently actually. I I think"
+ },
+ {
+  "start": 78.16,
+  "duration": 4.96,
+  "text": "what's going to happen is is"
+ },
+ {
+  "start": 80.56,
+  "duration": 4.48,
+  "text": "employees will use AI agents to be more"
+ },
+ {
+  "start": 83.12,
+  "duration": 4.36,
+  "text": "productive and be able to do more of"
+ },
+ {
+  "start": 85.04,
+  "duration": 3.4,
+  "text": "their their work much faster."
+ },
+ {
+  "start": 87.48,
+  "duration": 3.24,
+  "text": "And I think what you're going to see is"
+ },
+ {
+  "start": 88.44,
+  "duration": 4.68,
+  "text": "a changing expectation on the level of"
+ },
+ {
+  "start": 90.72,
+  "duration": 4.52,
+  "text": "output that we have really across the"
+ },
+ {
+  "start": 93.12,
+  "duration": 4.12,
+  "text": "economy. And this will"
+ },
+ {
+  "start": 95.24,
+  "duration": 3.44,
+  "text": "be everything from what consumers demand"
+ },
+ {
+  "start": 97.24,
+  "duration": 2.88,
+  "text": "of the companies that they work with."
+ },
+ {
+  "start": 98.68,
+  "duration": 3.32,
+  "text": "You'll have an expectation that"
+ },
+ {
+  "start": 100.12,
+  "duration": 3.76,
+  "text": "companies can get back to you faster and"
+ },
+ {
+  "start": 102.0,
+  "duration": 3.92,
+  "text": "faster with better answers and higher"
+ },
+ {
+  "start": 103.88,
+  "duration": 3.12,
+  "text": "quality service. And inside of an"
+ },
+ {
+  "start": 105.92,
+  "duration": 3.76,
+  "text": "organization, you're going to have an"
+ },
+ {
+  "start": 107.0,
+  "duration": 4.84,
+  "text": "expectation that that project that maybe"
+ },
+ {
+  "start": 109.68,
+  "duration": 4.8,
+  "text": "a year ago would have taken six months"
+ },
+ {
+  "start": 111.84,
+  "duration": 4.4,
+  "text": "to do, now starts to take a month to do"
+ },
+ {
+  "start": 114.48,
+  "duration": 4.48,
+  "text": "or two weeks to do because you have this"
+ },
+ {
+  "start": 116.24,
+  "duration": 5.0,
+  "text": "ability for employees in an organization"
+ },
+ {
+  "start": 118.96,
+  "duration": 3.88,
+  "text": "to leverage AI agents to augment their"
+ },
+ {
+  "start": 121.24,
+  "duration": 3.04,
+  "text": "work. So, I think we're going to you"
+ },
+ {
+  "start": 122.84,
+  "duration": 3.12,
+  "text": "know, be dealing with obviously some"
+ },
+ {
+  "start": 124.28,
+  "duration": 3.68,
+  "text": "noise of companies that that might be"
+ },
+ {
+  "start": 125.96,
+  "duration": 4.28,
+  "text": "doing either job changes or moving"
+ },
+ {
+  "start": 127.96,
+  "duration": 4.28,
+  "text": "talent around their organization in ways"
+ },
+ {
+  "start": 130.24,
+  "duration": 3.68,
+  "text": "that AI is is certainly catalyzing or a"
+ },
+ {
+  "start": 132.24,
+  "duration": 4.24,
+  "text": "part of, but ultimately I think the"
+ },
+ {
+  "start": 133.92,
+  "duration": 5.08,
+  "text": "story of AI is one of abundance. It's"
+ },
+ {
+  "start": 136.48,
+  "duration": 4.08,
+  "text": "it's our ability to now really augment"
+ },
+ {
+  "start": 139.0,
+  "duration": 3.76,
+  "text": "and accelerate our work to be able to do"
+ },
+ {
+  "start": 140.56,
+  "duration": 4.04,
+  "text": "far more than we could have before."
+ },
+ {
+  "start": 142.76,
+  "duration": 3.56,
+  "text": "Even internally at Box we're a great"
+ },
+ {
+  "start": 144.6,
+  "duration": 3.44,
+  "text": "example of that. We're hiring really"
+ },
+ {
+  "start": 146.32,
+  "duration": 2.8,
+  "text": "across you know, many key functions in"
+ },
+ {
+  "start": 148.04,
+  "duration": 3.68,
+  "text": "the company,"
+ },
+ {
+  "start": 149.12,
+  "duration": 4.08,
+  "text": "but we're also expecting more from the"
+ },
+ {
+  "start": 151.72,
+  "duration": 2.96,
+  "text": "output that that we can go and drive and"
+ },
+ {
+  "start": 153.2,
+  "duration": 3.24,
+  "text": "the benefit is that our customers are"
+ },
+ {
+  "start": 154.68,
+  "duration": 3.08,
+  "text": "now getting even more value and I think"
+ },
+ {
+  "start": 156.44,
+  "duration": 3.96,
+  "text": "that's going to happen across most"
+ },
+ {
+  "start": 157.76,
+  "duration": 5.04,
+  "text": "companies in the economy."
+ },
+ {
+  "start": 160.4,
+  "duration": 4.52,
+  "text": ">> So, when you say abundance, let me just"
+ },
+ {
+  "start": 162.8,
+  "duration": 3.56,
+  "text": "push you here because Block just"
+ },
+ {
+  "start": 164.92,
+  "duration": 3.84,
+  "text": "announced that they were going to lay"
+ },
+ {
+  "start": 166.36,
+  "duration": 4.599,
+  "text": "off 40% of their people and I listen,"
+ },
+ {
+  "start": 168.76,
+  "duration": 4.84,
+  "text": "we're a business network. We watch"
+ },
+ {
+  "start": 170.959,
+  "duration": 4.481,
+  "text": "evolution. This is part of the evolution"
+ },
+ {
+  "start": 173.6,
+  "duration": 4.04,
+  "text": "of the business world. We get it. So,"
+ },
+ {
+  "start": 175.44,
+  "duration": 5.079,
+  "text": "it's not a oh, this is so horrible. It's"
+ },
+ {
+  "start": 177.64,
+  "duration": 4.96,
+  "text": "going to people will learn other skills"
+ },
+ {
+  "start": 180.519,
+  "duration": 4.401,
+  "text": "or they will figure out how to piggyback"
+ },
+ {
+  "start": 182.6,
+  "duration": 5.639,
+  "text": "off AI. That's what I'm hearing you say,"
+ },
+ {
+  "start": 184.92,
+  "duration": 6.68,
+  "text": "but you have some 70% Aaron of the"
+ },
+ {
+  "start": 188.239,
+  "duration": 6.041,
+  "text": "Fortune 500 that use your company's"
+ },
+ {
+  "start": 191.6,
+  "duration": 5.28,
+  "text": "service. Box is one of them. We use them"
+ },
+ {
+  "start": 194.28,
+  "duration": 4.48,
+  "text": "and so, what are you hearing from them"
+ },
+ {
+  "start": 196.88,
+  "duration": 3.56,
+  "text": "in particular? What are they asking you"
+ },
+ {
+  "start": 198.76,
+  "duration": 3.52,
+  "text": "for guidance on?"
+ },
+ {
+  "start": 200.44,
+  "duration": 4.72,
+  "text": ">> Yeah, I'm actually not hearing the Block"
+ },
+ {
+  "start": 202.28,
+  "duration": 4.56,
+  "text": "example from let's say by and large most"
+ },
+ {
+  "start": 205.16,
+  "duration": 4.24,
+  "text": "most companies. I think most companies"
+ },
+ {
+  "start": 206.84,
+  "duration": 5.36,
+  "text": "realize that that that you know, if you"
+ },
+ {
+  "start": 209.4,
+  "duration": 4.559,
+  "text": "look at how long tasks take"
+ },
+ {
+  "start": 212.2,
+  "duration": 4.319,
+  "text": "across the work that we're doing, we we"
+ },
+ {
+  "start": 213.959,
+  "duration": 4.761,
+  "text": "we really spend a large amount of our"
+ },
+ {
+  "start": 216.519,
+  "duration": 3.72,
+  "text": "you know, scarce time as people doing"
+ },
+ {
+  "start": 218.72,
+  "duration": 3.6,
+  "text": "things that that computers can just"
+ },
+ {
+  "start": 220.239,
+  "duration": 3.761,
+  "text": "clearly do way faster and easier and"
+ },
+ {
+  "start": 222.32,
+  "duration": 3.72,
+  "text": "allow us to go spend time doing much"
+ },
+ {
+  "start": 224.0,
+  "duration": 4.28,
+  "text": "more strategic things. So, if you're an"
+ },
+ {
+  "start": 226.04,
+  "duration": 3.68,
+  "text": "engineer as an example and there's a new"
+ },
+ {
+  "start": 228.28,
+  "duration": 3.679,
+  "text": "project that you want to go deliver for"
+ },
+ {
+  "start": 229.72,
+  "duration": 4.08,
+  "text": "customers, the bulk of the time you"
+ },
+ {
+  "start": 231.959,
+  "duration": 3.601,
+  "text": "spend in engineering is actually doing"
+ },
+ {
+  "start": 233.8,
+  "duration": 4.08,
+  "text": "work that the customer will never see."
+ },
+ {
+  "start": 235.56,
+  "duration": 4.08,
+  "text": "It's fixing bugs, it's migrating"
+ },
+ {
+  "start": 237.88,
+  "duration": 3.48,
+  "text": "software libraries, it's dealing with"
+ },
+ {
+  "start": 239.64,
+  "duration": 3.72,
+  "text": "the documentation"
+ },
+ {
+  "start": 241.36,
+  "duration": 3.8,
+  "text": "of the APIs that you're using. All of"
+ },
+ {
+  "start": 243.36,
+  "duration": 3.48,
+  "text": "that work actually the customer never"
+ },
+ {
+  "start": 245.16,
+  "duration": 2.799,
+  "text": "benefits from and frankly is not that"
+ },
+ {
+  "start": 246.84,
+  "duration": 3.48,
+  "text": "interesting of work when you're an"
+ },
+ {
+  "start": 247.959,
+  "duration": 5.441,
+  "text": "engineer doing that. So, if you can have"
+ },
+ {
+  "start": 250.32,
+  "duration": 5.04,
+  "text": "an AI agent go and take 80% of that away"
+ },
+ {
+  "start": 253.4,
+  "duration": 3.2,
+  "text": "and you now become much more strategic"
+ },
+ {
+  "start": 255.36,
+  "duration": 3.52,
+  "text": "because you're actually guiding the"
+ },
+ {
+  "start": 256.6,
+  "duration": 4.08,
+  "text": "agent on what to build and how to build"
+ },
+ {
+  "start": 258.88,
+  "duration": 4.24,
+  "text": "it and the way to integrate it across"
+ },
+ {
+  "start": 260.68,
+  "duration": 3.96,
+  "text": "the system. Not only is your job still"
+ },
+ {
+  "start": 263.12,
+  "duration": 3.16,
+  "text": "necessary, but you're actually doing the"
+ },
+ {
+  "start": 264.64,
+  "duration": 3.36,
+  "text": "much more exciting, interesting parts of"
+ },
+ {
+  "start": 266.28,
+  "duration": 3.88,
+  "text": "work. I think that's going to actually"
+ },
+ {
+  "start": 268.0,
+  "duration": 3.88,
+  "text": "apply to a large portion of knowledge"
+ },
+ {
+  "start": 270.16,
+  "duration": 3.08,
+  "text": "worker roles across the economy. If"
+ },
+ {
+  "start": 271.88,
+  "duration": 2.76,
+  "text": "you're a lawyer, do you want to be"
+ },
+ {
+  "start": 273.24,
+  "duration": 3.12,
+  "text": "spending your time looking at every"
+ },
+ {
+  "start": 274.64,
+  "duration": 3.2,
+  "text": "single line doing a redlining or do you"
+ },
+ {
+  "start": 276.36,
+  "duration": 2.68,
+  "text": "want to have an AI agent come back to"
+ },
+ {
+  "start": 277.84,
+  "duration": 3.28,
+  "text": "you saying, \"Hey, here are the five"
+ },
+ {
+  "start": 279.04,
+  "duration": 4.48,
+  "text": "parts of this contract that we should"
+ },
+ {
+  "start": 281.12,
+  "duration": 3.68,
+  "text": "put extra attention in.\" And then as a"
+ },
+ {
+  "start": 283.52,
+  "duration": 2.76,
+  "text": "result of that, we can actually have a"
+ },
+ {
+  "start": 284.8,
+  "duration": 2.84,
+  "text": "higher throughput of reviewing more"
+ },
+ {
+  "start": 286.28,
+  "duration": 3.32,
+  "text": "contracts and better serving our"
+ },
+ {
+  "start": 287.64,
+  "duration": 3.64,
+  "text": "customers. So, this is ultimately where"
+ },
+ {
+  "start": 289.6,
+  "duration": 3.319,
+  "text": "we're seeing the power of AI across our"
+ },
+ {
+  "start": 291.28,
+  "duration": 3.6,
+  "text": "customer base. They're actually using AI"
+ },
+ {
+  "start": 292.919,
+  "duration": 3.521,
+  "text": "to do things that people never did. So,"
+ },
+ {
+  "start": 294.88,
+  "duration": 3.6,
+  "text": "when I say abundance, what I mean is is"
+ },
+ {
+  "start": 296.44,
+  "duration": 4.12,
+  "text": "that imagine that you know, again for"
+ },
+ {
+  "start": 298.48,
+  "duration": 3.84,
+  "text": "our platform, we work with all of the"
+ },
+ {
+  "start": 300.56,
+  "duration": 3.56,
+  "text": "contracts and financial documents and"
+ },
+ {
+  "start": 302.32,
+  "duration": 3.2,
+  "text": "marketing assets and research materials"
+ },
+ {
+  "start": 304.12,
+  "duration": 3.64,
+  "text": "that companies produce. We store that"
+ },
+ {
+  "start": 305.52,
+  "duration": 4.32,
+  "text": "information and we help companies secure"
+ },
+ {
+  "start": 307.76,
+  "duration": 3.44,
+  "text": "it and manage it and govern it at scale."
+ },
+ {
+  "start": 309.84,
+  "duration": 3.24,
+  "text": "Well, one of the biggest problems is is"
+ },
+ {
+  "start": 311.2,
+  "duration": 3.4,
+  "text": "that most companies don't know all of"
+ },
+ {
+  "start": 313.08,
+  "duration": 3.2,
+  "text": "the value of the data that they have in"
+ },
+ {
+  "start": 314.6,
+  "duration": 3.36,
+  "text": "their organization. So, what if you got"
+ },
+ {
+  "start": 316.28,
+  "duration": 3.24,
+  "text": "an agent actually go and comb through"
+ },
+ {
+  "start": 317.96,
+  "duration": 3.04,
+  "text": "all of that information and mine it for"
+ },
+ {
+  "start": 319.52,
+  "duration": 3.6,
+  "text": "intelligence and help you automate"
+ },
+ {
+  "start": 321.0,
+  "duration": 4.64,
+  "text": "workflows around it. All of that are"
+ },
+ {
+  "start": 323.12,
+  "duration": 4.32,
+  "text": "actually net new use cases that most"
+ },
+ {
+  "start": 325.64,
+  "duration": 3.48,
+  "text": "companies are not doing. So, there's not"
+ },
+ {
+  "start": 327.44,
+  "duration": 3.72,
+  "text": "a single job that that's sort of"
+ },
+ {
+  "start": 329.12,
+  "duration": 4.96,
+  "text": "changing, but as a result of having that"
+ },
+ {
+  "start": 331.16,
+  "duration": 4.2,
+  "text": "data, that actually enables then any"
+ },
+ {
+  "start": 334.08,
+  "duration": 2.64,
+  "text": "knowledge worker to be able to get more"
+ },
+ {
+  "start": 335.36,
+  "duration": 2.84,
+  "text": "value from that information and actually"
+ },
+ {
+  "start": 336.72,
+  "duration": 2.8,
+  "text": "better serve their customers or build"
+ },
+ {
+  "start": 338.2,
+  "duration": 3.84,
+  "text": "products faster or have new"
+ },
+ {
+  "start": 339.52,
+  "duration": 4.64,
+  "text": "breakthroughs in life sciences. That"
+ },
+ {
+  "start": 342.04,
+  "duration": 4.0,
+  "text": "tends to be where I'm seeing the the"
+ },
+ {
+  "start": 344.16,
+  "duration": 4.28,
+  "text": "momentum with AI and this is true of"
+ },
+ {
+  "start": 346.04,
+  "duration": 4.8,
+  "text": "talking to CIOs or even Fortune 500"
+ },
+ {
+  "start": 348.44,
+  "duration": 4.28,
+  "text": "CEOs, they want to be able to get more"
+ },
+ {
+  "start": 350.84,
+  "duration": 2.96,
+  "text": "output and and be able to accelerate"
+ },
+ {
+  "start": 352.72,
+  "duration": 3.56,
+  "text": "work with AI."
+ },
+ {
+  "start": 353.8,
+  "duration": 4.84,
+  "text": ">> AI agents are raising the output floor"
+ },
+ {
+  "start": 356.28,
+  "duration": 4.32,
+  "text": "for every knowledge worker, which means"
+ },
+ {
+  "start": 358.64,
+  "duration": 4.04,
+  "text": "companies can do more without adding"
+ },
+ {
+  "start": 360.6,
+  "duration": 4.64,
+  "text": "head count. So, Aaron's making a point"
+ },
+ {
+  "start": 362.68,
+  "duration": 5.08,
+  "text": "here that I think gets lost in the doom"
+ },
+ {
+  "start": 365.24,
+  "duration": 5.6,
+  "text": "and gloom AI job coverage. He's not"
+ },
+ {
+  "start": 367.76,
+  "duration": 6.12,
+  "text": "saying AI replaces people, he's saying"
+ },
+ {
+  "start": 370.84,
+  "duration": 4.36,
+  "text": "AI handles the boring 80% of any job,"
+ },
+ {
+  "start": 373.88,
+  "duration": 3.64,
+  "text": "the part that doesn't create value for"
+ },
+ {
+  "start": 375.2,
+  "duration": 4.0,
+  "text": "the customer and frankly isn't why"
+ },
+ {
+  "start": 377.52,
+  "duration": 3.399,
+  "text": "anyone went into their field. The"
+ },
+ {
+  "start": 379.2,
+  "duration": 3.56,
+  "text": "engineer who wanted to build cool"
+ },
+ {
+  "start": 380.919,
+  "duration": 4.321,
+  "text": "products spends most of their day fixing"
+ },
+ {
+  "start": 382.76,
+  "duration": 4.64,
+  "text": "bugs and updating documentation. The"
+ },
+ {
+  "start": 385.24,
+  "duration": 3.88,
+  "text": "lawyer who wanted to argue important"
+ },
+ {
+  "start": 387.4,
+  "duration": 4.6,
+  "text": "cases spends most of their time"
+ },
+ {
+  "start": 389.12,
+  "duration": 5.48,
+  "text": "redlining contracts. AI takes that work"
+ },
+ {
+  "start": 392.0,
+  "duration": 4.52,
+  "text": "away and suddenly job becomes what it's"
+ },
+ {
+  "start": 394.6,
+  "duration": 4.64,
+  "text": "supposed to be. And from a business"
+ },
+ {
+  "start": 396.52,
+  "duration": 4.52,
+  "text": "perspective, this is actually huge. If"
+ },
+ {
+  "start": 399.24,
+  "duration": 3.56,
+  "text": "your team can do twice the output with"
+ },
+ {
+  "start": 401.04,
+  "duration": 4.28,
+  "text": "the same head count, you don't"
+ },
+ {
+  "start": 402.8,
+  "duration": 4.92,
+  "text": "necessarily fire half the team. Take on"
+ },
+ {
+  "start": 405.32,
+  "duration": 4.32,
+  "text": "twice as customers, build twice as many"
+ },
+ {
+  "start": 407.72,
+  "duration": 4.4,
+  "text": "products, move faster on projects that"
+ },
+ {
+  "start": 409.64,
+  "duration": 4.279,
+  "text": "used to sit in a backlog for months."
+ },
+ {
+  "start": 412.12,
+  "duration": 4.36,
+  "text": "Aaron mentioned Box customers are now"
+ },
+ {
+  "start": 413.919,
+  "duration": 4.681,
+  "text": "doing things with the data that they"
+ },
+ {
+  "start": 416.48,
+  "duration": 4.24,
+  "text": "were never doing before. The Block"
+ },
+ {
+  "start": 418.6,
+  "duration": 5.12,
+  "text": "layoff thing that the interview raises"
+ },
+ {
+  "start": 420.72,
+  "duration": 5.04,
+  "text": "is real and it will happen more. Believe"
+ },
+ {
+  "start": 423.72,
+  "duration": 3.92,
+  "text": "his point is that Block is an outlier"
+ },
+ {
+  "start": 425.76,
+  "duration": 3.44,
+  "text": "right now, not the template. Most"
+ },
+ {
+  "start": 427.64,
+  "duration": 3.4,
+  "text": "companies aren't shrinking, they're"
+ },
+ {
+  "start": 429.2,
+  "duration": 4.08,
+  "text": "figuring out how to grow faster with the"
+ },
+ {
+  "start": 431.04,
+  "duration": 5.04,
+  "text": "people they have. The expectation on"
+ },
+ {
+  "start": 433.28,
+  "duration": 4.32,
+  "text": "output is just going up. The question is"
+ },
+ {
+  "start": 436.08,
+  "duration": 4.32,
+  "text": "whether workers adapt to that and I"
+ },
+ {
+  "start": 437.6,
+  "duration": 4.2,
+  "text": "think most will because the alternative,"
+ },
+ {
+  "start": 440.4,
+  "duration": 4.28,
+  "text": "being the person in your company who"
+ },
+ {
+  "start": 441.8,
+  "duration": 6.04,
+  "text": "refuses to use AI tools, is going to"
+ },
+ {
+  "start": 444.68,
+  "duration": 5.56,
+  "text": "look pretty bad pretty fast. The people"
+ },
+ {
+  "start": 447.84,
+  "duration": 4.4,
+  "text": "who lean into becoming significantly"
+ },
+ {
+  "start": 450.24,
+  "duration": 3.52,
+  "text": "more valuable, the people that don't get"
+ },
+ {
+  "start": 452.24,
+  "duration": 3.92,
+  "text": "left behind. And that's just what"
+ },
+ {
+  "start": 453.76,
+  "duration": 5.52,
+  "text": "happens every time a major productivity"
+ },
+ {
+  "start": 456.16,
+  "duration": 5.72,
+  "text": "technology shows up. Aaron's giving you"
+ },
+ {
+  "start": 459.28,
+  "duration": 4.96,
+  "text": "the Fortune 500 view, structured,"
+ },
+ {
+  "start": 461.88,
+  "duration": 4.68,
+  "text": "measured, optimistic. Alex Finn gives"
+ },
+ {
+  "start": 464.24,
+  "duration": 4.68,
+  "text": "you something more raw. What happens"
+ },
+ {
+  "start": 466.56,
+  "duration": 4.6,
+  "text": "when this technology hits the streets"
+ },
+ {
+  "start": 468.92,
+  "duration": 4.92,
+  "text": "and individual people start figuring out"
+ },
+ {
+  "start": 471.16,
+  "duration": 4.64,
+  "text": "what to do with it. Alex is on Moonshot"
+ },
+ {
+  "start": 473.84,
+  "duration": 3.96,
+  "text": "and he's been running open-source AI"
+ },
+ {
+  "start": 475.8,
+  "duration": 4.36,
+  "text": "locally, multiple machines, multiple"
+ },
+ {
+  "start": 477.8,
+  "duration": 4.88,
+  "text": "workflows, basically stress testing how"
+ },
+ {
+  "start": 480.16,
+  "duration": 4.52,
+  "text": "far a solo operator can push this stuff."
+ },
+ {
+  "start": 482.68,
+  "duration": 3.84,
+  "text": "His take what the next 12 months looks"
+ },
+ {
+  "start": 484.68,
+  "duration": 4.08,
+  "text": "like is pretty different from what you"
+ },
+ {
+  "start": 486.52,
+  "duration": 4.28,
+  "text": "hear from the big company CEOs and I"
+ },
+ {
+  "start": 488.76,
+  "duration": 4.56,
+  "text": "think it's worth hearing both."
+ },
+ {
+  "start": 490.8,
+  "duration": 4.96,
+  "text": ">> I've got a question. I'm not waiting any"
+ },
+ {
+  "start": 493.32,
+  "duration": 4.08,
+  "text": "longer."
+ },
+ {
+  "start": 495.76,
+  "duration": 3.8,
+  "text": "What do you think will be possible What"
+ },
+ {
+  "start": 497.4,
+  "duration": 4.04,
+  "text": "do you think will be possible in a year"
+ },
+ {
+  "start": 499.56,
+  "duration": 3.6,
+  "text": "that's not possible now?"
+ },
+ {
+  "start": 501.44,
+  "duration": 3.28,
+  "text": ">> Yeah, great great closing questions,"
+ },
+ {
+  "start": 503.16,
+  "duration": 4.0,
+  "text": "yeah."
+ },
+ {
+  "start": 504.72,
+  "duration": 4.44,
+  "text": ">> Uh it's not I don't think it's a matter"
+ },
+ {
+  "start": 507.16,
+  "duration": 5.6,
+  "text": "of what's possible in a year that's not"
+ },
+ {
+  "start": 509.16,
+  "duration": 4.559,
+  "text": "possible now. I think it's a matter of"
+ },
+ {
+  "start": 512.76,
+  "duration": 2.839,
+  "text": ">> look like? What's the next 12 months"
+ },
+ {
+  "start": 513.719,
+  "duration": 4.76,
+  "text": "look like?"
+ },
+ {
+  "start": 515.599,
+  "duration": 5.521,
+  "text": ">> I think the next 12 months are this"
+ },
+ {
+  "start": 518.479,
+  "duration": 4.841,
+  "text": "technology, which I personally believe,"
+ },
+ {
+  "start": 521.12,
+  "duration": 4.08,
+  "text": "and people have called me"
+ },
+ {
+  "start": 523.32,
+  "duration": 3.72,
+  "text": "getting paid by I guess big open source"
+ },
+ {
+  "start": 525.2,
+  "duration": 3.36,
+  "text": "cuz I believe this."
+ },
+ {
+  "start": 527.04,
+  "duration": 2.84,
+  "text": "Uh I believe this is the most important"
+ },
+ {
+  "start": 528.56,
+  "duration": 3.72,
+  "text": "technology of our lives. I think it's"
+ },
+ {
+  "start": 529.88,
+  "duration": 3.64,
+  "text": "the best application of AI ever. Uh I'm"
+ },
+ {
+  "start": 532.28,
+  "duration": 3.76,
+  "text": "totally blown away by it. I think it's"
+ },
+ {
+  "start": 533.52,
+  "duration": 5.52,
+  "text": "incredible. I think in the next 12"
+ },
+ {
+  "start": 536.04,
+  "duration": 5.24,
+  "text": "months this is this idea that this"
+ },
+ {
+  "start": 539.04,
+  "duration": 3.4,
+  "text": "opinion I have is digested into the"
+ },
+ {
+  "start": 541.28,
+  "duration": 3.88,
+  "text": "system."
+ },
+ {
+  "start": 542.44,
+  "duration": 5.399,
+  "text": "And it leads to a lot of destruction,"
+ },
+ {
+  "start": 545.16,
+  "duration": 4.6,
+  "text": "but also a lot more growth. I think it's"
+ },
+ {
+  "start": 547.839,
+  "duration": 3.561,
+  "text": "digested into corporations. Right now"
+ },
+ {
+  "start": 549.76,
+  "duration": 3.56,
+  "text": "there's basically no corporation or"
+ },
+ {
+  "start": 551.4,
+  "duration": 3.28,
+  "text": "business on Earth using OpenClaw."
+ },
+ {
+  "start": 553.32,
+  "duration": 2.519,
+  "text": "They're too scared, they're too nervous,"
+ },
+ {
+  "start": 554.68,
+  "duration": 3.76,
+  "text": "or they don't know how the hell to use"
+ },
+ {
+  "start": 555.839,
+  "duration": 4.561,
+  "text": "it, right? And so they start to absorb"
+ },
+ {
+  "start": 558.44,
+  "duration": 4.16,
+  "text": "it. I showed this to my friend who uh"
+ },
+ {
+  "start": 560.4,
+  "duration": 4.12,
+  "text": "manages uh a massive team of accounts."
+ },
+ {
+  "start": 562.6,
+  "duration": 4.32,
+  "text": "He's like, \"I could fire 80% of my"
+ },
+ {
+  "start": 564.52,
+  "duration": 4.24,
+  "text": "accounts with this OpenClaw.\" Like"
+ },
+ {
+  "start": 566.92,
+  "duration": 3.68,
+  "text": "So it gets digested into the corporate"
+ },
+ {
+  "start": 568.76,
+  "duration": 3.48,
+  "text": "side, which I think causes a lot of"
+ },
+ {
+  "start": 570.6,
+  "duration": 3.56,
+  "text": "destruction."
+ },
+ {
+  "start": 572.24,
+  "duration": 4.64,
+  "text": "But I also think on the same time it's"
+ },
+ {
+  "start": 574.16,
+  "duration": 6.44,
+  "text": "digested into the kind of consumer,"
+ },
+ {
+  "start": 576.88,
+  "duration": 5.6,
+  "text": "regular Joe side, and enough businesses"
+ },
+ {
+  "start": 580.6,
+  "duration": 5.32,
+  "text": "and enough value is created by the"
+ },
+ {
+  "start": 582.48,
+  "duration": 5.48,
+  "text": "people absorbing it that it counteracts"
+ },
+ {
+  "start": 585.92,
+  "duration": 5.0,
+  "text": "over the next 12 to 24 months all the"
+ },
+ {
+  "start": 587.96,
+  "duration": 5.48,
+  "text": "destruction because okay, so maybe a few"
+ },
+ {
+  "start": 590.92,
+  "duration": 5.56,
+  "text": "big, you know, Fang companies fire"
+ },
+ {
+  "start": 593.44,
+  "duration": 4.6,
+  "text": "15,000 people, but what happens when 100"
+ },
+ {
+  "start": 596.48,
+  "duration": 3.16,
+  "text": "million people get their hands on this"
+ },
+ {
+  "start": 598.04,
+  "duration": 4.28,
+  "text": "and they all start their own businesses"
+ },
+ {
+  "start": 599.64,
+  "duration": 4.76,
+  "text": "and they each hire three people, right?"
+ },
+ {
+  "start": 602.32,
+  "duration": 3.88,
+  "text": "That's a lot more creation than"
+ },
+ {
+  "start": 604.4,
+  "duration": 3.68,
+  "text": "destruction. So I think"
+ },
+ {
+  "start": 606.2,
+  "duration": 4.6,
+  "text": "short-term unfortunately destruction,"
+ },
+ {
+  "start": 608.08,
+  "duration": 6.12,
+  "text": "long-term way more is created because of"
+ },
+ {
+  "start": 610.8,
+  "duration": 4.8,
+  "text": "it as the the larger ethos absorbs it."
+ },
+ {
+  "start": 614.2,
+  "duration": 5.0,
+  "text": ">> It It goes back to our Cambrian"
+ },
+ {
+  "start": 615.6,
+  "duration": 5.2,
+  "text": "explosion analogy."
+ },
+ {
+  "start": 619.2,
+  "duration": 3.6,
+  "text": ">> Exactly. Yep."
+ },
+ {
+  "start": 620.8,
+  "duration": 4.2,
+  "text": ">> What do you think, Alex, is the"
+ },
+ {
+  "start": 622.8,
+  "duration": 5.0,
+  "text": "equilibrium? Here's a macro question for"
+ },
+ {
+  "start": 625.0,
+  "duration": 4.88,
+  "text": "you. The The equilibrium No, that's the"
+ },
+ {
+  "start": 627.8,
+  "duration": 3.72,
+  "text": "wrong question. I'll go with Saleem's"
+ },
+ {
+  "start": 629.88,
+  "duration": 3.12,
+  "text": "time frame, 12 months out because I'm"
+ },
+ {
+  "start": 631.52,
+  "duration": 3.76,
+  "text": "not convinced there is an economic"
+ },
+ {
+  "start": 633.0,
+  "duration": 5.0,
+  "text": "equilibrium to be found. 12 months from"
+ },
+ {
+  "start": 635.28,
+  "duration": 4.68,
+  "text": "now after this metabolization that I"
+ },
+ {
+  "start": 638.0,
+  "duration": 4.04,
+  "text": "think you're gesturing at has at least"
+ },
+ {
+  "start": 639.96,
+  "duration": 4.56,
+  "text": "partially happened, what do you think is"
+ },
+ {
+  "start": 642.04,
+  "duration": 4.24,
+  "text": "the right balance between claws or"
+ },
+ {
+  "start": 644.52,
+  "duration": 4.64,
+  "text": "whatever this technology evolves into,"
+ },
+ {
+  "start": 646.28,
+  "duration": 3.92,
+  "text": "lobsters, and humans for a typical"
+ },
+ {
+  "start": 649.16,
+  "duration": 1.679,
+  "text": "organization?"
+ },
+ {
+  "start": 650.2,
+  "duration": 3.32,
+  "text": ">> I think there's going to be"
+ },
+ {
+  "start": 650.839,
+  "duration": 4.281,
+  "text": "significantly more claws than humans. I"
+ },
+ {
+  "start": 653.52,
+  "duration": 3.96,
+  "text": "mean, I have five claws working under"
+ },
+ {
+  "start": 655.12,
+  "duration": 4.4,
+  "text": "me. Is there a sweet spot? I mean, it"
+ },
+ {
+  "start": 657.48,
+  "duration": 4.28,
+  "text": "depends on"
+ },
+ {
+  "start": 659.52,
+  "duration": 3.96,
+  "text": "I think the uses,"
+ },
+ {
+  "start": 661.76,
+  "duration": 3.56,
+  "text": "but I think if"
+ },
+ {
+  "start": 663.48,
+  "duration": 3.92,
+  "text": "every person just starts a one like if"
+ },
+ {
+  "start": 665.32,
+  "duration": 4.4,
+  "text": "the 5,000 people that got fired by Jack"
+ },
+ {
+  "start": 667.4,
+  "duration": 4.4,
+  "text": "Dorsey yesterday from Block all went,"
+ },
+ {
+  "start": 669.72,
+  "duration": 3.84,
+  "text": "downloaded OpenClaw, started their own"
+ },
+ {
+  "start": 671.8,
+  "duration": 3.08,
+  "text": "business, just started one and then"
+ },
+ {
+  "start": 673.56,
+  "duration": 4.72,
+  "text": "scaled from there, added more if they"
+ },
+ {
+  "start": 674.88,
+  "duration": 4.959,
+  "text": "needed to, uh I think a lot more jobs"
+ },
+ {
+  "start": 678.28,
+  "duration": 3.52,
+  "text": "would be created than were lost"
+ },
+ {
+  "start": 679.839,
+  "duration": 3.761,
+  "text": "yesterday. But is there a sweet spot for"
+ },
+ {
+  "start": 681.8,
+  "duration": 3.8,
+  "text": "amount of claws to have?"
+ },
+ {
+  "start": 683.6,
+  "duration": 3.96,
+  "text": ">> Like if you had the resources to if you"
+ },
+ {
+  "start": 685.6,
+  "duration": 5.08,
+  "text": "had the resources to run a million or a"
+ },
+ {
+  "start": 687.56,
+  "duration": 4.96,
+  "text": "billion claws right now, would you?"
+ },
+ {
+  "start": 690.68,
+  "duration": 3.96,
+  "text": ">> No, absolutely not. I mean, I have three"
+ },
+ {
+  "start": 692.52,
+  "duration": 3.48,
+  "text": "Mac Studios, but I have one of them"
+ },
+ {
+  "start": 694.64,
+  "duration": 4.2,
+  "text": "unplugged right now on my computer"
+ },
+ {
+  "start": 696.0,
+  "duration": 5.6,
+  "text": "because I haven't found the perfect"
+ },
+ {
+  "start": 698.84,
+  "duration": 5.2,
+  "text": "workflow to include the 512 GB that are"
+ },
+ {
+  "start": 701.6,
+  "duration": 3.96,
+  "text": "on here yet. And so, once I do, I'll"
+ },
+ {
+  "start": 704.04,
+  "duration": 3.72,
+  "text": "plug it in and set up. But, I'm like"
+ },
+ {
+  "start": 705.56,
+  "duration": 3.84,
+  "text": "slowly scaling, slowly adding on claws,"
+ },
+ {
+  "start": 707.76,
+  "duration": 3.44,
+  "text": "slowly adding on workflows. I think"
+ },
+ {
+  "start": 709.4,
+  "duration": 3.48,
+  "text": "that's probably the best way to do this."
+ },
+ {
+  "start": 711.2,
+  "duration": 4.36,
+  "text": ">> While you figure it out, I think Dave"
+ },
+ {
+  "start": 712.88,
+  "duration": 2.68,
+  "text": "wants it."
+ },
+ {
+  "start": 715.8,
+  "duration": 2.68,
+  "text": ">> I'll lend it to you, Dave."
+ },
+ {
+  "start": 717.2,
+  "duration": 3.36,
+  "text": ">> All right. When your When your literary"
+ },
+ {
+  "start": 718.48,
+  "duration": 3.52,
+  "text": "arrives, you can ship it to me."
+ },
+ {
+  "start": 720.56,
+  "duration": 2.96,
+  "text": ">> I'll ship it right back to you, yeah."
+ },
+ {
+  "start": 722.0,
+  "duration": 3.56,
+  "text": ">> You'll be using it by then, anyway."
+ },
+ {
+  "start": 723.52,
+  "duration": 4.36,
+  "text": ">> of a super lucrative business somebody"
+ },
+ {
+  "start": 725.56,
+  "duration": 4.24,
+  "text": "could spin up using open claw right now?"
+ },
+ {
+  "start": 727.88,
+  "duration": 3.64,
+  "text": ">> Or that you've heard of"
+ },
+ {
+  "start": 729.8,
+  "duration": 2.12,
+  "text": "um"
+ },
+ {
+  "start": 731.52,
+  "duration": 4.0,
+  "text": "Yeah."
+ },
+ {
+  "start": 731.92,
+  "duration": 8.0,
+  "text": ">> The The I think there's two paths to go."
+ },
+ {
+  "start": 735.52,
+  "duration": 7.28,
+  "text": "Um I think path one is automation for"
+ },
+ {
+  "start": 739.92,
+  "duration": 5.92,
+  "text": "very thin slivers."
+ },
+ {
+  "start": 742.8,
+  "duration": 5.52,
+  "text": "CRM for Korean grocery stores."
+ },
+ {
+  "start": 745.84,
+  "duration": 5.68,
+  "text": "Marketing tool for lumberyard"
+ },
+ {
+  "start": 748.32,
+  "duration": 6.04,
+  "text": "warehouses, right? Take open claw, find"
+ },
+ {
+  "start": 751.52,
+  "duration": 5.12,
+  "text": "one very specific sliver, and build the"
+ },
+ {
+  "start": 754.36,
+  "duration": 4.6,
+  "text": "open claw version for that sliver."
+ },
+ {
+  "start": 756.64,
+  "duration": 5.56,
+  "text": "Right? Cuz you see right now cursor and"
+ },
+ {
+  "start": 758.96,
+  "duration": 5.4,
+  "text": "Claude code destroying"
+ },
+ {
+  "start": 762.2,
+  "duration": 4.0,
+  "text": "businesses overnight. Claude announces a"
+ },
+ {
+  "start": 764.36,
+  "duration": 3.56,
+  "text": "legal business, Harvey is gone. Right?"
+ },
+ {
+  "start": 766.2,
+  "duration": 3.16,
+  "text": "It's It's You see these businesses"
+ },
+ {
+  "start": 767.92,
+  "duration": 2.32,
+  "text": "Claude announced a"
+ },
+ {
+  "start": 769.36,
+  "duration": 3.0,
+  "text": "a"
+ },
+ {
+  "start": 770.24,
+  "duration": 4.16,
+  "text": "security one, and like all these"
+ },
+ {
+  "start": 772.36,
+  "duration": 4.6,
+  "text": "security company stock crashed. They"
+ },
+ {
+  "start": 774.4,
+  "duration": 4.72,
+  "text": "can't release"
+ },
+ {
+  "start": 776.96,
+  "duration": 4.04,
+  "text": "use cases for very small slivers. You're"
+ },
+ {
+  "start": 779.12,
+  "duration": 3.92,
+  "text": "never going to see open AI announce,"
+ },
+ {
+  "start": 781.0,
+  "duration": 4.12,
+  "text": "\"Oh, here's our tool for Korean grocery"
+ },
+ {
+  "start": 783.04,
+  "duration": 4.0,
+  "text": "stores, right?\" The It's never going to"
+ },
+ {
+  "start": 785.12,
+  "duration": 4.6,
+  "text": "be for specific use. So, if you can go"
+ },
+ {
+  "start": 787.04,
+  "duration": 4.48,
+  "text": "right now, all 4,000 people that got"
+ },
+ {
+  "start": 789.72,
+  "duration": 4.0,
+  "text": "laid off yesterday from Blocks, you go,"
+ },
+ {
+  "start": 791.52,
+  "duration": 5.12,
+  "text": "you take open claw, and find one"
+ },
+ {
+  "start": 793.72,
+  "duration": 4.64,
+  "text": "specific use case, and build open claw"
+ },
+ {
+  "start": 796.64,
+  "duration": 3.88,
+  "text": "for that, I think that's a $5 million"
+ },
+ {
+  "start": 798.36,
+  "duration": 3.88,
+  "text": "company overnight, right? That only cost"
+ },
+ {
+  "start": 800.52,
+  "duration": 4.16,
+  "text": "you $200 for your Anthropic"
+ },
+ {
+  "start": 802.24,
+  "duration": 3.76,
+  "text": "subscription. Um"
+ },
+ {
+  "start": 804.68,
+  "duration": 3.56,
+  "text": "So, there's that. And then, I think the"
+ },
+ {
+  "start": 806.0,
+  "duration": 4.76,
+  "text": "other way is more of this software"
+ },
+ {
+  "start": 808.24,
+  "duration": 4.28,
+  "text": "factory where you kind of shotgun blast"
+ },
+ {
+  "start": 810.76,
+  "duration": 3.44,
+  "text": "it like I'm attempting to do and just"
+ },
+ {
+  "start": 812.52,
+  "duration": 4.12,
+  "text": "have your claws going researching and"
+ },
+ {
+  "start": 814.2,
+  "duration": 4.84,
+  "text": "building nonstop until something sticks."
+ },
+ {
+  "start": 816.64,
+  "duration": 4.44,
+  "text": ">> Open source AI can turn every person who"
+ },
+ {
+  "start": 819.04,
+  "duration": 5.44,
+  "text": "just got laid off into a potential"
+ },
+ {
+  "start": 821.08,
+  "duration": 6.12,
+  "text": "founder with near zero startup costs. So"
+ },
+ {
+  "start": 824.48,
+  "duration": 4.96,
+  "text": "Alex is framing here is interesting. His"
+ },
+ {
+  "start": 827.2,
+  "duration": 4.36,
+  "text": "point is that when 5,000 people get laid"
+ },
+ {
+  "start": 829.44,
+  "duration": 4.56,
+  "text": "off from a company like Block, the old"
+ },
+ {
+  "start": 831.56,
+  "duration": 4.12,
+  "text": "outcome was unemployment or scrambling"
+ },
+ {
+  "start": 834.0,
+  "duration": 4.28,
+  "text": "to find another job in the same"
+ },
+ {
+  "start": 835.68,
+  "duration": 5.32,
+  "text": "industry. The new outcome could be 5,000"
+ },
+ {
+  "start": 838.28,
+  "duration": 4.64,
+  "text": "people downloading an open source model,"
+ },
+ {
+  "start": 841.0,
+  "duration": 3.92,
+  "text": "picking a niche they know well, and"
+ },
+ {
+  "start": 842.92,
+  "duration": 4.28,
+  "text": "building a product in a week that would"
+ },
+ {
+  "start": 844.92,
+  "duration": 4.56,
+  "text": "have taken a team of engineers 6 months"
+ },
+ {
+  "start": 847.2,
+  "duration": 5.8,
+  "text": "2 years ago. And that's real. The"
+ },
+ {
+  "start": 849.48,
+  "duration": 5.88,
+  "text": "example he gives, CRM for Korean grocery"
+ },
+ {
+  "start": 853.0,
+  "duration": 4.84,
+  "text": "stores, marketing tools for lumber"
+ },
+ {
+  "start": 855.36,
+  "duration": 4.64,
+  "text": "yards, sounds funny, but it's actually a"
+ },
+ {
+  "start": 857.84,
+  "duration": 4.52,
+  "text": "smart business insight. The big AI"
+ },
+ {
+  "start": 860.0,
+  "duration": 4.56,
+  "text": "companies will never go that narrow, at"
+ },
+ {
+  "start": 862.36,
+  "duration": 4.96,
+  "text": "least in theory. Open AI isn't building"
+ },
+ {
+  "start": 864.56,
+  "duration": 4.44,
+  "text": "a tool for a 200 employee construction"
+ },
+ {
+  "start": 867.32,
+  "duration": 3.72,
+  "text": "supplier, but someone who worked in that"
+ },
+ {
+  "start": 869.0,
+  "duration": 4.44,
+  "text": "industry for 10 years, who knows every"
+ },
+ {
+  "start": 871.04,
+  "duration": 4.4,
+  "text": "pain point, who has the relationships,"
+ },
+ {
+  "start": 873.44,
+  "duration": 4.48,
+  "text": "they can now build that tool themselves."
+ },
+ {
+  "start": 875.44,
+  "duration": 4.84,
+  "text": "The distribution is there on day one"
+ },
+ {
+  "start": 877.92,
+  "duration": 5.32,
+  "text": "because they already know the customers."
+ },
+ {
+  "start": 880.28,
+  "duration": 5.2,
+  "text": "The thing I'd add is this gets more true"
+ },
+ {
+  "start": 883.24,
+  "duration": 4.4,
+  "text": "as the models get better. Right now, you"
+ },
+ {
+  "start": 885.48,
+  "duration": 3.84,
+  "text": "still need some technical comfort to get"
+ },
+ {
+  "start": 887.64,
+  "duration": 4.68,
+  "text": "the most out of these tools, but the"
+ },
+ {
+  "start": 889.32,
+  "duration": 5.32,
+  "text": "curve on that is steep. Every 6 months,"
+ },
+ {
+  "start": 892.32,
+  "duration": 4.92,
+  "text": "it gets meaningfully easier. So the"
+ },
+ {
+  "start": 894.64,
+  "duration": 5.16,
+  "text": "window where this skill creates a real"
+ },
+ {
+  "start": 897.24,
+  "duration": 5.32,
+  "text": "edge is actually right now before"
+ },
+ {
+  "start": 899.8,
+  "duration": 5.24,
+  "text": "everyone figures it out. Destruction and"
+ },
+ {
+  "start": 902.56,
+  "duration": 4.2,
+  "text": "creation are both real. Alex is right"
+ },
+ {
+  "start": 905.04,
+  "duration": 4.4,
+  "text": "that it probably nets positive long"
+ },
+ {
+  "start": 906.76,
+  "duration": 4.84,
+  "text": "term, but Aaron and Alex are implicitly"
+ },
+ {
+  "start": 909.44,
+  "duration": 4.16,
+  "text": "making the same point. The people who"
+ },
+ {
+  "start": 911.6,
+  "duration": 4.239,
+  "text": "grab these tools early and learn how to"
+ },
+ {
+  "start": 913.6,
+  "duration": 4.239,
+  "text": "use them are going to have a significant"
+ },
+ {
+  "start": 915.839,
+  "duration": 3.441,
+  "text": "edge over the people who wait. Whether"
+ },
+ {
+  "start": 917.839,
+  "duration": 4.321,
+  "text": "you're an employee trying to keep your"
+ },
+ {
+  "start": 919.28,
+  "duration": 5.2,
+  "text": "job or someone who just lost theirs and"
+ },
+ {
+  "start": 922.16,
+  "duration": 4.96,
+  "text": "needs to figure out what's next. Now,"
+ },
+ {
+  "start": 924.48,
+  "duration": 5.36,
+  "text": "let's watch the newest clip about Nvidia"
+ },
+ {
+  "start": 927.12,
+  "duration": 4.44,
+  "text": "going after the AI agents market. It's a"
+ },
+ {
+  "start": 929.84,
+  "duration": 3.84,
+  "text": "banger. If you enjoyed this video, why"
+ },
+ {
+  "start": 931.56,
+  "duration": 3.8,
+  "text": "not consider hitting subscribe. Cheers."
+ },
+ {
+  "start": 933.68,
+  "duration": 4.68,
+  "text": ">> Nvidia now reportedly making its own"
+ },
+ {
+  "start": 935.36,
+  "duration": 5.52,
+  "text": "version of the viral AI agent Open Claw"
+ },
+ {
+  "start": 938.36,
+  "duration": 4.0,
+  "text": "named Nemo Claw. Wired reporting it has"
+ },
+ {
+  "start": 940.88,
+  "duration": 3.52,
+  "text": "been pitching to companies including"
+ },
+ {
+  "start": 942.36,
+  "duration": 3.64,
+  "text": "Salesforce, Cisco, and Google. Arjun"
+ },
+ {
+  "start": 944.4,
+  "duration": 2.8,
+  "text": "Dhabalia has more on that in today's"
+ },
+ {
+  "start": 946.0,
+  "duration": 4.0,
+  "text": "Tech Check. This is going to be an"
+ },
+ {
+  "start": 947.2,
+  "duration": 4.36,
+  "text": "interesting one, D."
+ },
+ {
+  "start": 950.0,
+  "duration": 3.28,
+  "text": ">> It will be Carl, and good morning. So,"
+ },
+ {
+  "start": 951.56,
+  "duration": 2.84,
+  "text": "first let me explain what claws are. If"
+ },
+ {
+  "start": 953.28,
+  "duration": 3.24,
+  "text": "you haven't heard of them yet, you"
+ },
+ {
+  "start": 954.4,
+  "duration": 3.88,
+  "text": "certainly will. They're AI agents that"
+ },
+ {
+  "start": 956.52,
+  "duration": 3.68,
+  "text": "run on your computer, and they do the"
+ },
+ {
+  "start": 958.28,
+  "duration": 4.36,
+  "text": "work for you autonomously. So, they're"
+ },
+ {
+  "start": 960.2,
+  "duration": 4.84,
+  "text": "not chatbots, but actual software that"
+ },
+ {
+  "start": 962.64,
+  "duration": 4.4,
+  "text": "can complete tasks step-by-step without"
+ },
+ {
+  "start": 965.04,
+  "duration": 4.36,
+  "text": "you touching the keyboard. The most"
+ },
+ {
+  "start": 967.04,
+  "duration": 3.76,
+  "text": "famous one, Open Claw, it went viral"
+ },
+ {
+  "start": 969.4,
+  "duration": 3.64,
+  "text": "earlier this year, and now Silicon"
+ },
+ {
+  "start": 970.8,
+  "duration": 4.92,
+  "text": "Valley is obsessed. China is embracing"
+ },
+ {
+  "start": 973.04,
+  "duration": 4.4,
+  "text": "it like crazy as well. The problem is"
+ },
+ {
+  "start": 975.72,
+  "duration": 3.72,
+  "text": "that they are unpredictable, and there's"
+ },
+ {
+  "start": 977.44,
+  "duration": 4.16,
+  "text": "no standard guardrails yet. So,"
+ },
+ {
+  "start": 979.44,
+  "duration": 4.4,
+  "text": "enterprises they want the productivity"
+ },
+ {
+  "start": 981.6,
+  "duration": 5.08,
+  "text": "gains, but they don't yet trust the"
+ },
+ {
+  "start": 983.84,
+  "duration": 4.88,
+  "text": "tool. So, that is the gap that Nvidia is"
+ },
+ {
+  "start": 986.68,
+  "duration": 4.8,
+  "text": "reportedly going after. Now, here's what"
+ },
+ {
+  "start": 988.72,
+  "duration": 5.08,
+  "text": "makes this strategically fascinating."
+ },
+ {
+  "start": 991.48,
+  "duration": 4.56,
+  "text": "For nearly 20 years, Nvidia's moat has"
+ },
+ {
+  "start": 993.8,
+  "duration": 4.36,
+  "text": "been CUDA. That's the software ecosystem"
+ },
+ {
+  "start": 996.04,
+  "duration": 4.92,
+  "text": "that locks developers into building with"
+ },
+ {
+  "start": 998.16,
+  "duration": 4.88,
+  "text": "Nvidia hardware. Nemo Claw would break"
+ },
+ {
+  "start": 1000.96,
+  "duration": 4.44,
+  "text": "that playbook because it's open source."
+ },
+ {
+  "start": 1003.04,
+  "duration": 4.12,
+  "text": "It runs on anyone's chips, not just"
+ },
+ {
+  "start": 1005.4,
+  "duration": 3.68,
+  "text": "Nvidia chips. And that may actually be"
+ },
+ {
+  "start": 1007.16,
+  "duration": 4.8,
+  "text": "the bullish case. Think of Microsoft"
+ },
+ {
+  "start": 1009.08,
+  "duration": 5.52,
+  "text": "under Satya Nadella. He took built on"
+ },
+ {
+  "start": 1011.96,
+  "duration": 4.92,
+  "text": "Windows lock-in, put Office on the iPad,"
+ },
+ {
+  "start": 1014.6,
+  "duration": 3.92,
+  "text": "embraced Linux, and went cross-platform"
+ },
+ {
+  "start": 1016.88,
+  "duration": 3.92,
+  "text": "everywhere. The bet was that if you're"
+ },
+ {
+  "start": 1018.52,
+  "duration": 4.24,
+  "text": "the best, you don't need walls. You just"
+ },
+ {
+  "start": 1020.8,
+  "duration": 3.56,
+  "text": "need to be everywhere. That took"
+ },
+ {
+  "start": 1022.76,
+  "duration": 3.92,
+  "text": "Microsoft from a few hundred billion"
+ },
+ {
+  "start": 1024.36,
+  "duration": 4.28,
+  "text": "dollars in market cap to over three"
+ },
+ {
+  "start": 1026.68,
+  "duration": 4.48,
+  "text": "trillion today. So, Nvidia may be"
+ },
+ {
+  "start": 1028.64,
+  "duration": 4.559,
+  "text": "getting ready to run a similar playbook."
+ },
+ {
+  "start": 1031.16,
+  "duration": 3.919,
+  "text": "The enterprise agent market, it is"
+ },
+ {
+  "start": 1033.199,
+  "duration": 3.681,
+  "text": "growing. There's no slowing it, and"
+ },
+ {
+  "start": 1035.079,
+  "duration": 3.88,
+  "text": "Nvidia can afford to give the platform"
+ },
+ {
+  "start": 1036.88,
+  "duration": 4.48,
+  "text": "away because more agents everywhere"
+ },
+ {
+  "start": 1038.959,
+  "duration": 4.12,
+  "text": "means more compute consumed everywhere"
+ },
+ {
+  "start": 1041.36,
+  "duration": 4.36,
+  "text": "and no one makes better compute than"
+ },
+ {
+  "start": 1043.079,
+  "duration": 4.521,
+  "text": "Nvidia. Now, the timing also makes sense"
+ },
+ {
+  "start": 1045.72,
+  "duration": 3.88,
+  "text": "strategically. Nvidia's lock-in is"
+ },
+ {
+  "start": 1047.6,
+  "duration": 4.68,
+  "text": "already under pressure from the likes of"
+ },
+ {
+  "start": 1049.6,
+  "duration": 4.56,
+  "text": "Google, AMD, Amazon, Broadcom. They're"
+ },
+ {
+  "start": 1052.28,
+  "duration": 4.0,
+  "text": "all building custom AI chips to reduce"
+ },
+ {
+  "start": 1054.16,
+  "duration": 5.0,
+  "text": "their dependence on Nvidia. So, instead"
+ },
+ {
+  "start": 1056.28,
+  "duration": 5.12,
+  "text": "of going on defense, Nvidia's racing to"
+ },
+ {
+  "start": 1059.16,
+  "duration": 4.08,
+  "text": "own the next layer up. And of course,"
+ },
+ {
+  "start": 1061.4,
+  "duration": 5.04,
+  "text": "guys, we will be watching this very"
+ },
+ {
+  "start": 1063.24,
+  "duration": 5.6,
+  "text": "closely at GTC. We know that, you know,"
+ },
+ {
+  "start": 1066.44,
+  "duration": 3.6,
+  "text": "Jensen Huang is a huge fan of OpenCL and"
+ },
+ {
+  "start": 1068.84,
+  "duration": 4.76,
+  "text": "has just been talking about it sort of"
+ },
+ {
+  "start": 1070.04,
+  "duration": 3.56,
+  "text": "nonstop over the last few weeks."
+ }
+]

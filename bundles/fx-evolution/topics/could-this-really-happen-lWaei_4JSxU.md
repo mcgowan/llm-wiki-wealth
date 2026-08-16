@@ -62,3 +62,4 @@ The channel's verdict: the indices are "super exhausted" technically but markets
 - [We've Seen This Before... (sp500, nasdaq)](/topics/we-ve-seen-this-before-sp500-nasdaq-w4UXf9lI_SE.md) — outcome — the predicted midterm-year drawdown hits big tech in July
 - [The Biggest Trade Of 2026?](/topics/the-biggest-trade-of-2026--hWLaq1UCq4.md) — outcome — quiet software dark-pool accumulation blooms into sector leadership
 - [Could This Be A Major Problem?](/topics/could-this-be-a-major-problem-e4bWk1k4vg8.md) — outcome — early software flows mature into April's record dark-pool leadership
+- [The Great Rotation of 2026](../../theses/topics/the-great-rotation-2026.md) — synthesis — this episode is a source for the thesis

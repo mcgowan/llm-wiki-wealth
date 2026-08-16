@@ -1,0 +1,2572 @@
+[
+ {
+  "start": 0.0,
+  "duration": 4.92,
+  "text": "Okay, ladies and gentlemen, I've got a"
+ },
+ {
+  "start": 2.2,
+  "duration": 5.76,
+  "text": "big show for you today from rainy"
+ },
+ {
+  "start": 4.92,
+  "duration": 6.44,
+  "text": "England. In clip one, Bloomberg breaks"
+ },
+ {
+  "start": 7.96,
+  "duration": 5.68,
+  "text": "down Anthropic's massive $30 billion"
+ },
+ {
+  "start": 11.36,
+  "duration": 4.84,
+  "text": "funding round, and the revenue numbers"
+ },
+ {
+  "start": 13.64,
+  "duration": 5.12,
+  "text": "behind it are wild. We're going to talk"
+ },
+ {
+  "start": 16.2,
+  "duration": 4.6,
+  "text": "about why this company is growing faster"
+ },
+ {
+  "start": 18.76,
+  "duration": 4.24,
+  "text": "than almost anything we've ever seen in"
+ },
+ {
+  "start": 20.8,
+  "duration": 5.36,
+  "text": "tech, and what it tells us about where"
+ },
+ {
+  "start": 23.0,
+  "duration": 5.72,
+  "text": "AI spending is actually going. Then, in"
+ },
+ {
+  "start": 26.16,
+  "duration": 5.52,
+  "text": "clip two, a Stanford researcher explains"
+ },
+ {
+  "start": 28.72,
+  "duration": 5.44,
+  "text": "what AI automation really does to jobs"
+ },
+ {
+  "start": 31.68,
+  "duration": 5.2,
+  "text": "using the Uber example, and I think his"
+ },
+ {
+  "start": 34.16,
+  "duration": 4.88,
+  "text": "framework is one of the best I've heard"
+ },
+ {
+  "start": 36.88,
+  "duration": 6.88,
+  "text": "for understanding what's coming next."
+ },
+ {
+  "start": 39.04,
+  "duration": 7.36,
+  "text": "And finally, we'll see what Daron"
+ },
+ {
+  "start": 43.76,
+  "duration": 5.36,
+  "text": "Acemoglu thinks of AI in the some of the"
+ },
+ {
+  "start": 46.4,
+  "duration": 4.72,
+  "text": "same VCs that backed OpenAI are backing"
+ },
+ {
+  "start": 49.12,
+  "duration": 5.24,
+  "text": "Anthropic, but talk to us about the"
+ },
+ {
+  "start": 51.12,
+  "duration": 5.56,
+  "text": "gargantuan valuation here."
+ },
+ {
+  "start": 54.36,
+  "duration": 4.4,
+  "text": "That's right. So, this was even more"
+ },
+ {
+  "start": 56.68,
+  "duration": 4.8,
+  "text": "money than Anthropic, and we were"
+ },
+ {
+  "start": 58.76,
+  "duration": 5.68,
+  "text": "initially expecting. Uh the round went"
+ },
+ {
+  "start": 61.48,
+  "duration": 4.96,
+  "text": "from uh 10 billion initial talks to a 30"
+ },
+ {
+  "start": 64.44,
+  "duration": 2.96,
+  "text": "billion total, so we have a big bottom"
+ },
+ {
+  "start": 66.44,
+  "duration": 3.56,
+  "text": "number."
+ },
+ {
+  "start": 67.4,
+  "duration": 4.32,
+  "text": "Uh and, you know, we are seeing what we,"
+ },
+ {
+  "start": 70.0,
+  "duration": 3.68,
+  "text": "you know, have have kind of colloquial"
+ },
+ {
+  "start": 71.72,
+  "duration": 4.96,
+  "text": "referred to as double dipping, or we're"
+ },
+ {
+  "start": 73.68,
+  "duration": 5.8,
+  "text": "seeing investors um that maybe used to"
+ },
+ {
+  "start": 76.68,
+  "duration": 5.52,
+  "text": "only focus on one big player in the AI"
+ },
+ {
+  "start": 79.48,
+  "duration": 5.04,
+  "text": "race actually start to hedge their bets,"
+ },
+ {
+  "start": 82.2,
+  "duration": 6.16,
+  "text": "and also invest in competitors such as"
+ },
+ {
+  "start": 84.52,
+  "duration": 5.64,
+  "text": "Anthropic, OpenAI, or xAI, OpenAI. Um"
+ },
+ {
+  "start": 88.36,
+  "duration": 3.6,
+  "text": "and that's that's a newer phenomenon in"
+ },
+ {
+  "start": 90.16,
+  "duration": 3.12,
+  "text": "the valley, I would say."
+ },
+ {
+  "start": 91.96,
+  "duration": 3.2,
+  "text": "We also Sharyn now have some"
+ },
+ {
+  "start": 93.28,
+  "duration": 3.08,
+  "text": "confirmation of how Anthropic's business"
+ },
+ {
+  "start": 95.16,
+  "duration": 3.96,
+  "text": "has been going, right? You and I have"
+ },
+ {
+  "start": 96.36,
+  "duration": 4.96,
+  "text": "talked a lot about how Anthropic's focus"
+ },
+ {
+  "start": 99.12,
+  "duration": 4.2,
+  "text": "initially was on the enterprise. Tell me"
+ },
+ {
+  "start": 101.32,
+  "duration": 4.36,
+  "text": "what the the annual revenue run rate"
+ },
+ {
+  "start": 103.32,
+  "duration": 4.04,
+  "text": "numbers are that we now have, and and I"
+ },
+ {
+  "start": 105.68,
+  "duration": 3.48,
+  "text": "guess, you know, the reason we care so"
+ },
+ {
+  "start": 107.36,
+  "duration": 5.24,
+  "text": "much about this round is will this"
+ },
+ {
+  "start": 109.16,
+  "duration": 3.44,
+  "text": "company go public or not?"
+ },
+ {
+  "start": 112.8,
+  "duration": 5.24,
+  "text": "That's right. We're seeing run rate go"
+ },
+ {
+  "start": 114.64,
+  "duration": 4.88,
+  "text": "up um just uh, quickly from the the last"
+ },
+ {
+  "start": 118.04,
+  "duration": 4.48,
+  "text": "report of uh,"
+ },
+ {
+  "start": 119.52,
+  "duration": 5.28,
+  "text": "uh uh, 9 billion to 13. Um, we're also"
+ },
+ {
+  "start": 122.52,
+  "duration": 4.24,
+  "text": "seeing the Claude Code uh, run rate in"
+ },
+ {
+  "start": 124.8,
+  "duration": 3.599,
+  "text": "particular go up. And now, Claude Code"
+ },
+ {
+  "start": 126.76,
+  "duration": 4.16,
+  "text": "is their coding agent that's been very"
+ },
+ {
+  "start": 128.399,
+  "duration": 4.241,
+  "text": "successful. Uh, so, I think that this is"
+ },
+ {
+  "start": 130.92,
+  "duration": 3.68,
+  "text": "showing that Anthropic, even though it"
+ },
+ {
+  "start": 132.64,
+  "duration": 4.0,
+  "text": "doesn't have the kind of consumer reach"
+ },
+ {
+  "start": 134.6,
+  "duration": 4.96,
+  "text": "that OpenAI does, which sort of has the"
+ },
+ {
+  "start": 136.64,
+  "duration": 4.68,
+  "text": "Kleenex phenomenon of ChatGPT being the"
+ },
+ {
+  "start": 139.56,
+  "duration": 3.399,
+  "text": "brand everyone knows in the consumer"
+ },
+ {
+  "start": 141.32,
+  "duration": 3.4,
+  "text": "space, but that doesn't mean that"
+ },
+ {
+  "start": 142.959,
+  "duration": 3.921,
+  "text": "Anthropic should be counted out in terms"
+ },
+ {
+  "start": 144.72,
+  "duration": 3.96,
+  "text": "of being able to achieve some very high"
+ },
+ {
+  "start": 146.88,
+  "duration": 3.48,
+  "text": "revenue projections and very strong"
+ },
+ {
+  "start": 148.68,
+  "duration": 2.96,
+  "text": "growth, which of course investors like"
+ },
+ {
+  "start": 150.36,
+  "duration": 3.8,
+  "text": "to see."
+ },
+ {
+  "start": 151.64,
+  "duration": 5.04,
+  "text": "Anthropic is proving that enterprise AI"
+ },
+ {
+  "start": 154.16,
+  "duration": 5.24,
+  "text": "adoption is real, measurable, and"
+ },
+ {
+  "start": 156.68,
+  "duration": 5.4,
+  "text": "accelerating way faster than anyone"
+ },
+ {
+  "start": 159.4,
+  "duration": 5.04,
+  "text": "modeled. So, the numbers here are kind"
+ },
+ {
+  "start": 162.08,
+  "duration": 5.08,
+  "text": "of staggering. Following the February"
+ },
+ {
+  "start": 164.44,
+  "duration": 6.04,
+  "text": "2026 Series G announcement, the"
+ },
+ {
+  "start": 167.16,
+  "duration": 6.0,
+  "text": "company's annual revenue run rate, ARR,"
+ },
+ {
+  "start": 170.48,
+  "duration": 5.72,
+  "text": "was confirmed at $14 billion,"
+ },
+ {
+  "start": 173.16,
+  "duration": 5.96,
+  "text": "a significant increase of from the $9"
+ },
+ {
+  "start": 176.2,
+  "duration": 5.44,
+  "text": "billion reported at the end of 2025."
+ },
+ {
+  "start": 179.12,
+  "duration": 4.92,
+  "text": "This surge is largely attributed to the"
+ },
+ {
+  "start": 181.64,
+  "duration": 5.44,
+  "text": "rapid adoption of Claude Code, an"
+ },
+ {
+  "start": 184.04,
+  "duration": 6.24,
+  "text": "agentic coding tool that reached a $2.5"
+ },
+ {
+  "start": 187.08,
+  "duration": 5.439,
+  "text": "billion run rate in under 9 months,"
+ },
+ {
+  "start": 190.28,
+  "duration": 5.28,
+  "text": "effectively doubling its revenue since"
+ },
+ {
+  "start": 192.519,
+  "duration": 6.401,
+  "text": "January 1st, 2026. This performance"
+ },
+ {
+  "start": 195.56,
+  "duration": 5.679,
+  "text": "makes three consecutive years of 10x"
+ },
+ {
+  "start": 198.92,
+  "duration": 5.48,
+  "text": "annual revenue growth, a trajectory that"
+ },
+ {
+  "start": 201.239,
+  "duration": 5.761,
+  "text": "is currently unprecedented in the B2B"
+ },
+ {
+  "start": 204.4,
+  "duration": 5.08,
+  "text": "software sector. And the double-dipping"
+ },
+ {
+  "start": 207.0,
+  "duration": 5.44,
+  "text": "thing is fascinating. VCs who backed"
+ },
+ {
+  "start": 209.48,
+  "duration": 4.759,
+  "text": "OpenAI are now also backing Anthropic."
+ },
+ {
+  "start": 212.44,
+  "duration": 3.84,
+  "text": "That used to be almost unheard of in"
+ },
+ {
+  "start": 214.239,
+  "duration": 4.241,
+  "text": "Silicon Valley. You pick your horse and"
+ },
+ {
+  "start": 216.28,
+  "duration": 4.64,
+  "text": "you ride it. The fact that investors are"
+ },
+ {
+  "start": 218.48,
+  "duration": 3.96,
+  "text": "hedging across multiple AI companies"
+ },
+ {
+  "start": 220.92,
+  "duration": 3.48,
+  "text": "tells you something important. They"
+ },
+ {
+  "start": 222.44,
+  "duration": 3.92,
+  "text": "believe that the market is big enough"
+ },
+ {
+  "start": 224.4,
+  "duration": 4.08,
+  "text": "that there could be multiple massive"
+ },
+ {
+  "start": 226.36,
+  "duration": 4.56,
+  "text": "winners. This is closer to how people"
+ },
+ {
+  "start": 228.48,
+  "duration": 5.0,
+  "text": "invested in early cloud computing. You"
+ },
+ {
+  "start": 230.92,
+  "duration": 4.36,
+  "text": "didn't have to pick just AWS or Azure"
+ },
+ {
+  "start": 233.48,
+  "duration": 3.8,
+  "text": "because the total addressable market was"
+ },
+ {
+  "start": 235.28,
+  "duration": 3.76,
+  "text": "so enormous that both could be"
+ },
+ {
+  "start": 237.28,
+  "duration": 3.6,
+  "text": "trillion-dollar businesses. The Claude"
+ },
+ {
+  "start": 239.04,
+  "duration": 4.6,
+  "text": "Code piece is where it gets really"
+ },
+ {
+  "start": 240.88,
+  "duration": 4.56,
+  "text": "interesting for me. So, Anthropic built"
+ },
+ {
+  "start": 243.64,
+  "duration": 4.12,
+  "text": "Claude, which started as a chatbot"
+ },
+ {
+  "start": 245.44,
+  "duration": 4.519,
+  "text": "competitor to ChatGPT, but they've"
+ },
+ {
+  "start": 247.76,
+  "duration": 4.24,
+  "text": "quietly built Claude Code into one of"
+ },
+ {
+  "start": 249.959,
+  "duration": 4.401,
+  "text": "the most used coding agents in the"
+ },
+ {
+  "start": 252.0,
+  "duration": 4.6,
+  "text": "world, and coding agents are where the"
+ },
+ {
+  "start": 254.36,
+  "duration": 4.28,
+  "text": "real enterprise money is flowing right"
+ },
+ {
+  "start": 256.6,
+  "duration": 3.919,
+  "text": "now. Every engineering department at"
+ },
+ {
+  "start": 258.64,
+  "duration": 4.279,
+  "text": "every major company is trying to figure"
+ },
+ {
+  "start": 260.519,
+  "duration": 4.481,
+  "text": "out how to make their developers two,"
+ },
+ {
+  "start": 262.919,
+  "duration": 4.361,
+  "text": "three, five times more productive."
+ },
+ {
+  "start": 265.0,
+  "duration": 4.72,
+  "text": "That's a very specific, very measurable"
+ },
+ {
+  "start": 267.28,
+  "duration": 5.04,
+  "text": "ROI problem, and companies will pay"
+ },
+ {
+  "start": 269.72,
+  "duration": 4.24,
+  "text": "serious money for tools that solves it."
+ },
+ {
+  "start": 272.32,
+  "duration": 3.44,
+  "text": "People who aren't developers are"
+ },
+ {
+  "start": 273.96,
+  "duration": 3.52,
+  "text": "building entire applications with these"
+ },
+ {
+  "start": 275.76,
+  "duration": 3.96,
+  "text": "tools for a fraction of what it would"
+ },
+ {
+  "start": 277.48,
+  "duration": 4.76,
+  "text": "have cost to hire an entire team. Some"
+ },
+ {
+  "start": 279.72,
+  "duration": 4.92,
+  "text": "people I know and myself, none of us"
+ },
+ {
+  "start": 282.24,
+  "duration": 4.72,
+  "text": "coders, have been able to build helpful"
+ },
+ {
+  "start": 284.64,
+  "duration": 4.32,
+  "text": "tools that using Claude Code and other"
+ },
+ {
+  "start": 286.96,
+  "duration": 4.68,
+  "text": "vibe coding tools like Replit. That"
+ },
+ {
+  "start": 288.96,
+  "duration": 4.959,
+  "text": "would have been unthinkable just a few"
+ },
+ {
+  "start": 291.64,
+  "duration": 5.4,
+  "text": "years ago. Now, the interesting dynamic"
+ },
+ {
+  "start": 293.919,
+  "duration": 5.841,
+  "text": "with Anthropic versus OpenAI is this."
+ },
+ {
+  "start": 297.04,
+  "duration": 5.64,
+  "text": "ChatGPT has the consumer brand. Everyone"
+ },
+ {
+  "start": 299.76,
+  "duration": 4.96,
+  "text": "knows ChatGPT the same way as everyone"
+ },
+ {
+  "start": 302.68,
+  "duration": 3.48,
+  "text": "knows Google. But, Anthropic went"
+ },
+ {
+  "start": 304.72,
+  "duration": 3.6,
+  "text": "straight at the enterprise, and"
+ },
+ {
+  "start": 306.16,
+  "duration": 3.92,
+  "text": "enterprise revenue is stickier, high"
+ },
+ {
+  "start": 308.32,
+  "duration": 4.0,
+  "text": "margin, and more predictable than"
+ },
+ {
+  "start": 310.08,
+  "duration": 4.52,
+  "text": "consumer subscriptions. Large companies"
+ },
+ {
+  "start": 312.32,
+  "duration": 4.24,
+  "text": "don't switch AI providers every quarter."
+ },
+ {
+  "start": 314.6,
+  "duration": 4.0,
+  "text": "They integrate these tools into their"
+ },
+ {
+  "start": 316.56,
+  "duration": 4.24,
+  "text": "workflows, their code bases, their"
+ },
+ {
+  "start": 318.6,
+  "duration": 4.08,
+  "text": "internal systems. Once Claude is"
+ },
+ {
+  "start": 320.8,
+  "duration": 4.48,
+  "text": "embedded in how your engineering team"
+ },
+ {
+  "start": 322.68,
+  "duration": 4.84,
+  "text": "works, switching costs are massive. So,"
+ },
+ {
+  "start": 325.28,
+  "duration": 4.72,
+  "text": "even though Anthropic doesn't have the"
+ },
+ {
+  "start": 327.52,
+  "duration": 4.64,
+  "text": "household name recognition, the revenue"
+ },
+ {
+  "start": 330.0,
+  "duration": 3.88,
+  "text": "quality might actually be better. And"
+ },
+ {
+  "start": 332.16,
+  "duration": 4.2,
+  "text": "that's exactly what investors are paying"
+ },
+ {
+  "start": 333.88,
+  "duration": 5.039,
+  "text": "for at this funding round. So,"
+ },
+ {
+  "start": 336.36,
+  "duration": 4.72,
+  "text": "Anthropic's growth shows us the demand"
+ },
+ {
+  "start": 338.919,
+  "duration": 4.961,
+  "text": "side. Companies are spending real money"
+ },
+ {
+  "start": 341.08,
+  "duration": 5.08,
+  "text": "on AI right now. But, what does all this"
+ },
+ {
+  "start": 343.88,
+  "duration": 4.92,
+  "text": "AI adoption actually mean for the labor"
+ },
+ {
+  "start": 346.16,
+  "duration": 4.36,
+  "text": "market? In this next clip, we're going"
+ },
+ {
+  "start": 348.8,
+  "duration": 4.28,
+  "text": "to break down what happens when AI"
+ },
+ {
+  "start": 350.52,
+  "duration": 5.52,
+  "text": "automates high-skilled tasks, and they"
+ },
+ {
+  "start": 353.08,
+  "duration": 4.52,
+  "text": "use the Uber and taxi example to explain"
+ },
+ {
+  "start": 356.04,
+  "duration": 3.36,
+  "text": "it. I think this is one of the clearest"
+ },
+ {
+  "start": 357.6,
+  "duration": 4.16,
+  "text": "frameworks I've heard for understanding"
+ },
+ {
+  "start": 359.4,
+  "duration": 4.92,
+  "text": "how AI changes the job market because it"
+ },
+ {
+  "start": 361.76,
+  "duration": 4.36,
+  "text": "avoids the usual doom and gloom or"
+ },
+ {
+  "start": 364.32,
+  "duration": 4.36,
+  "text": "everything will be fine takes and gets"
+ },
+ {
+  "start": 366.12,
+  "duration": 4.28,
+  "text": "into what the actual mechanics of what"
+ },
+ {
+  "start": 368.68,
+  "duration": 4.6,
+  "text": "happens. What happens when the"
+ },
+ {
+  "start": 370.4,
+  "duration": 5.44,
+  "text": "high-expertise tasks get automated? The"
+ },
+ {
+  "start": 373.28,
+  "duration": 5.88,
+  "text": "barriers to entry fall. Employment goes"
+ },
+ {
+  "start": 375.84,
+  "duration": 6.079,
+  "text": "up. Wages go down. Picture drivers and"
+ },
+ {
+  "start": 379.16,
+  "duration": 5.68,
+  "text": "ride-sharing apps. Think of how"
+ },
+ {
+  "start": 381.919,
+  "duration": 5.281,
+  "text": "ride-hailing software changed the taxi"
+ },
+ {
+  "start": 384.84,
+  "duration": 4.52,
+  "text": "driving industry, right? So, taxi"
+ },
+ {
+  "start": 387.2,
+  "duration": 3.44,
+  "text": "driving historically had two components"
+ },
+ {
+  "start": 389.36,
+  "duration": 2.72,
+  "text": "to it. One was driving a car, which is"
+ },
+ {
+  "start": 390.64,
+  "duration": 3.08,
+  "text": "something most people can do, and the"
+ },
+ {
+  "start": 392.08,
+  "duration": 3.72,
+  "text": "other was knowing your way around, which"
+ },
+ {
+  "start": 393.72,
+  "duration": 3.16,
+  "text": "something most people did not do could"
+ },
+ {
+  "start": 395.8,
+  "duration": 2.24,
+  "text": "not could not have. I certainly don't"
+ },
+ {
+  "start": 396.88,
+  "duration": 3.08,
+  "text": "know my way around anywhere, even where"
+ },
+ {
+  "start": 398.04,
+  "duration": 3.96,
+  "text": "I've lived. And uh you know,"
+ },
+ {
+  "start": 399.96,
+  "duration": 3.48,
+  "text": "ride-hailing, sure, it introduces this"
+ },
+ {
+  "start": 402.0,
+  "duration": 3.64,
+  "text": "you know, interface for calling cars and"
+ },
+ {
+  "start": 403.44,
+  "duration": 4.8,
+  "text": "so on, but it also integrated GPS."
+ },
+ {
+  "start": 405.64,
+  "duration": 4.32,
+  "text": "Suddenly, to be a taxi chauffeur driver,"
+ },
+ {
+  "start": 408.24,
+  "duration": 3.679,
+  "text": "you don't need to know your way around,"
+ },
+ {
+  "start": 409.96,
+  "duration": 3.56,
+  "text": "right? You can go to any city that you"
+ },
+ {
+  "start": 411.919,
+  "duration": 3.041,
+  "text": "don't live in and drive Uber immediately"
+ },
+ {
+  "start": 413.52,
+  "duration": 2.6,
+  "text": "because, you know, the phone tells you"
+ },
+ {
+  "start": 414.96,
+  "duration": 3.24,
+  "text": "what to do."
+ },
+ {
+  "start": 416.12,
+  "duration": 3.68,
+  "text": "So, this created all kinds of new"
+ },
+ {
+  "start": 418.2,
+  "duration": 3.8,
+  "text": "competition. It commodified the"
+ },
+ {
+  "start": 419.8,
+  "duration": 3.84,
+  "text": "expertise of knowing your way around the"
+ },
+ {
+  "start": 422.0,
+  "duration": 3.56,
+  "text": "place. I think the evidence suggests"
+ },
+ {
+  "start": 423.64,
+  "duration": 3.68,
+  "text": "that it lowered wages of people in the"
+ },
+ {
+  "start": 425.56,
+  "duration": 4.359,
+  "text": "taxi driving industry. Incumbents did"
+ },
+ {
+  "start": 427.32,
+  "duration": 4.68,
+  "text": "not like it, and understandably so. So,"
+ },
+ {
+  "start": 429.919,
+  "duration": 5.561,
+  "text": "with this analysis, what is the most"
+ },
+ {
+  "start": 432.0,
+  "duration": 5.28,
+  "text": "likely consequence for the labor market"
+ },
+ {
+  "start": 435.48,
+  "duration": 3.8,
+  "text": "overall? There are many, many signs that"
+ },
+ {
+  "start": 437.28,
+  "duration": 3.04,
+  "text": "we have a long-term labor shortage. So,"
+ },
+ {
+  "start": 439.28,
+  "duration": 1.92,
+  "text": "we're not going to run out of jobs, but"
+ },
+ {
+  "start": 440.32,
+  "duration": 2.88,
+  "text": "that doesn't mean there's nothing to"
+ },
+ {
+  "start": 441.2,
+  "duration": 4.32,
+  "text": "worry about. A world in which everyone"
+ },
+ {
+  "start": 443.2,
+  "duration": 3.48,
+  "text": "is working as a crossing guard"
+ },
+ {
+  "start": 445.52,
+  "duration": 2.52,
+  "text": "is very different from a world in which"
+ },
+ {
+  "start": 446.68,
+  "duration": 3.2,
+  "text": "everyone is working as a medical doctor."
+ },
+ {
+  "start": 448.04,
+  "duration": 3.36,
+  "text": "In the first case, you know, people are"
+ },
+ {
+  "start": 449.88,
+  "duration": 2.8,
+  "text": "relatively interchangeable. Most people"
+ },
+ {
+  "start": 451.4,
+  "duration": 2.8,
+  "text": "can do that work, and so that's not"
+ },
+ {
+  "start": 452.68,
+  "duration": 3.04,
+  "text": "specialized expertise. It won't pay"
+ },
+ {
+  "start": 454.2,
+  "duration": 3.24,
+  "text": "well. There might be a lot of people"
+ },
+ {
+  "start": 455.72,
+  "duration": 3.32,
+  "text": "doing it, but, you know, employers won't"
+ },
+ {
+  "start": 457.44,
+  "duration": 2.88,
+  "text": "have much incentive to treat them well."
+ },
+ {
+  "start": 459.04,
+  "duration": 2.64,
+  "text": "On the other hand, if everyone is since,"
+ },
+ {
+  "start": 460.32,
+  "duration": 2.72,
+  "text": "you know, doing specialized work where"
+ },
+ {
+  "start": 461.68,
+  "duration": 2.76,
+  "text": "they you know, what they do is, you"
+ },
+ {
+  "start": 463.04,
+  "duration": 3.4,
+  "text": "know, high stakes and it really adds a"
+ },
+ {
+  "start": 464.44,
+  "duration": 4.32,
+  "text": "lot of value, that's better world. When"
+ },
+ {
+  "start": 466.44,
+  "duration": 4.44,
+  "text": "you talk about what automation has done"
+ },
+ {
+  "start": 468.76,
+  "duration": 4.28,
+  "text": "thus far, sort of pushing people to the"
+ },
+ {
+  "start": 470.88,
+  "duration": 4.88,
+  "text": "extremes, you know, higher higher pay,"
+ },
+ {
+  "start": 473.04,
+  "duration": 5.28,
+  "text": "fewer people, or lower lower pay, lots"
+ },
+ {
+  "start": 475.76,
+  "duration": 5.12,
+  "text": "of people. Is it indeterminate what AI"
+ },
+ {
+  "start": 478.32,
+  "duration": 4.04,
+  "text": "could do to inequality? That's a great"
+ },
+ {
+  "start": 480.88,
+  "duration": 3.2,
+  "text": "question. It"
+ },
+ {
+  "start": 482.36,
+  "duration": 4.2,
+  "text": "I think it is indeterminate. There are"
+ },
+ {
+  "start": 484.08,
+  "duration": 3.72,
+  "text": "two views. One is it's it's determinate,"
+ },
+ {
+  "start": 486.56,
+  "duration": 2.92,
+  "text": "but I just don't know. I can't see that"
+ },
+ {
+  "start": 487.8,
+  "duration": 3.0,
+  "text": "far ahead. I think a better answer, the"
+ },
+ {
+  "start": 489.48,
+  "duration": 4.32,
+  "text": "one that I believe in, is we have a lot"
+ },
+ {
+  "start": 490.8,
+  "duration": 5.16,
+  "text": "of choice about this."
+ },
+ {
+  "start": 493.8,
+  "duration": 4.08,
+  "text": "Choice is a theme that comes up often in"
+ },
+ {
+  "start": 495.96,
+  "duration": 4.08,
+  "text": "the digital papers, and Stanford's"
+ },
+ {
+  "start": 497.88,
+  "duration": 4.16,
+  "text": "Brynjolfsson says making the right"
+ },
+ {
+  "start": 500.04,
+  "duration": 4.12,
+  "text": "choice depends on having the right"
+ },
+ {
+  "start": 502.04,
+  "duration": 4.8,
+  "text": "information. Given your sophisticated"
+ },
+ {
+  "start": 504.16,
+  "duration": 6.0,
+  "text": "understanding of transformative AI, are"
+ },
+ {
+  "start": 506.84,
+  "duration": 5.96,
+  "text": "you more confident about the upside from"
+ },
+ {
+  "start": 510.16,
+  "duration": 4.439,
+  "text": "AI today than you were a year ago?"
+ },
+ {
+  "start": 512.8,
+  "duration": 2.919,
+  "text": "I'm confident that the capabilities are"
+ },
+ {
+  "start": 514.599,
+  "duration": 2.841,
+  "text": "breathtaking and they're going to get"
+ },
+ {
+  "start": 515.719,
+  "duration": 4.0,
+  "text": "better. I'm confident that the"
+ },
+ {
+  "start": 517.44,
+  "duration": 4.479,
+  "text": "productivity benefits are there to be"
+ },
+ {
+  "start": 519.719,
+  "duration": 4.041,
+  "text": "had, but we need to work harder at it."
+ },
+ {
+  "start": 521.919,
+  "duration": 3.561,
+  "text": "I'm worried that we're not going to do"
+ },
+ {
+  "start": 523.76,
+  "duration": 4.52,
+  "text": "it in a way that create widely shared"
+ },
+ {
+  "start": 525.48,
+  "duration": 4.28,
+  "text": "prosperity. So, it's a mixed bag, but"
+ },
+ {
+  "start": 528.28,
+  "duration": 3.88,
+  "text": "ultimately there's no predetermined"
+ },
+ {
+  "start": 529.76,
+  "duration": 5.36,
+  "text": "future. There are many, many ways for us"
+ },
+ {
+  "start": 532.16,
+  "duration": 5.36,
+  "text": "to use AI. It's an incredibly flexible,"
+ },
+ {
+  "start": 535.12,
+  "duration": 5.04,
+  "text": "malleable, plastic technology. You could"
+ },
+ {
+  "start": 537.52,
+  "duration": 4.16,
+  "text": "use it to to try to automate people out"
+ },
+ {
+  "start": 540.16,
+  "duration": 3.08,
+  "text": "of existence. You could also use it to"
+ },
+ {
+  "start": 541.68,
+  "duration": 4.24,
+  "text": "collaborate with people to make them"
+ },
+ {
+  "start": 543.24,
+  "duration": 6.2,
+  "text": "more effective. But I also think that it"
+ },
+ {
+  "start": 545.92,
+  "duration": 5.0,
+  "text": "depends on how we invest, how we build"
+ },
+ {
+  "start": 549.44,
+  "duration": 4.2,
+  "text": "out those technologies, right? You know,"
+ },
+ {
+  "start": 550.92,
+  "duration": 5.0,
+  "text": "China runs the world's largest"
+ },
+ {
+  "start": 553.64,
+  "duration": 3.96,
+  "text": "surveillance state, the world's largest,"
+ },
+ {
+  "start": 555.92,
+  "duration": 4.24,
+  "text": "you know, real-time censorship"
+ },
+ {
+  "start": 557.6,
+  "duration": 4.16,
+  "text": "apparatus. And it does that with AI. But"
+ },
+ {
+  "start": 560.16,
+  "duration": 4.28,
+  "text": "that doesn't mean that's what AI does,"
+ },
+ {
+  "start": 561.76,
+  "duration": 4.68,
+  "text": "right? That's an investment in building"
+ },
+ {
+  "start": 564.44,
+  "duration": 2.92,
+  "text": "out a capability. But you could also use"
+ },
+ {
+  "start": 566.44,
+  "duration": 2.8,
+  "text": "that capability to say, \"Hey, we're"
+ },
+ {
+  "start": 567.36,
+  "duration": 3.28,
+  "text": "going to make healthcare more accessible"
+ },
+ {
+  "start": 569.24,
+  "duration": 3.8,
+  "text": "and less error-prone, or we're going to"
+ },
+ {
+  "start": 570.64,
+  "duration": 5.16,
+  "text": "make education more affordable and more"
+ },
+ {
+  "start": 573.04,
+  "duration": 4.84,
+  "text": "engaging.\" So, we have a a of choice"
+ },
+ {
+  "start": 575.8,
+  "duration": 4.4,
+  "text": "about how we build out this technology."
+ },
+ {
+  "start": 577.88,
+  "duration": 4.04,
+  "text": "It doesn't build itself, and it takes a"
+ },
+ {
+  "start": 580.2,
+  "duration": 3.36,
+  "text": "lot of investment to make it good. Think"
+ },
+ {
+  "start": 581.92,
+  "duration": 4.08,
+  "text": "of the billions and billions of dollars"
+ },
+ {
+  "start": 583.56,
+  "duration": 4.0,
+  "text": "that have gone into self-driving cars."
+ },
+ {
+  "start": 586.0,
+  "duration": 3.48,
+  "text": "AI didn't wake up one morning and say,"
+ },
+ {
+  "start": 587.56,
+  "duration": 4.36,
+  "text": "\"I'm going to drive cars.\" Right? That"
+ },
+ {
+  "start": 589.48,
+  "duration": 4.48,
+  "text": "was a huge, huge decision by many, many"
+ },
+ {
+  "start": 591.92,
+  "duration": 3.8,
+  "text": "companies to build out that capacity."
+ },
+ {
+  "start": 593.96,
+  "duration": 3.64,
+  "text": "So, it's very unlikely that we will"
+ },
+ {
+  "start": 595.72,
+  "duration": 4.16,
+  "text": "achieve things we don't set out to do,"
+ },
+ {
+  "start": 597.6,
+  "duration": 6.2,
+  "text": "but what we will achieve depends on what"
+ },
+ {
+  "start": 599.88,
+  "duration": 6.48,
+  "text": "we prioritize. AI commodifies expertise"
+ },
+ {
+  "start": 603.8,
+  "duration": 4.52,
+  "text": "the same way GPS commodified knowing"
+ },
+ {
+  "start": 606.36,
+  "duration": 4.76,
+  "text": "your way around. And that reshapes"
+ },
+ {
+  "start": 608.32,
+  "duration": 5.36,
+  "text": "entire industries from the inside out."
+ },
+ {
+  "start": 611.12,
+  "duration": 5.0,
+  "text": "So, his taxi example is perfect. Before"
+ },
+ {
+  "start": 613.68,
+  "duration": 4.64,
+  "text": "Uber, being a cab driver required two"
+ },
+ {
+  "start": 616.12,
+  "duration": 4.8,
+  "text": "skills: driving a car, which most people"
+ },
+ {
+  "start": 618.32,
+  "duration": 5.2,
+  "text": "can do, and knowing your city, which"
+ },
+ {
+  "start": 620.92,
+  "duration": 4.68,
+  "text": "most people couldn't. GPS killed the"
+ },
+ {
+  "start": 623.52,
+  "duration": 4.8,
+  "text": "second skill overnight. Suddenly, anyone"
+ },
+ {
+  "start": 625.6,
+  "duration": 5.32,
+  "text": "with a car and a phone could be a"
+ },
+ {
+  "start": 628.32,
+  "duration": 5.36,
+  "text": "driver. The barrier to entry collapsed,"
+ },
+ {
+  "start": 630.92,
+  "duration": 4.92,
+  "text": "supply flooded in, and wages dropped."
+ },
+ {
+  "start": 633.68,
+  "duration": 4.56,
+  "text": "The incumbents who had spent years"
+ },
+ {
+  "start": 635.84,
+  "duration": 4.36,
+  "text": "memorizing every street, every shortcut,"
+ },
+ {
+  "start": 638.24,
+  "duration": 4.56,
+  "text": "all of that knowledge became worthless"
+ },
+ {
+  "start": 640.2,
+  "duration": 4.48,
+  "text": "because a $200 smartphone could do it"
+ },
+ {
+  "start": 642.8,
+  "duration": 4.24,
+  "text": "better. That's what AI does to"
+ },
+ {
+  "start": 644.68,
+  "duration": 4.0,
+  "text": "expertise. It takes the hard-earned"
+ },
+ {
+  "start": 647.04,
+  "duration": 3.56,
+  "text": "knowledge that used to separate"
+ },
+ {
+  "start": 648.68,
+  "duration": 4.28,
+  "text": "professionals from amateurs and makes it"
+ },
+ {
+  "start": 650.6,
+  "duration": 4.6,
+  "text": "available to everyone. And this is"
+ },
+ {
+  "start": 652.96,
+  "duration": 3.879,
+  "text": "exactly what we're seeing play out right"
+ },
+ {
+  "start": 655.2,
+  "duration": 4.04,
+  "text": "now with coding. I was just talking"
+ },
+ {
+  "start": 656.839,
+  "duration": 4.441,
+  "text": "about Claude Code and how it's driving"
+ },
+ {
+  "start": 659.24,
+  "duration": 3.88,
+  "text": "Anthropic's revenue. The flip side of"
+ },
+ {
+  "start": 661.28,
+  "duration": 4.04,
+  "text": "that story is what it means for"
+ },
+ {
+  "start": 663.12,
+  "duration": 3.48,
+  "text": "professional developers. Five years ago,"
+ },
+ {
+  "start": 665.32,
+  "duration": 3.12,
+  "text": "if you wanted to build a custom"
+ },
+ {
+  "start": 666.6,
+  "duration": 4.64,
+  "text": "application, you needed a team of"
+ },
+ {
+  "start": 668.44,
+  "duration": 4.56,
+  "text": "engineers and a six-figure budget."
+ },
+ {
+  "start": 671.24,
+  "duration": 3.68,
+  "text": "Today, someone with zero coding"
+ },
+ {
+  "start": 673.0,
+  "duration": 4.16,
+  "text": "experience could describe what they want"
+ },
+ {
+  "start": 674.92,
+  "duration": 4.6,
+  "text": "and Claude Code builds it. The expertise"
+ },
+ {
+  "start": 677.16,
+  "duration": 4.36,
+  "text": "of knowing how to write clean code, how"
+ },
+ {
+  "start": 679.52,
+  "duration": 4.76,
+  "text": "to structure a database, how to handle"
+ },
+ {
+  "start": 681.52,
+  "duration": 4.56,
+  "text": "edge cases, AI is commodifying all of"
+ },
+ {
+  "start": 684.28,
+  "duration": 3.72,
+  "text": "that. And just like with the taxi"
+ },
+ {
+  "start": 686.08,
+  "duration": 4.08,
+  "text": "drivers, the people who had that"
+ },
+ {
+  "start": 688.0,
+  "duration": 3.6,
+  "text": "expertise aren't thrilled about it. But"
+ },
+ {
+  "start": 690.16,
+  "duration": 3.56,
+  "text": "one of the points which really stuck out"
+ },
+ {
+  "start": 691.6,
+  "duration": 4.08,
+  "text": "to me was his framing around crossing"
+ },
+ {
+  "start": 693.72,
+  "duration": 4.04,
+  "text": "guards versus medical doctors. He's"
+ },
+ {
+  "start": 695.68,
+  "duration": 4.44,
+  "text": "saying the question isn't whether there"
+ },
+ {
+  "start": 697.76,
+  "duration": 4.56,
+  "text": "will be jobs. There probably will be."
+ },
+ {
+  "start": 700.12,
+  "duration": 4.44,
+  "text": "The question is what kind of jobs. A"
+ },
+ {
+  "start": 702.32,
+  "duration": 4.44,
+  "text": "world where everyone has work, but it's"
+ },
+ {
+  "start": 704.56,
+  "duration": 3.96,
+  "text": "all generic, interchangeable, low-skill"
+ },
+ {
+  "start": 706.76,
+  "duration": 3.84,
+  "text": "work is very different from a world"
+ },
+ {
+  "start": 708.52,
+  "duration": 4.6,
+  "text": "where people are doing specialized,"
+ },
+ {
+  "start": 710.6,
+  "duration": 4.64,
+  "text": "high-value work. And right now, AI is"
+ },
+ {
+  "start": 713.12,
+  "duration": 4.24,
+  "text": "pushing in both directions at the same"
+ },
+ {
+  "start": 715.24,
+  "duration": 4.08,
+  "text": "time. Some people are using AI to become"
+ },
+ {
+  "start": 717.36,
+  "duration": 4.4,
+  "text": "way more productive and valuable. Other"
+ },
+ {
+  "start": 719.32,
+  "duration": 4.6,
+  "text": "people are watching AI eat the specific"
+ },
+ {
+  "start": 721.76,
+  "duration": 4.44,
+  "text": "expertise that made them valuable in the"
+ },
+ {
+  "start": 723.92,
+  "duration": 4.24,
+  "text": "first place. The gap between those two"
+ },
+ {
+  "start": 726.2,
+  "duration": 4.4,
+  "text": "groups is growing fast. And I think his"
+ },
+ {
+  "start": 728.16,
+  "duration": 4.64,
+  "text": "conclusion is the most important part."
+ },
+ {
+  "start": 730.6,
+  "duration": 4.4,
+  "text": "We have choices here. AI is flexible"
+ },
+ {
+  "start": 732.8,
+  "duration": 4.56,
+  "text": "enough to go in either direction. You"
+ },
+ {
+  "start": 735.0,
+  "duration": 4.4,
+  "text": "can use it to replace people, or you can"
+ },
+ {
+  "start": 737.36,
+  "duration": 4.12,
+  "text": "use it to make people more effective."
+ },
+ {
+  "start": 739.4,
+  "duration": 3.8,
+  "text": "Some countries could use AI for"
+ },
+ {
+  "start": 741.48,
+  "duration": 3.72,
+  "text": "surveillance and censorship. Other"
+ },
+ {
+  "start": 743.2,
+  "duration": 4.6,
+  "text": "countries could use the same technology"
+ },
+ {
+  "start": 745.2,
+  "duration": 4.48,
+  "text": "to make healthcare cheaper or education"
+ },
+ {
+  "start": 747.8,
+  "duration": 4.44,
+  "text": "more accessible. The technology is the"
+ },
+ {
+  "start": 749.68,
+  "duration": 4.48,
+  "text": "same. The outcomes depend entirely on"
+ },
+ {
+  "start": 752.24,
+  "duration": 3.92,
+  "text": "what we decide to build. And that's why"
+ },
+ {
+  "start": 754.16,
+  "duration": 4.48,
+  "text": "I think understanding this stuff matters"
+ },
+ {
+  "start": 756.16,
+  "duration": 4.2,
+  "text": "so much. The people who get how AI"
+ },
+ {
+  "start": 758.64,
+  "duration": 3.56,
+  "text": "actually works, who understand the"
+ },
+ {
+  "start": 760.36,
+  "duration": 3.84,
+  "text": "economics behind it, they're going to be"
+ },
+ {
+  "start": 762.2,
+  "duration": 4.4,
+  "text": "the ones making those choices. Everyone"
+ },
+ {
+  "start": 764.2,
+  "duration": 4.4,
+  "text": "else is just going to watch it happen to"
+ },
+ {
+  "start": 766.6,
+  "duration": 4.64,
+  "text": "them. Finally, let's watch Dare I Modi"
+ },
+ {
+  "start": 768.6,
+  "duration": 5.16,
+  "text": "discuss what he thinks AI will be in the"
+ },
+ {
+  "start": 771.24,
+  "duration": 4.4,
+  "text": "next years. But before maybe maybe it's"
+ },
+ {
+  "start": 773.76,
+  "duration": 3.8,
+  "text": "not worth diving deep on that. I I want"
+ },
+ {
+  "start": 775.64,
+  "duration": 4.68,
+  "text": "to get an answer to the bigger picture"
+ },
+ {
+  "start": 777.56,
+  "duration": 6.56,
+  "text": "question, which is like, okay. So,"
+ },
+ {
+  "start": 780.32,
+  "duration": 5.8,
+  "text": "um I don't feel a preference for a human"
+ },
+ {
+  "start": 784.12,
+  "duration": 3.8,
+  "text": "editor that's been working for me for 6"
+ },
+ {
+  "start": 786.12,
+  "duration": 3.8,
+  "text": "months versus an AI that's been working"
+ },
+ {
+  "start": 787.92,
+  "duration": 4.44,
+  "text": "with me for 6 months."
+ },
+ {
+  "start": 789.92,
+  "duration": 6.36,
+  "text": "What year do you predict that that will"
+ },
+ {
+  "start": 792.36,
+  "duration": 5.56,
+  "text": "be the case? I My I mean, you know,"
+ },
+ {
+  "start": 796.28,
+  "duration": 2.84,
+  "text": "my guess for that is, you know, that"
+ },
+ {
+  "start": 797.92,
+  "duration": 2.44,
+  "text": "there's there's a lot of problems that"
+ },
+ {
+  "start": 799.12,
+  "duration": 2.52,
+  "text": "are basically like we can do this when"
+ },
+ {
+  "start": 800.36,
+  "duration": 4.2,
+  "text": "we have the country of geniuses in a"
+ },
+ {
+  "start": 801.64,
+  "duration": 4.52,
+  "text": "data center. My picture for that is, you"
+ },
+ {
+  "start": 804.56,
+  "duration": 3.32,
+  "text": "know, again, if you made me guess, it's"
+ },
+ {
+  "start": 806.16,
+  "duration": 3.72,
+  "text": "like 1 to 2 years, maybe one to three"
+ },
+ {
+  "start": 807.88,
+  "duration": 5.52,
+  "text": "years. It's really hard to tell. I have"
+ },
+ {
+  "start": 809.88,
+  "duration": 4.52,
+  "text": "a I have a strong view 99.95%"
+ },
+ {
+  "start": 813.4,
+  "duration": 2.52,
+  "text": "that like"
+ },
+ {
+  "start": 814.4,
+  "duration": 3.12,
+  "text": "all this will happen in 10 years. Like"
+ },
+ {
+  "start": 815.92,
+  "duration": 4.28,
+  "text": "that's I think that's just a super safe"
+ },
+ {
+  "start": 817.52,
+  "duration": 4.72,
+  "text": "bet. Yeah. And then I have a hunch, this"
+ },
+ {
+  "start": 820.2,
+  "duration": 3.8,
+  "text": "is more like a 50/50 thing, that it's"
+ },
+ {
+  "start": 822.24,
+  "duration": 3.44,
+  "text": "going to be more like one to two, maybe"
+ },
+ {
+  "start": 824.0,
+  "duration": 4.2,
+  "text": "more like one to three. So one to three"
+ },
+ {
+  "start": 825.68,
+  "duration": 4.12,
+  "text": "years. The country of genie says"
+ },
+ {
+  "start": 828.2,
+  "duration": 3.72,
+  "text": "um and the slightly less economically"
+ },
+ {
+  "start": 829.8,
+  "duration": 4.0,
+  "text": "valuable task of editing videos."
+ },
+ {
+  "start": 831.92,
+  "duration": 3.44,
+  "text": "It seems pretty economically valuable,"
+ },
+ {
+  "start": 833.8,
+  "duration": 3.12,
+  "text": "let me tell you. It's just there are a"
+ },
+ {
+  "start": 835.36,
+  "duration": 3.16,
+  "text": "lot of use cases that are like Right."
+ },
+ {
+  "start": 836.92,
+  "duration": 2.88,
+  "text": "There are a lot of similar examples. So"
+ },
+ {
+  "start": 838.52,
+  "duration": 2.4,
+  "text": "you're predicting that within one to"
+ },
+ {
+  "start": 839.8,
+  "duration": 3.04,
+  "text": "three years."
+ },
+ {
+  "start": 840.92,
+  "duration": 5.0,
+  "text": "Um and in generally Anthropic has"
+ },
+ {
+  "start": 842.84,
+  "duration": 5.56,
+  "text": "predicted that by late 26, early 27, we"
+ },
+ {
+  "start": 845.92,
+  "duration": 4.04,
+  "text": "will have AI systems that are quote um"
+ },
+ {
+  "start": 848.4,
+  "duration": 2.8,
+  "text": "have the ability to navigate interfaces"
+ },
+ {
+  "start": 849.96,
+  "duration": 2.92,
+  "text": "available to humans doing digital work"
+ },
+ {
+  "start": 851.2,
+  "duration": 3.04,
+  "text": "today, intellectual capabilities"
+ },
+ {
+  "start": 852.88,
+  "duration": 2.56,
+  "text": "matching or exceeding that of Nobel"
+ },
+ {
+  "start": 854.24,
+  "duration": 3.28,
+  "text": "Prize winners,"
+ },
+ {
+  "start": 855.44,
+  "duration": 3.8,
+  "text": "and the ability to interface with the"
+ },
+ {
+  "start": 857.52,
+  "duration": 3.44,
+  "text": "physical world. And then you gave an"
+ },
+ {
+  "start": 859.24,
+  "duration": 4.96,
+  "text": "interview two months ago with DealBook"
+ },
+ {
+  "start": 860.96,
+  "duration": 5.44,
+  "text": "where you were emphasizing your um"
+ },
+ {
+  "start": 864.2,
+  "duration": 4.24,
+  "text": "your company's more responsible compute"
+ },
+ {
+  "start": 866.4,
+  "duration": 3.68,
+  "text": "scaling as compared to your competitors."
+ },
+ {
+  "start": 868.44,
+  "duration": 3.48,
+  "text": "And I'm trying to square these two views"
+ },
+ {
+  "start": 870.08,
+  "duration": 4.52,
+  "text": "where if you really believe that we're"
+ },
+ {
+  "start": 871.92,
+  "duration": 4.44,
+  "text": "going to have a country of geniuses, you"
+ },
+ {
+  "start": 874.6,
+  "duration": 3.84,
+  "text": "you want as big a data center as you can"
+ },
+ {
+  "start": 876.36,
+  "duration": 4.4,
+  "text": "get. There's no reason to slow down. The"
+ },
+ {
+  "start": 878.44,
+  "duration": 4.16,
+  "text": "TAM of a Nobel Prize winner that is"
+ },
+ {
+  "start": 880.76,
+  "duration": 3.32,
+  "text": "actually can do everything a Nobel Prize"
+ },
+ {
+  "start": 882.6,
+  "duration": 3.72,
+  "text": "winner can do is like trillions of"
+ },
+ {
+  "start": 884.08,
+  "duration": 3.96,
+  "text": "dollars. And so I'm trying to square"
+ },
+ {
+  "start": 886.32,
+  "duration": 3.48,
+  "text": "this conservatism"
+ },
+ {
+  "start": 888.04,
+  "duration": 4.36,
+  "text": "uh which seems rational if you have more"
+ },
+ {
+  "start": 889.8,
+  "duration": 4.2,
+  "text": "moderate timelines with your stated"
+ },
+ {
+  "start": 892.4,
+  "duration": 3.0,
+  "text": "views about AI progress."
+ },
+ {
+  "start": 894.0,
+  "duration": 3.08,
+  "text": ">> Yeah, so so it actually all fits"
+ },
+ {
+  "start": 895.4,
+  "duration": 4.6,
+  "text": "together. And and we go back to this"
+ },
+ {
+  "start": 897.08,
+  "duration": 5.2,
+  "text": "fast but not infinitely fast diffusion."
+ },
+ {
+  "start": 900.0,
+  "duration": 4.52,
+  "text": "So like let's say that we're making"
+ },
+ {
+  "start": 902.28,
+  "duration": 4.36,
+  "text": "progress at this rate. The technology is"
+ },
+ {
+  "start": 904.52,
+  "duration": 5.0,
+  "text": "making progress this fast. Again, I"
+ },
+ {
+  "start": 906.64,
+  "duration": 5.0,
+  "text": "have, you know, very high conviction"
+ },
+ {
+  "start": 909.52,
+  "duration": 4.2,
+  "text": "that like it's going we're going to get"
+ },
+ {
+  "start": 911.64,
+  "duration": 3.199,
+  "text": "there within within a few years. I have"
+ },
+ {
+  "start": 913.72,
+  "duration": 3.52,
+  "text": "a hunch that we're going to get there"
+ },
+ {
+  "start": 914.839,
+  "duration": 4.161,
+  "text": "within a year or two. So a a little"
+ },
+ {
+  "start": 917.24,
+  "duration": 3.92,
+  "text": "uncertainty on the technical side, but"
+ },
+ {
+  "start": 919.0,
+  "duration": 4.28,
+  "text": "like, you know, pretty pretty strong"
+ },
+ {
+  "start": 921.16,
+  "duration": 4.96,
+  "text": "confidence that it won't be off by much."
+ },
+ {
+  "start": 923.28,
+  "duration": 5.72,
+  "text": "What I'm less certain about is again,"
+ },
+ {
+  "start": 926.12,
+  "duration": 5.2,
+  "text": "the economic diffusion side. Like I"
+ },
+ {
+  "start": 929.0,
+  "duration": 5.44,
+  "text": "really do believe that we could have"
+ },
+ {
+  "start": 931.32,
+  "duration": 4.64,
+  "text": "models that are a country of geniuses a"
+ },
+ {
+  "start": 934.44,
+  "duration": 4.6,
+  "text": "hundred country of geniuses in a data"
+ },
+ {
+  "start": 935.96,
+  "duration": 5.88,
+  "text": "center in one to two years. One question"
+ },
+ {
+  "start": 939.04,
+  "duration": 5.04,
+  "text": "is how many years after that do the"
+ },
+ {
+  "start": 941.84,
+  "duration": 4.8,
+  "text": "trillions in you know, do do the do the"
+ },
+ {
+  "start": 944.08,
+  "duration": 6.28,
+  "text": "trillions in revenue start"
+ },
+ {
+  "start": 946.64,
+  "duration": 6.4,
+  "text": "rolling in. Um, I don't think it's"
+ },
+ {
+  "start": 950.36,
+  "duration": 7.0,
+  "text": "guaranteed that to be immediate. I think"
+ },
+ {
+  "start": 953.04,
+  "duration": 7.6,
+  "text": "it could be um one year, it could be two"
+ },
+ {
+  "start": 957.36,
+  "duration": 5.56,
+  "text": "years. I could even stretch it to five"
+ },
+ {
+  "start": 960.64,
+  "duration": 4.92,
+  "text": "years, although I'm like I'm skeptical"
+ },
+ {
+  "start": 962.92,
+  "duration": 5.64,
+  "text": "of that. And so we have this uncertainty"
+ },
+ {
+  "start": 965.56,
+  "duration": 5.6,
+  "text": "which is even if the technology goes as"
+ },
+ {
+  "start": 968.56,
+  "duration": 5.36,
+  "text": "fast as I suspect that it will."
+ },
+ {
+  "start": 971.16,
+  "duration": 4.8,
+  "text": "We we don't know exactly how fast it's"
+ },
+ {
+  "start": 973.92,
+  "duration": 4.68,
+  "text": "going to drive revenue. We we know it's"
+ },
+ {
+  "start": 975.96,
+  "duration": 4.96,
+  "text": "coming, but with the way you buy these"
+ },
+ {
+  "start": 978.6,
+  "duration": 4.48,
+  "text": "data centers, if you're off by a couple"
+ },
+ {
+  "start": 980.92,
+  "duration": 3.68,
+  "text": "years, that can be ruinous. It is just"
+ },
+ {
+  "start": 983.08,
+  "duration": 4.04,
+  "text": "like how I wrote you know, in Machines"
+ },
+ {
+  "start": 984.6,
+  "duration": 4.239,
+  "text": "of Loving Grace, I said, \"Look, I think"
+ },
+ {
+  "start": 987.12,
+  "duration": 2.96,
+  "text": "we might get this powerful AI of this"
+ },
+ {
+  "start": 988.839,
+  "duration": 2.841,
+  "text": "country of geniuses in the data center.\""
+ },
+ {
+  "start": 990.08,
+  "duration": 3.4,
+  "text": "That description you gave comes from the"
+ },
+ {
+  "start": 991.68,
+  "duration": 4.92,
+  "text": "Machines of Loving Grace. I said, \"We'll"
+ },
+ {
+  "start": 993.48,
+  "duration": 4.24,
+  "text": "get that 2026, maybe 2027.\" Again, that"
+ },
+ {
+  "start": 996.6,
+  "duration": 2.8,
+  "text": "is that is my hunch. Wouldn't be"
+ },
+ {
+  "start": 997.72,
+  "duration": 4.36,
+  "text": "surprised if I'm off by a year or two,"
+ },
+ {
+  "start": 999.4,
+  "duration": 4.56,
+  "text": "but like that is my hunch. Let's say"
+ },
+ {
+  "start": 1002.08,
+  "duration": 3.56,
+  "text": "that happens. That's the starting gun."
+ },
+ {
+  "start": 1003.96,
+  "duration": 3.48,
+  "text": "How long does it take to cure all the"
+ },
+ {
+  "start": 1005.64,
+  "duration": 3.84,
+  "text": "diseases, right? That's that's one of"
+ },
+ {
+  "start": 1007.44,
+  "duration": 4.6,
+  "text": "the ways that I drives a huge amount of"
+ },
+ {
+  "start": 1009.48,
+  "duration": 5.08,
+  "text": "of of of economic value, right? Like you"
+ },
+ {
+  "start": 1012.04,
+  "duration": 3.64,
+  "text": "cure you cure every disease, you know,"
+ },
+ {
+  "start": 1014.56,
+  "duration": 2.4,
+  "text": "there's a question of how much of that"
+ },
+ {
+  "start": 1015.68,
+  "duration": 3.04,
+  "text": "goes to the pharmaceutical companies to"
+ },
+ {
+  "start": 1016.96,
+  "duration": 3.84,
+  "text": "the AI company, but there's an enormous"
+ },
+ {
+  "start": 1018.72,
+  "duration": 3.64,
+  "text": "consumer surplus because everyone you"
+ },
+ {
+  "start": 1020.8,
+  "duration": 2.76,
+  "text": "know, every assuming we can get access"
+ },
+ {
+  "start": 1022.36,
+  "duration": 3.44,
+  "text": "for everyone, which I care about"
+ },
+ {
+  "start": 1023.56,
+  "duration": 4.12,
+  "text": "greatly. We you know, we we cure all"
+ },
+ {
+  "start": 1025.8,
+  "duration": 3.84,
+  "text": "these diseases. How long does it take?"
+ },
+ {
+  "start": 1027.68,
+  "duration": 4.48,
+  "text": "You have to do the biological discovery,"
+ },
+ {
+  "start": 1029.64,
+  "duration": 3.319,
+  "text": "you have to you know, you have to you"
+ },
+ {
+  "start": 1032.16,
+  "duration": 2.84,
+  "text": "know,"
+ },
+ {
+  "start": 1032.959,
+  "duration": 3.281,
+  "text": "manufacture the new drug, you have to"
+ },
+ {
+  "start": 1035.0,
+  "duration": 2.72,
+  "text": "you know, go through the regulatory"
+ },
+ {
+  "start": 1036.24,
+  "duration": 3.88,
+  "text": "process. I mean, we saw this with like"
+ },
+ {
+  "start": 1037.72,
+  "duration": 4.599,
+  "text": "vaccines and COVID, right? Like it"
+ },
+ {
+  "start": 1040.12,
+  "duration": 3.88,
+  "text": "there's just this we we got the vaccine"
+ },
+ {
+  "start": 1042.319,
+  "duration": 3.801,
+  "text": "out to everyone, but it took a year and"
+ },
+ {
+  "start": 1044.0,
+  "duration": 4.319,
+  "text": "a half, right? And and so my question"
+ },
+ {
+  "start": 1046.12,
+  "duration": 5.56,
+  "text": "is, how long does it take to get the"
+ },
+ {
+  "start": 1048.319,
+  "duration": 5.961,
+  "text": "cure for everything which AI is the"
+ },
+ {
+  "start": 1051.68,
+  "duration": 4.24,
+  "text": "genius that can in theory invent out"
+ },
+ {
+  "start": 1054.28,
+  "duration": 4.36,
+  "text": "everyone. How long from when that AI"
+ },
+ {
+  "start": 1055.92,
+  "duration": 4.96,
+  "text": "first exists in the lab to when"
+ },
+ {
+  "start": 1058.64,
+  "duration": 4.72,
+  "text": "diseases have actually been cured for"
+ },
+ {
+  "start": 1060.88,
+  "duration": 4.0,
+  "text": "everyone, right? In"
+ },
+ {
+  "start": 1063.36,
+  "duration": 3.56,
+  "text": "you know, we've had a polio vaccine for"
+ },
+ {
+  "start": 1064.88,
+  "duration": 4.32,
+  "text": "50 years. We're still trying to"
+ },
+ {
+  "start": 1066.92,
+  "duration": 4.04,
+  "text": "eradicate it in the most remote corners"
+ },
+ {
+  "start": 1069.2,
+  "duration": 3.08,
+  "text": "of Africa. And you know, the Gates"
+ },
+ {
+  "start": 1070.96,
+  "duration": 2.92,
+  "text": "Foundation is trying as hard as they"
+ },
+ {
+  "start": 1072.28,
+  "duration": 4.32,
+  "text": "can. Others are trying as hard as they"
+ },
+ {
+  "start": 1073.88,
+  "duration": 4.28,
+  "text": "can, but you know, that's difficult. I"
+ },
+ {
+  "start": 1076.6,
+  "duration": 3.24,
+  "text": "again, I you know, I don't expect most"
+ },
+ {
+  "start": 1078.16,
+  "duration": 3.04,
+  "text": "of the economic diffusion to be as"
+ },
+ {
+  "start": 1079.84,
+  "duration": 3.92,
+  "text": "difficult as that, right? That's like"
+ },
+ {
+  "start": 1081.2,
+  "duration": 4.88,
+  "text": "the most difficult case. But but there's"
+ },
+ {
+  "start": 1083.76,
+  "duration": 5.08,
+  "text": "a there's a real dilemma here. And and"
+ },
+ {
+  "start": 1086.08,
+  "duration": 4.64,
+  "text": "where I've settled on it is it will be"
+ },
+ {
+  "start": 1088.84,
+  "duration": 3.72,
+  "text": "it will be a it will be"
+ },
+ {
+  "start": 1090.72,
+  "duration": 4.68,
+  "text": "faster than anything we've seen in the"
+ },
+ {
+  "start": 1092.56,
+  "duration": 4.84,
+  "text": "world, but it still has its limits. Ads"
+ },
+ {
+  "start": 1095.4,
+  "duration": 4.4,
+  "text": "are expensive and people don't trust"
+ },
+ {
+  "start": 1097.4,
+  "duration": 4.44,
+  "text": "them anymore, but they do trust YouTube."
+ },
+ {
+  "start": 1099.8,
+  "duration": 5.56,
+  "text": "That's why three of our clients now make"
+ },
+ {
+  "start": 1101.84,
+  "duration": 5.96,
+  "text": "$100,000 a month for their business from"
+ },
+ {
+  "start": 1105.36,
+  "duration": 4.28,
+  "text": "a growing a YouTube channel. If you run"
+ },
+ {
+  "start": 1107.8,
+  "duration": 5.28,
+  "text": "a business, then book a call with me and"
+ },
+ {
+  "start": 1109.64,
+  "duration": 3.44,
+  "text": "I'll help you map this out."
+ }
+]

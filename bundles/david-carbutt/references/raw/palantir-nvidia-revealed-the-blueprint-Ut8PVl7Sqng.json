@@ -1,0 +1,2757 @@
+[
+ {
+  "start": 0.0,
+  "duration": 4.48,
+  "text": "I've got two interesting stories for you"
+ },
+ {
+  "start": 1.8,
+  "duration": 4.16,
+  "text": "today. First, Perplexity's CEO explains"
+ },
+ {
+  "start": 4.48,
+  "duration": 4.64,
+  "text": "why they built something called"
+ },
+ {
+  "start": 5.96,
+  "duration": 5.88,
+  "text": "computer, an AI agent that runs on a Mac"
+ },
+ {
+  "start": 9.12,
+  "duration": 5.24,
+  "text": "mini and acts as a digital proxy for"
+ },
+ {
+  "start": 11.84,
+  "duration": 5.0,
+  "text": "everything you do on your machine."
+ },
+ {
+  "start": 14.36,
+  "duration": 4.52,
+  "text": "Second, Nvidia and Palantir just dropped"
+ },
+ {
+  "start": 16.84,
+  "duration": 5.08,
+  "text": "a joint announcement that shows where"
+ },
+ {
+  "start": 18.88,
+  "duration": 5.72,
+  "text": "the real enterprise AI battle is being"
+ },
+ {
+  "start": 21.92,
+  "duration": 5.16,
+  "text": "fought. On-premise, sovereign, and fully"
+ },
+ {
+  "start": 24.6,
+  "duration": 4.76,
+  "text": "controlled by whoever owns the data."
+ },
+ {
+  "start": 27.08,
+  "duration": 5.32,
+  "text": "These two pieces of news are really"
+ },
+ {
+  "start": 29.36,
+  "duration": 6.52,
+  "text": "about underlying shift. Who owns the AI"
+ },
+ {
+  "start": 32.4,
+  "duration": 6.16,
+  "text": "stack and how much of it? And at the end"
+ },
+ {
+  "start": 35.88,
+  "duration": 4.6,
+  "text": "of this video, a bonus clip for you, Sam"
+ },
+ {
+  "start": 38.56,
+  "duration": 4.4,
+  "text": "Altman sharing his thoughts on the"
+ },
+ {
+  "start": 40.48,
+  "duration": 4.2,
+  "text": "current state of AI. Now, that is worth"
+ },
+ {
+  "start": 42.96,
+  "duration": 2.88,
+  "text": "hanging around for, I promise."
+ },
+ {
+  "start": 44.68,
+  "duration": 2.84,
+  "text": ">> Perplexity is hosting its inaugural"
+ },
+ {
+  "start": 45.84,
+  "duration": 3.16,
+  "text": "developer day, rolling out uh more than"
+ },
+ {
+  "start": 47.52,
+  "duration": 2.96,
+  "text": "a dozen new products. And joining us"
+ },
+ {
+  "start": 49.0,
+  "duration": 3.4,
+  "text": "right now in an exclusive interview is"
+ },
+ {
+  "start": 50.48,
+  "duration": 4.4,
+  "text": "Perplexity's co-founder and CEO, Aravind"
+ },
+ {
+  "start": 52.4,
+  "duration": 4.08,
+  "text": "Srinivas. Good morning uh to you. A"
+ },
+ {
+  "start": 54.88,
+  "duration": 4.04,
+  "text": "whole bunch of new products, including"
+ },
+ {
+  "start": 56.48,
+  "duration": 5.68,
+  "text": "uh some that have uh come out prior to"
+ },
+ {
+  "start": 58.92,
+  "duration": 5.16,
+  "text": "yesterday, but others uh as well. Um"
+ },
+ {
+  "start": 62.16,
+  "duration": 4.32,
+  "text": "help us understand sort of where"
+ },
+ {
+  "start": 64.08,
+  "duration": 5.64,
+  "text": "Perplexity is going and what Perplexity"
+ },
+ {
+  "start": 66.48,
+  "duration": 5.04,
+  "text": "is doing differently, um for example,"
+ },
+ {
+  "start": 69.72,
+  "duration": 3.56,
+  "text": "than how we should think about it"
+ },
+ {
+  "start": 71.52,
+  "duration": 4.24,
+  "text": "relative to some of the large language"
+ },
+ {
+  "start": 73.28,
+  "duration": 4.64,
+  "text": "models that you rely on underneath the"
+ },
+ {
+  "start": 75.76,
+  "duration": 4.52,
+  "text": "service."
+ },
+ {
+  "start": 77.92,
+  "duration": 4.04,
+  "text": ">> Great to be back here, Andrew. So,"
+ },
+ {
+  "start": 80.28,
+  "duration": 4.08,
+  "text": "Perplexity,"
+ },
+ {
+  "start": 81.96,
+  "duration": 4.44,
+  "text": "since the launch of computer, we like to"
+ },
+ {
+  "start": 84.36,
+  "duration": 2.88,
+  "text": "say everything is computer."
+ },
+ {
+  "start": 86.4,
+  "duration": 2.64,
+  "text": "Uh"
+ },
+ {
+  "start": 87.24,
+  "duration": 4.68,
+  "text": "we introduced Perplexity computer, which"
+ },
+ {
+  "start": 89.04,
+  "duration": 3.96,
+  "text": "is a massive multi-model orchestration"
+ },
+ {
+  "start": 91.92,
+  "duration": 3.64,
+  "text": "system."
+ },
+ {
+  "start": 93.0,
+  "duration": 4.44,
+  "text": "And just by virtue of that word, the"
+ },
+ {
+  "start": 95.56,
+  "duration": 3.04,
+  "text": "difference arises from all the model"
+ },
+ {
+  "start": 97.44,
+  "duration": 4.0,
+  "text": "providers."
+ },
+ {
+  "start": 98.6,
+  "duration": 5.56,
+  "text": "Uh a computer is not just one model."
+ },
+ {
+  "start": 101.44,
+  "duration": 4.44,
+  "text": "Uh in 2026 or towards the late of 20"
+ },
+ {
+  "start": 104.16,
+  "duration": 3.76,
+  "text": "late 2025,"
+ },
+ {
+  "start": 105.88,
+  "duration": 4.4,
+  "text": "models started specializing rather than"
+ },
+ {
+  "start": 107.92,
+  "duration": 4.2,
+  "text": "commoditizing. Anthropic is very good at"
+ },
+ {
+  "start": 110.28,
+  "duration": 3.68,
+  "text": "coding, OpenAI's models are very good at"
+ },
+ {
+  "start": 112.12,
+  "duration": 3.76,
+  "text": "writing, Google's models are very good"
+ },
+ {
+  "start": 113.96,
+  "duration": 4.32,
+  "text": "at multi-model."
+ },
+ {
+  "start": 115.88,
+  "duration": 4.56,
+  "text": "So, when you are at a computer and if"
+ },
+ {
+  "start": 118.28,
+  "duration": 4.48,
+  "text": "you just want to emulate whatever you do"
+ },
+ {
+  "start": 120.44,
+  "duration": 4.039,
+  "text": "as a human being on a computer, whatever"
+ },
+ {
+  "start": 122.76,
+  "duration": 3.96,
+  "text": "digital task, if you want if you want to"
+ },
+ {
+  "start": 124.479,
+  "duration": 5.361,
+  "text": "give AI access to exactly the same set"
+ },
+ {
+  "start": 126.72,
+  "duration": 5.72,
+  "text": "of tools, file systems, and sandboxes,"
+ },
+ {
+  "start": 129.84,
+  "duration": 4.32,
+  "text": "uh you need all models to be able to do"
+ },
+ {
+  "start": 132.44,
+  "duration": 3.44,
+  "text": "the entire work."
+ },
+ {
+  "start": 134.16,
+  "duration": 4.0,
+  "text": "Which is where Perplexity signs because"
+ },
+ {
+  "start": 135.88,
+  "duration": 5.32,
+  "text": "our focus from the beginning has always"
+ },
+ {
+  "start": 138.16,
+  "duration": 4.44,
+  "text": "been on accuracy and orchestration. We"
+ },
+ {
+  "start": 141.2,
+  "duration": 3.44,
+  "text": "want to be the orchestra conductor"
+ },
+ {
+  "start": 142.6,
+  "duration": 3.52,
+  "text": "across all these different models."
+ },
+ {
+  "start": 144.64,
+  "duration": 4.52,
+  "text": ">> All right. I've tried to explain to"
+ },
+ {
+  "start": 146.12,
+  "duration": 4.08,
+  "text": "people what computer is. Uh for those"
+ },
+ {
+  "start": 149.16,
+  "duration": 3.76,
+  "text": "who have not used It's one of those"
+ },
+ {
+  "start": 150.2,
+  "duration": 4.92,
+  "text": "things where if you use it, uh you can"
+ },
+ {
+  "start": 152.92,
+  "duration": 4.2,
+  "text": "feel it and understand it. Much harder"
+ },
+ {
+  "start": 155.12,
+  "duration": 4.04,
+  "text": "to describe. I've told people, uh you"
+ },
+ {
+  "start": 157.12,
+  "duration": 4.36,
+  "text": "know, it's a little bit like Open Claw"
+ },
+ {
+  "start": 159.16,
+  "duration": 4.08,
+  "text": "but without um"
+ },
+ {
+  "start": 161.48,
+  "duration": 3.479,
+  "text": "you know, without some of the security"
+ },
+ {
+  "start": 163.24,
+  "duration": 2.96,
+  "text": "uh bugs and and and things like that."
+ },
+ {
+  "start": 164.959,
+  "duration": 3.241,
+  "text": "But then they say, \"Well, what does that"
+ },
+ {
+  "start": 166.2,
+  "duration": 5.36,
+  "text": "mean?\" Can Can you sort of just explain"
+ },
+ {
+  "start": 168.2,
+  "duration": 5.2,
+  "text": "it in the of the simplest way you can?"
+ },
+ {
+  "start": 171.56,
+  "duration": 4.16,
+  "text": ">> Sure."
+ },
+ {
+  "start": 173.4,
+  "duration": 4.76,
+  "text": "Think about you, Andrew, and you open"
+ },
+ {
+  "start": 175.72,
+  "duration": 4.72,
+  "text": "your computer to do your work."
+ },
+ {
+  "start": 178.16,
+  "duration": 4.68,
+  "text": "Uh what are all the things that that are"
+ },
+ {
+  "start": 180.44,
+  "duration": 5.0,
+  "text": "actually needed? Ignore all the AI"
+ },
+ {
+  "start": 182.84,
+  "duration": 4.6,
+  "text": "models out there. You need a browser."
+ },
+ {
+  "start": 185.44,
+  "duration": 4.36,
+  "text": "You need access to the internet. You"
+ },
+ {
+  "start": 187.44,
+  "duration": 3.72,
+  "text": "need a file system. You You need to keep"
+ },
+ {
+  "start": 189.8,
+  "duration": 3.24,
+  "text": "There There needs to be a place where"
+ },
+ {
+  "start": 191.16,
+  "duration": 5.2,
+  "text": "you store all your files."
+ },
+ {
+  "start": 193.04,
+  "duration": 4.36,
+  "text": "And you need a way for uh programs to"
+ },
+ {
+  "start": 196.36,
+  "duration": 2.76,
+  "text": "run."
+ },
+ {
+  "start": 197.4,
+  "duration": 3.36,
+  "text": "Your shell or your terminal. You may not"
+ },
+ {
+  "start": 199.12,
+  "duration": 3.8,
+  "text": "have to even look at it, but there are"
+ },
+ {
+  "start": 200.76,
+  "duration": 4.759,
+  "text": "programs running in the background."
+ },
+ {
+  "start": 202.92,
+  "duration": 5.44,
+  "text": "If you put these three things together,"
+ },
+ {
+  "start": 205.519,
+  "duration": 5.121,
+  "text": "you have a computer ready to go."
+ },
+ {
+  "start": 208.36,
+  "duration": 3.52,
+  "text": "This is actually the idea behind uh some"
+ },
+ {
+  "start": 210.64,
+  "duration": 2.68,
+  "text": "of the uh"
+ },
+ {
+  "start": 211.88,
+  "duration": 3.16,
+  "text": "things like Chromebook which tried to"
+ },
+ {
+  "start": 213.32,
+  "duration": 4.52,
+  "text": "put just these three essential things"
+ },
+ {
+  "start": 215.04,
+  "duration": 5.84,
+  "text": "inside a computer. Now, if you want an"
+ },
+ {
+  "start": 217.84,
+  "duration": 4.24,
+  "text": "AI to do all the work you as a human"
+ },
+ {
+  "start": 220.88,
+  "duration": 3.2,
+  "text": "being do"
+ },
+ {
+  "start": 222.08,
+  "duration": 4.04,
+  "text": "on a computer, but except it's running"
+ },
+ {
+  "start": 224.08,
+  "duration": 3.8,
+  "text": "securely in in some"
+ },
+ {
+  "start": 226.12,
+  "duration": 3.24,
+  "text": "server in the cloud,"
+ },
+ {
+  "start": 227.88,
+  "duration": 3.96,
+  "text": "um if you put these three things"
+ },
+ {
+  "start": 229.36,
+  "duration": 4.52,
+  "text": "together and pair them with LLM models"
+ },
+ {
+  "start": 231.84,
+  "duration": 4.84,
+  "text": "which do the orchestration,"
+ },
+ {
+  "start": 233.88,
+  "duration": 4.44,
+  "text": "uh you essentially get a digital worker"
+ },
+ {
+  "start": 236.68,
+  "duration": 3.44,
+  "text": "on the cloud that's running securely on"
+ },
+ {
+  "start": 238.32,
+  "duration": 4.2,
+  "text": "a sandbox with all access to your"
+ },
+ {
+  "start": 240.12,
+  "duration": 4.8,
+  "text": "personal data and persistent storage."
+ },
+ {
+  "start": 242.52,
+  "duration": 4.96,
+  "text": "That is essentially what computer is."
+ },
+ {
+  "start": 244.92,
+  "duration": 3.8,
+  "text": "And uh you brought an open clock. The"
+ },
+ {
+  "start": 247.48,
+  "duration": 3.6,
+  "text": "main difference, as you said, is"
+ },
+ {
+  "start": 248.72,
+  "duration": 4.92,
+  "text": "security. It's all running on the server"
+ },
+ {
+  "start": 251.08,
+  "duration": 4.96,
+  "text": "side securely. Does not go override your"
+ },
+ {
+  "start": 253.64,
+  "duration": 4.879,
+  "text": "files. Does not import malware from a"
+ },
+ {
+  "start": 256.04,
+  "duration": 4.52,
+  "text": "skills hub somewhere on the internet. Um"
+ },
+ {
+  "start": 258.519,
+  "duration": 3.481,
+  "text": "does not have You don't give it full"
+ },
+ {
+  "start": 260.56,
+  "duration": 4.64,
+  "text": "access to all your messages if you don't"
+ },
+ {
+  "start": 262.0,
+  "duration": 5.64,
+  "text": "want to. So, all that control, security,"
+ },
+ {
+  "start": 265.2,
+  "duration": 4.6,
+  "text": "and the act The fact that Perplexity has"
+ },
+ {
+  "start": 267.64,
+  "duration": 3.76,
+  "text": "its own common browser, so we can do"
+ },
+ {
+  "start": 269.8,
+  "duration": 3.72,
+  "text": "agentic browsing on your behalf on the"
+ },
+ {
+  "start": 271.4,
+  "duration": 4.96,
+  "text": "server side. These are the major"
+ },
+ {
+  "start": 273.52,
+  "duration": 4.36,
+  "text": "differences from um existing thought"
+ },
+ {
+  "start": 276.36,
+  "duration": 2.24,
+  "text": "like like hobby projects like open"
+ },
+ {
+  "start": 277.88,
+  "duration": 2.0,
+  "text": "clock."
+ },
+ {
+  "start": 278.6,
+  "duration": 3.64,
+  "text": ">> Here's the thing that I can't"
+ },
+ {
+  "start": 279.88,
+  "duration": 4.76,
+  "text": "understand. Long-term, look, open"
+ },
+ {
+  "start": 282.24,
+  "duration": 4.12,
+  "text": "clock's going to open AI."
+ },
+ {
+  "start": 284.64,
+  "duration": 4.76,
+  "text": "I'm imagining everybody's going to"
+ },
+ {
+  "start": 286.36,
+  "duration": 5.12,
+  "text": "create their own version of something"
+ },
+ {
+  "start": 289.4,
+  "duration": 3.88,
+  "text": "that looks like computer. Now, I"
+ },
+ {
+  "start": 291.48,
+  "duration": 3.96,
+  "text": "recognize that, you know, you're going"
+ },
+ {
+  "start": 293.28,
+  "duration": 5.08,
+  "text": "to be able to orchestrate it using"
+ },
+ {
+  "start": 295.44,
+  "duration": 5.32,
+  "text": "multiple LLMs, and each LLM will only be"
+ },
+ {
+  "start": 298.36,
+  "duration": 5.2,
+  "text": "doing it using their own. But, at some"
+ },
+ {
+  "start": 300.76,
+  "duration": 4.56,
+  "text": "point, aren't all these LLMs, uh large"
+ },
+ {
+  "start": 303.56,
+  "duration": 3.64,
+  "text": "language models, effectively going to"
+ },
+ {
+  "start": 305.32,
+  "duration": 3.68,
+  "text": "converge and become somewhat"
+ },
+ {
+  "start": 307.2,
+  "duration": 4.16,
+  "text": "commoditized?"
+ },
+ {
+  "start": 309.0,
+  "duration": 3.64,
+  "text": ">> That's exactly what is not happening."
+ },
+ {
+  "start": 311.36,
+  "duration": 3.52,
+  "text": "That That's what we thought was"
+ },
+ {
+  "start": 312.64,
+  "duration": 5.52,
+  "text": "happening in uh 2025"
+ },
+ {
+  "start": 314.88,
+  "duration": 4.64,
+  "text": "early on. But, towards the end of 2025,"
+ },
+ {
+  "start": 318.16,
+  "duration": 3.68,
+  "text": "what happened was models started"
+ },
+ {
+  "start": 319.52,
+  "duration": 4.0,
+  "text": "specializing. I'm just quoting Dario"
+ },
+ {
+  "start": 321.84,
+  "duration": 3.52,
+  "text": "here. Like in in one of his most recent"
+ },
+ {
+  "start": 323.52,
+  "duration": 3.36,
+  "text": "interviews, he said this bare. Even"
+ },
+ {
+  "start": 325.36,
+  "duration": 3.32,
+  "text": "within coding, which you think might be"
+ },
+ {
+  "start": 326.88,
+  "duration": 4.64,
+  "text": "a specialization,"
+ },
+ {
+  "start": 328.68,
+  "duration": 3.4,
+  "text": "um OpenAI's Codex models and Anthropic's"
+ },
+ {
+  "start": 331.52,
+  "duration": 1.8,
+  "text": "uh"
+ },
+ {
+  "start": 332.08,
+  "duration": 2.96,
+  "text": "uh"
+ },
+ {
+  "start": 333.32,
+  "duration": 3.48,
+  "text": "Claude models are very different in"
+ },
+ {
+  "start": 335.04,
+  "duration": 3.879,
+  "text": "terms of what they're good at in in"
+ },
+ {
+  "start": 336.8,
+  "duration": 3.96,
+  "text": "coding itself. And this is one"
+ },
+ {
+  "start": 338.919,
+  "duration": 4.0,
+  "text": "particular skill. Writing is another"
+ },
+ {
+  "start": 340.76,
+  "duration": 4.0,
+  "text": "skill. Uh being good at images and"
+ },
+ {
+  "start": 342.919,
+  "duration": 2.481,
+  "text": "videos is another skill."
+ },
+ {
+  "start": 344.76,
+  "duration": 2.72,
+  "text": "Um"
+ },
+ {
+  "start": 345.4,
+  "duration": 4.16,
+  "text": "what we are seeing, at least, is that"
+ },
+ {
+  "start": 347.48,
+  "duration": 4.24,
+  "text": "enterprise users are always selecting"
+ },
+ {
+  "start": 349.56,
+  "duration": 4.08,
+  "text": "multiple different models all the time."
+ },
+ {
+  "start": 351.72,
+  "duration": 3.68,
+  "text": "And that's actually one of the value"
+ },
+ {
+  "start": 353.64,
+  "duration": 3.88,
+  "text": "propositions of the Perplexity product"
+ },
+ {
+  "start": 355.4,
+  "duration": 4.24,
+  "text": "that you don't have to feel locked into"
+ },
+ {
+  "start": 357.52,
+  "duration": 4.6,
+  "text": "one model provider. You don't have to"
+ },
+ {
+  "start": 359.64,
+  "duration": 4.68,
+  "text": "have one horse in the race. You can hope"
+ },
+ {
+  "start": 362.12,
+  "duration": 4.44,
+  "text": "that Perplexity figures out what which"
+ },
+ {
+  "start": 364.32,
+  "duration": 3.96,
+  "text": "model is best for what purpose. And you"
+ },
+ {
+  "start": 366.56,
+  "duration": 4.08,
+  "text": "just have to come to the product and use"
+ },
+ {
+  "start": 368.28,
+  "duration": 3.52,
+  "text": "it and you can you can trust Perplexity"
+ },
+ {
+  "start": 370.64,
+  "duration": 2.48,
+  "text": "to care"
+ },
+ {
+  "start": 371.8,
+  "duration": 3.64,
+  "text": "we need to do for each model."
+ },
+ {
+  "start": 373.12,
+  "duration": 4.68,
+  "text": ">> Perplexity's personal computer turns the"
+ },
+ {
+  "start": 375.44,
+  "duration": 5.44,
+  "text": "AI assistant category into a full"
+ },
+ {
+  "start": 377.8,
+  "duration": 4.76,
+  "text": "operating layer for how you work. So,"
+ },
+ {
+  "start": 380.88,
+  "duration": 3.64,
+  "text": "the thing to understand here is that"
+ },
+ {
+  "start": 382.56,
+  "duration": 4.52,
+  "text": "Perplexity isn't just building a smarter"
+ },
+ {
+  "start": 384.52,
+  "duration": 5.08,
+  "text": "chatbot. Personal computer runs on a Mac"
+ },
+ {
+  "start": 387.08,
+  "duration": 4.4,
+  "text": "mini, sits on your local machine, has"
+ },
+ {
+  "start": 389.6,
+  "duration": 4.6,
+  "text": "access to all your files and apps, and"
+ },
+ {
+  "start": 391.48,
+  "duration": 4.8,
+  "text": "can orchestrate tasks across all of them"
+ },
+ {
+  "start": 394.2,
+  "duration": 3.96,
+  "text": "from any device anywhere. You're not"
+ },
+ {
+  "start": 396.28,
+  "duration": 3.72,
+  "text": "copying and pasting things into a chat"
+ },
+ {
+  "start": 398.16,
+  "duration": 3.64,
+  "text": "window. The agent is doing the work"
+ },
+ {
+  "start": 400.0,
+  "duration": 4.16,
+  "text": "inside the actual environment where the"
+ },
+ {
+  "start": 401.8,
+  "duration": 4.36,
+  "text": "work lives. That's a genuinely different"
+ },
+ {
+  "start": 404.16,
+  "duration": 4.08,
+  "text": "product category than what most people"
+ },
+ {
+  "start": 406.16,
+  "duration": 3.759,
+  "text": "think of when they think of an AI"
+ },
+ {
+  "start": 408.24,
+  "duration": 3.92,
+  "text": "assistant. And the model orchestration"
+ },
+ {
+  "start": 409.919,
+  "duration": 3.681,
+  "text": "piece is important. One of the core"
+ },
+ {
+  "start": 412.16,
+  "duration": 3.52,
+  "text": "arguments they're making is that"
+ },
+ {
+  "start": 413.6,
+  "duration": 4.28,
+  "text": "different models are good at different"
+ },
+ {
+  "start": 415.68,
+  "duration": 4.96,
+  "text": "things. Anthropic models handle certain"
+ },
+ {
+  "start": 417.88,
+  "duration": 5.039,
+  "text": "tasks better. Google's multimodal work"
+ },
+ {
+  "start": 420.64,
+  "duration": 4.64,
+  "text": "is better for others. Grok also has its"
+ },
+ {
+  "start": 422.919,
+  "duration": 4.401,
+  "text": "own strengths. Personal computer lets"
+ },
+ {
+  "start": 425.28,
+  "duration": 4.16,
+  "text": "you run multiple models, even have them"
+ },
+ {
+  "start": 427.32,
+  "duration": 4.8,
+  "text": "talk to each other, routing the right"
+ },
+ {
+  "start": 429.44,
+  "duration": 4.16,
+  "text": "reasoning engine to the right task. You"
+ },
+ {
+  "start": 432.12,
+  "duration": 3.2,
+  "text": "don't have to pick a horse. You just"
+ },
+ {
+  "start": 433.6,
+  "duration": 4.12,
+  "text": "have to give the agent the job and it"
+ },
+ {
+  "start": 435.32,
+  "duration": 5.16,
+  "text": "figures out which model to use. For a"
+ },
+ {
+  "start": 437.72,
+  "duration": 4.36,
+  "text": "power user, that's an enormous unlock."
+ },
+ {
+  "start": 440.48,
+  "duration": 3.52,
+  "text": "The security design is a thing that"
+ },
+ {
+  "start": 442.08,
+  "duration": 4.16,
+  "text": "makes this actually deployable rather"
+ },
+ {
+  "start": 444.0,
+  "duration": 4.88,
+  "text": "than just interesting. Full audit trail"
+ },
+ {
+  "start": 446.24,
+  "duration": 4.84,
+  "text": "of every session, user approval required"
+ },
+ {
+  "start": 448.88,
+  "duration": 4.76,
+  "text": "for sensitive actions, cloud reasoning,"
+ },
+ {
+  "start": 451.08,
+  "duration": 4.56,
+  "text": "but local file access. So, the data"
+ },
+ {
+  "start": 453.64,
+  "duration": 3.64,
+  "text": "stays on the machine, the intelligence"
+ },
+ {
+  "start": 455.64,
+  "duration": 3.88,
+  "text": "comes from the cloud. That's a pretty"
+ },
+ {
+  "start": 457.28,
+  "duration": 4.639,
+  "text": "elegant answer to the obvious concerns"
+ },
+ {
+  "start": 459.52,
+  "duration": 4.4,
+  "text": "about giving AI agent access to"
+ },
+ {
+  "start": 461.919,
+  "duration": 3.641,
+  "text": "everything on your computer. Compare"
+ },
+ {
+  "start": 463.92,
+  "duration": 3.68,
+  "text": "that to some of the earlier agentic"
+ },
+ {
+  "start": 465.56,
+  "duration": 4.24,
+  "text": "experiments that were basically giving"
+ },
+ {
+  "start": 467.6,
+  "duration": 4.24,
+  "text": "an LLM your password and hoping for the"
+ },
+ {
+  "start": 469.8,
+  "duration": 4.36,
+  "text": "best. The price point and waitlist"
+ },
+ {
+  "start": 471.84,
+  "duration": 4.84,
+  "text": "position tells you who this is actually"
+ },
+ {
+  "start": 474.16,
+  "duration": 4.16,
+  "text": "for right now. At $200 a month, this is"
+ },
+ {
+  "start": 476.68,
+  "duration": 4.28,
+  "text": "aimed at professionals who are spending"
+ },
+ {
+  "start": 478.32,
+  "duration": 4.72,
+  "text": "serious time on repetitive multi-step"
+ },
+ {
+  "start": 480.96,
+  "duration": 4.08,
+  "text": "computer tasks, research, writing,"
+ },
+ {
+  "start": 483.04,
+  "duration": 4.48,
+  "text": "comms, morning briefs, and all the rest"
+ },
+ {
+  "start": 485.04,
+  "duration": 4.68,
+  "text": "of it. If you're billing at a high rate"
+ },
+ {
+  "start": 487.52,
+  "duration": 4.08,
+  "text": "or running a business, the math works"
+ },
+ {
+  "start": 489.72,
+  "duration": 3.4,
+  "text": "quickly. The enterprise version with"
+ },
+ {
+  "start": 491.6,
+  "duration": 3.08,
+  "text": "single sign-on is where this gets"
+ },
+ {
+  "start": 493.12,
+  "duration": 3.64,
+  "text": "interesting at scale, though. That's the"
+ },
+ {
+  "start": 494.68,
+  "duration": 4.16,
+  "text": "version that could land inside companies"
+ },
+ {
+  "start": 496.76,
+  "duration": 4.36,
+  "text": "and start replacing whole categories of"
+ },
+ {
+  "start": 498.84,
+  "duration": 4.16,
+  "text": "coordinator and admin work. What"
+ },
+ {
+  "start": 501.12,
+  "duration": 3.799,
+  "text": "Perplexity is building for individual"
+ },
+ {
+  "start": 503.0,
+  "duration": 4.32,
+  "text": "and enterprise users on the software"
+ },
+ {
+  "start": 504.919,
+  "duration": 4.361,
+  "text": "side, Nvidia and Palantir are building"
+ },
+ {
+  "start": 507.32,
+  "duration": 4.0,
+  "text": "for governments and institutions at the"
+ },
+ {
+  "start": 509.28,
+  "duration": 4.28,
+  "text": "infrastructural level. And I'm about to"
+ },
+ {
+  "start": 511.32,
+  "duration": 4.64,
+  "text": "share with you a news article which"
+ },
+ {
+  "start": 513.56,
+  "duration": 4.68,
+  "text": "shows what full-stack AI control"
+ },
+ {
+  "start": 515.96,
+  "duration": 4.639,
+  "text": "actually looks like when the stakes are"
+ },
+ {
+  "start": 518.24,
+  "duration": 3.84,
+  "text": "at its highest. Nvidia and Palantir"
+ },
+ {
+  "start": 520.599,
+  "duration": 4.441,
+  "text": "should publish the joint reference"
+ },
+ {
+  "start": 522.08,
+  "duration": 5.4,
+  "text": "architecture for enterprise AI document,"
+ },
+ {
+  "start": 525.04,
+  "duration": 4.52,
+  "text": "a blueprint from the chip all the way up"
+ },
+ {
+  "start": 527.48,
+  "duration": 3.8,
+  "text": "to the application level. This one is"
+ },
+ {
+  "start": 529.56,
+  "duration": 4.84,
+  "text": "specifically built for organizations"
+ },
+ {
+  "start": 531.28,
+  "duration": 5.12,
+  "text": "that need to own and control everything."
+ },
+ {
+  "start": 534.4,
+  "duration": 4.08,
+  "text": "Governments, defense agencies, financial"
+ },
+ {
+  "start": 536.4,
+  "duration": 3.76,
+  "text": "institutions, the people who were never"
+ },
+ {
+  "start": 538.48,
+  "duration": 5.88,
+  "text": "going to put their most sensitive"
+ },
+ {
+  "start": 540.16,
+  "duration": 6.44,
+  "text": "workloads on AWS. The Palantir AI OS"
+ },
+ {
+  "start": 544.36,
+  "duration": 4.24,
+  "text": "reference architecture delivers a"
+ },
+ {
+  "start": 546.6,
+  "duration": 4.239,
+  "text": "complete production-ready AI"
+ },
+ {
+  "start": 548.6,
+  "duration": 4.4,
+  "text": "infrastructure. It's based on Nvidia's"
+ },
+ {
+  "start": 550.839,
+  "duration": 4.841,
+  "text": "enterprise reference architectures"
+ },
+ {
+  "start": 553.0,
+  "duration": 5.2,
+  "text": "tested and qualified to run Palantir's"
+ },
+ {
+  "start": 555.68,
+  "duration": 5.68,
+  "text": "complete software suite, including AIP,"
+ },
+ {
+  "start": 558.2,
+  "duration": 6.12,
+  "text": "Foundry, Apollo, Rubix, and AIP Hub. The"
+ },
+ {
+  "start": 561.36,
+  "duration": 4.96,
+  "text": "Palantir AI OS reference architecture is"
+ },
+ {
+  "start": 564.32,
+  "duration": 4.12,
+  "text": "particularly critical for customers with"
+ },
+ {
+  "start": 566.32,
+  "duration": 4.32,
+  "text": "existing GPU infrastructure,"
+ },
+ {
+  "start": 568.44,
+  "duration": 4.36,
+  "text": "latency-sensitive workflows, data"
+ },
+ {
+  "start": 570.64,
+  "duration": 4.24,
+  "text": "sovereignty requirements, and high"
+ },
+ {
+  "start": 572.8,
+  "duration": 4.8,
+  "text": "geographical distribution. The sovereign"
+ },
+ {
+  "start": 574.88,
+  "duration": 5.52,
+  "text": "AI architecture allows enterprises total"
+ },
+ {
+  "start": 577.6,
+  "duration": 5.0,
+  "text": "control over their data, AI models, and"
+ },
+ {
+  "start": 580.4,
+  "duration": 4.52,
+  "text": "applications. Purpose-built to leverage"
+ },
+ {
+  "start": 582.6,
+  "duration": 4.76,
+  "text": "the latest GPU-accelerated"
+ },
+ {
+  "start": 584.92,
+  "duration": 5.04,
+  "text": "open-source AI models and data"
+ },
+ {
+  "start": 587.36,
+  "duration": 4.72,
+  "text": "acceleration libraries, this solution"
+ },
+ {
+  "start": 589.96,
+  "duration": 5.24,
+  "text": "operates on NVIDIA infrastructure to"
+ },
+ {
+  "start": 592.08,
+  "duration": 5.2,
+  "text": "deliver top-tier performance. From our"
+ },
+ {
+  "start": 595.2,
+  "duration": 4.04,
+  "text": "first deployment with the United States"
+ },
+ {
+  "start": 597.28,
+  "duration": 4.4,
+  "text": "government, and in every deployment"
+ },
+ {
+  "start": 599.24,
+  "duration": 5.0,
+  "text": "since, our software has had to meet the"
+ },
+ {
+  "start": 601.68,
+  "duration": 4.56,
+  "text": "moment in the most complex and sensitive"
+ },
+ {
+  "start": 604.24,
+  "duration": 4.36,
+  "text": "environments where customers must"
+ },
+ {
+  "start": 606.24,
+  "duration": 4.6,
+  "text": "maintain control, says Akshay"
+ },
+ {
+  "start": 608.6,
+  "duration": 4.16,
+  "text": "Krishnaswamy. Apologies if I've said"
+ },
+ {
+  "start": 610.84,
+  "duration": 4.36,
+  "text": "that name wrong. Palantir's Chief"
+ },
+ {
+  "start": 612.76,
+  "duration": 4.72,
+  "text": "Architect. Together with NVIDIA and"
+ },
+ {
+  "start": 615.2,
+  "duration": 4.6,
+  "text": "building on many customers' existing"
+ },
+ {
+  "start": 617.48,
+  "duration": 4.68,
+  "text": "investments, we are proud to deliver a"
+ },
+ {
+  "start": 619.8,
+  "duration": 5.24,
+  "text": "fully integrated AI operating system"
+ },
+ {
+  "start": 622.16,
+  "duration": 4.6,
+  "text": "that is optimized for NVIDIA accelerated"
+ },
+ {
+  "start": 625.04,
+  "duration": 4.2,
+  "text": "compute infrastructure, enables"
+ },
+ {
+  "start": 626.76,
+  "duration": 5.12,
+  "text": "customers to realize the promise of"
+ },
+ {
+  "start": 629.24,
+  "duration": 4.8,
+  "text": "on-prem, edge, and sovereign cloud"
+ },
+ {
+  "start": 631.88,
+  "duration": 4.08,
+  "text": "deployments. AI is redefining the"
+ },
+ {
+  "start": 634.04,
+  "duration": 3.88,
+  "text": "infrastructure stack, demanding"
+ },
+ {
+  "start": 635.96,
+  "duration": 3.8,
+  "text": "latency-sensitive and data-sovereign"
+ },
+ {
+  "start": 637.92,
+  "duration": 3.919,
+  "text": "environments require a full-stack"
+ },
+ {
+  "start": 639.76,
+  "duration": 4.52,
+  "text": "architecture built from silicon to"
+ },
+ {
+  "start": 641.839,
+  "duration": 5.401,
+  "text": "systems to software, said Justin"
+ },
+ {
+  "start": 644.28,
+  "duration": 5.12,
+  "text": "Boitano, Vice President of Enterprise AI"
+ },
+ {
+  "start": 647.24,
+  "duration": 4.48,
+  "text": "Platforms at NVIDIA. By combining"
+ },
+ {
+  "start": 649.4,
+  "duration": 4.08,
+  "text": "Palantir's sovereign AI OS reference"
+ },
+ {
+  "start": 651.72,
+  "duration": 3.8,
+  "text": "architecture with NVIDIA AI"
+ },
+ {
+  "start": 653.48,
+  "duration": 4.24,
+  "text": "infrastructure, industries and nations"
+ },
+ {
+  "start": 655.52,
+  "duration": 5.4,
+  "text": "can turn data into intelligence with"
+ },
+ {
+  "start": 657.72,
+  "duration": 5.0,
+  "text": "speed, efficiency, and trust. Now, the"
+ },
+ {
+  "start": 660.92,
+  "duration": 4.84,
+  "text": "NVIDIA-Palantir partnership gives"
+ },
+ {
+  "start": 662.72,
+  "duration": 5.44,
+  "text": "enterprise a validated end-to-end AI"
+ },
+ {
+  "start": 665.76,
+  "duration": 4.36,
+  "text": "stack that eliminates the dependency on"
+ },
+ {
+  "start": 668.16,
+  "duration": 4.0,
+  "text": "public cloud providers. So, what makes"
+ },
+ {
+  "start": 670.12,
+  "duration": 4.48,
+  "text": "this different from two companies just"
+ },
+ {
+  "start": 672.16,
+  "duration": 4.8,
+  "text": "slapping their logos on a press release"
+ },
+ {
+  "start": 674.6,
+  "duration": 3.88,
+  "text": "is the phrase reference architecture."
+ },
+ {
+  "start": 676.96,
+  "duration": 3.68,
+  "text": "That means they've actually tested this"
+ },
+ {
+  "start": 678.48,
+  "duration": 5.24,
+  "text": "stack together. Palantir's full software"
+ },
+ {
+  "start": 680.64,
+  "duration": 5.199,
+  "text": "suite, Foundry, AIP, Apollo, all of it"
+ },
+ {
+  "start": 683.72,
+  "duration": 4.04,
+  "text": "has been validated to run on NVIDIA's"
+ },
+ {
+  "start": 685.839,
+  "duration": 4.241,
+  "text": "Blackwell Ultra hardware. You're not"
+ },
+ {
+  "start": 687.76,
+  "duration": 4.08,
+  "text": "buying components from two vendors and"
+ },
+ {
+  "start": 690.08,
+  "duration": 3.32,
+  "text": "hoping the integration holds. You're"
+ },
+ {
+  "start": 691.84,
+  "duration": 4.52,
+  "text": "getting a blueprint that's been"
+ },
+ {
+  "start": 693.4,
+  "duration": 4.48,
+  "text": "pre-qualified end-to-end from the GPU up"
+ },
+ {
+  "start": 696.36,
+  "duration": 3.8,
+  "text": "to the application layer where your"
+ },
+ {
+  "start": 697.88,
+  "duration": 4.6,
+  "text": "people actually do work. That matters a"
+ },
+ {
+  "start": 700.16,
+  "duration": 4.0,
+  "text": "lot for a specific category of customer."
+ },
+ {
+  "start": 702.48,
+  "duration": 3.88,
+  "text": "Governments, defense agencies, health"
+ },
+ {
+  "start": 704.16,
+  "duration": 3.84,
+  "text": "care systems, financial institutions."
+ },
+ {
+  "start": 706.36,
+  "duration": 3.92,
+  "text": "These are organizations with hard"
+ },
+ {
+  "start": 708.0,
+  "duration": 4.4,
+  "text": "constraints around data sovereignty and"
+ },
+ {
+  "start": 710.28,
+  "duration": 4.08,
+  "text": "latency. Their data physically cannot"
+ },
+ {
+  "start": 712.4,
+  "duration": 3.76,
+  "text": "leave their walls. They can't run"
+ },
+ {
+  "start": 714.36,
+  "duration": 4.0,
+  "text": "sensitive inference on hyperscaler"
+ },
+ {
+  "start": 716.16,
+  "duration": 4.12,
+  "text": "servers in another jurisdiction. For"
+ },
+ {
+  "start": 718.36,
+  "duration": 4.52,
+  "text": "years, the pitch these customers has"
+ },
+ {
+  "start": 720.28,
+  "duration": 4.64,
+  "text": "been \"Use the cloud, it's fine.\" And for"
+ },
+ {
+  "start": 722.88,
+  "duration": 4.24,
+  "text": "years, a bunch of them have said no."
+ },
+ {
+  "start": 724.92,
+  "duration": 4.8,
+  "text": "This architecture is built specifically"
+ },
+ {
+  "start": 727.12,
+  "duration": 4.52,
+  "text": "for that no. The sovereign AI angle is"
+ },
+ {
+  "start": 729.72,
+  "duration": 3.6,
+  "text": "the one Nvidia has been building towards"
+ },
+ {
+  "start": 731.64,
+  "duration": 3.56,
+  "text": "for a couple of years. Jensen has talked"
+ },
+ {
+  "start": 733.32,
+  "duration": 4.08,
+  "text": "about it consistently. The idea that"
+ },
+ {
+  "start": 735.2,
+  "duration": 3.84,
+  "text": "nations and large institutions want AI"
+ },
+ {
+  "start": 737.4,
+  "duration": 4.16,
+  "text": "capabilities without structural"
+ },
+ {
+  "start": 739.04,
+  "duration": 4.44,
+  "text": "dependency on American cloud providers."
+ },
+ {
+  "start": 741.56,
+  "duration": 3.76,
+  "text": "This partnership makes that concrete."
+ },
+ {
+  "start": 743.48,
+  "duration": 4.24,
+  "text": "Nvidia brings the compute, Blackwell"
+ },
+ {
+  "start": 745.32,
+  "duration": 4.52,
+  "text": "GPUs, the full networking stack,"
+ },
+ {
+  "start": 747.72,
+  "duration": 5.0,
+  "text": "hundreds of software libraries optimized"
+ },
+ {
+  "start": 749.84,
+  "duration": 5.16,
+  "text": "to run on that hardware. Palantir brings"
+ },
+ {
+  "start": 752.72,
+  "duration": 4.92,
+  "text": "a data operating layer, the deployment"
+ },
+ {
+  "start": 755.0,
+  "duration": 4.6,
+  "text": "infrastructure, the zero-trust security"
+ },
+ {
+  "start": 757.64,
+  "duration": 3.8,
+  "text": "model, and critically, the existing"
+ },
+ {
+  "start": 759.6,
+  "duration": 3.76,
+  "text": "relationships with the exact customers"
+ },
+ {
+  "start": 761.44,
+  "duration": 4.04,
+  "text": "who need this. Neither company could"
+ },
+ {
+  "start": 763.36,
+  "duration": 3.68,
+  "text": "sell this package alone. Pushback worth"
+ },
+ {
+  "start": 765.48,
+  "duration": 3.92,
+  "text": "having is whether these deployments"
+ },
+ {
+  "start": 767.04,
+  "duration": 4.48,
+  "text": "scale beyond Palantir's existing"
+ },
+ {
+  "start": 769.4,
+  "duration": 4.48,
+  "text": "government relationships. On-premise AI"
+ },
+ {
+  "start": 771.52,
+  "duration": 4.48,
+  "text": "is expensive to run and requires serious"
+ },
+ {
+  "start": 773.88,
+  "duration": 3.84,
+  "text": "internal expertise to maintain. The"
+ },
+ {
+  "start": 776.0,
+  "duration": 3.92,
+  "text": "hyperscalers keep improving their own"
+ },
+ {
+  "start": 777.72,
+  "duration": 4.119,
+  "text": "sovereign cloud options, but for"
+ },
+ {
+  "start": 779.92,
+  "duration": 3.56,
+  "text": "customers Palantir already serves, the"
+ },
+ {
+  "start": 781.839,
+  "duration": 3.921,
+  "text": "ones with the strictest control"
+ },
+ {
+  "start": 783.48,
+  "duration": 4.56,
+  "text": "requirements, this removes the last"
+ },
+ {
+  "start": 785.76,
+  "duration": 4.48,
+  "text": "major objection. And for Nvidia, every"
+ },
+ {
+  "start": 788.04,
+  "duration": 4.52,
+  "text": "GPU cluster that goes into one of these"
+ },
+ {
+  "start": 790.24,
+  "duration": 4.28,
+  "text": "deployments is hardware moving outside"
+ },
+ {
+  "start": 792.56,
+  "duration": 3.68,
+  "text": "the normal cloud channel. That's a"
+ },
+ {
+  "start": 794.52,
+  "duration": 4.56,
+  "text": "distribution play as much as a"
+ },
+ {
+  "start": 796.24,
+  "duration": 4.36,
+  "text": "technology one. Now, let's watch Sam"
+ },
+ {
+  "start": 799.08,
+  "duration": 4.6,
+  "text": "Altman's latest clip sharing his"
+ },
+ {
+  "start": 800.6,
+  "duration": 5.239,
+  "text": "thoughts on where we are in the world of"
+ },
+ {
+  "start": 803.68,
+  "duration": 4.28,
+  "text": "AI. If you enjoyed this video, please"
+ },
+ {
+  "start": 805.839,
+  "duration": 4.681,
+  "text": "consider hitting subscribe. Cheers."
+ },
+ {
+  "start": 807.96,
+  "duration": 4.6,
+  "text": ">> Sam, let me start with what I think is"
+ },
+ {
+  "start": 810.52,
+  "duration": 3.72,
+  "text": "the question that is on everybody's"
+ },
+ {
+  "start": 812.56,
+  "duration": 4.04,
+  "text": "mind, okay?"
+ },
+ {
+  "start": 814.24,
+  "duration": 4.76,
+  "text": "Which is"
+ },
+ {
+  "start": 816.6,
+  "duration": 4.8,
+  "text": "where are we today"
+ },
+ {
+  "start": 819.0,
+  "duration": 5.08,
+  "text": "in the world of AI?"
+ },
+ {
+  "start": 821.4,
+  "duration": 5.16,
+  "text": ">> I I think at some point in the last few"
+ },
+ {
+  "start": 824.08,
+  "duration": 5.76,
+  "text": "months"
+ },
+ {
+  "start": 826.56,
+  "duration": 6.04,
+  "text": "we really have crossed a threshold into"
+ },
+ {
+  "start": 829.84,
+  "duration": 3.84,
+  "text": "major economic utility of these models."
+ },
+ {
+  "start": 832.6,
+  "duration": 2.48,
+  "text": "It may have happened a little bit"
+ },
+ {
+  "start": 833.68,
+  "duration": 2.84,
+  "text": "earlier, but there was such an overhang"
+ },
+ {
+  "start": 835.08,
+  "duration": 4.12,
+  "text": "before you figured out how to use these,"
+ },
+ {
+  "start": 836.52,
+  "duration": 4.56,
+  "text": "and we had to not only continue to make"
+ },
+ {
+  "start": 839.2,
+  "duration": 3.88,
+  "text": "the models get smarter, but figure out"
+ },
+ {
+  "start": 841.08,
+  "duration": 4.52,
+  "text": "sort of the plumbing to make them easy"
+ },
+ {
+  "start": 843.08,
+  "duration": 5.0,
+  "text": "to use. We're we're we're now in a world"
+ },
+ {
+  "start": 845.6,
+  "duration": 5.36,
+  "text": "where the models are"
+ },
+ {
+  "start": 848.08,
+  "duration": 4.56,
+  "text": "astounding people with the"
+ },
+ {
+  "start": 850.96,
+  "duration": 3.76,
+  "text": "work they can do."
+ },
+ {
+  "start": 852.64,
+  "duration": 3.16,
+  "text": "Uh and I think this has been most"
+ },
+ {
+  "start": 854.72,
+  "duration": 1.68,
+  "text": "noticeable in coding."
+ },
+ {
+  "start": 855.8,
+  "duration": 2.68,
+  "text": ">> Yep."
+ },
+ {
+  "start": 856.4,
+  "duration": 3.56,
+  "text": ">> But it's also happening in science. It's"
+ },
+ {
+  "start": 858.48,
+  "duration": 4.24,
+  "text": "happening in many fields of knowledge"
+ },
+ {
+  "start": 859.96,
+  "duration": 4.48,
+  "text": "work. Uh"
+ },
+ {
+  "start": 862.72,
+  "duration": 3.32,
+  "text": "I sort of with this orienting speed"
+ },
+ {
+  "start": 864.44,
+  "duration": 2.84,
+  "text": "where people are saying like, \"Man,"
+ },
+ {
+  "start": 866.04,
+  "duration": 5.24,
+  "text": "these things that I thought were still"
+ },
+ {
+  "start": 867.28,
+  "duration": 5.44,
+  "text": "years away are happening now, and I have"
+ },
+ {
+  "start": 871.28,
+  "duration": 3.24,
+  "text": "my job"
+ },
+ {
+  "start": 872.72,
+  "duration": 4.28,
+  "text": "shifted from doing"
+ },
+ {
+  "start": 874.52,
+  "duration": 4.319,
+  "text": "uh you know, direct technical work or"
+ },
+ {
+  "start": 877.0,
+  "duration": 4.12,
+  "text": "uh you know, legal work to managing a"
+ },
+ {
+  "start": 878.839,
+  "duration": 3.681,
+  "text": "team of agents doing this work."
+ },
+ {
+  "start": 881.12,
+  "duration": 1.68,
+  "text": "This is going to go much further."
+ },
+ {
+  "start": 882.52,
+  "duration": 2.12,
+  "text": ">> Mhm."
+ },
+ {
+  "start": 882.8,
+  "duration": 3.039,
+  "text": ">> Uh I think we are at a very steep part"
+ },
+ {
+  "start": 884.64,
+  "duration": 4.96,
+  "text": "of the curve."
+ },
+ {
+  "start": 885.839,
+  "duration": 6.121,
+  "text": "And right now maybe you can trust say a"
+ },
+ {
+  "start": 889.6,
+  "duration": 4.52,
+  "text": "AI software engineer to do a multi-hour"
+ },
+ {
+  "start": 891.96,
+  "duration": 4.52,
+  "text": "task. Very soon it'll be a multi-day"
+ },
+ {
+  "start": 894.12,
+  "duration": 5.24,
+  "text": "task, and then a multi-week task."
+ },
+ {
+  "start": 896.48,
+  "duration": 4.92,
+  "text": "And not long after that, I think the"
+ },
+ {
+  "start": 899.36,
+  "duration": 4.32,
+  "text": "paradigm will shift again, and it'll"
+ },
+ {
+  "start": 901.4,
+  "duration": 3.96,
+  "text": "feel like these AI systems are just"
+ },
+ {
+  "start": 903.68,
+  "duration": 2.92,
+  "text": "connected to your life, to your company,"
+ },
+ {
+  "start": 905.36,
+  "duration": 3.28,
+  "text": "whatever,"
+ },
+ {
+  "start": 906.6,
+  "duration": 5.8,
+  "text": "proactively thinking, working all the"
+ },
+ {
+  "start": 908.64,
+  "duration": 5.0,
+  "text": "time, uh and having full context on"
+ },
+ {
+  "start": 912.4,
+  "duration": 2.76,
+  "text": "whatever they need to know, and just"
+ },
+ {
+  "start": 913.64,
+  "duration": 2.84,
+  "text": "sort of doing stuff like you would trust"
+ },
+ {
+  "start": 915.16,
+  "duration": 2.12,
+  "text": "a senior employee to do."
+ },
+ {
+  "start": 916.48,
+  "duration": 3.16,
+  "text": ">> Mhm."
+ },
+ {
+  "start": 917.28,
+  "duration": 4.72,
+  "text": "And and do you think that um"
+ },
+ {
+  "start": 919.64,
+  "duration": 4.64,
+  "text": "companies have a real have a real"
+ },
+ {
+  "start": 922.0,
+  "duration": 5.36,
+  "text": "understanding of how these systems can"
+ },
+ {
+  "start": 924.28,
+  "duration": 4.96,
+  "text": "help them and reimagine how they do"
+ },
+ {
+  "start": 927.36,
+  "duration": 4.28,
+  "text": "their businesses."
+ },
+ {
+  "start": 929.24,
+  "duration": 4.0,
+  "text": ">> Some do, some don't. Certainly the new"
+ },
+ {
+  "start": 931.64,
+  "duration": 3.2,
+  "text": "generation of startups thinks"
+ },
+ {
+  "start": 933.24,
+  "duration": 4.56,
+  "text": "differently than any generation of"
+ },
+ {
+  "start": 934.84,
+  "duration": 2.96,
+  "text": "startups before."
+ },
+ {
+  "start": 938.32,
+  "duration": 4.12,
+  "text": "It used to be that when we would talk to"
+ },
+ {
+  "start": 939.92,
+  "duration": 4.04,
+  "text": "startups, they would talk about how many"
+ },
+ {
+  "start": 942.44,
+  "duration": 3.92,
+  "text": "employees they needed."
+ },
+ {
+  "start": 943.96,
+  "duration": 4.04,
+  "text": "Now, they generally don't want to hire a"
+ },
+ {
+  "start": 946.36,
+  "duration": 2.88,
+  "text": "lot. They think that will slow them down"
+ },
+ {
+  "start": 948.0,
+  "duration": 2.72,
+  "text": "and they're all focused on how much"
+ },
+ {
+  "start": 949.24,
+  "duration": 2.48,
+  "text": "compute they can get."
+ },
+ {
+  "start": 950.72,
+  "duration": 2.44,
+  "text": "You know, can I reserve this much"
+ },
+ {
+  "start": 951.72,
+  "duration": 4.24,
+  "text": "capacity? Can I do a cloud deal for"
+ },
+ {
+  "start": 953.16,
+  "duration": 5.0,
+  "text": "that? Can I get this many tokens?"
+ },
+ {
+  "start": 955.96,
+  "duration": 3.08,
+  "text": "And I think that is"
+ },
+ {
+  "start": 958.16,
+  "duration": 2.2,
+  "text": "that"
+ },
+ {
+  "start": 959.04,
+  "duration": 3.72,
+  "text": "that is a mental shift that bigger"
+ },
+ {
+  "start": 960.36,
+  "duration": 4.96,
+  "text": "companies are going through more slowly,"
+ },
+ {
+  "start": 962.76,
+  "duration": 5.52,
+  "text": "but some are starting to do that."
+ },
+ {
+  "start": 965.32,
+  "duration": 5.12,
+  "text": "One place I think you can see this"
+ },
+ {
+  "start": 968.28,
+  "duration": 4.96,
+  "text": "happening is engineering orgs and"
+ },
+ {
+  "start": 970.44,
+  "duration": 4.4,
+  "text": "product orgs talking about"
+ },
+ {
+  "start": 973.24,
+  "duration": 3.16,
+  "text": "they're doubling, tripling what they're"
+ },
+ {
+  "start": 974.84,
+  "duration": 4.32,
+  "text": "planning to ship this year."
+ },
+ {
+  "start": 976.4,
+  "duration": 6.24,
+  "text": "And that has not happened before."
+ },
+ {
+  "start": 979.16,
+  "duration": 6.24,
+  "text": ">> And you've been quite vocal in saying"
+ },
+ {
+  "start": 982.64,
+  "duration": 4.44,
+  "text": "that um"
+ },
+ {
+  "start": 985.4,
+  "duration": 3.6,
+  "text": "artificial general intelligence will"
+ },
+ {
+  "start": 987.08,
+  "duration": 3.88,
+  "text": "come sooner rather than later."
+ },
+ {
+  "start": 989.0,
+  "duration": 3.72,
+  "text": "Want to share your views on"
+ },
+ {
+  "start": 990.96,
+  "duration": 3.4,
+  "text": "how close we are and how soon it will"
+ },
+ {
+  "start": 992.72,
+  "duration": 4.96,
+  "text": "come?"
+ },
+ {
+  "start": 994.36,
+  "duration": 5.52,
+  "text": ">> At this point, I think the definition of"
+ },
+ {
+  "start": 997.68,
+  "duration": 3.84,
+  "text": "AGI really matters. Some people would"
+ },
+ {
+  "start": 999.88,
+  "duration": 3.0,
+  "text": "say we already got there. Some people"
+ },
+ {
+  "start": 1001.52,
+  "duration": 2.84,
+  "text": "say it's very close. Some people say"
+ },
+ {
+  "start": 1002.88,
+  "duration": 5.36,
+  "text": "we're kind of, you know, it's maybe"
+ },
+ {
+  "start": 1004.36,
+  "duration": 8.12,
+  "text": "still a year away, but in any case, that"
+ },
+ {
+  "start": 1008.24,
+  "duration": 4.24,
+  "text": "word has ceased to have much meaning."
+ },
+ {
+  "start": 1012.52,
+  "duration": 3.68,
+  "text": "There are maybe two thresholds that we"
+ },
+ {
+  "start": 1013.96,
+  "duration": 3.76,
+  "text": "could talk about that are interesting."
+ },
+ {
+  "start": 1016.2,
+  "duration": 4.4,
+  "text": "Number one, when is there going to be"
+ },
+ {
+  "start": 1017.72,
+  "duration": 4.4,
+  "text": "more of the world's cognitive capacity"
+ },
+ {
+  "start": 1020.6,
+  "duration": 2.52,
+  "text": "inside of data centers than outside of"
+ },
+ {
+  "start": 1022.12,
+  "duration": 2.52,
+  "text": "them."
+ },
+ {
+  "start": 1023.12,
+  "duration": 2.68,
+  "text": "And"
+ },
+ {
+  "start": 1024.64,
+  "duration": 3.12,
+  "text": "that"
+ },
+ {
+  "start": 1025.8,
+  "duration": 3.2,
+  "text": "to me feels like maybe it could happen."
+ },
+ {
+  "start": 1027.76,
+  "duration": 2.64,
+  "text": "Huge error bars. I could be totally"
+ },
+ {
+  "start": 1029.0,
+  "duration": 4.28,
+  "text": "wrong, but maybe that could happen by"
+ },
+ {
+  "start": 1030.4,
+  "duration": 6.12,
+  "text": "like late 2028."
+ },
+ {
+  "start": 1033.28,
+  "duration": 4.2,
+  "text": "And that's an extraordinary shift in the"
+ },
+ {
+  "start": 1036.52,
+  "duration": 2.24,
+  "text": "world."
+ },
+ {
+  "start": 1037.48,
+  "duration": 5.04,
+  "text": "Um"
+ },
+ {
+  "start": 1038.76,
+  "duration": 6.52,
+  "text": "the other one is when can"
+ },
+ {
+  "start": 1042.52,
+  "duration": 5.0,
+  "text": "a CEO of major company, a president of a"
+ },
+ {
+  "start": 1045.28,
+  "duration": 4.44,
+  "text": "major country, a Nobel Prize winning"
+ },
+ {
+  "start": 1047.52,
+  "duration": 5.56,
+  "text": "scientist, when can they not do their"
+ },
+ {
+  "start": 1049.72,
+  "duration": 5.0,
+  "text": "job without making heavy use of AI? This"
+ },
+ {
+  "start": 1053.08,
+  "duration": 3.68,
+  "text": "doesn't mean that there will be an AI"
+ },
+ {
+  "start": 1054.72,
+  "duration": 3.12,
+  "text": "CEO or an AI president, uh"
+ },
+ {
+  "start": 1056.76,
+  "duration": 3.64,
+  "text": "but"
+ },
+ {
+  "start": 1057.84,
+  "duration": 4.88,
+  "text": "it does mean that that the role of let's"
+ },
+ {
+  "start": 1060.4,
+  "duration": 3.36,
+  "text": "say a human CEO, when I think about my"
+ },
+ {
+  "start": 1062.72,
+  "duration": 2.92,
+  "text": "job,"
+ },
+ {
+  "start": 1063.76,
+  "duration": 3.56,
+  "text": "it's really quite different. You still"
+ },
+ {
+  "start": 1065.64,
+  "duration": 3.72,
+  "text": "do need a person to"
+ },
+ {
+  "start": 1067.32,
+  "duration": 5.4,
+  "text": "stand behind decisions and kind of"
+ },
+ {
+  "start": 1069.36,
+  "duration": 6.44,
+  "text": "exercise human judgment and"
+ },
+ {
+  "start": 1072.72,
+  "duration": 4.96,
+  "text": "all of the understanding that we expect"
+ },
+ {
+  "start": 1075.8,
+  "duration": 5.68,
+  "text": "out of someone running an"
+ },
+ {
+  "start": 1077.68,
+  "duration": 5.44,
+  "text": "an important organization to do, but"
+ },
+ {
+  "start": 1081.48,
+  "duration": 3.64,
+  "text": "the actual parts of"
+ },
+ {
+  "start": 1083.12,
+  "duration": 4.32,
+  "text": "my role that I will"
+ },
+ {
+  "start": 1085.12,
+  "duration": 4.4,
+  "text": "increasingly have to rely on an AI to do"
+ },
+ {
+  "start": 1087.44,
+  "duration": 4.0,
+  "text": "because no human can. You know, no human"
+ },
+ {
+  "start": 1089.52,
+  "duration": 3.96,
+  "text": "can talk to no human CEO can talk to"
+ },
+ {
+  "start": 1091.44,
+  "duration": 4.2,
+  "text": "every employee at a company, every"
+ },
+ {
+  "start": 1093.48,
+  "duration": 4.92,
+  "text": "customer, be in every meeting, be an"
+ },
+ {
+  "start": 1095.64,
+  "duration": 5.52,
+  "text": "expert in every field. And so"
+ },
+ {
+  "start": 1098.4,
+  "duration": 4.64,
+  "text": "more and more, I think of these jobs"
+ },
+ {
+  "start": 1101.16,
+  "duration": 4.52,
+  "text": "will be"
+ },
+ {
+  "start": 1103.04,
+  "duration": 5.2,
+  "text": "supervising a bunch of AI, um providing"
+ },
+ {
+  "start": 1105.68,
+  "duration": 4.4,
+  "text": "oversight, deciding how to like trust"
+ },
+ {
+  "start": 1108.24,
+  "duration": 6.12,
+  "text": "the the outputs, how to provide"
+ },
+ {
+  "start": 1110.08,
+  "duration": 6.44,
+  "text": "guidance. And that threshold of when you"
+ },
+ {
+  "start": 1114.36,
+  "duration": 4.28,
+  "text": "really wouldn't want"
+ },
+ {
+  "start": 1116.52,
+  "duration": 3.76,
+  "text": "to be doing your job,"
+ },
+ {
+  "start": 1118.64,
+  "duration": 4.28,
+  "text": "running a large organization without"
+ },
+ {
+  "start": 1120.28,
+  "duration": 3.8,
+  "text": "heavily heavy reliance on AI,"
+ },
+ {
+  "start": 1122.92,
+  "duration": 2.52,
+  "text": "I think that's another sort of"
+ },
+ {
+  "start": 1124.08,
+  "duration": 3.04,
+  "text": "interesting threshold. That may take a"
+ },
+ {
+  "start": 1125.44,
+  "duration": 2.88,
+  "text": "little bit longer, but probably not a"
+ },
+ {
+  "start": 1127.12,
+  "duration": 3.92,
+  "text": "lot longer."
+ },
+ {
+  "start": 1128.32,
+  "duration": 6.12,
+  "text": ">> Um and as you do your job, how how much"
+ },
+ {
+  "start": 1131.04,
+  "duration": 5.12,
+  "text": "are you finding yourself relying on"
+ },
+ {
+  "start": 1134.44,
+  "duration": 3.76,
+  "text": "some of the agents and some of the"
+ },
+ {
+  "start": 1136.16,
+  "duration": 4.28,
+  "text": "artificial intelligence that we're"
+ },
+ {
+  "start": 1138.2,
+  "duration": 5.96,
+  "text": "developing at Open AI?"
+ },
+ {
+  "start": 1140.44,
+  "duration": 7.36,
+  "text": ">> Uh it's ramping incredibly"
+ },
+ {
+  "start": 1144.16,
+  "duration": 6.52,
+  "text": "quickly. Um if I have like a new idea"
+ },
+ {
+  "start": 1147.8,
+  "duration": 5.76,
+  "text": "for a business model, a strategy shift,"
+ },
+ {
+  "start": 1150.68,
+  "duration": 2.88,
+  "text": "a uh"
+ },
+ {
+  "start": 1153.68,
+  "duration": 3.68,
+  "text": "a product offering we should do, the"
+ },
+ {
+  "start": 1155.72,
+  "duration": 3.84,
+  "text": "very first thing I do before I even"
+ },
+ {
+  "start": 1157.36,
+  "duration": 5.16,
+  "text": "bounce it off somebody else, is to ask"
+ },
+ {
+  "start": 1159.56,
+  "duration": 5.04,
+  "text": "our tools. And as they get more"
+ },
+ {
+  "start": 1162.52,
+  "duration": 3.28,
+  "text": "context, and I think this really is like"
+ },
+ {
+  "start": 1164.6,
+  "duration": 3.6,
+  "text": "the next big thing to happen, is they"
+ },
+ {
+  "start": 1165.8,
+  "duration": 4.6,
+  "text": "can get close to full context of our"
+ },
+ {
+  "start": 1168.2,
+  "duration": 4.6,
+  "text": "company, access to all of our internal"
+ },
+ {
+  "start": 1170.4,
+  "duration": 5.2,
+  "text": "docs, communication, code,"
+ },
+ {
+  "start": 1172.8,
+  "duration": 4.2,
+  "text": "customer data, everything, the quality"
+ },
+ {
+  "start": 1175.6,
+  "duration": 2.52,
+  "text": "of the"
+ },
+ {
+  "start": 1177.0,
+  "duration": 4.2,
+  "text": "answers, thought, whatever you want to"
+ },
+ {
+  "start": 1178.12,
+  "duration": 3.08,
+  "text": "call it, gets better and better."
+ }
+]

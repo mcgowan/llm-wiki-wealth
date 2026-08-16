@@ -60,3 +60,4 @@ The channel's summary: hardware's record prints suggest demand may be slowing ju
 - [Markets Don't Often Do THIS...](/topics/markets-don-t-often-do-this-XHSlQ5qHUHA.md) — counterpoint — flagged SanDisk top gives way to 77%-extended mania
 - [Are We Seeing Signs Of The BUBBLE POP?](/topics/are-we-seeing-signs-of-the-bubble-pop-moGXE2tGLeY.md) — outcome — peak-cluster distribution vindicated by SanDisk's July collapse
 - [Smart Money Is Doing It Again? [Sp500, Nasdaq]](/topics/smart-money-is-doing-it-again-sp500-nasdaq-ijBQp104DkE.md) — shared-mechanism — record dark-pool prints clustering at hardware peaks
+- [FX Evolution Scorecard 2026](../../theses/topics/fx-evolution-scorecard-2026.md) — synthesis — this episode is a source for the thesis

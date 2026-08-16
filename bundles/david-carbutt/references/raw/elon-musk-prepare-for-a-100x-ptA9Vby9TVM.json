@@ -1,0 +1,1942 @@
+[
+ {
+  "start": 0.0,
+  "duration": 4.2,
+  "text": "Nvidia just dropped their Alpha Myo"
+ },
+ {
+  "start": 2.28,
+  "duration": 4.0,
+  "text": "self-driving platform and everyone's"
+ },
+ {
+  "start": 4.2,
+  "duration": 4.72,
+  "text": "treating it like some revolutionary"
+ },
+ {
+  "start": 6.28,
+  "duration": 4.72,
+  "text": "breakthrough. But this is Jensen playing"
+ },
+ {
+  "start": 8.92,
+  "duration": 4.8,
+  "text": "catch-up to what Tesla's been building"
+ },
+ {
+  "start": 11.0,
+  "duration": 5.4,
+  "text": "for years. Meanwhile, Peter Diamandis"
+ },
+ {
+  "start": 13.72,
+  "duration": 5.08,
+  "text": "and the Moonshots crew are calling 2026"
+ },
+ {
+  "start": 16.4,
+  "duration": 4.56,
+  "text": "the year autonomous driving becomes real"
+ },
+ {
+  "start": 18.8,
+  "duration": 5.08,
+  "text": "transportation and why the next 12"
+ },
+ {
+  "start": 20.96,
+  "duration": 5.4,
+  "text": "months could fundamentally reshape how"
+ },
+ {
+  "start": 23.88,
+  "duration": 4.68,
+  "text": "millions of Americans get around. Tell"
+ },
+ {
+  "start": 26.36,
+  "duration": 4.56,
+  "text": "me your thoughts about that. You saw"
+ },
+ {
+  "start": 28.56,
+  "duration": 5.04,
+  "text": "those headlines. I mean, does it has it"
+ },
+ {
+  "start": 30.92,
+  "duration": 5.44,
+  "text": "kind of compare and contrast to to Tesla"
+ },
+ {
+  "start": 33.6,
+  "duration": 4.8,
+  "text": "to Waymo prize? Walk me through it."
+ },
+ {
+  "start": 36.36,
+  "duration": 3.68,
+  "text": "So, with regards to Alpha Myo, it's you"
+ },
+ {
+  "start": 38.4,
+  "duration": 3.32,
+  "text": "know, they mentioned it's the reasoning"
+ },
+ {
+  "start": 40.04,
+  "duration": 2.88,
+  "text": "mix added to their self-driving"
+ },
+ {
+  "start": 41.72,
+  "duration": 2.52,
+  "text": "platform. So, you know, you you you"
+ },
+ {
+  "start": 42.92,
+  "duration": 2.4,
+  "text": "traditionally have these"
+ },
+ {
+  "start": 44.24,
+  "duration": 2.64,
+  "text": "there could be some systems that are"
+ },
+ {
+  "start": 45.32,
+  "duration": 2.88,
+  "text": "pretty rudimentary. They're rules-based."
+ },
+ {
+  "start": 46.88,
+  "duration": 3.88,
+  "text": "They kind of simple, but they can't"
+ },
+ {
+  "start": 48.2,
+  "duration": 5.2,
+  "text": "handle complex things. Now,"
+ },
+ {
+  "start": 50.76,
+  "duration": 4.28,
+  "text": "Nvidia's adding this Alpha Myo reasoning"
+ },
+ {
+  "start": 53.4,
+  "duration": 3.4,
+  "text": "to the mix. Basically, what it says what"
+ },
+ {
+  "start": 55.04,
+  "duration": 3.68,
+  "text": "it means is that, you know, you have"
+ },
+ {
+  "start": 56.8,
+  "duration": 3.72,
+  "text": "sensors bringing in input, you have"
+ },
+ {
+  "start": 58.72,
+  "duration": 3.56,
+  "text": "training from the real world and video"
+ },
+ {
+  "start": 60.52,
+  "duration": 3.8,
+  "text": "simulation, things like that that the"
+ },
+ {
+  "start": 62.28,
+  "duration": 4.2,
+  "text": "the system learns. But now, it can also"
+ },
+ {
+  "start": 64.32,
+  "duration": 3.48,
+  "text": "sort of reason to solve a particular"
+ },
+ {
+  "start": 66.48,
+  "duration": 3.36,
+  "text": "problem. Like, for instance, what to do"
+ },
+ {
+  "start": 67.8,
+  "duration": 3.96,
+  "text": "if a if a traffic signal's out. Right,"
+ },
+ {
+  "start": 69.84,
+  "duration": 3.48,
+  "text": "what what now if you've added the Alpha"
+ },
+ {
+  "start": 71.76,
+  "duration": 3.64,
+  "text": "Myo, what it'll do is it'll it'll"
+ },
+ {
+  "start": 73.32,
+  "duration": 3.6,
+  "text": "reason. It'll it'll show text showing"
+ },
+ {
+  "start": 75.4,
+  "duration": 3.48,
+  "text": "you that reasoning like like an LLM"
+ },
+ {
+  "start": 76.92,
+  "duration": 3.32,
+  "text": "would, right? I see that this this light"
+ },
+ {
+  "start": 78.88,
+  "duration": 3.84,
+  "text": "is out. I should probably stop here then"
+ },
+ {
+  "start": 80.24,
+  "duration": 4.0,
+  "text": "then then move proceed cautiously. So,"
+ },
+ {
+  "start": 82.72,
+  "duration": 3.44,
+  "text": "you see that stuff is pretty cool to"
+ },
+ {
+  "start": 84.24,
+  "duration": 4.0,
+  "text": "kind of have the ability to to to see"
+ },
+ {
+  "start": 86.16,
+  "duration": 3.44,
+  "text": "the reasoning of the system now."
+ },
+ {
+  "start": 88.24,
+  "duration": 3.4,
+  "text": "Tesla's a little different. They have an"
+ },
+ {
+  "start": 89.6,
+  "duration": 3.92,
+  "text": "end-to-end neural network. It's all"
+ },
+ {
+  "start": 91.64,
+  "duration": 3.76,
+  "text": "trained on the millions of hours of"
+ },
+ {
+  "start": 93.52,
+  "duration": 3.6,
+  "text": "video that they collect from their"
+ },
+ {
+  "start": 95.4,
+  "duration": 4.24,
+  "text": "drivers. So, the system can just see and"
+ },
+ {
+  "start": 97.12,
+  "duration": 4.84,
+  "text": "react to it. It's a black box, right?"
+ },
+ {
+  "start": 99.64,
+  "duration": 3.8,
+  "text": "So, you can't really see why or how it"
+ },
+ {
+  "start": 101.96,
+  "duration": 3.84,
+  "text": "made a decision. That was a change that"
+ },
+ {
+  "start": 103.44,
+  "duration": 4.64,
+  "text": "Tesla made. Now, Elon Musk said in"
+ },
+ {
+  "start": 105.8,
+  "duration": 4.04,
+  "text": "response to seeing what"
+ },
+ {
+  "start": 108.08,
+  "duration": 3.68,
+  "text": "Nvidia did that they do also have"
+ },
+ {
+  "start": 109.84,
+  "duration": 3.52,
+  "text": "reasoning, but we we can't really check"
+ },
+ {
+  "start": 111.76,
+  "duration": 2.8,
+  "text": "that because we don't have the ability"
+ },
+ {
+  "start": 113.36,
+  "duration": 2.16,
+  "text": "to check in a closed system, right? So,"
+ },
+ {
+  "start": 114.56,
+  "duration": 2.2,
+  "text": "we don't really sure what's going on"
+ },
+ {
+  "start": 115.52,
+  "duration": 2.6,
+  "text": "there, but two different ways to sort"
+ },
+ {
+  "start": 116.76,
+  "duration": 2.92,
+  "text": "of, you know, skin the cat here for"
+ },
+ {
+  "start": 118.12,
+  "duration": 5.48,
+  "text": "self-driving, right? Do you want to have"
+ },
+ {
+  "start": 119.68,
+  "duration": 6.04,
+  "text": "a more like a more less complex a more a"
+ },
+ {
+  "start": 123.6,
+  "duration": 3.52,
+  "text": "quicker and less computational taxing"
+ },
+ {
+  "start": 125.72,
+  "duration": 3.319,
+  "text": "system that potentially Tesla has in"
+ },
+ {
+  "start": 127.12,
+  "duration": 4.32,
+  "text": "place or do you want a more reasoning"
+ },
+ {
+  "start": 129.039,
+  "duration": 4.241,
+  "text": "foundation-based model that is a can can"
+ },
+ {
+  "start": 131.44,
+  "duration": 3.12,
+  "text": "solve those edge cases potentially, but"
+ },
+ {
+  "start": 133.28,
+  "duration": 3.04,
+  "text": "it could also take a lot of"
+ },
+ {
+  "start": 134.56,
+  "duration": 3.68,
+  "text": "computational power, cost a lot more"
+ },
+ {
+  "start": 136.32,
+  "duration": 2.84,
+  "text": "money, need a lot more sensors, etc. I"
+ },
+ {
+  "start": 138.24,
+  "duration": 3.56,
+  "text": "think you know you think you know where"
+ },
+ {
+  "start": 139.16,
+  "duration": 4.2,
+  "text": "this is going, right? It's January again"
+ },
+ {
+  "start": 141.8,
+  "duration": 4.0,
+  "text": "and by now you started making"
+ },
+ {
+  "start": 143.36,
+  "duration": 4.6,
+  "text": "resolutions to make the new year better"
+ },
+ {
+  "start": 145.8,
+  "duration": 4.24,
+  "text": "for you, but the smartest people are"
+ },
+ {
+  "start": 147.96,
+  "duration": 5.72,
+  "text": "already on the road to master that one"
+ },
+ {
+  "start": 150.04,
+  "duration": 6.44,
+  "text": "skill that matters most in 2026,"
+ },
+ {
+  "start": 153.68,
+  "duration": 5.72,
+  "text": "AI. From just a simple text model in"
+ },
+ {
+  "start": 156.48,
+  "duration": 5.72,
+  "text": "2019, AI has evolved to detecting"
+ },
+ {
+  "start": 159.4,
+  "duration": 5.56,
+  "text": "diseases, automating work, and even"
+ },
+ {
+  "start": 162.2,
+  "duration": 4.88,
+  "text": "running tasks in your sleep. And that's"
+ },
+ {
+  "start": 164.96,
+  "duration": 4.88,
+  "text": "why I want to introduce to you the"
+ },
+ {
+  "start": 167.08,
+  "duration": 5.36,
+  "text": "sponsor of this video, Outskill. They"
+ },
+ {
+  "start": 169.84,
+  "duration": 5.28,
+  "text": "are hosting a two-day AI mastermind"
+ },
+ {
+  "start": 172.44,
+  "duration": 5.76,
+  "text": "training session live this Saturday and"
+ },
+ {
+  "start": 175.12,
+  "duration": 5.44,
+  "text": "Sunday, 10:00 a.m. to 7:00 p.m. Eastern"
+ },
+ {
+  "start": 178.2,
+  "duration": 4.36,
+  "text": "on both days. And right now is the"
+ },
+ {
+  "start": 180.56,
+  "duration": 5.56,
+  "text": "perfect moment to join because you can"
+ },
+ {
+  "start": 182.56,
+  "duration": 6.24,
+  "text": "get in absolutely free. This 16-hour AI"
+ },
+ {
+  "start": 186.12,
+  "duration": 5.76,
+  "text": "training has already built 10 million"
+ },
+ {
+  "start": 188.8,
+  "duration": 6.44,
+  "text": "plus AI first professionals worldwide"
+ },
+ {
+  "start": 191.88,
+  "duration": 5.76,
+  "text": "and is rated 4.9 out of five on"
+ },
+ {
+  "start": 195.24,
+  "duration": 5.08,
+  "text": "Trustpilot. This is where you learn how"
+ },
+ {
+  "start": 197.64,
+  "duration": 5.24,
+  "text": "to build AI agents that plan, write,"
+ },
+ {
+  "start": 200.32,
+  "duration": 5.44,
+  "text": "execute, and report for you. Automate"
+ },
+ {
+  "start": 202.88,
+  "duration": 5.76,
+  "text": "workflows that even run while you sleep."
+ },
+ {
+  "start": 205.76,
+  "duration": 4.96,
+  "text": "Use AI to save hours every week and get"
+ },
+ {
+  "start": 208.64,
+  "duration": 4.16,
+  "text": "an unfair advantage at work. Not just"
+ },
+ {
+  "start": 210.72,
+  "duration": 4.8,
+  "text": "that, you'll also learn how to profit"
+ },
+ {
+  "start": 212.8,
+  "duration": 5.12,
+  "text": "from these skills. Seats are limited."
+ },
+ {
+  "start": 215.52,
+  "duration": 3.72,
+  "text": "Use the link in the description to join."
+ },
+ {
+  "start": 217.92,
+  "duration": 2.92,
+  "text": "Well, let me ask you I mean, what what"
+ },
+ {
+  "start": 219.24,
+  "duration": 3.28,
+  "text": "is you think you saw there? What is"
+ },
+ {
+  "start": 220.84,
+  "duration": 3.84,
+  "text": "Jensen's end game ultimately? I mean,"
+ },
+ {
+  "start": 222.52,
+  "duration": 4.2,
+  "text": "you would you expect okay, he launches"
+ },
+ {
+  "start": 224.68,
+  "duration": 3.76,
+  "text": "his own robotaxi or no, he sells this"
+ },
+ {
+  "start": 226.72,
+  "duration": 3.16,
+  "text": "tech to others?"
+ },
+ {
+  "start": 228.44,
+  "duration": 3.28,
+  "text": "I don't think so. I mean, I think a big"
+ },
+ {
+  "start": 229.88,
+  "duration": 3.28,
+  "text": "part of this is what people are are are"
+ },
+ {
+  "start": 231.72,
+  "duration": 3.52,
+  "text": "excited about is that it's open source,"
+ },
+ {
+  "start": 233.16,
+  "duration": 3.68,
+  "text": "right? All the all the models, all the"
+ },
+ {
+  "start": 235.24,
+  "duration": 3.12,
+  "text": "information's all on GitHub. You can see"
+ },
+ {
+  "start": 236.84,
+  "duration": 2.48,
+  "text": "it. You can actually tinker with it. You"
+ },
+ {
+  "start": 238.36,
+  "duration": 1.88,
+  "text": "can you and I can actually tinker with"
+ },
+ {
+  "start": 239.32,
+  "duration": 2.64,
+  "text": "it right now if you wanted to, right?"
+ },
+ {
+  "start": 240.24,
+  "duration": 3.16,
+  "text": "But that's still, you know, it it still"
+ },
+ {
+  "start": 241.96,
+  "duration": 3.04,
+  "text": "needs to be deployed in the real world"
+ },
+ {
+  "start": 243.4,
+  "duration": 3.6,
+  "text": "and I think that's why he wants to have"
+ },
+ {
+  "start": 245.0,
+  "duration": 2.92,
+  "text": "partners like like Mercedes, which is"
+ },
+ {
+  "start": 247.0,
+  "duration": 4.04,
+  "text": "the first car that's going to get the"
+ },
+ {
+  "start": 247.92,
+  "duration": 4.64,
+  "text": "full Alpha Myo stack in it, right? You"
+ },
+ {
+  "start": 251.04,
+  "duration": 3.16,
+  "text": "have GM, you have Hyundai that are going"
+ },
+ {
+  "start": 252.56,
+  "duration": 2.72,
+  "text": "to use Nvidia's chips, right? So, they'd"
+ },
+ {
+  "start": 254.2,
+  "duration": 3.52,
+  "text": "rather just build the chips and the"
+ },
+ {
+  "start": 255.28,
+  "duration": 4.04,
+  "text": "modules, make money off that, have your"
+ },
+ {
+  "start": 257.72,
+  "duration": 3.56,
+  "text": "have your companies like Mercedes, GM,"
+ },
+ {
+  "start": 259.32,
+  "duration": 3.4,
+  "text": "and Hyundai implement it. And you"
+ },
+ {
+  "start": 261.28,
+  "duration": 3.16,
+  "text": "mentioned robotaxis, even a Uber and"
+ },
+ {
+  "start": 262.72,
+  "duration": 3.6,
+  "text": "Uber and Lucid"
+ },
+ {
+  "start": 264.44,
+  "duration": 3.12,
+  "text": "are partners with Nvidia and they're"
+ },
+ {
+  "start": 266.32,
+  "duration": 3.52,
+  "text": "going to be doing a you know, a"
+ },
+ {
+  "start": 267.56,
+  "duration": 4.2,
+  "text": "20,000-unit robotaxi business that's"
+ },
+ {
+  "start": 269.84,
+  "duration": 3.76,
+  "text": "being powered by Nvidia chips. So, I"
+ },
+ {
+  "start": 271.76,
+  "duration": 3.04,
+  "text": "think if you're Jensen, you like the"
+ },
+ {
+  "start": 273.6,
+  "duration": 3.28,
+  "text": "ability to just keep cranking out the"
+ },
+ {
+  "start": 274.8,
+  "duration": 3.72,
+  "text": "chips and the modules and not get into"
+ },
+ {
+  "start": 276.88,
+  "duration": 4.16,
+  "text": "the business of running a robotaxi"
+ },
+ {
+  "start": 278.52,
+  "duration": 4.4,
+  "text": "company, for instance. Nvidia leaving"
+ },
+ {
+  "start": 281.04,
+  "duration": 3.84,
+  "text": "Alpha Myo isn't them leading the"
+ },
+ {
+  "start": 282.92,
+  "duration": 4.36,
+  "text": "autonomous revolution. It's them"
+ },
+ {
+  "start": 284.88,
+  "duration": 4.92,
+  "text": "acknowledging that Tesla was right all"
+ },
+ {
+  "start": 287.28,
+  "duration": 5.12,
+  "text": "along and now everyone else needs a way"
+ },
+ {
+  "start": 289.8,
+  "duration": 4.84,
+  "text": "to catch up. So, let's be clear about"
+ },
+ {
+  "start": 292.4,
+  "duration": 4.44,
+  "text": "what's actually happening here. Nvidia"
+ },
+ {
+  "start": 294.64,
+  "duration": 3.96,
+  "text": "is building a product for car companies"
+ },
+ {
+  "start": 296.84,
+  "duration": 4.0,
+  "text": "that spent the last decade telling"
+ },
+ {
+  "start": 298.6,
+  "duration": 5.0,
+  "text": "everyone autonomous driving was a"
+ },
+ {
+  "start": 300.84,
+  "duration": 4.88,
+  "text": "fantasy. Remember all those legacy auto"
+ },
+ {
+  "start": 303.6,
+  "duration": 4.44,
+  "text": "executives saying full self-driving was"
+ },
+ {
+  "start": 305.72,
+  "duration": 5.12,
+  "text": "20 years away, that Tesla was"
+ },
+ {
+  "start": 308.04,
+  "duration": 6.04,
+  "text": "overpromising? Now, suddenly Mercedes"
+ },
+ {
+  "start": 310.84,
+  "duration": 5.44,
+  "text": "needs Alpha Myo, GM needs Nvidia chips,"
+ },
+ {
+  "start": 314.08,
+  "duration": 5.2,
+  "text": "and everyone's scrambling to catch up to"
+ },
+ {
+  "start": 316.28,
+  "duration": 5.24,
+  "text": "a company they dismissed as a niche EV"
+ },
+ {
+  "start": 319.28,
+  "duration": 4.6,
+  "text": "maker. Jensen's in the business of"
+ },
+ {
+  "start": 321.52,
+  "duration": 4.68,
+  "text": "selling lifeboats to companies that"
+ },
+ {
+  "start": 323.88,
+  "duration": 4.68,
+  "text": "missed the boat. The data gap is the"
+ },
+ {
+  "start": 326.2,
+  "duration": 4.88,
+  "text": "part nobody wants to talk about. Tesla"
+ },
+ {
+  "start": 328.56,
+  "duration": 4.64,
+  "text": "has 7 billion miles of FSD data"
+ },
+ {
+  "start": 331.08,
+  "duration": 4.64,
+  "text": "collected from their fleets. That's"
+ },
+ {
+  "start": 333.2,
+  "duration": 5.12,
+  "text": "actual driving behavior captured from"
+ },
+ {
+  "start": 335.72,
+  "duration": 5.4,
+  "text": "millions of vehicles operating in every"
+ },
+ {
+  "start": 338.32,
+  "duration": 5.28,
+  "text": "conceivable condition. Snow, rain,"
+ },
+ {
+  "start": 341.12,
+  "duration": 5.0,
+  "text": "construction zones, weird intersections,"
+ },
+ {
+  "start": 343.6,
+  "duration": 5.2,
+  "text": "pedestrians doing unpredictable things."
+ },
+ {
+  "start": 346.12,
+  "duration": 4.64,
+  "text": "Every edge case you can imagine, Tesla's"
+ },
+ {
+  "start": 348.8,
+  "duration": 4.16,
+  "text": "neural network has probably seen"
+ },
+ {
+  "start": 350.76,
+  "duration": 4.16,
+  "text": "thousands of examples. Mercedes is"
+ },
+ {
+  "start": 352.96,
+  "duration": 4.8,
+  "text": "launching their Alpha Myo vehicle in"
+ },
+ {
+  "start": 354.92,
+  "duration": 5.12,
+  "text": "2026. How many miles of training data"
+ },
+ {
+  "start": 357.76,
+  "duration": 4.72,
+  "text": "will they have? A tiny fraction of what"
+ },
+ {
+  "start": 360.04,
+  "duration": 4.4,
+  "text": "Tesla's been accumulating for years."
+ },
+ {
+  "start": 362.48,
+  "duration": 4.72,
+  "text": "This is why the approach matters so"
+ },
+ {
+  "start": 364.44,
+  "duration": 5.16,
+  "text": "much. Alpha Myo uses reasoning layers to"
+ },
+ {
+  "start": 367.2,
+  "duration": 4.48,
+  "text": "think through novel situations. That"
+ },
+ {
+  "start": 369.6,
+  "duration": 4.88,
+  "text": "sounds impressive until you realize it's"
+ },
+ {
+  "start": 371.68,
+  "duration": 4.68,
+  "text": "a workaround for not having enough data."
+ },
+ {
+  "start": 374.48,
+  "duration": 4.4,
+  "text": "If you've seen a million examples of"
+ },
+ {
+  "start": 376.36,
+  "duration": 4.56,
+  "text": "humans navigating broken traffic lights,"
+ },
+ {
+  "start": 378.88,
+  "duration": 3.76,
+  "text": "you don't need to reason through it."
+ },
+ {
+  "start": 380.92,
+  "duration": 4.04,
+  "text": "Your neural network just knows what to"
+ },
+ {
+  "start": 382.64,
+  "duration": 4.84,
+  "text": "do because it's pattern matched against"
+ },
+ {
+  "start": 384.96,
+  "duration": 5.16,
+  "text": "real-world behavior. Tesla's end-to-end"
+ },
+ {
+  "start": 387.48,
+  "duration": 4.88,
+  "text": "system learns from watching how humans"
+ },
+ {
+  "start": 390.12,
+  "duration": 4.4,
+  "text": "actually drive. The real story here is"
+ },
+ {
+  "start": 392.36,
+  "duration": 4.52,
+  "text": "validation. Five years ago, the"
+ },
+ {
+  "start": 394.52,
+  "duration": 4.92,
+  "text": "consensus view was that Tesla's"
+ },
+ {
+  "start": 396.88,
+  "duration": 5.8,
+  "text": "vision-only approach was reckless, that"
+ },
+ {
+  "start": 399.44,
+  "duration": 6.72,
+  "text": "you need lidar, HD maps, and geofenced"
+ },
+ {
+  "start": 402.68,
+  "duration": 5.52,
+  "text": "operating areas to do autonomous safely."
+ },
+ {
+  "start": 406.16,
+  "duration": 4.28,
+  "text": "Now, Nvidia's biggest partners are"
+ },
+ {
+  "start": 408.2,
+  "duration": 4.16,
+  "text": "rushing to build autonomous systems and"
+ },
+ {
+  "start": 410.44,
+  "duration": 4.2,
+  "text": "the entire industry has shifted towards"
+ },
+ {
+  "start": 412.36,
+  "duration": 4.24,
+  "text": "the approach Tesla pioneered. Jensen's"
+ },
+ {
+  "start": 414.64,
+  "duration": 4.08,
+  "text": "making good money selling infrastructure"
+ },
+ {
+  "start": 416.6,
+  "duration": 4.56,
+  "text": "to the late arrivals, but the fact that"
+ },
+ {
+  "start": 418.72,
+  "duration": 4.0,
+  "text": "legacy automakers are suddenly desperate"
+ },
+ {
+  "start": 421.16,
+  "duration": 4.0,
+  "text": "for autonomy solutions tells you"
+ },
+ {
+  "start": 422.72,
+  "duration": 4.76,
+  "text": "everything about who was right about the"
+ },
+ {
+  "start": 425.16,
+  "duration": 4.2,
+  "text": "future of transportation. So, Nvidia's"
+ },
+ {
+  "start": 427.48,
+  "duration": 4.04,
+  "text": "building the catch-up gear for everyone"
+ },
+ {
+  "start": 429.36,
+  "duration": 4.04,
+  "text": "who dismissed Tesla's autonomy vision,"
+ },
+ {
+  "start": 431.52,
+  "duration": 4.36,
+  "text": "but what does the actual deployment"
+ },
+ {
+  "start": 433.4,
+  "duration": 4.44,
+  "text": "timeline look like? Peter Diamandis and"
+ },
+ {
+  "start": 435.88,
+  "duration": 4.4,
+  "text": "the Moonshot crew have some thoughts on"
+ },
+ {
+  "start": 437.84,
+  "duration": 4.76,
+  "text": "when this stops being a tech demo and"
+ },
+ {
+  "start": 440.28,
+  "duration": 3.92,
+  "text": "starts being real transportation. All"
+ },
+ {
+  "start": 442.6,
+  "duration": 3.8,
+  "text": "right,"
+ },
+ {
+  "start": 444.2,
+  "duration": 5.16,
+  "text": "Our next topic here, robots just crossed"
+ },
+ {
+  "start": 446.4,
+  "duration": 5.56,
+  "text": "the line from demos to deployment"
+ },
+ {
+  "start": 449.36,
+  "duration": 6.04,
+  "text": "and there's a lot going on."
+ },
+ {
+  "start": 451.96,
+  "duration": 5.92,
+  "text": "Let me hit with robots in cars first."
+ },
+ {
+  "start": 455.4,
+  "duration": 4.44,
+  "text": "So, Elon's projection that FSD will be"
+ },
+ {
+  "start": 457.88,
+  "duration": 4.32,
+  "text": "100 times safer than humans in five"
+ },
+ {
+  "start": 459.84,
+  "duration": 4.04,
+  "text": "years. I love this image here that I"
+ },
+ {
+  "start": 462.2,
+  "duration": 3.2,
+  "text": "grabbed off the internet."
+ },
+ {
+  "start": 463.88,
+  "duration": 2.88,
+  "text": "It's a billboard for those of you who"
+ },
+ {
+  "start": 465.4,
+  "duration": 3.92,
+  "text": "are listening and it says a car's"
+ },
+ {
+  "start": 466.76,
+  "duration": 4.16,
+  "text": "weakest part is the nut holding the"
+ },
+ {
+  "start": 469.32,
+  "duration": 3.2,
+  "text": "steering wheel. I love that."
+ },
+ {
+  "start": 470.92,
+  "duration": 4.56,
+  "text": ">> That is awesome."
+ },
+ {
+  "start": 472.52,
+  "duration": 5.96,
+  "text": "So, I mean, listen, FSD for those of you"
+ },
+ {
+  "start": 475.48,
+  "duration": 5.28,
+  "text": "who have a Tesla, right? Version 14.2.2,"
+ },
+ {
+  "start": 478.48,
+  "duration": 5.2,
+  "text": "that's out I think is the latest, is"
+ },
+ {
+  "start": 480.76,
+  "duration": 5.6,
+  "text": "amazing. I'll take you point to point."
+ },
+ {
+  "start": 483.68,
+  "duration": 5.56,
+  "text": "The other article here is Tesla's FSD"
+ },
+ {
+  "start": 486.36,
+  "duration": 6.0,
+  "text": "completed a 2,732-mile"
+ },
+ {
+  "start": 489.24,
+  "duration": 5.36,
+  "text": "US coast-to-coast in two days with no"
+ },
+ {
+  "start": 492.36,
+  "duration": 3.64,
+  "text": "interruptions, no touching of the wheel."
+ },
+ {
+  "start": 494.6,
+  "duration": 3.68,
+  "text": "But I know Selene, you did a similar"
+ },
+ {
+  "start": 496.0,
+  "duration": 3.84,
+  "text": "situation going from uh Yeah, so back in"
+ },
+ {
+  "start": 498.28,
+  "duration": 4.76,
+  "text": "2016"
+ },
+ {
+  "start": 499.84,
+  "duration": 5.52,
+  "text": "and 2017 and 2018, I did four trips from"
+ },
+ {
+  "start": 503.04,
+  "duration": 4.32,
+  "text": "Miami to Toronto and back. Yeah. And I"
+ },
+ {
+  "start": 505.36,
+  "duration": 4.84,
+  "text": "would get in the car, hit the autonomous"
+ },
+ {
+  "start": 507.36,
+  "duration": 5.28,
+  "text": "driving. This is basic autopilot. And it"
+ },
+ {
+  "start": 510.2,
+  "duration": 4.279,
+  "text": "would carry me across the country 80% of"
+ },
+ {
+  "start": 512.64,
+  "duration": 4.92,
+  "text": "the time by itself."
+ },
+ {
+  "start": 514.479,
+  "duration": 5.401,
+  "text": "And what blew my mind back then was I'm"
+ },
+ {
+  "start": 517.56,
+  "duration": 5.08,
+  "text": "in century in a first-class train cabin"
+ },
+ {
+  "start": 519.88,
+  "duration": 4.52,
+  "text": "and it's 80% driving itself."
+ },
+ {
+  "start": 522.64,
+  "duration": 3.36,
+  "text": "And because of the promotion I had when"
+ },
+ {
+  "start": 524.4,
+  "duration": 4.92,
+  "text": "I got the car, the charging stations"
+ },
+ {
+  "start": 526.0,
+  "duration": 5.24,
+  "text": "were free. The entire trip of 2,500 km"
+ },
+ {
+  "start": 529.32,
+  "duration": 4.64,
+  "text": "cost me zero. Yes."
+ },
+ {
+  "start": 531.24,
+  "duration": 4.84,
+  "text": ">> Zero cognitive and zero financial."
+ },
+ {
+  "start": 533.96,
+  "duration": 4.68,
+  "text": "Here's what's also going on in the"
+ },
+ {
+  "start": 536.08,
+  "duration": 3.88,
+  "text": "autonomous space. We've got Zoox on the"
+ },
+ {
+  "start": 538.64,
+  "duration": 4.0,
+  "text": "road."
+ },
+ {
+  "start": 539.96,
+  "duration": 5.0,
+  "text": "We have Waymo, you know, increasing"
+ },
+ {
+  "start": 542.64,
+  "duration": 5.36,
+  "text": "their footprint. And this is at CES."
+ },
+ {
+  "start": 544.96,
+  "duration": 5.32,
+  "text": "They announced yesterday in fact that"
+ },
+ {
+  "start": 548.0,
+  "duration": 4.72,
+  "text": "Lucid, Neuro, and Uber unveiled their"
+ },
+ {
+  "start": 550.28,
+  "duration": 3.84,
+  "text": "global robotaxi fleet. So, it's a"
+ },
+ {
+  "start": 552.72,
+  "duration": 4.12,
+  "text": "beautiful car if you're looking at it"
+ },
+ {
+  "start": 554.12,
+  "duration": 5.76,
+  "text": "here. You know, Lucid's had difficulty"
+ },
+ {
+  "start": 556.84,
+  "duration": 5.68,
+  "text": "finding its place in the electric,"
+ },
+ {
+  "start": 559.88,
+  "duration": 4.52,
+  "text": "you know, automotive industry. But this"
+ },
+ {
+  "start": 562.52,
+  "duration": 3.2,
+  "text": "partnership could be massive for it. So,"
+ },
+ {
+  "start": 564.4,
+  "duration": 3.76,
+  "text": "they're going to be"
+ },
+ {
+  "start": 565.72,
+  "duration": 3.56,
+  "text": "deploying this in late 2026 in the Bay"
+ },
+ {
+  "start": 568.16,
+  "duration": 3.28,
+  "text": "Area."
+ },
+ {
+  "start": 569.28,
+  "duration": 4.24,
+  "text": "And it's a beautiful design and they're"
+ },
+ {
+  "start": 571.44,
+  "duration": 4.0,
+  "text": "really focused on what they call luxury"
+ },
+ {
+  "start": 573.52,
+  "duration": 4.12,
+  "text": "market, premium market. And they're"
+ },
+ {
+  "start": 575.44,
+  "duration": 4.72,
+  "text": "pricing it close to Uber Black versus"
+ },
+ {
+  "start": 577.64,
+  "duration": 4.56,
+  "text": "Uber X. So,"
+ },
+ {
+  "start": 580.16,
+  "duration": 4.6,
+  "text": "anyway, a lot going on this field. At"
+ },
+ {
+  "start": 582.2,
+  "duration": 5.84,
+  "text": "the same time, we've got"
+ },
+ {
+  "start": 584.76,
+  "duration": 7.0,
+  "text": "we've got Tesla deploying its cybercabs"
+ },
+ {
+  "start": 588.04,
+  "duration": 5.36,
+  "text": "in Austin. And uh"
+ },
+ {
+  "start": 591.76,
+  "duration": 2.68,
+  "text": "Can I channel Alex for a second?"
+ },
+ {
+  "start": 593.4,
+  "duration": 3.12,
+  "text": ">> Yeah."
+ },
+ {
+  "start": 594.44,
+  "duration": 2.84,
+  "text": "Driving is the first mass skill to be"
+ },
+ {
+  "start": 596.52,
+  "duration": 1.88,
+  "text": "obsoleted."
+ },
+ {
+  "start": 597.28,
+  "duration": 1.92,
+  "text": ">> Yeah."
+ },
+ {
+  "start": 598.4,
+  "duration": 2.96,
+  "text": "I I I"
+ },
+ {
+  "start": 599.2,
+  "duration": 4.64,
+  "text": "Alex will channel Alex and say for many"
+ },
+ {
+  "start": 601.36,
+  "duration": 4.68,
+  "text": "people I would predict that the first"
+ },
+ {
+  "start": 603.84,
+  "duration": 4.6,
+  "text": "general purpose robot most Americans"
+ },
+ {
+  "start": 606.04,
+  "duration": 4.72,
+  "text": "will ever encounter will be a robo taxi."
+ },
+ {
+  "start": 608.44,
+  "duration": 4.96,
+  "text": "I I think history will look back at at"
+ },
+ {
+  "start": 610.76,
+  "duration": 4.56,
+  "text": "this decade the the the soaring 20s if"
+ },
+ {
+  "start": 613.4,
+  "duration": 4.12,
+  "text": "you will and say this was a seminal"
+ },
+ {
+  "start": 615.32,
+  "duration": 4.0,
+  "text": "moment in time when we saw the first"
+ },
+ {
+  "start": 617.52,
+  "duration": 3.96,
+  "text": "it's it's like the the first"
+ },
+ {
+  "start": 619.32,
+  "duration": 3.12,
+  "text": "transatlantic railway. We saw the first"
+ },
+ {
+  "start": 621.48,
+  "duration": 2.8,
+  "text": "trans"
+ },
+ {
+  "start": 622.44,
+  "duration": 3.6,
+  "text": "transcontinental railway rather. We we"
+ },
+ {
+  "start": 624.28,
+  "duration": 3.96,
+  "text": "saw the first transcontinental"
+ },
+ {
+  "start": 626.04,
+  "duration": 3.36,
+  "text": "autonomous drive with no interventions"
+ },
+ {
+  "start": 628.24,
+  "duration": 3.92,
+  "text": "and we're going to see much more of"
+ },
+ {
+  "start": 629.4,
+  "duration": 4.48,
+  "text": "that. I can't wait for the autonomous"
+ },
+ {
+  "start": 632.16,
+  "duration": 4.84,
+  "text": "electric vehicles to come out that have"
+ },
+ {
+  "start": 633.88,
+  "duration": 4.8,
+  "text": "beds in the back. So if I'm in Las Vegas"
+ },
+ {
+  "start": 637.0,
+  "duration": 3.08,
+  "text": "you know at 3:00 a.m. it's instead of"
+ },
+ {
+  "start": 638.68,
+  "duration": 3.6,
+  "text": "going to the hotel room and getting a"
+ },
+ {
+  "start": 640.08,
+  "duration": 4.56,
+  "text": "flight in the morning back to LA. I just"
+ },
+ {
+  "start": 642.28,
+  "duration": 5.08,
+  "text": "hop in one of these and they drive me"
+ },
+ {
+  "start": 644.64,
+  "duration": 5.2,
+  "text": "while I sleep back to my door. The robo"
+ },
+ {
+  "start": 647.36,
+  "duration": 4.68,
+  "text": "taxi market is about to fragment in two"
+ },
+ {
+  "start": 649.84,
+  "duration": 4.28,
+  "text": "distinct tiers and the winners will be"
+ },
+ {
+  "start": 652.04,
+  "duration": 4.48,
+  "text": "determined by cost structure and"
+ },
+ {
+  "start": 654.12,
+  "duration": 4.72,
+  "text": "infrastructure not just who has the best"
+ },
+ {
+  "start": 656.52,
+  "duration": 4.84,
+  "text": "software. Peter mentioned a Lucid and"
+ },
+ {
+  "start": 658.84,
+  "duration": 4.999,
+  "text": "Uber's robo taxi partnership targeting"
+ },
+ {
+  "start": 661.36,
+  "duration": 5.479,
+  "text": "the premium market pricing closer to"
+ },
+ {
+  "start": 663.839,
+  "duration": 5.761,
+  "text": "Uber black than Uber X. Meanwhile"
+ },
+ {
+  "start": 666.839,
+  "duration": 5.521,
+  "text": "Tesla's pushing towards unsupervised FSD"
+ },
+ {
+  "start": 669.6,
+  "duration": 4.84,
+  "text": "with 10 million capable vehicles already"
+ },
+ {
+  "start": 672.36,
+  "duration": 3.84,
+  "text": "on roads. So there's a really"
+ },
+ {
+  "start": 674.44,
+  "duration": 4.399,
+  "text": "interesting market segmentation"
+ },
+ {
+  "start": 676.2,
+  "duration": 4.52,
+  "text": "happening here. Lucid and Uber are"
+ },
+ {
+  "start": 678.839,
+  "duration": 3.641,
+  "text": "explicitly going after the premium"
+ },
+ {
+  "start": 680.72,
+  "duration": 4.24,
+  "text": "segment. They're building beautiful"
+ },
+ {
+  "start": 682.48,
+  "duration": 4.72,
+  "text": "vehicles with luxury interiors pricing"
+ },
+ {
+  "start": 684.96,
+  "duration": 4.16,
+  "text": "them at Uber black rates. That's a real"
+ },
+ {
+  "start": 687.2,
+  "duration": 4.44,
+  "text": "business plenty of people will pay"
+ },
+ {
+  "start": 689.12,
+  "duration": 4.84,
+  "text": "premium for a nicer experience"
+ },
+ {
+  "start": 691.64,
+  "duration": 3.8,
+  "text": "especially in markets like San Francisco"
+ },
+ {
+  "start": 693.96,
+  "duration": 3.0,
+  "text": "where Uber black already does"
+ },
+ {
+  "start": 695.44,
+  "duration": 3.68,
+  "text": "significant volume. But it's not going"
+ },
+ {
+  "start": 696.96,
+  "duration": 3.84,
+  "text": "to replace a mass transportation. It's"
+ },
+ {
+  "start": 699.12,
+  "duration": 3.88,
+  "text": "going to serve the slice of the market"
+ },
+ {
+  "start": 700.8,
+  "duration": 3.84,
+  "text": "that already pays more for comfort. The"
+ },
+ {
+  "start": 703.0,
+  "duration": 4.48,
+  "text": "economics tells you everything about"
+ },
+ {
+  "start": 704.64,
+  "duration": 5.4,
+  "text": "competitive positioning. Waymo and these"
+ },
+ {
+  "start": 707.48,
+  "duration": 4.28,
+  "text": "premium robo taxi services are operating"
+ },
+ {
+  "start": 710.04,
+  "duration": 3.64,
+  "text": "at roughly a dollar per mile in"
+ },
+ {
+  "start": 711.76,
+  "duration": 4.079,
+  "text": "operational costs. That includes the"
+ },
+ {
+  "start": 713.68,
+  "duration": 4.72,
+  "text": "expensive sensor arrays the high-end"
+ },
+ {
+  "start": 715.839,
+  "duration": 4.161,
+  "text": "compute the remote monitoring staff all"
+ },
+ {
+  "start": 718.4,
+  "duration": 4.12,
+  "text": "the infrastructure required to run a"
+ },
+ {
+  "start": 720.0,
+  "duration": 4.12,
+  "text": "small fleet in geofenced areas. Tesla's"
+ },
+ {
+  "start": 722.52,
+  "duration": 4.04,
+  "text": "Model Ys are predicted to be able to"
+ },
+ {
+  "start": 724.12,
+  "duration": 4.84,
+  "text": "operate at around 50 cent per mile. The"
+ },
+ {
+  "start": 726.56,
+  "duration": 5.36,
+  "text": "cyber cab when it hits production could"
+ },
+ {
+  "start": 728.96,
+  "duration": 4.56,
+  "text": "be as low as 30 or even 20 cents per"
+ },
+ {
+  "start": 731.92,
+  "duration": 5.88,
+  "text": "mile. That's the difference between a"
+ },
+ {
+  "start": 733.52,
+  "duration": 6.6,
+  "text": "$32 ride downtown and a $15 ride. At"
+ },
+ {
+  "start": 737.8,
+  "duration": 4.4,
+  "text": "scale that cost gap becomes"
+ },
+ {
+  "start": 740.12,
+  "duration": 4.28,
+  "text": "insurmountable. The comparison to the"
+ },
+ {
+  "start": 742.2,
+  "duration": 4.0,
+  "text": "transcontinental railway is actually"
+ },
+ {
+  "start": 744.4,
+  "duration": 3.72,
+  "text": "pretty spot on here. We're talking about"
+ },
+ {
+  "start": 746.2,
+  "duration": 3.639,
+  "text": "restructuring how hundreds of millions"
+ },
+ {
+  "start": 748.12,
+  "duration": 4.2,
+  "text": "of people move through their daily"
+ },
+ {
+  "start": 749.839,
+  "duration": 4.841,
+  "text": "lives. Right now transportation is the"
+ },
+ {
+  "start": 752.32,
+  "duration": 4.64,
+  "text": "second largest household expense after"
+ },
+ {
+  "start": 754.68,
+  "duration": 6.12,
+  "text": "housing for most Americans. The average"
+ },
+ {
+  "start": 756.96,
+  "duration": 6.24,
+  "text": "person spends over $10,000 per year on"
+ },
+ {
+  "start": 760.8,
+  "duration": 4.16,
+  "text": "car ownership payments insurance fuel"
+ },
+ {
+  "start": 763.2,
+  "duration": 4.12,
+  "text": "maintenance. If you can replace that"
+ },
+ {
+  "start": 764.96,
+  "duration": 4.64,
+  "text": "with a on-demand robo taxi service that"
+ },
+ {
+  "start": 767.32,
+  "duration": 4.0,
+  "text": "costs less than owning a vehicle you're"
+ },
+ {
+  "start": 769.6,
+  "duration": 4.4,
+  "text": "fundamentally changing household"
+ },
+ {
+  "start": 771.32,
+  "duration": 4.92,
+  "text": "economics. This is a total paradigm"
+ },
+ {
+  "start": 774.0,
+  "duration": 3.96,
+  "text": "shift. The next 12 to 18 months will"
+ },
+ {
+  "start": 776.24,
+  "duration": 4.599,
+  "text": "tell us a lot. Tesla is targeting"
+ },
+ {
+  "start": 777.96,
+  "duration": 5.04,
+  "text": "unsupervised FSD in Austin with some"
+ },
+ {
+  "start": 780.839,
+  "duration": 3.681,
+  "text": "empty seat robo taxis already driving"
+ },
+ {
+  "start": 783.0,
+  "duration": 3.6,
+  "text": "around Austin. They've been floating"
+ },
+ {
+  "start": 784.52,
+  "duration": 4.44,
+  "text": "around since last month. They're moving"
+ },
+ {
+  "start": 786.6,
+  "duration": 4.68,
+  "text": "from supervised autonomy to a genuinely"
+ },
+ {
+  "start": 788.96,
+  "duration": 4.8,
+  "text": "driverless operation. Waymo is expanding"
+ },
+ {
+  "start": 791.28,
+  "duration": 5.48,
+  "text": "to Miami and other cities. Lucid and"
+ },
+ {
+  "start": 793.76,
+  "duration": 4.84,
+  "text": "Uber launch in late 2026 in the Bay"
+ },
+ {
+  "start": 796.76,
+  "duration": 4.24,
+  "text": "Area. We're about to see whether the"
+ },
+ {
+  "start": 798.6,
+  "duration": 4.64,
+  "text": "technology actually works at scale and"
+ },
+ {
+  "start": 801.0,
+  "duration": 4.36,
+  "text": "whether consumers are ready to trust it."
+ },
+ {
+  "start": 803.24,
+  "duration": 4.32,
+  "text": "My sense is that once people experience"
+ },
+ {
+  "start": 805.36,
+  "duration": 4.4,
+  "text": "truly hands-free transportation where"
+ },
+ {
+  "start": 807.56,
+  "duration": 3.68,
+  "text": "you can sleep work watch content while"
+ },
+ {
+  "start": 809.76,
+  "duration": 3.92,
+  "text": "traveling it's going to be very"
+ },
+ {
+  "start": 811.24,
+  "duration": 5.04,
+  "text": "difficult to go back to staring at brake"
+ },
+ {
+  "start": 813.68,
+  "duration": 4.24,
+  "text": "lights for an hour each way. If you"
+ },
+ {
+  "start": 816.28,
+  "duration": 4.16,
+  "text": "found this video value and you got this"
+ },
+ {
+  "start": 817.92,
+  "duration": 4.44,
+  "text": "far why not consider hitting subscribe."
+ },
+ {
+  "start": 820.44,
+  "duration": 4.28,
+  "text": "I'm really trying to get to that 50k"
+ },
+ {
+  "start": 822.36,
+  "duration": 4.16,
+  "text": "mark. Cheers. YouTube isn't just"
+ },
+ {
+  "start": 824.72,
+  "duration": 3.88,
+  "text": "entertainment. It's one of the best"
+ },
+ {
+  "start": 826.52,
+  "duration": 4.24,
+  "text": "client acquisition tools because it"
+ },
+ {
+  "start": 828.6,
+  "duration": 4.0,
+  "text": "builds trust at scale. We've helped"
+ },
+ {
+  "start": 830.76,
+  "duration": 4.48,
+  "text": "businesses grow from scratch to a"
+ },
+ {
+  "start": 832.6,
+  "duration": 4.52,
+  "text": "$100,000 a month just by launching them"
+ },
+ {
+  "start": 835.24,
+  "duration": 3.92,
+  "text": "a YouTube channel. Book a call with me"
+ },
+ {
+  "start": 837.12,
+  "duration": 5.4,
+  "text": "below and let's see how YouTube could"
+ },
+ {
+  "start": 839.16,
+  "duration": 3.36,
+  "text": "help your business scale."
+ }
+]

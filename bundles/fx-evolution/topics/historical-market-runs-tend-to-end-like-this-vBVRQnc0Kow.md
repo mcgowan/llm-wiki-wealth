@@ -60,3 +60,6 @@ The channel expects extreme volatility into the Mag Seven earnings week, with ma
 - [This Has Only Happened 4 Times….](/topics/this-has-only-happened-4-times-DfUkHAOqUb8.md) — continuation — streak extremes become fourth-ever semiconductor RSI above 80
 - [Smart Money Is Doing It Again? [Sp500, Nasdaq]](/topics/smart-money-is-doing-it-again-sp500-nasdaq-ijBQp104DkE.md) — shared-mechanism — record semiconductor dark pools printing at the highs
 - [Wall Streets Favourite Stocks Enter Bear Markets…](/topics/wall-streets-favourite-stocks-enter-bear-markets-YbLJ-ZielHA.md) — outcome — the distributed semiconductor trade lands in 30%+ bear markets
+- [The AI Hardware Cycle Top Watch](../../theses/topics/ai-hardware-cycle-2026.md) — synthesis — this episode is a source for the thesis
+- [The Debt-Fueled Bull (2026)](../../theses/topics/debt-fueled-bull-mid-2026.md) — synthesis — this episode is a source for the thesis
+- [Leverage Flush Mechanics](../../theses/topics/leverage-flush-mechanics.md) — synthesis — this episode is a source for the thesis

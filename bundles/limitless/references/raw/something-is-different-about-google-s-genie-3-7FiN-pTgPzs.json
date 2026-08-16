@@ -1,0 +1,3232 @@
+[
+ {
+  "start": 0.0,
+  "duration": 3.48,
+  "text": "Google just released something that I"
+ },
+ {
+  "start": 1.72,
+  "duration": 4.68,
+  "text": "think may be more important [music] to"
+ },
+ {
+  "start": 3.48,
+  "duration": 4.48,
+  "text": "creating AGI than Chat GPT was itself."
+ },
+ {
+  "start": 6.4,
+  "duration": 3.68,
+  "text": "They released an AI that doesn't project"
+ },
+ {
+  "start": 7.96,
+  "duration": 3.64,
+  "text": "text, [music] it simulates reality. You"
+ },
+ {
+  "start": 10.08,
+  "duration": 4.36,
+  "text": "describe a world and it builds it in"
+ },
+ {
+  "start": 11.6,
+  "duration": 4.76,
+  "text": "front of you in real time, 720p, 24"
+ },
+ {
+  "start": 14.44,
+  "duration": 3.2,
+  "text": "frames a second, just like a video,"
+ },
+ {
+  "start": 16.36,
+  "duration": 2.6,
+  "text": "except there's something a little bit"
+ },
+ {
+  "start": 17.64,
+  "duration": 3.16,
+  "text": "different. You walk through it, you"
+ },
+ {
+  "start": 18.96,
+  "duration": 3.4,
+  "text": "drive through it, the world responds to"
+ },
+ {
+  "start": 20.8,
+  "duration": 3.64,
+  "text": "you. And it was so good that within 1"
+ },
+ {
+  "start": 22.36,
+  "duration": 4.4,
+  "text": "week, Waymo, which is a self-driving car"
+ },
+ {
+  "start": 24.44,
+  "duration": 4.0,
+  "text": "company worth $126 billion,"
+ },
+ {
+  "start": 26.76,
+  "duration": 3.6,
+  "text": "they took that technology and built the"
+ },
+ {
+  "start": 28.44,
+  "duration": 3.4,
+  "text": "most advanced driving simulator ever"
+ },
+ {
+  "start": 30.36,
+  "duration": 3.04,
+  "text": "created. They can now simulate things"
+ },
+ {
+  "start": 31.84,
+  "duration": 3.44,
+  "text": "that the cars have never seen, like"
+ },
+ {
+  "start": 33.4,
+  "duration": 3.56,
+  "text": "tornadoes or elephants in a highway or"
+ },
+ {
+  "start": 35.28,
+  "duration": 3.04,
+  "text": "snowstorms in cities that never get"
+ },
+ {
+  "start": 36.96,
+  "duration": 3.64,
+  "text": "snow. So, today we're going to break"
+ },
+ {
+  "start": 38.32,
+  "duration": 3.56,
+  "text": "down what world models actually are, why"
+ },
+ {
+  "start": 40.6,
+  "duration": 3.24,
+  "text": "some of the biggest companies on Earth"
+ },
+ {
+  "start": 41.88,
+  "duration": 3.92,
+  "text": "are racing to build them, and why this"
+ },
+ {
+  "start": 43.84,
+  "duration": 4.04,
+  "text": "might be the most important shift in AI"
+ },
+ {
+  "start": 45.8,
+  "duration": 4.6,
+  "text": "since the Transformer. Yeah, Demis"
+ },
+ {
+  "start": 47.88,
+  "duration": 4.68,
+  "text": "Hassabis, the head of Google DeepMind"
+ },
+ {
+  "start": 50.4,
+  "duration": 4.08,
+  "text": "and Google's AI efforts, said something"
+ },
+ {
+  "start": 52.56,
+  "duration": 4.08,
+  "text": "a few weeks ago that I haven't been able"
+ },
+ {
+  "start": 54.48,
+  "duration": 4.04,
+  "text": "to get off my mind, which is \"World"
+ },
+ {
+  "start": 56.64,
+  "duration": 4.52,
+  "text": "models will be the single most important"
+ },
+ {
+  "start": 58.52,
+  "duration": 4.92,
+  "text": "thing that Google focuses on this year"
+ },
+ {
+  "start": 61.16,
+  "duration": 4.039,
+  "text": "to take us to AGI.\" And all I could"
+ },
+ {
+  "start": 63.44,
+  "duration": 3.88,
+  "text": "think of was this is just like a video"
+ },
+ {
+  "start": 65.199,
+  "duration": 3.601,
+  "text": "generation model, right? And then, as we"
+ },
+ {
+  "start": 67.32,
+  "duration": 3.36,
+  "text": "went down into the weeds for prepping"
+ },
+ {
+  "start": 68.8,
+  "duration": 3.76,
+  "text": "for this episode, I realized that it's"
+ },
+ {
+  "start": 70.68,
+  "duration": 3.32,
+  "text": "so much more, but I think we have some"
+ },
+ {
+  "start": 72.56,
+  "duration": 2.88,
+  "text": "visual examples that we kind of want to"
+ },
+ {
+  "start": 74.0,
+  "duration": 3.16,
+  "text": "show the audience first to kind of"
+ },
+ {
+  "start": 75.44,
+  "duration": 3.32,
+  "text": "demonstrate what we mean. Oh, this one"
+ },
+ {
+  "start": 77.16,
+  "duration": 3.56,
+  "text": "is so cool. So, what we're seeing on"
+ },
+ {
+  "start": 78.76,
+  "duration": 4.16,
+  "text": "screen is two versions of the video"
+ },
+ {
+  "start": 80.72,
+  "duration": 4.0,
+  "text": "example. One, a person kind of building"
+ },
+ {
+  "start": 82.92,
+  "duration": 3.48,
+  "text": "a box as a child. They build a box, they"
+ },
+ {
+  "start": 84.72,
+  "duration": 3.32,
+  "text": "build a little toy, it looks like this"
+ },
+ {
+  "start": 86.4,
+  "duration": 4.76,
+  "text": "walking little piece of cardboard. They"
+ },
+ {
+  "start": 88.04,
+  "duration": 5.36,
+  "text": "drop it into Genie 3, and it puts it"
+ },
+ {
+  "start": 91.16,
+  "duration": 3.48,
+  "text": "into your own worlds, but in a way"
+ },
+ {
+  "start": 93.4,
+  "duration": 2.84,
+  "text": "that's fully controllable like a video"
+ },
+ {
+  "start": 94.64,
+  "duration": 2.96,
+  "text": "game. So, imagine you have a favorite"
+ },
+ {
+  "start": 96.24,
+  "duration": 3.64,
+  "text": "stuffed animal or a doll, or in the"
+ },
+ {
+  "start": 97.6,
+  "duration": 4.52,
+  "text": "second example, a cat that lives in your"
+ },
+ {
+  "start": 99.88,
+  "duration": 4.08,
+  "text": "apartment. You can scan in not only your"
+ },
+ {
+  "start": 102.12,
+  "duration": 3.56,
+  "text": "apartment, but your cat, and then you"
+ },
+ {
+  "start": 103.96,
+  "duration": 4.4,
+  "text": "could walk around your apartment as if"
+ },
+ {
+  "start": 105.68,
+  "duration": 6.0,
+  "text": "you are your cat, engaging in this real"
+ },
+ {
+  "start": 108.36,
+  "duration": 4.68,
+  "text": "world's kind of pseudo-reality."
+ },
+ {
+  "start": 111.68,
+  "duration": 2.84,
+  "text": "It's It's really bizarre watching this"
+ },
+ {
+  "start": 113.04,
+  "duration": 3.28,
+  "text": "work. And this other example that we're"
+ },
+ {
+  "start": 114.52,
+  "duration": 4.36,
+  "text": "seeing now proves that you can actually"
+ },
+ {
+  "start": 116.32,
+  "duration": 4.08,
+  "text": "engage with the world around you. So,"
+ },
+ {
+  "start": 118.88,
+  "duration": 2.44,
+  "text": "what we're seeing is someone that looks"
+ },
+ {
+  "start": 120.4,
+  "duration": 2.24,
+  "text": "like they're walking through a"
+ },
+ {
+  "start": 121.32,
+  "duration": 3.68,
+  "text": "neighborhood, but they walk up to a car"
+ },
+ {
+  "start": 122.64,
+  "duration": 4.12,
+  "text": "and you could actually open up the door"
+ },
+ {
+  "start": 125.0,
+  "duration": 3.16,
+  "text": "and you could look inside the car. And"
+ },
+ {
+  "start": 126.76,
+  "duration": 3.08,
+  "text": "the hand kind of reaches out and grabs"
+ },
+ {
+  "start": 128.16,
+  "duration": 4.28,
+  "text": "it. And I think what's so amazing about"
+ },
+ {
+  "start": 129.84,
+  "duration": 3.84,
+  "text": "this model is it's it's different than"
+ },
+ {
+  "start": 132.44,
+  "duration": 2.48,
+  "text": "any other model that we've ever seen"
+ },
+ {
+  "start": 133.68,
+  "duration": 4.2,
+  "text": "because it actually has this deep"
+ },
+ {
+  "start": 134.92,
+  "duration": 4.68,
+  "text": "understanding of reality. It merges base"
+ },
+ {
+  "start": 137.88,
+  "duration": 3.92,
+  "text": "reality with this virtual reality in a"
+ },
+ {
+  "start": 139.6,
+  "duration": 4.04,
+  "text": "think a way that's like very One, it"
+ },
+ {
+  "start": 141.8,
+  "duration": 3.92,
+  "text": "shows how smart it is and how well it"
+ },
+ {
+  "start": 143.64,
+  "duration": 2.96,
+  "text": "understands physics, but two, show I"
+ },
+ {
+  "start": 145.72,
+  "duration": 2.84,
+  "text": "think there's a lot of downstream"
+ },
+ {
+  "start": 146.6,
+  "duration": 4.64,
+  "text": "implications towards training better AIs"
+ },
+ {
+  "start": 148.56,
+  "duration": 4.92,
+  "text": "on this that Genie 3 is going to use. A"
+ },
+ {
+  "start": 151.24,
+  "duration": 4.16,
+  "text": "ton, actually. And I was trying to think"
+ },
+ {
+  "start": 153.48,
+  "duration": 4.64,
+  "text": "about how specifically to explain the"
+ },
+ {
+  "start": 155.4,
+  "duration": 4.28,
+  "text": "difference between an LLM, which you and"
+ },
+ {
+  "start": 158.12,
+  "duration": 2.88,
+  "text": "I and our listeners know very well, and"
+ },
+ {
+  "start": 159.68,
+  "duration": 3.0,
+  "text": "a world model. And [clears throat]"
+ },
+ {
+  "start": 161.0,
+  "duration": 5.959,
+  "text": "I think it's the following. Think of an"
+ },
+ {
+  "start": 162.68,
+  "duration": 7.2,
+  "text": "LLM like a nerd that has never left the"
+ },
+ {
+  "start": 166.959,
+  "duration": 5.561,
+  "text": "library. He has read every single book."
+ },
+ {
+  "start": 169.88,
+  "duration": 4.36,
+  "text": "He understands the world in theory, but"
+ },
+ {
+  "start": 172.52,
+  "duration": 3.64,
+  "text": "he's never stepped out of the library."
+ },
+ {
+  "start": 174.24,
+  "duration": 4.04,
+  "text": "So, he's never experienced the world for"
+ },
+ {
+  "start": 176.16,
+  "duration": 3.76,
+  "text": "what it actually is. He understands how"
+ },
+ {
+  "start": 178.28,
+  "duration": 3.72,
+  "text": "grass looks and what it feels like, but"
+ },
+ {
+  "start": 179.92,
+  "duration": 3.68,
+  "text": "he's never touched it, felt it, seen the"
+ },
+ {
+  "start": 182.0,
+  "duration": 3.64,
+  "text": "way it changes form when he brushes his"
+ },
+ {
+  "start": 183.6,
+  "duration": 4.04,
+  "text": "hand through it, right? A world model,"
+ },
+ {
+  "start": 185.64,
+  "duration": 4.0,
+  "text": "on the other hand, is a lived and"
+ },
+ {
+  "start": 187.64,
+  "duration": 4.24,
+  "text": "experienced version of AI. It"
+ },
+ {
+  "start": 189.64,
+  "duration": 4.48,
+  "text": "understands the physics and simulated"
+ },
+ {
+  "start": 191.88,
+  "duration": 4.079,
+  "text": "reality of the world, and it understands"
+ },
+ {
+  "start": 194.12,
+  "duration": 3.64,
+  "text": "how like water flows, how people can"
+ },
+ {
+  "start": 195.959,
+  "duration": 3.841,
+  "text": "jump through the air, um and it"
+ },
+ {
+  "start": 197.76,
+  "duration": 4.16,
+  "text": "understands the physical reality of like"
+ },
+ {
+  "start": 199.8,
+  "duration": 3.88,
+  "text": "our us humans as we experience it,"
+ },
+ {
+  "start": 201.92,
+  "duration": 4.0,
+  "text": "right? And that's the core difference"
+ },
+ {
+  "start": 203.68,
+  "duration": 4.24,
+  "text": "that we see here. Now, Genie 3, which is"
+ },
+ {
+  "start": 205.92,
+  "duration": 4.56,
+  "text": "Google's flagship world model, can"
+ },
+ {
+  "start": 207.92,
+  "duration": 5.56,
+  "text": "basically do this, but at 24 frames a"
+ },
+ {
+  "start": 210.48,
+  "duration": 4.28,
+  "text": "second at 720p, which is the big"
+ },
+ {
+  "start": 213.48,
+  "duration": 2.759,
+  "text": "breakout that everyone's freaking out"
+ },
+ {
+  "start": 214.76,
+  "duration": 3.72,
+  "text": "about now. Now, you can just go from a"
+ },
+ {
+  "start": 216.239,
+  "duration": 4.28,
+  "text": "prompt to a simulated reality that it"
+ },
+ {
+  "start": 218.48,
+  "duration": 3.64,
+  "text": "creates in real time that is physically"
+ },
+ {
+  "start": 220.519,
+  "duration": 3.561,
+  "text": "accurate. And that's so cool. Everyone"
+ },
+ {
+  "start": 222.12,
+  "duration": 4.2,
+  "text": "knows that ChatGPT predicts the next"
+ },
+ {
+  "start": 224.08,
+  "duration": 4.2,
+  "text": "word, but world models predicts the next"
+ },
+ {
+  "start": 226.32,
+  "duration": 4.08,
+  "text": "frame of reality. They simulate how"
+ },
+ {
+  "start": 228.28,
+  "duration": 4.52,
+  "text": "these environments evolve and how your"
+ },
+ {
+  "start": 230.4,
+  "duration": 4.44,
+  "text": "actions change them and the effects that"
+ },
+ {
+  "start": 232.8,
+  "duration": 3.4,
+  "text": "you your physical actions have on this"
+ },
+ {
+  "start": 234.84,
+  "duration": 2.8,
+  "text": "digital world. And what we're seeing"
+ },
+ {
+  "start": 236.2,
+  "duration": 3.04,
+  "text": "here is this really cool graphic that we"
+ },
+ {
+  "start": 237.64,
+  "duration": 3.52,
+  "text": "actually you guys you had Claude build"
+ },
+ {
+  "start": 239.24,
+  "duration": 3.44,
+  "text": "this up that describes the difference"
+ },
+ {
+  "start": 241.16,
+  "duration": 3.88,
+  "text": "between the two. So, if you look at the"
+ },
+ {
+  "start": 242.68,
+  "duration": 3.4,
+  "text": "table, it shows a few of the statistics,"
+ },
+ {
+  "start": 245.04,
+  "duration": 2.76,
+  "text": "whether it's interactive, whether it"
+ },
+ {
+  "start": 246.08,
+  "duration": 4.08,
+  "text": "understands physics, whether it's"
+ },
+ {
+  "start": 247.8,
+  "duration": 3.8,
+  "text": "generated, what it's generated from. And"
+ },
+ {
+  "start": 250.16,
+  "duration": 4.36,
+  "text": "what you'll find is that the world model"
+ },
+ {
+  "start": 251.6,
+  "duration": 5.919,
+  "text": "is unique in every way because it it"
+ },
+ {
+  "start": 254.52,
+  "duration": 4.559,
+  "text": "reacts to the world that it simulates"
+ },
+ {
+  "start": 257.519,
+  "duration": 2.961,
+  "text": "around it. In an AI video, when you're"
+ },
+ {
+  "start": 259.079,
+  "duration": 2.801,
+  "text": "watching a Sora video, it's all been"
+ },
+ {
+  "start": 260.48,
+  "duration": 2.68,
+  "text": "predetermined. And you could put on your"
+ },
+ {
+  "start": 261.88,
+  "duration": 3.039,
+  "text": "goggles, and you could watch it as if"
+ },
+ {
+  "start": 263.16,
+  "duration": 4.52,
+  "text": "it's virtual reality, but it's all been"
+ },
+ {
+  "start": 264.919,
+  "duration": 5.0,
+  "text": "predetermined by code, and it is fixed."
+ },
+ {
+  "start": 267.68,
+  "duration": 4.16,
+  "text": "With a world model, that is all dynamic,"
+ },
+ {
+  "start": 269.919,
+  "duration": 4.481,
+  "text": "and it's generated on a frame-by-frame"
+ },
+ {
+  "start": 271.84,
+  "duration": 3.6,
+  "text": "basis. So, now, anytime you interact"
+ },
+ {
+  "start": 274.4,
+  "duration": 2.8,
+  "text": "with something, let's say you put some"
+ },
+ {
+  "start": 275.44,
+  "duration": 3.36,
+  "text": "paint on a wall, the paint actually"
+ },
+ {
+  "start": 277.2,
+  "duration": 3.88,
+  "text": "sticks, and it stays, and the world"
+ },
+ {
+  "start": 278.8,
+  "duration": 3.72,
+  "text": "model remembers it, and it understands"
+ },
+ {
+  "start": 281.08,
+  "duration": 3.32,
+  "text": "that the paint drips slowly down the"
+ },
+ {
+  "start": 282.52,
+  "duration": 4.08,
+  "text": "wall because that's how paint works in"
+ },
+ {
+  "start": 284.4,
+  "duration": 3.519,
+  "text": "the real world. And I think game engines"
+ },
+ {
+  "start": 286.6,
+  "duration": 2.68,
+  "text": "probably feel threatened by this because"
+ },
+ {
+  "start": 287.919,
+  "duration": 3.161,
+  "text": "it does all the things that game engines"
+ },
+ {
+  "start": 289.28,
+  "duration": 3.2,
+  "text": "did, except that it's infinite, and it's"
+ },
+ {
+  "start": 291.08,
+  "duration": 2.6,
+  "text": "fully customizable. Like that example"
+ },
+ {
+  "start": 292.48,
+  "duration": 2.96,
+  "text": "with the cat, where you can take a photo"
+ },
+ {
+  "start": 293.68,
+  "duration": 3.4,
+  "text": "of your cat in your apartment, and it'll"
+ },
+ {
+  "start": 295.44,
+  "duration": 3.0,
+  "text": "scan it in, and you could actually walk"
+ },
+ {
+  "start": 297.08,
+  "duration": 3.96,
+  "text": "around your apartment, jump on your"
+ },
+ {
+  "start": 298.44,
+  "duration": 4.84,
+  "text": "couch as if you're cat. That is a unique"
+ },
+ {
+  "start": 301.04,
+  "duration": 3.8,
+  "text": "and novel thing only understood and only"
+ },
+ {
+  "start": 303.28,
+  "duration": 2.52,
+  "text": "possible through world models. And"
+ },
+ {
+  "start": 304.84,
+  "duration": 2.6,
+  "text": "that's what makes them really unique"
+ },
+ {
+  "start": 305.8,
+  "duration": 3.2,
+  "text": "relative to anything else that we have."
+ },
+ {
+  "start": 307.44,
+  "duration": 3.32,
+  "text": "Yeah, I think like a lot of people"
+ },
+ {
+  "start": 309.0,
+  "duration": 3.32,
+  "text": "seeing these demos that we're showing"
+ },
+ {
+  "start": 310.76,
+  "duration": 3.04,
+  "text": "just kind of think like okay, this is"
+ },
+ {
+  "start": 312.32,
+  "duration": 2.8,
+  "text": "just a video generation model, or it's"
+ },
+ {
+  "start": 313.8,
+  "duration": 2.88,
+  "text": "kind of like a game engine, right?"
+ },
+ {
+  "start": 315.12,
+  "duration": 4.04,
+  "text": "What's the difference between this and"
+ },
+ {
+  "start": 316.68,
+  "duration": 4.04,
+  "text": "GTA 6? And the point is everything that"
+ },
+ {
+  "start": 319.16,
+  "duration": 3.4,
+  "text": "goes into producing this thing."
+ },
+ {
+  "start": 320.72,
+  "duration": 3.6,
+  "text": "Typically, it's extremely expensive."
+ },
+ {
+  "start": 322.56,
+  "duration": 3.6,
+  "text": "Like how long has it been since the last"
+ },
+ {
+  "start": 324.32,
+  "duration": 4.12,
+  "text": "GTA came out? It's been like what, a"
+ },
+ {
+  "start": 326.16,
+  "duration": 3.6,
+  "text": "decade now at this point? And every year"
+ },
+ {
+  "start": 328.44,
+  "duration": 4.0,
+  "text": "they keep on delaying it. And now you"
+ },
+ {
+  "start": 329.76,
+  "duration": 4.56,
+  "text": "have an a physical rather an AI engine"
+ },
+ {
+  "start": 332.44,
+  "duration": 3.96,
+  "text": "based on physical reality that can do"
+ },
+ {
+  "start": 334.32,
+  "duration": 3.4,
+  "text": "this in a matter of minutes. Like right"
+ },
+ {
+  "start": 336.4,
+  "duration": 3.36,
+  "text": "now you can go on and type in a prompt"
+ },
+ {
+  "start": 337.72,
+  "duration": 3.32,
+  "text": "with Google Ultra subscription, and"
+ },
+ {
+  "start": 339.76,
+  "duration": 2.44,
+  "text": "minutes later you have a 60-second"
+ },
+ {
+  "start": 341.04,
+  "duration": 3.72,
+  "text": "interactive world that you can kind of"
+ },
+ {
+  "start": 342.2,
+  "duration": 4.08,
+  "text": "interact with, move around, and kind of"
+ },
+ {
+  "start": 344.76,
+  "duration": 3.32,
+  "text": "manipulate to your liking, which is"
+ },
+ {
+  "start": 346.28,
+  "duration": 3.24,
+  "text": "insane. And then with video models,"
+ },
+ {
+  "start": 348.08,
+  "duration": 3.88,
+  "text": "remember it's all predetermined as you"
+ },
+ {
+  "start": 349.52,
+  "duration": 4.04,
+  "text": "said. Um now naturally, right? If you"
+ },
+ {
+  "start": 351.96,
+  "duration": 3.72,
+  "text": "were a gaming company looking at this,"
+ },
+ {
+  "start": 353.56,
+  "duration": 4.6,
+  "text": "having spent 5 to 10 years building your"
+ },
+ {
+  "start": 355.68,
+  "duration": 4.24,
+  "text": "next AAA game, you're going to be kind"
+ },
+ {
+  "start": 358.16,
+  "duration": 3.12,
+  "text": "of scared. And actually, that's exactly"
+ },
+ {
+  "start": 359.92,
+  "duration": 3.6,
+  "text": "how the stock market reacted."
+ },
+ {
+  "start": 361.28,
+  "duration": 4.48,
+  "text": ">> ugly. Look at this Look at this kind of"
+ },
+ {
+  "start": 363.52,
+  "duration": 4.16,
+  "text": "summary of the top gaming stocks and"
+ },
+ {
+  "start": 365.76,
+  "duration": 5.16,
+  "text": "their reaction to Google releasing Genie"
+ },
+ {
+  "start": 367.68,
+  "duration": 6.0,
+  "text": "3. Um Unity, which is the prime time"
+ },
+ {
+  "start": 370.92,
+  "duration": 4.48,
+  "text": "gaming engine, dropped 30% in stock"
+ },
+ {
+  "start": 373.68,
+  "duration": 4.16,
+  "text": "price. Roblox, obviously the number one"
+ },
+ {
+  "start": 375.4,
+  "duration": 4.519,
+  "text": "game amongst Gen Z and older, dropped"
+ },
+ {
+  "start": 377.84,
+  "duration": 4.84,
+  "text": "13% in stock price. And some of the"
+ },
+ {
+  "start": 379.919,
+  "duration": 4.841,
+  "text": "others dropped between 8 to 10%. Now,"
+ },
+ {
+  "start": 382.68,
+  "duration": 4.12,
+  "text": "this is a market reaction to basically"
+ },
+ {
+  "start": 384.76,
+  "duration": 4.0,
+  "text": "Wall Street not understanding the uh or"
+ },
+ {
+  "start": 386.8,
+  "duration": 4.119,
+  "text": "rather understanding that these models"
+ },
+ {
+  "start": 388.76,
+  "duration": 4.2,
+  "text": "can now emulate any kind of game in a"
+ },
+ {
+  "start": 390.919,
+  "duration": 3.961,
+  "text": "matter of seconds and how that affects"
+ },
+ {
+  "start": 392.96,
+  "duration": 4.16,
+  "text": "gaming development is really important."
+ },
+ {
+  "start": 394.88,
+  "duration": 4.4,
+  "text": "I read this wild stat in preparation for"
+ },
+ {
+  "start": 397.12,
+  "duration": 3.88,
+  "text": "this episode, Josh. Um it was an"
+ },
+ {
+  "start": 399.28,
+  "duration": 3.8,
+  "text": "official report on the state of gaming"
+ },
+ {
+  "start": 401.0,
+  "duration": 4.28,
+  "text": "from uh the Gaming Developer Conference"
+ },
+ {
+  "start": 403.08,
+  "duration": 5.72,
+  "text": "in 2026. And they said over the last 2"
+ },
+ {
+  "start": 405.28,
+  "duration": 5.12,
+  "text": "years, 33% of gaming developers had be"
+ },
+ {
+  "start": 408.8,
+  "duration": 4.24,
+  "text": "had been laid off."
+ },
+ {
+  "start": 410.4,
+  "duration": 4.72,
+  "text": "Most of them in the last 12 months. And"
+ },
+ {
+  "start": 413.04,
+  "duration": 4.12,
+  "text": "that's because of technology like this."
+ },
+ {
+  "start": 415.12,
+  "duration": 3.44,
+  "text": "Yeah, and as an Halo fanboy for life, I"
+ },
+ {
+  "start": 417.16,
+  "duration": 2.96,
+  "text": "have to highlight a pretty interesting"
+ },
+ {
+  "start": 418.56,
+  "duration": 3.4,
+  "text": "example that relates to this, which is"
+ },
+ {
+  "start": 420.12,
+  "duration": 3.76,
+  "text": "Bungie, the company that made the famous"
+ },
+ {
+  "start": 421.96,
+  "duration": 3.64,
+  "text": "video game Halo that's lived on for 20"
+ },
+ {
+  "start": 423.88,
+  "duration": 3.12,
+  "text": "years in infamy. Uh they started with a"
+ },
+ {
+  "start": 425.6,
+  "duration": 3.24,
+  "text": "team of 40 people when they released"
+ },
+ {
+  "start": 427.0,
+  "duration": 5.68,
+  "text": "that first game. And then they ballooned"
+ },
+ {
+  "start": 428.84,
+  "duration": 5.88,
+  "text": "to 1,300 people in 2023. And the reality"
+ },
+ {
+  "start": 432.68,
+  "duration": 4.239,
+  "text": "is is that you you don't need that much"
+ },
+ {
+  "start": 434.72,
+  "duration": 3.72,
+  "text": "and there's so much bloat that exists in"
+ },
+ {
+  "start": 436.919,
+  "duration": 3.081,
+  "text": "these companies that I mean, shortly"
+ },
+ {
+  "start": 438.44,
+  "duration": 3.16,
+  "text": "after they laid off some employees, I'm"
+ },
+ {
+  "start": 440.0,
+  "duration": 3.12,
+  "text": "sure they're going to continue to do so."
+ },
+ {
+  "start": 441.6,
+  "duration": 4.4,
+  "text": "But the reality is is that you it"
+ },
+ {
+  "start": 443.12,
+  "duration": 4.36,
+  "text": "doesn't take a huge team to build these"
+ },
+ {
+  "start": 446.0,
+  "duration": 2.56,
+  "text": "things. When it's just a matter of"
+ },
+ {
+  "start": 447.48,
+  "duration": 2.96,
+  "text": "putting in the right prompts and"
+ },
+ {
+  "start": 448.56,
+  "duration": 3.2,
+  "text": "iterating through something like Genie,"
+ },
+ {
+  "start": 450.44,
+  "duration": 3.52,
+  "text": "which is a world model that can build"
+ },
+ {
+  "start": 451.76,
+  "duration": 3.68,
+  "text": "any of this for you dynamically in real"
+ },
+ {
+  "start": 453.96,
+  "duration": 3.12,
+  "text": "time. It's so much more impressive and I"
+ },
+ {
+  "start": 455.44,
+  "duration": 3.36,
+  "text": "think the market reaction to it is"
+ },
+ {
+  "start": 457.08,
+  "duration": 3.12,
+  "text": "warranted. Like stocks probably should"
+ },
+ {
+  "start": 458.8,
+  "duration": 3.48,
+  "text": "be going down in the same way SAS"
+ },
+ {
+  "start": 460.2,
+  "duration": 3.48,
+  "text": "companies are while the market figures"
+ },
+ {
+  "start": 462.28,
+  "duration": 3.12,
+  "text": "out and the gaming industry figures out"
+ },
+ {
+  "start": 463.68,
+  "duration": 4.0,
+  "text": "how to re-evaluate this new tool set"
+ },
+ {
+  "start": 465.4,
+  "duration": 5.6,
+  "text": "that that exists. Yeah, I saw a really"
+ },
+ {
+  "start": 467.68,
+  "duration": 6.545,
+  "text": "funny meme online where someone said,"
+ },
+ {
+  "start": 471.0,
+  "duration": 3.88,
+  "text": "\"We got GTA 6 before we got GTA 6.\""
+ },
+ {
+  "start": 474.225,
+  "duration": 3.095,
+  "text": "[laughter]"
+ },
+ {
+  "start": 474.88,
+  "duration": 4.4,
+  "text": "Because someone had like recreated what"
+ },
+ {
+  "start": 477.32,
+  "duration": 3.56,
+  "text": "GTA 6 would probably look like in"
+ },
+ {
+  "start": 479.28,
+  "duration": 3.08,
+  "text": "arguably a better quality or same"
+ },
+ {
+  "start": 480.88,
+  "duration": 3.6,
+  "text": "quality as some of the demos for the"
+ },
+ {
+  "start": 482.36,
+  "duration": 3.72,
+  "text": "actual game looks like. Yeah, it's"
+ },
+ {
+  "start": 484.48,
+  "duration": 4.8,
+  "text": "pretty impressive. But the truth of the"
+ },
+ {
+  "start": 486.08,
+  "duration": 5.96,
+  "text": "matter is like they world models aren't"
+ },
+ {
+  "start": 489.28,
+  "duration": 4.4,
+  "text": "just a one-off like they're going to be"
+ },
+ {
+  "start": 492.04,
+  "duration": 3.4,
+  "text": "popping up everywhere and right now"
+ },
+ {
+  "start": 493.68,
+  "duration": 4.12,
+  "text": "we've got a kind of like six or seven"
+ },
+ {
+  "start": 495.44,
+  "duration": 3.92,
+  "text": "kind of main startups and big companies"
+ },
+ {
+  "start": 497.8,
+  "duration": 3.48,
+  "text": "that are building them. The likes of"
+ },
+ {
+  "start": 499.36,
+  "duration": 3.24,
+  "text": "Google DeepMind with Genie, Runway,"
+ },
+ {
+  "start": 501.28,
+  "duration": 3.6,
+  "text": "Nvidia's working on their own for"
+ },
+ {
+  "start": 502.6,
+  "duration": 4.08,
+  "text": "robotics specifically, Roblox just"
+ },
+ {
+  "start": 504.88,
+  "duration": 3.88,
+  "text": "announced their new world model, Tesla's"
+ },
+ {
+  "start": 506.68,
+  "duration": 4.36,
+  "text": "been using world models to train"
+ },
+ {
+  "start": 508.76,
+  "duration": 4.719,
+  "text": "autonomous driving models for Tesla"
+ },
+ {
+  "start": 511.04,
+  "duration": 4.119,
+  "text": "vehicles, World Labs and much more."
+ },
+ {
+  "start": 513.479,
+  "duration": 3.641,
+  "text": "Which now makes you want to talk about"
+ },
+ {
+  "start": 515.159,
+  "duration": 4.641,
+  "text": "some of the other important use cases"
+ },
+ {
+  "start": 517.12,
+  "duration": 5.479,
+  "text": "because this isn't just a story about"
+ },
+ {
+  "start": 519.8,
+  "duration": 4.8,
+  "text": "gaming engines, right Josh? They"
+ },
+ {
+  "start": 522.599,
+  "duration": 4.561,
+  "text": "or even like Hollywood effects. There's"
+ },
+ {
+  "start": 524.6,
+  "duration": 4.36,
+  "text": "so much more that you can do with this"
+ },
+ {
+  "start": 527.16,
+  "duration": 3.04,
+  "text": "that I kind of want to touch upon. The"
+ },
+ {
+  "start": 528.96,
+  "duration": 2.96,
+  "text": "The first use case that I'm super"
+ },
+ {
+  "start": 530.2,
+  "duration": 2.68,
+  "text": "excited about and"
+ },
+ {
+  "start": 531.92,
+  "duration": 4.08,
+  "text": "the video that we're showing on the"
+ },
+ {
+  "start": 532.88,
+  "duration": 5.2,
+  "text": "screen right now is not really related"
+ },
+ {
+  "start": 536.0,
+  "duration": 4.12,
+  "text": "to this but it it kind of is."
+ },
+ {
+  "start": 538.08,
+  "duration": 5.32,
+  "text": "Is robotics."
+ },
+ {
+  "start": 540.12,
+  "duration": 5.16,
+  "text": "Robotics is eventually where AI enters"
+ },
+ {
+  "start": 543.4,
+  "duration": 4.32,
+  "text": "into the physical world. Right now, all"
+ },
+ {
+  "start": 545.28,
+  "duration": 4.68,
+  "text": "we're talking to is a chatbot but in"
+ },
+ {
+  "start": 547.72,
+  "duration": 4.72,
+  "text": "order to kind of like make that jump"
+ },
+ {
+  "start": 549.96,
+  "duration": 3.76,
+  "text": "from the virtual software into the real"
+ },
+ {
+  "start": 552.44,
+  "duration": 2.72,
+  "text": "world where"
+ },
+ {
+  "start": 553.72,
+  "duration": 3.52,
+  "text": "robots are going to be do helpful and"
+ },
+ {
+  "start": 555.16,
+  "duration": 4.28,
+  "text": "useful things for us, that is going to"
+ },
+ {
+  "start": 557.24,
+  "duration": 4.76,
+  "text": "take some kind of a bridging model and"
+ },
+ {
+  "start": 559.44,
+  "duration": 5.08,
+  "text": "that is the world model. So, why is it"
+ },
+ {
+  "start": 562.0,
+  "duration": 6.08,
+  "text": "important? Well, robots actually"
+ },
+ {
+  "start": 564.52,
+  "duration": 5.28,
+  "text": "incredibly hard to train. Why? Because"
+ },
+ {
+  "start": 568.08,
+  "duration": 3.32,
+  "text": "an LLM doesn't work with a robot. You"
+ },
+ {
+  "start": 569.8,
+  "duration": 4.64,
+  "text": "can't describe to it what it needs to"
+ },
+ {
+  "start": 571.4,
+  "duration": 5.32,
+  "text": "do. You need to show it the world and"
+ },
+ {
+  "start": 574.44,
+  "duration": 4.04,
+  "text": "help it understand the world. And and"
+ },
+ {
+  "start": 576.72,
+  "duration": 3.56,
+  "text": "two ways to do that right now. One, you"
+ },
+ {
+  "start": 578.48,
+  "duration": 3.76,
+  "text": "can stick a robot in a room and tell it"
+ },
+ {
+  "start": 580.28,
+  "duration": 3.96,
+  "text": "to fold the laundry and it can try a"
+ },
+ {
+  "start": 582.24,
+  "duration": 3.56,
+  "text": "million times and fail a million times"
+ },
+ {
+  "start": 584.24,
+  "duration": 3.64,
+  "text": "and then learn iteratively and slowly"
+ },
+ {
+  "start": 585.8,
+  "duration": 4.76,
+  "text": "over that. Or two, the more scalable way"
+ },
+ {
+  "start": 587.88,
+  "duration": 4.88,
+  "text": "is you can generate a simulated world"
+ },
+ {
+  "start": 590.56,
+  "duration": 3.96,
+  "text": "which is physically accurate to a room"
+ },
+ {
+  "start": 592.76,
+  "duration": 3.56,
+  "text": "with folded with clothes that need to be"
+ },
+ {
+  "start": 594.52,
+  "duration": 5.12,
+  "text": "folded and then just run it through a"
+ },
+ {
+  "start": 596.32,
+  "duration": 5.64,
+  "text": "good billion simulations at lightning"
+ },
+ {
+  "start": 599.64,
+  "duration": 4.44,
+  "text": "speed. And Google is actually doing"
+ },
+ {
+  "start": 601.96,
+  "duration": 5.68,
+  "text": "this. So it created Genie 3 and then it"
+ },
+ {
+  "start": 604.08,
+  "duration": 6.04,
+  "text": "has an agent or a model called SIMA, S I"
+ },
+ {
+  "start": 607.64,
+  "duration": 4.12,
+  "text": "M A, look it up. Um and it's a robotics"
+ },
+ {
+  "start": 610.12,
+  "duration": 4.44,
+  "text": "model where they can basically just"
+ },
+ {
+  "start": 611.76,
+  "duration": 4.56,
+  "text": "place into this simulated environment"
+ },
+ {
+  "start": 614.56,
+  "duration": 4.36,
+  "text": "and get it to run a million different"
+ },
+ {
+  "start": 616.32,
+  "duration": 3.88,
+  "text": "scenarios. And it's really meta and it's"
+ },
+ {
+  "start": 618.92,
+  "duration": 3.16,
+  "text": "it's kind of like the moment that uh"
+ },
+ {
+  "start": 620.2,
+  "duration": 3.92,
+  "text": "kind of made the point for me um that"
+ },
+ {
+  "start": 622.08,
+  "duration": 5.08,
+  "text": "Dennis was getting at which is this is"
+ },
+ {
+  "start": 624.12,
+  "duration": 5.0,
+  "text": "the massive step in AGI which was uh"
+ },
+ {
+  "start": 627.16,
+  "duration": 3.8,
+  "text": "preventing robots from kind of like"
+ },
+ {
+  "start": 629.12,
+  "duration": 4.08,
+  "text": "making that leap. And we finally have"
+ },
+ {
+  "start": 630.96,
+  "duration": 3.52,
+  "text": "it. Yeah and it's funny because I I look"
+ },
+ {
+  "start": 633.2,
+  "duration": 3.16,
+  "text": "at this and I can't help but think about"
+ },
+ {
+  "start": 634.48,
+  "duration": 3.52,
+  "text": "Meta and how they shifted their name to"
+ },
+ {
+  "start": 636.36,
+  "duration": 3.92,
+  "text": "Meta in anticipation of building a"
+ },
+ {
+  "start": 638.0,
+  "duration": 3.52,
+  "text": "metaverse. And this to me feels like the"
+ },
+ {
+  "start": 640.28,
+  "duration": 3.0,
+  "text": "closest thing we've ever seen to a"
+ },
+ {
+  "start": 641.52,
+  "duration": 3.0,
+  "text": "metaverse. Now imagine this video we're"
+ },
+ {
+  "start": 643.28,
+  "duration": 2.84,
+  "text": "seeing on screen where someone's walking"
+ },
+ {
+  "start": 644.52,
+  "duration": 3.88,
+  "text": "around the woods with a GPS was"
+ },
+ {
+  "start": 646.12,
+  "duration": 3.92,
+  "text": "collaborative. Imagine two people could"
+ },
+ {
+  "start": 648.4,
+  "duration": 3.24,
+  "text": "share the same reality and it could be"
+ },
+ {
+  "start": 650.04,
+  "duration": 3.52,
+  "text": "generated in real time. You could share"
+ },
+ {
+  "start": 651.64,
+  "duration": 3.72,
+  "text": "the same spaces. I think this very much"
+ },
+ {
+  "start": 653.56,
+  "duration": 3.4,
+  "text": "feels like that first step towards a"
+ },
+ {
+  "start": 655.36,
+  "duration": 4.2,
+  "text": "metaverse and then if you could put a"
+ },
+ {
+  "start": 656.96,
+  "duration": 4.72,
+  "text": "human in there to navigate move around"
+ },
+ {
+  "start": 659.56,
+  "duration": 3.76,
+  "text": "then surely AIs can watch move, they can"
+ },
+ {
+  "start": 661.68,
+  "duration": 2.72,
+  "text": "learn from them. It creates this great"
+ },
+ {
+  "start": 663.32,
+  "duration": 2.36,
+  "text": "training ground for like you said"
+ },
+ {
+  "start": 664.4,
+  "duration": 4.08,
+  "text": "robotics, it creates training grounds"
+ },
+ {
+  "start": 665.68,
+  "duration": 4.92,
+  "text": "for anything. Another is like medical"
+ },
+ {
+  "start": 668.48,
+  "duration": 3.6,
+  "text": "surgeries or driving like we're going to"
+ },
+ {
+  "start": 670.6,
+  "duration": 3.36,
+  "text": "talk about soon with Waymo and how you"
+ },
+ {
+  "start": 672.08,
+  "duration": 4.12,
+  "text": "can train cars to do this. And I think"
+ },
+ {
+  "start": 673.96,
+  "duration": 3.84,
+  "text": "it's just this unbelievable progress in"
+ },
+ {
+  "start": 676.2,
+  "duration": 3.2,
+  "text": "understanding that feels like the"
+ },
+ {
+  "start": 677.8,
+  "duration": 3.32,
+  "text": "missing piece towards embodied AI. And"
+ },
+ {
+  "start": 679.4,
+  "duration": 3.68,
+  "text": "to your point it's it's not just an LLM"
+ },
+ {
+  "start": 681.12,
+  "duration": 3.04,
+  "text": "anymore. It's much more than that. And"
+ },
+ {
+  "start": 683.08,
+  "duration": 2.92,
+  "text": "these videos like we're looking at a"
+ },
+ {
+  "start": 684.16,
+  "duration": 4.88,
+  "text": "blockbuster demo right now. Very"
+ },
+ {
+  "start": 686.0,
+  "duration": 4.88,
+  "text": "nostalgic. Very nostalgic, very"
+ },
+ {
+  "start": 689.04,
+  "duration": 3.04,
+  "text": "lifelike. And again this is the worst"
+ },
+ {
+  "start": 690.88,
+  "duration": 3.92,
+  "text": "it's going to be. And one thing to note"
+ },
+ {
+  "start": 692.08,
+  "duration": 4.24,
+  "text": "is that this model came out last year."
+ },
+ {
+  "start": 694.8,
+  "duration": 3.0,
+  "text": "What was it last August or September?"
+ },
+ {
+  "start": 696.32,
+  "duration": 3.12,
+  "text": "Like late later in the half of last"
+ },
+ {
+  "start": 697.8,
+  "duration": 3.32,
+  "text": "year. And only now are they actually"
+ },
+ {
+  "start": 699.44,
+  "duration": 3.08,
+  "text": "allowing the public to use it, but this"
+ },
+ {
+  "start": 701.12,
+  "duration": 2.72,
+  "text": "is currently last year's technology."
+ },
+ {
+  "start": 702.52,
+  "duration": 2.24,
+  "text": "This isn't even what the newest version"
+ },
+ {
+  "start": 703.84,
+  "duration": 2.56,
+  "text": "is going to look like that I'm sure"
+ },
+ {
+  "start": 704.76,
+  "duration": 4.08,
+  "text": "they've been building on their new set"
+ },
+ {
+  "start": 706.4,
+  "duration": 5.32,
+  "text": "of TPUs. And it's it's going to get so"
+ },
+ {
+  "start": 708.84,
+  "duration": 5.16,
+  "text": "good so quickly. Mhm. Yeah, it's it's"
+ },
+ {
+  "start": 711.72,
+  "duration": 3.72,
+  "text": "super impressive. Um, the point that you"
+ },
+ {
+  "start": 714.0,
+  "duration": 3.72,
+  "text": "made around medical surgeries is"
+ },
+ {
+  "start": 715.44,
+  "duration": 4.2,
+  "text": "actually like one that most people"
+ },
+ {
+  "start": 717.72,
+  "duration": 4.4,
+  "text": "probably don't think this will affect,"
+ },
+ {
+  "start": 719.64,
+  "duration": 4.96,
+  "text": "but it 100% will. Like, it's an"
+ },
+ {
+  "start": 722.12,
+  "duration": 4.52,
+  "text": "incredibly precise um set of skills that"
+ },
+ {
+  "start": 724.6,
+  "duration": 3.2,
+  "text": "you need. It takes like how how long"
+ },
+ {
+  "start": 726.64,
+  "duration": 3.16,
+  "text": "does the average surgeon train for?"
+ },
+ {
+  "start": 727.8,
+  "duration": 2.68,
+  "text": "Like, probably their entire life, right?"
+ },
+ {
+  "start": 729.8,
+  "duration": 3.0,
+  "text": "Uh um"
+ },
+ {
+  "start": 730.48,
+  "duration": 4.28,
+  "text": "and uh decades worth of experience. And"
+ },
+ {
+  "start": 732.8,
+  "duration": 4.48,
+  "text": "to have a robot that can kind of like"
+ },
+ {
+  "start": 734.76,
+  "duration": 4.52,
+  "text": "precisely do things and make minimal"
+ },
+ {
+  "start": 737.28,
+  "duration": 4.88,
+  "text": "error, well, it reminds me of autonomous"
+ },
+ {
+  "start": 739.28,
+  "duration": 5.6,
+  "text": "driving, right? Like, self-driving. Um,"
+ },
+ {
+  "start": 742.16,
+  "duration": 3.84,
+  "text": "I remember when uh Tesla announced FSD,"
+ },
+ {
+  "start": 744.88,
+  "duration": 2.4,
+  "text": "it was kind of like this impossible"
+ },
+ {
+  "start": 746.0,
+  "duration": 3.0,
+  "text": "feat, and everyone was like kind of"
+ },
+ {
+  "start": 747.28,
+  "duration": 3.32,
+  "text": "crapping on it. And now it is"
+ },
+ {
+  "start": 749.0,
+  "duration": 4.0,
+  "text": "statistically better than the average"
+ },
+ {
+  "start": 750.6,
+  "duration": 3.84,
+  "text": "human driver, right? So, Tesla's proven"
+ },
+ {
+  "start": 753.0,
+  "duration": 3.48,
+  "text": "this. Waymo is now doing it with their"
+ },
+ {
+  "start": 754.44,
+  "duration": 3.88,
+  "text": "own world model. Um, and I'm excited to"
+ },
+ {
+  "start": 756.48,
+  "duration": 3.28,
+  "text": "see what other applications this gets uh"
+ },
+ {
+  "start": 758.32,
+  "duration": 2.44,
+  "text": "involved in. Yeah, I want to do a quick"
+ },
+ {
+  "start": 759.76,
+  "duration": 2.52,
+  "text": "run-through of the specs that I wrote"
+ },
+ {
+  "start": 760.76,
+  "duration": 2.92,
+  "text": "down here just so everyone's aware of"
+ },
+ {
+  "start": 762.28,
+  "duration": 2.76,
+  "text": "the limitations, cuz I thought this was"
+ },
+ {
+  "start": 763.68,
+  "duration": 3.0,
+  "text": "interesting, too. So, it can generate"
+ },
+ {
+  "start": 765.04,
+  "duration": 4.28,
+  "text": "these 3D worlds. Currently, it's limited"
+ },
+ {
+  "start": 766.68,
+  "duration": 5.56,
+  "text": "to 720p resolution, which is the"
+ },
+ {
+  "start": 769.32,
+  "duration": 4.8,
+  "text": "standard is 1080p. So, it's just under"
+ },
+ {
+  "start": 772.24,
+  "duration": 3.72,
+  "text": "true HD what a lot of people would kind"
+ },
+ {
+  "start": 774.12,
+  "duration": 3.08,
+  "text": "of refer to as. It's the first world"
+ },
+ {
+  "start": 775.96,
+  "duration": 2.92,
+  "text": "model that allows for real-time"
+ },
+ {
+  "start": 777.2,
+  "duration": 3.8,
+  "text": "interaction. We've spoken about this."
+ },
+ {
+  "start": 778.88,
+  "duration": 3.8,
+  "text": "Previous versions had a lot of lags. And"
+ },
+ {
+  "start": 781.0,
+  "duration": 3.36,
+  "text": "then, this is unique in that you can"
+ },
+ {
+  "start": 782.68,
+  "duration": 3.04,
+  "text": "describe your own world and choose how"
+ },
+ {
+  "start": 784.36,
+  "duration": 3.28,
+  "text": "to explore it. So, one of the earlier"
+ },
+ {
+  "start": 785.72,
+  "duration": 3.68,
+  "text": "examples you showed is that you can fly"
+ },
+ {
+  "start": 787.64,
+  "duration": 3.52,
+  "text": "through it. You can walk through it. And"
+ },
+ {
+  "start": 789.4,
+  "duration": 2.88,
+  "text": "it understands the difference in how you"
+ },
+ {
+  "start": 791.16,
+  "duration": 2.96,
+  "text": "navigate through these worlds. What it"
+ },
+ {
+  "start": 792.28,
+  "duration": 3.88,
+  "text": "can't do, it can't generate anything"
+ },
+ {
+  "start": 794.12,
+  "duration": 4.6,
+  "text": "longer than 60 seconds. So, after you've"
+ },
+ {
+  "start": 796.16,
+  "duration": 5.24,
+  "text": "generated 60 seconds of gameplay or"
+ },
+ {
+  "start": 798.72,
+  "duration": 4.64,
+  "text": "visuals or whatever, it stops. It can't"
+ },
+ {
+  "start": 801.4,
+  "duration": 4.56,
+  "text": "quite render legible text inside the"
+ },
+ {
+  "start": 803.36,
+  "duration": 4.36,
+  "text": "game engine yet or the world engine yet."
+ },
+ {
+  "start": 805.96,
+  "duration": 4.64,
+  "text": "Um, so if you want it to type anything,"
+ },
+ {
+  "start": 807.72,
+  "duration": 5.64,
+  "text": "it just can't. Um, and it can't simulate"
+ },
+ {
+  "start": 810.6,
+  "duration": 4.44,
+  "text": "real-world locations accurately. So, if"
+ },
+ {
+  "start": 813.36,
+  "duration": 3.88,
+  "text": "you wanted to put yourself inside of"
+ },
+ {
+  "start": 815.04,
+  "duration": 4.28,
+  "text": "Times Square, it won't actually get"
+ },
+ {
+  "start": 817.24,
+  "duration": 3.52,
+  "text": "Times Square right just yet, which feels"
+ },
+ {
+  "start": 819.32,
+  "duration": 3.64,
+  "text": "a little disappointing because they do"
+ },
+ {
+  "start": 820.76,
+  "duration": 3.76,
+  "text": "have Google Maps, and I'm I'm assuming"
+ },
+ {
+  "start": 822.96,
+  "duration": 3.6,
+  "text": "it's just a matter of time. And we have"
+ },
+ {
+  "start": 824.52,
+  "duration": 3.6,
+  "text": "this example here actually of an F1 car"
+ },
+ {
+  "start": 826.56,
+  "duration": 4.36,
+  "text": "driving through Times Square, but it's"
+ },
+ {
+  "start": 828.12,
+  "duration": 4.4,
+  "text": "not quite accurate. It is not exactly"
+ },
+ {
+  "start": 830.92,
+  "duration": 3.12,
+  "text": "how Times Square looks. It's a"
+ },
+ {
+  "start": 832.52,
+  "duration": 3.52,
+  "text": "perception of Times Square, and I"
+ },
+ {
+  "start": 834.04,
+  "duration": 3.12,
+  "text": "imagine that there will be a world in"
+ },
+ {
+  "start": 836.04,
+  "duration": 3.0,
+  "text": "which like, you know how you you you"
+ },
+ {
+  "start": 837.16,
+  "duration": 3.6,
+  "text": "have the Microsoft Flight Simulators"
+ },
+ {
+  "start": 839.04,
+  "duration": 3.6,
+  "text": "where the planes can drive through like"
+ },
+ {
+  "start": 840.76,
+  "duration": 3.76,
+  "text": "a one-to-one replica of the world using"
+ },
+ {
+  "start": 842.64,
+  "duration": 3.04,
+  "text": "the Google Maps API. I'm sure it's just"
+ },
+ {
+  "start": 844.52,
+  "duration": 2.88,
+  "text": "a matter of time until they converge"
+ },
+ {
+  "start": 845.68,
+  "duration": 3.36,
+  "text": "those two together. That'll be really"
+ },
+ {
+  "start": 847.4,
+  "duration": 3.44,
+  "text": "amazing. And then there were other"
+ },
+ {
+  "start": 849.04,
+  "duration": 2.56,
+  "text": "things that were in the August 2025"
+ },
+ {
+  "start": 850.84,
+  "duration": 1.28,
+  "text": "demo."
+ },
+ {
+  "start": 851.6,
+  "duration": 1.219,
+  "text": ">> this one does."
+ },
+ {
+  "start": 852.12,
+  "duration": 0.84,
+  "text": ">> Yeah, here's a mirror"
+ },
+ {
+  "start": 852.819,
+  "duration": 1.821,
+  "text": ">> [laughter]"
+ },
+ {
+  "start": 852.96,
+  "duration": 3.44,
+  "text": ">> Here's a mirror Here's a constraint."
+ },
+ {
+  "start": 854.64,
+  "duration": 3.68,
+  "text": "When a person's walking up to a mirror"
+ },
+ {
+  "start": 856.4,
+  "duration": 3.32,
+  "text": "and they look the other way and the"
+ },
+ {
+  "start": 858.32,
+  "duration": 3.48,
+  "text": "mirror the reflection just"
+ },
+ {
+  "start": 859.72,
+  "duration": 3.56,
+  "text": ">> like two of them. Like that look look"
+ },
+ {
+  "start": 861.8,
+  "duration": 2.154,
+  "text": "she pops out of the mirror now like"
+ },
+ {
+  "start": 863.28,
+  "duration": 1.32,
+  "text": ">> Oh,"
+ },
+ {
+  "start": 863.954,
+  "duration": 2.526,
+  "text": ">> [laughter]"
+ },
+ {
+  "start": 864.6,
+  "duration": 3.24,
+  "text": ">> Oh, god, that's a little cursed. Yeah,"
+ },
+ {
+  "start": 866.48,
+  "duration": 2.68,
+  "text": "it looks so there's there's stuff they"
+ },
+ {
+  "start": 867.84,
+  "duration": 3.52,
+  "text": "need to figure out still, but for the"
+ },
+ {
+  "start": 869.16,
+  "duration": 5.0,
+  "text": "most part it's a pretty killer model."
+ },
+ {
+  "start": 871.36,
+  "duration": 5.72,
+  "text": "Yeah, it it it's and listen like this"
+ },
+ {
+  "start": 874.16,
+  "duration": 6.28,
+  "text": "thing will get better. This is version"
+ },
+ {
+  "start": 877.08,
+  "duration": 5.28,
+  "text": "one of this technology and it's already"
+ },
+ {
+  "start": 880.44,
+  "duration": 3.68,
+  "text": "this good. You can imagine what this is"
+ },
+ {
+  "start": 882.36,
+  "duration": 3.8,
+  "text": "going to be like in version three, four,"
+ },
+ {
+  "start": 884.12,
+  "duration": 3.92,
+  "text": "five and beyond. And the iteration"
+ },
+ {
+  "start": 886.16,
+  "duration": 4.12,
+  "text": "cycles between these model releases are"
+ },
+ {
+  "start": 888.04,
+  "duration": 2.92,
+  "text": "getting so much quicker, right? So, we"
+ },
+ {
+  "start": 890.28,
+  "duration": 2.24,
+  "text": "are going to probably going to have a"
+ },
+ {
+  "start": 890.96,
+  "duration": 3.92,
+  "text": "much better model this year. Wouldn't"
+ },
+ {
+  "start": 892.52,
+  "duration": 5.6,
+  "text": "surprise me. Um, that being said, this"
+ },
+ {
+  "start": 894.88,
+  "duration": 5.16,
+  "text": "stuff is also incredibly expensive, more"
+ },
+ {
+  "start": 898.12,
+  "duration": 4.12,
+  "text": "expensive than I was thinking out here."
+ },
+ {
+  "start": 900.04,
+  "duration": 4.52,
+  "text": "We have a a tweet here from Mark where"
+ },
+ {
+  "start": 902.24,
+  "duration": 5.32,
+  "text": "he says, \"Genie by Google DeepMind runs"
+ },
+ {
+  "start": 904.56,
+  "duration": 5.56,
+  "text": "on four H100 GPUs leaked from an"
+ },
+ {
+  "start": 907.56,
+  "duration": 6.16,
+  "text": "internal presentation. That's per"
+ },
+ {
+  "start": 910.12,
+  "duration": 5.36,
+  "text": "instance. So, every 60 seconds of video"
+ },
+ {
+  "start": 913.72,
+  "duration": 3.92,
+  "text": "that you kind of want to generate it"
+ },
+ {
+  "start": 915.48,
+  "duration": 4.72,
+  "text": "requires I don't know if it's the total"
+ },
+ {
+  "start": 917.64,
+  "duration": 4.6,
+  "text": "capacity, but a good chunk of four H100"
+ },
+ {
+  "start": 920.2,
+  "duration": 4.6,
+  "text": "GPUs. Now, the average cost of each of"
+ },
+ {
+  "start": 922.24,
+  "duration": 5.84,
+  "text": "these GPUs is around 25 to 35,000"
+ },
+ {
+  "start": 924.8,
+  "duration": 5.32,
+  "text": "dollars. So, it's not cheap enough for"
+ },
+ {
+  "start": 928.08,
+  "duration": 3.96,
+  "text": "you. It's costing Google a lot of money"
+ },
+ {
+  "start": 930.12,
+  "duration": 3.84,
+  "text": "to do, but, you know, with all the"
+ },
+ {
+  "start": 932.04,
+  "duration": 3.72,
+  "text": "scaling laws, I assume this cost will go"
+ },
+ {
+  "start": 933.96,
+  "duration": 3.92,
+  "text": "down over time. But, one thing is pretty"
+ },
+ {
+  "start": 935.76,
+  "duration": 5.12,
+  "text": "certain at this point,"
+ },
+ {
+  "start": 937.88,
+  "duration": 5.52,
+  "text": "compute is a never-ending resource that"
+ },
+ {
+  "start": 940.88,
+  "duration": 4.64,
+  "text": "we will need to power the future for any"
+ },
+ {
+  "start": 943.4,
+  "duration": 3.6,
+  "text": "of this, like any world models, chat GPT"
+ },
+ {
+  "start": 945.52,
+  "duration": 2.4,
+  "text": "prompts, or whatever you could think of."
+ },
+ {
+  "start": 947.0,
+  "duration": 2.48,
+  "text": "So,"
+ },
+ {
+  "start": 947.92,
+  "duration": 4.72,
+  "text": "it's a really pressing point where if we"
+ },
+ {
+  "start": 949.48,
+  "duration": 5.28,
+  "text": "now want to train physical embodied AI"
+ },
+ {
+  "start": 952.64,
+  "duration": 3.76,
+  "text": "with robots, and we haven't even got V1"
+ },
+ {
+  "start": 954.76,
+  "duration": 2.88,
+  "text": "of that yet, uh we're just going to need"
+ },
+ {
+  "start": 956.4,
+  "duration": 2.28,
+  "text": "a ton more compute. That was the other"
+ },
+ {
+  "start": 957.64,
+  "duration": 2.56,
+  "text": "thing that I thought of, like this is"
+ },
+ {
+  "start": 958.68,
+  "duration": 3.84,
+  "text": "just going to be a very expensive game"
+ },
+ {
+  "start": 960.2,
+  "duration": 4.2,
+  "text": "to play, pun intended. Yeah, I mean, in"
+ },
+ {
+  "start": 962.52,
+  "duration": 3.16,
+  "text": "addition to the consumer use cases, like"
+ },
+ {
+  "start": 964.4,
+  "duration": 2.68,
+  "text": "what we're seeing, the commercial use"
+ },
+ {
+  "start": 965.68,
+  "duration": 4.4,
+  "text": "cases are very real. Like you said, the"
+ },
+ {
+  "start": 967.08,
+  "duration": 5.64,
+  "text": "embodied AI is a huge perk, and just"
+ },
+ {
+  "start": 970.08,
+  "duration": 4.52,
+  "text": "last week, uh Waymo, they announced the"
+ },
+ {
+  "start": 972.72,
+  "duration": 3.76,
+  "text": "Waymo world model, which is built on top"
+ },
+ {
+  "start": 974.6,
+  "duration": 3.76,
+  "text": "of Genie 3, but it's adapted for"
+ },
+ {
+  "start": 976.48,
+  "duration": 3.88,
+  "text": "something very specific, which is"
+ },
+ {
+  "start": 978.36,
+  "duration": 4.68,
+  "text": "generating photorealistic driving"
+ },
+ {
+  "start": 980.36,
+  "duration": 4.64,
+  "text": "simulations. Mhm. What it means is it's"
+ },
+ {
+  "start": 983.04,
+  "duration": 3.76,
+  "text": "able to create these like lidar point"
+ },
+ {
+  "start": 985.0,
+  "duration": 3.16,
+  "text": "clouds, and it can create all the camera"
+ },
+ {
+  "start": 986.8,
+  "duration": 4.2,
+  "text": "outputs, and yeah, like we're seeing on"
+ },
+ {
+  "start": 988.16,
+  "duration": 5.04,
+  "text": "screen. And it can actually create a"
+ },
+ {
+  "start": 991.0,
+  "duration": 3.48,
+  "text": "simulated reality that the AI which is"
+ },
+ {
+  "start": 993.2,
+  "duration": 4.08,
+  "text": "training on can't tell the difference"
+ },
+ {
+  "start": 994.48,
+  "duration": 5.04,
+  "text": "between. So, if you show the AI"
+ },
+ {
+  "start": 997.28,
+  "duration": 4.88,
+  "text": "self-driving model a representation"
+ },
+ {
+  "start": 999.52,
+  "duration": 4.36,
+  "text": "created by Genie 3 or by the real world,"
+ },
+ {
+  "start": 1002.16,
+  "duration": 4.0,
+  "text": "it doesn't know the difference. So,"
+ },
+ {
+  "start": 1003.88,
+  "duration": 4.68,
+  "text": "they've essentially unlocked this"
+ },
+ {
+  "start": 1006.16,
+  "duration": 4.44,
+  "text": "this data stream that is capped only by"
+ },
+ {
+  "start": 1008.56,
+  "duration": 3.76,
+  "text": "the amount of GPUs that they can use to"
+ },
+ {
+  "start": 1010.6,
+  "duration": 3.36,
+  "text": "render these scenarios out for the"
+ },
+ {
+  "start": 1012.32,
+  "duration": 3.68,
+  "text": "model. So, what we're seeing here, and"
+ },
+ {
+  "start": 1013.96,
+  "duration": 3.2,
+  "text": "it's funny is is a weird anomaly. There"
+ },
+ {
+  "start": 1016.0,
+  "duration": 2.96,
+  "text": "is an elephant in the middle of the"
+ },
+ {
+  "start": 1017.16,
+  "duration": 2.96,
+  "text": "road. I can't imagine there's many times"
+ },
+ {
+  "start": 1018.96,
+  "duration": 4.32,
+  "text": "in which an elephant's in the middle of"
+ },
+ {
+  "start": 1020.12,
+  "duration": 4.839,
+  "text": "a road. And the model now understands"
+ },
+ {
+  "start": 1023.28,
+  "duration": 4.08,
+  "text": "not only what an elephant is, but kind"
+ },
+ {
+  "start": 1024.959,
+  "duration": 4.24,
+  "text": "of how it works, the size of it, and"
+ },
+ {
+  "start": 1027.36,
+  "duration": 3.959,
+  "text": "that you should not hit it. And I think"
+ },
+ {
+  "start": 1029.199,
+  "duration": 3.521,
+  "text": "it's an interesting example to show how"
+ },
+ {
+  "start": 1031.319,
+  "duration": 3.041,
+  "text": "powerful this can be because a lot of"
+ },
+ {
+  "start": 1032.72,
+  "duration": 3.64,
+  "text": "the times the constraints with this"
+ },
+ {
+  "start": 1034.36,
+  "duration": 3.8,
+  "text": "physical embodied AI is going to be that"
+ },
+ {
+  "start": 1036.36,
+  "duration": 3.599,
+  "text": "data set. It's going to be giving it"
+ },
+ {
+  "start": 1038.16,
+  "duration": 3.52,
+  "text": "examples that allow it to get better"
+ },
+ {
+  "start": 1039.959,
+  "duration": 3.081,
+  "text": "when navigating the real world. And now"
+ },
+ {
+  "start": 1041.68,
+  "duration": 3.159,
+  "text": "using this world model, at least in the"
+ },
+ {
+  "start": 1043.04,
+  "duration": 4.08,
+  "text": "case of full self-driving, Waymo is able"
+ },
+ {
+  "start": 1044.839,
+  "duration": 3.6,
+  "text": "to do this at scale in a place that they"
+ },
+ {
+  "start": 1047.12,
+  "duration": 3.08,
+  "text": "previously haven't had a whole lot of"
+ },
+ {
+  "start": 1048.439,
+  "duration": 4.201,
+  "text": "data. Yeah, so I think if I had to"
+ },
+ {
+  "start": 1050.2,
+  "duration": 4.4,
+  "text": "summarize the impact of world models"
+ },
+ {
+  "start": 1052.64,
+  "duration": 4.6,
+  "text": "this year in particular, it's going to"
+ },
+ {
+  "start": 1054.6,
+  "duration": 5.88,
+  "text": "help us make the jump from"
+ },
+ {
+  "start": 1057.24,
+  "duration": 5.44,
+  "text": "digital AI to physical AI. And that's"
+ },
+ {
+  "start": 1060.48,
+  "duration": 4.72,
+  "text": "going to come in the form of robots that"
+ },
+ {
+  "start": 1062.68,
+  "duration": 4.56,
+  "text": "help with really precise surgeries,"
+ },
+ {
+  "start": 1065.2,
+  "duration": 4.68,
+  "text": "robots that help with manual automation"
+ },
+ {
+  "start": 1067.24,
+  "duration": 4.72,
+  "text": "in factories, uh and robots that kind of"
+ },
+ {
+  "start": 1069.88,
+  "duration": 4.72,
+  "text": "help drive us from point A to point B"
+ },
+ {
+  "start": 1071.96,
+  "duration": 4.4,
+  "text": "with uh 0% error rate. Hopefully, we"
+ },
+ {
+  "start": 1074.6,
+  "duration": 2.36,
+  "text": "eventually get to that rounding error."
+ },
+ {
+  "start": 1076.36,
+  "duration": 3.64,
+  "text": "Um"
+ },
+ {
+  "start": 1076.96,
+  "duration": 4.92,
+  "text": "I think this is the next step uh to get"
+ },
+ {
+  "start": 1080.0,
+  "duration": 4.84,
+  "text": "that kind of AGI level type of"
+ },
+ {
+  "start": 1081.88,
+  "duration": 6.24,
+  "text": "experience because AI models just don't"
+ },
+ {
+  "start": 1084.84,
+  "duration": 5.12,
+  "text": "do a good job today of interacting with"
+ },
+ {
+  "start": 1088.12,
+  "duration": 4.28,
+  "text": "reality. It describes reality really"
+ },
+ {
+  "start": 1089.96,
+  "duration": 4.24,
+  "text": "well. It tells me how a glass might fall"
+ },
+ {
+  "start": 1092.4,
+  "duration": 3.72,
+  "text": "off my table and crash to the ground,"
+ },
+ {
+  "start": 1094.2,
+  "duration": 4.12,
+  "text": "but it can't simulate and emulate that."
+ },
+ {
+  "start": 1096.12,
+  "duration": 4.52,
+  "text": "And as humans, we take in everything"
+ },
+ {
+  "start": 1098.32,
+  "duration": 3.8,
+  "text": "through our eyes, ears, and a million"
+ },
+ {
+  "start": 1100.64,
+  "duration": 3.12,
+  "text": "other sensory stuff. So, if we can get"
+ },
+ {
+  "start": 1102.12,
+  "duration": 3.76,
+  "text": "an AI model that can achieve all of"
+ },
+ {
+  "start": 1103.76,
+  "duration": 5.36,
+  "text": "those things, we can just take that next"
+ },
+ {
+  "start": 1105.88,
+  "duration": 4.6,
+  "text": "magnificent leap to a better uh AGI-like"
+ },
+ {
+  "start": 1109.12,
+  "duration": 3.2,
+  "text": "type experience. And I think world"
+ },
+ {
+  "start": 1110.48,
+  "duration": 2.96,
+  "text": "models is that step. Yeah, I agree. I"
+ },
+ {
+  "start": 1112.32,
+  "duration": 3.0,
+  "text": "mean, think about what we described"
+ },
+ {
+  "start": 1113.44,
+  "duration": 3.24,
+  "text": "today. Google, they built a foundation"
+ },
+ {
+  "start": 1115.32,
+  "duration": 3.0,
+  "text": "model that understands how the world"
+ },
+ {
+  "start": 1116.68,
+  "duration": 3.6,
+  "text": "works. Now, Waymo's using it to train"
+ },
+ {
+  "start": 1118.32,
+  "duration": 3.36,
+  "text": "cars. Every single AI company in the"
+ },
+ {
+  "start": 1120.28,
+  "duration": 3.44,
+  "text": "world who's building robots needs it for"
+ },
+ {
+  "start": 1121.68,
+  "duration": 3.76,
+  "text": "training. Waymo's using it for training"
+ },
+ {
+  "start": 1123.72,
+  "duration": 4.16,
+  "text": "their uh fully autonomous cars. It's"
+ },
+ {
+  "start": 1125.44,
+  "duration": 3.8,
+  "text": "like every road leads to world models."
+ },
+ {
+  "start": 1127.88,
+  "duration": 3.36,
+  "text": "And it feels like this is a"
+ },
+ {
+  "start": 1129.24,
+  "duration": 4.32,
+  "text": "paradigm-shifting thing. It's like in a"
+ },
+ {
+  "start": 1131.24,
+  "duration": 4.36,
+  "text": "way, world models are to AGI what the"
+ },
+ {
+  "start": 1133.56,
+  "duration": 4.0,
+  "text": "transformer was to LLMs. And it's like"
+ },
+ {
+  "start": 1135.6,
+  "duration": 3.96,
+  "text": "the the transformer paper in 2017, it"
+ },
+ {
+  "start": 1137.56,
+  "duration": 3.92,
+  "text": "made everything in the world of LLMs"
+ },
+ {
+  "start": 1139.56,
+  "duration": 3.52,
+  "text": "possible. And now that we have Genie 3,"
+ },
+ {
+  "start": 1141.48,
+  "duration": 3.16,
+  "text": "it feels like it unlocks this whole new"
+ },
+ {
+  "start": 1143.08,
+  "duration": 4.0,
+  "text": "world of possibilities that were"
+ },
+ {
+  "start": 1144.64,
+  "duration": 4.04,
+  "text": "previously not available. Just in time"
+ },
+ {
+  "start": 1147.08,
+  "duration": 3.28,
+  "text": "to help train the robotics that are"
+ },
+ {
+  "start": 1148.68,
+  "duration": 3.24,
+  "text": "going to be coming into this world over"
+ },
+ {
+  "start": 1150.36,
+  "duration": 3.32,
+  "text": "the course of the next 12 months. So,"
+ },
+ {
+  "start": 1151.92,
+  "duration": 3.4,
+  "text": "it's a really exciting development and"
+ },
+ {
+  "start": 1153.68,
+  "duration": 3.16,
+  "text": "again, I think it's important to note"
+ },
+ {
+  "start": 1155.32,
+  "duration": 3.4,
+  "text": "that this came out in August of last"
+ },
+ {
+  "start": 1156.84,
+  "duration": 3.08,
+  "text": "year. They've only just recently allowed"
+ },
+ {
+  "start": 1158.72,
+  "duration": 2.24,
+  "text": "the public to start using it and"
+ },
+ {
+  "start": 1159.92,
+  "duration": 2.96,
+  "text": "engaging with it and that's why you're"
+ },
+ {
+  "start": 1160.96,
+  "duration": 3.68,
+  "text": "seeing companies like Waymo adopting it."
+ },
+ {
+  "start": 1162.88,
+  "duration": 3.68,
+  "text": "But, imagine the progress that they've"
+ },
+ {
+  "start": 1164.64,
+  "duration": 3.08,
+  "text": "made since last August till now and how"
+ },
+ {
+  "start": 1166.56,
+  "duration": 2.48,
+  "text": "much better this is going to get so"
+ },
+ {
+  "start": 1167.72,
+  "duration": 3.68,
+  "text": "quickly. So, it's something we'll be"
+ },
+ {
+  "start": 1169.04,
+  "duration": 4.6,
+  "text": "paying very close attention to as we"
+ },
+ {
+  "start": 1171.4,
+  "duration": 4.48,
+  "text": "continue to navigate and explore the"
+ },
+ {
+  "start": 1173.64,
+  "duration": 3.48,
+  "text": "frontiers of AI and technology and all"
+ },
+ {
+  "start": 1175.88,
+  "duration": 3.48,
+  "text": "this crazy stuff that happens every"
+ },
+ {
+  "start": 1177.12,
+  "duration": 4.56,
+  "text": "week. That wraps up this episode. Thank"
+ },
+ {
+  "start": 1179.36,
+  "duration": 4.24,
+  "text": "you as always for listening. We have"
+ },
+ {
+  "start": 1181.68,
+  "duration": 3.4,
+  "text": "some exciting news in the fact that on"
+ },
+ {
+  "start": 1183.6,
+  "duration": 4.24,
+  "text": "Apple Podcast, we just crossed the top"
+ },
+ {
+  "start": 1185.08,
+  "duration": 4.96,
+  "text": "100 technology podcast. Number 99 and"
+ },
+ {
+  "start": 1187.84,
+  "duration": 4.24,
+  "text": "counting. Thank you. A lot of that is in"
+ },
+ {
+  "start": 1190.04,
+  "duration": 4.6,
+  "text": "part to people who went and wrote a nice"
+ },
+ {
+  "start": 1192.08,
+  "duration": 3.84,
+  "text": "review. We got almost 50 new reviews"
+ },
+ {
+  "start": 1194.64,
+  "duration": 3.48,
+  "text": "last week. So, thank you for that. That"
+ },
+ {
+  "start": 1195.92,
+  "duration": 3.6,
+  "text": "was so generous. If you have not written"
+ },
+ {
+  "start": 1198.12,
+  "duration": 3.04,
+  "text": "a review, let us know what you think."
+ },
+ {
+  "start": 1199.52,
+  "duration": 3.56,
+  "text": "That's one of the best ways to improve"
+ },
+ {
+  "start": 1201.16,
+  "duration": 3.08,
+  "text": "our chances of climbing the charts."
+ },
+ {
+  "start": 1203.08,
+  "duration": 2.24,
+  "text": "Second,"
+ },
+ {
+  "start": 1204.24,
+  "duration": 2.36,
+  "text": "to sharing these episodes with your"
+ },
+ {
+  "start": 1205.32,
+  "duration": 2.68,
+  "text": "friends if you enjoyed them. If you have"
+ },
+ {
+  "start": 1206.6,
+  "duration": 4.4,
+  "text": "a friend who is into full self-driving"
+ },
+ {
+  "start": 1208.0,
+  "duration": 5.52,
+  "text": "cars or gaming or anything that possibly"
+ },
+ {
+  "start": 1211.0,
+  "duration": 3.76,
+  "text": "could have had ties to today's episode,"
+ },
+ {
+  "start": 1213.52,
+  "duration": 2.96,
+  "text": "send them the episode. See if they like"
+ },
+ {
+  "start": 1214.76,
+  "duration": 4.44,
+  "text": "it. See if they enjoy it as much as we"
+ },
+ {
+  "start": 1216.48,
+  "duration": 4.44,
+  "text": "did recording it. Thank you always for"
+ },
+ {
+  "start": 1219.2,
+  "duration": 2.88,
+  "text": "watching. Josh, any final parting notes"
+ },
+ {
+  "start": 1220.92,
+  "duration": 3.56,
+  "text": "before we we sign off here?"
+ },
+ {
+  "start": 1222.08,
+  "duration": 5.24,
+  "text": ">> Yeah, if any of you listening to this"
+ },
+ {
+  "start": 1224.48,
+  "duration": 5.4,
+  "text": "have a Google Ultra subscription, I"
+ },
+ {
+  "start": 1227.32,
+  "duration": 5.04,
+  "text": "really want you to try this model out."
+ },
+ {
+  "start": 1229.88,
+  "duration": 4.04,
+  "text": "Um I'm curious what your feedback is. Is"
+ },
+ {
+  "start": 1232.36,
+  "duration": 2.52,
+  "text": "it as cool as the videos and demos that"
+ },
+ {
+  "start": 1233.92,
+  "duration": 2.76,
+  "text": "we're seeing? Josh and I don't have"
+ },
+ {
+  "start": 1234.88,
+  "duration": 3.6,
+  "text": "access to this right now, but if any of"
+ },
+ {
+  "start": 1236.68,
+  "duration": 4.12,
+  "text": "you do, like, you know, maybe there's a"
+ },
+ {
+  "start": 1238.48,
+  "duration": 4.2,
+  "text": "a better use case for this that you guys"
+ },
+ {
+  "start": 1240.8,
+  "duration": 3.36,
+  "text": "find, share share with us. Let us know"
+ },
+ {
+  "start": 1242.68,
+  "duration": 3.04,
+  "text": "in the comments, DM us. We're on every"
+ },
+ {
+  "start": 1244.16,
+  "duration": 3.16,
+  "text": "social media platform"
+ },
+ {
+  "start": 1245.72,
+  "duration": 3.48,
+  "text": "and we'll hear from you soon. But, until"
+ },
+ {
+  "start": 1247.32,
+  "duration": 5.2,
+  "text": "then, we'll see you on the next I'll see"
+ },
+ {
+  "start": 1249.2,
+  "duration": 3.32,
+  "text": "you on the next one. Peace."
+ }
+]

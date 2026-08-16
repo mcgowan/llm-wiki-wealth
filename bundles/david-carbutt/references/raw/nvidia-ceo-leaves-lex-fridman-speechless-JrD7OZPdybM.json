@@ -1,0 +1,1247 @@
+[
+ {
+  "start": 0.0,
+  "duration": 5.52,
+  "text": "Ladies and gentlemen, today I'm going to"
+ },
+ {
+  "start": 2.36,
+  "duration": 5.48,
+  "text": "be reacting to Jensen Huang on the Lex"
+ },
+ {
+  "start": 5.52,
+  "duration": 6.84,
+  "text": "Friedman podcast making the case for why"
+ },
+ {
+  "start": 7.84,
+  "duration": 7.08,
+  "text": "Nvidia could hit 10 trillion dollars."
+ },
+ {
+  "start": 12.36,
+  "duration": 5.52,
+  "text": "And Jensen doesn't say it might happen,"
+ },
+ {
+  "start": 14.92,
+  "duration": 5.92,
+  "text": "he says it's inevitable and he lays out"
+ },
+ {
+  "start": 17.88,
+  "duration": 5.72,
+  "text": "two specific structural arguments for"
+ },
+ {
+  "start": 20.84,
+  "duration": 5.56,
+  "text": "why. I think this is one of the clearest"
+ },
+ {
+  "start": 23.6,
+  "duration": 4.56,
+  "text": "explanations of the Nvidia bull case out"
+ },
+ {
+  "start": 26.4,
+  "duration": 4.36,
+  "text": "there. So if you want to thank me for"
+ },
+ {
+  "start": 28.16,
+  "duration": 4.92,
+  "text": "bringing it to you, why not consider a"
+ },
+ {
+  "start": 30.76,
+  "duration": 5.8,
+  "text": "subscription. Let's get cracking."
+ },
+ {
+  "start": 33.08,
+  "duration": 5.72,
+  "text": ">> Do you think Nvidia may be worth"
+ },
+ {
+  "start": 36.56,
+  "duration": 4.76,
+  "text": "10 trillion at some point?"
+ },
+ {
+  "start": 38.8,
+  "duration": 3.92,
+  "text": "Let's let's ask it this way. What does"
+ },
+ {
+  "start": 41.32,
+  "duration": 3.24,
+  "text": "the future of"
+ },
+ {
+  "start": 42.72,
+  "duration": 4.96,
+  "text": "of the world look like where that's"
+ },
+ {
+  "start": 44.56,
+  "duration": 3.12,
+  "text": "where that's true?"
+ },
+ {
+  "start": 48.08,
+  "duration": 6.0,
+  "text": "I think that Nvidia's growth is"
+ },
+ {
+  "start": 51.92,
+  "duration": 4.88,
+  "text": "is um"
+ },
+ {
+  "start": 54.08,
+  "duration": 5.88,
+  "text": "uh extremely likely and in my mind"
+ },
+ {
+  "start": 56.8,
+  "duration": 4.44,
+  "text": "inevitable. And let me explain why."
+ },
+ {
+  "start": 59.96,
+  "duration": 2.96,
+  "text": "We're the largest computer company in"
+ },
+ {
+  "start": 61.24,
+  "duration": 5.88,
+  "text": "history."
+ },
+ {
+  "start": 62.92,
+  "duration": 6.24,
+  "text": "That alone should beg the question why."
+ },
+ {
+  "start": 67.12,
+  "duration": 4.4,
+  "text": "And the reason for of course two"
+ },
+ {
+  "start": 69.16,
+  "duration": 4.36,
+  "text": "reasons. First two foundational"
+ },
+ {
+  "start": 71.52,
+  "duration": 4.04,
+  "text": "technical reasons."
+ },
+ {
+  "start": 73.52,
+  "duration": 4.12,
+  "text": "The first reason is that computing went"
+ },
+ {
+  "start": 75.56,
+  "duration": 4.32,
+  "text": "from being a retrieval-based file"
+ },
+ {
+  "start": 77.64,
+  "duration": 4.8,
+  "text": "retrieval system."
+ },
+ {
+  "start": 79.88,
+  "duration": 4.6,
+  "text": "Almost everything is a file we we pre"
+ },
+ {
+  "start": 82.44,
+  "duration": 4.08,
+  "text": "pre-write something, we pre-record"
+ },
+ {
+  "start": 84.48,
+  "duration": 3.28,
+  "text": "something, you know, we we draw"
+ },
+ {
+  "start": 86.52,
+  "duration": 3.52,
+  "text": "something, we put it on the web, we put"
+ },
+ {
+  "start": 87.76,
+  "duration": 5.16,
+  "text": "it in a file. And we we use a recommend"
+ },
+ {
+  "start": 90.04,
+  "duration": 4.84,
+  "text": "system, some smart filter to figure out"
+ },
+ {
+  "start": 92.92,
+  "duration": 4.84,
+  "text": "what to retrieve for you. And so we were"
+ },
+ {
+  "start": 94.88,
+  "duration": 5.0,
+  "text": "a pre-recording human pre-recording and"
+ },
+ {
+  "start": 97.76,
+  "duration": 4.48,
+  "text": "file retrieving system. That's what a"
+ },
+ {
+  "start": 99.88,
+  "duration": 5.8,
+  "text": "computer is largely."
+ },
+ {
+  "start": 102.24,
+  "duration": 5.04,
+  "text": "To now, AI computers are contextually"
+ },
+ {
+  "start": 105.68,
+  "duration": 3.96,
+  "text": "aware, which means that it has to"
+ },
+ {
+  "start": 107.28,
+  "duration": 4.64,
+  "text": "process and generate tokens in real"
+ },
+ {
+  "start": 109.64,
+  "duration": 4.68,
+  "text": "time. So we went from a retrieval-based"
+ },
+ {
+  "start": 111.92,
+  "duration": 4.68,
+  "text": "computing system to a generative-based"
+ },
+ {
+  "start": 114.32,
+  "duration": 3.4,
+  "text": "computing system."
+ },
+ {
+  "start": 116.6,
+  "duration": 3.64,
+  "text": "We're going to need a lot more"
+ },
+ {
+  "start": 117.72,
+  "duration": 4.52,
+  "text": "processing in this new world than in the"
+ },
+ {
+  "start": 120.24,
+  "duration": 2.76,
+  "text": "old world. We need a lot of storage in"
+ },
+ {
+  "start": 122.24,
+  "duration": 3.24,
+  "text": "the old"
+ },
+ {
+  "start": 123.0,
+  "duration": 4.2,
+  "text": "old world. We need a lot of computation"
+ },
+ {
+  "start": 125.48,
+  "duration": 3.36,
+  "text": "in this new world."
+ },
+ {
+  "start": 127.2,
+  "duration": 3.24,
+  "text": "And so"
+ },
+ {
+  "start": 128.84,
+  "duration": 3.8,
+  "text": "so that's that's the first part of it."
+ },
+ {
+  "start": 130.44,
+  "duration": 4.72,
+  "text": "We fundamentally changed computing in"
+ },
+ {
+  "start": 132.64,
+  "duration": 4.24,
+  "text": "the way how computing is done."
+ },
+ {
+  "start": 135.16,
+  "duration": 2.88,
+  "text": "The only thing that would cause it to go"
+ },
+ {
+  "start": 136.88,
+  "duration": 4.28,
+  "text": "back"
+ },
+ {
+  "start": 138.04,
+  "duration": 5.2,
+  "text": "is if this way of computation this this"
+ },
+ {
+  "start": 141.16,
+  "duration": 3.76,
+  "text": "way of computing generating information"
+ },
+ {
+  "start": 143.24,
+  "duration": 3.68,
+  "text": "that's contextually relevant,"
+ },
+ {
+  "start": 144.92,
+  "duration": 5.68,
+  "text": "situationally aware"
+ },
+ {
+  "start": 146.92,
+  "duration": 5.96,
+  "text": "that is grounded on new insight before"
+ },
+ {
+  "start": 150.6,
+  "duration": 4.6,
+  "text": "it generates information. Jensen's first"
+ },
+ {
+  "start": 152.88,
+  "duration": 4.12,
+  "text": "move is to explain what a computer"
+ },
+ {
+  "start": 155.2,
+  "duration": 4.16,
+  "text": "actually is. For the last several"
+ },
+ {
+  "start": 157.0,
+  "duration": 4.84,
+  "text": "decades, a computer was essentially a"
+ },
+ {
+  "start": 159.36,
+  "duration": 4.56,
+  "text": "filing system. You pre-record something,"
+ },
+ {
+  "start": 161.84,
+  "duration": 4.12,
+  "text": "put it on the web, someone searches for"
+ },
+ {
+  "start": 163.92,
+  "duration": 5.0,
+  "text": "it, you retrieve it. Almost zero"
+ },
+ {
+  "start": 165.96,
+  "duration": 6.12,
+  "text": "computation happening in real time. The"
+ },
+ {
+  "start": 168.92,
+  "duration": 6.36,
+  "text": "hard work was done up front, stored, and"
+ },
+ {
+  "start": 172.08,
+  "duration": 5.72,
+  "text": "then looked up on demand. AI flips that"
+ },
+ {
+  "start": 175.28,
+  "duration": 5.28,
+  "text": "entirely. Instead of retrieving a"
+ },
+ {
+  "start": 177.8,
+  "duration": 5.24,
+  "text": "pre-written answer, the system generates"
+ },
+ {
+  "start": 180.56,
+  "duration": 5.36,
+  "text": "one from scratch in response to your"
+ },
+ {
+  "start": 183.04,
+  "duration": 5.48,
+  "text": "specific context. Every single query"
+ },
+ {
+  "start": 185.92,
+  "duration": 5.28,
+  "text": "runs through billions of parameters in"
+ },
+ {
+  "start": 188.52,
+  "duration": 4.24,
+  "text": "real time every single time. And that's"
+ },
+ {
+  "start": 191.2,
+  "duration": 4.44,
+  "text": "a completely different computational"
+ },
+ {
+  "start": 192.76,
+  "duration": 5.8,
+  "text": "load than anything the industry was"
+ },
+ {
+  "start": 195.64,
+  "duration": 5.8,
+  "text": "built to handle. The old world ran on"
+ },
+ {
+  "start": 198.56,
+  "duration": 5.28,
+  "text": "storage, hard drives, cheap commodity"
+ },
+ {
+  "start": 201.44,
+  "duration": 5.72,
+  "text": "infrastructure, and massive data centers"
+ },
+ {
+  "start": 203.84,
+  "duration": 6.12,
+  "text": "full of spinning discs. The new world"
+ },
+ {
+  "start": 207.16,
+  "duration": 5.32,
+  "text": "runs on GPUs doing live inference. You"
+ },
+ {
+  "start": 209.96,
+  "duration": 5.16,
+  "text": "can scale file retrieval with cheap"
+ },
+ {
+  "start": 212.48,
+  "duration": 5.84,
+  "text": "storage. You cannot do that for"
+ },
+ {
+  "start": 215.12,
+  "duration": 6.0,
+  "text": "generative output. The math is orders of"
+ },
+ {
+  "start": 218.32,
+  "duration": 5.6,
+  "text": "magnitude different and the gap is where"
+ },
+ {
+  "start": 221.12,
+  "duration": 5.0,
+  "text": "Nvidia sits. Jensen also says the last"
+ },
+ {
+  "start": 223.92,
+  "duration": 4.92,
+  "text": "five years gave him more confidence in"
+ },
+ {
+  "start": 226.12,
+  "duration": 5.04,
+  "text": "the direction than the previous 10 did."
+ },
+ {
+  "start": 228.84,
+  "duration": 4.64,
+  "text": "Jensen spent 15 years building towards"
+ },
+ {
+  "start": 231.16,
+  "duration": 4.52,
+  "text": "this moment saying the recent stretch"
+ },
+ {
+  "start": 233.48,
+  "duration": 4.52,
+  "text": "validated everything. It pays to"
+ },
+ {
+  "start": 235.68,
+  "duration": 4.88,
+  "text": "understand what he's actually building"
+ },
+ {
+  "start": 238.0,
+  "duration": 4.64,
+  "text": "that on. Warehouses don't make much"
+ },
+ {
+  "start": 240.56,
+  "duration": 5.08,
+  "text": "money."
+ },
+ {
+  "start": 242.64,
+  "duration": 5.24,
+  "text": "Factories directly correlates with a"
+ },
+ {
+  "start": 245.64,
+  "duration": 4.64,
+  "text": "company's revenues."
+ },
+ {
+  "start": 247.88,
+  "duration": 5.32,
+  "text": "And so"
+ },
+ {
+  "start": 250.28,
+  "duration": 5.64,
+  "text": "the computer did two things. Not only"
+ },
+ {
+  "start": 253.2,
+  "duration": 5.44,
+  "text": "did it change the way it did it,"
+ },
+ {
+  "start": 255.92,
+  "duration": 6.12,
+  "text": "its purpose in the world changed."
+ },
+ {
+  "start": 258.64,
+  "duration": 6.04,
+  "text": "It's no longer a computer as a factory."
+ },
+ {
+  "start": 262.04,
+  "duration": 5.24,
+  "text": "It's a factory is used for generation of"
+ },
+ {
+  "start": 264.68,
+  "duration": 2.6,
+  "text": "revenues."
+ },
+ {
+  "start": 267.48,
+  "duration": 5.64,
+  "text": "We now seen not only is this factory"
+ },
+ {
+  "start": 270.52,
+  "duration": 4.8,
+  "text": "generating products, commodities that"
+ },
+ {
+  "start": 273.12,
+  "duration": 4.68,
+  "text": "people want to consume,"
+ },
+ {
+  "start": 275.32,
+  "duration": 5.2,
+  "text": "we're seeing that the commodities are so"
+ },
+ {
+  "start": 277.8,
+  "duration": 5.36,
+  "text": "interesting, so valuable, so to so many"
+ },
+ {
+  "start": 280.52,
+  "duration": 5.8,
+  "text": "different audiences that the tokens are"
+ },
+ {
+  "start": 283.16,
+  "duration": 5.48,
+  "text": "starting to segment like iPhones."
+ },
+ {
+  "start": 286.32,
+  "duration": 4.4,
+  "text": "You have a free tokens,"
+ },
+ {
+  "start": 288.64,
+  "duration": 3.12,
+  "text": "you have premium tokens, and you have"
+ },
+ {
+  "start": 290.72,
+  "duration": 3.52,
+  "text": "several tokens in the middle."
+ },
+ {
+  "start": 291.76,
+  "duration": 5.32,
+  "text": ">> The warehouse versus factory analogy is"
+ },
+ {
+  "start": 294.24,
+  "duration": 5.0,
+  "text": "great. A warehouse is overrated. You"
+ },
+ {
+  "start": 297.08,
+  "duration": 4.04,
+  "text": "build it to hold things, it doesn't"
+ },
+ {
+  "start": 299.24,
+  "duration": 4.32,
+  "text": "generate revenue on its own. It just"
+ },
+ {
+  "start": 301.12,
+  "duration": 5.4,
+  "text": "stores product until someone needs it."
+ },
+ {
+  "start": 303.56,
+  "duration": 4.8,
+  "text": "The company running it is a cost center."
+ },
+ {
+  "start": 306.52,
+  "duration": 4.68,
+  "text": "That's what a traditional data center"
+ },
+ {
+  "start": 308.36,
+  "duration": 5.64,
+  "text": "was, a very expensive building full of"
+ },
+ {
+  "start": 311.2,
+  "duration": 5.2,
+  "text": "storage. Factory is different. A factory"
+ },
+ {
+  "start": 314.0,
+  "duration": 5.2,
+  "text": "takes inputs and produce outputs that"
+ },
+ {
+  "start": 316.4,
+  "duration": 5.32,
+  "text": "people pay for. The output has value"
+ },
+ {
+  "start": 319.2,
+  "duration": 5.28,
+  "text": "independent of what you paid to build"
+ },
+ {
+  "start": 321.72,
+  "duration": 5.52,
+  "text": "the facility. And critically, as demand"
+ },
+ {
+  "start": 324.48,
+  "duration": 5.0,
+  "text": "for the output grows, you build more"
+ },
+ {
+  "start": 327.24,
+  "duration": 4.6,
+  "text": "factories and more money flows to"
+ },
+ {
+  "start": 329.48,
+  "duration": 4.68,
+  "text": "whoever makes the machines running"
+ },
+ {
+  "start": 331.84,
+  "duration": 4.92,
+  "text": "inside of those factories. Jensen's"
+ },
+ {
+  "start": 334.16,
+  "duration": 5.16,
+  "text": "saying AI data centers are factories."
+ },
+ {
+  "start": 336.76,
+  "duration": 5.48,
+  "text": "They take electricity and silicon and"
+ },
+ {
+  "start": 339.32,
+  "duration": 5.52,
+  "text": "produce tokens. And tokens, as it turns"
+ },
+ {
+  "start": 342.24,
+  "duration": 5.28,
+  "text": "out, are something people, companies,"
+ },
+ {
+  "start": 344.84,
+  "duration": 4.4,
+  "text": "and governments are actively paying for."
+ },
+ {
+  "start": 347.52,
+  "duration": 3.4,
+  "text": "That changes the economics of the"
+ },
+ {
+  "start": 349.24,
+  "duration": 4.84,
+  "text": "infrastructure buildout. You're"
+ },
+ {
+  "start": 350.92,
+  "duration": 5.32,
+  "text": "justifying a revenue-generating asset"
+ },
+ {
+  "start": 354.08,
+  "duration": 4.44,
+  "text": "and the model that governs how much you"
+ },
+ {
+  "start": 356.24,
+  "duration": 4.6,
+  "text": "build looks completely different. This"
+ },
+ {
+  "start": 358.52,
+  "duration": 5.12,
+  "text": "is also what undercuts the bear case on"
+ },
+ {
+  "start": 360.84,
+  "duration": 5.16,
+  "text": "AI spend. The pushback has always been"
+ },
+ {
+  "start": 363.64,
+  "duration": 4.52,
+  "text": "that the capital expenditure has to slow"
+ },
+ {
+  "start": 366.0,
+  "duration": 4.2,
+  "text": "eventually because the returns aren't"
+ },
+ {
+  "start": 368.16,
+  "duration": 4.32,
+  "text": "clear. Jensen's response is that the"
+ },
+ {
+  "start": 370.2,
+  "duration": 4.96,
+  "text": "returns are very clear once you"
+ },
+ {
+  "start": 372.48,
+  "duration": 6.12,
+  "text": "understand what the factory is producing"
+ },
+ {
+  "start": 375.16,
+  "duration": 5.04,
+  "text": "and that the demand side is just getting"
+ },
+ {
+  "start": 378.6,
+  "duration": 3.84,
+  "text": "started."
+ },
+ {
+  "start": 380.2,
+  "duration": 3.28,
+  "text": "Yes. And so intelligence, as it turns"
+ },
+ {
+  "start": 382.44,
+  "duration": 3.56,
+  "text": "out,"
+ },
+ {
+  "start": 383.48,
+  "duration": 4.36,
+  "text": "you know, is a scalable product. There's"
+ },
+ {
+  "start": 386.0,
+  "duration": 3.4,
+  "text": "extremely high intelligence products,"
+ },
+ {
+  "start": 387.84,
+  "duration": 3.8,
+  "text": "tokens that you could that are used for"
+ },
+ {
+  "start": 389.4,
+  "duration": 3.16,
+  "text": "specialized things. People be willing to"
+ },
+ {
+  "start": 391.64,
+  "duration": 2.68,
+  "text": "pay"
+ },
+ {
+  "start": 392.56,
+  "duration": 3.16,
+  "text": "you know, the idea that somebody's"
+ },
+ {
+  "start": 394.32,
+  "duration": 4.0,
+  "text": "willing to pay"
+ },
+ {
+  "start": 395.72,
+  "duration": 5.16,
+  "text": "a thousand dollars per million tokens"
+ },
+ {
+  "start": 398.32,
+  "duration": 4.04,
+  "text": "is just around the corner. It's not if,"
+ },
+ {
+  "start": 400.88,
+  "duration": 4.88,
+  "text": "it's only when."
+ },
+ {
+  "start": 402.36,
+  "duration": 6.08,
+  "text": "And so so now we're seeing that the"
+ },
+ {
+  "start": 405.76,
+  "duration": 3.76,
+  "text": "commodity that this factory makes is"
+ },
+ {
+  "start": 408.44,
+  "duration": 2.0,
+  "text": "actually valuable and is"
+ },
+ {
+  "start": 409.52,
+  "duration": 2.76,
+  "text": "revenue-generating and"
+ },
+ {
+  "start": 410.44,
+  "duration": 3.76,
+  "text": "profit-generating."
+ },
+ {
+  "start": 412.28,
+  "duration": 5.68,
+  "text": "How Now the question is, how many of"
+ },
+ {
+  "start": 414.2,
+  "duration": 5.72,
+  "text": "these factories can does the world need?"
+ },
+ {
+  "start": 417.96,
+  "duration": 3.96,
+  "text": "How much how many tokens does the world"
+ },
+ {
+  "start": 419.92,
+  "duration": 4.28,
+  "text": "need?"
+ },
+ {
+  "start": 421.92,
+  "duration": 4.6,
+  "text": "And um"
+ },
+ {
+  "start": 424.2,
+  "duration": 4.32,
+  "text": "how much is society willing to pay for"
+ },
+ {
+  "start": 426.52,
+  "duration": 3.8,
+  "text": "these tokens?"
+ },
+ {
+  "start": 428.52,
+  "duration": 4.24,
+  "text": "And"
+ },
+ {
+  "start": 430.32,
+  "duration": 4.48,
+  "text": "what would happen to the world's economy"
+ },
+ {
+  "start": 432.76,
+  "duration": 4.44,
+  "text": "if the productivity were"
+ },
+ {
+  "start": 434.8,
+  "duration": 4.72,
+  "text": "to improve so substantially?"
+ },
+ {
+  "start": 437.2,
+  "duration": 4.36,
+  "text": "What would happen? Are we are we going"
+ },
+ {
+  "start": 439.52,
+  "duration": 3.44,
+  "text": "to discover new drugs, new products, new"
+ },
+ {
+  "start": 441.56,
+  "duration": 3.28,
+  "text": "services?"
+ },
+ {
+  "start": 442.96,
+  "duration": 5.8,
+  "text": "And so when you take these things in"
+ },
+ {
+  "start": 444.84,
+  "duration": 5.64,
+  "text": "combination, I am absolutely certain"
+ },
+ {
+  "start": 448.76,
+  "duration": 3.8,
+  "text": "that the world's GDP is going to"
+ },
+ {
+  "start": 450.48,
+  "duration": 5.52,
+  "text": "accelerate in growth."
+ },
+ {
+  "start": 452.56,
+  "duration": 5.96,
+  "text": "I'm absolutely certain the percentage of"
+ },
+ {
+  "start": 456.0,
+  "duration": 4.24,
+  "text": "that GDP that will be used for"
+ },
+ {
+  "start": 458.52,
+  "duration": 3.6,
+  "text": "computation"
+ },
+ {
+  "start": 460.24,
+  "duration": 3.2,
+  "text": "will be a hundred times more than the"
+ },
+ {
+  "start": 462.12,
+  "duration": 3.56,
+  "text": "past."
+ },
+ {
+  "start": 463.44,
+  "duration": 3.52,
+  "text": "Because it's no longer a storage unit,"
+ },
+ {
+  "start": 465.68,
+  "duration": 3.64,
+  "text": "it's a"
+ },
+ {
+  "start": 466.96,
+  "duration": 4.16,
+  "text": "product generation unit."
+ },
+ {
+  "start": 469.32,
+  "duration": 3.28,
+  "text": "And so when you look at it in that"
+ },
+ {
+  "start": 471.12,
+  "duration": 4.16,
+  "text": "context,"
+ },
+ {
+  "start": 472.6,
+  "duration": 5.56,
+  "text": "and then you back into what is Nvidia's"
+ },
+ {
+  "start": 475.28,
+  "duration": 5.52,
+  "text": "what does Nvidia's what does Nvidia do"
+ },
+ {
+  "start": 478.16,
+  "duration": 5.92,
+  "text": "and how much of that"
+ },
+ {
+  "start": 480.8,
+  "duration": 5.76,
+  "text": "new economics, new industry would we"
+ },
+ {
+  "start": 484.08,
+  "duration": 4.28,
+  "text": "have to benefit to to address, I think"
+ },
+ {
+  "start": 486.56,
+  "duration": 4.6,
+  "text": "we're going to be a lot lot bigger."
+ },
+ {
+  "start": 488.36,
+  "duration": 7.04,
+  "text": "Jensen's comparing intelligence tiers to"
+ },
+ {
+  "start": 491.16,
+  "duration": 6.24,
+  "text": "iPhone pricing, free, mid, and premium."
+ },
+ {
+  "start": 495.4,
+  "duration": 4.56,
+  "text": "And I don't think this is a stretch"
+ },
+ {
+  "start": 497.4,
+  "duration": 5.36,
+  "text": "because it's already happening. ChatGPT"
+ },
+ {
+  "start": 499.96,
+  "duration": 5.64,
+  "text": "has a free tier and a paid tier."
+ },
+ {
+  "start": 502.76,
+  "duration": 5.04,
+  "text": "Anthropic charges differently by model."
+ },
+ {
+  "start": 505.6,
+  "duration": 4.44,
+  "text": "Enterprise AI contracts price by the"
+ },
+ {
+  "start": 507.8,
+  "duration": 4.6,
+  "text": "call. So the market is already sorting"
+ },
+ {
+  "start": 510.04,
+  "duration": 4.559,
+  "text": "itself out by how much the output is"
+ },
+ {
+  "start": 512.4,
+  "duration": 4.4,
+  "text": "worth to the buyer. What that means in"
+ },
+ {
+  "start": 514.599,
+  "duration": 4.161,
+  "text": "practice is that not all tokens are"
+ },
+ {
+  "start": 516.8,
+  "duration": 4.28,
+  "text": "equal and the ceiling on what someone"
+ },
+ {
+  "start": 518.76,
+  "duration": 4.52,
+  "text": "will pay for the right token is much"
+ },
+ {
+  "start": 521.08,
+  "duration": 6.2,
+  "text": "higher than people assume. Jensen's"
+ },
+ {
+  "start": 523.28,
+  "duration": 6.0,
+  "text": "$1,000 per million tokens figure might"
+ },
+ {
+  "start": 527.28,
+  "duration": 4.0,
+  "text": "actually be something which happens. If"
+ },
+ {
+  "start": 529.28,
+  "duration": 4.16,
+  "text": "a single query is saving a"
+ },
+ {
+  "start": 531.28,
+  "duration": 4.96,
+  "text": "pharmaceutical company six months of lab"
+ },
+ {
+  "start": 533.44,
+  "duration": 4.32,
+  "text": "work, a dollar per query is cheap. If a"
+ },
+ {
+  "start": 536.24,
+  "duration": 4.64,
+  "text": "legal team is using it to review"
+ },
+ {
+  "start": 537.76,
+  "duration": 5.96,
+  "text": "contracts that would cost $50,000 in"
+ },
+ {
+  "start": 540.88,
+  "duration": 5.36,
+  "text": "billable hours, the math works out. The"
+ },
+ {
+  "start": 543.72,
+  "duration": 4.8,
+  "text": "value of the token is a function of what"
+ },
+ {
+  "start": 546.24,
+  "duration": 6.12,
+  "text": "the token is doing, not what the token"
+ },
+ {
+  "start": 548.52,
+  "duration": 6.68,
+  "text": "costs to produce. Jensen then zooms out."
+ },
+ {
+  "start": 552.36,
+  "duration": 5.52,
+  "text": "World GDP accelerating. The percentage"
+ },
+ {
+  "start": 555.2,
+  "duration": 5.32,
+  "text": "of that GDP going to computation is"
+ },
+ {
+  "start": 557.88,
+  "duration": 4.72,
+  "text": "growing a hundred times over. That's"
+ },
+ {
+  "start": 560.52,
+  "duration": 4.64,
+  "text": "what he's baking into the 10 trillion"
+ },
+ {
+  "start": 562.6,
+  "duration": 4.64,
+  "text": "dollar figure, a market that itself"
+ },
+ {
+  "start": 565.16,
+  "duration": 4.92,
+  "text": "grows by an order of magnitude with"
+ },
+ {
+  "start": 567.24,
+  "duration": 5.28,
+  "text": "Nvidia positioned at the center of it."
+ },
+ {
+  "start": 570.08,
+  "duration": 5.36,
+  "text": "chain of going from retrieval to"
+ },
+ {
+  "start": 572.52,
+  "duration": 4.88,
+  "text": "generation, from warehouse to factory,"
+ },
+ {
+  "start": 575.44,
+  "duration": 5.08,
+  "text": "and from commodity to premium tier"
+ },
+ {
+  "start": 577.4,
+  "duration": 4.72,
+  "text": "product is coherent and it's specific."
+ },
+ {
+  "start": 580.52,
+  "duration": 3.92,
+  "text": "Whether the 10 trillion dollar arrives"
+ },
+ {
+  "start": 582.12,
+  "duration": 3.92,
+  "text": "depends on whether the token economy"
+ },
+ {
+  "start": 584.44,
+  "duration": 4.64,
+  "text": "scales the way the infrastructure"
+ },
+ {
+  "start": 586.04,
+  "duration": 4.56,
+  "text": "buildout is betting it will. Now, if you"
+ },
+ {
+  "start": 589.08,
+  "duration": 3.64,
+  "text": "enjoyed this video, please consider"
+ },
+ {
+  "start": 590.6,
+  "duration": 5.32,
+  "text": "subscribing and I'll catch you in the"
+ },
+ {
+  "start": 592.72,
+  "duration": 3.2,
+  "text": "next one. Cheers."
+ }
+]

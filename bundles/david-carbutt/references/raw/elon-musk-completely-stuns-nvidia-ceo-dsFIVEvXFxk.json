@@ -1,0 +1,1652 @@
+[
+ {
+  "start": 0.0,
+  "duration": 4.88,
+  "text": "Today, I'm reacting to Lex Friedman,"
+ },
+ {
+  "start": 2.64,
+  "duration": 5.32,
+  "text": "who's sitting down with Jensen Huang,"
+ },
+ {
+  "start": 4.88,
+  "duration": 5.96,
+  "text": "and Jensen is explaining how Elon"
+ },
+ {
+  "start": 7.96,
+  "duration": 5.6,
+  "text": "managed to build Colossus in just 4"
+ },
+ {
+  "start": 10.84,
+  "duration": 7.36,
+  "text": "months. This is an insane feat of"
+ },
+ {
+  "start": 13.56,
+  "duration": 6.96,
+  "text": "engineering, 200,000 GPUs in 4 months."
+ },
+ {
+  "start": 18.2,
+  "duration": 4.6,
+  "text": "That's genuinely one of the fastest,"
+ },
+ {
+  "start": 20.52,
+  "duration": 5.64,
+  "text": "large-scale infrastructure build-outs"
+ },
+ {
+  "start": 22.8,
+  "duration": 5.12,
+  "text": "anyone has ever pulled off, and Jensen"
+ },
+ {
+  "start": 26.16,
+  "duration": 4.84,
+  "text": "breaks down the specific management"
+ },
+ {
+  "start": 27.92,
+  "duration": 5.52,
+  "text": "instincts that allowed Elon to handle"
+ },
+ {
+  "start": 31.0,
+  "duration": 4.56,
+  "text": "this. Then, Lex asks Jensen how that"
+ },
+ {
+  "start": 33.44,
+  "duration": 4.6,
+  "text": "connects to Nvidia, and Jensen pulls out"
+ },
+ {
+  "start": 35.56,
+  "duration": 5.48,
+  "text": "this concept he's been running for 30"
+ },
+ {
+  "start": 38.04,
+  "duration": 4.72,
+  "text": "years called the speed of light. I've"
+ },
+ {
+  "start": 41.04,
+  "duration": 3.68,
+  "text": "never heard it explained this way"
+ },
+ {
+  "start": 42.76,
+  "duration": 4.72,
+  "text": "before. Let's dive into it."
+ },
+ {
+  "start": 44.72,
+  "duration": 6.4,
+  "text": ">> Highly lauded Elon and his"
+ },
+ {
+  "start": 47.48,
+  "duration": 5.2,
+  "text": "accomplishment in Memphis in building"
+ },
+ {
+  "start": 51.12,
+  "duration": 3.92,
+  "text": "Colossus supercomputer probably in"
+ },
+ {
+  "start": 52.68,
+  "duration": 4.76,
+  "text": "record time in just 4 months. It's now"
+ },
+ {
+  "start": 55.04,
+  "duration": 4.08,
+  "text": "at 200,000 GPUs and growing very"
+ },
+ {
+  "start": 57.44,
+  "duration": 3.48,
+  "text": "quickly. Is there something that you"
+ },
+ {
+  "start": 59.12,
+  "duration": 4.0,
+  "text": "could speak to the understand about his"
+ },
+ {
+  "start": 60.92,
+  "duration": 4.4,
+  "text": "approach that's instructive to the"
+ },
+ {
+  "start": 63.12,
+  "duration": 4.2,
+  "text": "broadly to all the data center creators"
+ },
+ {
+  "start": 65.32,
+  "duration": 3.44,
+  "text": "that's that enabled that kind of"
+ },
+ {
+  "start": 67.32,
+  "duration": 3.56,
+  "text": "accomplishment? His approach to"
+ },
+ {
+  "start": 68.76,
+  "duration": 4.72,
+  "text": "engineering, his approach to the whole"
+ },
+ {
+  "start": 70.88,
+  "duration": 5.48,
+  "text": "management of construction, everything."
+ },
+ {
+  "start": 73.48,
+  "duration": 5.64,
+  "text": "First of all, Elon is deep in so many"
+ },
+ {
+  "start": 76.36,
+  "duration": 5.04,
+  "text": "different topics, yet he's also a really"
+ },
+ {
+  "start": 79.12,
+  "duration": 4.52,
+  "text": "good systems thinker. And so, he's able"
+ },
+ {
+  "start": 81.4,
+  "duration": 3.4,
+  "text": "to think through multiple disciplines."
+ },
+ {
+  "start": 83.64,
+  "duration": 3.16,
+  "text": "And"
+ },
+ {
+  "start": 84.8,
+  "duration": 2.84,
+  "text": "and he obviously"
+ },
+ {
+  "start": 86.8,
+  "duration": 3.16,
+  "text": "uh"
+ },
+ {
+  "start": 87.64,
+  "duration": 4.6,
+  "text": "pushes things, questions everything."
+ },
+ {
+  "start": 89.96,
+  "duration": 4.12,
+  "text": "Whether number one, is it necessary?"
+ },
+ {
+  "start": 92.24,
+  "duration": 4.04,
+  "text": "Number two, does it have to be done this"
+ },
+ {
+  "start": 94.08,
+  "duration": 3.52,
+  "text": "way? Does it have to take this long? He"
+ },
+ {
+  "start": 96.28,
+  "duration": 4.12,
+  "text": "has the ability"
+ },
+ {
+  "start": 97.6,
+  "duration": 4.84,
+  "text": "to question everything uh to the point"
+ },
+ {
+  "start": 100.4,
+  "duration": 4.76,
+  "text": "where everything is down to its minimal"
+ },
+ {
+  "start": 102.44,
+  "duration": 4.84,
+  "text": "amount that's necessary. You can't take"
+ },
+ {
+  "start": 105.16,
+  "duration": 4.76,
+  "text": "anything else out. And and yet the the"
+ },
+ {
+  "start": 107.28,
+  "duration": 5.04,
+  "text": "necessary um capabilities of the product"
+ },
+ {
+  "start": 109.92,
+  "duration": 4.0,
+  "text": "retains, you know? And so, he's he is as"
+ },
+ {
+  "start": 112.32,
+  "duration": 3.6,
+  "text": "minimalist as you could possibly"
+ },
+ {
+  "start": 113.92,
+  "duration": 2.8,
+  "text": "imagine. And he does it at a system"
+ },
+ {
+  "start": 115.92,
+  "duration": 3.32,
+  "text": "system scale."
+ },
+ {
+  "start": 116.72,
+  "duration": 4.92,
+  "text": ">> Quick plug, we've helped loads of"
+ },
+ {
+  "start": 119.24,
+  "duration": 4.44,
+  "text": "different businesses make money using"
+ },
+ {
+  "start": 121.64,
+  "duration": 3.92,
+  "text": "YouTube. If what you're doing at the"
+ },
+ {
+  "start": 123.68,
+  "duration": 4.56,
+  "text": "moment isn't working, or you want to"
+ },
+ {
+  "start": 125.56,
+  "duration": 4.68,
+  "text": "help turbocharge your business, click"
+ },
+ {
+  "start": 128.24,
+  "duration": 4.28,
+  "text": "the top link below, and let's see if we"
+ },
+ {
+  "start": 130.24,
+  "duration": 4.6,
+  "text": "can help you grow your business at all"
+ },
+ {
+  "start": 132.52,
+  "duration": 5.16,
+  "text": "using YouTube. Okay, so Jensen calls"
+ },
+ {
+  "start": 134.84,
+  "duration": 5.6,
+  "text": "Elon a systems thinker who can work"
+ },
+ {
+  "start": 137.68,
+  "duration": 5.0,
+  "text": "across disciplines, and I think that is"
+ },
+ {
+  "start": 140.44,
+  "duration": 4.76,
+  "text": "core to it. The engineers who build"
+ },
+ {
+  "start": 142.68,
+  "duration": 5.4,
+  "text": "great things usually go extremely deep"
+ },
+ {
+  "start": 145.2,
+  "duration": 5.4,
+  "text": "in one area. Elon operates very"
+ },
+ {
+  "start": 148.08,
+  "duration": 4.4,
+  "text": "differently. He holds the hardware, the"
+ },
+ {
+  "start": 150.6,
+  "duration": 4.96,
+  "text": "construction logistics, the power, the"
+ },
+ {
+  "start": 152.48,
+  "duration": 4.44,
+  "text": "software stack, all at once, and finds"
+ },
+ {
+  "start": 155.56,
+  "duration": 3.88,
+  "text": "where they're talking to each other."
+ },
+ {
+  "start": 156.92,
+  "duration": 4.84,
+  "text": "Outside a handful of people of the last"
+ },
+ {
+  "start": 159.44,
+  "duration": 4.28,
+  "text": "century, maybe Steve Jobs for an example"
+ },
+ {
+  "start": 161.76,
+  "duration": 4.4,
+  "text": "in a different domain, it's hard to find"
+ },
+ {
+  "start": 163.72,
+  "duration": 4.2,
+  "text": "examples of people operating at this"
+ },
+ {
+  "start": 166.16,
+  "duration": 4.6,
+  "text": "scale. One of the most useful things"
+ },
+ {
+  "start": 167.92,
+  "duration": 5.16,
+  "text": "Jensen points to is the question Elon"
+ },
+ {
+  "start": 170.76,
+  "duration": 4.36,
+  "text": "apparently asks about everything: Is"
+ },
+ {
+  "start": 173.08,
+  "duration": 3.92,
+  "text": "this necessary? Does it have to be done"
+ },
+ {
+  "start": 175.12,
+  "duration": 3.8,
+  "text": "this way? Does it have to take this"
+ },
+ {
+  "start": 177.0,
+  "duration": 4.04,
+  "text": "long? That's a different starting point"
+ },
+ {
+  "start": 178.92,
+  "duration": 4.2,
+  "text": "than optimizing within an existing"
+ },
+ {
+  "start": 181.04,
+  "duration": 4.6,
+  "text": "process. It questions whether the"
+ },
+ {
+  "start": 183.12,
+  "duration": 3.92,
+  "text": "process should exist at all. This"
+ },
+ {
+  "start": 185.64,
+  "duration": 3.68,
+  "text": "discipline of questioning every"
+ },
+ {
+  "start": 187.04,
+  "duration": 4.68,
+  "text": "assumption is harder to maintain than it"
+ },
+ {
+  "start": 189.32,
+  "duration": 4.76,
+  "text": "sounds, especially once an organization"
+ },
+ {
+  "start": 191.72,
+  "duration": 5.04,
+  "text": "reaches a size where processes exist"
+ },
+ {
+  "start": 194.08,
+  "duration": 5.76,
+  "text": "specifically to protect against chaos."
+ },
+ {
+  "start": 196.76,
+  "duration": 5.72,
+  "text": "In most large organizations, timelines"
+ },
+ {
+  "start": 199.84,
+  "duration": 4.92,
+  "text": "are inherited, processes, approvals,"
+ },
+ {
+  "start": 202.48,
+  "duration": 5.44,
+  "text": "vendor schedules, everyone treats those"
+ },
+ {
+  "start": 204.76,
+  "duration": 5.68,
+  "text": "as fixed inputs. Elon treats them all as"
+ },
+ {
+  "start": 207.92,
+  "duration": 4.96,
+  "text": "negotiable. What that does to a team is"
+ },
+ {
+  "start": 210.44,
+  "duration": 4.96,
+  "text": "specific. People stop self-censoring"
+ },
+ {
+  "start": 212.88,
+  "duration": 4.64,
+  "text": "ideas that normally assume leadership"
+ },
+ {
+  "start": 215.4,
+  "duration": 4.56,
+  "text": "would reject as unrealistic. When the"
+ },
+ {
+  "start": 217.52,
+  "duration": 4.96,
+  "text": "CEO is personally questioning every"
+ },
+ {
+  "start": 219.96,
+  "duration": 4.48,
+  "text": "assumption at that level, it moves"
+ },
+ {
+  "start": 222.48,
+  "duration": 4.4,
+  "text": "through the organization. Suppliers"
+ },
+ {
+  "start": 224.44,
+  "duration": 4.76,
+  "text": "re-prioritize, engineers stop treating"
+ },
+ {
+  "start": 226.88,
+  "duration": 4.88,
+  "text": "hard problems as fixed limits. The"
+ },
+ {
+  "start": 229.2,
+  "duration": 4.56,
+  "text": "urgency becomes self-reinforcing, and"
+ },
+ {
+  "start": 231.76,
+  "duration": 4.0,
+  "text": "4-month timelines start to feel"
+ },
+ {
+  "start": 233.76,
+  "duration": 4.4,
+  "text": "achievable, not as a motivational"
+ },
+ {
+  "start": 235.76,
+  "duration": 4.96,
+  "text": "exercise, but because the constraints"
+ },
+ {
+  "start": 238.16,
+  "duration": 4.52,
+  "text": "that made them impossible have been"
+ },
+ {
+  "start": 240.72,
+  "duration": 4.04,
+  "text": "removed. The Colossus build is probably"
+ },
+ {
+  "start": 242.68,
+  "duration": 4.96,
+  "text": "the best world example of what that"
+ },
+ {
+  "start": 244.76,
+  "duration": 6.92,
+  "text": "looks like in practice. A gigantic GPU"
+ },
+ {
+  "start": 247.64,
+  "duration": 6.4,
+  "text": "cluster built in 122 days in a facility"
+ },
+ {
+  "start": 251.68,
+  "duration": 4.12,
+  "text": "that didn't exist. The prior assumption"
+ },
+ {
+  "start": 254.04,
+  "duration": 4.759,
+  "text": "in the industry was that a build like"
+ },
+ {
+  "start": 255.8,
+  "duration": 4.84,
+  "text": "that takes 2 to 3 years. Elon's team"
+ },
+ {
+  "start": 258.799,
+  "duration": 5.801,
+  "text": "treated that assumption as a starting"
+ },
+ {
+  "start": 260.64,
+  "duration": 7.0,
+  "text": "point for negotiation, not a constraint."
+ },
+ {
+  "start": 264.6,
+  "duration": 6.08,
+  "text": "I also love the fact that he he is um he"
+ },
+ {
+  "start": 267.64,
+  "duration": 5.2,
+  "text": "is represented, he is present at the"
+ },
+ {
+  "start": 270.68,
+  "duration": 4.2,
+  "text": "point of action. Mhm."
+ },
+ {
+  "start": 272.84,
+  "duration": 4.12,
+  "text": "You know, he'll just go there. If"
+ },
+ {
+  "start": 274.88,
+  "duration": 3.88,
+  "text": "there's a problem, he'll just go there"
+ },
+ {
+  "start": 276.96,
+  "duration": 4.56,
+  "text": "and he'll show me the problem. You know,"
+ },
+ {
+  "start": 278.76,
+  "duration": 5.36,
+  "text": "when you do all of this in combination,"
+ },
+ {
+  "start": 281.52,
+  "duration": 4.96,
+  "text": "you overcome a lot of previous this is"
+ },
+ {
+  "start": 284.12,
+  "duration": 3.48,
+  "text": "just the way we do it. I'm waiting for"
+ },
+ {
+  "start": 286.48,
+  "duration": 3.48,
+  "text": "them."
+ },
+ {
+  "start": 287.6,
+  "duration": 4.36,
+  "text": "I you know, I mean, just everybody has a"
+ },
+ {
+  "start": 289.96,
+  "duration": 4.52,
+  "text": "lot of excuses. And then the last thing"
+ },
+ {
+  "start": 291.96,
+  "duration": 4.04,
+  "text": "is when when you act personally with so"
+ },
+ {
+  "start": 294.48,
+  "duration": 3.12,
+  "text": "much urgency,"
+ },
+ {
+  "start": 296.0,
+  "duration": 2.84,
+  "text": "uh it causes everybody else to act with"
+ },
+ {
+  "start": 297.6,
+  "duration": 3.32,
+  "text": "urgency."
+ },
+ {
+  "start": 298.84,
+  "duration": 3.6,
+  "text": "You know, and and every supplier has a"
+ },
+ {
+  "start": 300.92,
+  "duration": 3.92,
+  "text": "lot of customers going on. Every"
+ },
+ {
+  "start": 302.44,
+  "duration": 4.92,
+  "text": "supplier has a lot of projects going on."
+ },
+ {
+  "start": 304.84,
+  "duration": 4.84,
+  "text": "And he he make it he made it he makes it"
+ },
+ {
+  "start": 307.36,
+  "duration": 4.24,
+  "text": "his business that he's the top priority"
+ },
+ {
+  "start": 309.68,
+  "duration": 4.28,
+  "text": "of everybody else's, you know, projects."
+ },
+ {
+  "start": 311.6,
+  "duration": 4.4,
+  "text": ">> The present at the point of action line"
+ },
+ {
+  "start": 313.96,
+  "duration": 4.0,
+  "text": "is, I think, quite important. Jensen"
+ },
+ {
+  "start": 316.0,
+  "duration": 3.76,
+  "text": "says Elon will just show up and say,"
+ },
+ {
+  "start": 317.96,
+  "duration": 3.6,
+  "text": "\"Show me the problem.\" That's a CEO"
+ },
+ {
+  "start": 319.76,
+  "duration": 4.48,
+  "text": "going to where the work is happening"
+ },
+ {
+  "start": 321.56,
+  "duration": 4.88,
+  "text": "before it gets summarized. At that level"
+ },
+ {
+  "start": 324.24,
+  "duration": 4.12,
+  "text": "of seniority, information arrives"
+ },
+ {
+  "start": 326.44,
+  "duration": 3.36,
+  "text": "pre-filtered, three layers of"
+ },
+ {
+  "start": 328.36,
+  "duration": 3.88,
+  "text": "summarization before it reaches the"
+ },
+ {
+  "start": 329.8,
+  "duration": 5.36,
+  "text": "person making the call. And by then, the"
+ },
+ {
+  "start": 332.24,
+  "duration": 4.84,
+  "text": "texture of the actual problem is gone."
+ },
+ {
+  "start": 335.16,
+  "duration": 3.72,
+  "text": "Elon goes to where the work is happening"
+ },
+ {
+  "start": 337.08,
+  "duration": 4.2,
+  "text": "before it gets summarized. There's a"
+ },
+ {
+  "start": 338.88,
+  "duration": 4.28,
+  "text": "compounding advantage to that. You catch"
+ },
+ {
+  "start": 341.28,
+  "duration": 4.0,
+  "text": "problems earlier, you understand what's"
+ },
+ {
+  "start": 343.16,
+  "duration": 4.68,
+  "text": "happening on the ground level, and you"
+ },
+ {
+  "start": 345.28,
+  "duration": 4.8,
+  "text": "send a signal to the team that no detail"
+ },
+ {
+  "start": 347.84,
+  "duration": 4.44,
+  "text": "is beneath you. It's hard to coast when"
+ },
+ {
+  "start": 350.08,
+  "duration": 4.4,
+  "text": "the CEO might show up on the floor and"
+ },
+ {
+  "start": 352.28,
+  "duration": 4.36,
+  "text": "ask you to walk him through exactly what"
+ },
+ {
+  "start": 354.48,
+  "duration": 4.32,
+  "text": "you're doing and why. Lex mentions of"
+ },
+ {
+  "start": 356.64,
+  "duration": 4.36,
+  "text": "being in these meetings and watching"
+ },
+ {
+  "start": 358.8,
+  "duration": 5.24,
+  "text": "Elon go through the entire process of"
+ },
+ {
+  "start": 361.0,
+  "duration": 5.32,
+  "text": "how cables get plugged into a rack step"
+ },
+ {
+  "start": 364.04,
+  "duration": 4.16,
+  "text": "by step with the engineer doing it."
+ },
+ {
+  "start": 366.32,
+  "duration": 3.72,
+  "text": "That's building intuition at the ground"
+ },
+ {
+  "start": 368.2,
+  "duration": 3.88,
+  "text": "level, so your decisions at the top"
+ },
+ {
+  "start": 370.04,
+  "duration": 3.56,
+  "text": "level are actually still grounded in"
+ },
+ {
+  "start": 372.08,
+  "duration": 3.92,
+  "text": "reality. Once you understand the"
+ },
+ {
+  "start": 373.6,
+  "duration": 3.96,
+  "text": "inefficiencies at the task level, you"
+ },
+ {
+  "start": 376.0,
+  "duration": 3.88,
+  "text": "immediately start seeing them at the"
+ },
+ {
+  "start": 377.56,
+  "duration": 4.08,
+  "text": "systems level, too. And then, you have"
+ },
+ {
+  "start": 379.88,
+  "duration": 4.4,
+  "text": "the ability to either fix the small"
+ },
+ {
+  "start": 381.64,
+  "duration": 4.84,
+  "text": "thing or blow up the whole approach"
+ },
+ {
+  "start": 384.28,
+  "duration": 4.72,
+  "text": "entirely. And the supply piece is"
+ },
+ {
+  "start": 386.48,
+  "duration": 5.08,
+  "text": "tactical in a very specific way. Every"
+ },
+ {
+  "start": 389.0,
+  "duration": 4.4,
+  "text": "supplier has a dozen projects running at"
+ },
+ {
+  "start": 391.56,
+  "duration": 4.04,
+  "text": "once. You're competing for their"
+ },
+ {
+  "start": 393.4,
+  "duration": 4.6,
+  "text": "attention and bandwidth. Showing up"
+ },
+ {
+  "start": 395.6,
+  "duration": 4.92,
+  "text": "personally is a resource allocation"
+ },
+ {
+  "start": 398.0,
+  "duration": 4.72,
+  "text": "strategy. It signals to the supplier"
+ },
+ {
+  "start": 400.52,
+  "duration": 4.68,
+  "text": "that this is the most important project"
+ },
+ {
+  "start": 402.72,
+  "duration": 4.16,
+  "text": "in the room right now, which changes"
+ },
+ {
+  "start": 405.2,
+  "duration": 3.32,
+  "text": "where they put their people. For"
+ },
+ {
+  "start": 406.88,
+  "duration": 3.88,
+  "text": "something like Colossus, where you're"
+ },
+ {
+  "start": 408.52,
+  "duration": 4.48,
+  "text": "trying to do in 4 months what normally"
+ },
+ {
+  "start": 410.76,
+  "duration": 4.76,
+  "text": "takes 18, getting that supply"
+ },
+ {
+  "start": 413.0,
+  "duration": 5.76,
+  "text": "prioritization probably shaves weeks off"
+ },
+ {
+  "start": 415.52,
+  "duration": 4.84,
+  "text": "the timeline just on its own. And so, he"
+ },
+ {
+  "start": 418.76,
+  "duration": 2.96,
+  "text": "does that by demonstrating Yeah, I've"
+ },
+ {
+  "start": 420.36,
+  "duration": 3.64,
+  "text": "been in a bunch of those meetings. It's"
+ },
+ {
+  "start": 421.72,
+  "duration": 5.24,
+  "text": "it's fun to watch cuz really not enough"
+ },
+ {
+  "start": 424.0,
+  "duration": 3.76,
+  "text": "people ask the question like, \"Okay, so"
+ },
+ {
+  "start": 426.96,
+  "duration": 3.8,
+  "text": "uh"
+ },
+ {
+  "start": 427.76,
+  "duration": 4.56,
+  "text": "can this be done a lot faster, and how?"
+ },
+ {
+  "start": 430.76,
+  "duration": 1.96,
+  "text": "Why does it have to take this long?\""
+ },
+ {
+  "start": 432.32,
+  "duration": 1.92,
+  "text": ">> Yeah, right."
+ },
+ {
+  "start": 432.72,
+  "duration": 3.8,
+  "text": ">> And then that becomes an engineering"
+ },
+ {
+  "start": 434.24,
+  "duration": 4.96,
+  "text": "question often. And yes, I think when"
+ },
+ {
+  "start": 436.52,
+  "duration": 4.16,
+  "text": "you get the ground truth of actually I"
+ },
+ {
+  "start": 439.2,
+  "duration": 2.6,
+  "text": "remember um"
+ },
+ {
+  "start": 440.68,
+  "duration": 3.0,
+  "text": "one of the times I was hanging out with"
+ },
+ {
+  "start": 441.8,
+  "duration": 3.56,
+  "text": "him, he literally is going through the"
+ },
+ {
+  "start": 443.68,
+  "duration": 3.0,
+  "text": "entire process of how to plug in cables"
+ },
+ {
+  "start": 445.36,
+  "duration": 4.28,
+  "text": "into a rack."
+ },
+ {
+  "start": 446.68,
+  "duration": 4.88,
+  "text": "And he's was working with an engineer on"
+ },
+ {
+  "start": 449.64,
+  "duration": 3.28,
+  "text": "the ground that's doing that task, and"
+ },
+ {
+  "start": 451.56,
+  "duration": 3.2,
+  "text": "he's just trying to understand what does"
+ },
+ {
+  "start": 452.92,
+  "duration": 3.48,
+  "text": "that process look like so it can be less"
+ },
+ {
+  "start": 454.76,
+  "duration": 3.56,
+  "text": "error-prone."
+ },
+ {
+  "start": 456.4,
+  "duration": 4.64,
+  "text": "And just building up that intuition from"
+ },
+ {
+  "start": 458.32,
+  "duration": 4.8,
+  "text": "every single task involved in"
+ },
+ {
+  "start": 461.04,
+  "duration": 5.32,
+  "text": "putting together the data center, you"
+ },
+ {
+  "start": 463.12,
+  "duration": 6.04,
+  "text": "start to immediately get a sense at the"
+ },
+ {
+  "start": 466.36,
+  "duration": 5.6,
+  "text": "detailed scale and at the broad system"
+ },
+ {
+  "start": 469.16,
+  "duration": 4.56,
+  "text": "scale of where the inefficiencies are."
+ },
+ {
+  "start": 471.96,
+  "duration": 3.44,
+  "text": "And so, you can make it more and more"
+ },
+ {
+  "start": 473.72,
+  "duration": 3.72,
+  "text": "and more efficient. Plus, you have the"
+ },
+ {
+  "start": 475.4,
+  "duration": 3.4,
+  "text": "big hammer of being able to say, \"Let's"
+ },
+ {
+  "start": 477.44,
+  "duration": 3.52,
+  "text": "do it totally different.\""
+ },
+ {
+  "start": 478.8,
+  "duration": 4.72,
+  "text": ">> Yeah. And remove all possible blockers."
+ },
+ {
+  "start": 480.96,
+  "duration": 4.2,
+  "text": ">> That's right. Is there parallels in the"
+ },
+ {
+  "start": 483.52,
+  "duration": 3.52,
+  "text": "Nvidia extreme systems co-design"
+ },
+ {
+  "start": 485.16,
+  "duration": 3.92,
+  "text": "approach that you see in the way Elon"
+ },
+ {
+  "start": 487.04,
+  "duration": 3.72,
+  "text": "approaches systems engineering?"
+ },
+ {
+  "start": 489.08,
+  "duration": 3.76,
+  "text": "Well, first of all, the co-design is a"
+ },
+ {
+  "start": 490.76,
+  "duration": 4.16,
+  "text": "ultimate systems engineering problem."
+ },
+ {
+  "start": 492.84,
+  "duration": 4.0,
+  "text": "And so, we approach we approach the work"
+ },
+ {
+  "start": 494.92,
+  "duration": 3.8,
+  "text": "that we do from that first from that"
+ },
+ {
+  "start": 496.84,
+  "duration": 5.6,
+  "text": "principle. Um the other thing that we"
+ },
+ {
+  "start": 498.72,
+  "duration": 7.32,
+  "text": "do, this is a a philosophy that a state"
+ },
+ {
+  "start": 502.44,
+  "duration": 6.52,
+  "text": "of mind, I guess, a method uh that I"
+ },
+ {
+  "start": 506.04,
+  "duration": 4.88,
+  "text": "started uh 30 years ago, and it's called"
+ },
+ {
+  "start": 508.96,
+  "duration": 3.4,
+  "text": "the speed of light. The speed of light"
+ },
+ {
+  "start": 510.92,
+  "duration": 4.44,
+  "text": "is not just about the speed speed of"
+ },
+ {
+  "start": 512.36,
+  "duration": 5.799,
+  "text": "light is my my shorthand for"
+ },
+ {
+  "start": 515.36,
+  "duration": 4.44,
+  "text": "what's the limit of what physics can do."
+ },
+ {
+  "start": 518.159,
+  "duration": 2.961,
+  "text": "And so, every single everything"
+ },
+ {
+  "start": 519.8,
+  "duration": 3.32,
+  "text": "everything that we do is compared"
+ },
+ {
+  "start": 521.12,
+  "duration": 6.84,
+  "text": "against the speed of light. Um memory"
+ },
+ {
+  "start": 523.12,
+  "duration": 8.44,
+  "text": "speed, um math speed, uh power, cost,"
+ },
+ {
+  "start": 527.96,
+  "duration": 5.72,
+  "text": "time, effort, number people,"
+ },
+ {
+  "start": 531.56,
+  "duration": 3.68,
+  "text": "manufacturing cycle time,"
+ },
+ {
+  "start": 533.68,
+  "duration": 4.16,
+  "text": "when you think about latency versus"
+ },
+ {
+  "start": 535.24,
+  "duration": 6.6,
+  "text": "throughput, when you think about cost"
+ },
+ {
+  "start": 537.84,
+  "duration": 6.56,
+  "text": "versus throughput, cost versus capacity,"
+ },
+ {
+  "start": 541.84,
+  "duration": 5.16,
+  "text": "all of these things you test against the"
+ },
+ {
+  "start": 544.4,
+  "duration": 5.16,
+  "text": "speed of light to achieve"
+ },
+ {
+  "start": 547.0,
+  "duration": 4.24,
+  "text": "all of these different constraints"
+ },
+ {
+  "start": 549.56,
+  "duration": 4.28,
+  "text": "separately,"
+ },
+ {
+  "start": 551.24,
+  "duration": 4.12,
+  "text": "and then when you consider it together,"
+ },
+ {
+  "start": 553.84,
+  "duration": 4.0,
+  "text": "you know you have to make compromises"
+ },
+ {
+  "start": 555.36,
+  "duration": 4.76,
+  "text": "because a system that achieves extremely"
+ },
+ {
+  "start": 557.84,
+  "duration": 4.28,
+  "text": "low latency versus a a system that"
+ },
+ {
+  "start": 560.12,
+  "duration": 4.2,
+  "text": "achieves very high throughput are"
+ },
+ {
+  "start": 562.12,
+  "duration": 4.2,
+  "text": "architected fundamentally differently,"
+ },
+ {
+  "start": 564.32,
+  "duration": 5.0,
+  "text": "but you want to know what's the speed of"
+ },
+ {
+  "start": 566.32,
+  "duration": 5.28,
+  "text": "light of a system that achieves high"
+ },
+ {
+  "start": 569.32,
+  "duration": 5.2,
+  "text": "throughput, what's the speed of light of"
+ },
+ {
+  "start": 571.6,
+  "duration": 4.52,
+  "text": "a system that achieves low latency,"
+ },
+ {
+  "start": 574.52,
+  "duration": 3.76,
+  "text": "and then when you think about the total"
+ },
+ {
+  "start": 576.12,
+  "duration": 3.96,
+  "text": "system, you can make trade-offs."
+ },
+ {
+  "start": 578.28,
+  "duration": 3.36,
+  "text": "And so, I I force everybody to think"
+ },
+ {
+  "start": 580.08,
+  "duration": 3.8,
+  "text": "about what's this what the first the"
+ },
+ {
+  "start": 581.64,
+  "duration": 4.16,
+  "text": "first principles, the limits, the"
+ },
+ {
+  "start": 583.88,
+  "duration": 5.64,
+  "text": "physical limits for everything before"
+ },
+ {
+  "start": 585.8,
+  "duration": 5.4,
+  "text": "we, you know, before we do anything. And"
+ },
+ {
+  "start": 589.52,
+  "duration": 3.6,
+  "text": "and we test everything against that. And"
+ },
+ {
+  "start": 591.2,
+  "duration": 4.44,
+  "text": "so, that's a good frame of mind."
+ },
+ {
+  "start": 593.12,
+  "duration": 4.92,
+  "text": ">> Jensen's speed of light concept is worth"
+ },
+ {
+  "start": 595.64,
+  "duration": 4.68,
+  "text": "absorbing. The idea is that before you"
+ },
+ {
+  "start": 598.04,
+  "duration": 4.8,
+  "text": "build anything, you figure out what the"
+ },
+ {
+  "start": 600.32,
+  "duration": 5.24,
+  "text": "physical limit is. The benchmark is"
+ },
+ {
+  "start": 602.84,
+  "duration": 4.72,
+  "text": "physics, not industry standard, not what"
+ },
+ {
+  "start": 605.56,
+  "duration": 4.44,
+  "text": "competitors shipped last year. The"
+ },
+ {
+  "start": 607.56,
+  "duration": 5.32,
+  "text": "theoretical maximum that the laws of"
+ },
+ {
+  "start": 610.0,
+  "duration": 5.8,
+  "text": "physics allow. Memory speed, math speed,"
+ },
+ {
+  "start": 612.88,
+  "duration": 5.16,
+  "text": "power, cost, manufacturing cycle time."
+ },
+ {
+  "start": 615.8,
+  "duration": 4.56,
+  "text": "You test everything against that limit"
+ },
+ {
+  "start": 618.04,
+  "duration": 3.8,
+  "text": "first. Why that matters? It changes how"
+ },
+ {
+  "start": 620.36,
+  "duration": 3.68,
+  "text": "you think about the gap between where"
+ },
+ {
+  "start": 621.84,
+  "duration": 4.16,
+  "text": "you are and where you could be. If"
+ },
+ {
+  "start": 624.04,
+  "duration": 4.36,
+  "text": "you're benchmarking against competitors,"
+ },
+ {
+  "start": 626.0,
+  "duration": 4.36,
+  "text": "a 20% improvement sounds strong. But, if"
+ },
+ {
+  "start": 628.4,
+  "duration": 4.08,
+  "text": "you're benchmarking against physics, you"
+ },
+ {
+  "start": 630.36,
+  "duration": 4.28,
+  "text": "might find you're sitting at 30% of the"
+ },
+ {
+  "start": 632.48,
+  "duration": 3.92,
+  "text": "theoretical maximum, and you find"
+ },
+ {
+  "start": 634.64,
+  "duration": 4.28,
+  "text": "there's still significant efficiency"
+ },
+ {
+  "start": 636.4,
+  "duration": 5.04,
+  "text": "still available that the industry hasn't"
+ },
+ {
+  "start": 638.92,
+  "duration": 5.44,
+  "text": "gone after. Knowing you're at 30% of"
+ },
+ {
+  "start": 641.44,
+  "duration": 5.48,
+  "text": "theoretical maximum changes the internal"
+ },
+ {
+  "start": 644.36,
+  "duration": 4.96,
+  "text": "conversation entirely. You're no longer"
+ },
+ {
+  "start": 646.92,
+  "duration": 5.04,
+  "text": "celebrating incremental wins. You're"
+ },
+ {
+  "start": 649.32,
+  "duration": 4.48,
+  "text": "asking why the remaining 70% hasn't been"
+ },
+ {
+  "start": 651.96,
+  "duration": 3.96,
+  "text": "touched. Jensen's been running this"
+ },
+ {
+  "start": 653.8,
+  "duration": 4.16,
+  "text": "framework for 30 years, and it's one of"
+ },
+ {
+  "start": 655.92,
+  "duration": 4.76,
+  "text": "the less discussed reasons why Nvidia"
+ },
+ {
+  "start": 657.96,
+  "duration": 5.36,
+  "text": "keeps pulling ahead. Hiring smart people"
+ },
+ {
+  "start": 660.68,
+  "duration": 4.56,
+  "text": "is table stakes. What Nvidia has done in"
+ },
+ {
+  "start": 663.32,
+  "duration": 4.76,
+  "text": "institutionalizing a way of thinking"
+ },
+ {
+  "start": 665.24,
+  "duration": 5.599,
+  "text": "that forces engineers to separate what"
+ },
+ {
+  "start": 668.08,
+  "duration": 4.8,
+  "text": "we've always done from what's possible."
+ },
+ {
+  "start": 670.839,
+  "duration": 4.201,
+  "text": "That gap between physical limit and"
+ },
+ {
+  "start": 672.88,
+  "duration": 4.0,
+  "text": "current performance is where efficiency"
+ },
+ {
+  "start": 675.04,
+  "duration": 4.52,
+  "text": "gets left on the table. And in most"
+ },
+ {
+  "start": 676.88,
+  "duration": 4.8,
+  "text": "organizations, nobody measured it. So,"
+ },
+ {
+  "start": 679.56,
+  "duration": 3.68,
+  "text": "nobody knows it's there. Jensen adds"
+ },
+ {
+  "start": 681.68,
+  "duration": 3.68,
+  "text": "something different on top of that."
+ },
+ {
+  "start": 683.24,
+  "duration": 4.12,
+  "text": "Different systems optimize for different"
+ },
+ {
+  "start": 685.36,
+  "duration": 4.32,
+  "text": "constraints. Low latency and high"
+ },
+ {
+  "start": 687.36,
+  "duration": 4.64,
+  "text": "throughput are architected differently"
+ },
+ {
+  "start": 689.68,
+  "duration": 4.0,
+  "text": "at a fundamental level. So, you need to"
+ },
+ {
+  "start": 692.0,
+  "duration": 3.88,
+  "text": "know the speed of life at each"
+ },
+ {
+  "start": 693.68,
+  "duration": 4.32,
+  "text": "constraint separately before you can"
+ },
+ {
+  "start": 695.88,
+  "duration": 4.08,
+  "text": "figure out the right tradeoffs when you"
+ },
+ {
+  "start": 698.0,
+  "duration": 4.36,
+  "text": "combine them. The compounding advantage"
+ },
+ {
+  "start": 699.96,
+  "duration": 4.52,
+  "text": "in chip design comes from this. Each"
+ },
+ {
+  "start": 702.36,
+  "duration": 4.04,
+  "text": "generation is a fresh measurement"
+ },
+ {
+  "start": 704.48,
+  "duration": 4.56,
+  "text": "against what physics allows. The"
+ },
+ {
+  "start": 706.4,
+  "duration": 4.36,
+  "text": "instinct Jensen's describing in Elon"
+ },
+ {
+  "start": 709.04,
+  "duration": 3.68,
+  "text": "runs on the same logic. Strip the"
+ },
+ {
+  "start": 710.76,
+  "duration": 3.88,
+  "text": "problem to its physical constraints."
+ },
+ {
+  "start": 712.72,
+  "duration": 3.68,
+  "text": "Strip it to the minimum that's"
+ },
+ {
+  "start": 714.64,
+  "duration": 4.6,
+  "text": "necessary, and build from what's"
+ },
+ {
+  "start": 716.4,
+  "duration": 4.96,
+  "text": "possible rather than what's been done."
+ },
+ {
+  "start": 719.24,
+  "duration": 4.32,
+  "text": "From Elon building Colossus to Jensen's"
+ },
+ {
+  "start": 721.36,
+  "duration": 4.28,
+  "text": "speed of light principle, it's first"
+ },
+ {
+  "start": 723.56,
+  "duration": 4.08,
+  "text": "principles thinking applied at real"
+ },
+ {
+  "start": 725.64,
+  "duration": 4.24,
+  "text": "scale. Question every assumption,"
+ },
+ {
+  "start": 727.64,
+  "duration": 4.68,
+  "text": "benchmark against what physics allows,"
+ },
+ {
+  "start": 729.88,
+  "duration": 4.12,
+  "text": "not what your competitors do, be present"
+ },
+ {
+  "start": 732.32,
+  "duration": 4.8,
+  "text": "where the work is happening. That's how"
+ },
+ {
+  "start": 734.0,
+  "duration": 5.12,
+  "text": "these two giant CEOs from our modern era"
+ },
+ {
+  "start": 737.12,
+  "duration": 4.719,
+  "text": "achieves what was thought to be"
+ },
+ {
+  "start": 739.12,
+  "duration": 2.719,
+  "text": "impossible."
+ }
+]

@@ -1,0 +1,1832 @@
+[
+ {
+  "start": 0.0,
+  "duration": 5.2,
+  "text": "Hello, ladies and gentlemen. I've got"
+ },
+ {
+  "start": 2.16,
+  "duration": 5.92,
+  "text": "two huge gifts for you today. In clip"
+ },
+ {
+  "start": 5.2,
+  "duration": 6.04,
+  "text": "one, Jensen Huang, CEO of Nvidia,"
+ },
+ {
+  "start": 8.08,
+  "duration": 5.56,
+  "text": "explains why AI demand is accelerating"
+ },
+ {
+  "start": 11.24,
+  "duration": 4.08,
+  "text": "even faster than anyone expected, and"
+ },
+ {
+  "start": 13.64,
+  "duration": 4.52,
+  "text": "we'll break down what that means for the"
+ },
+ {
+  "start": 15.32,
+  "duration": 5.04,
+  "text": "companies building this infrastructure."
+ },
+ {
+  "start": 18.16,
+  "duration": 4.92,
+  "text": "Then, in clip two, Cathie Wood makes a"
+ },
+ {
+  "start": 20.36,
+  "duration": 4.56,
+  "text": "case that we're climbing a wall of worry"
+ },
+ {
+  "start": 23.08,
+  "duration": 4.88,
+  "text": "right now, and she explains why"
+ },
+ {
+  "start": 24.92,
+  "duration": 5.28,
+  "text": "autonomous vehicles could become a 10"
+ },
+ {
+  "start": 27.96,
+  "duration": 4.52,
+  "text": "trillion-dollar market within the next"
+ },
+ {
+  "start": 30.2,
+  "duration": 4.84,
+  "text": "decade. Let's get into it. Demand is"
+ },
+ {
+  "start": 32.48,
+  "duration": 4.6,
+  "text": "really strong, and it's diverse. It's"
+ },
+ {
+  "start": 35.04,
+  "duration": 4.08,
+  "text": "coming from all over the place."
+ },
+ {
+  "start": 37.08,
+  "duration": 4.6,
+  "text": "At the core of it, Becky, what's"
+ },
+ {
+  "start": 39.12,
+  "duration": 4.48,
+  "text": "happening is that AI just went through"
+ },
+ {
+  "start": 41.68,
+  "duration": 4.08,
+  "text": "its third inflection. The first one was"
+ },
+ {
+  "start": 43.6,
+  "duration": 3.88,
+  "text": "2 years ago with ChatGPT."
+ },
+ {
+  "start": 45.76,
+  "duration": 4.84,
+  "text": "And then, the second one was about a"
+ },
+ {
+  "start": 47.48,
+  "duration": 5.44,
+  "text": "year ago when the reasoning AI agents"
+ },
+ {
+  "start": 50.6,
+  "duration": 3.72,
+  "text": "came out, reasoning AI systems came out."
+ },
+ {
+  "start": 52.92,
+  "duration": 3.08,
+  "text": "And the number of tokens, the amount of"
+ },
+ {
+  "start": 54.32,
+  "duration": 3.52,
+  "text": "computing demand that it needed to be"
+ },
+ {
+  "start": 56.0,
+  "duration": 4.0,
+  "text": "able to reason and produce all the"
+ },
+ {
+  "start": 57.84,
+  "duration": 3.48,
+  "text": "excellent answers that these chatbots"
+ },
+ {
+  "start": 60.0,
+  "duration": 4.0,
+  "text": "were doing"
+ },
+ {
+  "start": 61.32,
+  "duration": 5.56,
+  "text": "was really sky-high. And then now, with"
+ },
+ {
+  "start": 64.0,
+  "duration": 6.0,
+  "text": "these agentic systems, we're now having"
+ },
+ {
+  "start": 66.88,
+  "duration": 5.8,
+  "text": "these agents able to reason, take task,"
+ },
+ {
+  "start": 70.0,
+  "duration": 4.92,
+  "text": "and actually do work. And so, the"
+ },
+ {
+  "start": 72.68,
+  "duration": 4.08,
+  "text": "agentic systems are doing incredibly"
+ },
+ {
+  "start": 74.92,
+  "duration": 5.36,
+  "text": "well all over the world. Of course,"
+ },
+ {
+  "start": 76.76,
+  "duration": 6.6,
+  "text": "you've heard how Claude Claude code and"
+ },
+ {
+  "start": 80.28,
+  "duration": 4.48,
+  "text": "OpenAI's Codex are doing incredibly well"
+ },
+ {
+  "start": 83.36,
+  "duration": 3.28,
+  "text": "in companies all over the world in"
+ },
+ {
+  "start": 84.76,
+  "duration": 3.52,
+  "text": "software programming, but it's starting"
+ },
+ {
+  "start": 86.64,
+  "duration": 4.08,
+  "text": "to spread out into all these different"
+ },
+ {
+  "start": 88.28,
+  "duration": 4.96,
+  "text": "type different other types of tasks. And"
+ },
+ {
+  "start": 90.72,
+  "duration": 5.0,
+  "text": "so, at the core, it's because AI has"
+ },
+ {
+  "start": 93.24,
+  "duration": 4.04,
+  "text": "gone through a new inflection point, and"
+ },
+ {
+  "start": 95.72,
+  "duration": 3.04,
+  "text": "the amount of computing demand is off"
+ },
+ {
+  "start": 97.28,
+  "duration": 3.08,
+  "text": "the charts. Let's talk a little bit"
+ },
+ {
+  "start": 98.76,
+  "duration": 4.44,
+  "text": "about your customers, too, because you"
+ },
+ {
+  "start": 100.36,
+  "duration": 5.16,
+  "text": "did say that the the big companies, the"
+ },
+ {
+  "start": 103.2,
+  "duration": 3.8,
+  "text": "big hyperscalers, actually increased the"
+ },
+ {
+  "start": 105.52,
+  "duration": 2.96,
+  "text": "amount of spending, and I think they"
+ },
+ {
+  "start": 107.0,
+  "duration": 3.64,
+  "text": "make up about half of the spending that"
+ },
+ {
+  "start": 108.48,
+  "duration": 4.36,
+  "text": "went into the data center segment in"
+ },
+ {
+  "start": 110.64,
+  "duration": 3.8,
+  "text": "particular. But, you said the other"
+ },
+ {
+  "start": 112.84,
+  "duration": 2.88,
+  "text": "customers were growing really quickly,"
+ },
+ {
+  "start": 114.44,
+  "duration": 2.64,
+  "text": "and that's where so much of the growth"
+ },
+ {
+  "start": 115.72,
+  "duration": 2.56,
+  "text": "came from. Who are those other"
+ },
+ {
+  "start": 117.08,
+  "duration": 3.4,
+  "text": "customers?"
+ },
+ {
+  "start": 118.28,
+  "duration": 4.04,
+  "text": "You know, most people see AI as a"
+ },
+ {
+  "start": 120.48,
+  "duration": 3.52,
+  "text": "chatbot, and the"
+ },
+ {
+  "start": 122.32,
+  "duration": 3.64,
+  "text": "understandable because Open AI is so"
+ },
+ {
+  "start": 124.0,
+  "duration": 4.44,
+  "text": "popular and they're doing so well, and"
+ },
+ {
+  "start": 125.96,
+  "duration": 5.76,
+  "text": "we hear a lot about cloud code, but"
+ },
+ {
+  "start": 128.44,
+  "duration": 5.6,
+  "text": "remember AI is about a new way of doing"
+ },
+ {
+  "start": 131.72,
+  "duration": 4.84,
+  "text": "software and affects every single"
+ },
+ {
+  "start": 134.04,
+  "duration": 4.24,
+  "text": "industry. Nvidia is really fortunate in"
+ },
+ {
+  "start": 136.56,
+  "duration": 3.2,
+  "text": "the sense that we are the computing"
+ },
+ {
+  "start": 138.28,
+  "duration": 5.28,
+  "text": "platform, the accelerated computing"
+ },
+ {
+  "start": 139.76,
+  "duration": 5.36,
+  "text": "platform for every cloud, for any model,"
+ },
+ {
+  "start": 143.56,
+  "duration": 4.16,
+  "text": "as well as every different domains of"
+ },
+ {
+  "start": 145.12,
+  "duration": 4.8,
+  "text": "science. And so we're seeing success"
+ },
+ {
+  "start": 147.72,
+  "duration": 4.32,
+  "text": "whether it's in small cloud service"
+ },
+ {
+  "start": 149.92,
+  "duration": 4.52,
+  "text": "providers regionally around the world."
+ },
+ {
+  "start": 152.04,
+  "duration": 4.36,
+  "text": "It could be an enterprise, our big"
+ },
+ {
+  "start": 154.44,
+  "duration": 4.0,
+  "text": "partnership with Lilly. We have many"
+ },
+ {
+  "start": 156.4,
+  "duration": 4.559,
+  "text": "others, car companies that are building"
+ },
+ {
+  "start": 158.44,
+  "duration": 4.4,
+  "text": "autonomous vehicles, the robo taxi era"
+ },
+ {
+  "start": 160.959,
+  "duration": 3.561,
+  "text": "is coming, and so there's a whole bunch"
+ },
+ {
+  "start": 162.84,
+  "duration": 3.52,
+  "text": "of computing being built for that."
+ },
+ {
+  "start": 164.52,
+  "duration": 3.24,
+  "text": "Scientific computing is being completely"
+ },
+ {
+  "start": 166.36,
+  "duration": 3.72,
+  "text": "revolutionized by artificial"
+ },
+ {
+  "start": 167.76,
+  "duration": 4.4,
+  "text": "intelligence. And so, you know, the"
+ },
+ {
+  "start": 170.08,
+  "duration": 5.08,
+  "text": "number of industries that are affected"
+ },
+ {
+  "start": 172.16,
+  "duration": 5.48,
+  "text": "by AI because AI is fundamentally a new"
+ },
+ {
+  "start": 175.16,
+  "duration": 4.28,
+  "text": "way of doing software is going to be"
+ },
+ {
+  "start": 177.64,
+  "duration": 3.96,
+  "text": "very broad-based, and that's one of the"
+ },
+ {
+  "start": 179.44,
+  "duration": 4.44,
+  "text": "reasons why I say AI is a new industrial"
+ },
+ {
+  "start": 181.6,
+  "duration": 4.16,
+  "text": "revolution because every single company"
+ },
+ {
+  "start": 183.88,
+  "duration": 3.24,
+  "text": "is affected, every industry will be"
+ },
+ {
+  "start": 185.76,
+  "duration": 2.92,
+  "text": "transformed, and every country will"
+ },
+ {
+  "start": 187.12,
+  "duration": 4.04,
+  "text": "power it, and so"
+ },
+ {
+  "start": 188.68,
+  "duration": 4.32,
+  "text": "it's a very it's broad-based."
+ },
+ {
+  "start": 191.16,
+  "duration": 4.4,
+  "text": "Again though, you talk about their their"
+ },
+ {
+  "start": 193.0,
+  "duration": 5.6,
+  "text": "market share of that data center chips,"
+ },
+ {
+  "start": 195.56,
+  "duration": 5.76,
+  "text": "95% they estimates run from 90 to 98%,"
+ },
+ {
+  "start": 198.6,
+  "duration": 5.359,
+  "text": "but about 95%, and when you have margins"
+ },
+ {
+  "start": 201.32,
+  "duration": 4.32,
+  "text": "like that, 75%, it's obviously a market"
+ },
+ {
+  "start": 203.959,
+  "duration": 3.841,
+  "text": "that lots of others want to get involved"
+ },
+ {
+  "start": 205.64,
+  "duration": 4.4,
+  "text": "with. You did her earlier this week"
+ },
+ {
+  "start": 207.8,
+  "duration": 4.08,
+  "text": "about AMD cutting a deal with Meta,"
+ },
+ {
+  "start": 210.04,
+  "duration": 3.04,
+  "text": "that's supposed to be a multi-year deal"
+ },
+ {
+  "start": 211.88,
+  "duration": 3.04,
+  "text": "that they are going to be looking at as"
+ },
+ {
+  "start": 213.08,
+  "duration": 3.36,
+  "text": "well. You have all kinds of competitors"
+ },
+ {
+  "start": 214.92,
+  "duration": 3.12,
+  "text": "who are trying to get in on that, but"
+ },
+ {
+  "start": 216.44,
+  "duration": 4.44,
+  "text": "you also have Nvidia kind of running as"
+ },
+ {
+  "start": 218.04,
+  "duration": 4.04,
+  "text": "fast as they can. The uh the new chips"
+ },
+ {
+  "start": 220.88,
+  "duration": 3.04,
+  "text": "that are going to be rolled out, they"
+ },
+ {
+  "start": 222.08,
+  "duration": 3.64,
+  "text": "talked about the those new chips that"
+ },
+ {
+  "start": 223.92,
+  "duration": 4.56,
+  "text": "are coming, Vera Rubins. That will be"
+ },
+ {
+  "start": 225.72,
+  "duration": 4.12,
+  "text": "the second half of this fiscal year, and"
+ },
+ {
+  "start": 228.48,
+  "duration": 2.52,
+  "text": "that is the way that they are planning"
+ },
+ {
+  "start": 229.84,
+  "duration": 3.88,
+  "text": "to try and keep some of that market"
+ },
+ {
+  "start": 231.0,
+  "duration": 4.56,
+  "text": "share. A law firm, we work with uses"
+ },
+ {
+  "start": 233.72,
+  "duration": 4.56,
+  "text": "YouTube to answer the questions that"
+ },
+ {
+  "start": 235.56,
+  "duration": 4.96,
+  "text": "potential clients are already Googling."
+ },
+ {
+  "start": 238.28,
+  "duration": 4.72,
+  "text": "It's veteran disability appeals, one of"
+ },
+ {
+  "start": 240.52,
+  "duration": 5.28,
+  "text": "the driest niches you can imagine, but 5"
+ },
+ {
+  "start": 243.0,
+  "duration": 5.88,
+  "text": "months in, 33 new clients later at"
+ },
+ {
+  "start": 245.8,
+  "duration": 6.28,
+  "text": "$10,000 each, these clients were showing"
+ },
+ {
+  "start": 248.88,
+  "duration": 5.32,
+  "text": "up pre-sold before a single sales call"
+ },
+ {
+  "start": 252.08,
+  "duration": 3.56,
+  "text": "because of YouTube. If you run a"
+ },
+ {
+  "start": 254.2,
+  "duration": 3.24,
+  "text": "business and you've ever wondered"
+ },
+ {
+  "start": 255.64,
+  "duration": 4.08,
+  "text": "whether YouTube could actually bring you"
+ },
+ {
+  "start": 257.44,
+  "duration": 5.44,
+  "text": "clients, I made a free training that"
+ },
+ {
+  "start": 259.72,
+  "duration": 5.0,
+  "text": "shows exactly how this work. Check out"
+ },
+ {
+  "start": 262.88,
+  "duration": 3.88,
+  "text": "the link in the description. Back to the"
+ },
+ {
+  "start": 264.72,
+  "duration": 4.44,
+  "text": "video. Nvidia sells the picks and"
+ },
+ {
+  "start": 266.76,
+  "duration": 4.6,
+  "text": "shovels to every industry going through"
+ },
+ {
+  "start": 269.16,
+  "duration": 4.64,
+  "text": "the AI transition, and that customer"
+ },
+ {
+  "start": 271.36,
+  "duration": 4.96,
+  "text": "base is spreading way beyond the big"
+ },
+ {
+  "start": 273.8,
+  "duration": 5.92,
+  "text": "tech hyperscalers. So, Jensen's laying"
+ },
+ {
+  "start": 276.32,
+  "duration": 5.76,
+  "text": "out these waves of AI. ChatGPT 2 years"
+ },
+ {
+  "start": 279.72,
+  "duration": 5.24,
+  "text": "ago, reasoning models a year ago, and"
+ },
+ {
+  "start": 282.08,
+  "duration": 5.16,
+  "text": "now agentic systems. The agentic phase"
+ },
+ {
+  "start": 284.96,
+  "duration": 4.32,
+  "text": "is where these aren't chatbots anymore."
+ },
+ {
+  "start": 287.24,
+  "duration": 4.72,
+  "text": "These are systems that can actually take"
+ },
+ {
+  "start": 289.28,
+  "duration": 5.2,
+  "text": "a task and run with it. Code, code, Open"
+ },
+ {
+  "start": 291.96,
+  "duration": 4.44,
+  "text": "AI's Codex, and every time these agents"
+ },
+ {
+  "start": 294.48,
+  "duration": 3.96,
+  "text": "get more capable, they need more"
+ },
+ {
+  "start": 296.4,
+  "duration": 4.28,
+  "text": "compute, way more compute. So, the"
+ },
+ {
+  "start": 298.44,
+  "duration": 4.56,
+  "text": "demand curve just keeps steepening."
+ },
+ {
+  "start": 300.68,
+  "duration": 4.64,
+  "text": "Jensen says about half of Nvidia's data"
+ },
+ {
+  "start": 303.0,
+  "duration": 4.08,
+  "text": "center revenues comes from the big"
+ },
+ {
+  "start": 305.32,
+  "duration": 4.12,
+  "text": "hyperscalers, your Microsofts, your"
+ },
+ {
+  "start": 307.08,
+  "duration": 4.72,
+  "text": "Amazons, your Googles. That's expected,"
+ },
+ {
+  "start": 309.44,
+  "duration": 5.04,
+  "text": "but the other half is growing faster."
+ },
+ {
+  "start": 311.8,
+  "duration": 5.16,
+  "text": "Regional cloud providers, pharmaceutical"
+ },
+ {
+  "start": 314.48,
+  "duration": 4.439,
+  "text": "companies like Eli Lilly, and autonomous"
+ },
+ {
+  "start": 316.96,
+  "duration": 4.08,
+  "text": "vehicle companies. Let's take a look at"
+ },
+ {
+  "start": 318.919,
+  "duration": 4.561,
+  "text": "drug discovery. Drug discovery is"
+ },
+ {
+  "start": 321.04,
+  "duration": 5.08,
+  "text": "basically a massive compute problem."
+ },
+ {
+  "start": 323.48,
+  "duration": 4.84,
+  "text": "You're simulating millions of molecular"
+ },
+ {
+  "start": 326.12,
+  "duration": 4.799,
+  "text": "interactions to find the ones that"
+ },
+ {
+  "start": 328.32,
+  "duration": 5.08,
+  "text": "works. That used to take years in a lab."
+ },
+ {
+  "start": 330.919,
+  "duration": 4.881,
+  "text": "Now, if you've got enough GPUs, you can"
+ },
+ {
+  "start": 333.4,
+  "duration": 4.56,
+  "text": "run it in weeks. So, Nvidia's selling to"
+ },
+ {
+  "start": 335.8,
+  "duration": 4.68,
+  "text": "healthcare, automotive, finance,"
+ },
+ {
+  "start": 337.96,
+  "duration": 4.44,
+  "text": "scientific research, anywhere someone"
+ },
+ {
+  "start": 340.48,
+  "duration": 4.32,
+  "text": "needs to process huge amounts of data"
+ },
+ {
+  "start": 342.4,
+  "duration": 4.519,
+  "text": "quickly. A CNBC host mentions AMD"
+ },
+ {
+  "start": 344.8,
+  "duration": 3.88,
+  "text": "cutting a deal with Meta. Competitors"
+ },
+ {
+  "start": 346.919,
+  "duration": 3.801,
+  "text": "are trying to get in, but Nvidia's"
+ },
+ {
+  "start": 348.68,
+  "duration": 4.56,
+  "text": "running a full stack platform at this"
+ },
+ {
+  "start": 350.72,
+  "duration": 4.92,
+  "text": "point. Chips, software, networking, the"
+ },
+ {
+  "start": 353.24,
+  "duration": 4.56,
+  "text": "whole thing. Verubian's coming in in the"
+ },
+ {
+  "start": 355.64,
+  "duration": 4.84,
+  "text": "second half of this year, and that keeps"
+ },
+ {
+  "start": 357.8,
+  "duration": 4.76,
+  "text": "the next generation keeping the cycle"
+ },
+ {
+  "start": 360.48,
+  "duration": 4.16,
+  "text": "going. Each new chip generation gives"
+ },
+ {
+  "start": 362.56,
+  "duration": 3.56,
+  "text": "customers a reason to stay on Nvidia's"
+ },
+ {
+  "start": 364.64,
+  "duration": 3.28,
+  "text": "platform because they've already built"
+ },
+ {
+  "start": 366.12,
+  "duration": 3.8,
+  "text": "their software stack around it. Customer"
+ },
+ {
+  "start": 367.92,
+  "duration": 4.08,
+  "text": "diversification actually backs up"
+ },
+ {
+  "start": 369.92,
+  "duration": 3.84,
+  "text": "Jensen's new industrial revolution"
+ },
+ {
+  "start": 372.0,
+  "duration": 4.4,
+  "text": "claim. When your buyers go from just"
+ },
+ {
+  "start": 373.76,
+  "duration": 4.68,
+  "text": "tech companies to farmer auto makers to"
+ },
+ {
+  "start": 376.4,
+  "duration": 4.44,
+  "text": "national governments, it's broad-based"
+ },
+ {
+  "start": 378.44,
+  "duration": 4.68,
+  "text": "demand, and broad-based demand is a lot"
+ },
+ {
+  "start": 380.84,
+  "duration": 4.56,
+  "text": "harder to disrupt than having three or"
+ },
+ {
+  "start": 383.12,
+  "duration": 3.88,
+  "text": "four big customers. So, that's the"
+ },
+ {
+  "start": 385.4,
+  "duration": 3.6,
+  "text": "supply side. Nvidia's building the"
+ },
+ {
+  "start": 387.0,
+  "duration": 4.64,
+  "text": "infrastructure. Now, let's look at where"
+ },
+ {
+  "start": 389.0,
+  "duration": 4.52,
+  "text": "one of these biggest investors in tech"
+ },
+ {
+  "start": 391.64,
+  "duration": 3.8,
+  "text": "thinks the demand is heading. In this"
+ },
+ {
+  "start": 393.52,
+  "duration": 3.88,
+  "text": "clip, Cathie Wood, founder of ARK"
+ },
+ {
+  "start": 395.44,
+  "duration": 4.64,
+  "text": "Invest, draws a direct comparison"
+ },
+ {
+  "start": 397.4,
+  "duration": 4.64,
+  "text": "between today's AI cycle and the dot-com"
+ },
+ {
+  "start": 400.08,
+  "duration": 3.92,
+  "text": "bubble. She explains why she thinks this"
+ },
+ {
+  "start": 402.04,
+  "duration": 4.2,
+  "text": "time is fundamentally different, and"
+ },
+ {
+  "start": 404.0,
+  "duration": 5.36,
+  "text": "then she names autonomous mobility as"
+ },
+ {
+  "start": 406.24,
+  "duration": 6.44,
+  "text": "the single biggest opportunity in AI."
+ },
+ {
+  "start": 409.36,
+  "duration": 6.68,
+  "text": "We're talking $10 trillion. Let's hear"
+ },
+ {
+  "start": 412.68,
+  "duration": 5.72,
+  "text": "her out. I was in the bubble investing"
+ },
+ {
+  "start": 416.04,
+  "duration": 4.6,
+  "text": "portfolio manager during the bubble. And"
+ },
+ {
+  "start": 418.4,
+  "duration": 3.84,
+  "text": "what we witnessed back then were"
+ },
+ {
+  "start": 420.64,
+  "duration": 4.92,
+  "text": "investors"
+ },
+ {
+  "start": 422.24,
+  "duration": 7.4,
+  "text": "throwing money at any company with"
+ },
+ {
+  "start": 425.56,
+  "duration": 6.44,
+  "text": "dot-com or internet in its description."
+ },
+ {
+  "start": 429.64,
+  "duration": 5.96,
+  "text": "Uh today couldn't be more different. We"
+ },
+ {
+  "start": 432.0,
+  "duration": 7.08,
+  "text": "are climbing a wall of worry. Investors"
+ },
+ {
+  "start": 435.6,
+  "duration": 6.28,
+  "text": "are very hesitant to continue fueling"
+ },
+ {
+  "start": 439.08,
+  "duration": 6.08,
+  "text": "the AI boom because they're worried that"
+ },
+ {
+  "start": 441.88,
+  "duration": 6.24,
+  "text": "we are in a hype cycle. As a portfolio"
+ },
+ {
+  "start": 445.16,
+  "duration": 6.64,
+  "text": "manager, I would much prefer to invest"
+ },
+ {
+  "start": 448.12,
+  "duration": 7.0,
+  "text": "in that kind of market. Why? Uh because"
+ },
+ {
+  "start": 451.8,
+  "duration": 7.08,
+  "text": "walls of worry, climbing walls of worry,"
+ },
+ {
+  "start": 455.12,
+  "duration": 6.72,
+  "text": "those are the most durable bull markets."
+ },
+ {
+  "start": 458.88,
+  "duration": 6.36,
+  "text": "And I remember uh, as way back in the"
+ },
+ {
+  "start": 461.84,
+  "duration": 7.12,
+  "text": "'80s '90s, those were the kinds of bull"
+ },
+ {
+  "start": 465.24,
+  "duration": 6.96,
+  "text": "markets we were in. In the late '90s,"
+ },
+ {
+  "start": 468.96,
+  "duration": 6.8,
+  "text": "uh, that was uh, an irrational,"
+ },
+ {
+  "start": 472.2,
+  "duration": 5.68,
+  "text": "out-of-control end to a massive 20-year"
+ },
+ {
+  "start": 475.76,
+  "duration": 5.6,
+  "text": "cycle."
+ },
+ {
+  "start": 477.88,
+  "duration": 5.64,
+  "text": "Both the dot-com boom, uh, and today's"
+ },
+ {
+  "start": 481.36,
+  "duration": 5.12,
+  "text": "AI surge were built on a new"
+ },
+ {
+  "start": 483.52,
+  "duration": 6.04,
+  "text": "revolutionary technology, but also, uh,"
+ },
+ {
+  "start": 486.48,
+  "duration": 5.8,
+  "text": "on belief in American economic and"
+ },
+ {
+  "start": 489.56,
+  "duration": 5.16,
+  "text": "technological dominance. Do you think"
+ },
+ {
+  "start": 492.28,
+  "duration": 5.12,
+  "text": "this view is still tenable given the"
+ },
+ {
+  "start": 494.72,
+  "duration": 4.04,
+  "text": "huge progress China has been making on"
+ },
+ {
+  "start": 497.4,
+  "duration": 4.16,
+  "text": "that front?"
+ },
+ {
+  "start": 498.76,
+  "duration": 6.32,
+  "text": "Uh, we have now, um, Chinese tech"
+ },
+ {
+  "start": 501.56,
+  "duration": 5.08,
+  "text": "companies releasing new AI models,"
+ },
+ {
+  "start": 505.08,
+  "duration": 4.36,
+  "text": "uh, with, um,"
+ },
+ {
+  "start": 506.64,
+  "duration": 5.64,
+  "text": "the market eagerly awaiting, uh, the one"
+ },
+ {
+  "start": 509.44,
+  "duration": 5.479,
+  "text": "from Deep Seek. Uh, so, do you see"
+ },
+ {
+  "start": 512.28,
+  "duration": 5.639,
+  "text": "American exceptionalism to continue"
+ },
+ {
+  "start": 514.919,
+  "duration": 7.081,
+  "text": "driving innovation leadership?"
+ },
+ {
+  "start": 517.919,
+  "duration": 7.361,
+  "text": "Well, uh, I do agree that China is the"
+ },
+ {
+  "start": 522.0,
+  "duration": 6.52,
+  "text": "competitor. The Deep Seek moment, uh,"
+ },
+ {
+  "start": 525.28,
+  "duration": 5.68,
+  "text": "was a wake-up call for all of us to"
+ },
+ {
+  "start": 528.52,
+  "duration": 5.8,
+  "text": "understand that, um,"
+ },
+ {
+  "start": 530.96,
+  "duration": 6.36,
+  "text": "that what China has done actually has"
+ },
+ {
+  "start": 534.32,
+  "duration": 5.0,
+  "text": "been encouraged by our software"
+ },
+ {
+  "start": 537.32,
+  "duration": 5.72,
+  "text": "companies. Our software companies"
+ },
+ {
+  "start": 539.32,
+  "duration": 7.56,
+  "text": "stopped selling into China because of"
+ },
+ {
+  "start": 543.04,
+  "duration": 6.44,
+  "text": "fears of IP theft. So, they moved into"
+ },
+ {
+  "start": 546.88,
+  "duration": 4.8,
+  "text": "the open-source movement and they are"
+ },
+ {
+  "start": 549.48,
+  "duration": 5.16,
+  "text": "running hard with it. Uh, we are big"
+ },
+ {
+  "start": 551.68,
+  "duration": 7.24,
+  "text": "believers in the open-source movement."
+ },
+ {
+  "start": 554.64,
+  "duration": 6.32,
+  "text": "Now, in terms of, uh, competition, uh,"
+ },
+ {
+  "start": 558.92,
+  "duration": 3.96,
+  "text": "we think competition is very good for"
+ },
+ {
+  "start": 560.96,
+  "duration": 3.36,
+  "text": "the United States. That's when we're at"
+ },
+ {
+  "start": 562.88,
+  "duration": 4.72,
+  "text": "our best."
+ },
+ {
+  "start": 564.32,
+  "duration": 6.28,
+  "text": "Uh, and so, I think the AI revolution"
+ },
+ {
+  "start": 567.6,
+  "duration": 4.72,
+  "text": "is, uh, occurring faster perhaps than"
+ },
+ {
+  "start": 570.6,
+  "duration": 6.4,
+  "text": "otherwise might have been the case"
+ },
+ {
+  "start": 572.32,
+  "duration": 7.04,
+  "text": "because China is so advanced. Many, uh,"
+ },
+ {
+  "start": 577.0,
+  "duration": 3.52,
+  "text": "experts would say China is about 6"
+ },
+ {
+  "start": 579.36,
+  "duration": 4.76,
+  "text": "months"
+ },
+ {
+  "start": 580.52,
+  "duration": 5.08,
+  "text": "behind the US in terms of the frontier"
+ },
+ {
+  "start": 584.12,
+  "duration": 4.92,
+  "text": "models"
+ },
+ {
+  "start": 585.6,
+  "duration": 6.96,
+  "text": "and our research corroborates that."
+ },
+ {
+  "start": 589.04,
+  "duration": 6.6,
+  "text": "We're seeing leapfrogs China"
+ },
+ {
+  "start": 592.56,
+  "duration": 5.2,
+  "text": "kind of encroaching on the US but then"
+ },
+ {
+  "start": 595.64,
+  "duration": 5.36,
+  "text": "the US moving further ahead. Again,"
+ },
+ {
+  "start": 597.76,
+  "duration": 6.6,
+  "text": "competition is good. I think it's"
+ },
+ {
+  "start": 601.0,
+  "duration": 5.08,
+  "text": "it's encouraging faster momentum in the"
+ },
+ {
+  "start": 604.36,
+  "duration": 3.64,
+  "text": "cycle and just to"
+ },
+ {
+  "start": 606.08,
+  "duration": 4.36,
+  "text": "answer one other"
+ },
+ {
+  "start": 608.0,
+  "duration": 5.16,
+  "text": "way the previous question. If you think"
+ },
+ {
+  "start": 610.44,
+  "duration": 4.2,
+  "text": "about the tech and telecom bubble in the"
+ },
+ {
+  "start": 613.16,
+  "duration": 5.12,
+  "text": "late 90s,"
+ },
+ {
+  "start": 614.64,
+  "duration": 6.04,
+  "text": "that was all about laying fiber for"
+ },
+ {
+  "start": 618.28,
+  "duration": 6.72,
+  "text": "broadband connectivity."
+ },
+ {
+  "start": 620.68,
+  "duration": 7.96,
+  "text": "Well, that fiber was dark for many many"
+ },
+ {
+  "start": 625.0,
+  "duration": 6.0,
+  "text": "years. There was just too much too soon,"
+ },
+ {
+  "start": 628.64,
+  "duration": 4.48,
+  "text": "too few opportunities."
+ },
+ {
+  "start": 631.0,
+  "duration": 3.84,
+  "text": "It's completely different today. Every"
+ },
+ {
+  "start": 633.12,
+  "duration": 5.04,
+  "text": "GPU"
+ },
+ {
+  "start": 634.84,
+  "duration": 6.48,
+  "text": "in the world is being utilized"
+ },
+ {
+  "start": 638.16,
+  "duration": 5.16,
+  "text": "and I do think it's this dynamic China"
+ },
+ {
+  "start": 641.32,
+  "duration": 5.44,
+  "text": "US competition"
+ },
+ {
+  "start": 643.32,
+  "duration": 6.519,
+  "text": "that is speeding the revolution along."
+ },
+ {
+  "start": 646.76,
+  "duration": 5.2,
+  "text": "Interesting. And as an investor, do you"
+ },
+ {
+  "start": 649.839,
+  "duration": 4.521,
+  "text": "see this risk off environment as a"
+ },
+ {
+  "start": 651.96,
+  "duration": 3.96,
+  "text": "buying opportunity? And in general,"
+ },
+ {
+  "start": 654.36,
+  "duration": 3.64,
+  "text": "where do you see the most compelling"
+ },
+ {
+  "start": 655.92,
+  "duration": 5.04,
+  "text": "opportunities within the artificial"
+ },
+ {
+  "start": 658.0,
+  "duration": 6.36,
+  "text": "intelligence industry right now?"
+ },
+ {
+  "start": 660.96,
+  "duration": 6.32,
+  "text": "Well, I would have to say that"
+ },
+ {
+  "start": 664.36,
+  "duration": 6.16,
+  "text": "the opportunities are are more in"
+ },
+ {
+  "start": 667.28,
+  "duration": 5.96,
+  "text": "embodied AI meaning bringing the"
+ },
+ {
+  "start": 670.52,
+  "duration": 6.08,
+  "text": "physical and the digital together"
+ },
+ {
+  "start": 673.24,
+  "duration": 6.16,
+  "text": "and so autonomous mobility we think will"
+ },
+ {
+  "start": 676.6,
+  "duration": 6.4,
+  "text": "be the biggest revenue generator. It'll"
+ },
+ {
+  "start": 679.4,
+  "duration": 6.6,
+  "text": "scale the most quickly to the 10"
+ },
+ {
+  "start": 683.0,
+  "duration": 6.64,
+  "text": "trillion dollar mark which is quite"
+ },
+ {
+  "start": 686.0,
+  "duration": 6.04,
+  "text": "meaningful in a world where global GDP"
+ },
+ {
+  "start": 689.64,
+  "duration": 5.04,
+  "text": "is about 130 trillion. We think that"
+ },
+ {
+  "start": 692.04,
+  "duration": 5.76,
+  "text": "will happen within the next 10 to"
+ },
+ {
+  "start": 694.68,
+  "duration": 5.92,
+  "text": "5 to 10 years. And"
+ },
+ {
+  "start": 697.8,
+  "duration": 5.2,
+  "text": "you know, this movement has happened"
+ },
+ {
+  "start": 700.6,
+  "duration": 5.6,
+  "text": "slowly, slowly, and now it's happening"
+ },
+ {
+  "start": 703.0,
+  "duration": 6.36,
+  "text": "all at once. Elon Musk was talking about"
+ },
+ {
+  "start": 706.2,
+  "duration": 4.84,
+  "text": "autonomous mobility in his master plan"
+ },
+ {
+  "start": 709.36,
+  "duration": 5.96,
+  "text": "10,"
+ },
+ {
+  "start": 711.04,
+  "duration": 7.44,
+  "text": "12 years ago. And here we are."
+ },
+ {
+  "start": 715.32,
+  "duration": 5.96,
+  "text": "Finally, he launched this year. So"
+ },
+ {
+  "start": 718.48,
+  "duration": 5.4,
+  "text": "slowly, slowly, and now he's saying by"
+ },
+ {
+  "start": 721.28,
+  "duration": 4.72,
+  "text": "the end of this year, depending on the"
+ },
+ {
+  "start": 723.88,
+  "duration": 7.76,
+  "text": "regulatory environment,"
+ },
+ {
+  "start": 726.0,
+  "duration": 10.2,
+  "text": "Tesla will be autonomous in 25 to 50%"
+ },
+ {
+  "start": 731.64,
+  "duration": 8.12,
+  "text": "of all of the US major cities. So that's"
+ },
+ {
+  "start": 736.2,
+  "duration": 8.08,
+  "text": "one. And then the other one is in health"
+ },
+ {
+  "start": 739.76,
+  "duration": 9.0,
+  "text": "care. While we may see the scaling of"
+ },
+ {
+  "start": 744.28,
+  "duration": 7.72,
+  "text": "revenues the most quickly in autonomous"
+ },
+ {
+  "start": 748.76,
+  "duration": 6.72,
+  "text": "transportation of all kinds. We think"
+ },
+ {
+  "start": 752.0,
+  "duration": 7.04,
+  "text": "the most profound applications of AI are"
+ },
+ {
+  "start": 755.48,
+  "duration": 5.28,
+  "text": "going to be in health care. And from a"
+ },
+ {
+  "start": 759.04,
+  "duration": 3.92,
+  "text": "regulatory point of view here in the"
+ },
+ {
+  "start": 760.76,
+  "duration": 5.56,
+  "text": "United States at least, we're just"
+ },
+ {
+  "start": 762.96,
+  "duration": 7.12,
+  "text": "strangling the health care sector and"
+ },
+ {
+  "start": 766.32,
+  "duration": 6.6,
+  "text": "with with too much focus on safety"
+ },
+ {
+  "start": 770.08,
+  "duration": 4.88,
+  "text": "and not enough on efficacy. Cathy Wood"
+ },
+ {
+  "start": 772.92,
+  "duration": 4.44,
+  "text": "invested through the dot-com bubble"
+ },
+ {
+  "start": 774.96,
+  "duration": 4.36,
+  "text": "firsthand, and she sees today's AI"
+ },
+ {
+  "start": 777.36,
+  "duration": 4.6,
+  "text": "market as a healthier setup because"
+ },
+ {
+  "start": 779.32,
+  "duration": 5.44,
+  "text": "investors are skeptical rather than"
+ },
+ {
+  "start": 781.96,
+  "duration": 4.96,
+  "text": "euphoric. Cathy makes a really important"
+ },
+ {
+  "start": 784.76,
+  "duration": 3.6,
+  "text": "distinction here. In the late '90s,"
+ },
+ {
+  "start": 786.92,
+  "duration": 4.04,
+  "text": "investors were throwing money at"
+ },
+ {
+  "start": 788.36,
+  "duration": 5.24,
+  "text": "anything, pure euphoria. Nobody was"
+ },
+ {
+  "start": 790.96,
+  "duration": 4.8,
+  "text": "asking the hard questions. Today, Cathy"
+ },
+ {
+  "start": 793.6,
+  "duration": 4.08,
+  "text": "says it's the opposite. Investors are"
+ },
+ {
+  "start": 795.76,
+  "duration": 4.16,
+  "text": "hesitant, worried about hype cycle,"
+ },
+ {
+  "start": 797.68,
+  "duration": 4.12,
+  "text": "climbing a wall of worry. And her"
+ },
+ {
+  "start": 799.92,
+  "duration": 3.84,
+  "text": "argument is that's actually the best"
+ },
+ {
+  "start": 801.8,
+  "duration": 4.039,
+  "text": "kind of bull market because skepticism"
+ },
+ {
+  "start": 803.76,
+  "duration": 4.2,
+  "text": "keeps things grounded. Prices don't run"
+ },
+ {
+  "start": 805.839,
+  "duration": 4.281,
+  "text": "away from fundamentals when people are"
+ },
+ {
+  "start": 807.96,
+  "duration": 3.8,
+  "text": "constantly stress testing the thesis."
+ },
+ {
+  "start": 810.12,
+  "duration": 3.6,
+  "text": "Cathy's got a fair point. Look at how"
+ },
+ {
+  "start": 811.76,
+  "duration": 4.04,
+  "text": "the market reacted to Deep Seek last"
+ },
+ {
+  "start": 813.72,
+  "duration": 4.12,
+  "text": "year. The video dropped significantly on"
+ },
+ {
+  "start": 815.8,
+  "duration": 3.92,
+  "text": "the news that a Chinese lab trained a"
+ },
+ {
+  "start": 817.84,
+  "duration": 4.08,
+  "text": "competitive model cheaply. We've all"
+ },
+ {
+  "start": 819.72,
+  "duration": 4.04,
+  "text": "heard of the dark fiber story by now."
+ },
+ {
+  "start": 821.92,
+  "duration": 4.04,
+  "text": "You can argue about whether AI spending"
+ },
+ {
+  "start": 823.76,
+  "duration": 4.76,
+  "text": "is sustainable long-term, but you can't"
+ },
+ {
+  "start": 825.96,
+  "duration": 4.96,
+  "text": "argue that the hardware is sitting idle."
+ },
+ {
+  "start": 828.52,
+  "duration": 3.96,
+  "text": "It's maxed out. Cathy is making a big"
+ },
+ {
+  "start": 830.92,
+  "duration": 4.44,
+  "text": "shout in the world of autonomous"
+ },
+ {
+  "start": 832.48,
+  "duration": 5.84,
+  "text": "mobility. She's saying $10 trillion in"
+ },
+ {
+  "start": 835.36,
+  "duration": 5.76,
+  "text": "revenue within 5 to 10 years in a global"
+ },
+ {
+  "start": 838.32,
+  "duration": 5.2,
+  "text": "economy of about $130 trillion."
+ },
+ {
+  "start": 841.12,
+  "duration": 5.16,
+  "text": "Americans alone spend roughly $2"
+ },
+ {
+  "start": 843.52,
+  "duration": 5.36,
+  "text": "trillion a year on transportation, cars,"
+ },
+ {
+  "start": 846.28,
+  "duration": 3.84,
+  "text": "gas, insurance, maintenance, parking. If"
+ },
+ {
+  "start": 848.88,
+  "duration": 3.72,
+  "text": "autonomous vehicles can deliver"
+ },
+ {
+  "start": 850.12,
+  "duration": 4.12,
+  "text": "transportation as a service at a"
+ },
+ {
+  "start": 852.6,
+  "duration": 4.2,
+  "text": "fraction of that cost, the value"
+ },
+ {
+  "start": 854.24,
+  "duration": 4.92,
+  "text": "creation is enormous. Cathy points to"
+ },
+ {
+  "start": 856.8,
+  "duration": 4.88,
+  "text": "Tesla launching unsupervised rides in"
+ },
+ {
+  "start": 859.16,
+  "duration": 4.6,
+  "text": "Austin this year, Waymo expanding, and"
+ },
+ {
+  "start": 861.68,
+  "duration": 4.44,
+  "text": "the pace accelerating. Cathy also points"
+ },
+ {
+  "start": 863.76,
+  "duration": 4.84,
+  "text": "out China. She frames it as a positive"
+ },
+ {
+  "start": 866.12,
+  "duration": 4.4,
+  "text": "for the US. Competition from Deep Seek"
+ },
+ {
+  "start": 868.6,
+  "duration": 4.12,
+  "text": "and Chinese AI companies is pushing"
+ },
+ {
+  "start": 870.52,
+  "duration": 4.6,
+  "text": "American companies to move faster. Arc's"
+ },
+ {
+  "start": 872.72,
+  "duration": 4.68,
+  "text": "research suggests China is about 6"
+ },
+ {
+  "start": 875.12,
+  "duration": 4.44,
+  "text": "months behind on frontier models, which"
+ },
+ {
+  "start": 877.4,
+  "duration": 4.52,
+  "text": "is close enough to keep the pressure on,"
+ },
+ {
+  "start": 879.56,
+  "duration": 4.36,
+  "text": "but far enough behind that the US"
+ },
+ {
+  "start": 881.92,
+  "duration": 4.0,
+  "text": "maintains its lead. And that competitive"
+ },
+ {
+  "start": 883.92,
+  "duration": 4.68,
+  "text": "dynamic might actually be speeding up"
+ },
+ {
+  "start": 885.92,
+  "duration": 5.08,
+  "text": "the whole AI cycle. Competition tends to"
+ },
+ {
+  "start": 888.6,
+  "duration": 4.52,
+  "text": "accelerate innovation, and right now"
+ },
+ {
+  "start": 891.0,
+  "duration": 4.0,
+  "text": "both sides are running hard. If you"
+ },
+ {
+  "start": 893.12,
+  "duration": 5.719,
+  "text": "enjoyed this video, please consider"
+ },
+ {
+  "start": 895.0,
+  "duration": 3.839,
+  "text": "hitting subscribe. Cheers."
+ }
+]

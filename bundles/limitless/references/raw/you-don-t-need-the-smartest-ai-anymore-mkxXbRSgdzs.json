@@ -1,0 +1,4622 @@
+[
+ {
+  "start": 0.0,
+  "duration": 3.6,
+  "text": "Just last week, in the span of about 48"
+ },
+ {
+  "start": 2.6,
+  "duration": 3.36,
+  "text": "hours, three of [music] the most"
+ },
+ {
+  "start": 3.6,
+  "duration": 4.44,
+  "text": "powerful AI labs on the planet all"
+ },
+ {
+  "start": 5.96,
+  "duration": 6.2,
+  "text": "shipped brand new models. Elon shipped"
+ },
+ {
+  "start": 8.04,
+  "duration": 5.72,
+  "text": "Grok 4.5, OpenAI took 5.6 global, and"
+ },
+ {
+  "start": 12.16,
+  "duration": 3.56,
+  "text": "Meta, for the very first time in"
+ },
+ {
+  "start": 13.76,
+  "duration": 3.36,
+  "text": "history, put a price tag on its own"
+ },
+ {
+  "start": 15.72,
+  "duration": 3.4,
+  "text": "frontier model. And here's where it gets"
+ },
+ {
+  "start": 17.12,
+  "duration": 3.68,
+  "text": "interesting. For the last 5 years or so,"
+ },
+ {
+  "start": 19.12,
+  "duration": 3.36,
+  "text": "the deal in AI was that every time a"
+ },
+ {
+  "start": 20.8,
+  "duration": 3.68,
+  "text": "model shipped, it got smarter and"
+ },
+ {
+  "start": 22.48,
+  "duration": 3.0,
+  "text": "cheaper at the same time. But that kind"
+ },
+ {
+  "start": 24.48,
+  "duration": 2.4,
+  "text": "of died this [clears throat] year with"
+ },
+ {
+  "start": 25.48,
+  "duration": 3.56,
+  "text": "Anthropic's Fable 5 and these new"
+ },
+ {
+  "start": 26.88,
+  "duration": 3.72,
+  "text": "frontier launches like GPT 5.6. So"
+ },
+ {
+  "start": 29.04,
+  "duration": 3.48,
+  "text": "today, we're asking the question that"
+ },
+ {
+  "start": 30.6,
+  "duration": 4.16,
+  "text": "probably everyone should. When frontier"
+ },
+ {
+  "start": 32.52,
+  "duration": 3.76,
+  "text": "intelligence costs less than a cup of"
+ },
+ {
+  "start": 34.76,
+  "duration": 3.4,
+  "text": "coffee, when they cost just a few"
+ },
+ {
+  "start": 36.28,
+  "duration": 3.24,
+  "text": "pennies per millions of tokens, what"
+ },
+ {
+  "start": 38.16,
+  "duration": 3.2,
+  "text": "does that look like in terms of your"
+ },
+ {
+  "start": 39.52,
+  "duration": 3.04,
+  "text": "costs and how much you use these models?"
+ },
+ {
+  "start": 41.36,
+  "duration": 2.44,
+  "text": "I mean, this is a totally different"
+ },
+ {
+  "start": 42.56,
+  "duration": 4.52,
+  "text": "paradigm now. We have a very clear"
+ },
+ {
+  "start": 43.8,
+  "duration": 6.2,
+  "text": "separation between Fable and 5.6 Soul"
+ },
+ {
+  "start": 47.08,
+  "duration": 5.24,
+  "text": "and Grok 4.5 and Meta's new model,"
+ },
+ {
+  "start": 50.0,
+  "duration": 3.92,
+  "text": "MuSpark 1.1. And it seems like these"
+ },
+ {
+  "start": 52.32,
+  "duration": 3.04,
+  "text": "models are kind of diverging in a way"
+ },
+ {
+  "start": 53.92,
+  "duration": 2.56,
+  "text": "that's really interesting, particularly"
+ },
+ {
+  "start": 55.36,
+  "duration": 3.12,
+  "text": "centered around price."
+ },
+ {
+  "start": 56.48,
+  "duration": 4.28,
+  "text": ">> For the last couple of years, the"
+ },
+ {
+  "start": 58.48,
+  "duration": 5.4,
+  "text": "ultimate validation of whether your AI"
+ },
+ {
+  "start": 60.76,
+  "duration": 5.44,
+  "text": "model is good or not is how intelligent"
+ },
+ {
+  "start": 63.88,
+  "duration": 4.84,
+  "text": "it is, how smart it is. And no one"
+ },
+ {
+  "start": 66.2,
+  "duration": 5.08,
+  "text": "really cared about cost. Um and then"
+ },
+ {
+  "start": 68.72,
+  "duration": 5.72,
+  "text": "Fable 5 kind of came on the scene and I"
+ },
+ {
+  "start": 71.28,
+  "duration": 5.92,
+  "text": "think it was like uh 20 or 30 dollars"
+ },
+ {
+  "start": 74.44,
+  "duration": 4.08,
+  "text": "input and like 80 dollars output. And"
+ },
+ {
+  "start": 77.2,
+  "duration": 2.48,
+  "text": "companies that were spending tens to"
+ },
+ {
+  "start": 78.52,
+  "duration": 3.64,
+  "text": "hundreds of millions of dollars started"
+ },
+ {
+  "start": 79.68,
+  "duration": 4.48,
+  "text": "to think, is this right? Does this make"
+ },
+ {
+  "start": 82.16,
+  "duration": 4.28,
+  "text": "sense? Do I need the smartest model to"
+ },
+ {
+  "start": 84.16,
+  "duration": 5.32,
+  "text": "do every single task? And so, we hear"
+ },
+ {
+  "start": 86.44,
+  "duration": 4.84,
+  "text": "the likes of xAI, Elon's company. We"
+ },
+ {
+  "start": 89.48,
+  "duration": 3.28,
+  "text": "look at the likes of Meta. They release"
+ },
+ {
+  "start": 91.28,
+  "duration": 2.68,
+  "text": "these models and we compare it to Fable"
+ },
+ {
+  "start": 92.76,
+  "duration": 3.84,
+  "text": "5 and we're like, they're not actually"
+ },
+ {
+  "start": 93.96,
+  "duration": 4.32,
+  "text": "that smart. But that's the whole purpose"
+ },
+ {
+  "start": 96.6,
+  "duration": 3.28,
+  "text": "of the models that they're releasing."
+ },
+ {
+  "start": 98.28,
+  "duration": 3.2,
+  "text": "They're not trying to be as smart as"
+ },
+ {
+  "start": 99.88,
+  "duration": 3.4,
+  "text": "Fable. In fact, they're betting on the"
+ },
+ {
+  "start": 101.48,
+  "duration": 4.8,
+  "text": "opposite. They're betting that the"
+ },
+ {
+  "start": 103.28,
+  "duration": 4.84,
+  "text": "cheapest model per unit intelligence is"
+ },
+ {
+  "start": 106.28,
+  "duration": 3.24,
+  "text": "the model that will ultimately fill the"
+ },
+ {
+  "start": 108.12,
+  "duration": 2.92,
+  "text": "middle ground. That will be the ultimate"
+ },
+ {
+  "start": 109.52,
+  "duration": 3.24,
+  "text": "model that is embedded in every single"
+ },
+ {
+  "start": 111.04,
+  "duration": 3.52,
+  "text": "enterprise and used by every single"
+ },
+ {
+  "start": 112.76,
+  "duration": 3.64,
+  "text": "user. Because the truth is, you don't"
+ },
+ {
+  "start": 114.56,
+  "duration": 5.44,
+  "text": "need the most intelligent model to do"
+ },
+ {
+  "start": 116.4,
+  "duration": 5.12,
+  "text": "your task. Maybe if it is 90 to 95% of"
+ },
+ {
+  "start": 120.0,
+  "duration": 4.76,
+  "text": "the intelligence of the smartest model"
+ },
+ {
+  "start": 121.52,
+  "duration": 4.88,
+  "text": "ever, but it costs 1/10 of the price,"
+ },
+ {
+  "start": 124.76,
+  "duration": 3.52,
+  "text": "it's a no-brainer that you're using"
+ },
+ {
+  "start": 126.4,
+  "duration": 3.719,
+  "text": "these models at scale. And like you"
+ },
+ {
+  "start": 128.28,
+  "duration": 4.36,
+  "text": "said, Josh, over the last week, there've"
+ },
+ {
+  "start": 130.119,
+  "duration": 4.641,
+  "text": "been two particular companies, Meta, who"
+ },
+ {
+  "start": 132.64,
+  "duration": 3.96,
+  "text": "we've known and spoken about a lot on"
+ },
+ {
+  "start": 134.76,
+  "duration": 3.68,
+  "text": "this show, who have spent upwards of I"
+ },
+ {
+  "start": 136.6,
+  "duration": 4.0,
+  "text": "think $35 billion"
+ },
+ {
+  "start": 138.44,
+  "duration": 4.48,
+  "text": "to try and build the world's best model,"
+ },
+ {
+  "start": 140.6,
+  "duration": 4.68,
+  "text": "came out with their new Meta new Spark"
+ },
+ {
+  "start": 142.92,
+  "duration": 4.28,
+  "text": "1.1. And then you had SpaceX AI, who"
+ },
+ {
+  "start": 145.28,
+  "duration": 3.48,
+  "text": "recently IPO'd and there's a lot of"
+ },
+ {
+  "start": 147.2,
+  "duration": 3.88,
+  "text": "pressure riding on them, released their"
+ },
+ {
+  "start": 148.76,
+  "duration": 4.8,
+  "text": "new Grok 4.5 models. Now, are they as"
+ },
+ {
+  "start": 151.08,
+  "duration": 4.92,
+  "text": "good as Fable? No. But are they cheap"
+ },
+ {
+  "start": 153.56,
+  "duration": 3.8,
+  "text": "enough to use at scale when you're using"
+ },
+ {
+  "start": 156.0,
+  "duration": 3.44,
+  "text": "or spinning up agents or when you're"
+ },
+ {
+  "start": 157.36,
+  "duration": 3.68,
+  "text": "trying to figure out that long complex"
+ },
+ {
+  "start": 159.44,
+  "duration": 2.84,
+  "text": "task that's going to take tens of hours"
+ },
+ {
+  "start": 161.04,
+  "duration": 3.52,
+  "text": "and you don't want to burn very"
+ },
+ {
+  "start": 162.28,
+  "duration": 3.96,
+  "text": "expensive Fable tokens, these models"
+ },
+ {
+  "start": 164.56,
+  "duration": 3.36,
+  "text": "might be the ones to choose. And I think"
+ },
+ {
+  "start": 166.24,
+  "duration": 2.44,
+  "text": "it's probably worth covering a bunch of"
+ },
+ {
+  "start": 167.92,
+  "duration": 2.72,
+  "text": "them."
+ },
+ {
+  "start": 168.68,
+  "duration": 3.32,
+  "text": ">> Yeah, there's a new meta almost in town"
+ },
+ {
+  "start": 170.64,
+  "duration": 2.92,
+  "text": "where it's like a new model doesn't"
+ },
+ {
+  "start": 172.0,
+  "duration": 3.28,
+  "text": "necessarily mean higher intelligence. It"
+ },
+ {
+  "start": 173.56,
+  "duration": 2.64,
+  "text": "could just mean higher efficiency. And I"
+ },
+ {
+  "start": 175.28,
+  "duration": 3.52,
+  "text": "think that's where we're going to start"
+ },
+ {
+  "start": 176.2,
+  "duration": 5.0,
+  "text": "with the Grok 4.5 release because this"
+ },
+ {
+  "start": 178.8,
+  "duration": 4.439,
+  "text": "is kind of like an Opus class claim, but"
+ },
+ {
+  "start": 181.2,
+  "duration": 4.64,
+  "text": "at a third of the price, which is a"
+ },
+ {
+  "start": 183.239,
+  "duration": 4.761,
+  "text": "pretty big deal. So, this new Grok 4.5"
+ },
+ {
+  "start": 185.84,
+  "duration": 4.36,
+  "text": "model, it's built on XAI's or I guess"
+ },
+ {
+  "start": 188.0,
+  "duration": 4.32,
+  "text": "SpaceX AI's, their version nine"
+ },
+ {
+  "start": 190.2,
+  "duration": 3.759,
+  "text": "foundation model, which is about 1.5"
+ },
+ {
+  "start": 192.32,
+  "duration": 3.199,
+  "text": "trillion parameters. And for reference,"
+ },
+ {
+  "start": 193.959,
+  "duration": 3.201,
+  "text": "the version we've been using all year,"
+ },
+ {
+  "start": 195.519,
+  "duration": 3.561,
+  "text": "if you've used Grok at all this year,"
+ },
+ {
+  "start": 197.16,
+  "duration": 3.6,
+  "text": "that is the version eight small, which"
+ },
+ {
+  "start": 199.08,
+  "duration": 2.92,
+  "text": "is about 500 billion parameters. So,"
+ },
+ {
+  "start": 200.76,
+  "duration": 2.479,
+  "text": "we're looking at about a three times"
+ },
+ {
+  "start": 202.0,
+  "duration": 4.16,
+  "text": "multiple in parameter count, which"
+ },
+ {
+  "start": 203.239,
+  "duration": 4.401,
+  "text": "generally speaking is three times"
+ },
+ {
+  "start": 206.16,
+  "duration": 3.12,
+  "text": "better, but probably a little bit more."
+ },
+ {
+  "start": 207.64,
+  "duration": 3.68,
+  "text": "It seems like this is a serious increase"
+ },
+ {
+  "start": 209.28,
+  "duration": 4.12,
+  "text": "relative to what we've been using. And"
+ },
+ {
+  "start": 211.32,
+  "duration": 4.48,
+  "text": "Elon has called this Opus class model,"
+ },
+ {
+  "start": 213.4,
+  "duration": 4.839,
+  "text": "but instead of just being this like"
+ },
+ {
+  "start": 215.8,
+  "duration": 4.28,
+  "text": "highly expensive, very slow model, it's"
+ },
+ {
+  "start": 218.239,
+  "duration": 3.081,
+  "text": "much more quick and it's much more"
+ },
+ {
+  "start": 220.08,
+  "duration": 2.92,
+  "text": "efficient when it comes to how many"
+ },
+ {
+  "start": 221.32,
+  "duration": 3.88,
+  "text": "tokens you're able to generate for that"
+ },
+ {
+  "start": 223.0,
+  "duration": 4.76,
+  "text": "same dollar. And this is very clearly"
+ },
+ {
+  "start": 225.2,
+  "duration": 4.64,
+  "text": "the route that you could see SpaceX AI"
+ },
+ {
+  "start": 227.76,
+  "duration": 3.44,
+  "text": "has been trying to go for a long time."
+ },
+ {
+  "start": 229.84,
+  "duration": 3.32,
+  "text": "They're very hardcore engineers. They"
+ },
+ {
+  "start": 231.2,
+  "duration": 3.72,
+  "text": "love the engineering challenge. And what"
+ },
+ {
+  "start": 233.16,
+  "duration": 4.52,
+  "text": "they're trying to do now is figure out"
+ },
+ {
+  "start": 234.92,
+  "duration": 4.76,
+  "text": "how you can kind of sculpt these GPUs"
+ },
+ {
+  "start": 237.68,
+  "duration": 4.04,
+  "text": "that they're training on to get as"
+ },
+ {
+  "start": 239.68,
+  "duration": 4.24,
+  "text": "efficient as possible. We We spoke a few"
+ },
+ {
+  "start": 241.72,
+  "duration": 4.04,
+  "text": "weeks ago you guys about the guys like"
+ },
+ {
+  "start": 243.92,
+  "duration": 5.2,
+  "text": "the the startup who is building their"
+ },
+ {
+  "start": 245.76,
+  "duration": 4.16,
+  "text": "own training architecture chip stack and"
+ },
+ {
+  "start": 249.12,
+  "duration": 2.24,
+  "text": "they're basically building their own"
+ },
+ {
+  "start": 249.92,
+  "duration": 3.28,
+  "text": "servers. And within that they're"
+ },
+ {
+  "start": 251.36,
+  "duration": 3.32,
+  "text": "pre-baked to make one specific thing"
+ },
+ {
+  "start": 253.2,
+  "duration": 2.8,
+  "text": "work which is the transformer. And we"
+ },
+ {
+  "start": 254.68,
+  "duration": 3.24,
+  "text": "talked about how GPUs are not very"
+ },
+ {
+  "start": 256.0,
+  "duration": 4.0,
+  "text": "efficient. They don't actually use like"
+ },
+ {
+  "start": 257.92,
+  "duration": 4.68,
+  "text": "sometimes up to 60% of the GPU isn't"
+ },
+ {
+  "start": 260.0,
+  "duration": 5.12,
+  "text": "used. What Grok and the SpaceX AI team"
+ },
+ {
+  "start": 262.6,
+  "duration": 3.64,
+  "text": "are doing is they are taking that code"
+ },
+ {
+  "start": 265.12,
+  "duration": 1.96,
+  "text": "base and they're really getting down to"
+ },
+ {
+  "start": 266.24,
+  "duration": 2.32,
+  "text": "the bare metal to figure out how to"
+ },
+ {
+  "start": 267.08,
+  "duration": 3.12,
+  "text": "squeeze the most juice out of it. And"
+ },
+ {
+  "start": 268.56,
+  "duration": 6.48,
+  "text": "that's what this model is. That's what"
+ },
+ {
+  "start": 270.2,
+  "duration": 7.8,
+  "text": "4.5 is. It has $2 in $6 out per million"
+ },
+ {
+  "start": 275.04,
+  "duration": 4.84,
+  "text": "tokens generated. And it seems like it's"
+ },
+ {
+  "start": 278.0,
+  "duration": 3.76,
+  "text": "incredibly efficient. When comparing it"
+ },
+ {
+  "start": 279.88,
+  "duration": 5.28,
+  "text": "to other models like Opus, it appears as"
+ },
+ {
+  "start": 281.76,
+  "duration": 5.84,
+  "text": "if it's up to 4. times fewer tokens"
+ },
+ {
+  "start": 285.16,
+  "duration": 4.2,
+  "text": "needed in order to reach the same task."
+ },
+ {
+  "start": 287.6,
+  "duration": 3.64,
+  "text": "So that's like an adjusted multiple of"
+ },
+ {
+  "start": 289.36,
+  "duration": 3.52,
+  "text": "what? It says 17 times less than Opus."
+ },
+ {
+  "start": 291.24,
+  "duration": 3.84,
+  "text": "That's like a really big deal for for a"
+ },
+ {
+  "start": 292.88,
+  "duration": 4.12,
+  "text": "model as it relates to cost at least."
+ },
+ {
+  "start": 295.08,
+  "duration": 4.96,
+  "text": ">> The major unlock that you have with Grok"
+ },
+ {
+  "start": 297.0,
+  "duration": 4.56,
+  "text": "4.5 is it's a model meant for building."
+ },
+ {
+  "start": 300.04,
+  "duration": 2.72,
+  "text": "So if you're a hobbyist out there, if"
+ },
+ {
+  "start": 301.56,
+  "duration": 2.96,
+  "text": "you're a software engineer and you want"
+ },
+ {
+  "start": 302.76,
+  "duration": 3.12,
+  "text": "to tinker with some of these models and"
+ },
+ {
+  "start": 304.52,
+  "duration": 2.64,
+  "text": "try and build something, but you know"
+ },
+ {
+  "start": 305.88,
+  "duration": 3.88,
+  "text": "it's costly and expensive. You don't"
+ },
+ {
+  "start": 307.16,
+  "duration": 4.92,
+  "text": "want to use the Fable 5 API. This is a"
+ },
+ {
+  "start": 309.76,
+  "duration": 4.32,
+  "text": "really really good model to use because"
+ },
+ {
+  "start": 312.08,
+  "duration": 3.72,
+  "text": "it's so efficient. So some of the stats"
+ },
+ {
+  "start": 314.08,
+  "duration": 4.4,
+  "text": "you were referencing right there, Josh."
+ },
+ {
+  "start": 315.8,
+  "duration": 6.0,
+  "text": "Um basically it uses four times fewer"
+ },
+ {
+  "start": 318.48,
+  "duration": 7.92,
+  "text": "tokens than Claude Opus 4.8. What that"
+ },
+ {
+  "start": 321.8,
+  "duration": 7.0,
+  "text": "results in is a 17x less price or cost"
+ },
+ {
+  "start": 326.4,
+  "duration": 4.04,
+  "text": "to do the same task. And the way that"
+ },
+ {
+  "start": 328.8,
+  "duration": 3.48,
+  "text": "they've been able to achieve this is"
+ },
+ {
+  "start": 330.44,
+  "duration": 4.44,
+  "text": "arguably the the the funnest or coolest"
+ },
+ {
+  "start": 332.28,
+  "duration": 4.72,
+  "text": "part. They spin up a bunch of different"
+ },
+ {
+  "start": 334.88,
+  "duration": 4.32,
+  "text": "agents to solve different problems of"
+ },
+ {
+  "start": 337.0,
+  "duration": 4.56,
+  "text": "the tasks that you've asked it to at the"
+ },
+ {
+  "start": 339.2,
+  "duration": 3.96,
+  "text": "same time in parallel. And this is a"
+ },
+ {
+  "start": 341.56,
+  "duration": 2.64,
+  "text": "growing trend you'll see with the other"
+ },
+ {
+  "start": 343.16,
+  "duration": 3.56,
+  "text": "models that we're going to talk about on"
+ },
+ {
+  "start": 344.2,
+  "duration": 4.56,
+  "text": "this show today where agentic coding or"
+ },
+ {
+  "start": 346.72,
+  "duration": 4.44,
+  "text": "agentic reasoning or using agents to"
+ },
+ {
+  "start": 348.76,
+  "duration": 4.72,
+  "text": "solve your problem has been a major"
+ },
+ {
+  "start": 351.16,
+  "duration": 4.4,
+  "text": "unlock for these cheaper models to be"
+ },
+ {
+  "start": 353.48,
+  "duration": 3.76,
+  "text": "cheap in the first place. The other"
+ },
+ {
+  "start": 355.56,
+  "duration": 3.32,
+  "text": "thing I want to mention about Grok 4.5"
+ },
+ {
+  "start": 357.24,
+  "duration": 3.8,
+  "text": "in particular, because it's very unique"
+ },
+ {
+  "start": 358.88,
+  "duration": 5.0,
+  "text": "to them and SpaceX AI, is they just"
+ },
+ {
+  "start": 361.04,
+  "duration": 5.32,
+  "text": "acquired a company called Cursor for you"
+ },
+ {
+  "start": 363.88,
+  "duration": 4.4,
+  "text": "know, a low price of $60"
+ },
+ {
+  "start": 366.36,
+  "duration": 4.64,
+  "text": "and the major unlock that Cursor gave"
+ },
+ {
+  "start": 368.28,
+  "duration": 5.72,
+  "text": "them is they have all this data around"
+ },
+ {
+  "start": 371.0,
+  "duration": 4.76,
+  "text": "how users use coding models. Now, it's"
+ },
+ {
+  "start": 374.0,
+  "duration": 4.48,
+  "text": "very specific. It's not what they're"
+ },
+ {
+  "start": 375.76,
+  "duration": 4.96,
+  "text": "coding, it is how they use the models."
+ },
+ {
+  "start": 378.48,
+  "duration": 5.72,
+  "text": "And this data was very important in"
+ },
+ {
+  "start": 380.72,
+  "duration": 5.8,
+  "text": "training Grok 4.5 to become smarter at"
+ },
+ {
+  "start": 384.2,
+  "duration": 4.8,
+  "text": "routing people's requests. So, let's say"
+ },
+ {
+  "start": 386.52,
+  "duration": 4.44,
+  "text": "you ask it to build an app that"
+ },
+ {
+  "start": 389.0,
+  "duration": 4.4,
+  "text": "can change"
+ },
+ {
+  "start": 390.96,
+  "duration": 3.76,
+  "text": "your wardrobe into something way better."
+ },
+ {
+  "start": 393.4,
+  "duration": 2.4,
+  "text": "And you send it like pictures of your"
+ },
+ {
+  "start": 394.72,
+  "duration": 3.04,
+  "text": "camera roll, whatever that might be. We"
+ },
+ {
+  "start": 395.8,
+  "duration": 4.28,
+  "text": "we talked about this as an example on"
+ },
+ {
+  "start": 397.76,
+  "duration": 5.12,
+  "text": "yesterday's episode. It'll be able to"
+ },
+ {
+  "start": 400.08,
+  "duration": 5.32,
+  "text": "know which model to use at what time,"
+ },
+ {
+  "start": 402.88,
+  "duration": 4.56,
+  "text": "for how long, and calculate the cost"
+ },
+ {
+  "start": 405.4,
+  "duration": 3.64,
+  "text": "preemptively to make sure that it's not"
+ },
+ {
+  "start": 407.44,
+  "duration": 4.04,
+  "text": "burning your wallet. It's a really"
+ },
+ {
+  "start": 409.04,
+  "duration": 4.16,
+  "text": "really smart model. And Elon himself has"
+ },
+ {
+  "start": 411.48,
+  "duration": 3.32,
+  "text": "said, \"Listen, this isn't going to be"
+ },
+ {
+  "start": 413.2,
+  "duration": 3.719,
+  "text": "the smartest model. We're working on"
+ },
+ {
+  "start": 414.8,
+  "duration": 3.68,
+  "text": "better models, but it is a really good"
+ },
+ {
+  "start": 416.919,
+  "duration": 3.201,
+  "text": "daily driver. It's a really good"
+ },
+ {
+  "start": 418.48,
+  "duration": 3.439,
+  "text": "workhorse. And if you're anyone at a"
+ },
+ {
+  "start": 420.12,
+  "duration": 5.08,
+  "text": "company that don't that doesn't want to"
+ },
+ {
+  "start": 421.919,
+  "duration": 5.121,
+  "text": "burn, you know, $30 in and $80 out on"
+ },
+ {
+  "start": 425.2,
+  "duration": 3.56,
+  "text": "Fable 5 or whatever the cost is at"
+ },
+ {
+  "start": 427.04,
+  "duration": 4.28,
+  "text": "something that's like 10x more, you"
+ },
+ {
+  "start": 428.76,
+  "duration": 3.56,
+  "text": "should use this model for 80 to 90% of"
+ },
+ {
+  "start": 431.32,
+  "duration": 2.4,
+  "text": "the work that you're trying to do and"
+ },
+ {
+  "start": 432.32,
+  "duration": 2.76,
+  "text": "then use Fable to kind of orchestrate"
+ },
+ {
+  "start": 433.72,
+  "duration": 2.92,
+  "text": "the plan or the design or whatever that"
+ },
+ {
+  "start": 435.08,
+  "duration": 4.08,
+  "text": "might be. The final point I'm going to"
+ },
+ {
+  "start": 436.64,
+  "duration": 3.48,
+  "text": "make in SpaceX AI's favor, because you"
+ },
+ {
+  "start": 439.16,
+  "duration": 2.72,
+  "text": "might be thinking, \"Okay, fine,"
+ },
+ {
+  "start": 440.12,
+  "duration": 3.16,
+  "text": "whatever, but like when's the next model"
+ },
+ {
+  "start": 441.88,
+  "duration": 3.96,
+  "text": "going to come? They took like whatever,"
+ },
+ {
+  "start": 443.28,
+  "duration": 5.84,
+  "text": "9 months to to release this upgrade.\""
+ },
+ {
+  "start": 445.84,
+  "duration": 5.64,
+  "text": "Elon is cooking up three more models"
+ },
+ {
+  "start": 449.12,
+  "duration": 3.6,
+  "text": "that are in order of magnitude larger"
+ },
+ {
+  "start": 451.48,
+  "duration": 3.48,
+  "text": "than the model that we're talking about"
+ },
+ {
+  "start": 452.72,
+  "duration": 4.92,
+  "text": "today. So, right now, in under a month,"
+ },
+ {
+  "start": 454.96,
+  "duration": 4.6,
+  "text": "we're expecting to see Grok 5 or and"
+ },
+ {
+  "start": 457.64,
+  "duration": 3.44,
+  "text": "Grok 5.5 is also being cooked at the"
+ },
+ {
+  "start": 459.56,
+  "duration": 3.52,
+  "text": "same time as well. And these are like"
+ },
+ {
+  "start": 461.08,
+  "duration": 3.68,
+  "text": "five to 10 trillion parameter models."
+ },
+ {
+  "start": 463.08,
+  "duration": 4.48,
+  "text": "So, it's feasible to say that we'll have"
+ },
+ {
+  "start": 464.76,
+  "duration": 4.24,
+  "text": "a Mythos class model from SpaceX AI in a"
+ },
+ {
+  "start": 467.56,
+  "duration": 1.72,
+  "text": "couple of months' time, which is"
+ },
+ {
+  "start": 469.0,
+  "duration": 1.64,
+  "text": "awesome."
+ },
+ {
+  "start": 469.28,
+  "duration": 3.24,
+  "text": ">> Yeah, this is the part that's most"
+ },
+ {
+  "start": 470.64,
+  "duration": 4.2,
+  "text": "exciting to me is like it's very obvious"
+ },
+ {
+  "start": 472.52,
+  "duration": 4.04,
+  "text": "that SpaceX AI is the best at the"
+ },
+ {
+  "start": 474.84,
+  "duration": 2.92,
+  "text": "engineering part of generating tokens."
+ },
+ {
+  "start": 476.56,
+  "duration": 2.52,
+  "text": "They're have the whole vertical"
+ },
+ {
+  "start": 477.76,
+  "duration": 2.84,
+  "text": "integration now. They have the ability"
+ },
+ {
+  "start": 479.08,
+  "duration": 3.08,
+  "text": "to build out these data centers. They"
+ },
+ {
+  "start": 480.6,
+  "duration": 3.92,
+  "text": "have the data centers running. And now"
+ },
+ {
+  "start": 482.16,
+  "duration": 3.52,
+  "text": "they have the harness through cursor."
+ },
+ {
+  "start": 484.52,
+  "duration": 2.64,
+  "text": "And they also have the data set that"
+ },
+ {
+  "start": 485.68,
+  "duration": 3.32,
+  "text": "they've used through cursor in order to"
+ },
+ {
+  "start": 487.16,
+  "duration": 3.88,
+  "text": "kind of achieve this fully integrated"
+ },
+ {
+  "start": 489.0,
+  "duration": 3.44,
+  "text": "stack. And what's funny now is if they"
+ },
+ {
+  "start": 491.04,
+  "duration": 3.2,
+  "text": "are continuing to release models that"
+ },
+ {
+  "start": 492.44,
+  "duration": 3.56,
+  "text": "are bigger and bigger, if they ever do"
+ },
+ {
+  "start": 494.24,
+  "duration": 3.0,
+  "text": "run up against a compute wall, they"
+ },
+ {
+  "start": 496.0,
+  "duration": 4.24,
+  "text": "remember they have that deal with"
+ },
+ {
+  "start": 497.24,
+  "duration": 3.52,
+  "text": "Anthropic and with Google, I believe."
+ },
+ {
+  "start": 500.24,
+  "duration": 1.08,
+  "text": "And"
+ },
+ {
+  "start": 500.76,
+  "duration": 2.2,
+  "text": ">> Yep."
+ },
+ {
+  "start": 501.32,
+  "duration": 3.28,
+  "text": ">> they're going to have to figure out"
+ },
+ {
+  "start": 502.96,
+  "duration": 3.28,
+  "text": "who's who's going to get the short end"
+ },
+ {
+  "start": 504.6,
+  "duration": 3.0,
+  "text": "of that stick cuz I doesn't seem like"
+ },
+ {
+  "start": 506.24,
+  "duration": 2.92,
+  "text": "they're going to have GPUs for everyone."
+ },
+ {
+  "start": 507.6,
+  "duration": 2.88,
+  "text": "But like you mentioned, the the exciting"
+ },
+ {
+  "start": 509.16,
+  "duration": 4.2,
+  "text": "thing here is that like this is version"
+ },
+ {
+  "start": 510.48,
+  "duration": 4.76,
+  "text": "one of it feels like SpaceX AI 2.0. This"
+ },
+ {
+  "start": 513.36,
+  "duration": 3.799,
+  "text": "is their second try at getting to the"
+ },
+ {
+  "start": 515.24,
+  "duration": 3.16,
+  "text": "frontier. The first time they may have"
+ },
+ {
+  "start": 517.159,
+  "duration": 2.76,
+  "text": "gotten there for a couple days, but it"
+ },
+ {
+  "start": 518.4,
+  "duration": 3.199,
+  "text": "wasn't very long-lived. Now we're"
+ },
+ {
+  "start": 519.919,
+  "duration": 5.001,
+  "text": "getting new models every single month"
+ },
+ {
+  "start": 521.599,
+  "duration": 5.361,
+  "text": "and the goal around August is a 2"
+ },
+ {
+  "start": 524.92,
+  "duration": 3.96,
+  "text": "trillion parameter model. And then the"
+ },
+ {
+  "start": 526.96,
+  "duration": 4.32,
+  "text": "goal for Grok 5, which is coming"
+ },
+ {
+  "start": 528.88,
+  "duration": 4.64,
+  "text": "hopefully not too long after, is 6 to 10"
+ },
+ {
+  "start": 531.28,
+  "duration": 3.32,
+  "text": "trillion parameter models. Like this is"
+ },
+ {
+  "start": 533.52,
+  "duration": 2.2,
+  "text": "this is going to put them right up at"
+ },
+ {
+  "start": 534.6,
+  "duration": 3.12,
+  "text": "the frontier. And if they're able to"
+ },
+ {
+  "start": 535.72,
+  "duration": 5.04,
+  "text": "serve these tokens at a fraction of the"
+ },
+ {
+  "start": 537.72,
+  "duration": 5.2,
+  "text": "cost that say GPT-6 is going to be or or"
+ },
+ {
+  "start": 540.76,
+  "duration": 4.12,
+  "text": "Mythos 6 or whatever comes next, that's"
+ },
+ {
+  "start": 542.92,
+  "duration": 3.28,
+  "text": "going to be a pretty serious competitor"
+ },
+ {
+  "start": 544.88,
+  "duration": 3.08,
+  "text": "in the AI space because they're going to"
+ },
+ {
+  "start": 546.2,
+  "duration": 3.0,
+  "text": "be right at that frontier with a very"
+ },
+ {
+  "start": 547.96,
+  "duration": 2.24,
+  "text": "low-cost model that I think a lot of"
+ },
+ {
+  "start": 549.2,
+  "duration": 3.36,
+  "text": "people"
+ },
+ {
+  "start": 550.2,
+  "duration": 4.68,
+  "text": "are going to find a lot of use for. Now,"
+ },
+ {
+  "start": 552.56,
+  "duration": 4.44,
+  "text": "that is the Grok update. There is a"
+ },
+ {
+  "start": 554.88,
+  "duration": 4.44,
+  "text": "second update that is just as noteworthy"
+ },
+ {
+  "start": 557.0,
+  "duration": 4.04,
+  "text": "and probably even more noteworthy"
+ },
+ {
+  "start": 559.32,
+  "duration": 4.76,
+  "text": "actually because this is the first time"
+ },
+ {
+  "start": 561.04,
+  "duration": 5.56,
+  "text": "that Meta is charging for tokens. Meta,"
+ },
+ {
+  "start": 564.08,
+  "duration": 4.04,
+  "text": "famously, they have been the open-source"
+ },
+ {
+  "start": 566.6,
+  "duration": 3.52,
+  "text": "kings. They have always wanted to"
+ },
+ {
+  "start": 568.12,
+  "duration": 4.16,
+  "text": "publish the models open-source to move"
+ },
+ {
+  "start": 570.12,
+  "duration": 4.44,
+  "text": "the needle forward to kind of make this"
+ },
+ {
+  "start": 572.28,
+  "duration": 4.6,
+  "text": "open-source developer community thrive."
+ },
+ {
+  "start": 574.56,
+  "duration": 4.48,
+  "text": "Unfortunately, if you are a participant"
+ },
+ {
+  "start": 576.88,
+  "duration": 3.8,
+  "text": "of that, your time has ended because now"
+ },
+ {
+  "start": 579.04,
+  "duration": 3.36,
+  "text": "Meta is closed source and they are"
+ },
+ {
+  "start": 580.68,
+  "duration": 3.04,
+  "text": "releasing these closed source models."
+ },
+ {
+  "start": 582.4,
+  "duration": 3.12,
+  "text": "They are charging via the API. It's not"
+ },
+ {
+  "start": 583.72,
+  "duration": 4.08,
+  "text": "a lot of money, but it was big enough"
+ },
+ {
+  "start": 585.52,
+  "duration": 4.32,
+  "text": "news for Mark Zuckerberg to come back on"
+ },
+ {
+  "start": 587.8,
+  "duration": 4.08,
+  "text": "X after a What was it? Three or four"
+ },
+ {
+  "start": 589.84,
+  "duration": 4.04,
+  "text": "year hiatus and actually announce new"
+ },
+ {
+  "start": 591.88,
+  "duration": 4.4,
+  "text": "Spark 1.1, which he describes as a"
+ },
+ {
+  "start": 593.88,
+  "duration": 4.0,
+  "text": "strong agentic encoding model at a very"
+ },
+ {
+  "start": 596.28,
+  "duration": 4.44,
+  "text": "low price. It's available through our"
+ },
+ {
+  "start": 597.88,
+  "duration": 4.8,
+  "text": "new Meta model API and in the Meta AI."
+ },
+ {
+  "start": 600.72,
+  "duration": 3.6,
+  "text": "So, Ejas, the question I have for you"
+ },
+ {
+  "start": 602.68,
+  "duration": 3.44,
+  "text": "because, you know, I'm I haven't been"
+ },
+ {
+  "start": 604.32,
+  "duration": 3.28,
+  "text": "the most excited about Meta recently."
+ },
+ {
+  "start": 606.12,
+  "duration": 4.12,
+  "text": "Their offerings have left a lot to be"
+ },
+ {
+  "start": 607.6,
+  "duration": 5.04,
+  "text": "desired as it relates to AI. Is this a"
+ },
+ {
+  "start": 610.24,
+  "duration": 4.4,
+  "text": "serious model? Like is this worth"
+ },
+ {
+  "start": 612.64,
+  "duration": 3.56,
+  "text": "actually paying for relative to all the"
+ },
+ {
+  "start": 614.64,
+  "duration": 3.56,
+  "text": "other models that exist today?"
+ },
+ {
+  "start": 616.2,
+  "duration": 3.8,
+  "text": ">> Short answer is yes, and this comes from"
+ },
+ {
+  "start": 618.2,
+  "duration": 3.4,
+  "text": "a professional Meta hater."
+ },
+ {
+  "start": 620.0,
+  "duration": 2.88,
+  "text": ">> Which is shocking. Like this is this is"
+ },
+ {
+  "start": 621.6,
+  "duration": 2.68,
+  "text": "a novel breakthrough. This is an"
+ },
+ {
+  "start": 622.88,
+  "duration": 3.64,
+  "text": "exciting announcement from Meta."
+ },
+ {
+  "start": 624.28,
+  "duration": 4.88,
+  "text": ">> Well, I'm just happy to see something"
+ },
+ {
+  "start": 626.52,
+  "duration": 5.08,
+  "text": "competitive enough for"
+ },
+ {
+  "start": 629.16,
+  "duration": 3.76,
+  "text": "a lot of people to use in the AI market"
+ },
+ {
+  "start": 631.6,
+  "duration": 3.92,
+  "text": "and I'll tell you why they would use"
+ },
+ {
+  "start": 632.92,
+  "duration": 6.76,
+  "text": "this model. Number one, the reason right"
+ },
+ {
+  "start": 635.52,
+  "duration": 6.24,
+  "text": "at the top is it is the cheapest model"
+ },
+ {
+  "start": 639.68,
+  "duration": 3.84,
+  "text": "per unit cost of intelligence. So, what"
+ },
+ {
+  "start": 641.76,
+  "duration": 3.84,
+  "text": "do I mean by that? You can have cheap"
+ },
+ {
+  "start": 643.52,
+  "duration": 3.72,
+  "text": "models, but they're pretty crappy and"
+ },
+ {
+  "start": 645.6,
+  "duration": 3.56,
+  "text": "you won't end up actually using it for"
+ },
+ {
+  "start": 647.24,
+  "duration": 3.84,
+  "text": "serious work. This is a model that"
+ },
+ {
+  "start": 649.16,
+  "duration": 4.52,
+  "text": "you'll end up using for serious work and"
+ },
+ {
+  "start": 651.08,
+  "duration": 4.92,
+  "text": "it costs 25%"
+ },
+ {
+  "start": 653.68,
+  "duration": 4.159,
+  "text": "of the price of the frontier model. Now,"
+ },
+ {
+  "start": 656.0,
+  "duration": 3.36,
+  "text": "can it do everything a frontier model"
+ },
+ {
+  "start": 657.839,
+  "duration": 3.681,
+  "text": "can do like what Fable 5 does?"
+ },
+ {
+  "start": 659.36,
+  "duration": 5.64,
+  "text": ">> No, and Mark Zuckerberg openly admits"
+ },
+ {
+  "start": 661.52,
+  "duration": 5.72,
+  "text": "that. But, it is an absolute workhorse."
+ },
+ {
+  "start": 665.0,
+  "duration": 4.08,
+  "text": ">> You can throw it at a task and it can"
+ },
+ {
+  "start": 667.24,
+  "duration": 3.76,
+  "text": "work for hours or you could throw it at"
+ },
+ {
+  "start": 669.08,
+  "duration": 3.8,
+  "text": "multiple problems at once and it can"
+ },
+ {
+  "start": 671.0,
+  "duration": 3.96,
+  "text": "figure it out. But, there's a few other"
+ },
+ {
+  "start": 672.88,
+  "duration": 3.48,
+  "text": "advantages that this model in particular"
+ },
+ {
+  "start": 674.96,
+  "duration": 5.16,
+  "text": "has. So, aside from the price, which is"
+ },
+ {
+  "start": 676.36,
+  "duration": 7.479,
+  "text": "by the way $1.25 in per million tokens"
+ },
+ {
+  "start": 680.12,
+  "duration": 6.36,
+  "text": "and $4.25 out. If you want a comparison"
+ },
+ {
+  "start": 683.839,
+  "duration": 5.961,
+  "text": "as to how crazy cheap that is, that is"
+ },
+ {
+  "start": 686.48,
+  "duration": 5.4,
+  "text": "cheaper than GLM's model, GLM 5.2, which"
+ },
+ {
+  "start": 689.8,
+  "duration": 4.28,
+  "text": "is the leading open source Chinese model"
+ },
+ {
+  "start": 691.88,
+  "duration": 3.64,
+  "text": "right now and they are known for being"
+ },
+ {
+  "start": 694.08,
+  "duration": 2.76,
+  "text": "the cheapest model. So, the fact that"
+ },
+ {
+  "start": 695.52,
+  "duration": 2.52,
+  "text": "Mark Zuckerberg there's some blissful"
+ },
+ {
+  "start": 696.84,
+  "duration": 2.36,
+  "text": "irony there actually with the"
+ },
+ {
+  "start": 698.04,
+  "duration": 2.2,
+  "text": "open-source thing and the fact that, you"
+ },
+ {
+  "start": 699.2,
+  "duration": 2.72,
+  "text": "know, he was competing with China and"
+ },
+ {
+  "start": 700.24,
+  "duration": 3.72,
+  "text": "they beat him. To come back and and"
+ },
+ {
+  "start": 701.92,
+  "duration": 4.6,
+  "text": "offer the cheapest model is is is pretty"
+ },
+ {
+  "start": 703.96,
+  "duration": 5.92,
+  "text": "amazing. But, the second thing is um"
+ },
+ {
+  "start": 706.52,
+  "duration": 5.12,
+  "text": "like Grok 4.5, it uses agents very"
+ },
+ {
+  "start": 709.88,
+  "duration": 4.08,
+  "text": "intelligently. So, it has this thing"
+ },
+ {
+  "start": 711.64,
+  "duration": 4.12,
+  "text": "called a master agent in this model. And"
+ },
+ {
+  "start": 713.96,
+  "duration": 4.6,
+  "text": "the master agent reads your prompt and"
+ },
+ {
+  "start": 715.76,
+  "duration": 4.6,
+  "text": "it thinks very diligently about a plan"
+ },
+ {
+  "start": 718.56,
+  "duration": 3.16,
+  "text": "to answer and execute your prompt. Now,"
+ },
+ {
+  "start": 720.36,
+  "duration": 2.64,
+  "text": "that sounds very vague, right? You're"
+ },
+ {
+  "start": 721.72,
+  "duration": 3.28,
+  "text": "like, \"Oh, aren't the other models doing"
+ },
+ {
+  "start": 723.0,
+  "duration": 4.96,
+  "text": "it?\" No. When you look at like Fable 5,"
+ },
+ {
+  "start": 725.0,
+  "duration": 5.32,
+  "text": "when you look at GPT-5.6, it processes"
+ },
+ {
+  "start": 727.96,
+  "duration": 4.4,
+  "text": "its entire model weights, which is"
+ },
+ {
+  "start": 730.32,
+  "duration": 4.52,
+  "text": "gargantuan, by the way. And that ends up"
+ },
+ {
+  "start": 732.36,
+  "duration": 4.28,
+  "text": "being very costly. Meta found a sneaky"
+ },
+ {
+  "start": 734.84,
+  "duration": 3.6,
+  "text": "little way to circumvent this, which is"
+ },
+ {
+  "start": 736.64,
+  "duration": 3.4,
+  "text": "have a master agent, have it plan, and"
+ },
+ {
+  "start": 738.44,
+  "duration": 3.76,
+  "text": "then have it delegate to a bunch of"
+ },
+ {
+  "start": 740.04,
+  "duration": 3.96,
+  "text": "different agents. The third thing that"
+ },
+ {
+  "start": 742.2,
+  "duration": 4.08,
+  "text": "is very impressive about this model is"
+ },
+ {
+  "start": 744.0,
+  "duration": 4.52,
+  "text": "that it's an omni model. So, it can take"
+ },
+ {
+  "start": 746.28,
+  "duration": 5.16,
+  "text": "in video, it can take in images, it can"
+ },
+ {
+  "start": 748.52,
+  "duration": 5.48,
+  "text": "take in text all at once and understand"
+ },
+ {
+  "start": 751.44,
+  "duration": 4.6,
+  "text": "how to use that intelligently. So, if"
+ },
+ {
+  "start": 754.0,
+  "duration": 4.24,
+  "text": "you give it a video, it can extract that"
+ },
+ {
+  "start": 756.04,
+  "duration": 4.2,
+  "text": "video, it knows that you want to list it"
+ },
+ {
+  "start": 758.24,
+  "duration": 3.84,
+  "text": "or use it for a post that you have on"
+ },
+ {
+  "start": 760.24,
+  "duration": 3.92,
+  "text": "Facebook Marketplace, and it'll be able"
+ },
+ {
+  "start": 762.08,
+  "duration": 3.44,
+  "text": "to do that in one shot. And then, the"
+ },
+ {
+  "start": 764.16,
+  "duration": 3.88,
+  "text": "fourth and final thing that it's very"
+ },
+ {
+  "start": 765.52,
+  "duration": 4.24,
+  "text": "good at is computer use. So, this thing"
+ },
+ {
+  "start": 768.04,
+  "duration": 3.2,
+  "text": "can take over your computer, take over"
+ },
+ {
+  "start": 769.76,
+  "duration": 3.079,
+  "text": "your account, or whatever that might be,"
+ },
+ {
+  "start": 771.24,
+  "duration": 3.92,
+  "text": "and just know what you want it to do."
+ },
+ {
+  "start": 772.839,
+  "duration": 4.281,
+  "text": "Now, version 1 is very fine-tuned to"
+ },
+ {
+  "start": 775.16,
+  "duration": 4.48,
+  "text": "Meta's products, Instagram, WhatsApp,"
+ },
+ {
+  "start": 777.12,
+  "duration": 3.92,
+  "text": "Facebook itself. But, the idea is you"
+ },
+ {
+  "start": 779.64,
+  "duration": 3.12,
+  "text": "can pretty much use this for any"
+ },
+ {
+  "start": 781.04,
+  "duration": 3.6,
+  "text": "computer use work going forwards. And"
+ },
+ {
+  "start": 782.76,
+  "duration": 4.56,
+  "text": "I'm looking forward to version 1.2 and"
+ },
+ {
+  "start": 784.64,
+  "duration": 6.08,
+  "text": "1.3. They pulled this off, by the way,"
+ },
+ {
+  "start": 787.32,
+  "duration": 6.96,
+  "text": "within a month of releasing Muse Spark"
+ },
+ {
+  "start": 790.72,
+  "duration": 5.56,
+  "text": "1. And they also released Muse image and"
+ },
+ {
+  "start": 794.28,
+  "duration": 4.96,
+  "text": "video in the same week, which it tells"
+ },
+ {
+  "start": 796.28,
+  "duration": 5.48,
+  "text": "me that the cycle of release, similar to"
+ },
+ {
+  "start": 799.24,
+  "duration": 4.84,
+  "text": "SpaceX AI, is getting much quicker. And"
+ },
+ {
+  "start": 801.76,
+  "duration": 5.04,
+  "text": "if you ask me why that is, it's because"
+ },
+ {
+  "start": 804.08,
+  "duration": 4.32,
+  "text": "both Elon and Zuck have one thing that"
+ },
+ {
+  "start": 806.8,
+  "duration": 3.4,
+  "text": "the two frontier labs, OpenAI and"
+ },
+ {
+  "start": 808.4,
+  "duration": 5.44,
+  "text": "Anthropic, don't have."
+ },
+ {
+  "start": 810.2,
+  "duration": 6.24,
+  "text": "A crap ton of compute. They have so much"
+ },
+ {
+  "start": 813.84,
+  "duration": 3.96,
+  "text": "compute, they are the most aggressive"
+ },
+ {
+  "start": 816.44,
+  "duration": 2.68,
+  "text": "hyperscalers and arguably the most"
+ },
+ {
+  "start": 817.8,
+  "duration": 3.76,
+  "text": "successful hyperscalers. They have"
+ },
+ {
+  "start": 819.12,
+  "duration": 4.16,
+  "text": "amassed the most GPUs, and if you still"
+ },
+ {
+  "start": 821.56,
+  "duration": 4.16,
+  "text": "believe that compute scaling laws"
+ },
+ {
+  "start": 823.28,
+  "duration": 3.64,
+  "text": "matter, Zuck and Elon are not out of the"
+ },
+ {
+  "start": 825.72,
+  "duration": 2.16,
+  "text": "race. In fact, this proves that they're"
+ },
+ {
+  "start": 826.92,
+  "duration": 1.76,
+  "text": "back into it."
+ },
+ {
+  "start": 827.88,
+  "duration": 2.96,
+  "text": ">> One of the things that I found"
+ },
+ {
+  "start": 828.68,
+  "duration": 4.88,
+  "text": "noteworthy of this is that this API"
+ },
+ {
+  "start": 830.84,
+  "duration": 4.0,
+  "text": "presumably runs on Meta's own silicon."
+ },
+ {
+  "start": 833.56,
+  "duration": 3.28,
+  "text": "It's the chips that they have been"
+ },
+ {
+  "start": 834.84,
+  "duration": 3.76,
+  "text": "making and producing and likely running."
+ },
+ {
+  "start": 836.84,
+  "duration": 3.08,
+  "text": "In fact, there's a report that they're"
+ },
+ {
+  "start": 838.6,
+  "duration": 4.44,
+  "text": "spending"
+ },
+ {
+  "start": 839.92,
+  "duration": 4.8,
+  "text": "$250 billion including chips over the"
+ },
+ {
+  "start": 843.04,
+  "duration": 3.64,
+  "text": "next year in order to build out"
+ },
+ {
+  "start": 844.72,
+  "duration": 4.76,
+  "text": "something like 14 gigawatts of data"
+ },
+ {
+  "start": 846.68,
+  "duration": 5.84,
+  "text": "center capability, and that is mostly"
+ },
+ {
+  "start": 849.48,
+  "duration": 4.84,
+  "text": "going to be running their new MTIA 400"
+ },
+ {
+  "start": 852.52,
+  "duration": 5.4,
+  "text": "chips, which are basically the in-house"
+ },
+ {
+  "start": 854.32,
+  "duration": 6.24,
+  "text": "Meta silicon, which is 400% faster than"
+ },
+ {
+  "start": 857.92,
+  "duration": 5.52,
+  "text": "the previous generation and uses 51%"
+ },
+ {
+  "start": 860.56,
+  "duration": 3.8,
+  "text": "more HBM. So, for the HBM folks,"
+ },
+ {
+  "start": 863.44,
+  "duration": 3.24,
+  "text": "when we talk about all our investing"
+ },
+ {
+  "start": 864.36,
+  "duration": 4.56,
+  "text": "videos, um these chips are going to be"
+ },
+ {
+  "start": 866.68,
+  "duration": 3.88,
+  "text": "using a lot more of it, and Meta is now"
+ },
+ {
+  "start": 868.92,
+  "duration": 3.72,
+  "text": "charging a quarter of the rivals'"
+ },
+ {
+  "start": 870.56,
+  "duration": 3.6,
+  "text": "prices, which is a really kind of"
+ },
+ {
+  "start": 872.64,
+  "duration": 3.68,
+  "text": "interesting and noteworthy thing, and"
+ },
+ {
+  "start": 874.16,
+  "duration": 3.76,
+  "text": "that combined with the switch from open"
+ },
+ {
+  "start": 876.32,
+  "duration": 3.36,
+  "text": "source to closed source, it kind of"
+ },
+ {
+  "start": 877.92,
+  "duration": 3.4,
+  "text": "implies that like Mark Zuckerberg very"
+ },
+ {
+  "start": 879.68,
+  "duration": 3.76,
+  "text": "clearly thinks the model is now the"
+ },
+ {
+  "start": 881.32,
+  "duration": 4.28,
+  "text": "product instead of the moat around the"
+ },
+ {
+  "start": 883.44,
+  "duration": 3.36,
+  "text": "model. So, I think traditional Meta"
+ },
+ {
+  "start": 885.6,
+  "duration": 2.72,
+  "text": "would have been, \"No, no, no, we're"
+ },
+ {
+  "start": 886.8,
+  "duration": 2.8,
+  "text": "going to release the model. We're going"
+ },
+ {
+  "start": 888.32,
+  "duration": 2.8,
+  "text": "to build a moat around it, and that is"
+ },
+ {
+  "start": 889.6,
+  "duration": 3.0,
+  "text": "going to be the product we monetize.\""
+ },
+ {
+  "start": 891.12,
+  "duration": 3.12,
+  "text": "This new shift implies like, \"No,"
+ },
+ {
+  "start": 892.6,
+  "duration": 2.8,
+  "text": "actually, the model is the product, and"
+ },
+ {
+  "start": 894.24,
+  "duration": 3.08,
+  "text": "we're going to integrate it into all of"
+ },
+ {
+  "start": 895.4,
+  "duration": 3.36,
+  "text": "our services.\" But in order to do that,"
+ },
+ {
+  "start": 897.32,
+  "duration": 2.96,
+  "text": "we're going to do this huge tremendous"
+ },
+ {
+  "start": 898.76,
+  "duration": 3.12,
+  "text": "data center build-out, and they're going"
+ },
+ {
+  "start": 900.28,
+  "duration": 3.04,
+  "text": "to build their own proprietary chips,"
+ },
+ {
+  "start": 901.88,
+  "duration": 3.34,
+  "text": "and it seems like both of those things"
+ },
+ {
+  "start": 903.32,
+  "duration": 2.08,
+  "text": "are actually going well. And I have"
+ },
+ {
+  "start": 905.22,
+  "duration": 2.54,
+  "text": ">> [laughter]"
+ },
+ {
+  "start": 905.4,
+  "duration": 4.04,
+  "text": ">> to ask, it's like, \"Okay, what happens"
+ },
+ {
+  "start": 907.76,
+  "duration": 3.56,
+  "text": "if they actually do it? Like, what"
+ },
+ {
+  "start": 909.44,
+  "duration": 4.24,
+  "text": "happens if there is 14 gigawatts of"
+ },
+ {
+  "start": 911.32,
+  "duration": 3.76,
+  "text": "compute running next year?\" Like, that's"
+ },
+ {
+  "start": 913.68,
+  "duration": 2.44,
+  "text": "that seems pretty considerable,"
+ },
+ {
+  "start": 915.08,
+  "duration": 2.16,
+  "text": "particularly running on their own"
+ },
+ {
+  "start": 916.12,
+  "duration": 3.4,
+  "text": "silicon,"
+ },
+ {
+  "start": 917.24,
+  "duration": 3.52,
+  "text": "which we know has tremendous competitive"
+ },
+ {
+  "start": 919.52,
+  "duration": 2.48,
+  "text": "advantages when it comes to training"
+ },
+ {
+  "start": 920.76,
+  "duration": 3.68,
+  "text": "your own models."
+ },
+ {
+  "start": 922.0,
+  "duration": 4.12,
+  "text": ">> Well, here's the bet that like we're"
+ },
+ {
+  "start": 924.44,
+  "duration": 5.04,
+  "text": "making, we've made on this show multiple"
+ },
+ {
+  "start": 926.12,
+  "duration": 5.76,
+  "text": "times on previous episodes, is that um"
+ },
+ {
+  "start": 929.48,
+  "duration": 4.44,
+  "text": "the future of AI isn't you tapping a"
+ },
+ {
+  "start": 931.88,
+  "duration": 5.48,
+  "text": "bunch of buttons and approvals every"
+ },
+ {
+  "start": 933.92,
+  "duration": 5.44,
+  "text": "single second. It is you write a prompt,"
+ },
+ {
+  "start": 937.36,
+  "duration": 3.52,
+  "text": "you send the prompt, and then the AI"
+ },
+ {
+  "start": 939.36,
+  "duration": 3.72,
+  "text": "just kind of knows what to do. It"
+ },
+ {
+  "start": 940.88,
+  "duration": 4.44,
+  "text": "autonomously works. If you believe in"
+ },
+ {
+  "start": 943.08,
+  "duration": 4.2,
+  "text": "that world, then you believe in a world"
+ },
+ {
+  "start": 945.32,
+  "duration": 3.88,
+  "text": "of AI agents. And if you believe in a"
+ },
+ {
+  "start": 947.28,
+  "duration": 4.72,
+  "text": "world of AI agents, these agents are"
+ },
+ {
+  "start": 949.2,
+  "duration": 5.24,
+  "text": "going to be making tens to hundreds of"
+ },
+ {
+  "start": 952.0,
+  "duration": 3.92,
+  "text": "thousands of tool calls per month. You"
+ },
+ {
+  "start": 954.44,
+  "duration": 3.2,
+  "text": "don't want to be there clicking approve"
+ },
+ {
+  "start": 955.92,
+  "duration": 4.12,
+  "text": "the entire time. And those tool calls"
+ },
+ {
+  "start": 957.64,
+  "duration": 4.6,
+  "text": "are pretty expensive. So, you want to go"
+ },
+ {
+  "start": 960.04,
+  "duration": 4.0,
+  "text": "the cheapest route when you're using an"
+ },
+ {
+  "start": 962.24,
+  "duration": 4.2,
+  "text": "agent to get the work done. That's"
+ },
+ {
+  "start": 964.04,
+  "duration": 5.56,
+  "text": "basically the entire thesis for why"
+ },
+ {
+  "start": 966.44,
+  "duration": 5.08,
+  "text": "cheaper models are more effective. And"
+ },
+ {
+  "start": 969.6,
+  "duration": 3.8,
+  "text": "therefore, the labs who have the most"
+ },
+ {
+  "start": 971.52,
+  "duration": 3.36,
+  "text": "compute and can use it most effectively,"
+ },
+ {
+  "start": 973.4,
+  "duration": 4.36,
+  "text": "you mentioned, you know, their custom"
+ },
+ {
+  "start": 974.88,
+  "duration": 3.96,
+  "text": "chips. Um I believe Elon and SpaceX are"
+ },
+ {
+  "start": 977.76,
+  "duration": 2.96,
+  "text": "also working on their own chips."
+ },
+ {
+  "start": 978.84,
+  "duration": 3.88,
+  "text": "OpenAI's doing their own with jalapeno."
+ },
+ {
+  "start": 980.72,
+  "duration": 3.68,
+  "text": "This is a a growing trend. It makes"
+ },
+ {
+  "start": 982.72,
+  "duration": 3.88,
+  "text": "sense that the people that have the most"
+ },
+ {
+  "start": 984.4,
+  "duration": 3.76,
+  "text": "compute and the best chip architecture"
+ },
+ {
+  "start": 986.6,
+  "duration": 4.28,
+  "text": "will end up winning. And that's that's"
+ },
+ {
+  "start": 988.16,
+  "duration": 5.28,
+  "text": "basically the bet that Meta and Elon uh"
+ },
+ {
+  "start": 990.88,
+  "duration": 3.84,
+  "text": "are going after. I have to say like if I"
+ },
+ {
+  "start": 993.44,
+  "duration": 2.36,
+  "text": "if I if we ground ourselves for a"
+ },
+ {
+  "start": 994.72,
+  "duration": 2.44,
+  "text": "second, right? And and look at the"
+ },
+ {
+  "start": 995.8,
+  "duration": 3.68,
+  "text": "counter thesis,"
+ },
+ {
+  "start": 997.16,
+  "duration": 4.32,
+  "text": "I do think Zuck is heavily subsidizing"
+ },
+ {
+  "start": 999.48,
+  "duration": 4.2,
+  "text": "this model. I don't think there's any"
+ },
+ {
+  "start": 1001.48,
+  "duration": 5.04,
+  "text": "chance in hell that it actually costs"
+ },
+ {
+  "start": 1003.68,
+  "duration": 5.159,
+  "text": "125 and 425 output. I think he's"
+ },
+ {
+  "start": 1006.52,
+  "duration": 3.6,
+  "text": "subsidizing this massively. And I think"
+ },
+ {
+  "start": 1008.839,
+  "duration": 3.361,
+  "text": "he needs to prove a point to his"
+ },
+ {
+  "start": 1010.12,
+  "duration": 3.719,
+  "text": "investors or shareholders that it is"
+ },
+ {
+  "start": 1012.2,
+  "duration": 3.24,
+  "text": "worth the AI capex spend that he's"
+ },
+ {
+  "start": 1013.839,
+  "duration": 4.081,
+  "text": "probably going to announce at the end of"
+ },
+ {
+  "start": 1015.44,
+  "duration": 3.72,
+  "text": "Q2. So, that that's my bet. I think it's"
+ },
+ {
+  "start": 1017.92,
+  "duration": 3.4,
+  "text": "strategic. I think it's the right move,"
+ },
+ {
+  "start": 1019.16,
+  "duration": 4.36,
+  "text": "but I don't think he's he's unlocked"
+ },
+ {
+  "start": 1021.32,
+  "duration": 3.08,
+  "text": "some kind of major architecture redesign"
+ },
+ {
+  "start": 1023.52,
+  "duration": 2.4,
+  "text": "just yet."
+ },
+ {
+  "start": 1024.4,
+  "duration": 3.799,
+  "text": ">> Well, regardless, these are two really"
+ },
+ {
+  "start": 1025.92,
+  "duration": 5.159,
+  "text": "solid models between Grok 1.5 and I'm"
+ },
+ {
+  "start": 1028.199,
+  "duration": 5.76,
+  "text": "you Spark 1.1. And to kind of place them"
+ },
+ {
+  "start": 1031.079,
+  "duration": 5.201,
+  "text": "in a spot relative to others, we can go"
+ },
+ {
+  "start": 1033.959,
+  "duration": 3.921,
+  "text": "down the price list of other models and"
+ },
+ {
+  "start": 1036.28,
+  "duration": 3.4,
+  "text": "kind of compare what they're like. So,"
+ },
+ {
+  "start": 1037.88,
+  "duration": 5.04,
+  "text": "at the top of this list is Claude Fable"
+ },
+ {
+  "start": 1039.68,
+  "duration": 6.519,
+  "text": "5 and that's $10 in $50 out per million"
+ },
+ {
+  "start": 1042.92,
+  "duration": 6.12,
+  "text": "tokens. GPT-5.6 comes next at just a"
+ },
+ {
+  "start": 1046.199,
+  "duration": 6.801,
+  "text": "little bit a close to half at $5 and $30"
+ },
+ {
+  "start": 1049.04,
+  "duration": 5.2,
+  "text": "out. Then Opus is $5 and $25 out. And"
+ },
+ {
+  "start": 1053.0,
+  "duration": 5.2,
+  "text": "then it kind of goes down the line until"
+ },
+ {
+  "start": 1054.24,
+  "duration": 7.4,
+  "text": "we get to Grok 4.5 which is $2 in $6"
+ },
+ {
+  "start": 1058.2,
+  "duration": 6.52,
+  "text": "out. Then we have Mu Spark 1.25 and"
+ },
+ {
+  "start": 1061.64,
+  "duration": 5.72,
+  "text": "4.25. And at the very bottom, believe it"
+ },
+ {
+  "start": 1064.72,
+  "duration": 7.48,
+  "text": "or not, is Open AI with a dollar in and"
+ },
+ {
+  "start": 1067.36,
+  "duration": 7.12,
+  "text": "$6 out for GPT-5.6 Luna. So, the middle"
+ },
+ {
+  "start": 1072.2,
+  "duration": 4.32,
+  "text": "section and the upper section is kind of"
+ },
+ {
+  "start": 1074.48,
+  "duration": 3.88,
+  "text": "where the war is. It's like we have"
+ },
+ {
+  "start": 1076.52,
+  "duration": 4.32,
+  "text": "those two models at the top. We have"
+ },
+ {
+  "start": 1078.36,
+  "duration": 3.96,
+  "text": "Claude and we have GPT-5.6 Soul."
+ },
+ {
+  "start": 1080.84,
+  "duration": 3.64,
+  "text": "Those are very much competing on the"
+ },
+ {
+  "start": 1082.32,
+  "duration": 3.84,
+  "text": "intelligence curve. But then below that,"
+ },
+ {
+  "start": 1084.48,
+  "duration": 4.36,
+  "text": "where we have this like kind of cluster"
+ },
+ {
+  "start": 1086.16,
+  "duration": 6.52,
+  "text": "of you can think Gemini and the smaller"
+ },
+ {
+  "start": 1088.84,
+  "duration": 5.32,
+  "text": "GPT models and Grok and Meta 1.1, that's"
+ },
+ {
+  "start": 1092.68,
+  "duration": 3.32,
+  "text": "where we are seeing this like price"
+ },
+ {
+  "start": 1094.16,
+  "duration": 3.4,
+  "text": "competition and it's fun to see this"
+ },
+ {
+  "start": 1096.0,
+  "duration": 3.32,
+  "text": "kind of divergence in strategies. And I"
+ },
+ {
+  "start": 1097.56,
+  "duration": 3.24,
+  "text": "think that's a good way of looking at"
+ },
+ {
+  "start": 1099.32,
+  "duration": 3.88,
+  "text": "the frontier when you evaluate these new"
+ },
+ {
+  "start": 1100.8,
+  "duration": 4.28,
+  "text": "models is, okay, is this a frontier"
+ },
+ {
+  "start": 1103.2,
+  "duration": 3.6,
+  "text": "intelligence model or is this a frontier"
+ },
+ {
+  "start": 1105.08,
+  "duration": 2.84,
+  "text": "price model? And those two things now"
+ },
+ {
+  "start": 1106.8,
+  "duration": 3.08,
+  "text": "are very different because they're going"
+ },
+ {
+  "start": 1107.92,
+  "duration": 3.16,
+  "text": "to be used for a very different set of"
+ },
+ {
+  "start": 1109.88,
+  "duration": 2.68,
+  "text": "use cases. And I think one of the more"
+ },
+ {
+  "start": 1111.08,
+  "duration": 3.24,
+  "text": "interesting applications that we're"
+ },
+ {
+  "start": 1112.56,
+  "duration": 3.4,
+  "text": "going to be following on the show is how"
+ },
+ {
+  "start": 1114.32,
+  "duration": 3.24,
+  "text": "people route through these models to do"
+ },
+ {
+  "start": 1115.96,
+  "duration": 3.92,
+  "text": "different tasks. Like you said, some"
+ },
+ {
+  "start": 1117.56,
+  "duration": 4.2,
+  "text": "agentic tasks don't require necessarily"
+ },
+ {
+  "start": 1119.88,
+  "duration": 3.92,
+  "text": "the highest frontier intelligence. Maybe"
+ },
+ {
+  "start": 1121.76,
+  "duration": 4.52,
+  "text": "you can get away with using a Mu Spark"
+ },
+ {
+  "start": 1123.8,
+  "duration": 4.84,
+  "text": "1.1 for a lot of that and perhaps using"
+ },
+ {
+  "start": 1126.28,
+  "duration": 3.76,
+  "text": "a Fable 5 for orchestration of those"
+ },
+ {
+  "start": 1128.64,
+  "duration": 3.12,
+  "text": "agents, things like that. So, we're"
+ },
+ {
+  "start": 1130.04,
+  "duration": 4.16,
+  "text": "going to see what I suspect is a new"
+ },
+ {
+  "start": 1131.76,
+  "duration": 4.64,
+  "text": "meta start to come into play of this"
+ },
+ {
+  "start": 1134.2,
+  "duration": 4.4,
+  "text": "orchestration at a high level and using"
+ },
+ {
+  "start": 1136.4,
+  "duration": 4.48,
+  "text": "different models for more particular"
+ },
+ {
+  "start": 1138.6,
+  "duration": 3.96,
+  "text": "things, more specific things."
+ },
+ {
+  "start": 1140.88,
+  "duration": 5.56,
+  "text": ">> Josh, have you heard of something called"
+ },
+ {
+  "start": 1142.56,
+  "duration": 6.0,
+  "text": "the Silicon Token Expenditure Index?"
+ },
+ {
+  "start": 1146.44,
+  "duration": 6.0,
+  "text": "It's It's basically this index which"
+ },
+ {
+  "start": 1148.56,
+  "duration": 5.48,
+  "text": "tracks the spending the style"
+ },
+ {
+  "start": 1152.44,
+  "duration": 3.72,
+  "text": "or enterprises."
+ },
+ {
+  "start": 1154.04,
+  "duration": 4.0,
+  "text": "It is I think the Bloomberg ticker is"
+ },
+ {
+  "start": 1156.16,
+  "duration": 4.24,
+  "text": "SDLLMTK."
+ },
+ {
+  "start": 1158.04,
+  "duration": 5.32,
+  "text": "But the point of this index is it"
+ },
+ {
+  "start": 1160.4,
+  "duration": 6.4,
+  "text": "captures how much money is being spent"
+ },
+ {
+  "start": 1163.36,
+  "duration": 5.88,
+  "text": "by the top Fortune 500 on AI"
+ },
+ {
+  "start": 1166.8,
+  "duration": 3.96,
+  "text": "specifically. So if you're listening to"
+ },
+ {
+  "start": 1169.24,
+  "duration": 3.04,
+  "text": "us talking about cheap models and you"
+ },
+ {
+  "start": 1170.76,
+  "duration": 3.16,
+  "text": "know, talking about this thesis of"
+ },
+ {
+  "start": 1172.28,
+  "duration": 4.08,
+  "text": "cheaper models will be used more and you"
+ },
+ {
+  "start": 1173.92,
+  "duration": 3.68,
+  "text": "don't believe it, well you have to look"
+ },
+ {
+  "start": 1176.36,
+  "duration": 3.12,
+  "text": "at the customers who are actually"
+ },
+ {
+  "start": 1177.6,
+  "duration": 3.72,
+  "text": "ingesting this AI and the movements and"
+ },
+ {
+  "start": 1179.48,
+  "duration": 4.44,
+  "text": "actions that they're taking. And if I"
+ },
+ {
+  "start": 1181.32,
+  "duration": 5.08,
+  "text": "show you the index, you'll notice a"
+ },
+ {
+  "start": 1183.92,
+  "duration": 6.36,
+  "text": "particular trend over the last couple of"
+ },
+ {
+  "start": 1186.4,
+  "duration": 5.76,
+  "text": "weeks and months, which is it's down 20%"
+ },
+ {
+  "start": 1190.28,
+  "duration": 4.68,
+  "text": "which basically means people are"
+ },
+ {
+  "start": 1192.16,
+  "duration": 4.84,
+  "text": "spending much less on tokens or per"
+ },
+ {
+  "start": 1194.96,
+  "duration": 4.24,
+  "text": "token and they're also spending much"
+ },
+ {
+  "start": 1197.0,
+  "duration": 4.0,
+  "text": "less overall. What that indicates is"
+ },
+ {
+  "start": 1199.2,
+  "duration": 3.76,
+  "text": "they are looking for cheaper"
+ },
+ {
+  "start": 1201.0,
+  "duration": 3.8,
+  "text": "alternatives. And we're seeing this from"
+ },
+ {
+  "start": 1202.96,
+  "duration": 3.88,
+  "text": "the headlines that we've seen from Uber,"
+ },
+ {
+  "start": 1204.8,
+  "duration": 3.88,
+  "text": "from Meta themselves, from Microsoft who"
+ },
+ {
+  "start": 1206.84,
+  "duration": 3.48,
+  "text": "are now adopting Chinese open source"
+ },
+ {
+  "start": 1208.68,
+  "duration": 3.4,
+  "text": "models into their product into their"
+ },
+ {
+  "start": 1210.32,
+  "duration": 4.08,
+  "text": "co-pilot product. We are seeing this"
+ },
+ {
+  "start": 1212.08,
+  "duration": 3.84,
+  "text": "shift of enterprises realizing that it's"
+ },
+ {
+  "start": 1214.4,
+  "duration": 3.88,
+  "text": "not about using the smartest model for"
+ },
+ {
+  "start": 1215.92,
+  "duration": 4.16,
+  "text": "every single task, it's about finding"
+ },
+ {
+  "start": 1218.28,
+  "duration": 4.2,
+  "text": "that middle ground. It's about finding"
+ },
+ {
+  "start": 1220.08,
+  "duration": 5.28,
+  "text": "the right model or maybe the right types"
+ },
+ {
+  "start": 1222.48,
+  "duration": 5.16,
+  "text": "of models to use for the middle ground"
+ },
+ {
+  "start": 1225.36,
+  "duration": 3.76,
+  "text": "of tasks. And that brings me to another"
+ },
+ {
+  "start": 1227.64,
+  "duration": 3.6,
+  "text": "point which is"
+ },
+ {
+  "start": 1229.12,
+  "duration": 3.92,
+  "text": "I don't think it's necessarily just"
+ },
+ {
+  "start": 1231.24,
+  "duration": 3.36,
+  "text": "going to be one cheap model that"
+ },
+ {
+  "start": 1233.04,
+  "duration": 4.0,
+  "text": "dominates everything. I think they're"
+ },
+ {
+  "start": 1234.6,
+  "duration": 4.68,
+  "text": "going to realize after they've shifted"
+ },
+ {
+  "start": 1237.04,
+  "duration": 4.84,
+  "text": "to a cheaper model that they could use"
+ },
+ {
+  "start": 1239.28,
+  "duration": 5.0,
+  "text": "certain models for specific tasks. And"
+ },
+ {
+  "start": 1241.88,
+  "duration": 4.24,
+  "text": "that takes us down the path of routing"
+ },
+ {
+  "start": 1244.28,
+  "duration": 3.88,
+  "text": "which is what Cursor has infamously"
+ },
+ {
+  "start": 1246.12,
+  "duration": 3.88,
+  "text": "figured out and what SpaceX figured out"
+ },
+ {
+  "start": 1248.16,
+  "duration": 2.8,
+  "text": "and acquired them for $60 billion. So"
+ },
+ {
+  "start": 1250.0,
+  "duration": 2.84,
+  "text": "there's these really interesting"
+ },
+ {
+  "start": 1250.96,
+  "duration": 3.92,
+  "text": "conversations around this trend but it's"
+ },
+ {
+  "start": 1252.84,
+  "duration": 3.8,
+  "text": "being validated by this index that"
+ },
+ {
+  "start": 1254.88,
+  "duration": 4.64,
+  "text": "companies are going to be looking for"
+ },
+ {
+  "start": 1256.64,
+  "duration": 4.72,
+  "text": "cheaper models. And the irony here is"
+ },
+ {
+  "start": 1259.52,
+  "duration": 4.76,
+  "text": "what what is the paradox Josh that we"
+ },
+ {
+  "start": 1261.36,
+  "duration": 5.32,
+  "text": "spoke about early on in the AI thesis"
+ },
+ {
+  "start": 1264.28,
+  "duration": 4.04,
+  "text": "where like the cheaper something gets"
+ },
+ {
+  "start": 1266.68,
+  "duration": 2.8,
+  "text": "the more you end up spending on it."
+ },
+ {
+  "start": 1268.32,
+  "duration": 2.48,
+  "text": ">> What is What is the the name of that"
+ },
+ {
+  "start": 1269.48,
+  "duration": 2.2,
+  "text": "paradox? I uh"
+ },
+ {
+  "start": 1270.8,
+  "duration": 1.6,
+  "text": ">> Jevons paradox."
+ },
+ {
+  "start": 1271.68,
+  "duration": 1.4,
+  "text": ">> Jevons paradox."
+ },
+ {
+  "start": 1272.4,
+  "duration": 3.04,
+  "text": ">> That's it."
+ },
+ {
+  "start": 1273.08,
+  "duration": 4.16,
+  "text": ">> So, the cheaper something gets, I expect"
+ },
+ {
+  "start": 1275.44,
+  "duration": 4.0,
+  "text": "to see way more tokens being spent"
+ },
+ {
+  "start": 1277.24,
+  "duration": 4.08,
+  "text": "because the output will actually be"
+ },
+ {
+  "start": 1279.44,
+  "duration": 3.6,
+  "text": "worth it instead of spending a very"
+ },
+ {
+  "start": 1281.32,
+  "duration": 3.6,
+  "text": "expensive prompt and getting, you know,"
+ },
+ {
+  "start": 1283.04,
+  "duration": 3.0,
+  "text": "maybe a mediocre answer from it."
+ },
+ {
+  "start": 1284.92,
+  "duration": 3.0,
+  "text": ">> Yeah, and this is in line with"
+ },
+ {
+  "start": 1286.04,
+  "duration": 3.8,
+  "text": "expectations. Goldman, they published"
+ },
+ {
+  "start": 1287.92,
+  "duration": 5.56,
+  "text": "this prediction that token consumption"
+ },
+ {
+  "start": 1289.84,
+  "duration": 5.68,
+  "text": "would multiply 24 times between 2026 and"
+ },
+ {
+  "start": 1293.48,
+  "duration": 5.72,
+  "text": "2030. That's like a tremendous amount."
+ },
+ {
+  "start": 1295.52,
+  "duration": 6.2,
+  "text": "That's 120 quadrillion tokens per month,"
+ },
+ {
+  "start": 1299.2,
+  "duration": 4.84,
+  "text": "which is unbelievable. So, even if the"
+ },
+ {
+  "start": 1301.72,
+  "duration": 4.52,
+  "text": "price of these tokens does go down some"
+ },
+ {
+  "start": 1304.04,
+  "duration": 4.72,
+  "text": "extent, a multiplier of that much is"
+ },
+ {
+  "start": 1306.24,
+  "duration": 4.28,
+  "text": "still increased spent, which I think is"
+ },
+ {
+  "start": 1308.76,
+  "duration": 5.2,
+  "text": "important to note. It's like I don't"
+ },
+ {
+  "start": 1310.52,
+  "duration": 6.36,
+  "text": "think we're going to see a fable-class"
+ },
+ {
+  "start": 1313.96,
+  "duration": 4.0,
+  "text": "model be 1/24 the price very shortly,"
+ },
+ {
+  "start": 1316.88,
+  "duration": 3.24,
+  "text": "but they're expecting that much"
+ },
+ {
+  "start": 1317.96,
+  "duration": 3.04,
+  "text": "increased demand. And every single kind"
+ },
+ {
+  "start": 1320.12,
+  "duration": 3.16,
+  "text": "of"
+ },
+ {
+  "start": 1321.0,
+  "duration": 4.8,
+  "text": "every single prevailing wind is pushing"
+ },
+ {
+  "start": 1323.28,
+  "duration": 4.56,
+  "text": "towards longer-term agentic coding"
+ },
+ {
+  "start": 1325.8,
+  "duration": 3.88,
+  "text": "sessions, where I feel like rarely do"
+ },
+ {
+  "start": 1327.84,
+  "duration": 3.44,
+  "text": "people actually now, or people who are"
+ },
+ {
+  "start": 1329.68,
+  "duration": 3.12,
+  "text": "using it for productive uses at least,"
+ },
+ {
+  "start": 1331.28,
+  "duration": 3.56,
+  "text": "are using it just as a chatbot. They're"
+ },
+ {
+  "start": 1332.8,
+  "duration": 4.2,
+  "text": "using it as an agent to do longer and"
+ },
+ {
+  "start": 1334.84,
+  "duration": 3.56,
+  "text": "longer and longer-term tasks. And what"
+ },
+ {
+  "start": 1337.0,
+  "duration": 3.4,
+  "text": "we notice with these cheaper models in"
+ },
+ {
+  "start": 1338.4,
+  "duration": 3.64,
+  "text": "particular is that they actually do"
+ },
+ {
+  "start": 1340.4,
+  "duration": 3.8,
+  "text": "oftentimes consume more tokens to get"
+ },
+ {
+  "start": 1342.04,
+  "duration": 4.44,
+  "text": "the same output at a higher quality. I"
+ },
+ {
+  "start": 1344.2,
+  "duration": 3.96,
+  "text": "know we were mentioning this with 5.6"
+ },
+ {
+  "start": 1346.48,
+  "duration": 3.56,
+  "text": "the other day, where some of their lower"
+ },
+ {
+  "start": 1348.16,
+  "duration": 3.76,
+  "text": "models, they actually they cost less,"
+ },
+ {
+  "start": 1350.04,
+  "duration": 4.16,
+  "text": "but they do use a considerable amount"
+ },
+ {
+  "start": 1351.92,
+  "duration": 3.6,
+  "text": "more tokens to get to the answer. So,"
+ },
+ {
+  "start": 1354.2,
+  "duration": 3.48,
+  "text": "we're in this weird crossroads, where we"
+ },
+ {
+  "start": 1355.52,
+  "duration": 3.4,
+  "text": "have these like forcing functions that"
+ },
+ {
+  "start": 1357.68,
+  "duration": 3.2,
+  "text": "are pushing people to want to generate"
+ },
+ {
+  "start": 1358.92,
+  "duration": 3.16,
+  "text": "more tokens. Companies want these tokens"
+ },
+ {
+  "start": 1360.88,
+  "duration": 2.4,
+  "text": "to be highly intelligent because they"
+ },
+ {
+  "start": 1362.08,
+  "duration": 2.4,
+  "text": "don't want sub-par work if they're"
+ },
+ {
+  "start": 1363.28,
+  "duration": 3.2,
+  "text": "paying for it."
+ },
+ {
+  "start": 1364.48,
+  "duration": 3.08,
+  "text": "But then they have this like enterprise"
+ },
+ {
+  "start": 1366.48,
+  "duration": 3.4,
+  "text": "belt-tightening that's kind of"
+ },
+ {
+  "start": 1367.56,
+  "duration": 3.56,
+  "text": "happening, where like Amazon killed its"
+ },
+ {
+  "start": 1369.88,
+  "duration": 2.48,
+  "text": "like I think they had that internal"
+ },
+ {
+  "start": 1371.12,
+  "duration": 3.36,
+  "text": "token leaderboard, and they totally"
+ },
+ {
+  "start": 1372.36,
+  "duration": 3.72,
+  "text": "removed it. Um Coinbase and Walmart are"
+ },
+ {
+  "start": 1374.48,
+  "duration": 3.0,
+  "text": "setting up usage caps. A lot of"
+ },
+ {
+  "start": 1376.08,
+  "duration": 4.12,
+  "text": "companies are kind of like crunching"
+ },
+ {
+  "start": 1377.48,
+  "duration": 4.72,
+  "text": "down on usage of AI internally because"
+ },
+ {
+  "start": 1380.2,
+  "duration": 4.36,
+  "text": "they can't really figure out how to"
+ },
+ {
+  "start": 1382.2,
+  "duration": 3.6,
+  "text": "justify the value that's been given to"
+ },
+ {
+  "start": 1384.56,
+  "duration": 2.88,
+  "text": "the company. So, there's a lot of these"
+ },
+ {
+  "start": 1385.8,
+  "duration": 3.2,
+  "text": "weird It very much feels like we're at a"
+ },
+ {
+  "start": 1387.44,
+  "duration": 3.08,
+  "text": "crossroads now, and there's this new"
+ },
+ {
+  "start": 1389.0,
+  "duration": 3.56,
+  "text": "paradigm shift that is happening as it"
+ },
+ {
+  "start": 1390.52,
+  "duration": 2.92,
+  "text": "relates to cost in particular, and it's"
+ },
+ {
+  "start": 1392.56,
+  "duration": 2.0,
+  "text": "going to be really interesting to see"
+ },
+ {
+  "start": 1393.44,
+  "duration": 3.84,
+  "text": "how this plays out."
+ },
+ {
+  "start": 1394.56,
+  "duration": 5.64,
+  "text": ">> There There is one"
+ },
+ {
+  "start": 1397.28,
+  "duration": 5.68,
+  "text": "metric that I will be tracking to see"
+ },
+ {
+  "start": 1400.2,
+  "duration": 5.56,
+  "text": "whether these cheap models are actually"
+ },
+ {
+  "start": 1402.96,
+  "duration": 5.32,
+  "text": "good enough, and it's simple."
+ },
+ {
+  "start": 1405.76,
+  "duration": 5.6,
+  "text": "Are these companies making money? When"
+ },
+ {
+  "start": 1408.28,
+  "duration": 4.4,
+  "text": "do they turn profitable? Um with Meta,"
+ },
+ {
+  "start": 1411.36,
+  "duration": 4.28,
+  "text": "I'm almost certain that they're"
+ },
+ {
+  "start": 1412.68,
+  "duration": 5.04,
+  "text": "subsidizing the cost of their model."
+ },
+ {
+  "start": 1415.64,
+  "duration": 4.0,
+  "text": "With SpaceX AI, I don't know. Maybe"
+ },
+ {
+  "start": 1417.72,
+  "duration": 5.04,
+  "text": "they're they're doing something similar,"
+ },
+ {
+  "start": 1419.64,
+  "duration": 4.76,
+  "text": "but until these guys post a positive"
+ },
+ {
+  "start": 1422.76,
+  "duration": 3.56,
+  "text": "revenue earnings on their quarterly"
+ },
+ {
+  "start": 1424.4,
+  "duration": 3.52,
+  "text": "earnings or whatever that might be,"
+ },
+ {
+  "start": 1426.32,
+  "duration": 2.84,
+  "text": "uh I'm not going to be convinced that"
+ },
+ {
+  "start": 1427.92,
+  "duration": 2.76,
+  "text": "cheap models are the way forward. I"
+ },
+ {
+  "start": 1429.16,
+  "duration": 3.04,
+  "text": "think it will directionally play out,"
+ },
+ {
+  "start": 1430.68,
+  "duration": 3.84,
+  "text": "but that's going to be a big metric to"
+ },
+ {
+  "start": 1432.2,
+  "duration": 4.04,
+  "text": "track. Now, if you compare that to the"
+ },
+ {
+  "start": 1434.52,
+  "duration": 3.8,
+  "text": "likes of Anthropic, they're not a public"
+ },
+ {
+  "start": 1436.24,
+  "duration": 3.8,
+  "text": "company yet. They're rumored to IPO"
+ },
+ {
+  "start": 1438.32,
+  "duration": 3.0,
+  "text": "maybe later this year,"
+ },
+ {
+  "start": 1440.04,
+  "duration": 3.52,
+  "text": "but"
+ },
+ {
+  "start": 1441.32,
+  "duration": 4.88,
+  "text": "um there are rumors that they have"
+ },
+ {
+  "start": 1443.56,
+  "duration": 4.52,
+  "text": "turned profitable in Q2."
+ },
+ {
+  "start": 1446.2,
+  "duration": 4.04,
+  "text": "Um and they will if if true or if"
+ },
+ {
+  "start": 1448.08,
+  "duration": 4.28,
+  "text": "confirmed, they'll be the first AI lab"
+ },
+ {
+  "start": 1450.24,
+  "duration": 4.4,
+  "text": "to do so. And the major way that they've"
+ },
+ {
+  "start": 1452.36,
+  "duration": 4.0,
+  "text": "been able to do that is not only"
+ },
+ {
+  "start": 1454.64,
+  "duration": 3.48,
+  "text": "creating amazing models that are used by"
+ },
+ {
+  "start": 1456.36,
+  "duration": 3.92,
+  "text": "every single enterprise in the world,"
+ },
+ {
+  "start": 1458.12,
+  "duration": 4.04,
+  "text": "but because it's expensive. Because they"
+ },
+ {
+  "start": 1460.28,
+  "duration": 3.24,
+  "text": "pay for the cost of that you're getting."
+ },
+ {
+  "start": 1462.16,
+  "duration": 2.44,
+  "text": "And, you know, at the end of the day, if"
+ },
+ {
+  "start": 1463.52,
+  "duration": 3.08,
+  "text": "you're making a lot of money and people"
+ },
+ {
+  "start": 1464.6,
+  "duration": 3.48,
+  "text": "continue using it, maybe that is the"
+ },
+ {
+  "start": 1466.6,
+  "duration": 3.32,
+  "text": "right way to go through. So, that That"
+ },
+ {
+  "start": 1468.08,
+  "duration": 4.36,
+  "text": "would be the only the counterpoint to"
+ },
+ {
+  "start": 1469.92,
+  "duration": 5.4,
+  "text": "this. Um the final thing I'll say on"
+ },
+ {
+  "start": 1472.44,
+  "duration": 5.16,
+  "text": "this topic, I think, is"
+ },
+ {
+  "start": 1475.32,
+  "duration": 6.32,
+  "text": "what I was alluding to earlier, which is"
+ },
+ {
+  "start": 1477.6,
+  "duration": 5.6,
+  "text": "I I'm now convinced that number one,"
+ },
+ {
+  "start": 1481.64,
+  "duration": 3.24,
+  "text": "it's not just going to be OpenAI and"
+ },
+ {
+  "start": 1483.2,
+  "duration": 2.8,
+  "text": "Anthropic ruling the entire world. I"
+ },
+ {
+  "start": 1484.88,
+  "duration": 2.52,
+  "text": "think it's going to be multiple labs,"
+ },
+ {
+  "start": 1486.0,
+  "duration": 3.44,
+  "text": "and I think that's ultimately a very"
+ },
+ {
+  "start": 1487.4,
+  "duration": 4.52,
+  "text": "good future, right? Maybe five, six,"
+ },
+ {
+  "start": 1489.44,
+  "duration": 4.32,
+  "text": "maybe 10 labs, right? And I think"
+ },
+ {
+  "start": 1491.92,
+  "duration": 3.96,
+  "text": "they're going to be so many different"
+ },
+ {
+  "start": 1493.76,
+  "duration": 3.36,
+  "text": "models to use for so many different"
+ },
+ {
+  "start": 1495.88,
+  "duration": 3.56,
+  "text": "purposes. I mean, look at Meta Muse"
+ },
+ {
+  "start": 1497.12,
+  "duration": 4.56,
+  "text": "Spark 1.1. It topped the health"
+ },
+ {
+  "start": 1499.44,
+  "duration": 4.32,
+  "text": "benchmark. Did you know that? Like a"
+ },
+ {
+  "start": 1501.68,
+  "duration": 4.96,
+  "text": "random social media company's model"
+ },
+ {
+  "start": 1503.76,
+  "duration": 4.84,
+  "text": "topped the health benchmark. Grok 4.5,"
+ },
+ {
+  "start": 1506.64,
+  "duration": 3.12,
+  "text": "really good at computer use and spinning"
+ },
+ {
+  "start": 1508.6,
+  "duration": 3.56,
+  "text": "up agents."
+ },
+ {
+  "start": 1509.76,
+  "duration": 4.0,
+  "text": "Luna from Open AI, also really good at"
+ },
+ {
+  "start": 1512.16,
+  "duration": 3.52,
+  "text": "computer use. So, all these different"
+ },
+ {
+  "start": 1513.76,
+  "duration": 3.56,
+  "text": "models will be good for various"
+ },
+ {
+  "start": 1515.68,
+  "duration": 3.68,
+  "text": "different tasks. And if you don't want"
+ },
+ {
+  "start": 1517.32,
+  "duration": 4.24,
+  "text": "to spend time thinking about which"
+ },
+ {
+  "start": 1519.36,
+  "duration": 5.44,
+  "text": "subscription to get or what model to use"
+ },
+ {
+  "start": 1521.56,
+  "duration": 4.72,
+  "text": "or when, I think routing companies, so"
+ },
+ {
+  "start": 1524.8,
+  "duration": 3.56,
+  "text": "what Cursor basically built, which is"
+ },
+ {
+  "start": 1526.28,
+  "duration": 3.56,
+  "text": "you can type in a prompt and they decide"
+ },
+ {
+  "start": 1528.36,
+  "duration": 4.28,
+  "text": "which parts of the prompt gets used by"
+ },
+ {
+  "start": 1529.84,
+  "duration": 4.84,
+  "text": "which kind of models, will be the killer"
+ },
+ {
+  "start": 1532.64,
+  "duration": 3.8,
+  "text": "platform or product. I don't know of any"
+ },
+ {
+  "start": 1534.68,
+  "duration": 3.96,
+  "text": "company that is building this that"
+ },
+ {
+  "start": 1536.44,
+  "duration": 4.36,
+  "text": "hasn't been acquired, aka Cursor. Maybe"
+ },
+ {
+  "start": 1538.64,
+  "duration": 4.44,
+  "text": "Open Router, we've had the founder, Alex"
+ },
+ {
+  "start": 1540.8,
+  "duration": 3.84,
+  "text": "Atallah, on our show before. Maybe they"
+ },
+ {
+  "start": 1543.08,
+  "duration": 3.84,
+  "text": "pivot into some kind of a routing"
+ },
+ {
+  "start": 1544.64,
+  "duration": 3.6,
+  "text": "product, but I I'm convinced now that"
+ },
+ {
+  "start": 1546.92,
+  "duration": 3.32,
+  "text": "it's going to be a layer that sits on"
+ },
+ {
+  "start": 1548.24,
+  "duration": 3.88,
+  "text": "top of these models, potentially."
+ },
+ {
+  "start": 1550.24,
+  "duration": 3.36,
+  "text": ">> Yeah, I think the way I'm looking at it"
+ },
+ {
+  "start": 1552.12,
+  "duration": 2.92,
+  "text": "is like, okay, now there's two markets."
+ },
+ {
+  "start": 1553.6,
+  "duration": 3.6,
+  "text": "Like this used to be a singular"
+ },
+ {
+  "start": 1555.04,
+  "duration": 3.48,
+  "text": "commodity, a singular race to the top."
+ },
+ {
+  "start": 1557.2,
+  "duration": 2.72,
+  "text": "Now there's these two things. And like"
+ },
+ {
+  "start": 1558.52,
+  "duration": 4.56,
+  "text": "cost per intelligence is the right lens"
+ },
+ {
+  "start": 1559.92,
+  "duration": 5.56,
+  "text": "for looking at maybe 80% of the work"
+ },
+ {
+  "start": 1563.08,
+  "duration": 4.56,
+  "text": "that's become like kind of routine, but"
+ },
+ {
+  "start": 1565.48,
+  "duration": 4.8,
+  "text": "it is the opposite and exactly the wrong"
+ },
+ {
+  "start": 1567.64,
+  "duration": 5.36,
+  "text": "lens for like the 20% where capability"
+ },
+ {
+  "start": 1570.28,
+  "duration": 3.72,
+  "text": "and reliability and verification matter."
+ },
+ {
+  "start": 1573.0,
+  "duration": 2.76,
+  "text": "It's like if you were doing really"
+ },
+ {
+  "start": 1574.0,
+  "duration": 3.16,
+  "text": "complicated work where mistakes cost you"
+ },
+ {
+  "start": 1575.76,
+  "duration": 3.72,
+  "text": "a tremendous amount of money and time."
+ },
+ {
+  "start": 1577.16,
+  "duration": 3.68,
+  "text": "If you were doing frontier math or"
+ },
+ {
+  "start": 1579.48,
+  "duration": 3.6,
+  "text": "problem solving or you're building"
+ },
+ {
+  "start": 1580.84,
+  "duration": 3.64,
+  "text": "complicated things as a business,"
+ },
+ {
+  "start": 1583.08,
+  "duration": 2.68,
+  "text": "there's almost no limit to the amount"
+ },
+ {
+  "start": 1584.48,
+  "duration": 3.0,
+  "text": "that they should spend in order to"
+ },
+ {
+  "start": 1585.76,
+  "duration": 3.44,
+  "text": "accomplish your goals."
+ },
+ {
+  "start": 1587.48,
+  "duration": 3.16,
+  "text": "Because I'm sure many of these companies"
+ },
+ {
+  "start": 1589.2,
+  "duration": 3.0,
+  "text": "have a tremendous amount of ideas that"
+ },
+ {
+  "start": 1590.64,
+  "duration": 3.52,
+  "text": "they want to implement to the market and"
+ },
+ {
+  "start": 1592.2,
+  "duration": 2.84,
+  "text": "the constraint is their workforce and"
+ },
+ {
+  "start": 1594.16,
+  "duration": 2.56,
+  "text": "knowledge base that could actually"
+ },
+ {
+  "start": 1595.04,
+  "duration": 3.44,
+  "text": "deploy that. There is no limit to the"
+ },
+ {
+  "start": 1596.72,
+  "duration": 4.64,
+  "text": "amount that they will spend on these"
+ },
+ {
+  "start": 1598.48,
+  "duration": 4.56,
+  "text": "fable models, on these GPT 5.6 and GPT"
+ },
+ {
+  "start": 1601.36,
+  "duration": 3.52,
+  "text": "6.0 models. But for the rest of the"
+ },
+ {
+  "start": 1603.04,
+  "duration": 4.2,
+  "text": "world, maybe that's not the case. They"
+ },
+ {
+  "start": 1604.88,
+  "duration": 3.76,
+  "text": "are price sensitive. They don't need the"
+ },
+ {
+  "start": 1607.24,
+  "duration": 2.8,
+  "text": "frontier intelligence for everything."
+ },
+ {
+  "start": 1608.64,
+  "duration": 2.84,
+  "text": "And that's where a lot of these models"
+ },
+ {
+  "start": 1610.04,
+  "duration": 3.72,
+  "text": "are going to really play a serious role."
+ },
+ {
+  "start": 1611.48,
+  "duration": 4.12,
+  "text": "And I think that is cool that like we no"
+ },
+ {
+  "start": 1613.76,
+  "duration": 3.48,
+  "text": "longer have intelligence as the singular"
+ },
+ {
+  "start": 1615.6,
+  "duration": 3.68,
+  "text": "commodity. It is now split between"
+ },
+ {
+  "start": 1617.24,
+  "duration": 3.68,
+  "text": "intelligence and price. Those two things"
+ },
+ {
+  "start": 1619.28,
+  "duration": 2.96,
+  "text": "both matter. And I think that's kind of"
+ },
+ {
+  "start": 1620.92,
+  "duration": 3.4,
+  "text": "where we are in the market right now."
+ },
+ {
+  "start": 1622.24,
+  "duration": 4.68,
+  "text": "It's like we are at this crossroads. The"
+ },
+ {
+  "start": 1624.32,
+  "duration": 4.6,
+  "text": "commodity has diverged into two, and we"
+ },
+ {
+  "start": 1626.92,
+  "duration": 4.08,
+  "text": "have some pretty serious players in the"
+ },
+ {
+  "start": 1628.92,
+  "duration": 3.88,
+  "text": "pricing game who have a very serious"
+ },
+ {
+  "start": 1631.0,
+  "duration": 4.48,
+  "text": "trajectory of actually continuing to be"
+ },
+ {
+  "start": 1632.8,
+  "duration": 3.88,
+  "text": "serious threats. SpaceX AI is building a"
+ },
+ {
+  "start": 1635.48,
+  "duration": 3.2,
+  "text": "huge amount of data centers. They have a"
+ },
+ {
+  "start": 1636.68,
+  "duration": 4.48,
+  "text": "very clear trajectory to a 20 trillion"
+ },
+ {
+  "start": 1638.68,
+  "duration": 4.68,
+  "text": "parameter model. Meta is going to put 15"
+ },
+ {
+  "start": 1641.16,
+  "duration": 3.16,
+  "text": "gigawatts on the ground, power it on,"
+ },
+ {
+  "start": 1643.36,
+  "duration": 2.8,
+  "text": "and they're going to do that vertically"
+ },
+ {
+  "start": 1644.32,
+  "duration": 3.6,
+  "text": "integrated with their own silicon. And"
+ },
+ {
+  "start": 1646.16,
+  "duration": 2.92,
+  "text": "like that's a pretty serious threat to"
+ },
+ {
+  "start": 1647.92,
+  "duration": 2.4,
+  "text": "the pricing war because you have to"
+ },
+ {
+  "start": 1649.08,
+  "duration": 3.08,
+  "text": "imagine they're going to get some"
+ },
+ {
+  "start": 1650.32,
+  "duration": 4.32,
+  "text": "amazing efficiency from that. So, yeah,"
+ },
+ {
+  "start": 1652.16,
+  "duration": 5.24,
+  "text": "I think that's the update for the state"
+ },
+ {
+  "start": 1654.64,
+  "duration": 3.96,
+  "text": "of low-cost models. Uh, it's been very"
+ },
+ {
+  "start": 1657.4,
+  "duration": 2.64,
+  "text": "interesting week for them."
+ },
+ {
+  "start": 1658.6,
+  "duration": 3.6,
+  "text": ">> As we're recording this episode, I'm"
+ },
+ {
+  "start": 1660.04,
+  "duration": 4.52,
+  "text": "realizing that we need to make another"
+ },
+ {
+  "start": 1662.2,
+  "duration": 4.2,
+  "text": "episode on these trends that we've"
+ },
+ {
+  "start": 1664.56,
+  "duration": 4.36,
+  "text": "spoken about um"
+ },
+ {
+  "start": 1666.4,
+  "duration": 4.76,
+  "text": "during this during this talk. Uh,"
+ },
+ {
+  "start": 1668.92,
+  "duration": 4.28,
+  "text": "primary ones being, okay, if the most"
+ },
+ {
+  "start": 1671.16,
+  "duration": 4.0,
+  "text": "expensive model lab or the most"
+ },
+ {
+  "start": 1673.2,
+  "duration": 3.2,
+  "text": "intelligent model lab isn't necessarily"
+ },
+ {
+  "start": 1675.16,
+  "duration": 2.52,
+  "text": "going to win over the next couple of"
+ },
+ {
+  "start": 1676.4,
+  "duration": 3.16,
+  "text": "years, and it's going to be this middle"
+ },
+ {
+  "start": 1677.68,
+  "duration": 3.28,
+  "text": "ground, this cheap middle ground, which"
+ },
+ {
+  "start": 1679.56,
+  "duration": 3.48,
+  "text": "companies are there? Where are the"
+ },
+ {
+  "start": 1680.96,
+  "duration": 4.36,
+  "text": "bottlenecks? Um, how are people using"
+ },
+ {
+  "start": 1683.04,
+  "duration": 3.72,
+  "text": "these things? What will agents look like"
+ },
+ {
+  "start": 1685.32,
+  "duration": 3.56,
+  "text": "when they're working on long horizon"
+ },
+ {
+  "start": 1686.76,
+  "duration": 3.92,
+  "text": "tasks? And most importantly, which"
+ },
+ {
+  "start": 1688.88,
+  "duration": 3.76,
+  "text": "companies, which customers are going to"
+ },
+ {
+  "start": 1690.68,
+  "duration": 3.76,
+  "text": "be using this thing? I think I mean, you"
+ },
+ {
+  "start": 1692.64,
+  "duration": 2.76,
+  "text": "let me know, as you as the audience that"
+ },
+ {
+  "start": 1694.44,
+  "duration": 2.68,
+  "text": "are listening to this right now, would"
+ },
+ {
+  "start": 1695.4,
+  "duration": 3.76,
+  "text": "that be an interesting episode to to"
+ },
+ {
+  "start": 1697.12,
+  "duration": 5.24,
+  "text": "sort of unpack and dig into? All of that"
+ },
+ {
+  "start": 1699.16,
+  "duration": 5.36,
+  "text": "said, um I think that cheaper models are"
+ },
+ {
+  "start": 1702.36,
+  "duration": 4.08,
+  "text": "here to stay, and I think they're here"
+ },
+ {
+  "start": 1704.52,
+  "duration": 3.72,
+  "text": "to stay in a very big way, and I think"
+ },
+ {
+  "start": 1706.44,
+  "duration": 3.4,
+  "text": "they're going to come out, thankfully,"
+ },
+ {
+  "start": 1708.24,
+  "duration": 3.76,
+  "text": "from some frontier Western labs. We've"
+ },
+ {
+  "start": 1709.84,
+  "duration": 4.48,
+  "text": "shifted away from building the most"
+ },
+ {
+  "start": 1712.0,
+  "duration": 4.12,
+  "text": "expensive and intelligent model that is"
+ },
+ {
+  "start": 1714.32,
+  "duration": 5.76,
+  "text": "being kind of blocked to anyone and"
+ },
+ {
+  "start": 1716.12,
+  "duration": 6.72,
+  "text": "everyone to a $1.25 and $4.25 out model"
+ },
+ {
+  "start": 1720.08,
+  "duration": 5.48,
+  "text": "from Meta, which surprisingly works and"
+ },
+ {
+  "start": 1722.84,
+  "duration": 4.56,
+  "text": "is intuitive. I'm also excited to see"
+ },
+ {
+  "start": 1725.56,
+  "duration": 3.32,
+  "text": "what people do with these cheap models."
+ },
+ {
+  "start": 1727.4,
+  "duration": 3.88,
+  "text": "I don't think they're necessarily going"
+ },
+ {
+  "start": 1728.88,
+  "duration": 4.76,
+  "text": "to build the same things that people"
+ },
+ {
+  "start": 1731.28,
+  "duration": 4.16,
+  "text": "using Fable 5 are going to do simply"
+ },
+ {
+  "start": 1733.64,
+  "duration": 3.2,
+  "text": "because they're not prohibited by cost"
+ },
+ {
+  "start": 1735.44,
+  "duration": 4.08,
+  "text": "anymore. And I think that kind of"
+ },
+ {
+  "start": 1736.84,
+  "duration": 3.96,
+  "text": "unlocks a new line of creativity when"
+ },
+ {
+  "start": 1739.52,
+  "duration": 2.52,
+  "text": "you're building these apps. You're like,"
+ },
+ {
+  "start": 1740.8,
+  "duration": 2.44,
+  "text": "\"Oh, you know what? Maybe I will try"
+ },
+ {
+  "start": 1742.04,
+  "duration": 3.04,
+  "text": "this crazy thing cuz it's only going to"
+ },
+ {
+  "start": 1743.24,
+  "duration": 3.92,
+  "text": "cost me 10 bucks. Heck, I'll just do"
+ },
+ {
+  "start": 1745.08,
+  "duration": 3.12,
+  "text": "it.\" So, if you're listening to this"
+ },
+ {
+  "start": 1747.16,
+  "duration": 3.2,
+  "text": "and you're inspired by some of the"
+ },
+ {
+  "start": 1748.2,
+  "duration": 3.44,
+  "text": "things that we spoke about, go and try"
+ },
+ {
+  "start": 1750.36,
+  "duration": 3.64,
+  "text": "some of these models. They're super"
+ },
+ {
+  "start": 1751.64,
+  "duration": 3.48,
+  "text": "cheap to use and tell us what you end up"
+ },
+ {
+  "start": 1754.0,
+  "duration": 2.64,
+  "text": "building with it. Tell us if there's"
+ },
+ {
+  "start": 1755.12,
+  "duration": 3.56,
+  "text": "anything creative that you haven't seen"
+ },
+ {
+  "start": 1756.64,
+  "duration": 4.0,
+  "text": "being built by Fable 5. We would love to"
+ },
+ {
+  "start": 1758.68,
+  "duration": 4.04,
+  "text": "see it, demo it, heck, maybe even show"
+ },
+ {
+  "start": 1760.64,
+  "duration": 4.08,
+  "text": "it on an episode in the future. Um but"
+ },
+ {
+  "start": 1762.72,
+  "duration": 3.92,
+  "text": "if you enjoyed this, please, please,"
+ },
+ {
+  "start": 1764.72,
+  "duration": 3.68,
+  "text": "please share this with your friends. If"
+ },
+ {
+  "start": 1766.64,
+  "duration": 3.24,
+  "text": "you're not subscribed, please subscribe."
+ },
+ {
+  "start": 1768.4,
+  "duration": 3.2,
+  "text": "If you haven't left us a comment, we"
+ },
+ {
+  "start": 1769.88,
+  "duration": 3.28,
+  "text": "always want to hear from you. We love"
+ },
+ {
+  "start": 1771.6,
+  "duration": 2.92,
+  "text": "hearing from you guys. Um and if you're"
+ },
+ {
+  "start": 1773.16,
+  "duration": 3.64,
+  "text": "listening to us on Spotify or Apple"
+ },
+ {
+  "start": 1774.52,
+  "duration": 4.24,
+  "text": "Music, please, please give us a rating."
+ },
+ {
+  "start": 1776.8,
+  "duration": 3.84,
+  "text": "It helps us out pretty massively. Josh,"
+ },
+ {
+  "start": 1778.76,
+  "duration": 3.2,
+  "text": "any any final thoughts?"
+ },
+ {
+  "start": 1780.64,
+  "duration": 3.48,
+  "text": ">> No, that's it. Thank you guys so much"
+ },
+ {
+  "start": 1781.96,
+  "duration": 3.52,
+  "text": "for watching. Um on SponsorFront, we're"
+ },
+ {
+  "start": 1784.12,
+  "duration": 2.56,
+  "text": "chatting with some people. This has been"
+ },
+ {
+  "start": 1785.48,
+  "duration": 2.68,
+  "text": "going well. So, for the people who have"
+ },
+ {
+  "start": 1786.68,
+  "duration": 3.2,
+  "text": "reached out, thank you. We are working"
+ },
+ {
+  "start": 1788.16,
+  "duration": 2.88,
+  "text": "our way through those. We are slowly"
+ },
+ {
+  "start": 1789.88,
+  "duration": 2.52,
+  "text": "working towards becoming a"
+ },
+ {
+  "start": 1791.04,
+  "duration": 2.6,
+  "text": "self-sufficient entity, which has been"
+ },
+ {
+  "start": 1792.4,
+  "duration": 2.76,
+  "text": "amazing. So, thank you so much for the"
+ },
+ {
+  "start": 1793.64,
+  "duration": 3.04,
+  "text": "support on that. Again, if you know"
+ },
+ {
+  "start": 1795.16,
+  "duration": 3.16,
+  "text": "anyone, please refer them, send them our"
+ },
+ {
+  "start": 1796.68,
+  "duration": 3.0,
+  "text": "way. Either on X, email in the"
+ },
+ {
+  "start": 1798.32,
+  "duration": 3.36,
+  "text": "description, whatever it may be. But"
+ },
+ {
+  "start": 1799.68,
+  "duration": 3.48,
+  "text": "that is another episode. Next coming up"
+ },
+ {
+  "start": 1801.68,
+  "duration": 2.8,
+  "text": "is the roundup, which is I think our"
+ },
+ {
+  "start": 1803.16,
+  "duration": 2.48,
+  "text": "favorite episode of the week. We just"
+ },
+ {
+  "start": 1804.48,
+  "duration": 2.56,
+  "text": "throw everything that we haven't been"
+ },
+ {
+  "start": 1805.64,
+  "duration": 3.52,
+  "text": "able to talk about into one and do a"
+ },
+ {
+  "start": 1807.04,
+  "duration": 3.24,
+  "text": "full recap on everything that has"
+ },
+ {
+  "start": 1809.16,
+  "duration": 2.48,
+  "text": "happened this week, which is a lot."
+ },
+ {
+  "start": 1810.28,
+  "duration": 3.76,
+  "text": ">> We got to talk about the data center"
+ },
+ {
+  "start": 1811.64,
+  "duration": 4.4,
+  "text": "bans, dude. Like, New York is my city."
+ },
+ {
+  "start": 1814.04,
+  "duration": 3.52,
+  "text": "Why are we banning the data center?"
+ },
+ {
+  "start": 1816.04,
+  "duration": 3.72,
+  "text": ">> Oh, we can have a long conversation"
+ },
+ {
+  "start": 1817.56,
+  "duration": 4.84,
+  "text": "about that one. So, stay tuned."
+ },
+ {
+  "start": 1819.76,
+  "duration": 4.0,
+  "text": "Stay tuned for that grieving session."
+ },
+ {
+  "start": 1822.4,
+  "duration": 2.44,
+  "text": "Um but anyways, that is the episode"
+ },
+ {
+  "start": 1823.76,
+  "duration": 2.08,
+  "text": "today. Thank you all so much for"
+ },
+ {
+  "start": 1824.84,
+  "duration": 4.24,
+  "text": "watching as always [music] and we will"
+ },
+ {
+  "start": 1825.84,
+  "duration": 3.24,
+  "text": "see you in the next one."
+ },
+ {
+  "start": 1831.401,
+  "duration": 2.02,
+  "text": ">> [music]"
+ }
+]

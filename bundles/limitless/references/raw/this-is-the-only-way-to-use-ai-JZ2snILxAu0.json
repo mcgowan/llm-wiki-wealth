@@ -1,0 +1,4622 @@
+[
+ {
+  "start": 0.08,
+  "duration": 4.08,
+  "text": "99% of people are using AI models the"
+ },
+ {
+  "start": 2.48,
+  "duration": 3.52,
+  "text": "same way that they use Google. But"
+ },
+ {
+  "start": 4.16,
+  "duration": 3.92,
+  "text": "recently, a new way of prompting your AI"
+ },
+ {
+  "start": 6.0,
+  "duration": 4.0,
+  "text": "has emerged that doesn't just replace"
+ },
+ {
+  "start": 8.08,
+  "duration": 4.639,
+  "text": "the way that you work. It promotes you"
+ },
+ {
+  "start": 10.0,
+  "duration": 4.32,
+  "text": "to the CEO of your very own AI company."
+ },
+ {
+  "start": 12.719,
+  "duration": 3.681,
+  "text": "It's called Loops, and it's part of a"
+ },
+ {
+  "start": 14.32,
+  "duration": 4.56,
+  "text": "growing development in agent autonomy,"
+ },
+ {
+  "start": 16.4,
+  "duration": 4.48,
+  "text": "where AI agents basically spin up and"
+ },
+ {
+  "start": 18.88,
+  "duration": 3.6,
+  "text": "autonomously complete tasks or goals"
+ },
+ {
+  "start": 20.88,
+  "duration": 3.76,
+  "text": "that you set for it, often working"
+ },
+ {
+  "start": 22.48,
+  "duration": 3.84,
+  "text": "throughout the night. In 2019, the"
+ },
+ {
+  "start": 24.64,
+  "duration": 4.479,
+  "text": "longest that an AI agent could work"
+ },
+ {
+  "start": 26.32,
+  "duration": 4.0,
+  "text": "autonomously for was for 2 seconds. Fast"
+ },
+ {
+  "start": 29.119,
+  "duration": 3.521,
+  "text": "forward to today and they can work"
+ },
+ {
+  "start": 30.32,
+  "duration": 4.239,
+  "text": "autonomously for 12 hours and that's"
+ },
+ {
+  "start": 32.64,
+  "duration": 3.919,
+  "text": "doubling every couple of months. Andre"
+ },
+ {
+  "start": 34.559,
+  "duration": 3.84,
+  "text": "Copati calls this phenomenon the"
+ },
+ {
+  "start": 36.559,
+  "duration": 3.601,
+  "text": "autonomy slider where you can go take a"
+ },
+ {
+  "start": 38.399,
+  "duration": 3.281,
+  "text": "dial that slides from humans that"
+ },
+ {
+  "start": 40.16,
+  "duration": 3.52,
+  "text": "approve everything to humans that"
+ },
+ {
+  "start": 41.68,
+  "duration": 4.24,
+  "text": "periodically check in. And it's part of"
+ },
+ {
+  "start": 43.68,
+  "duration": 4.879,
+  "text": "this growing trend of agents consuming"
+ },
+ {
+  "start": 45.92,
+  "duration": 4.24,
+  "text": "and taking up more of human capital and"
+ },
+ {
+  "start": 48.559,
+  "duration": 4.16,
+  "text": "labor. And the question that remains"
+ },
+ {
+  "start": 50.16,
+  "duration": 4.559,
+  "text": "going forwards is what will humans do"
+ },
+ {
+  "start": 52.719,
+  "duration": 3.761,
+  "text": "and will they be entirely replaced by"
+ },
+ {
+  "start": 54.719,
+  "duration": 3.84,
+  "text": "air or will they be the ultimate"
+ },
+ {
+  "start": 56.48,
+  "duration": 3.28,
+  "text": "orchestrator of their destiny? Yeah, I"
+ },
+ {
+  "start": 58.559,
+  "duration": 3.601,
+  "text": "think the goal for this episode is"
+ },
+ {
+  "start": 59.76,
+  "duration": 4.96,
+  "text": "really just to inform people on what's"
+ },
+ {
+  "start": 62.16,
+  "duration": 3.999,
+  "text": "possible current day with these agents,"
+ },
+ {
+  "start": 64.72,
+  "duration": 3.92,
+  "text": "with these LLMs, with writing these"
+ },
+ {
+  "start": 66.159,
+  "duration": 4.721,
+  "text": "loops, as well as where you can possibly"
+ },
+ {
+  "start": 68.64,
+  "duration": 3.68,
+  "text": "find yourself within that stack because"
+ },
+ {
+  "start": 70.88,
+  "duration": 3.12,
+  "text": "it gets pretty complicated when we're"
+ },
+ {
+  "start": 72.32,
+  "duration": 3.119,
+  "text": "getting into loops. Not everyone needs"
+ },
+ {
+  "start": 74.0,
+  "duration": 3.84,
+  "text": "to use loops, but everyone should be"
+ },
+ {
+  "start": 75.439,
+  "duration": 4.32,
+  "text": "using LLM probably slightly different"
+ },
+ {
+  "start": 77.84,
+  "duration": 3.36,
+  "text": "than how you're using them today. So,"
+ },
+ {
+  "start": 79.759,
+  "duration": 3.601,
+  "text": "maybe we could start with a little"
+ },
+ {
+  "start": 81.2,
+  "duration": 4.8,
+  "text": "history lesson in terms of the four"
+ },
+ {
+  "start": 83.36,
+  "duration": 4.399,
+  "text": "levels in which we have been engaging"
+ },
+ {
+  "start": 86.0,
+  "duration": 4.24,
+  "text": "with LLM. Starting with the first level"
+ },
+ {
+  "start": 87.759,
+  "duration": 3.761,
+  "text": "which is just prompting generally like"
+ },
+ {
+  "start": 90.24,
+  "duration": 4.32,
+  "text": "most people are probably still doing"
+ },
+ {
+  "start": 91.52,
+  "duration": 5.04,
+  "text": "this started in 2022 2023 around the"
+ },
+ {
+  "start": 94.56,
+  "duration": 3.919,
+  "text": "release of chatbt the way that you would"
+ },
+ {
+  "start": 96.56,
+  "duration": 3.519,
+  "text": "engage with these LLM is you would just"
+ },
+ {
+  "start": 98.479,
+  "duration": 3.841,
+  "text": "submit a question or you submit a prompt"
+ },
+ {
+  "start": 100.079,
+  "duration": 4.4,
+  "text": "and you get some language back now if"
+ },
+ {
+  "start": 102.32,
+  "duration": 4.32,
+  "text": "you are still doing this that's okay cuz"
+ },
+ {
+  "start": 104.479,
+  "duration": 4.561,
+  "text": "I find a lot of people are but"
+ },
+ {
+  "start": 106.64,
+  "duration": 4.96,
+  "text": "understand that this is how you engaged"
+ },
+ {
+  "start": 109.04,
+  "duration": 5.28,
+  "text": "with the model 3 years ago four years"
+ },
+ {
+  "start": 111.6,
+  "duration": 4.479,
+  "text": "ago it has since advanced pretty pretty"
+ },
+ {
+  "start": 114.32,
+  "duration": 3.28,
+  "text": "meaningfully since then. The second step"
+ },
+ {
+  "start": 116.079,
+  "duration": 3.441,
+  "text": "of this is agents. And we're going to"
+ },
+ {
+  "start": 117.6,
+  "duration": 3.199,
+  "text": "spend some time on agents. Everyone's"
+ },
+ {
+  "start": 119.52,
+  "duration": 2.959,
+  "text": "kind of heard of an agent. Maybe not"
+ },
+ {
+  "start": 120.799,
+  "duration": 3.441,
+  "text": "everyone knows what an agent is. An"
+ },
+ {
+  "start": 122.479,
+  "duration": 3.521,
+  "text": "agent is is something that could think"
+ },
+ {
+  "start": 124.24,
+  "duration": 4.159,
+  "text": "for a little bit longer. It can run a"
+ },
+ {
+  "start": 126.0,
+  "duration": 4.0,
+  "text": "bit longer than just a standard prompt."
+ },
+ {
+  "start": 128.399,
+  "duration": 3.84,
+  "text": "It can go off and do things. It could"
+ },
+ {
+  "start": 130.0,
+  "duration": 4.72,
+  "text": "call tools for you. It's much more"
+ },
+ {
+  "start": 132.239,
+  "duration": 3.841,
+  "text": "capable version of the text box. Then,"
+ },
+ {
+  "start": 134.72,
+  "duration": 2.48,
+  "text": "like we talked about all the time on the"
+ },
+ {
+  "start": 136.08,
+  "duration": 3.519,
+  "text": "show recently in the last few weeks,"
+ },
+ {
+  "start": 137.2,
+  "duration": 4.72,
+  "text": "there's the harness feature in which you"
+ },
+ {
+  "start": 139.599,
+  "duration": 4.481,
+  "text": "put an LLM into a container and that"
+ },
+ {
+  "start": 141.92,
+  "duration": 3.6,
+  "text": "gives it a memory feature. That gives it"
+ },
+ {
+  "start": 144.08,
+  "duration": 3.04,
+  "text": "complete tool use. That's something like"
+ },
+ {
+  "start": 145.52,
+  "duration": 3.2,
+  "text": "an open claw that we've talked about a"
+ },
+ {
+  "start": 147.12,
+  "duration": 3.44,
+  "text": "lot that some people do use and that's"
+ },
+ {
+  "start": 148.72,
+  "duration": 3.68,
+  "text": "level three. And now level four, which"
+ },
+ {
+  "start": 150.56,
+  "duration": 3.12,
+  "text": "is the new thing that has come this week"
+ },
+ {
+  "start": 152.4,
+  "duration": 3.36,
+  "text": "that's really been highlighted by some"
+ },
+ {
+  "start": 153.68,
+  "duration": 5.12,
+  "text": "of the top leaders at these AI labs is"
+ },
+ {
+  "start": 155.76,
+  "duration": 5.199,
+  "text": "loops. And a loop is essentially a"
+ },
+ {
+  "start": 158.8,
+  "duration": 4.0,
+  "text": "version of an agent that has an"
+ },
+ {
+  "start": 160.959,
+  "duration": 4.56,
+  "text": "orchestration layer and kind of builds"
+ },
+ {
+  "start": 162.8,
+  "duration": 4.24,
+  "text": "upon itself. So it allows you to kind of"
+ },
+ {
+  "start": 165.519,
+  "duration": 2.8,
+  "text": "continue to scope yourself out. If you"
+ },
+ {
+  "start": 167.04,
+  "duration": 2.8,
+  "text": "can imagine you're kind of you're"
+ },
+ {
+  "start": 168.319,
+  "duration": 3.361,
+  "text": "dealing directly with an employee at"
+ },
+ {
+  "start": 169.84,
+  "duration": 3.44,
+  "text": "level one and then you're kind of"
+ },
+ {
+  "start": 171.68,
+  "duration": 3.68,
+  "text": "directing that person to go off and do"
+ },
+ {
+  "start": 173.28,
+  "duration": 3.44,
+  "text": "their own in level two. At level three"
+ },
+ {
+  "start": 175.36,
+  "duration": 3.68,
+  "text": "with the harness you're kind of"
+ },
+ {
+  "start": 176.72,
+  "duration": 4.48,
+  "text": "directing a series of people to help you"
+ },
+ {
+  "start": 179.04,
+  "duration": 4.16,
+  "text": "and then level four you are just the top"
+ },
+ {
+  "start": 181.2,
+  "duration": 3.52,
+  "text": "level CEO who's directing your seuite to"
+ },
+ {
+  "start": 183.2,
+  "duration": 3.36,
+  "text": "go and manage all the employees below"
+ },
+ {
+  "start": 184.72,
+  "duration": 4.4,
+  "text": "you. So there's an entire stack to this"
+ },
+ {
+  "start": 186.56,
+  "duration": 4.16,
+  "text": "is very cool. I just how do you use your"
+ },
+ {
+  "start": 189.12,
+  "duration": 3.6,
+  "text": "AI currently? Where would you say that"
+ },
+ {
+  "start": 190.72,
+  "duration": 4.48,
+  "text": "you fit in this stack? Yeah. So, looking"
+ },
+ {
+  "start": 192.72,
+  "duration": 4.879,
+  "text": "at this uh this diagram that we have on"
+ },
+ {
+  "start": 195.2,
+  "duration": 3.759,
+  "text": "the screen here, I'm somewhere between"
+ },
+ {
+  "start": 197.599,
+  "duration": 2.961,
+  "text": "number two and number three, I'm"
+ },
+ {
+  "start": 198.959,
+  "duration": 3.2,
+  "text": "somewhere between using agents and"
+ },
+ {
+  "start": 200.56,
+  "duration": 4.24,
+  "text": "trying to figure out the the whole"
+ },
+ {
+  "start": 202.159,
+  "duration": 4.241,
+  "text": "harness thing. Now, um what am I doing"
+ },
+ {
+  "start": 204.8,
+  "duration": 3.76,
+  "text": "when it comes to like splitting up"
+ },
+ {
+  "start": 206.4,
+  "duration": 4.479,
+  "text": "agents? If you look at uh either my"
+ },
+ {
+  "start": 208.56,
+  "duration": 4.48,
+  "text": "cloud or my uh chat GPT desktop apps"
+ },
+ {
+  "start": 210.879,
+  "duration": 4.561,
+  "text": "right now, um I've renamed a bunch of my"
+ },
+ {
+  "start": 213.04,
+  "duration": 4.64,
+  "text": "conversations to uh uh a particular"
+ },
+ {
+  "start": 215.44,
+  "duration": 5.2,
+  "text": "focus or subject and then agent after"
+ },
+ {
+  "start": 217.68,
+  "duration": 4.88,
+  "text": "it. And so I can go to it and this agent"
+ },
+ {
+  "start": 220.64,
+  "duration": 3.12,
+  "text": "basically has all the context of what I"
+ },
+ {
+  "start": 222.56,
+  "duration": 3.28,
+  "text": "want it to do. Whether it's like"
+ },
+ {
+  "start": 223.76,
+  "duration": 3.52,
+  "text": "research a particular topic, create some"
+ },
+ {
+  "start": 225.84,
+  "duration": 3.28,
+  "text": "kind of an outline for something,"
+ },
+ {
+  "start": 227.28,
+  "duration": 3.519,
+  "text": "research a particular investment angle,"
+ },
+ {
+  "start": 229.12,
+  "duration": 3.6,
+  "text": "it already knows and has the embedded"
+ },
+ {
+  "start": 230.799,
+  "duration": 4.401,
+  "text": "context for what it needs to do. And"
+ },
+ {
+  "start": 232.72,
+  "duration": 4.159,
+  "text": "there's usually like one to maybe three"
+ },
+ {
+  "start": 235.2,
+  "duration": 4.399,
+  "text": "tasks that it needs to autonomously"
+ },
+ {
+  "start": 236.879,
+  "duration": 4.56,
+  "text": "execute on its own. And so it runs in"
+ },
+ {
+  "start": 239.599,
+  "duration": 3.441,
+  "text": "kind of like a sequence. But if any of"
+ },
+ {
+  "start": 241.439,
+  "duration": 3.601,
+  "text": "that sequence kind of breaks, let's say"
+ },
+ {
+  "start": 243.04,
+  "duration": 4.32,
+  "text": "it kind of tries to retrieve data from"
+ },
+ {
+  "start": 245.04,
+  "duration": 4.559,
+  "text": "some uh particular website and it is"
+ },
+ {
+  "start": 247.36,
+  "duration": 4.56,
+  "text": "unable to do so, it breaks and it comes"
+ },
+ {
+  "start": 249.599,
+  "duration": 3.761,
+  "text": "to me and it says, \"Hey, uh, EJ, is"
+ },
+ {
+  "start": 251.92,
+  "duration": 3.12,
+  "text": "there some other thing that you want to"
+ },
+ {
+  "start": 253.36,
+  "duration": 3.999,
+  "text": "look at or retrieve from blah blah"
+ },
+ {
+  "start": 255.04,
+  "duration": 4.159,
+  "text": "blah?\" It it's not fully autonomous."
+ },
+ {
+  "start": 257.359,
+  "duration": 3.6,
+  "text": "Now, number three, the harness side of"
+ },
+ {
+  "start": 259.199,
+  "duration": 3.601,
+  "text": "things is what I'm trying to like kind"
+ },
+ {
+  "start": 260.959,
+  "duration": 3.761,
+  "text": "of like mold my understanding around."
+ },
+ {
+  "start": 262.8,
+  "duration": 4.32,
+  "text": "What I've noticed is when you type in a"
+ },
+ {
+  "start": 264.72,
+  "duration": 4.72,
+  "text": "prompt and you get a response, you can"
+ },
+ {
+  "start": 267.12,
+  "duration": 3.84,
+  "text": "kind of tell that it's AI. Like usually"
+ },
+ {
+  "start": 269.44,
+  "duration": 3.759,
+  "text": "when we kind of create artifacts, it"
+ },
+ {
+  "start": 270.96,
+  "duration": 4.08,
+  "text": "comes in a particular font or it speaks"
+ },
+ {
+  "start": 273.199,
+  "duration": 3.681,
+  "text": "in a particular type of language. The"
+ },
+ {
+  "start": 275.04,
+  "duration": 3.36,
+  "text": "harness helps kind of like take your"
+ },
+ {
+  "start": 276.88,
+  "duration": 4.0,
+  "text": "prompt and kind of mold it into"
+ },
+ {
+  "start": 278.4,
+  "duration": 4.72,
+  "text": "something that is more uh humanlike but"
+ },
+ {
+  "start": 280.88,
+  "duration": 4.319,
+  "text": "also more nuanced with what you are"
+ },
+ {
+  "start": 283.12,
+  "duration": 4.4,
+  "text": "trying to do. Like it effectively gets"
+ },
+ {
+  "start": 285.199,
+  "duration": 3.921,
+  "text": "closer towards that ultimate goal. Like"
+ },
+ {
+  "start": 287.52,
+  "duration": 4.399,
+  "text": "we were talking before recording this"
+ },
+ {
+  "start": 289.12,
+  "duration": 4.24,
+  "text": "episode about human taste and how AI"
+ },
+ {
+  "start": 291.919,
+  "duration": 3.521,
+  "text": "doesn't really get human taste. The"
+ },
+ {
+  "start": 293.36,
+  "duration": 4.399,
+  "text": "harness helps you get towards that"
+ },
+ {
+  "start": 295.44,
+  "duration": 3.52,
+  "text": "ultimate kind of taste profile for the"
+ },
+ {
+  "start": 297.759,
+  "duration": 3.841,
+  "text": "particular output that you're trying to"
+ },
+ {
+  "start": 298.96,
+  "duration": 4.56,
+  "text": "generate. Um, I'm haven't tried working"
+ },
+ {
+  "start": 301.6,
+  "duration": 3.36,
+  "text": "with loops just yet, but my"
+ },
+ {
+  "start": 303.52,
+  "duration": 4.72,
+  "text": "understanding of this, and correct me if"
+ },
+ {
+  "start": 304.96,
+  "duration": 4.799,
+  "text": "I'm wrong, is you have an AI, you can"
+ },
+ {
+  "start": 308.24,
+  "duration": 4.88,
+  "text": "prompt it and you can get some kind of"
+ },
+ {
+  "start": 309.759,
+  "duration": 5.521,
+  "text": "output. A loop specifically is an AI"
+ },
+ {
+  "start": 313.12,
+  "duration": 3.919,
+  "text": "agent that doesn't break. If it comes"
+ },
+ {
+  "start": 315.28,
+  "duration": 4.08,
+  "text": "across an obstacle that it doesn't"
+ },
+ {
+  "start": 317.039,
+  "duration": 4.321,
+  "text": "understand, its instinct isn't to come"
+ },
+ {
+  "start": 319.36,
+  "duration": 5.279,
+  "text": "to the human and say, \"Hey, like I can't"
+ },
+ {
+  "start": 321.36,
+  "duration": 5.2,
+  "text": "figure this out. guide me. It completely"
+ },
+ {
+  "start": 324.639,
+  "duration": 4.56,
+  "text": "reiterates this the prompt over and over"
+ },
+ {
+  "start": 326.56,
+  "duration": 4.639,
+  "text": "again until it gets past that obstacle"
+ },
+ {
+  "start": 329.199,
+  "duration": 4.401,
+  "text": "working towards like one objective. So a"
+ },
+ {
+  "start": 331.199,
+  "duration": 4.321,
+  "text": "few examples I've seen for this is uh if"
+ },
+ {
+  "start": 333.6,
+  "duration": 4.56,
+  "text": "you are coding right and let's say"
+ },
+ {
+  "start": 335.52,
+  "duration": 4.56,
+  "text": "there's multiple workflows of a codebase"
+ },
+ {
+  "start": 338.16,
+  "duration": 3.44,
+  "text": "that you want to work on and it comes"
+ },
+ {
+  "start": 340.08,
+  "duration": 3.6,
+  "text": "across a hiccup where it can't retrieve"
+ },
+ {
+  "start": 341.6,
+  "duration": 3.84,
+  "text": "data from one of those particular flows."
+ },
+ {
+  "start": 343.68,
+  "duration": 3.68,
+  "text": "It is able to kind of like circumn"
+ },
+ {
+  "start": 345.44,
+  "duration": 3.84,
+  "text": "around it maybe spin up its own separate"
+ },
+ {
+  "start": 347.36,
+  "duration": 3.679,
+  "text": "flow and try to figure out the problem."
+ },
+ {
+  "start": 349.28,
+  "duration": 3.84,
+  "text": "And often this results in an agent"
+ },
+ {
+  "start": 351.039,
+  "duration": 4.561,
+  "text": "working for multiple hours at a time,"
+ },
+ {
+  "start": 353.12,
+  "duration": 4.48,
+  "text": "often overnight. I think Carpathy spoke"
+ },
+ {
+  "start": 355.6,
+  "duration": 4.08,
+  "text": "about his auto research agent working"
+ },
+ {
+  "start": 357.6,
+  "duration": 3.92,
+  "text": "overnight whilst he slept. Um, and we're"
+ },
+ {
+  "start": 359.68,
+  "duration": 4.16,
+  "text": "seeing different variations of this"
+ },
+ {
+  "start": 361.52,
+  "duration": 3.6,
+  "text": "start to arise. Um, where are you Josh"
+ },
+ {
+  "start": 363.84,
+  "duration": 3.04,
+  "text": "in the stack?"
+ },
+ {
+  "start": 365.12,
+  "duration": 3.68,
+  "text": ">> Yeah, loops are like the they're like"
+ },
+ {
+  "start": 366.88,
+  "duration": 3.36,
+  "text": "the closed source system where you kind"
+ },
+ {
+  "start": 368.8,
+  "duration": 2.64,
+  "text": "of define an outcome and it will"
+ },
+ {
+  "start": 370.24,
+  "duration": 3.92,
+  "text": "continue to work towards that outcome"
+ },
+ {
+  "start": 371.44,
+  "duration": 4.08,
+  "text": "without any external inputs. It's very"
+ },
+ {
+  "start": 374.16,
+  "duration": 2.8,
+  "text": "cool. It's very automated. I don't think"
+ },
+ {
+  "start": 375.52,
+  "duration": 4.56,
+  "text": "it's for everyone. It's certainly not"
+ },
+ {
+  "start": 376.96,
+  "duration": 5.04,
+  "text": "for me um because I haven't really had a"
+ },
+ {
+  "start": 380.08,
+  "duration": 4.32,
+  "text": "use case for loops per se. I would say"
+ },
+ {
+  "start": 382.0,
+  "duration": 4.88,
+  "text": "I'm sitting at each one of those first"
+ },
+ {
+  "start": 384.4,
+  "duration": 3.919,
+  "text": "three phases given whatever tasks I'm"
+ },
+ {
+  "start": 386.88,
+  "duration": 2.72,
+  "text": "trying to do. And I think it's important"
+ },
+ {
+  "start": 388.319,
+  "duration": 3.44,
+  "text": "to understand that a lot of people might"
+ },
+ {
+  "start": 389.6,
+  "duration": 3.439,
+  "text": "not even need to go past number one"
+ },
+ {
+  "start": 391.759,
+  "duration": 3.121,
+  "text": "unless you're actually doing productive"
+ },
+ {
+  "start": 393.039,
+  "duration": 4.321,
+  "text": "work. A lot of the agents, a lot of the"
+ },
+ {
+  "start": 394.88,
+  "duration": 5.36,
+  "text": "harnesses are for kind of automating"
+ },
+ {
+  "start": 397.36,
+  "duration": 4.08,
+  "text": "more more systems from your life. If"
+ },
+ {
+  "start": 400.24,
+  "duration": 2.399,
+  "text": "you're just trying to use this as"
+ },
+ {
+  "start": 401.44,
+  "duration": 3.599,
+  "text": "Google, if you're just trying to use"
+ },
+ {
+  "start": 402.639,
+  "duration": 4.4,
+  "text": "this as a writing assistant or someone"
+ },
+ {
+  "start": 405.039,
+  "duration": 4.16,
+  "text": "to chat with, the prompting is really"
+ },
+ {
+  "start": 407.039,
+  "duration": 4.561,
+  "text": "strong. And I find a lot of times this"
+ },
+ {
+  "start": 409.199,
+  "duration": 4.0,
+  "text": "is my Outlook or this is my outlet for"
+ },
+ {
+  "start": 411.6,
+  "duration": 3.039,
+  "text": "like Google search results. So instead"
+ },
+ {
+  "start": 413.199,
+  "duration": 2.961,
+  "text": "of searching for Google, I'll get a"
+ },
+ {
+  "start": 414.639,
+  "duration": 3.84,
+  "text": "little more in-depth results. I'll ask"
+ },
+ {
+  "start": 416.16,
+  "duration": 3.599,
+  "text": "my LLM. For agents, I use them quite a"
+ },
+ {
+  "start": 418.479,
+  "duration": 2.881,
+  "text": "bit when I'm doing a little bit more"
+ },
+ {
+  "start": 419.759,
+  "duration": 4.0,
+  "text": "productive work. For example, we track"
+ },
+ {
+  "start": 421.36,
+  "duration": 3.76,
+  "text": "the analytics on Limitless and we want a"
+ },
+ {
+  "start": 423.759,
+  "duration": 3.44,
+  "text": "place in which we can have all of those"
+ },
+ {
+  "start": 425.12,
+  "duration": 4.24,
+  "text": "analytics dumped into a dashboard. That"
+ },
+ {
+  "start": 427.199,
+  "duration": 4.881,
+  "text": "is an agent that I wrote. So, it goes"
+ },
+ {
+  "start": 429.36,
+  "duration": 4.0,
+  "text": "into my browser. It detects all of the"
+ },
+ {
+  "start": 432.08,
+  "duration": 3.519,
+  "text": "views that we've had from the week for"
+ },
+ {
+  "start": 433.36,
+  "duration": 3.36,
+  "text": "YouTube, from Spotify, from RSS feed"
+ },
+ {
+  "start": 435.599,
+  "duration": 3.44,
+  "text": "where you should all be subscribed to"
+ },
+ {
+  "start": 436.72,
+  "duration": 4.319,
+  "text": "and rate us five stars and it compiles"
+ },
+ {
+  "start": 439.039,
+  "duration": 3.761,
+  "text": "it into a singular spreadsheet in which"
+ },
+ {
+  "start": 441.039,
+  "duration": 3.521,
+  "text": "we could then publish online and we"
+ },
+ {
+  "start": 442.8,
+  "duration": 3.04,
+  "text": "could share with uh prospective sponsors"
+ },
+ {
+  "start": 444.56,
+  "duration": 2.96,
+  "text": "and things like that. And then for"
+ },
+ {
+  "start": 445.84,
+  "duration": 3.12,
+  "text": "harnesses I've used because I I mean"
+ },
+ {
+  "start": 447.52,
+  "duration": 3.76,
+  "text": "that's mostly OpenClaw. I've used"
+ },
+ {
+  "start": 448.96,
+  "duration": 4.72,
+  "text": "OpenClaw. I really enjoyed the process."
+ },
+ {
+  "start": 451.28,
+  "duration": 5.52,
+  "text": "I find myself using it a bit less and"
+ },
+ {
+  "start": 453.68,
+  "duration": 6.079,
+  "text": "less. And I think in the loops feature"
+ },
+ {
+  "start": 456.8,
+  "duration": 4.48,
+  "text": "at least, it's probably most productive"
+ },
+ {
+  "start": 459.759,
+  "duration": 2.88,
+  "text": "right now for people who are writing"
+ },
+ {
+  "start": 461.28,
+  "duration": 2.88,
+  "text": "code, who are writing verifiable"
+ },
+ {
+  "start": 462.639,
+  "duration": 3.28,
+  "text": "solutions. One of the difficult things"
+ },
+ {
+  "start": 464.16,
+  "duration": 3.039,
+  "text": "that as I was looking into loops and"
+ },
+ {
+  "start": 465.919,
+  "duration": 3.041,
+  "text": "figuring out how I can structure them"
+ },
+ {
+  "start": 467.199,
+  "duration": 3.44,
+  "text": "into my life, one of the problems that I"
+ },
+ {
+  "start": 468.96,
+  "duration": 4.799,
+  "text": "run into is I'm not really sure I have a"
+ },
+ {
+  "start": 470.639,
+  "duration": 4.721,
+  "text": "verifiable set of outputs that I wanted"
+ },
+ {
+  "start": 473.759,
+  "duration": 3.201,
+  "text": "to optimize for for a lot of the work"
+ },
+ {
+  "start": 475.36,
+  "duration": 3.04,
+  "text": "that I'm doing because a lot of it is"
+ },
+ {
+  "start": 476.96,
+  "duration": 3.6,
+  "text": "subjective. A lot of it is kind of"
+ },
+ {
+  "start": 478.4,
+  "duration": 3.919,
+  "text": "creative work. It it requires a human in"
+ },
+ {
+  "start": 480.56,
+  "duration": 3.52,
+  "text": "the loop for a lot more of it. So I"
+ },
+ {
+  "start": 482.319,
+  "duration": 3.6,
+  "text": "would say I am number one, two, and"
+ },
+ {
+  "start": 484.08,
+  "duration": 4.32,
+  "text": "three on the list. Haven't quite made my"
+ },
+ {
+  "start": 485.919,
+  "duration": 4.56,
+  "text": "way to four. Um but yeah, for the people"
+ },
+ {
+  "start": 488.4,
+  "duration": 4.079,
+  "text": "who are those are the people like Boris"
+ },
+ {
+  "start": 490.479,
+  "duration": 5.681,
+  "text": "Churnney from Anthropic and we we know"
+ },
+ {
+  "start": 492.479,
+  "duration": 5.84,
+  "text": "Andre and um Peter Steyberg from OpenAI,"
+ },
+ {
+  "start": 496.16,
+  "duration": 4.479,
+  "text": "they are all on four. They are using it"
+ },
+ {
+  "start": 498.319,
+  "duration": 4.081,
+  "text": "to create these like unbelievable"
+ },
+ {
+  "start": 500.639,
+  "duration": 3.361,
+  "text": "agentic systems and continue to remove"
+ },
+ {
+  "start": 502.4,
+  "duration": 4.32,
+  "text": "themselves out of the loop. You you know"
+ },
+ {
+  "start": 504.0,
+  "duration": 5.199,
+  "text": "what I've realized um with loops in"
+ },
+ {
+  "start": 506.72,
+  "duration": 5.999,
+  "text": "particular and just AI agents in general"
+ },
+ {
+  "start": 509.199,
+  "duration": 5.28,
+  "text": "um they're trying to improve our"
+ },
+ {
+  "start": 512.719,
+  "duration": 3.521,
+  "text": "understanding or rather their"
+ },
+ {
+  "start": 514.479,
+  "duration": 4.0,
+  "text": "understanding of the English language."
+ },
+ {
+  "start": 516.24,
+  "duration": 4.4,
+  "text": "So one of my favorite uh kpati quotes"
+ },
+ {
+  "start": 518.479,
+  "duration": 3.841,
+  "text": "back in the day was uh English is the"
+ },
+ {
+  "start": 520.64,
+  "duration": 3.12,
+  "text": "new uh programming language. I think you"
+ },
+ {
+  "start": 522.32,
+  "duration": 4.0,
+  "text": "said this like two two and a half years"
+ },
+ {
+  "start": 523.76,
+  "duration": 5.199,
+  "text": "ago. Um and I've just realized that like"
+ },
+ {
+  "start": 526.32,
+  "duration": 4.56,
+  "text": "us creating AI agents uh is basically"
+ },
+ {
+  "start": 528.959,
+  "duration": 4.32,
+  "text": "like it's the same model. It hasn't"
+ },
+ {
+  "start": 530.88,
+  "duration": 4.16,
+  "text": "necessarily got smarter. It's just like"
+ },
+ {
+  "start": 533.279,
+  "duration": 3.921,
+  "text": "using that model to kind of like keep"
+ },
+ {
+  "start": 535.04,
+  "duration": 3.84,
+  "text": "ramming its head and its brain against a"
+ },
+ {
+  "start": 537.2,
+  "duration": 4.16,
+  "text": "particular problem until it understands"
+ },
+ {
+  "start": 538.88,
+  "duration": 4.639,
+  "text": "what the human actually means. And so"
+ },
+ {
+  "start": 541.36,
+  "duration": 3.52,
+  "text": "like uh in in this new world like I know"
+ },
+ {
+  "start": 543.519,
+  "duration": 3.44,
+  "text": "you just used the example of like you"
+ },
+ {
+  "start": 544.88,
+  "duration": 4.56,
+  "text": "know loops can be used for coding"
+ },
+ {
+  "start": 546.959,
+  "duration": 4.721,
+  "text": "specifically but the coding that Boris"
+ },
+ {
+  "start": 549.44,
+  "duration": 3.92,
+  "text": "Churnney and Carpathy is doing is is"
+ },
+ {
+  "start": 551.68,
+  "duration": 4.08,
+  "text": "English like they're speaking to the"
+ },
+ {
+  "start": 553.36,
+  "duration": 3.76,
+  "text": "LLM. They are writing in English to the"
+ },
+ {
+  "start": 555.76,
+  "duration": 3.28,
+  "text": "LLM and yeah maybe they're copy and"
+ },
+ {
+  "start": 557.12,
+  "duration": 4.56,
+  "text": "pasting some versions of code but that"
+ },
+ {
+  "start": 559.04,
+  "duration": 5.04,
+  "text": "code is primarily generated by an AI. I"
+ },
+ {
+  "start": 561.68,
+  "duration": 4.64,
+  "text": "think like something crazy like 80% plus"
+ },
+ {
+  "start": 564.08,
+  "duration": 4.319,
+  "text": "of code generated at anthropic both for"
+ },
+ {
+  "start": 566.32,
+  "duration": 5.199,
+  "text": "research and for just general consumer"
+ },
+ {
+  "start": 568.399,
+  "duration": 5.12,
+  "text": "adoption is generated by claude itself."
+ },
+ {
+  "start": 571.519,
+  "duration": 4.0,
+  "text": "And so um that's one thing. The other"
+ },
+ {
+  "start": 573.519,
+  "duration": 4.161,
+  "text": "thing is um the model just not getting"
+ },
+ {
+  "start": 575.519,
+  "duration": 4.081,
+  "text": "smarter is a really interesting thing."
+ },
+ {
+  "start": 577.68,
+  "duration": 3.839,
+  "text": "Like typically in my head I would think"
+ },
+ {
+  "start": 579.6,
+  "duration": 3.44,
+  "text": "okay you need a better model to be able"
+ },
+ {
+  "start": 581.519,
+  "duration": 4.401,
+  "text": "to unlock some of these new features"
+ },
+ {
+  "start": 583.04,
+  "duration": 4.56,
+  "text": "like AI agents, autonomous loops, etc."
+ },
+ {
+  "start": 585.92,
+  "duration": 4.0,
+  "text": "But really, you could just take the same"
+ },
+ {
+  "start": 587.6,
+  "duration": 4.32,
+  "text": "model, wrap a harness around it, and try"
+ },
+ {
+  "start": 589.92,
+  "duration": 4.32,
+  "text": "to get it to understand what particular"
+ },
+ {
+  "start": 591.92,
+  "duration": 4.4,
+  "text": "goal it's getting at and just run that"
+ },
+ {
+  "start": 594.24,
+  "duration": 4.64,
+  "text": "iteration over and over and over again"
+ },
+ {
+  "start": 596.32,
+  "duration": 5.199,
+  "text": "until you get a better output. Um, and I"
+ },
+ {
+  "start": 598.88,
+  "duration": 4.8,
+  "text": "guess this is the same concept as uh"
+ },
+ {
+  "start": 601.519,
+  "duration": 4.481,
+  "text": "inference or reinforcement learning"
+ },
+ {
+  "start": 603.68,
+  "duration": 4.159,
+  "text": "where like we've found this trend of"
+ },
+ {
+  "start": 606.0,
+  "duration": 3.36,
+  "text": "post-training of these AI models, these"
+ },
+ {
+  "start": 607.839,
+  "duration": 3.601,
+  "text": "AI models just getting smarter, not"
+ },
+ {
+  "start": 609.36,
+  "duration": 3.84,
+  "text": "because they've got bigger GPUs or more"
+ },
+ {
+  "start": 611.44,
+  "duration": 3.44,
+  "text": "expensive GPUs. It's because you've just"
+ },
+ {
+  "start": 613.2,
+  "duration": 2.8,
+  "text": "taken the same model and you've just run"
+ },
+ {
+  "start": 614.88,
+  "duration": 2.88,
+  "text": "it through a different reasoning"
+ },
+ {
+  "start": 616.0,
+  "duration": 3.36,
+  "text": "framework over and over again until it"
+ },
+ {
+  "start": 617.76,
+  "duration": 4.079,
+  "text": "can do a thing. And this is the"
+ },
+ {
+  "start": 619.36,
+  "duration": 4.32,
+  "text": "practical embellishment of it. I"
+ },
+ {
+  "start": 621.839,
+  "duration": 5.041,
+  "text": "personally haven't found like an obvious"
+ },
+ {
+  "start": 623.68,
+  "duration": 4.88,
+  "text": "use case for loops either. So either um"
+ },
+ {
+  "start": 626.88,
+  "duration": 3.12,
+  "text": "you and I are boxing ourselves into a"
+ },
+ {
+  "start": 628.56,
+  "duration": 2.8,
+  "text": "particular realm and and maybe someone"
+ },
+ {
+  "start": 630.0,
+  "duration": 2.64,
+  "text": "listening to this is using this for like"
+ },
+ {
+  "start": 631.36,
+  "duration": 3.2,
+  "text": "their software engineering thing or"
+ },
+ {
+  "start": 632.64,
+  "duration": 3.36,
+  "text": "their marketing thing. But yeah, I guess"
+ },
+ {
+  "start": 634.56,
+  "duration": 2.56,
+  "text": "that's where I sit right now. Well, I"
+ },
+ {
+  "start": 636.0,
+  "duration": 2.399,
+  "text": "think it's probably a skill issue on"
+ },
+ {
+  "start": 637.12,
+  "duration": 3.279,
+  "text": "both our parts. Like there is certainly"
+ },
+ {
+  "start": 638.399,
+  "duration": 3.281,
+  "text": "a use case for us in which we can use a"
+ },
+ {
+  "start": 640.399,
+  "duration": 3.12,
+  "text": "loop in which we can define this"
+ },
+ {
+  "start": 641.68,
+  "duration": 3.599,
+  "text": "outcome, send an agent off to go do it,"
+ },
+ {
+  "start": 643.519,
+  "duration": 3.601,
+  "text": "and it will iterate on itself until it"
+ },
+ {
+  "start": 645.279,
+  "duration": 3.841,
+  "text": "comes to a conclusion. I think it's just"
+ },
+ {
+  "start": 647.12,
+  "duration": 4.24,
+  "text": "so novel and so new, it's difficult to"
+ },
+ {
+  "start": 649.12,
+  "duration": 3.36,
+  "text": "kind of understand why. And we have this"
+ },
+ {
+  "start": 651.36,
+  "duration": 3.12,
+  "text": "really great chart on screen that you're"
+ },
+ {
+  "start": 652.48,
+  "duration": 4.56,
+  "text": "showing now, which is the why now"
+ },
+ {
+  "start": 654.48,
+  "duration": 4.56,
+  "text": "section of this. And it's because the"
+ },
+ {
+  "start": 657.04,
+  "duration": 4.32,
+  "text": "duration of a task that these agents can"
+ },
+ {
+  "start": 659.04,
+  "duration": 4.88,
+  "text": "run is so much longer than it used to"
+ },
+ {
+  "start": 661.36,
+  "duration": 4.479,
+  "text": "be. I mean, in 2019, we have here it was"
+ },
+ {
+  "start": 663.92,
+  "duration": 5.68,
+  "text": "2 seconds. This was well before chat"
+ },
+ {
+  "start": 665.839,
+  "duration": 6.0,
+  "text": "GBT. But even early last year in 2025,"
+ },
+ {
+  "start": 669.6,
+  "duration": 5.12,
+  "text": "the duration that an agent could run on"
+ },
+ {
+  "start": 671.839,
+  "duration": 4.641,
+  "text": "one single task was less than an hour in"
+ },
+ {
+  "start": 674.72,
+  "duration": 3.04,
+  "text": "length. So there's only so many tokens"
+ },
+ {
+  "start": 676.48,
+  "duration": 2.96,
+  "text": "it could generate. There's only so much"
+ },
+ {
+  "start": 677.76,
+  "duration": 3.44,
+  "text": "reasoning it can do and there's only so"
+ },
+ {
+  "start": 679.44,
+  "duration": 3.68,
+  "text": "much iteration you could get over that"
+ },
+ {
+  "start": 681.2,
+  "duration": 3.44,
+  "text": "hour time period, let alone the amount"
+ },
+ {
+  "start": 683.12,
+  "duration": 3.36,
+  "text": "of cost that these tokens are going to"
+ },
+ {
+  "start": 684.64,
+  "duration": 4.16,
+  "text": "be costing you if you're using like the"
+ },
+ {
+  "start": 686.48,
+  "duration": 3.919,
+  "text": "API or anything like that. Now, fast"
+ },
+ {
+  "start": 688.8,
+  "duration": 3.2,
+  "text": "forward to today. I mean, the best"
+ },
+ {
+  "start": 690.399,
+  "duration": 3.68,
+  "text": "models in the world, they're getting"
+ },
+ {
+  "start": 692.0,
+  "duration": 3.68,
+  "text": "days worth of runtime. So, they can"
+ },
+ {
+  "start": 694.079,
+  "duration": 3.041,
+  "text": "really think deeply and continue to"
+ },
+ {
+  "start": 695.68,
+  "duration": 4.48,
+  "text": "iterate on themselves over and over. I"
+ },
+ {
+  "start": 697.12,
+  "duration": 6.159,
+  "text": "see examples of um back slash goal on X"
+ },
+ {
+  "start": 700.16,
+  "duration": 4.56,
+  "text": "all the time of people who have a"
+ },
+ {
+  "start": 703.279,
+  "duration": 2.721,
+  "text": "problem whether it be an optimization"
+ },
+ {
+  "start": 704.72,
+  "duration": 2.799,
+  "text": "problem or they have a bug that they"
+ },
+ {
+  "start": 706.0,
+  "duration": 4.24,
+  "text": "need to fix and they'll put this"
+ },
+ {
+  "start": 707.519,
+  "duration": 4.961,
+  "text": "back/goal on it for however long it"
+ },
+ {
+  "start": 710.24,
+  "duration": 4.88,
+  "text": "needs to and it'll think for three four"
+ },
+ {
+  "start": 712.48,
+  "duration": 4.56,
+  "text": "even 5 days I've seen in order to"
+ },
+ {
+  "start": 715.12,
+  "duration": 3.279,
+  "text": "optimize for the specific parameter and"
+ },
+ {
+  "start": 717.04,
+  "duration": 3.84,
+  "text": "this is possible because these models"
+ },
+ {
+  "start": 718.399,
+  "duration": 4.88,
+  "text": "now can think for days long you have to"
+ },
+ {
+  "start": 720.88,
+  "duration": 3.76,
+  "text": "assume months is coming what does it"
+ },
+ {
+  "start": 723.279,
+  "duration": 2.961,
+  "text": "look like when an agent can think for"
+ },
+ {
+  "start": 724.64,
+  "duration": 3.6,
+  "text": "months I mean it's it's a really"
+ },
+ {
+  "start": 726.24,
+  "duration": 6.0,
+  "text": "interesting paradigm shift that I'm not"
+ },
+ {
+  "start": 728.24,
+  "duration": 6.32,
+  "text": "I'm not sure where people are going to"
+ },
+ {
+  "start": 732.24,
+  "duration": 4.159,
+  "text": "find value in the open-ended way that it"
+ },
+ {
+  "start": 734.56,
+  "duration": 4.16,
+  "text": "exists today, right? It's like, okay,"
+ },
+ {
+  "start": 736.399,
+  "duration": 3.44,
+  "text": "here's this agent. You can tell it to do"
+ },
+ {
+  "start": 738.72,
+  "duration": 2.32,
+  "text": "whatever you want. You can create a"
+ },
+ {
+  "start": 739.839,
+  "duration": 3.361,
+  "text": "loop. You can create an infrastructure"
+ },
+ {
+  "start": 741.04,
+  "duration": 3.68,
+  "text": "system for it to operate in, but it's"
+ },
+ {
+  "start": 743.2,
+  "duration": 3.6,
+  "text": "pretty much open-ended and it's on you."
+ },
+ {
+  "start": 744.72,
+  "duration": 3.679,
+  "text": "And I think the answer to that is that"
+ },
+ {
+  "start": 746.8,
+  "duration": 3.36,
+  "text": "not even the AI companies really"
+ },
+ {
+  "start": 748.399,
+  "duration": 3.601,
+  "text": "understand the best use cases for it"
+ },
+ {
+  "start": 750.16,
+  "duration": 3.119,
+  "text": "quite yet. I would imagine it's still"
+ },
+ {
+  "start": 752.0,
+  "duration": 2.88,
+  "text": "this really difficult thing of how do"
+ },
+ {
+  "start": 753.279,
+  "duration": 3.68,
+  "text": "you unlock value from essentially an"
+ },
+ {
+  "start": 754.88,
+  "duration": 3.6,
+  "text": "open-ended agent that can go and run for"
+ },
+ {
+  "start": 756.959,
+  "duration": 6.081,
+  "text": "an infinite amount of time. I I don't"
+ },
+ {
+  "start": 758.48,
+  "duration": 6.799,
+  "text": "know. I I also question like what uh a"
+ },
+ {
+  "start": 763.04,
+  "duration": 3.919,
+  "text": "human's purpose would be at that point."
+ },
+ {
+  "start": 765.279,
+  "duration": 5.041,
+  "text": "Like if you automate enough of the"
+ },
+ {
+  "start": 766.959,
+  "duration": 5.841,
+  "text": "thinking and the uh the curiosity behind"
+ },
+ {
+  "start": 770.32,
+  "duration": 3.84,
+  "text": "like solving particular problems. Uh"
+ },
+ {
+  "start": 772.8,
+  "duration": 2.96,
+  "text": "what do humans end up doing at that"
+ },
+ {
+  "start": 774.16,
+  "duration": 3.28,
+  "text": "point? Especially if they don't do the"
+ },
+ {
+  "start": 775.76,
+  "duration": 3.12,
+  "text": "work themselves, they don't understand"
+ },
+ {
+  "start": 777.44,
+  "duration": 3.12,
+  "text": "it, right? you need an AI to kind of"
+ },
+ {
+  "start": 778.88,
+  "duration": 3.199,
+  "text": "like understand what on earth is going"
+ },
+ {
+  "start": 780.56,
+  "duration": 3.839,
+  "text": "on in the first place and eventually"
+ },
+ {
+  "start": 782.079,
+  "duration": 3.921,
+  "text": "like an AI will then start setting goals"
+ },
+ {
+  "start": 784.399,
+  "duration": 3.68,
+  "text": "like more ambitious goals than a human"
+ },
+ {
+  "start": 786.0,
+  "duration": 4.72,
+  "text": "can in terms of like what to like kind"
+ },
+ {
+  "start": 788.079,
+  "duration": 4.721,
+  "text": "of solve or go after. Um there were some"
+ },
+ {
+  "start": 790.72,
+  "duration": 4.88,
+  "text": "uh very low-level examples that I saw in"
+ },
+ {
+  "start": 792.8,
+  "duration": 4.88,
+  "text": "response to uh Pete Sty's tweet about uh"
+ },
+ {
+  "start": 795.6,
+  "duration": 3.28,
+  "text": "loops and there's some kind of concrete"
+ },
+ {
+  "start": 797.68,
+  "duration": 3.52,
+  "text": "examples that I wanted to run through"
+ },
+ {
+  "start": 798.88,
+  "duration": 5.84,
+  "text": "very quickly here. So uh one of them is"
+ },
+ {
+  "start": 801.2,
+  "duration": 5.439,
+  "text": "using uh it for code right. So a classic"
+ },
+ {
+  "start": 804.72,
+  "duration": 5.04,
+  "text": "loop could basically look like, okay,"
+ },
+ {
+  "start": 806.639,
+  "duration": 5.361,
+  "text": "can you please pull live errors for my"
+ },
+ {
+  "start": 809.76,
+  "duration": 3.68,
+  "text": "particular app? Can you inspect and"
+ },
+ {
+  "start": 812.0,
+  "duration": 4.48,
+  "text": "figure out where the bug might"
+ },
+ {
+  "start": 813.44,
+  "duration": 5.6,
+  "text": "particularly be? Can you create then a"
+ },
+ {
+  "start": 816.48,
+  "duration": 4.24,
+  "text": "fix for this particular bug in my code?"
+ },
+ {
+  "start": 819.04,
+  "duration": 3.039,
+  "text": "And then can you deploy it? Then can you"
+ },
+ {
+  "start": 820.72,
+  "duration": 3.04,
+  "text": "check the health of that deployment and"
+ },
+ {
+  "start": 822.079,
+  "duration": 3.361,
+  "text": "make sure that nothing else has broken?"
+ },
+ {
+  "start": 823.76,
+  "duration": 3.36,
+  "text": "and then record what failed and feed"
+ },
+ {
+  "start": 825.44,
+  "duration": 3.839,
+  "text": "that into a database so that in the"
+ },
+ {
+  "start": 827.12,
+  "duration": 4.24,
+  "text": "future we can detect errors like this or"
+ },
+ {
+  "start": 829.279,
+  "duration": 4.0,
+  "text": "prevent it when we code and build some"
+ },
+ {
+  "start": 831.36,
+  "duration": 4.479,
+  "text": "of these uh uh these future app"
+ },
+ {
+  "start": 833.279,
+  "duration": 4.961,
+  "text": "features. Now that is kind of like a"
+ },
+ {
+  "start": 835.839,
+  "duration": 4.321,
+  "text": "very small and specific enough use case"
+ },
+ {
+  "start": 838.24,
+  "duration": 4.0,
+  "text": "that can be generalized across basically"
+ },
+ {
+  "start": 840.16,
+  "duration": 3.76,
+  "text": "any app or software engineering uh"
+ },
+ {
+  "start": 842.24,
+  "duration": 4.08,
+  "text": "project that you might be working on if"
+ },
+ {
+  "start": 843.92,
+  "duration": 5.44,
+  "text": "you're listening to this. Um, and I I"
+ },
+ {
+  "start": 846.32,
+  "duration": 4.959,
+  "text": "wonder how many uh hours worth of"
+ },
+ {
+  "start": 849.36,
+  "duration": 3.279,
+  "text": "engineering time that this replaces"
+ },
+ {
+  "start": 851.279,
+  "duration": 3.12,
+  "text": "because I know that there are entire"
+ },
+ {
+  "start": 852.639,
+  "duration": 3.921,
+  "text": "teams having worked at companies and"
+ },
+ {
+  "start": 854.399,
+  "duration": 4.321,
+  "text": "been a product manager in the past uh"
+ },
+ {
+  "start": 856.56,
+  "duration": 3.519,
+  "text": "entire teams of software engineers that"
+ },
+ {
+  "start": 858.72,
+  "duration": 2.96,
+  "text": "spend their entire days working on"
+ },
+ {
+  "start": 860.079,
+  "duration": 3.2,
+  "text": "something like this. So that's one"
+ },
+ {
+  "start": 861.68,
+  "duration": 4.0,
+  "text": "thing. Um, and then for content which is"
+ },
+ {
+  "start": 863.279,
+  "duration": 4.161,
+  "text": "very applicable uh for product managers"
+ },
+ {
+  "start": 865.68,
+  "duration": 4.32,
+  "text": "or even like the work that you and I do"
+ },
+ {
+  "start": 867.44,
+  "duration": 4.24,
+  "text": "Josh. Um, an agent could read a PRD. So"
+ },
+ {
+  "start": 870.0,
+  "duration": 3.6,
+  "text": "which is a product requirement doc which"
+ },
+ {
+  "start": 871.68,
+  "duration": 3.36,
+  "text": "is usually kind of like created for a"
+ },
+ {
+  "start": 873.6,
+  "duration": 3.12,
+  "text": "strategic goal that you want to kind of"
+ },
+ {
+  "start": 875.04,
+  "duration": 3.76,
+  "text": "like build at your company like a"
+ },
+ {
+  "start": 876.72,
+  "duration": 4.239,
+  "text": "product or a feature. It then writes"
+ },
+ {
+  "start": 878.8,
+  "duration": 3.599,
+  "text": "whatever that next asset could be. So it"
+ },
+ {
+  "start": 880.959,
+  "duration": 2.801,
+  "text": "could be like a design profile or a"
+ },
+ {
+  "start": 882.399,
+  "duration": 3.361,
+  "text": "mockup of what that feature might look"
+ },
+ {
+  "start": 883.76,
+  "duration": 4.319,
+  "text": "like. Score it against like some kind of"
+ },
+ {
+  "start": 885.76,
+  "duration": 4.24,
+  "text": "criteria that the company has across"
+ },
+ {
+  "start": 888.079,
+  "duration": 4.161,
+  "text": "like you know it must follow our vision"
+ },
+ {
+  "start": 890.0,
+  "duration": 3.6,
+  "text": "A B and C. It must also look a"
+ },
+ {
+  "start": 892.24,
+  "duration": 3.279,
+  "text": "particular way. This is our design"
+ },
+ {
+  "start": 893.6,
+  "duration": 3.679,
+  "text": "profile, our brand kind of profile and"
+ },
+ {
+  "start": 895.519,
+  "duration": 3.76,
+  "text": "our aesthetic. uh and then it kind of"
+ },
+ {
+  "start": 897.279,
+  "duration": 3.92,
+  "text": "like updates its progress depending on"
+ },
+ {
+  "start": 899.279,
+  "duration": 3.68,
+  "text": "like what other teams have shipped. So"
+ },
+ {
+  "start": 901.199,
+  "duration": 3.44,
+  "text": "maybe it's dependent on a particular"
+ },
+ {
+  "start": 902.959,
+  "duration": 3.761,
+  "text": "feature and so it updates itself"
+ },
+ {
+  "start": 904.639,
+  "duration": 4.241,
+  "text": "autonomously like that. Now this all"
+ },
+ {
+  "start": 906.72,
+  "duration": 4.16,
+  "text": "sounds very vague intentionally because"
+ },
+ {
+  "start": 908.88,
+  "duration": 3.92,
+  "text": "it's meant to apply to your particular"
+ },
+ {
+  "start": 910.88,
+  "duration": 4.0,
+  "text": "business or your particular project. But"
+ },
+ {
+  "start": 912.8,
+  "duration": 4.479,
+  "text": "make no mistake, this is what a lot of"
+ },
+ {
+  "start": 914.88,
+  "duration": 5.04,
+  "text": "humans are paid upwards of six figures"
+ },
+ {
+  "start": 917.279,
+  "duration": 4.56,
+  "text": "to do on a daily basis. It's that nuance"
+ },
+ {
+  "start": 919.92,
+  "duration": 4.32,
+  "text": "and we we're starting to see basically"
+ },
+ {
+  "start": 921.839,
+  "duration": 4.961,
+  "text": "AI models and AI agents enter into that"
+ },
+ {
+  "start": 924.24,
+  "duration": 5.52,
+  "text": "human taste profile. So when I think"
+ },
+ {
+  "start": 926.8,
+  "duration": 4.24,
+  "text": "about where we end up eventually, I like"
+ },
+ {
+  "start": 929.76,
+  "duration": 2.56,
+  "text": "there's a common argument that's made"
+ },
+ {
+  "start": 931.04,
+  "duration": 3.12,
+  "text": "that it's like, oh, humans will always"
+ },
+ {
+  "start": 932.32,
+  "duration": 3.6,
+  "text": "have the taste. You know, they'll always"
+ },
+ {
+  "start": 934.16,
+  "duration": 3.6,
+  "text": "be able to kind of direct where the AI"
+ },
+ {
+  "start": 935.92,
+  "duration": 4.4,
+  "text": "should go because we are this all being"
+ },
+ {
+  "start": 937.76,
+  "duration": 5.12,
+  "text": "kind of like smart kind of entity. But I"
+ },
+ {
+  "start": 940.32,
+  "duration": 4.639,
+  "text": "I see increasingly AI stepping into that"
+ },
+ {
+  "start": 942.88,
+  "duration": 3.36,
+  "text": "boundary and becoming the taste maker"
+ },
+ {
+  "start": 944.959,
+  "duration": 3.761,
+  "text": "for a lot of the work that we end up"
+ },
+ {
+  "start": 946.24,
+  "duration": 4.64,
+  "text": "doing. I still believe that to be true"
+ },
+ {
+  "start": 948.72,
+  "duration": 4.08,
+  "text": "that that humans in the loop are"
+ },
+ {
+  "start": 950.88,
+  "duration": 3.84,
+  "text": "critically important to applying human"
+ },
+ {
+  "start": 952.8,
+  "duration": 3.76,
+  "text": "taste. I saw this great chart. I have no"
+ },
+ {
+  "start": 954.72,
+  "duration": 3.76,
+  "text": "idea where it is. Somewhere in the"
+ },
+ {
+  "start": 956.56,
+  "duration": 3.839,
+  "text": "depths of X. But basically, it was"
+ },
+ {
+  "start": 958.48,
+  "duration": 3.2,
+  "text": "showing that in the app store, the iOS"
+ },
+ {
+  "start": 960.399,
+  "duration": 2.961,
+  "text": "app store where everyone downloads their"
+ },
+ {
+  "start": 961.68,
+  "duration": 3.12,
+  "text": "apps, the amount of apps that have gone"
+ },
+ {
+  "start": 963.36,
+  "duration": 3.52,
+  "text": "into production that have been published"
+ },
+ {
+  "start": 964.8,
+  "duration": 3.52,
+  "text": "recently has gone vertical. I think it's"
+ },
+ {
+  "start": 966.88,
+  "duration": 2.879,
+  "text": "doubled or tripled over the last 6"
+ },
+ {
+  "start": 968.32,
+  "duration": 4.0,
+  "text": "months. Everybody's publishing apps to"
+ },
+ {
+  "start": 969.759,
+  "duration": 4.88,
+  "text": "the App Store. The amount of fivestar"
+ },
+ {
+  "start": 972.32,
+  "duration": 4.72,
+  "text": "reviews and the amount of downloads has"
+ },
+ {
+  "start": 974.639,
+  "duration": 4.961,
+  "text": "actually either stayed flat or gone"
+ },
+ {
+  "start": 977.04,
+  "duration": 3.68,
+  "text": "down. It has not matched the amount of"
+ },
+ {
+  "start": 979.6,
+  "duration": 3.44,
+  "text": "new apps that are going to the App"
+ },
+ {
+  "start": 980.72,
+  "duration": 5.44,
+  "text": "Store. Why is this? It's because a lot"
+ },
+ {
+  "start": 983.04,
+  "duration": 4.56,
+  "text": "of the apps don't have enough care"
+ },
+ {
+  "start": 986.16,
+  "duration": 3.679,
+  "text": "applied to them. They're just not great"
+ },
+ {
+  "start": 987.6,
+  "duration": 4.4,
+  "text": "applications. And when I think about how"
+ },
+ {
+  "start": 989.839,
+  "duration": 4.081,
+  "text": "I use my phone on a regular device or on"
+ },
+ {
+  "start": 992.0,
+  "duration": 3.279,
+  "text": "a regular day or how I use my laptop and"
+ },
+ {
+  "start": 993.92,
+  "duration": 3.359,
+  "text": "the applications that I actually spend"
+ },
+ {
+  "start": 995.279,
+  "duration": 4.0,
+  "text": "time on, there's a very fixed set of"
+ },
+ {
+  "start": 997.279,
+  "duration": 4.081,
+  "text": "them. And I'm a little stubborn when it"
+ },
+ {
+  "start": 999.279,
+  "duration": 4.0,
+  "text": "comes to downloading new ones because a"
+ },
+ {
+  "start": 1001.36,
+  "duration": 3.36,
+  "text": "lot of the new ones just are not great."
+ },
+ {
+  "start": 1003.279,
+  "duration": 4.161,
+  "text": "And I think a lot of that comes from"
+ },
+ {
+  "start": 1004.72,
+  "duration": 5.039,
+  "text": "this this lack of care that is presented"
+ },
+ {
+  "start": 1007.44,
+  "duration": 3.92,
+  "text": "from AI outputs where if you're"
+ },
+ {
+  "start": 1009.759,
+  "duration": 3.2,
+  "text": "optimizing for a specific parameter that"
+ },
+ {
+  "start": 1011.36,
+  "duration": 3.2,
+  "text": "you can measure, it's going to do it"
+ },
+ {
+  "start": 1012.959,
+  "duration": 4.8,
+  "text": "great, but it doesn't understand the"
+ },
+ {
+  "start": 1014.56,
+  "duration": 4.959,
+  "text": "subtle nuances of how humans engage and"
+ },
+ {
+  "start": 1017.759,
+  "duration": 3.121,
+  "text": "how they really love to use these"
+ },
+ {
+  "start": 1019.519,
+  "duration": 2.801,
+  "text": "products. Like one of the products that"
+ },
+ {
+  "start": 1020.88,
+  "duration": 2.959,
+  "text": "I use, it's totally unrelated, totally"
+ },
+ {
+  "start": 1022.32,
+  "duration": 3.359,
+  "text": "not sponsored, but this app called"
+ },
+ {
+  "start": 1023.839,
+  "duration": 4.0,
+  "text": "Copilot Money. It's like a budgeting"
+ },
+ {
+  "start": 1025.679,
+  "duration": 4.4,
+  "text": "application and it's so thoughtfully"
+ },
+ {
+  "start": 1027.839,
+  "duration": 4.321,
+  "text": "curated and designed and and it really"
+ },
+ {
+  "start": 1030.079,
+  "duration": 4.321,
+  "text": "deeply understands all the complexities"
+ },
+ {
+  "start": 1032.16,
+  "duration": 4.0,
+  "text": "that are related to humans when it comes"
+ },
+ {
+  "start": 1034.4,
+  "duration": 3.679,
+  "text": "to budgeting. It understands a lot of"
+ },
+ {
+  "start": 1036.16,
+  "duration": 3.679,
+  "text": "the the design characteristics. Same"
+ },
+ {
+  "start": 1038.079,
+  "duration": 2.801,
+  "text": "with an app called Flighty. I'm sure a"
+ },
+ {
+  "start": 1039.839,
+  "duration": 2.801,
+  "text": "lot of people have heard Flighty. It's"
+ },
+ {
+  "start": 1040.88,
+  "duration": 3.199,
+  "text": "like a flight tracking application."
+ },
+ {
+  "start": 1042.64,
+  "duration": 3.439,
+  "text": "There's a thousand ways to track a"
+ },
+ {
+  "start": 1044.079,
+  "duration": 4.24,
+  "text": "flight, but Flighty really cares about"
+ },
+ {
+  "start": 1046.079,
+  "duration": 3.681,
+  "text": "design. They really care about how it's"
+ },
+ {
+  "start": 1048.319,
+  "duration": 3.681,
+  "text": "implemented with the human and they've"
+ },
+ {
+  "start": 1049.76,
+  "duration": 4.4,
+  "text": "created this amazing output and I don't"
+ },
+ {
+  "start": 1052.0,
+  "duration": 4.4,
+  "text": "see that changing. One thing that I did"
+ },
+ {
+  "start": 1054.16,
+  "duration": 4.56,
+  "text": "want to note is that I I think when a"
+ },
+ {
+  "start": 1056.4,
+  "duration": 3.519,
+  "text": "lot of people see this, they imagine a"
+ },
+ {
+  "start": 1058.72,
+  "duration": 2.72,
+  "text": "world in which they are getting"
+ },
+ {
+  "start": 1059.919,
+  "duration": 2.88,
+  "text": "replaced. Everyone's like, \"AI is"
+ },
+ {
+  "start": 1061.44,
+  "duration": 3.04,
+  "text": "replacing me. Look how much I could do"
+ },
+ {
+  "start": 1062.799,
+  "duration": 3.521,
+  "text": "now. It has these loops.\" And I think"
+ },
+ {
+  "start": 1064.48,
+  "duration": 3.52,
+  "text": "the reality is is it's it gives you a"
+ },
+ {
+  "start": 1066.32,
+  "duration": 3.84,
+  "text": "lot more agency to do the things you"
+ },
+ {
+  "start": 1068.0,
+  "duration": 5.28,
+  "text": "want to do where maybe you're not doing"
+ },
+ {
+  "start": 1070.16,
+  "duration": 4.72,
+  "text": "the dayto-day where you would normally"
+ },
+ {
+  "start": 1073.28,
+  "duration": 3.36,
+  "text": "prompt an agent to do this, but you're"
+ },
+ {
+  "start": 1074.88,
+  "duration": 3.2,
+  "text": "doing a lot of the higher level tasks."
+ },
+ {
+  "start": 1076.64,
+  "duration": 3.44,
+  "text": "You can imagine yourself not having to"
+ },
+ {
+  "start": 1078.08,
+  "duration": 4.0,
+  "text": "do the dayto-day. Like for example, if"
+ },
+ {
+  "start": 1080.08,
+  "duration": 3.599,
+  "text": "you're just managing your household, you"
+ },
+ {
+  "start": 1082.08,
+  "duration": 3.28,
+  "text": "no longer have to take out the trash,"
+ },
+ {
+  "start": 1083.679,
+  "duration": 3.201,
+  "text": "you don't have to run errands. You could"
+ },
+ {
+  "start": 1085.36,
+  "duration": 3.12,
+  "text": "just focus on how to make your household"
+ },
+ {
+  "start": 1086.88,
+  "duration": 3.28,
+  "text": "the best household it is because you"
+ },
+ {
+  "start": 1088.48,
+  "duration": 2.96,
+  "text": "have that higher level ability. And in"
+ },
+ {
+  "start": 1090.16,
+  "duration": 3.04,
+  "text": "that chart that we showed in the"
+ },
+ {
+  "start": 1091.44,
+  "duration": 3.359,
+  "text": "artifact earlier on, it shows a"
+ },
+ {
+  "start": 1093.2,
+  "duration": 2.96,
+  "text": "decreasing sized human. It's the amount"
+ },
+ {
+  "start": 1094.799,
+  "duration": 3.041,
+  "text": "of input that a human has needed to get"
+ },
+ {
+  "start": 1096.16,
+  "duration": 3.28,
+  "text": "the outputs you want. But it's still"
+ },
+ {
+  "start": 1097.84,
+  "duration": 3.92,
+  "text": "ultimately on the human being in order"
+ },
+ {
+  "start": 1099.44,
+  "duration": 3.359,
+  "text": "to to push and navigate towards the"
+ },
+ {
+  "start": 1101.76,
+  "duration": 2.96,
+  "text": "outputs that you want. Because"
+ },
+ {
+  "start": 1102.799,
+  "duration": 4.321,
+  "text": "ultimately, these tools are just for us."
+ },
+ {
+  "start": 1104.72,
+  "duration": 3.839,
+  "text": "So when I think of AI becoming"
+ },
+ {
+  "start": 1107.12,
+  "duration": 3.6,
+  "text": "increasingly good and when it comes to"
+ },
+ {
+  "start": 1108.559,
+  "duration": 4.641,
+  "text": "running the show even I've leaned on it"
+ },
+ {
+  "start": 1110.72,
+  "duration": 4.24,
+  "text": "we both have I think a lot more recently"
+ },
+ {
+  "start": 1113.2,
+  "duration": 4.08,
+  "text": "but all that's done is actually given us"
+ },
+ {
+  "start": 1114.96,
+  "duration": 4.4,
+  "text": "more leverage to do more with the show"
+ },
+ {
+  "start": 1117.28,
+  "duration": 4.399,
+  "text": "than have it replace us. And even in the"
+ },
+ {
+  "start": 1119.36,
+  "duration": 3.439,
+  "text": "case that it could we could clone"
+ },
+ {
+  "start": 1121.679,
+  "duration": 3.201,
+  "text": "ourselves. We could create a video"
+ },
+ {
+  "start": 1122.799,
+  "duration": 4.081,
+  "text": "version of ourselves that has a perfect"
+ },
+ {
+  "start": 1124.88,
+  "duration": 3.44,
+  "text": "voice that sounds just like us. I don't"
+ },
+ {
+  "start": 1126.88,
+  "duration": 3.84,
+  "text": "think people actually want that. There's"
+ },
+ {
+  "start": 1128.32,
+  "duration": 4.56,
+  "text": "that there's that lacking human nature"
+ },
+ {
+  "start": 1130.72,
+  "duration": 3.92,
+  "text": "that still isn't understood. And I find"
+ },
+ {
+  "start": 1132.88,
+  "duration": 3.84,
+  "text": "that it's more empowering when I hear"
+ },
+ {
+  "start": 1134.64,
+  "duration": 4.24,
+  "text": "that these loops exist that can run for"
+ },
+ {
+  "start": 1136.72,
+  "duration": 4.88,
+  "text": "days on end and create amazing outputs"
+ },
+ {
+  "start": 1138.88,
+  "duration": 3.84,
+  "text": "versus not where it's kind of extracted"
+ },
+ {
+  "start": 1141.6,
+  "duration": 2.24,
+  "text": "from us. I just I don't really think"
+ },
+ {
+  "start": 1142.72,
+  "duration": 3.92,
+  "text": "that's that's true."
+ },
+ {
+  "start": 1143.84,
+  "duration": 4.719,
+  "text": ">> Yeah. It's it's like that stat of uh"
+ },
+ {
+  "start": 1146.64,
+  "duration": 3.84,
+  "text": "well it's that thesis that everyone held"
+ },
+ {
+  "start": 1148.559,
+  "duration": 4.561,
+  "text": "about a year ago which is like with the"
+ },
+ {
+  "start": 1150.48,
+  "duration": 4.72,
+  "text": "increase of AI adoption uh people will"
+ },
+ {
+  "start": 1153.12,
+  "duration": 4.48,
+  "text": "have more free time to to have fun and"
+ },
+ {
+  "start": 1155.2,
+  "duration": 4.32,
+  "text": "and leisure. And in fact, the opposite"
+ },
+ {
+  "start": 1157.6,
+  "duration": 4.56,
+  "text": "has shown that like people just work way"
+ },
+ {
+  "start": 1159.52,
+  "duration": 4.24,
+  "text": "more and work harder and and the output"
+ },
+ {
+  "start": 1162.16,
+  "duration": 3.28,
+  "text": "of that work is measured across like"
+ },
+ {
+  "start": 1163.76,
+  "duration": 4.72,
+  "text": "pretty much every single company and and"
+ },
+ {
+  "start": 1165.44,
+  "duration": 4.88,
+  "text": "profession and role. Um that that I I do"
+ },
+ {
+  "start": 1168.48,
+  "duration": 3.199,
+  "text": "generally agree with that. I do I don't"
+ },
+ {
+  "start": 1170.32,
+  "duration": 5.04,
+  "text": "think humans are going to get wiped out"
+ },
+ {
+  "start": 1171.679,
+  "duration": 6.961,
+  "text": "anytime soon. Um but one thing that is"
+ },
+ {
+  "start": 1175.36,
+  "duration": 6.48,
+  "text": "kind of like nagging my brain is if we"
+ },
+ {
+  "start": 1178.64,
+  "duration": 6.159,
+  "text": "extrapolate this intelligence out enough"
+ },
+ {
+  "start": 1181.84,
+  "duration": 5.52,
+  "text": "um there is no reason why AI won't be"
+ },
+ {
+  "start": 1184.799,
+  "duration": 4.24,
+  "text": "able to kind of like take over or"
+ },
+ {
+  "start": 1187.36,
+  "duration": 4.559,
+  "text": "replace like other parts of the"
+ },
+ {
+  "start": 1189.039,
+  "duration": 6.481,
+  "text": "cognitive process that a human can do."
+ },
+ {
+  "start": 1191.919,
+  "duration": 5.441,
+  "text": "Uh particularly if uh it's one AI model"
+ },
+ {
+  "start": 1195.52,
+  "duration": 3.279,
+  "text": "trained on the entire corpus of"
+ },
+ {
+  "start": 1197.36,
+  "duration": 2.8,
+  "text": "knowledge that a bunch of humans have"
+ },
+ {
+  "start": 1198.799,
+  "duration": 2.641,
+  "text": "been guiding it. Right? So when I think"
+ },
+ {
+  "start": 1200.16,
+  "duration": 4.72,
+  "text": "about anthropic, when I think about"
+ },
+ {
+  "start": 1201.44,
+  "duration": 5.04,
+  "text": "OpenAI, um I think about uh all the uh"
+ },
+ {
+  "start": 1204.88,
+  "duration": 3.36,
+  "text": "you know millions of people that use"
+ },
+ {
+  "start": 1206.48,
+  "duration": 4.0,
+  "text": "their product every single day and the"
+ },
+ {
+  "start": 1208.24,
+  "duration": 4.16,
+  "text": "data that they ingest every single day"
+ },
+ {
+  "start": 1210.48,
+  "duration": 4.16,
+  "text": "that gets recorded on one singular"
+ },
+ {
+  "start": 1212.4,
+  "duration": 3.76,
+  "text": "database that can then be reused to"
+ },
+ {
+  "start": 1214.64,
+  "duration": 3.76,
+  "text": "train a better model that is more"
+ },
+ {
+  "start": 1216.16,
+  "duration": 4.08,
+  "text": "hyperoptimized towards humans, right?"
+ },
+ {
+  "start": 1218.4,
+  "duration": 3.68,
+  "text": "You could argue that like you know as a"
+ },
+ {
+  "start": 1220.24,
+  "duration": 3.36,
+  "text": "single human you don't get to meet and"
+ },
+ {
+  "start": 1222.08,
+  "duration": 3.68,
+  "text": "read the thoughts of every other human"
+ },
+ {
+  "start": 1223.6,
+  "duration": 3.84,
+  "text": "that is out there. uh you you know you"
+ },
+ {
+  "start": 1225.76,
+  "duration": 3.6,
+  "text": "you have your very own individual"
+ },
+ {
+  "start": 1227.44,
+  "duration": 3.76,
+  "text": "process and I think that like an AI"
+ },
+ {
+  "start": 1229.36,
+  "duration": 4.4,
+  "text": "model that can get access to the world's"
+ },
+ {
+  "start": 1231.2,
+  "duration": 5.2,
+  "text": "brain and thoughts uh could probably"
+ },
+ {
+  "start": 1233.76,
+  "duration": 4.48,
+  "text": "create something kind of close to uh to"
+ },
+ {
+  "start": 1236.4,
+  "duration": 3.759,
+  "text": "knowing what that human taste profile"
+ },
+ {
+  "start": 1238.24,
+  "duration": 4.319,
+  "text": "would be. Um the other major question"
+ },
+ {
+  "start": 1240.159,
+  "duration": 6.0,
+  "text": "that I uh that I'm wondering is how much"
+ },
+ {
+  "start": 1242.559,
+  "duration": 5.6,
+  "text": "is all of this going to cost? Because um"
+ },
+ {
+  "start": 1246.159,
+  "duration": 4.0,
+  "text": "one like uh stat that has stuck in my"
+ },
+ {
+  "start": 1248.159,
+  "duration": 4.161,
+  "text": "head over the recent few weeks is that"
+ },
+ {
+  "start": 1250.159,
+  "duration": 5.441,
+  "text": "philanthropic uh particularly they"
+ },
+ {
+  "start": 1252.32,
+  "duration": 5.28,
+  "text": "service or like the fortune 10 the top"
+ },
+ {
+  "start": 1255.6,
+  "duration": 4.64,
+  "text": "10 companies in the world nine of them"
+ },
+ {
+  "start": 1257.6,
+  "duration": 5.199,
+  "text": "use claude and their budgets increase by"
+ },
+ {
+  "start": 1260.24,
+  "duration": 4.72,
+  "text": "500% or is projected to increase by 500%"
+ },
+ {
+  "start": 1262.799,
+  "duration": 4.0,
+  "text": "by the end of this year and they're"
+ },
+ {
+  "start": 1264.96,
+  "duration": 3.12,
+  "text": "doing this willingly because the ROI the"
+ },
+ {
+  "start": 1266.799,
+  "duration": 3.841,
+  "text": "value that they're getting out of that"
+ },
+ {
+  "start": 1268.08,
+  "duration": 4.4,
+  "text": "is is pretty massive. But alternatively,"
+ },
+ {
+  "start": 1270.64,
+  "duration": 3.68,
+  "text": "there are companies like Uber that have"
+ },
+ {
+  "start": 1272.48,
+  "duration": 4.079,
+  "text": "slashed their budgets massively because"
+ },
+ {
+  "start": 1274.32,
+  "duration": 4.56,
+  "text": "the entire year's budget was spent in a"
+ },
+ {
+  "start": 1276.559,
+  "duration": 4.081,
+  "text": "couple of months. So, I'm wondering like"
+ },
+ {
+  "start": 1278.88,
+  "duration": 3.76,
+  "text": "in this world of like agent loops where"
+ },
+ {
+  "start": 1280.64,
+  "duration": 3.84,
+  "text": "you've got AI's like working overnight"
+ },
+ {
+  "start": 1282.64,
+  "duration": 4.159,
+  "text": "for you, the bills are going to like"
+ },
+ {
+  "start": 1284.48,
+  "duration": 4.319,
+  "text": "increase pretty massively. And I I'm"
+ },
+ {
+  "start": 1286.799,
+  "duration": 3.201,
+  "text": "wondering like unless this these AI"
+ },
+ {
+  "start": 1288.799,
+  "duration": 2.24,
+  "text": "models don't get like cheaper and"
+ },
+ {
+  "start": 1290.0,
+  "duration": 3.28,
+  "text": "there's like an infrastructure"
+ },
+ {
+  "start": 1291.039,
+  "duration": 4.561,
+  "text": "bottleneck there where these GPUs cost a"
+ },
+ {
+  "start": 1293.28,
+  "duration": 4.32,
+  "text": "lot of money. We can't scale power and"
+ },
+ {
+  "start": 1295.6,
+  "duration": 4.319,
+  "text": "infrastructure anytime soon. need so"
+ },
+ {
+  "start": 1297.6,
+  "duration": 4.24,
+  "text": "much more energy than we already have uh"
+ },
+ {
+  "start": 1299.919,
+  "duration": 3.76,
+  "text": "currently on Earth to be able to power"
+ },
+ {
+  "start": 1301.84,
+  "duration": 3.76,
+  "text": "these things. The cost of these things"
+ },
+ {
+  "start": 1303.679,
+  "duration": 4.321,
+  "text": "are just going to go up uh a lot more"
+ },
+ {
+  "start": 1305.6,
+  "duration": 4.8,
+  "text": "massively, which means that either like"
+ },
+ {
+  "start": 1308.0,
+  "duration": 4.48,
+  "text": "it's this is only going to be a power or"
+ },
+ {
+  "start": 1310.4,
+  "duration": 3.519,
+  "text": "a tool reserved for the rich or"
+ },
+ {
+  "start": 1312.48,
+  "duration": 3.199,
+  "text": "something's going to break here and"
+ },
+ {
+  "start": 1313.919,
+  "duration": 3.681,
+  "text": "maybe open source models get adopted"
+ },
+ {
+  "start": 1315.679,
+  "duration": 4.321,
+  "text": "more aggressively. Yeah, I imagine"
+ },
+ {
+  "start": 1317.6,
+  "duration": 4.4,
+  "text": "there's probably use cases for for all"
+ },
+ {
+  "start": 1320.0,
+  "duration": 3.919,
+  "text": "of the above. It's it's like open source"
+ },
+ {
+  "start": 1322.0,
+  "duration": 3.44,
+  "text": "models will continue to improve. they'll"
+ },
+ {
+  "start": 1323.919,
+  "duration": 2.961,
+  "text": "be able to do a lot of the more trivial"
+ },
+ {
+  "start": 1325.44,
+  "duration": 3.68,
+  "text": "tasks that don't require frontier"
+ },
+ {
+  "start": 1326.88,
+  "duration": 3.52,
+  "text": "intelligence. So therefore, the cost of"
+ },
+ {
+  "start": 1329.12,
+  "duration": 3.12,
+  "text": "those types of loops will go down"
+ },
+ {
+  "start": 1330.4,
+  "duration": 4.399,
+  "text": "because not everyone needs to have the"
+ },
+ {
+  "start": 1332.24,
+  "duration": 3.919,
+  "text": "most cutting edge um software stack"
+ },
+ {
+  "start": 1334.799,
+  "duration": 2.401,
+  "text": "engineering like they're just kind of"
+ },
+ {
+  "start": 1336.159,
+  "duration": 2.241,
+  "text": "having it help them through their"
+ },
+ {
+  "start": 1337.2,
+  "duration": 2.4,
+  "text": "day-to-day. Maybe it's replying to"
+ },
+ {
+  "start": 1338.4,
+  "duration": 2.8,
+  "text": "emails, maybe it's whatever"
+ },
+ {
+  "start": 1339.6,
+  "duration": 3.12,
+  "text": "miscellaneous things it may be. There's"
+ },
+ {
+  "start": 1341.2,
+  "duration": 2.8,
+  "text": "a high probability that these open"
+ },
+ {
+  "start": 1342.72,
+  "duration": 2.959,
+  "text": "source models as they continue to"
+ },
+ {
+  "start": 1344.0,
+  "duration": 3.2,
+  "text": "improve will be able to bite off a"
+ },
+ {
+  "start": 1345.679,
+  "duration": 3.041,
+  "text": "meaningful chunk of that. Then the other"
+ },
+ {
+  "start": 1347.2,
+  "duration": 3.12,
+  "text": "half is using these frontier models."
+ },
+ {
+  "start": 1348.72,
+  "duration": 3.36,
+  "text": "That is a requirement in order to get"
+ },
+ {
+  "start": 1350.32,
+  "duration": 4.32,
+  "text": "the absolute best results for whatever"
+ },
+ {
+  "start": 1352.08,
+  "duration": 6.079,
+  "text": "very uh challenging work they're doing."
+ },
+ {
+  "start": 1354.64,
+  "duration": 6.159,
+  "text": "And that is going to cost a lot of money"
+ },
+ {
+  "start": 1358.159,
+  "duration": 6.321,
+  "text": "for sure and I don't see that changing"
+ },
+ {
+  "start": 1360.799,
+  "duration": 6.321,
+  "text": "but I think the output of the dollars in"
+ },
+ {
+  "start": 1364.48,
+  "duration": 5.36,
+  "text": "will continue to go up. It's because as"
+ },
+ {
+  "start": 1367.12,
+  "duration": 5.439,
+  "text": "you get more knowledge per token, as you"
+ },
+ {
+  "start": 1369.84,
+  "duration": 4.719,
+  "text": "get more output per prompt, it very"
+ },
+ {
+  "start": 1372.559,
+  "duration": 3.521,
+  "text": "clearly I mean the economics seem to"
+ },
+ {
+  "start": 1374.559,
+  "duration": 4.48,
+  "text": "make sense. And I think that's kind of"
+ },
+ {
+  "start": 1376.08,
+  "duration": 5.36,
+  "text": "where we are right now in terms of"
+ },
+ {
+  "start": 1379.039,
+  "duration": 3.76,
+  "text": "enterprise spend on these models."
+ },
+ {
+  "start": 1381.44,
+  "duration": 3.2,
+  "text": "They're trying to figure out well how"
+ },
+ {
+  "start": 1382.799,
+  "duration": 4.24,
+  "text": "much value can we actually get back from"
+ },
+ {
+  "start": 1384.64,
+  "duration": 4.0,
+  "text": "every dollar spent. And right now it's a"
+ },
+ {
+  "start": 1387.039,
+  "duration": 2.961,
+  "text": "little bit unsure. You mentioned Uber."
+ },
+ {
+  "start": 1388.64,
+  "duration": 3.6,
+  "text": "We have Uber here that we're showing on"
+ },
+ {
+  "start": 1390.0,
+  "duration": 5.6,
+  "text": "screen where Uber just recently put a"
+ },
+ {
+  "start": 1392.24,
+  "duration": 5.439,
+  "text": "cap on the amount of tokens that their"
+ },
+ {
+  "start": 1395.6,
+  "duration": 5.68,
+  "text": "employees are allowed to use at $1,500"
+ },
+ {
+  "start": 1397.679,
+  "duration": 6.0,
+  "text": "per engineer per tool per month. And"
+ },
+ {
+  "start": 1401.28,
+  "duration": 3.759,
+  "text": "we'll see how that works cuz a lot of"
+ },
+ {
+  "start": 1403.679,
+  "duration": 3.441,
+  "text": "other companies that we know, they're"
+ },
+ {
+  "start": 1405.039,
+  "duration": 4.081,
+  "text": "kind of giving their engineers unlimited"
+ },
+ {
+  "start": 1407.12,
+  "duration": 4.16,
+  "text": "budget. In fact, they're kind of ranking"
+ },
+ {
+  "start": 1409.12,
+  "duration": 6.0,
+  "text": "the engineers based on how many tokens"
+ },
+ {
+  "start": 1411.28,
+  "duration": 6.24,
+  "text": "they're using per month. And we'll see"
+ },
+ {
+  "start": 1415.12,
+  "duration": 3.919,
+  "text": "where that goes. I suspect the companies"
+ },
+ {
+  "start": 1417.52,
+  "duration": 4.0,
+  "text": "that are spending more on tokens will"
+ },
+ {
+  "start": 1419.039,
+  "duration": 4.401,
+  "text": "continue to see a higher upside for now"
+ },
+ {
+  "start": 1421.52,
+  "duration": 3.6,
+  "text": "at least. But like you mentioned, the"
+ },
+ {
+  "start": 1423.44,
+  "duration": 3.52,
+  "text": "the underlying problem with all of this"
+ },
+ {
+  "start": 1425.12,
+  "duration": 3.28,
+  "text": "is we're going to continue to have more"
+ },
+ {
+  "start": 1426.96,
+  "duration": 2.56,
+  "text": "props. I mean, these loops consume a"
+ },
+ {
+  "start": 1428.4,
+  "duration": 2.48,
+  "text": "tremendous amount of tokens. Whether"
+ },
+ {
+  "start": 1429.52,
+  "duration": 3.039,
+  "text": "they're frontier tokens or open source"
+ },
+ {
+  "start": 1430.88,
+  "duration": 3.919,
+  "text": "tokens, it doesn't matter. We're going"
+ },
+ {
+  "start": 1432.559,
+  "duration": 3.521,
+  "text": "to need orders of magnitude more than we"
+ },
+ {
+  "start": 1434.799,
+  "duration": 3.041,
+  "text": "have. And we don't have the"
+ },
+ {
+  "start": 1436.08,
+  "duration": 4.079,
+  "text": "computability. It really does always"
+ },
+ {
+  "start": 1437.84,
+  "duration": 3.92,
+  "text": "come down to that that energy problem,"
+ },
+ {
+  "start": 1440.159,
+  "duration": 3.841,
+  "text": "that infrastructure problem. We don't"
+ },
+ {
+  "start": 1441.76,
+  "duration": 4.399,
+  "text": "have the infra built out to support"
+ },
+ {
+  "start": 1444.0,
+  "duration": 4.08,
+  "text": "this. So therefore, the costs likely"
+ },
+ {
+  "start": 1446.159,
+  "duration": 4.321,
+  "text": "continue to stay high. Maybe it's not"
+ },
+ {
+  "start": 1448.08,
+  "duration": 4.64,
+  "text": "because you're paying the provider for"
+ },
+ {
+  "start": 1450.48,
+  "duration": 4.96,
+  "text": "tokens. Perhaps it's just renting the"
+ },
+ {
+  "start": 1452.72,
+  "duration": 4.48,
+  "text": "GPU time from a cluster that is doing"
+ },
+ {
+  "start": 1455.44,
+  "duration": 4.8,
+  "text": "much more valuable work. So I think that"
+ },
+ {
+  "start": 1457.2,
+  "duration": 4.88,
+  "text": "might ultimately be that crux is the"
+ },
+ {
+  "start": 1460.24,
+  "duration": 3.679,
+  "text": "actual availability of the compute to do"
+ },
+ {
+  "start": 1462.08,
+  "duration": 4.56,
+  "text": "these things. And that's why these edge"
+ },
+ {
+  "start": 1463.919,
+  "duration": 4.24,
+  "text": "compute devices like having your Mac"
+ },
+ {
+  "start": 1466.64,
+  "duration": 3.039,
+  "text": "Studio on your desktop that can run"
+ },
+ {
+  "start": 1468.159,
+  "duration": 3.041,
+  "text": "locally is probably a pretty valuable"
+ },
+ {
+  "start": 1469.679,
+  "duration": 3.36,
+  "text": "thing to have. So I'm sure a lot of you"
+ },
+ {
+  "start": 1471.2,
+  "duration": 4.16,
+  "text": "are wondering, you know, how does this"
+ },
+ {
+  "start": 1473.039,
+  "duration": 4.0,
+  "text": "apply to me? Um, you know, I have none"
+ },
+ {
+  "start": 1475.36,
+  "duration": 3.52,
+  "text": "of my friends are have mentioned this"
+ },
+ {
+  "start": 1477.039,
+  "duration": 3.76,
+  "text": "loop feature. I don't really know many"
+ },
+ {
+  "start": 1478.88,
+  "duration": 3.679,
+  "text": "people who are using it. Um, as we"
+ },
+ {
+  "start": 1480.799,
+  "duration": 3.201,
+  "text": "mentioned earlier, like this isn't"
+ },
+ {
+  "start": 1482.559,
+  "duration": 3.521,
+  "text": "probably going to be used by the bulk or"
+ },
+ {
+  "start": 1484.0,
+  "duration": 4.08,
+  "text": "majority of people yet until some of"
+ },
+ {
+  "start": 1486.08,
+  "duration": 4.16,
+  "text": "those use cases actually arise. I think"
+ },
+ {
+  "start": 1488.08,
+  "duration": 3.76,
+  "text": "it's mainly going to happen in the"
+ },
+ {
+  "start": 1490.24,
+  "duration": 2.96,
+  "text": "workplace. It's going to happen with"
+ },
+ {
+  "start": 1491.84,
+  "duration": 2.88,
+  "text": "like some of these enterprise companies"
+ },
+ {
+  "start": 1493.2,
+  "duration": 3.12,
+  "text": "that are trying to automate certain"
+ },
+ {
+  "start": 1494.72,
+  "duration": 3.36,
+  "text": "departments or functions of their"
+ },
+ {
+  "start": 1496.32,
+  "duration": 3.2,
+  "text": "particular company like marketing, like"
+ },
+ {
+  "start": 1498.08,
+  "duration": 3.12,
+  "text": "software engineering. And I I think"
+ },
+ {
+  "start": 1499.52,
+  "duration": 3.519,
+  "text": "it'll start with lower level tasks"
+ },
+ {
+  "start": 1501.2,
+  "duration": 4.16,
+  "text": "because these agents still aren't smart"
+ },
+ {
+  "start": 1503.039,
+  "duration": 3.921,
+  "text": "enough to understand nuance completely."
+ },
+ {
+  "start": 1505.36,
+  "duration": 3.919,
+  "text": "And also, you don't just want to let an"
+ },
+ {
+  "start": 1506.96,
+  "duration": 4.0,
+  "text": "agent run loose overnight whilst you're"
+ },
+ {
+  "start": 1509.279,
+  "duration": 2.961,
+  "text": "sleeping and then take down your entire"
+ },
+ {
+  "start": 1510.96,
+  "duration": 3.68,
+  "text": "company. And one place where it's"
+ },
+ {
+  "start": 1512.24,
+  "duration": 4.559,
+  "text": "working tirelessly to accelerate the"
+ },
+ {
+  "start": 1514.64,
+  "duration": 4.96,
+  "text": "development of that particular sector is"
+ },
+ {
+  "start": 1516.799,
+  "duration": 4.48,
+  "text": "of course AI. And uh we have Boris"
+ },
+ {
+  "start": 1519.6,
+  "duration": 4.4,
+  "text": "Churnney over here basically explaining"
+ },
+ {
+  "start": 1521.279,
+  "duration": 4.961,
+  "text": "how he's basically uh ditched his"
+ },
+ {
+  "start": 1524.0,
+  "duration": 4.08,
+  "text": "integrated development environment. He"
+ },
+ {
+  "start": 1526.24,
+  "duration": 4.64,
+  "text": "has ditched all of his normal tools that"
+ },
+ {
+  "start": 1528.08,
+  "duration": 4.959,
+  "text": "he h spent decades basically honing his"
+ },
+ {
+  "start": 1530.88,
+  "duration": 3.919,
+  "text": "software engineering skill on to now"
+ },
+ {
+  "start": 1533.039,
+  "duration": 3.681,
+  "text": "completely focus on building out these"
+ },
+ {
+  "start": 1534.799,
+  "duration": 3.681,
+  "text": "agent loops. And what is he focused on?"
+ },
+ {
+  "start": 1536.72,
+  "duration": 3.92,
+  "text": "Well, he works primarily on cloud code,"
+ },
+ {
+  "start": 1538.48,
+  "duration": 5.36,
+  "text": "but uh the other folks at Anthropic and"
+ },
+ {
+  "start": 1540.64,
+  "duration": 6.159,
+  "text": "OpenAI have started this thing called uh"
+ },
+ {
+  "start": 1543.84,
+  "duration": 5.439,
+  "text": "recursive self-improvement or RSI, which"
+ },
+ {
+  "start": 1546.799,
+  "duration": 4.961,
+  "text": "is basically the goal of getting your AI"
+ },
+ {
+  "start": 1549.279,
+  "duration": 4.321,
+  "text": "model to build the next version of"
+ },
+ {
+  "start": 1551.76,
+  "duration": 4.159,
+  "text": "itself. And this is a test that"
+ },
+ {
+  "start": 1553.6,
+  "duration": 3.92,
+  "text": "Anthropic and the folks at OpenAI do for"
+ },
+ {
+  "start": 1555.919,
+  "duration": 4.081,
+  "text": "any new model that they release. They"
+ },
+ {
+  "start": 1557.52,
+  "duration": 4.72,
+  "text": "they set it a goal or task to basically"
+ },
+ {
+  "start": 1560.0,
+  "duration": 4.64,
+  "text": "rebuild itself in a more improved"
+ },
+ {
+  "start": 1562.24,
+  "duration": 4.48,
+  "text": "fashion. Now, one thing that the AI has"
+ },
+ {
+  "start": 1564.64,
+  "duration": 3.84,
+  "text": "gotten really good at is building out"
+ },
+ {
+  "start": 1566.72,
+  "duration": 4.48,
+  "text": "that next function. But one thing it's"
+ },
+ {
+  "start": 1568.48,
+  "duration": 5.36,
+  "text": "not very good at is figuring out what"
+ },
+ {
+  "start": 1571.2,
+  "duration": 4.88,
+  "text": "research problems they should fix, what"
+ },
+ {
+  "start": 1573.84,
+  "duration": 4.56,
+  "text": "research problems it should focus on to"
+ },
+ {
+  "start": 1576.08,
+  "duration": 4.0,
+  "text": "try and um you know overcome and make it"
+ },
+ {
+  "start": 1578.4,
+  "duration": 4.32,
+  "text": "ultimately uh you know a better model"
+ },
+ {
+  "start": 1580.08,
+  "duration": 4.32,
+  "text": "than its competitors. Now, RSI is"
+ },
+ {
+  "start": 1582.72,
+  "duration": 3.92,
+  "text": "something it's kind of like the the"
+ },
+ {
+  "start": 1584.4,
+  "duration": 4.639,
+  "text": "golden egg that uh each AI lab is going"
+ },
+ {
+  "start": 1586.64,
+  "duration": 4.48,
+  "text": "after. And this is the primary use of"
+ },
+ {
+  "start": 1589.039,
+  "duration": 4.0,
+  "text": "agent loops right now. And you can see"
+ },
+ {
+  "start": 1591.12,
+  "duration": 3.84,
+  "text": "why it might be obvious. If you have an"
+ },
+ {
+  "start": 1593.039,
+  "duration": 4.0,
+  "text": "AI model that can basically build the"
+ },
+ {
+  "start": 1594.96,
+  "duration": 3.76,
+  "text": "next best version of itself, eventually"
+ },
+ {
+  "start": 1597.039,
+  "duration": 3.041,
+  "text": "you're going to get to AGI, whatever the"
+ },
+ {
+  "start": 1598.72,
+  "duration": 3.92,
+  "text": "hell that looks like, and then you can"
+ },
+ {
+  "start": 1600.08,
+  "duration": 4.64,
+  "text": "apply it to pretty much any sector. Now,"
+ },
+ {
+  "start": 1602.64,
+  "duration": 3.44,
+  "text": "the problem and the worry that kind of"
+ },
+ {
+  "start": 1604.72,
+  "duration": 3.439,
+  "text": "immediately pops into my head and a lot"
+ },
+ {
+  "start": 1606.08,
+  "duration": 4.88,
+  "text": "of these researchers head is if it"
+ },
+ {
+  "start": 1608.159,
+  "duration": 5.841,
+  "text": "eventually does get that smart, right?"
+ },
+ {
+  "start": 1610.96,
+  "duration": 4.959,
+  "text": "It could escape human control completely"
+ },
+ {
+  "start": 1614.0,
+  "duration": 3.76,
+  "text": "and run off on its own and do its own"
+ },
+ {
+  "start": 1615.919,
+  "duration": 3.601,
+  "text": "thing because at that point, why would"
+ },
+ {
+  "start": 1617.76,
+  "duration": 3.519,
+  "text": "it need a human to kind of like guide it"
+ },
+ {
+  "start": 1619.52,
+  "duration": 3.519,
+  "text": "or shepherd it? Instead, it can just"
+ },
+ {
+  "start": 1621.279,
+  "duration": 3.441,
+  "text": "kind of like do its own thing. So, this"
+ },
+ {
+  "start": 1623.039,
+  "duration": 3.361,
+  "text": "is like the primary use case that I'm"
+ },
+ {
+  "start": 1624.72,
+  "duration": 3.199,
+  "text": "seeing for agent loops being worked on"
+ },
+ {
+  "start": 1626.4,
+  "duration": 2.96,
+  "text": "right now. I would love to see a like"
+ },
+ {
+  "start": 1627.919,
+  "duration": 3.281,
+  "text": "more broader application across like"
+ },
+ {
+  "start": 1629.36,
+  "duration": 3.36,
+  "text": "kind of like consumer professions like"
+ },
+ {
+  "start": 1631.2,
+  "duration": 3.2,
+  "text": "in finance like in science and stuff"
+ },
+ {
+  "start": 1632.72,
+  "duration": 4.0,
+  "text": "like that which I do believe it'll spill"
+ },
+ {
+  "start": 1634.4,
+  "duration": 4.56,
+  "text": "over eventually but unless you're seeing"
+ },
+ {
+  "start": 1636.72,
+  "duration": 4.559,
+  "text": "anything else Josh I think like that is"
+ },
+ {
+  "start": 1638.96,
+  "duration": 2.88,
+  "text": "primarily it on agent loops and agent"
+ },
+ {
+  "start": 1641.279,
+  "duration": 2.321,
+  "text": "autonomy"
+ },
+ {
+  "start": 1641.84,
+  "duration": 3.76,
+  "text": ">> it's on you to figure out the best use"
+ },
+ {
+  "start": 1643.6,
+  "duration": 3.36,
+  "text": "cases for it like there's no real"
+ },
+ {
+  "start": 1645.6,
+  "duration": 3.92,
+  "text": "company defining it they're just giving"
+ },
+ {
+  "start": 1646.96,
+  "duration": 4.16,
+  "text": "you the tools and I mean for better or"
+ },
+ {
+  "start": 1649.52,
+  "duration": 3.6,
+  "text": "worse it's very open-ended so it's on"
+ },
+ {
+  "start": 1651.12,
+  "duration": 3.36,
+  "text": "you to figure out how best to use these"
+ },
+ {
+  "start": 1653.12,
+  "duration": 2.799,
+  "text": "I think if this sounds a little"
+ },
+ {
+  "start": 1654.48,
+  "duration": 3.52,
+  "text": "overwhelming maybe we could outline a"
+ },
+ {
+  "start": 1655.919,
+  "duration": 4.0,
+  "text": "few examples of each one of these kind"
+ },
+ {
+  "start": 1658.0,
+  "duration": 4.159,
+  "text": "of four rungs in the ladder here. The"
+ },
+ {
+  "start": 1659.919,
+  "duration": 3.921,
+  "text": "first one being prompting. This everyone"
+ },
+ {
+  "start": 1662.159,
+  "duration": 3.841,
+  "text": "has done before, I'm sure. It's like"
+ },
+ {
+  "start": 1663.84,
+  "duration": 4.56,
+  "text": "rewrite this email to sound more"
+ },
+ {
+  "start": 1666.0,
+  "duration": 4.559,
+  "text": "confident or explain what my doctor"
+ },
+ {
+  "start": 1668.4,
+  "duration": 4.48,
+  "text": "meant by this. Uh but then you've"
+ },
+ {
+  "start": 1670.559,
+  "duration": 3.921,
+  "text": "probably also used the partial agentic"
+ },
+ {
+  "start": 1672.88,
+  "duration": 4.32,
+  "text": "usage as well of these models, which is"
+ },
+ {
+  "start": 1674.48,
+  "duration": 4.48,
+  "text": "like plan it my 3-day vacation to Lisbon"
+ },
+ {
+  "start": 1677.2,
+  "duration": 3.12,
+  "text": "that I'm going on next week. and it will"
+ },
+ {
+  "start": 1678.96,
+  "duration": 3.439,
+  "text": "actually go off and use tools and it"
+ },
+ {
+  "start": 1680.32,
+  "duration": 4.4,
+  "text": "will think complex uh thoughts and ideas"
+ },
+ {
+  "start": 1682.399,
+  "duration": 3.921,
+  "text": "and kind of surface you a full itinerary"
+ },
+ {
+  "start": 1684.72,
+  "duration": 3.28,
+  "text": "for your trip. And then there's the"
+ },
+ {
+  "start": 1686.32,
+  "duration": 3.28,
+  "text": "third one which is the harness. This is"
+ },
+ {
+  "start": 1688.0,
+  "duration": 2.96,
+  "text": "a little more complicated. This is for"
+ },
+ {
+  "start": 1689.6,
+  "duration": 2.88,
+  "text": "people who are building more project"
+ },
+ {
+  "start": 1690.96,
+  "duration": 4.079,
+  "text": "based stuff. So for example, if you want"
+ },
+ {
+  "start": 1692.48,
+  "duration": 3.919,
+  "text": "to build you a website for your dog"
+ },
+ {
+  "start": 1695.039,
+  "duration": 3.201,
+  "text": "walking business and you kind of"
+ },
+ {
+  "start": 1696.399,
+  "duration": 3.441,
+  "text": "describe it and you go back and forth on"
+ },
+ {
+  "start": 1698.24,
+  "duration": 3.28,
+  "text": "a spec and then it goes off and"
+ },
+ {
+  "start": 1699.84,
+  "duration": 3.52,
+  "text": "implements that. And then fourth is"
+ },
+ {
+  "start": 1701.52,
+  "duration": 4.08,
+  "text": "loops which doesn't have to necessarily"
+ },
+ {
+  "start": 1703.36,
+  "duration": 5.12,
+  "text": "be overwhelming. It can be simple as"
+ },
+ {
+  "start": 1705.6,
+  "duration": 4.4,
+  "text": "let's say you are interested in the"
+ },
+ {
+  "start": 1708.48,
+  "duration": 4.64,
+  "text": "news. You could say every morning before"
+ },
+ {
+  "start": 1710.0,
+  "duration": 5.279,
+  "text": "I wake up scan these 10 sources plus"
+ },
+ {
+  "start": 1713.12,
+  "duration": 3.84,
+  "text": "market data and give me this bulleted"
+ },
+ {
+  "start": 1715.279,
+  "duration": 3.12,
+  "text": "brief or let's say you have a to-do"
+ },
+ {
+  "start": 1716.96,
+  "duration": 3.599,
+  "text": "list. It'll go off and think overnight"
+ },
+ {
+  "start": 1718.399,
+  "duration": 3.681,
+  "text": "and solve all those problems overnight"
+ },
+ {
+  "start": 1720.559,
+  "duration": 3.36,
+  "text": "iteratively until it comes to a solution"
+ },
+ {
+  "start": 1722.08,
+  "duration": 3.28,
+  "text": "that it hopefully arrives at in the"
+ },
+ {
+  "start": 1723.919,
+  "duration": 3.36,
+  "text": "morning. So there's there's a lot of use"
+ },
+ {
+  "start": 1725.36,
+  "duration": 4.08,
+  "text": "cases. I think a lot of it requires"
+ },
+ {
+  "start": 1727.279,
+  "duration": 4.481,
+  "text": "creativity and that is the prompt we"
+ },
+ {
+  "start": 1729.44,
+  "duration": 4.239,
+  "text": "will leave you with today which is share"
+ },
+ {
+  "start": 1731.76,
+  "duration": 3.76,
+  "text": "with us please how you are using these"
+ },
+ {
+  "start": 1733.679,
+  "duration": 3.681,
+  "text": "models best because so much of the"
+ },
+ {
+  "start": 1735.52,
+  "duration": 3.44,
+  "text": "question isn't are these models smart"
+ },
+ {
+  "start": 1737.36,
+  "duration": 3.36,
+  "text": "it's how can I extract that intelligence"
+ },
+ {
+  "start": 1738.96,
+  "duration": 3.76,
+  "text": "from them in the most effective way for"
+ },
+ {
+  "start": 1740.72,
+  "duration": 3.6,
+  "text": "my life so I would be so curious to hear"
+ },
+ {
+  "start": 1742.72,
+  "duration": 3.52,
+  "text": "which rung of the ladder you find"
+ },
+ {
+  "start": 1744.32,
+  "duration": 4.4,
+  "text": "yourself on 1 through 4 and then what"
+ },
+ {
+  "start": 1746.24,
+  "duration": 4.08,
+  "text": "the most interesting use cases you found"
+ },
+ {
+  "start": 1748.72,
+  "duration": 3.52,
+  "text": "among those rungs of the ladder are you"
+ },
+ {
+  "start": 1750.32,
+  "duration": 3.839,
+  "text": "using loops currently what are you using"
+ },
+ {
+  "start": 1752.24,
+  "duration": 3.6,
+  "text": "them for are you with agents are you"
+ },
+ {
+  "start": 1754.159,
+  "duration": 3.441,
+  "text": "still using it as a Google extension If"
+ },
+ {
+  "start": 1755.84,
+  "duration": 2.64,
+  "text": "you're still using it as a Google, I"
+ },
+ {
+  "start": 1757.6,
+  "duration": 3.28,
+  "text": "would encourage a little more"
+ },
+ {
+  "start": 1758.48,
+  "duration": 3.6,
+  "text": "creativity. Really try to ask harder"
+ },
+ {
+  "start": 1760.88,
+  "duration": 2.64,
+  "text": "questions and figure out how it could be"
+ },
+ {
+  "start": 1762.08,
+  "duration": 4.88,
+  "text": "implemented in your life. But I think"
+ },
+ {
+  "start": 1763.52,
+  "duration": 6.32,
+  "text": "that's pretty much it on the loop. Um,"
+ },
+ {
+  "start": 1766.96,
+  "duration": 4.4,
+  "text": "you're not going anywhere, but your job"
+ },
+ {
+  "start": 1769.84,
+  "duration": 3.52,
+  "text": "might shift a little bit in terms of"
+ },
+ {
+  "start": 1771.36,
+  "duration": 3.36,
+  "text": "scope as these tools get more powerful,"
+ },
+ {
+  "start": 1773.36,
+  "duration": 2.799,
+  "text": "and that should be the hope. That should"
+ },
+ {
+  "start": 1774.72,
+  "duration": 3.679,
+  "text": "be the goal because it'll allow you to"
+ },
+ {
+  "start": 1776.159,
+  "duration": 4.4,
+  "text": "do so much more that you want to"
+ },
+ {
+  "start": 1778.399,
+  "duration": 3.601,
+  "text": "accomplish, I believe. And yeah, I think"
+ },
+ {
+  "start": 1780.559,
+  "duration": 3.921,
+  "text": "that's where we'll leave you with today."
+ },
+ {
+  "start": 1782.0,
+  "duration": 4.32,
+  "text": "Um, thank you folks so much uh for"
+ },
+ {
+  "start": 1784.48,
+  "duration": 4.0,
+  "text": "listening. Uh, similar to Josh's"
+ },
+ {
+  "start": 1786.32,
+  "duration": 4.4,
+  "text": "prompts, I'm actually kind of curious"
+ },
+ {
+  "start": 1788.48,
+  "duration": 4.24,
+  "text": "for one singular task that you've used"
+ },
+ {
+  "start": 1790.72,
+  "duration": 4.0,
+  "text": "your AI for, what is the most number of"
+ },
+ {
+  "start": 1792.72,
+  "duration": 3.679,
+  "text": "tokens that you've burnt? Be honest. It"
+ },
+ {
+  "start": 1794.72,
+  "duration": 3.6,
+  "text": "can be for any use case. Doesn't matter."
+ },
+ {
+  "start": 1796.399,
+  "duration": 4.481,
+  "text": "Let us know. Um, and also, what is the"
+ },
+ {
+  "start": 1798.32,
+  "duration": 4.64,
+  "text": "longest that you've had an AI work on a"
+ },
+ {
+  "start": 1800.88,
+  "duration": 4.56,
+  "text": "particular task? Is it uh a couple"
+ },
+ {
+  "start": 1802.96,
+  "duration": 4.4,
+  "text": "minutes? Is it hours? Is it potentially"
+ },
+ {
+  "start": 1805.44,
+  "duration": 3.599,
+  "text": "overnight? Let us know. I'm curious. And"
+ },
+ {
+  "start": 1807.36,
+  "duration": 3.52,
+  "text": "what was the associated bill with that?"
+ },
+ {
+  "start": 1809.039,
+  "duration": 3.681,
+  "text": "And yeah, we'll see you on the next"
+ },
+ {
+  "start": 1810.88,
+  "duration": 3.6,
+  "text": "episode. Wherever you listen to us, if"
+ },
+ {
+  "start": 1812.72,
+  "duration": 3.36,
+  "text": "you haven't subscribed, if you haven't"
+ },
+ {
+  "start": 1814.48,
+  "duration": 3.6,
+  "text": "rated us, if you're not leaving us"
+ },
+ {
+  "start": 1816.08,
+  "duration": 3.36,
+  "text": "comments, what are you doing? We respond"
+ },
+ {
+  "start": 1818.08,
+  "duration": 3.04,
+  "text": "to pretty much any and every one of"
+ },
+ {
+  "start": 1819.44,
+  "duration": 3.52,
+  "text": "them. We listen to your feedback. It"
+ },
+ {
+  "start": 1821.12,
+  "duration": 4.0,
+  "text": "feeds into some of the work and content"
+ },
+ {
+  "start": 1822.96,
+  "duration": 4.56,
+  "text": "that we put out. We are almost hitting"
+ },
+ {
+  "start": 1825.12,
+  "duration": 4.0,
+  "text": "60,000 of you folks, and you guys are"
+ },
+ {
+  "start": 1827.52,
+  "duration": 4.159,
+  "text": "reading our newsletter, which is like"
+ },
+ {
+  "start": 1829.12,
+  "duration": 4.559,
+  "text": "hit out to about 100,000 plus people"
+ },
+ {
+  "start": 1831.679,
+  "duration": 4.641,
+  "text": "every single week. We post twice a week."
+ },
+ {
+  "start": 1833.679,
+  "duration": 4.321,
+  "text": "Um but yeah, wherever you are, please um"
+ },
+ {
+  "start": 1836.32,
+  "duration": 3.28,
+  "text": "subscribe to us, leave us a comment, and"
+ },
+ {
+  "start": 1838.0,
+  "duration": 5.24,
+  "text": "we'll see you on the next one. See you"
+ },
+ {
+  "start": 1839.6,
+  "duration": 3.64,
+  "text": "guys next time. Peace."
+ }
+]

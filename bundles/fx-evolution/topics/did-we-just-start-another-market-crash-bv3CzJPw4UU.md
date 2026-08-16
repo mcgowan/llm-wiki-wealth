@@ -57,3 +57,4 @@ The channel says it is not time to panic: this was a Magnificent 7 sell-off, not
 - [2026 Is Getting Crazy...](/topics/2026-is-getting-crazy-9JVgJU3WzAM.md) — continuation — same-day gap-down tests the 6,800 put wall just flagged
 - [The Biggest Stocks In The World Turn Bearish?](/topics/the-biggest-stocks-in-the-world-turn-bearish-ASa0ipePcW4.md) — outcome — Mag 7 trendline break ends in double-digit drawdowns
 - [Wall Streets Biggest Bear Is Back…](/topics/wall-streets-biggest-bear-is-back-IMT3ReHmM3g.md) — follow-up — Burry's January caution becomes outright semiconductor shorts
+- [The Great Rotation of 2026](../../theses/topics/the-great-rotation-2026.md) — synthesis — this episode is a source for the thesis

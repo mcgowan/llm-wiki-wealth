@@ -1,6 +1,7 @@
 # Wiki Update Log
 
 ## 2026-08-15
+* **Update**: Added reciprocal links from 25 episodes into the six theses-bundle topics.
 * **Update**: Curated all 113 draft topics from the 2026 channel backfill to stable (synthesized bodies with per-claim footnotes, topical tags) via 12 parallel curation passes.
 * **Update**: Cross-linked the full bundle with 327 related-topic edges (reciprocal, with stated relationships), including links into the theses bundle; every topic now has related links.
 * **Creation**: Downloaded transcript [We Have Not Seen This Since June 2008…](/references/we-have-not-seen-this-since-june-2008-zoHFAMPJU-I.md).

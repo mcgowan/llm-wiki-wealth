@@ -1,0 +1,1817 @@
+[
+ {
+  "start": 0.0,
+  "duration": 4.88,
+  "text": "is the first time that AI can perceive,"
+ },
+ {
+  "start": 2.4,
+  "duration": 4.08,
+  "text": "it can reason, but it can also do work."
+ },
+ {
+  "start": 4.88,
+  "duration": 2.96,
+  "text": ">> We obviously want all of the brilliant"
+ },
+ {
+  "start": 6.48,
+  "duration": 1.88,
+  "text": "things that these AI [music] systems can"
+ },
+ {
+  "start": 7.84,
+  "duration": 1.8,
+  "text": "do."
+ },
+ {
+  "start": 8.36,
+  "duration": 3.12,
+  "text": ">> I would say to the people who are"
+ },
+ {
+  "start": 9.64,
+  "duration": 2.76,
+  "text": "worried about losing their jobs to AI to"
+ },
+ {
+  "start": 11.48,
+  "duration": 2.275,
+  "text": "learn AI."
+ },
+ {
+  "start": 12.4,
+  "duration": 3.12,
+  "text": ">> You need a lot of chips to be able"
+ },
+ {
+  "start": 13.755,
+  "duration": 3.645,
+  "text": "[music] to experiment on new ideas."
+ },
+ {
+  "start": 15.52,
+  "duration": 3.72,
+  "text": ">> You're not going to lose your jobs to"
+ },
+ {
+  "start": 17.4,
+  "duration": 6.24,
+  "text": "AI. You're going to lose your job to"
+ },
+ {
+  "start": 19.24,
+  "duration": 4.4,
+  "text": "somebody who learn AI better than you."
+ },
+ {
+  "start": 23.72,
+  "duration": 5.8,
+  "text": ">> On May the 20th, Jensen Huang's video"
+ },
+ {
+  "start": 26.92,
+  "duration": 5.4,
+  "text": "reported $82 billion"
+ },
+ {
+  "start": 29.52,
+  "duration": 5.04,
+  "text": "in quarterly revenue. And on that same"
+ },
+ {
+  "start": 32.32,
+  "duration": 5.0,
+  "text": "earnings call, he said that generative"
+ },
+ {
+  "start": 34.56,
+  "duration": 5.88,
+  "text": "AI has arrived. Now, you might think"
+ },
+ {
+  "start": 37.32,
+  "duration": 6.92,
+  "text": "about that as a chip CEO doing what chip"
+ },
+ {
+  "start": 40.44,
+  "duration": 5.8,
+  "text": "CEOs do best on earnings calls. But when"
+ },
+ {
+  "start": 44.24,
+  "duration": 4.84,
+  "text": "you lay it next to every product Sam"
+ },
+ {
+  "start": 46.24,
+  "duration": 5.32,
+  "text": "Altman has built in the 6 months before"
+ },
+ {
+  "start": 49.08,
+  "duration": 5.16,
+  "text": "that call, it starts looking like two"
+ },
+ {
+  "start": 51.56,
+  "duration": 5.36,
+  "text": "organizations that arrived at the same"
+ },
+ {
+  "start": 54.24,
+  "duration": 4.12,
+  "text": "convergence point at the same time. I"
+ },
+ {
+  "start": 56.92,
+  "duration": 3.88,
+  "text": "want to take you through the specific"
+ },
+ {
+  "start": 58.36,
+  "duration": 5.56,
+  "text": "hardware reasons that supports Jensen's"
+ },
+ {
+  "start": 60.8,
+  "duration": 5.4,
+  "text": "statement and what Sam Altman has built,"
+ },
+ {
+  "start": 63.92,
+  "duration": 4.36,
+  "text": "which also confirms it. And what the"
+ },
+ {
+  "start": 66.2,
+  "duration": 4.68,
+  "text": "actual displacement pattern looks like"
+ },
+ {
+  "start": 68.28,
+  "duration": 5.12,
+  "text": "for the workflows that sit in the"
+ },
+ {
+  "start": 70.88,
+  "duration": 5.32,
+  "text": "crosshairs. The actual mechanics of this"
+ },
+ {
+  "start": 73.4,
+  "duration": 6.6,
+  "text": "comes down to a specific reason why GPU"
+ },
+ {
+  "start": 76.2,
+  "duration": 6.6,
+  "text": "that runs FP4 inference at 15 petaflops"
+ },
+ {
+  "start": 80.0,
+  "duration": 4.4,
+  "text": "changes what Sam Altman can sell and"
+ },
+ {
+  "start": 82.8,
+  "duration": 3.76,
+  "text": "what that means for every white-collar"
+ },
+ {
+  "start": 84.4,
+  "duration": 4.88,
+  "text": "job that currently involves managing a"
+ },
+ {
+  "start": 86.56,
+  "duration": 5.84,
+  "text": "workflow, approving a transaction, or"
+ },
+ {
+  "start": 89.28,
+  "duration": 5.04,
+  "text": "turning data into a decision. Jensen's"
+ },
+ {
+  "start": 92.4,
+  "duration": 3.96,
+  "text": "exact quote, \"We built ahead of this"
+ },
+ {
+  "start": 94.32,
+  "duration": 6.24,
+  "text": "moment so that when a generative AI"
+ },
+ {
+  "start": 96.36,
+  "duration": 6.96,
+  "text": "arrives, Nvidia would be ready. It has"
+ },
+ {
+  "start": 100.56,
+  "duration": 6.08,
+  "text": "arrived.\" Jensen also added this, \"AI"
+ },
+ {
+  "start": 103.32,
+  "duration": 5.52,
+  "text": "can now do productive and valuable work."
+ },
+ {
+  "start": 106.64,
+  "duration": 5.44,
+  "text": "Tokens are now profitable.\""
+ },
+ {
+  "start": 108.84,
+  "duration": 6.36,
+  "text": ">> Instead of humans using tools,"
+ },
+ {
+  "start": 112.08,
+  "duration": 3.52,
+  "text": "it's now agents using tools. And agents"
+ },
+ {
+  "start": 115.2,
+  "duration": 2.72,
+  "text": ">> That's right."
+ },
+ {
+  "start": 115.6,
+  "duration": 3.92,
+  "text": ">> you were talking about earlier on stage,"
+ },
+ {
+  "start": 117.92,
+  "duration": 4.08,
+  "text": "that we're going to have we have a"
+ },
+ {
+  "start": 119.52,
+  "duration": 4.36,
+  "text": "billion people, we'll have hundreds of"
+ },
+ {
+  "start": 122.0,
+  "duration": 4.4,
+  "text": "billions of agents."
+ },
+ {
+  "start": 123.88,
+  "duration": 4.12,
+  "text": "People use tools every now and then."
+ },
+ {
+  "start": 126.4,
+  "duration": 4.72,
+  "text": "Agents are going to use tools all the"
+ },
+ {
+  "start": 128.0,
+  "duration": 4.44,
+  "text": "time, and agents use tools very quickly."
+ },
+ {
+  "start": 131.12,
+  "duration": 3.6,
+  "text": "And so, we're going to need a lot more"
+ },
+ {
+  "start": 132.44,
+  "duration": 5.4,
+  "text": "CPUs, and those CPUs are connected to"
+ },
+ {
+  "start": 134.72,
+  "duration": 5.44,
+  "text": "GPU brains so that the CPUs know how to"
+ },
+ {
+  "start": 137.84,
+  "duration": 4.24,
+  "text": "think, how to reason, how to plan, and"
+ },
+ {
+  "start": 140.16,
+  "duration": 3.16,
+  "text": "how to use those tools. And so, that's"
+ },
+ {
+  "start": 142.08,
+  "duration": 3.72,
+  "text": "basically how it works."
+ },
+ {
+  "start": 143.32,
+  "duration": 4.639,
+  "text": ">> Let me help out you skeptics first."
+ },
+ {
+  "start": 145.8,
+  "duration": 4.48,
+  "text": "Jensen Huang is one of the most gifted"
+ },
+ {
+  "start": 147.959,
+  "duration": 4.801,
+  "text": "product marketers alive. The man wears a"
+ },
+ {
+  "start": 150.28,
+  "duration": 4.92,
+  "text": "leather jacket to every event and turned"
+ },
+ {
+  "start": 152.76,
+  "duration": 5.24,
+  "text": "a gaming GPU company into the most"
+ },
+ {
+  "start": 155.2,
+  "duration": 4.84,
+  "text": "valuable semiconductor business in human"
+ },
+ {
+  "start": 158.0,
+  "duration": 4.92,
+  "text": "history. The most valuable business in"
+ },
+ {
+  "start": 160.04,
+  "duration": 4.64,
+  "text": "human history, I should say. Of course,"
+ },
+ {
+  "start": 162.92,
+  "duration": 4.36,
+  "text": "he's going to declare that his specific"
+ },
+ {
+  "start": 164.68,
+  "duration": 5.44,
+  "text": "technology is at an inflection point on"
+ },
+ {
+  "start": 167.28,
+  "duration": 3.72,
+  "text": "the curve, where he just reported $82"
+ },
+ {
+  "start": 170.12,
+  "duration": 3.88,
+  "text": "billion"
+ },
+ {
+  "start": 171.0,
+  "duration": 5.0,
+  "text": "in quarterly revenue. That is a victory"
+ },
+ {
+  "start": 174.0,
+  "duration": 4.6,
+  "text": "lap. You have to give it to him. The"
+ },
+ {
+  "start": 176.0,
+  "duration": 5.04,
+  "text": "agentic AI has arrived, can could be"
+ },
+ {
+  "start": 178.6,
+  "duration": 4.639,
+  "text": "read as, \"Our chips are getting more"
+ },
+ {
+  "start": 181.04,
+  "duration": 4.04,
+  "text": "demand. We need a narrative that"
+ },
+ {
+  "start": 183.239,
+  "duration": 4.801,
+  "text": "explains the demand without sounding"
+ },
+ {
+  "start": 185.08,
+  "duration": 5.84,
+  "text": "like just a model training hype again.\""
+ },
+ {
+  "start": 188.04,
+  "duration": 5.08,
+  "text": "And agentic AI is a cleaner story than"
+ },
+ {
+  "start": 190.92,
+  "duration": 4.36,
+  "text": "uh still training the same foundational"
+ },
+ {
+  "start": 193.12,
+  "duration": 3.76,
+  "text": "models we've been doing for the past few"
+ },
+ {
+  "start": 195.28,
+  "duration": 3.64,
+  "text": "years. In a moment, I want to walk"
+ },
+ {
+  "start": 196.88,
+  "duration": 4.52,
+  "text": "through the specific technical reason as"
+ },
+ {
+  "start": 198.92,
+  "duration": 4.36,
+  "text": "to why that take is wrong, because it"
+ },
+ {
+  "start": 201.4,
+  "duration": 4.6,
+  "text": "comes down to something precise about"
+ },
+ {
+  "start": 203.28,
+  "duration": 5.12,
+  "text": "what Blackwell Ultra was actually built"
+ },
+ {
+  "start": 206.0,
+  "duration": 4.48,
+  "text": "to do. But first, the SaaS companies"
+ },
+ {
+  "start": 208.4,
+  "duration": 3.8,
+  "text": "that are getting left behind in the AI"
+ },
+ {
+  "start": 210.48,
+  "duration": 3.4,
+  "text": "era are failing because they don't"
+ },
+ {
+  "start": 212.2,
+  "duration": 3.92,
+  "text": "understand the technology. They're"
+ },
+ {
+  "start": 213.88,
+  "duration": 4.68,
+  "text": "failing because nobody knows who they"
+ },
+ {
+  "start": 216.12,
+  "duration": 4.28,
+  "text": "are. The ones that win the next decade"
+ },
+ {
+  "start": 218.56,
+  "duration": 5.08,
+  "text": "are the ones founders already trust"
+ },
+ {
+  "start": 220.4,
+  "duration": 5.52,
+  "text": "before a demo ever happens. That's what"
+ },
+ {
+  "start": 223.64,
+  "duration": 4.36,
+  "text": "YouTube does. If you're running a B2B"
+ },
+ {
+  "start": 225.92,
+  "duration": 5.16,
+  "text": "SaaS company, you already know how"
+ },
+ {
+  "start": 228.0,
+  "duration": 5.6,
+  "text": "brutal the pipeline problem is. Outbound"
+ },
+ {
+  "start": 231.08,
+  "duration": 4.72,
+  "text": "is getting ignored, paid are getting"
+ },
+ {
+  "start": 233.6,
+  "duration": 5.24,
+  "text": "more expensive, and every sales call"
+ },
+ {
+  "start": 235.8,
+  "duration": 5.24,
+  "text": "starts from zero. YouTube completely"
+ },
+ {
+  "start": 238.84,
+  "duration": 4.08,
+  "text": "flips that. The people who book a demo"
+ },
+ {
+  "start": 241.04,
+  "duration": 3.92,
+  "text": "already understand your thinking, your"
+ },
+ {
+  "start": 242.92,
+  "duration": 5.24,
+  "text": "position, your worldview, and your"
+ },
+ {
+  "start": 244.96,
+  "duration": 5.16,
+  "text": "products. The trust is already there. My"
+ },
+ {
+  "start": 248.16,
+  "duration": 4.0,
+  "text": "team at DC Social Media runs the whole"
+ },
+ {
+  "start": 250.12,
+  "duration": 4.44,
+  "text": "YouTube operation for companies like"
+ },
+ {
+  "start": 252.16,
+  "duration": 4.32,
+  "text": "that end-to-end. Links in the"
+ },
+ {
+  "start": 254.56,
+  "duration": 5.44,
+  "text": "description below if you'd like more"
+ },
+ {
+  "start": 256.48,
+  "duration": 6.04,
+  "text": "info. Right, back to the technical case."
+ },
+ {
+  "start": 260.0,
+  "duration": 5.24,
+  "text": "The Blackwell Ultra, Nvidia's current"
+ },
+ {
+  "start": 262.52,
+  "duration": 5.32,
+  "text": "flagship generation chip, is optimized"
+ },
+ {
+  "start": 265.24,
+  "duration": 5.0,
+  "text": "for both training and inference, and"
+ },
+ {
+  "start": 267.84,
+  "duration": 5.68,
+  "text": "that matters. Training is what has been"
+ },
+ {
+  "start": 270.24,
+  "duration": 5.32,
+  "text": "happening from 2022 to 2025. You threw"
+ },
+ {
+  "start": 273.52,
+  "duration": 4.92,
+  "text": "billions of parameters at massive data"
+ },
+ {
+  "start": 275.56,
+  "duration": 6.56,
+  "text": "sets. You run them through expensive GPU"
+ },
+ {
+  "start": 278.44,
+  "duration": 5.56,
+  "text": "clusters. You get a model. Training is a"
+ },
+ {
+  "start": 282.12,
+  "duration": 3.92,
+  "text": "big cost center. Training is why"
+ },
+ {
+  "start": 284.0,
+  "duration": 4.52,
+  "text": "everyone has spent billions and had"
+ },
+ {
+  "start": 286.04,
+  "duration": 7.04,
+  "text": "nothing to show consumers for a few"
+ },
+ {
+  "start": 288.52,
+  "duration": 7.64,
+  "text": "years. FP4 inference is different. FP4,"
+ },
+ {
+  "start": 293.08,
+  "duration": 5.28,
+  "text": "that's 4-bit floating-point precision,"
+ },
+ {
+  "start": 296.16,
+  "duration": 4.64,
+  "text": "is a format designed for running already"
+ },
+ {
+  "start": 298.36,
+  "duration": 5.28,
+  "text": "trained models at high speed and low"
+ },
+ {
+  "start": 300.8,
+  "duration": 6.0,
+  "text": "cost. The Blackwell Ultra does 15"
+ },
+ {
+  "start": 303.64,
+  "duration": 5.04,
+  "text": "petaflops at FP4. It's built for"
+ },
+ {
+  "start": 306.8,
+  "duration": 4.32,
+  "text": "workloads where you have models that are"
+ },
+ {
+  "start": 308.68,
+  "duration": 5.72,
+  "text": "already trained and you need to run them"
+ },
+ {
+  "start": 311.12,
+  "duration": 6.16,
+  "text": "continuously at scale across thousands"
+ },
+ {
+  "start": 314.4,
+  "duration": 6.36,
+  "text": "of simultaneous requests. So, what makes"
+ },
+ {
+  "start": 317.28,
+  "duration": 5.12,
+  "text": "workloads look like that? Well, it's AI"
+ },
+ {
+  "start": 320.76,
+  "duration": 4.32,
+  "text": "agents."
+ },
+ {
+  "start": 322.4,
+  "duration": 5.72,
+  "text": "Like the early version of ChatGPT, is a"
+ },
+ {
+  "start": 325.08,
+  "duration": 5.16,
+  "text": "reactive system. A human types a prompt,"
+ },
+ {
+  "start": 328.12,
+  "duration": 4.48,
+  "text": "the model processes it, returns an"
+ },
+ {
+  "start": 330.24,
+  "duration": 4.84,
+  "text": "answer, and then sits idle until the"
+ },
+ {
+  "start": 332.6,
+  "duration": 5.36,
+  "text": "next human types something. The GPU is"
+ },
+ {
+  "start": 335.08,
+  "duration": 5.08,
+  "text": "running across maybe 10% of the whole"
+ },
+ {
+  "start": 337.96,
+  "duration": 4.8,
+  "text": "day. The rest of the time, nothing is"
+ },
+ {
+  "start": 340.16,
+  "duration": 4.84,
+  "text": "happening. An autonomous agent is a"
+ },
+ {
+  "start": 342.76,
+  "duration": 4.96,
+  "text": "completely different compute model. An"
+ },
+ {
+  "start": 345.0,
+  "duration": 4.52,
+  "text": "An is executing tasks continuously,"
+ },
+ {
+  "start": 347.72,
+  "duration": 4.4,
+  "text": "crawling data sources, chaining"
+ },
+ {
+  "start": 349.52,
+  "duration": 5.16,
+  "text": "decisions, calling APIs, and managing"
+ },
+ {
+  "start": 352.12,
+  "duration": 4.68,
+  "text": "pipelines without waiting for a human to"
+ },
+ {
+  "start": 354.68,
+  "duration": 4.44,
+  "text": "tell it to go. It doesn't sit there"
+ },
+ {
+  "start": 356.8,
+  "duration": 4.6,
+  "text": "idly, and at the scale Sam Altman is"
+ },
+ {
+  "start": 359.12,
+  "duration": 4.16,
+  "text": "describing, where enterprises deploy"
+ },
+ {
+  "start": 361.4,
+  "duration": 3.88,
+  "text": "hundreds or thousands of agents across"
+ },
+ {
+  "start": 363.28,
+  "duration": 5.4,
+  "text": "their workflows, you're not looking at a"
+ },
+ {
+  "start": 365.28,
+  "duration": 7.0,
+  "text": "10% GPU utilization. You're looking at"
+ },
+ {
+  "start": 368.68,
+  "duration": 5.2,
+  "text": "80 or 90%. The hardware is running full"
+ },
+ {
+  "start": 372.28,
+  "duration": 3.92,
+  "text": "tilt around the clock."
+ },
+ {
+  "start": 373.88,
+  "duration": 5.12,
+  "text": ">> The amount of computation necessary from"
+ },
+ {
+  "start": 376.2,
+  "duration": 5.52,
+  "text": "generative AI 2 years ago to now agentic"
+ },
+ {
+  "start": 379.0,
+  "duration": 5.24,
+  "text": "AI, it has gone up a thousand percent"
+ },
+ {
+  "start": 381.72,
+  "duration": 5.76,
+  "text": "because the AI now has to read a lot"
+ },
+ {
+  "start": 384.24,
+  "duration": 5.48,
+  "text": "more, use tools, reason, generate a lot"
+ },
+ {
+  "start": 387.48,
+  "duration": 4.6,
+  "text": "of tokens. Not only that, the amount of"
+ },
+ {
+  "start": 389.72,
+  "duration": 4.92,
+  "text": "use has gone up orders of magnitude"
+ },
+ {
+  "start": 392.08,
+  "duration": 5.4,
+  "text": "because now for the first time, AI is"
+ },
+ {
+  "start": 394.64,
+  "duration": 4.44,
+  "text": "doing work. It's doing useful work, and"
+ },
+ {
+  "start": 397.48,
+  "duration": 3.4,
+  "text": "the return on that investment for"
+ },
+ {
+  "start": 399.08,
+  "duration": 4.0,
+  "text": "software companies, for agentic"
+ },
+ {
+  "start": 400.88,
+  "duration": 4.32,
+  "text": "companies like ServiceNow, is completely"
+ },
+ {
+  "start": 403.08,
+  "duration": 2.96,
+  "text": "accretive. And so, that time has finally"
+ },
+ {
+  "start": 405.2,
+  "duration": 3.719,
+  "text": "arrived."
+ },
+ {
+  "start": 406.04,
+  "duration": 5.44,
+  "text": ">> That's why Jensen said tokens are now"
+ },
+ {
+  "start": 408.919,
+  "duration": 5.961,
+  "text": "profitable. Tokens, the unit of output"
+ },
+ {
+  "start": 411.48,
+  "duration": 5.24,
+  "text": "an LLM, a large language model produces,"
+ },
+ {
+  "start": 414.88,
+  "duration": 4.0,
+  "text": "were expensive to generate and hard to"
+ },
+ {
+  "start": 416.72,
+  "duration": 5.32,
+  "text": "monetize when humans were the only ones"
+ },
+ {
+  "start": 418.88,
+  "duration": 6.0,
+  "text": "consuming them because humans are slow"
+ },
+ {
+  "start": 422.04,
+  "duration": 5.08,
+  "text": "and they sleep and they take weekends,"
+ },
+ {
+  "start": 424.88,
+  "duration": 4.36,
+  "text": "whereas agents don't sleep or take"
+ },
+ {
+  "start": 427.12,
+  "duration": 4.48,
+  "text": "weekends. They generate tokens"
+ },
+ {
+  "start": 429.24,
+  "duration": 5.679,
+  "text": "continuously. The economics of running a"
+ },
+ {
+  "start": 431.6,
+  "duration": 5.2,
+  "text": "GPU cluster flip entirely when the thing"
+ },
+ {
+  "start": 434.919,
+  "duration": 4.161,
+  "text": "consuming your compute is a software"
+ },
+ {
+  "start": 436.8,
+  "duration": 4.44,
+  "text": "process rather than a human attention"
+ },
+ {
+  "start": 439.08,
+  "duration": 4.0,
+  "text": "span. Blackwell Ultra is designed for"
+ },
+ {
+  "start": 441.24,
+  "duration": 4.44,
+  "text": "the inference workload profiles that"
+ },
+ {
+  "start": 443.08,
+  "duration": 4.52,
+  "text": "autonomous agents produce. Jensen has"
+ },
+ {
+  "start": 445.68,
+  "duration": 4.84,
+  "text": "been building ahead of a specific"
+ },
+ {
+  "start": 447.6,
+  "duration": 5.6,
+  "text": "transition from conversational AI to"
+ },
+ {
+  "start": 450.52,
+  "duration": 4.76,
+  "text": "operational AI. And that is where Sam"
+ },
+ {
+  "start": 453.2,
+  "duration": 4.0,
+  "text": "Altman enters the chat. Sam has been"
+ },
+ {
+  "start": 455.28,
+  "duration": 4.96,
+  "text": "making a specific set of moves for the"
+ },
+ {
+  "start": 457.2,
+  "duration": 5.12,
+  "text": "past 6 months that only makes sense in"
+ },
+ {
+  "start": 460.24,
+  "duration": 4.72,
+  "text": "this context. He hired Peter"
+ },
+ {
+  "start": 462.32,
+  "duration": 5.08,
+  "text": "Steinberger, the founder of Open Claw,"
+ },
+ {
+  "start": 464.96,
+  "duration": 4.68,
+  "text": "to lead development of personal agents."
+ },
+ {
+  "start": 467.4,
+  "duration": 3.84,
+  "text": "He launched Agent Kit, a framework"
+ },
+ {
+  "start": 469.64,
+  "duration": 4.32,
+  "text": "designed to let businesses build"
+ },
+ {
+  "start": 471.24,
+  "duration": 4.68,
+  "text": "multi-agent workflows where multiple AI"
+ },
+ {
+  "start": 473.96,
+  "duration": 3.92,
+  "text": "systems coordinate with each other"
+ },
+ {
+  "start": 475.92,
+  "duration": 4.76,
+  "text": "autonomously. He launched an agent"
+ },
+ {
+  "start": 477.88,
+  "duration": 5.24,
+  "text": "builder and a connected registry, and he"
+ },
+ {
+  "start": 480.68,
+  "duration": 4.16,
+  "text": "said publicly, \"The future is going to"
+ },
+ {
+  "start": 483.12,
+  "duration": 3.32,
+  "text": "be multi-agent.\""
+ },
+ {
+  "start": 484.84,
+  "duration": 3.64,
+  "text": ">> Agent Kit is a complete set of building"
+ },
+ {
+  "start": 486.44,
+  "duration": 3.64,
+  "text": "blocks available in the OpenAI platform"
+ },
+ {
+  "start": 488.48,
+  "duration": 3.16,
+  "text": "designed to help you take agents from"
+ },
+ {
+  "start": 490.08,
+  "duration": 3.56,
+  "text": "prototype to production. It is"
+ },
+ {
+  "start": 491.64,
+  "duration": 4.2,
+  "text": "everything you need to build, deploy,"
+ },
+ {
+  "start": 493.64,
+  "duration": 4.279,
+  "text": "and optimize agentic workflows with way"
+ },
+ {
+  "start": 495.84,
+  "duration": 3.8,
+  "text": "less friction. Our hope is that everyone"
+ },
+ {
+  "start": 497.919,
+  "duration": 3.441,
+  "text": "from individual developers to large"
+ },
+ {
+  "start": 499.64,
+  "duration": 2.36,
+  "text": "enterprises will get a lot of value from"
+ },
+ {
+  "start": 501.36,
+  "duration": 2.559,
+  "text": "this."
+ },
+ {
+  "start": 502.0,
+  "duration": 3.96,
+  "text": ">> None of those product decisions make"
+ },
+ {
+  "start": 503.919,
+  "duration": 5.121,
+  "text": "sense for a company trying to be a"
+ },
+ {
+  "start": 505.96,
+  "duration": 6.24,
+  "text": "better chatbot. ChatGPT, the consumer"
+ },
+ {
+  "start": 509.04,
+  "duration": 4.52,
+  "text": "product, doesn't need Agent Kit. Those"
+ },
+ {
+  "start": 512.2,
+  "duration": 3.0,
+  "text": "are infrastructure products for"
+ },
+ {
+  "start": 513.56,
+  "duration": 4.68,
+  "text": "enterprises that want to deploy"
+ },
+ {
+  "start": 515.2,
+  "duration": 5.519,
+  "text": "autonomous systems at scale. Sam Altman"
+ },
+ {
+  "start": 518.24,
+  "duration": 4.88,
+  "text": "has been building a workforce deployment"
+ },
+ {
+  "start": 520.719,
+  "duration": 4.801,
+  "text": "platform. The workforce he's deploying"
+ },
+ {
+  "start": 523.12,
+  "duration": 3.84,
+  "text": "runs on Nvidia's inference hardware."
+ },
+ {
+  "start": 525.52,
+  "duration": 3.92,
+  "text": "What I want to walk through next is"
+ },
+ {
+  "start": 526.96,
+  "duration": 4.28,
+  "text": "where those product decisions land in"
+ },
+ {
+  "start": 529.44,
+  "duration": 3.84,
+  "text": "practice. Specifically, what an"
+ },
+ {
+  "start": 531.24,
+  "duration": 4.599,
+  "text": "enterprise workflow looks like once you"
+ },
+ {
+  "start": 533.28,
+  "duration": 4.96,
+  "text": "replace the human decision point with an"
+ },
+ {
+  "start": 535.839,
+  "duration": 4.841,
+  "text": "agent. The bit I keep finding with the"
+ },
+ {
+  "start": 538.24,
+  "duration": 4.64,
+  "text": "AI ecosystem is that it's genuinely hard"
+ },
+ {
+  "start": 540.68,
+  "duration": 5.159,
+  "text": "to track unless you understand the whole"
+ },
+ {
+  "start": 542.88,
+  "duration": 4.959,
+  "text": "AI stack and how it all fits together,"
+ },
+ {
+  "start": 545.839,
+  "duration": 4.401,
+  "text": "where the hardware sits relative to the"
+ },
+ {
+  "start": 547.839,
+  "duration": 4.841,
+  "text": "models, where the models sit relative to"
+ },
+ {
+  "start": 550.24,
+  "duration": 4.48,
+  "text": "the application layer, and why products"
+ },
+ {
+  "start": 552.68,
+  "duration": 3.84,
+  "text": "like Agent Kit mean something different"
+ },
+ {
+  "start": 554.72,
+  "duration": 4.48,
+  "text": "depending on which layer you're looking"
+ },
+ {
+  "start": 556.52,
+  "duration": 5.44,
+  "text": "at it from. I built a course on exactly"
+ },
+ {
+  "start": 559.2,
+  "duration": 5.44,
+  "text": "this. It's called The AI Landscape, a"
+ },
+ {
+  "start": 561.96,
+  "duration": 4.879,
+  "text": "clear guide to key players. It takes you"
+ },
+ {
+  "start": 564.64,
+  "duration": 3.8,
+  "text": "through the full stack from the chips to"
+ },
+ {
+  "start": 566.839,
+  "duration": 4.041,
+  "text": "the infrastructure that runs them,"
+ },
+ {
+  "start": 568.44,
+  "duration": 4.32,
+  "text": "through the frontier models like GPT,"
+ },
+ {
+  "start": 570.88,
+  "duration": 3.72,
+  "text": "and Claude, and Gemini, to the software"
+ },
+ {
+  "start": 572.76,
+  "duration": 4.48,
+  "text": "platforms and the applications that"
+ },
+ {
+  "start": 574.6,
+  "duration": 5.72,
+  "text": "being built on top. It covers things"
+ },
+ {
+  "start": 577.24,
+  "duration": 5.48,
+  "text": "like TSMC, ASML, the semiconductor"
+ },
+ {
+  "start": 580.32,
+  "duration": 4.6,
+  "text": "supply chain, all of it. If you want to"
+ },
+ {
+  "start": 582.72,
+  "duration": 4.32,
+  "text": "understand how all of this connects,"
+ },
+ {
+  "start": 584.92,
+  "duration": 4.52,
+  "text": "then the course is worth taking a look"
+ },
+ {
+  "start": 587.04,
+  "duration": 4.8,
+  "text": "at. The link's in the description below."
+ },
+ {
+  "start": 589.44,
+  "duration": 4.24,
+  "text": "Right, so back to what enterprise"
+ },
+ {
+  "start": 591.84,
+  "duration": 4.88,
+  "text": "actually looks like when you swap the"
+ },
+ {
+  "start": 593.68,
+  "duration": 5.6,
+  "text": "human out of the loop. Take a mid-size"
+ },
+ {
+  "start": 596.72,
+  "duration": 5.08,
+  "text": "enterprise. A finance team processes"
+ },
+ {
+  "start": 599.28,
+  "duration": 5.76,
+  "text": "transactional approvals, and a data team"
+ },
+ {
+  "start": 601.8,
+  "duration": 5.04,
+  "text": "manages ingestion pipelines. A research"
+ },
+ {
+  "start": 605.04,
+  "duration": 4.52,
+  "text": "function synthesizes market"
+ },
+ {
+  "start": 606.84,
+  "duration": 4.8,
+  "text": "intelligence. Today, those are jobs."
+ },
+ {
+  "start": 609.56,
+  "duration": 4.36,
+  "text": "Human beings doing cognitive tasks on"
+ },
+ {
+  "start": 611.64,
+  "duration": 4.4,
+  "text": "some schedule with overhead from"
+ },
+ {
+  "start": 613.92,
+  "duration": 4.76,
+  "text": "meetings and errors and the occasional"
+ },
+ {
+  "start": 616.04,
+  "duration": 5.04,
+  "text": "vacation. What Solomon is selling is the"
+ },
+ {
+  "start": 618.68,
+  "duration": 4.96,
+  "text": "ability to replace those workflows with"
+ },
+ {
+  "start": 621.08,
+  "duration": 4.56,
+  "text": "agents. Not necessarily to replace every"
+ },
+ {
+  "start": 623.64,
+  "duration": 3.96,
+  "text": "human, though some of that could"
+ },
+ {
+  "start": 625.64,
+  "duration": 4.2,
+  "text": "potentially be coming, but to replace"
+ },
+ {
+  "start": 627.6,
+  "duration": 5.48,
+  "text": "the workflow itself with an autonomous"
+ },
+ {
+  "start": 629.84,
+  "duration": 5.16,
+  "text": "system that runs 24 hours a day, doesn't"
+ },
+ {
+  "start": 633.08,
+  "duration": 4.6,
+  "text": "need a manager, doesn't need to be"
+ },
+ {
+  "start": 635.0,
+  "duration": 5.52,
+  "text": "prompted, and chains together complex"
+ },
+ {
+  "start": 637.68,
+  "duration": 4.8,
+  "text": "multi-step tasks without any human in"
+ },
+ {
+  "start": 640.52,
+  "duration": 3.84,
+  "text": "the loop. For example, the transactional"
+ },
+ {
+  "start": 642.48,
+  "duration": 4.44,
+  "text": "approval agent checks the request"
+ },
+ {
+  "start": 644.36,
+  "duration": 5.0,
+  "text": "against policy, pulls any relevant"
+ },
+ {
+  "start": 646.92,
+  "duration": 5.4,
+  "text": "precedence, flags exceptions, routes"
+ },
+ {
+  "start": 649.36,
+  "duration": 4.8,
+  "text": "edge cases, and approves or rejects"
+ },
+ {
+  "start": 652.32,
+  "duration": 4.68,
+  "text": "completely autonomously. The data"
+ },
+ {
+  "start": 654.16,
+  "duration": 5.92,
+  "text": "pipeline agent will monitor ingestion,"
+ },
+ {
+  "start": 657.0,
+  "duration": 5.64,
+  "text": "detect any anomalies, and reroutes"
+ },
+ {
+  "start": 660.08,
+  "duration": 4.72,
+  "text": "around failures, and reports statuses."
+ },
+ {
+  "start": 662.64,
+  "duration": 5.12,
+  "text": "The research agent crawls sources"
+ },
+ {
+  "start": 664.8,
+  "duration": 5.84,
+  "text": "continuously, synthesizing findings, and"
+ },
+ {
+  "start": 667.76,
+  "duration": 5.52,
+  "text": "surfaces signals on a schedule it sets"
+ },
+ {
+  "start": 670.64,
+  "duration": 4.96,
+  "text": "based on what it's detecting. This is"
+ },
+ {
+  "start": 673.28,
+  "duration": 5.84,
+  "text": "what Agent Kit is designed to do right"
+ },
+ {
+  "start": 675.6,
+  "duration": 6.28,
+  "text": "now. But, the gap between an agentic AI"
+ },
+ {
+  "start": 679.12,
+  "duration": 4.56,
+  "text": "framework exists and enterprises"
+ },
+ {
+  "start": 681.88,
+  "duration": 4.72,
+  "text": "actually replacing meaningful head"
+ },
+ {
+  "start": 683.68,
+  "duration": 5.48,
+  "text": "counts with agents is enormous. Agents"
+ },
+ {
+  "start": 686.6,
+  "duration": 4.12,
+  "text": "still fail in production at uncountable"
+ },
+ {
+  "start": 689.16,
+  "duration": 3.8,
+  "text": "rates. The the"
+ },
+ {
+  "start": 690.72,
+  "duration": 4.36,
+  "text": "is partial, and the oversight"
+ },
+ {
+  "start": 692.96,
+  "duration": 4.0,
+  "text": "requirements are higher than a lot of"
+ },
+ {
+  "start": 695.08,
+  "duration": 3.84,
+  "text": "demos are suggesting at the moment. The"
+ },
+ {
+  "start": 696.96,
+  "duration": 4.44,
+  "text": "issue is if companies are deploying"
+ },
+ {
+  "start": 698.92,
+  "duration": 4.52,
+  "text": "agents without heavy monitoring and then"
+ },
+ {
+  "start": 701.4,
+  "duration": 4.96,
+  "text": "they catch a bad decision late, it could"
+ },
+ {
+  "start": 703.44,
+  "duration": 5.04,
+  "text": "lead to a very bad quarter or a bad"
+ },
+ {
+  "start": 706.36,
+  "duration": 5.28,
+  "text": "headline for that company. So then we"
+ },
+ {
+  "start": 708.48,
+  "duration": 5.08,
+  "text": "get to labor restructuring, the point"
+ },
+ {
+  "start": 711.64,
+  "duration": 4.52,
+  "text": "where you see measurable white collar"
+ },
+ {
+  "start": 713.56,
+  "duration": 4.56,
+  "text": "displacement in earnings reports and"
+ },
+ {
+  "start": 716.16,
+  "duration": 3.88,
+  "text": "unemployment data. Now whether that"
+ },
+ {
+  "start": 718.12,
+  "duration": 3.48,
+  "text": "happens or not in the future is"
+ },
+ {
+  "start": 720.04,
+  "duration": 3.8,
+  "text": "something we can all speculate, but I"
+ },
+ {
+  "start": 721.6,
+  "duration": 4.72,
+  "text": "don't think it's happening here in 2026"
+ },
+ {
+  "start": 723.84,
+  "duration": 4.84,
+  "text": "just yet. The technical conditions for"
+ },
+ {
+  "start": 726.32,
+  "duration": 4.92,
+  "text": "autonomous agents executing white collar"
+ },
+ {
+  "start": 728.68,
+  "duration": 4.36,
+  "text": "workflows now exists in a way they"
+ },
+ {
+  "start": 731.24,
+  "duration": 4.64,
+  "text": "didn't two years ago. Recent"
+ },
+ {
+  "start": 733.04,
+  "duration": 5.84,
+  "text": "capabilities is up, reliable multi-step"
+ },
+ {
+  "start": 735.88,
+  "duration": 6.52,
+  "text": "task execution is improving, tool use,"
+ },
+ {
+  "start": 738.88,
+  "duration": 6.28,
+  "text": "meaning an LLM calling external APIs and"
+ },
+ {
+  "start": 742.4,
+  "duration": 5.28,
+  "text": "taking actual actions is production"
+ },
+ {
+  "start": 745.16,
+  "duration": 4.92,
+  "text": "grade in a way it wasn't in 2023. The"
+ },
+ {
+  "start": 747.68,
+  "duration": 4.68,
+  "text": "hardware to run agents continuously at"
+ },
+ {
+  "start": 750.08,
+  "duration": 5.04,
+  "text": "competitive cost, well, Jensen has just"
+ },
+ {
+  "start": 752.36,
+  "duration": 4.76,
+  "text": "told you that is here. Jensen said"
+ },
+ {
+  "start": 755.12,
+  "duration": 3.84,
+  "text": "tokens are now profitable. It's him"
+ },
+ {
+  "start": 757.12,
+  "duration": 4.6,
+  "text": "saying that inference costs have crossed"
+ },
+ {
+  "start": 758.96,
+  "duration": 4.76,
+  "text": "a threshold. The cost of the computer to"
+ },
+ {
+  "start": 761.72,
+  "duration": 4.96,
+  "text": "run the agent has dropped below the"
+ },
+ {
+  "start": 763.72,
+  "duration": 5.119,
+  "text": "value the agent generates. So two things"
+ },
+ {
+  "start": 766.68,
+  "duration": 5.159,
+  "text": "can be true at once. Jensen's"
+ },
+ {
+  "start": 768.839,
+  "duration": 5.481,
+  "text": "declaration on May the 20th is on one"
+ },
+ {
+  "start": 771.839,
+  "duration": 4.321,
+  "text": "level an earnings call performance. The"
+ },
+ {
+  "start": 774.32,
+  "duration": 4.519,
+  "text": "man is selling chips, of course he's"
+ },
+ {
+  "start": 776.16,
+  "duration": 5.16,
+  "text": "going to say the transformational moment"
+ },
+ {
+  "start": 778.839,
+  "duration": 5.041,
+  "text": "has arrived. He sells the hardware that"
+ },
+ {
+  "start": 781.32,
+  "duration": 4.96,
+  "text": "the transformational moment runs on."
+ },
+ {
+  "start": 783.88,
+  "duration": 5.12,
+  "text": "Every financial incentive he has points"
+ },
+ {
+  "start": 786.28,
+  "duration": 5.2,
+  "text": "him towards maximum optimism about"
+ },
+ {
+  "start": 789.0,
+  "duration": 4.16,
+  "text": "agentic deployment. So what does this"
+ },
+ {
+  "start": 791.48,
+  "duration": 5.28,
+  "text": "mean for the person watching this who"
+ },
+ {
+  "start": 793.16,
+  "duration": 5.44,
+  "text": "isn't a chip investor or an AI CEO? The"
+ },
+ {
+  "start": 796.76,
+  "duration": 3.72,
+  "text": "displacement pattern for autonomous"
+ },
+ {
+  "start": 798.6,
+  "duration": 4.68,
+  "text": "agents is probably not going to look"
+ },
+ {
+  "start": 800.48,
+  "duration": 4.72,
+  "text": "like massive layoffs announced in press"
+ },
+ {
+  "start": 803.28,
+  "duration": 4.4,
+  "text": "releases. It's going to look like hiring"
+ },
+ {
+  "start": 805.2,
+  "duration": 4.84,
+  "text": "freezes, roles that disappear when the"
+ },
+ {
+  "start": 807.68,
+  "duration": 4.52,
+  "text": "person in them leaves, and the company"
+ },
+ {
+  "start": 810.04,
+  "duration": 4.36,
+  "text": "realizes the workflow is being handled"
+ },
+ {
+  "start": 812.2,
+  "duration": 5.04,
+  "text": "by something else. A harder pattern to"
+ },
+ {
+  "start": 814.4,
+  "duration": 5.12,
+  "text": "see in real time, and a harder thing to"
+ },
+ {
+  "start": 817.24,
+  "duration": 4.36,
+  "text": "organize against. The jobs that ages eat"
+ },
+ {
+  "start": 819.52,
+  "duration": 4.28,
+  "text": "first are not the ones with the most"
+ },
+ {
+  "start": 821.6,
+  "duration": 4.56,
+  "text": "visible value. They're the ones with the"
+ },
+ {
+  "start": 823.8,
+  "duration": 4.44,
+  "text": "most structured workflow. For example,"
+ },
+ {
+  "start": 826.16,
+  "duration": 4.44,
+  "text": "it's going to be report generation,"
+ },
+ {
+  "start": 828.24,
+  "duration": 4.8,
+  "text": "research synthesis, and regulatory"
+ },
+ {
+  "start": 830.6,
+  "duration": 5.24,
+  "text": "compliance monitoring. Work that appears"
+ },
+ {
+  "start": 833.04,
+  "duration": 4.84,
+  "text": "cognitive, but is repeatable, where the"
+ },
+ {
+  "start": 835.84,
+  "duration": 4.32,
+  "text": "variance day-to-day is low, and the"
+ },
+ {
+  "start": 837.88,
+  "duration": 4.96,
+  "text": "steps are predictable. That is a lot of"
+ },
+ {
+  "start": 840.16,
+  "duration": 4.96,
+  "text": "jobs. A staggering number of people work"
+ },
+ {
+  "start": 842.84,
+  "duration": 4.28,
+  "text": "in functions that fits that profile."
+ },
+ {
+  "start": 845.12,
+  "duration": 3.96,
+  "text": "Quick one, if this video has been useful"
+ },
+ {
+  "start": 847.12,
+  "duration": 4.04,
+  "text": "to you, the easiest way you can show"
+ },
+ {
+  "start": 849.08,
+  "duration": 4.84,
+  "text": "your appreciation and support the"
+ },
+ {
+  "start": 851.16,
+  "duration": 4.84,
+  "text": "channel is to subscribe. Most people"
+ },
+ {
+  "start": 853.92,
+  "duration": 3.72,
+  "text": "watching right now aren't, and that's"
+ },
+ {
+  "start": 856.0,
+  "duration": 5.28,
+  "text": "the one action that generally helps the"
+ },
+ {
+  "start": 857.64,
+  "duration": 3.64,
+  "text": "channel reach more people."
+ }
+]

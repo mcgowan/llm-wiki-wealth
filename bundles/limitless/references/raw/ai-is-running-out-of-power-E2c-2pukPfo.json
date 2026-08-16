@@ -1,0 +1,4857 @@
+[
+ {
+  "start": 0.24,
+  "duration": 4.64,
+  "text": "For 3 years, the AI trade has been one"
+ },
+ {
+  "start": 2.56,
+  "duration": 4.0,
+  "text": "simple idea. Buy the chips. [music]"
+ },
+ {
+  "start": 4.88,
+  "duration": 3.36,
+  "text": "Nvidia became the most valuable company"
+ },
+ {
+  "start": 6.56,
+  "duration": 3.265,
+  "text": "on Earth by making these chips, and"
+ },
+ {
+  "start": 8.24,
+  "duration": 3.279,
+  "text": "they've made countless of investors rich"
+ },
+ {
+  "start": 9.825,
+  "duration": 3.854,
+  "text": "[music] because of this. But this"
+ },
+ {
+  "start": 11.519,
+  "duration": 4.24,
+  "text": "investment thesis now has become"
+ },
+ {
+  "start": 13.679,
+  "duration": 3.281,
+  "text": "overcrowded. Not because AI is slowing"
+ },
+ {
+  "start": 15.759,
+  "duration": 3.201,
+  "text": "down, but because there's another"
+ },
+ {
+  "start": 16.96,
+  "duration": 4.479,
+  "text": "problem that has surfaced. No one can"
+ },
+ {
+  "start": 18.96,
+  "duration": 5.04,
+  "text": "turn these GPUs on. Trillions of dollars"
+ },
+ {
+  "start": 21.439,
+  "duration": 4.721,
+  "text": "being spent in AI and all these GPUs are"
+ },
+ {
+  "start": 24.0,
+  "duration": 4.56,
+  "text": "collecting dust [music] in data centers."
+ },
+ {
+  "start": 26.16,
+  "duration": 4.32,
+  "text": "the problem. Energy, electrical grids,"
+ },
+ {
+  "start": 28.56,
+  "duration": 3.679,
+  "text": "wiring, networking, the transformers,"
+ },
+ {
+  "start": 30.48,
+  "duration": 3.919,
+  "text": "the web of infrastructure that sits"
+ },
+ {
+  "start": 32.239,
+  "duration": 4.081,
+  "text": "around a GPU that allows it to keep"
+ },
+ {
+  "start": 34.399,
+  "duration": 4.561,
+  "text": "alive to talk to each other to transmit"
+ },
+ {
+  "start": 36.32,
+  "duration": 4.64,
+  "text": "pabytes of data between each other. This"
+ },
+ {
+  "start": 38.96,
+  "duration": 3.279,
+  "text": "is the next constraint that hasn't been"
+ },
+ {
+  "start": 40.96,
+  "duration": 3.439,
+  "text": "solved yet and where the majority of the"
+ },
+ {
+  "start": 42.239,
+  "duration": 4.32,
+  "text": "AI capital will eventually flow. Now,"
+ },
+ {
+  "start": 44.399,
+  "duration": 4.48,
+  "text": "there's four physical things that keep a"
+ },
+ {
+  "start": 46.559,
+  "duration": 4.241,
+  "text": "chip alive essentially. The power to run"
+ },
+ {
+  "start": 48.879,
+  "duration": 3.84,
+  "text": "it, the light to transmit all the data"
+ },
+ {
+  "start": 50.8,
+  "duration": 4.0,
+  "text": "between them, the silicon wiring between"
+ },
+ {
+  "start": 52.719,
+  "duration": 3.921,
+  "text": "them all, and then somewhere to rent it"
+ },
+ {
+  "start": 54.8,
+  "duration": 3.36,
+  "text": "all from. And almost nobody is really"
+ },
+ {
+  "start": 56.64,
+  "duration": 3.28,
+  "text": "talking about this. And on this episode,"
+ },
+ {
+  "start": 58.16,
+  "duration": 3.199,
+  "text": "we're going to unpack that specific"
+ },
+ {
+  "start": 59.92,
+  "duration": 3.439,
+  "text": "layer of the infrastructure stack, the"
+ },
+ {
+  "start": 61.359,
+  "duration": 3.76,
+  "text": "power layer, and why it's so important"
+ },
+ {
+  "start": 63.359,
+  "duration": 2.721,
+  "text": "going forwards in terms of capital."
+ },
+ {
+  "start": 65.119,
+  "duration": 2.0,
+  "text": "Yeah. And this may feel a little bit"
+ },
+ {
+  "start": 66.08,
+  "duration": 2.56,
+  "text": "different because we're always talking"
+ },
+ {
+  "start": 67.119,
+  "duration": 2.961,
+  "text": "about whose model is the smartest."
+ },
+ {
+  "start": 68.64,
+  "duration": 4.08,
+  "text": "That's the common conversation. But once"
+ },
+ {
+  "start": 70.08,
+  "duration": 5.92,
+  "text": "you strip away all that abstraction, a"
+ },
+ {
+  "start": 72.72,
+  "duration": 4.719,
+  "text": "token is really just what is output. And"
+ },
+ {
+  "start": 76.0,
+  "duration": 3.119,
+  "text": "that is just a series of electrons"
+ },
+ {
+  "start": 77.439,
+  "duration": 3.201,
+  "text": "flowing through chips, light flowing"
+ },
+ {
+  "start": 79.119,
+  "duration": 3.201,
+  "text": "through fiber, and then heat being"
+ },
+ {
+  "start": 80.64,
+  "duration": 3.6,
+  "text": "pulled out of the system. And all of"
+ },
+ {
+  "start": 82.32,
+  "duration": 4.4,
+  "text": "that requires a lot of energy and"
+ },
+ {
+  "start": 84.24,
+  "duration": 4.0,
+  "text": "electricity. Uh the money cycle that"
+ },
+ {
+  "start": 86.72,
+  "duration": 3.92,
+  "text": "we're going to talk about has kind of"
+ },
+ {
+  "start": 88.24,
+  "duration": 3.68,
+  "text": "flowed towards this direction as well. I"
+ },
+ {
+  "start": 90.64,
+  "duration": 3.36,
+  "text": "mean, everyone started with the crowded"
+ },
+ {
+  "start": 91.92,
+  "duration": 3.76,
+  "text": "GPU trade, then it flowed to the semis"
+ },
+ {
+  "start": 94.0,
+  "duration": 4.32,
+  "text": "that exist around them. Then it flowed"
+ },
+ {
+  "start": 95.68,
+  "duration": 5.36,
+  "text": "to the memory trade, and now it's kind"
+ },
+ {
+  "start": 98.32,
+  "duration": 5.28,
+  "text": "of moving over to the seemingly the the"
+ },
+ {
+  "start": 101.04,
+  "duration": 4.88,
+  "text": "endgame bottleneck, which is energy. I"
+ },
+ {
+  "start": 103.6,
+  "duration": 4.72,
+  "text": "mean, US data power center demand, I"
+ },
+ {
+  "start": 105.92,
+  "duration": 6.32,
+  "text": "think, is projected to roughly double 80"
+ },
+ {
+  "start": 108.32,
+  "duration": 5.651,
+  "text": "gawatt in 2026 to 150 by 2028. So, the"
+ },
+ {
+  "start": 112.24,
+  "duration": 3.44,
+  "text": "grid just not really built for that"
+ },
+ {
+  "start": 113.971,
+  "duration": 3.389,
+  "text": "[laughter] and there's no shortage of"
+ },
+ {
+  "start": 115.68,
+  "duration": 3.92,
+  "text": "demand for that. And when we think about"
+ },
+ {
+  "start": 117.36,
+  "duration": 5.2,
+  "text": "energy as an idea, even if you believe"
+ },
+ {
+  "start": 119.6,
+  "duration": 4.72,
+  "text": "that the AI bubble is towards the latter"
+ },
+ {
+  "start": 122.56,
+  "duration": 3.199,
+  "text": "end of it, energy is still something"
+ },
+ {
+  "start": 124.32,
+  "duration": 4.24,
+  "text": "that's not going away. We had energy"
+ },
+ {
+  "start": 125.759,
+  "duration": 4.961,
+  "text": "problems prior to the LLM becoming a big"
+ },
+ {
+  "start": 128.56,
+  "duration": 4.56,
+  "text": "deal to from the chat GPT moment. This"
+ },
+ {
+  "start": 130.72,
+  "duration": 4.64,
+  "text": "is just an extension and an exaggeration"
+ },
+ {
+  "start": 133.12,
+  "duration": 4.08,
+  "text": "on top of that and it creates a lot of"
+ },
+ {
+  "start": 135.36,
+  "duration": 4.08,
+  "text": "interesting opportunities in the"
+ },
+ {
+  "start": 137.2,
+  "duration": 4.72,
+  "text": "marketplace to actually participate in"
+ },
+ {
+  "start": 139.44,
+  "duration": 4.08,
+  "text": "this bottleneck that is now known as I"
+ },
+ {
+  "start": 141.92,
+  "duration": 3.12,
+  "text": "guess we call it the energy bottleneck."
+ },
+ {
+  "start": 143.52,
+  "duration": 3.12,
+  "text": ">> Yeah. And I think a lot of the reason"
+ },
+ {
+  "start": 145.04,
+  "duration": 3.76,
+  "text": "why people don't talk about this is"
+ },
+ {
+  "start": 146.64,
+  "duration": 4.64,
+  "text": "because it's sort of unsexy. You know"
+ },
+ {
+  "start": 148.8,
+  "duration": 4.0,
+  "text": "where not everyone is an electrical grid"
+ },
+ {
+  "start": 151.28,
+  "duration": 3.44,
+  "text": "expert. Not everyone knows how to"
+ },
+ {
+  "start": 152.8,
+  "duration": 3.68,
+  "text": "network wires between these complex"
+ },
+ {
+  "start": 154.72,
+  "duration": 3.519,
+  "text": "GPUs. I'm still trying to wrap my head"
+ },
+ {
+  "start": 156.48,
+  "duration": 3.039,
+  "text": "around the GPU itself, right? So like"
+ },
+ {
+  "start": 158.239,
+  "duration": 3.441,
+  "text": "the fact that like we're bringing in all"
+ },
+ {
+  "start": 159.519,
+  "duration": 5.041,
+  "text": "these other things, it's quite complex."
+ },
+ {
+  "start": 161.68,
+  "duration": 6.0,
+  "text": "Now if you were to look at a budget of"
+ },
+ {
+  "start": 164.56,
+  "duration": 5.12,
+  "text": "spending, right, for an AI lab or"
+ },
+ {
+  "start": 167.68,
+  "duration": 4.96,
+  "text": "someone that's setting up a data center,"
+ },
+ {
+  "start": 169.68,
+  "duration": 4.88,
+  "text": "only 10% of that budget gets allocated"
+ },
+ {
+  "start": 172.64,
+  "duration": 4.959,
+  "text": "to the power and infrastructure side of"
+ },
+ {
+  "start": 174.56,
+  "duration": 5.759,
+  "text": "things. The irony of it now is it's it's"
+ },
+ {
+  "start": 177.599,
+  "duration": 4.241,
+  "text": "going close to 100% of the bottleneck of"
+ },
+ {
+  "start": 180.319,
+  "duration": 3.2,
+  "text": "the entire thing. So even though it's"
+ },
+ {
+  "start": 181.84,
+  "duration": 3.44,
+  "text": "not the majority of the cost, still 90%"
+ },
+ {
+  "start": 183.519,
+  "duration": 3.281,
+  "text": "of the cost goes into the actual GPUs"
+ },
+ {
+  "start": 185.28,
+  "duration": 3.679,
+  "text": "itself. That's the most expensive stuff,"
+ },
+ {
+  "start": 186.8,
+  "duration": 5.12,
+  "text": "the memory and the silicon required to"
+ },
+ {
+  "start": 188.959,
+  "duration": 4.64,
+  "text": "build those GPUs. Only 10% is allocated"
+ },
+ {
+  "start": 191.92,
+  "duration": 4.0,
+  "text": "to power. But that is like the main"
+ },
+ {
+  "start": 193.599,
+  "duration": 5.121,
+  "text": "bottleneck that we're facing um today."
+ },
+ {
+  "start": 195.92,
+  "duration": 4.88,
+  "text": "Now the lead time if you are an AI lab,"
+ },
+ {
+  "start": 198.72,
+  "duration": 3.599,
+  "text": "you could be the richest most important"
+ },
+ {
+  "start": 200.8,
+  "duration": 3.28,
+  "text": "person on earth right now. If you want"
+ },
+ {
+  "start": 202.319,
+  "duration": 3.521,
+  "text": "to build a data center in the US, the"
+ },
+ {
+  "start": 204.08,
+  "duration": 5.04,
+  "text": "lead time to get the necessary power to"
+ },
+ {
+  "start": 205.84,
+  "duration": 5.52,
+  "text": "your GPUs is 5 years. And there are"
+ },
+ {
+  "start": 209.12,
+  "duration": 3.839,
+  "text": "different sectors within like the power"
+ },
+ {
+  "start": 211.36,
+  "duration": 2.64,
+  "text": "thing. It's not just the energy"
+ },
+ {
+  "start": 212.959,
+  "duration": 2.801,
+  "text": "infrastructure grid you need to get"
+ },
+ {
+  "start": 214.0,
+  "duration": 3.68,
+  "text": "access to. You need to get lead times"
+ },
+ {
+  "start": 215.76,
+  "duration": 3.759,
+  "text": "for wiring and to get transformers"
+ },
+ {
+  "start": 217.68,
+  "duration": 3.52,
+  "text": "designed, custommade, and delivered to"
+ },
+ {
+  "start": 219.519,
+  "duration": 3.601,
+  "text": "you. All of that takes a lot of time."
+ },
+ {
+  "start": 221.2,
+  "duration": 3.84,
+  "text": "And we're looking at basically like half"
+ },
+ {
+  "start": 223.12,
+  "duration": 4.479,
+  "text": "a decade. So, what we've seen a lot of"
+ },
+ {
+  "start": 225.04,
+  "duration": 5.119,
+  "text": "these AI labs start to do now is figure"
+ },
+ {
+  "start": 227.599,
+  "duration": 4.64,
+  "text": "out what alternatives they could"
+ },
+ {
+  "start": 230.159,
+  "duration": 4.561,
+  "text": "potentially procure to help them get"
+ },
+ {
+  "start": 232.239,
+  "duration": 6.401,
+  "text": "GPUs online. Now, you've all heard the"
+ },
+ {
+  "start": 234.72,
+  "duration": 5.599,
+  "text": "news of Meta, Amazon, Microsoft, and"
+ },
+ {
+  "start": 238.64,
+  "duration": 3.12,
+  "text": "Google spending trillions of dollars"
+ },
+ {
+  "start": 240.319,
+  "duration": 3.361,
+  "text": "this year alone. And I think it was"
+ },
+ {
+  "start": 241.76,
+  "duration": 3.119,
+  "text": "something along the lines of actually it"
+ },
+ {
+  "start": 243.68,
+  "duration": 2.4,
+  "text": "might have hit a trillion dollars for"
+ },
+ {
+  "start": 244.879,
+  "duration": 3.761,
+  "text": "this year, right? Because I think after"
+ },
+ {
+  "start": 246.08,
+  "duration": 4.879,
+  "text": "the lot last quarterly earnings they"
+ },
+ {
+  "start": 248.64,
+  "duration": 3.92,
+  "text": "like upped their budget. They haven't"
+ },
+ {
+  "start": 250.959,
+  "duration": 3.521,
+  "text": "set those data centers up. In fact,"
+ },
+ {
+  "start": 252.56,
+  "duration": 4.16,
+  "text": "there have been delays. Um Stargate from"
+ },
+ {
+  "start": 254.48,
+  "duration": 3.92,
+  "text": "OpenAI which said there was their"
+ },
+ {
+  "start": 256.72,
+  "duration": 3.6,
+  "text": "biggest project to kind of get compute"
+ },
+ {
+  "start": 258.4,
+  "duration": 3.679,
+  "text": "online has been delayed multiple times."
+ },
+ {
+  "start": 260.32,
+  "duration": 3.36,
+  "text": "And the point around this is because of"
+ },
+ {
+  "start": 262.079,
+  "duration": 3.921,
+  "text": "compute and not many people are talking"
+ },
+ {
+  "start": 263.68,
+  "duration": 3.76,
+  "text": "about this yet. So I think on today's"
+ },
+ {
+  "start": 266.0,
+  "duration": 2.639,
+  "text": "episode as we walk down this"
+ },
+ {
+  "start": 267.44,
+  "duration": 3.12,
+  "text": "infrastructure stack and we did a"
+ },
+ {
+  "start": 268.639,
+  "duration": 3.521,
+  "text": "previous episode before where we covered"
+ },
+ {
+  "start": 270.56,
+  "duration": 4.4,
+  "text": "all the layers of the AI infrastructure"
+ },
+ {
+  "start": 272.16,
+  "duration": 4.4,
+  "text": "stack we we we talked about going from"
+ },
+ {
+  "start": 274.96,
+  "duration": 3.44,
+  "text": "layer zero which is the model labs down"
+ },
+ {
+  "start": 276.56,
+  "duration": 4.56,
+  "text": "to layer 1 which was the hyperscalers"
+ },
+ {
+  "start": 278.4,
+  "duration": 4.48,
+  "text": "GPU semiconductors we didn't dig as much"
+ },
+ {
+  "start": 281.12,
+  "duration": 3.359,
+  "text": "into layer 5 which is the power and"
+ },
+ {
+  "start": 282.88,
+  "duration": 2.64,
+  "text": "infrastructure side of things and that's"
+ },
+ {
+  "start": 284.479,
+  "duration": 3.041,
+  "text": "what we're going to do today and we're"
+ },
+ {
+  "start": 285.52,
+  "duration": 4.48,
+  "text": "going to do it through the lens of four"
+ },
+ {
+  "start": 287.52,
+  "duration": 3.92,
+  "text": "specific companies starting with Bloom"
+ },
+ {
+  "start": 290.0,
+  "duration": 3.52,
+  "text": "Energy. Yeah. Yeah. And just before we"
+ },
+ {
+  "start": 291.44,
+  "duration": 3.68,
+  "text": "get into Bloom, there's one thing. Well,"
+ },
+ {
+  "start": 293.52,
+  "duration": 2.64,
+  "text": "one of the things is is I think there's"
+ },
+ {
+  "start": 295.12,
+  "duration": 2.079,
+  "text": "like these bottlenecks within"
+ },
+ {
+  "start": 296.16,
+  "duration": 3.68,
+  "text": "bottlenecks. You mentioned the lead"
+ },
+ {
+  "start": 297.199,
+  "duration": 4.72,
+  "text": "time, but also the actual infrastructure"
+ },
+ {
+  "start": 299.84,
+  "duration": 4.32,
+  "text": "is becoming much more demanding. Vera"
+ },
+ {
+  "start": 301.919,
+  "duration": 5.28,
+  "text": "Rubin, the new chips, I believe those"
+ },
+ {
+  "start": 304.16,
+  "duration": 5.599,
+  "text": "server racks take over 100 kow, which is"
+ },
+ {
+  "start": 307.199,
+  "duration": 4.0,
+  "text": "a 10x increase from what these companies"
+ },
+ {
+  "start": 309.759,
+  "duration": 3.681,
+  "text": "and these data centers were preparing"
+ },
+ {
+  "start": 311.199,
+  "duration": 4.241,
+  "text": "for. And then also before that, I want"
+ },
+ {
+  "start": 313.44,
+  "duration": 4.08,
+  "text": "to kind of loosely define the power for"
+ },
+ {
+  "start": 315.44,
+  "duration": 3.28,
+  "text": "people who are not familiar because"
+ },
+ {
+  "start": 317.52,
+  "duration": 3.04,
+  "text": "there's watts, there's watts hours,"
+ },
+ {
+  "start": 318.72,
+  "duration": 3.84,
+  "text": "there's gigawatts. Just like a brief 101"
+ },
+ {
+  "start": 320.56,
+  "duration": 4.0,
+  "text": "quickly on what everything is. A watt is"
+ },
+ {
+  "start": 322.56,
+  "duration": 4.4,
+  "text": "a rate. It's how fast these data centers"
+ },
+ {
+  "start": 324.56,
+  "duration": 4.079,
+  "text": "draw electricity. A watt hour is an"
+ },
+ {
+  "start": 326.96,
+  "duration": 3.76,
+  "text": "amount which is the total you drew. So a"
+ },
+ {
+  "start": 328.639,
+  "duration": 4.641,
+  "text": "gigawatt is a billion of those watts"
+ },
+ {
+  "start": 330.72,
+  "duration": 5.44,
+  "text": "drawn. One gawatt is equal to roughly"
+ },
+ {
+  "start": 333.28,
+  "duration": 5.919,
+  "text": "one large nuclear reactor or enough to"
+ },
+ {
+  "start": 336.16,
+  "duration": 4.8,
+  "text": "power 750 to a million US homes. So this"
+ },
+ {
+  "start": 339.199,
+  "duration": 2.961,
+  "text": "is a tremendous amount of data that"
+ },
+ {
+  "start": 340.96,
+  "duration": 2.48,
+  "text": "we're talking about or tremendous amount"
+ },
+ {
+  "start": 342.16,
+  "duration": 4.0,
+  "text": "of energy that we're talking about. And"
+ },
+ {
+  "start": 343.44,
+  "duration": 4.479,
+  "text": "these data centers are demanding tens to"
+ },
+ {
+  "start": 346.16,
+  "duration": 3.84,
+  "text": "hopefully soon hundreds of gigawatts."
+ },
+ {
+  "start": 347.919,
+  "duration": 4.241,
+  "text": "Now back to Bloom Energy. Bloom Energy"
+ },
+ {
+  "start": 350.0,
+  "duration": 4.56,
+  "text": "has a solution for this. It is solving"
+ },
+ {
+  "start": 352.16,
+  "duration": 3.84,
+  "text": "the most painful solution in AI, which"
+ },
+ {
+  "start": 354.56,
+  "duration": 3.44,
+  "text": "is this energy data source. They use"
+ },
+ {
+  "start": 356.0,
+  "duration": 4.0,
+  "text": "these kind of modular energy reactors"
+ },
+ {
+  "start": 358.0,
+  "duration": 4.16,
+  "text": "that allow them to allow these data"
+ },
+ {
+  "start": 360.0,
+  "duration": 3.759,
+  "text": "centers to remove themselves off of the"
+ },
+ {
+  "start": 362.16,
+  "duration": 3.599,
+  "text": "grid and generate a little bit more"
+ },
+ {
+  "start": 363.759,
+  "duration": 3.601,
+  "text": "energy closer to the data center. Yeah,"
+ },
+ {
+  "start": 365.759,
+  "duration": 4.241,
+  "text": "actually remember the first time I heard"
+ },
+ {
+  "start": 367.36,
+  "duration": 5.44,
+  "text": "about Bloom Energy at all was in Leopold"
+ },
+ {
+  "start": 370.0,
+  "duration": 4.72,
+  "text": "Ashen Brenner's 13 filings at the end of"
+ },
+ {
+  "start": 372.8,
+  "duration": 3.76,
+  "text": "last year. it was one of his uh biggest"
+ },
+ {
+  "start": 374.72,
+  "duration": 5.12,
+  "text": "positions and I think in his recent one"
+ },
+ {
+  "start": 376.56,
+  "duration": 5.359,
+  "text": "I think it makes up about 12.7% of his"
+ },
+ {
+  "start": 379.84,
+  "duration": 3.359,
+  "text": "entire portfolio. So he's very bullish"
+ },
+ {
+  "start": 381.919,
+  "duration": 3.681,
+  "text": "uh this particular company and the"
+ },
+ {
+  "start": 383.199,
+  "duration": 4.401,
+  "text": "reason why is um as I mentioned earlier"
+ },
+ {
+  "start": 385.6,
+  "duration": 4.319,
+  "text": "the lead times to getting power"
+ },
+ {
+  "start": 387.6,
+  "duration": 3.76,
+  "text": "generation on site for your data center"
+ },
+ {
+  "start": 389.919,
+  "duration": 4.161,
+  "text": "if you go through the old traditional"
+ },
+ {
+  "start": 391.36,
+  "duration": 6.08,
+  "text": "way is around half a decade. Bloom"
+ },
+ {
+  "start": 394.08,
+  "duration": 5.679,
+  "text": "Energy will reduce that down to 90 days."
+ },
+ {
+  "start": 397.44,
+  "duration": 4.24,
+  "text": "They have a product it's a gas turbine"
+ },
+ {
+  "start": 399.759,
+  "duration": 3.601,
+  "text": "which they can custom build and deliver"
+ },
+ {
+  "start": 401.68,
+  "duration": 3.44,
+  "text": "on site. they kind of like fly it in and"
+ },
+ {
+  "start": 403.36,
+  "duration": 3.839,
+  "text": "they reassemble it uh and it can"
+ },
+ {
+  "start": 405.12,
+  "duration": 4.32,
+  "text": "generate enough power for you to run"
+ },
+ {
+  "start": 407.199,
+  "duration": 3.601,
+  "text": "your GPUs. Now, obviously that's a very"
+ },
+ {
+  "start": 409.44,
+  "duration": 2.72,
+  "text": "attractive thing. A ton of companies"
+ },
+ {
+  "start": 410.8,
+  "duration": 3.36,
+  "text": "have signed contracts with them. Now,"
+ },
+ {
+  "start": 412.16,
+  "duration": 3.84,
+  "text": "the one caveat that I will say is they"
+ },
+ {
+  "start": 414.16,
+  "duration": 4.319,
+  "text": "haven't really delivered this at scale."
+ },
+ {
+  "start": 416.0,
+  "duration": 4.08,
+  "text": "Bloom Energy has yet to prove themselves"
+ },
+ {
+  "start": 418.479,
+  "duration": 3.921,
+  "text": "from a manufacturing capacity and"
+ },
+ {
+  "start": 420.08,
+  "duration": 4.08,
+  "text": "delivery capacity, but it is a company"
+ },
+ {
+  "start": 422.4,
+  "duration": 3.519,
+  "text": "that a lot of people like like to talk"
+ },
+ {
+  "start": 424.16,
+  "duration": 4.0,
+  "text": "about and and kind of like speak highly"
+ },
+ {
+  "start": 425.919,
+  "duration": 3.521,
+  "text": "of. Now, the revenue kind of speaks for"
+ },
+ {
+  "start": 428.16,
+  "duration": 2.479,
+  "text": "itself as well because obviously there's"
+ },
+ {
+  "start": 429.44,
+  "duration": 2.479,
+  "text": "a lot of lead time here. There's a lot"
+ },
+ {
+  "start": 430.639,
+  "duration": 3.441,
+  "text": "of demand here and as we mentioned that"
+ },
+ {
+  "start": 431.919,
+  "duration": 5.521,
+  "text": "money is going to flow down. As of Q1"
+ },
+ {
+  "start": 434.08,
+  "duration": 8.239,
+  "text": "2026 their revenue hit $750 million."
+ },
+ {
+  "start": 437.44,
+  "duration": 7.36,
+  "text": "That is up 130% of revenue yearoveryear"
+ },
+ {
+  "start": 442.319,
+  "duration": 4.32,
+  "text": "which is just like a crazy kind of"
+ },
+ {
+  "start": 444.8,
+  "duration": 4.48,
+  "text": "swing. And and of that they're making"
+ },
+ {
+  "start": 446.639,
+  "duration": 4.161,
+  "text": "around 70 million profit which isn't"
+ },
+ {
+  "start": 449.28,
+  "duration": 3.44,
+  "text": "large in the context of like some of"
+ },
+ {
+  "start": 450.8,
+  "duration": 4.0,
+  "text": "these uh big hyperscaling infrastructure"
+ },
+ {
+  "start": 452.72,
+  "duration": 4.479,
+  "text": "companies but for a relatively small"
+ },
+ {
+  "start": 454.8,
+  "duration": 5.92,
+  "text": "company um this is pretty impressive. Um"
+ },
+ {
+  "start": 457.199,
+  "duration": 6.0,
+  "text": "and Oracle is powering its 2.4 4 gawatt"
+ },
+ {
+  "start": 460.72,
+  "duration": 3.759,
+  "text": "data center primarily using Bloom"
+ },
+ {
+  "start": 463.199,
+  "duration": 3.44,
+  "text": "Energy. So they've signed some pretty"
+ },
+ {
+  "start": 464.479,
+  "duration": 3.84,
+  "text": "major contracts as well. So Bloom Energy"
+ },
+ {
+  "start": 466.639,
+  "duration": 3.201,
+  "text": "is one of these companies and there's"
+ },
+ {
+  "start": 468.319,
+  "duration": 2.961,
+  "text": "various different versions of this where"
+ },
+ {
+  "start": 469.84,
+  "duration": 2.88,
+  "text": "it's not just gas turbines, it's maybe"
+ },
+ {
+  "start": 471.28,
+  "duration": 3.28,
+  "text": "it's it's solar energy or nuclear"
+ },
+ {
+  "start": 472.72,
+  "duration": 3.84,
+  "text": "energy, but Bloom Energy is is basically"
+ },
+ {
+  "start": 474.56,
+  "duration": 3.919,
+  "text": "the first company that is having an"
+ },
+ {
+  "start": 476.56,
+  "duration": 4.079,
+  "text": "impact almost immediately after this"
+ },
+ {
+  "start": 478.479,
+  "duration": 3.681,
+  "text": "constraint has been identified. Yeah."
+ },
+ {
+  "start": 480.639,
+  "duration": 3.84,
+  "text": "Well, in terms of gas turbines, that I"
+ },
+ {
+  "start": 482.16,
+  "duration": 4.56,
+  "text": "mean that's one way of doing it and the"
+ },
+ {
+  "start": 484.479,
+  "duration": 5.601,
+  "text": "line to get a gas turbine extends back"
+ },
+ {
+  "start": 486.72,
+  "duration": 5.199,
+  "text": "to 2029. So, if you actually want a gas"
+ },
+ {
+  "start": 490.08,
+  "duration": 3.839,
+  "text": "turbine at your data center and you"
+ },
+ {
+  "start": 491.919,
+  "duration": 3.361,
+  "text": "place an order today, and for those who"
+ },
+ {
+  "start": 493.919,
+  "duration": 2.641,
+  "text": "aren't familiar, a gas turbine is"
+ },
+ {
+  "start": 495.28,
+  "duration": 3.759,
+  "text": "basically a jet engine, which is"
+ },
+ {
+  "start": 496.56,
+  "duration": 3.759,
+  "text": "spinning a generator. And it's so funny"
+ },
+ {
+  "start": 499.039,
+  "duration": 2.72,
+  "text": "how this works. It's like the way we"
+ },
+ {
+  "start": 500.319,
+  "duration": 2.961,
+  "text": "generate energy today is the same way we"
+ },
+ {
+  "start": 501.759,
+  "duration": 3.361,
+  "text": "did with like a steam engine way back in"
+ },
+ {
+  "start": 503.28,
+  "duration": 3.919,
+  "text": "the day. You're just basically creating"
+ },
+ {
+  "start": 505.12,
+  "duration": 3.519,
+  "text": "energy to propel a spinning thing. In"
+ },
+ {
+  "start": 507.199,
+  "duration": 2.801,
+  "text": "this case, it's a jet engine. If you"
+ },
+ {
+  "start": 508.639,
+  "duration": 3.681,
+  "text": "want one of those, you're waiting at"
+ },
+ {
+  "start": 510.0,
+  "duration": 4.08,
+  "text": "least 3 years, probably the next decade."
+ },
+ {
+  "start": 512.32,
+  "duration": 3.36,
+  "text": "So, if you want something in the 2020s,"
+ },
+ {
+  "start": 514.08,
+  "duration": 4.24,
+  "text": "that's not for you. The next option is"
+ },
+ {
+  "start": 515.68,
+  "duration": 4.96,
+  "text": "nuclear or small nuclear reactors. Those"
+ },
+ {
+  "start": 518.32,
+  "duration": 4.32,
+  "text": "are amazing. They're incredible. But if"
+ },
+ {
+  "start": 520.64,
+  "duration": 3.36,
+  "text": "you want them in this decade, again, not"
+ },
+ {
+  "start": 522.64,
+  "duration": 4.319,
+  "text": "possible. Those aren't probably coming"
+ },
+ {
+  "start": 524.0,
+  "duration": 4.56,
+  "text": "online at scale until around 2030. And"
+ },
+ {
+  "start": 526.959,
+  "duration": 3.121,
+  "text": "the licensing and legislation around"
+ },
+ {
+  "start": 528.56,
+  "duration": 2.88,
+  "text": "that is pretty slow. So that leaves us"
+ },
+ {
+  "start": 530.08,
+  "duration": 3.36,
+  "text": "with these fuel cells. And that's what"
+ },
+ {
+  "start": 531.44,
+  "duration": 4.24,
+  "text": "Bloom has. And there these modular boxes"
+ },
+ {
+  "start": 533.44,
+  "duration": 5.12,
+  "text": "you stand up on site in 90 days instead"
+ },
+ {
+  "start": 535.68,
+  "duration": 4.0,
+  "text": "of 3 to 5 years. And so far, people have"
+ },
+ {
+  "start": 538.56,
+  "duration": 3.36,
+  "text": "really been liking them. We've seen that"
+ },
+ {
+  "start": 539.68,
+  "duration": 4.24,
+  "text": "reflected in the stock price with people"
+ },
+ {
+  "start": 541.92,
+  "duration": 4.64,
+  "text": "desperate for energy. Anyone who's able"
+ },
+ {
+  "start": 543.92,
+  "duration": 4.56,
+  "text": "to actually deliver it at a accelerated"
+ },
+ {
+  "start": 546.56,
+  "duration": 3.52,
+  "text": "timeline is going to win. I think about"
+ },
+ {
+  "start": 548.48,
+  "duration": 3.52,
+  "text": "Elon all the time and how they were able"
+ },
+ {
+  "start": 550.08,
+  "duration": 4.96,
+  "text": "to build the Colossus data center and"
+ },
+ {
+  "start": 552.0,
+  "duration": 4.8,
+  "text": "how much premium it had to GPUs online"
+ },
+ {
+  "start": 555.04,
+  "duration": 3.28,
+  "text": "quickly. I mean, think about how much"
+ },
+ {
+  "start": 556.8,
+  "duration": 3.44,
+  "text": "Anthropic and Google are paying for"
+ },
+ {
+  "start": 558.32,
+  "duration": 4.079,
+  "text": "these GPUs. The same thing is true with"
+ },
+ {
+  "start": 560.24,
+  "duration": 4.4,
+  "text": "electricity. If a data center is"
+ },
+ {
+  "start": 562.399,
+  "duration": 3.921,
+  "text": "bottlenecked by this power, anyone who's"
+ },
+ {
+  "start": 564.64,
+  "duration": 3.44,
+  "text": "able to provide it for them is going to"
+ },
+ {
+  "start": 566.32,
+  "duration": 3.519,
+  "text": "get paid a tremendous amount of money"
+ },
+ {
+  "start": 568.08,
+  "duration": 3.28,
+  "text": "and a large margin for it. And so far,"
+ },
+ {
+  "start": 569.839,
+  "duration": 3.281,
+  "text": "Bloom has been one of those companies"
+ },
+ {
+  "start": 571.36,
+  "duration": 3.68,
+  "text": "through their fuel cell program that can"
+ },
+ {
+  "start": 573.12,
+  "duration": 3.2,
+  "text": "be deployed in 90 days on site. Uh"
+ },
+ {
+  "start": 575.04,
+  "duration": 2.72,
+  "text": "they're collecting a lot of that value."
+ },
+ {
+  "start": 576.32,
+  "duration": 2.88,
+  "text": "So, I think that's kind of the bull case"
+ },
+ {
+  "start": 577.76,
+  "duration": 3.68,
+  "text": "for Bloom. That's why people are mostly"
+ },
+ {
+  "start": 579.2,
+  "duration": 4.96,
+  "text": "excited about it. It is just a really"
+ },
+ {
+  "start": 581.44,
+  "duration": 4.48,
+  "text": "difficult place for companies because"
+ },
+ {
+  "start": 584.16,
+  "duration": 3.679,
+  "text": "it's hard to make energy and a company"
+ },
+ {
+  "start": 585.92,
+  "duration": 3.44,
+  "text": "that has figured out a way. I'm not sure"
+ },
+ {
+  "start": 587.839,
+  "duration": 4.241,
+  "text": "this is the end state, but this is"
+ },
+ {
+  "start": 589.36,
+  "duration": 4.32,
+  "text": "certainly a intermediary step and right"
+ },
+ {
+  "start": 592.08,
+  "duration": 2.64,
+  "text": "now that's all people need. It's just"
+ },
+ {
+  "start": 593.68,
+  "duration": 3.2,
+  "text": "power today."
+ },
+ {
+  "start": 594.72,
+  "duration": 4.48,
+  "text": ">> Now, moving on. One of the other"
+ },
+ {
+  "start": 596.88,
+  "duration": 4.56,
+  "text": "bottlenecks that is appearing um"
+ },
+ {
+  "start": 599.2,
+  "duration": 5.36,
+  "text": "particularly with GPUs talking to each"
+ },
+ {
+  "start": 601.44,
+  "duration": 6.079,
+  "text": "other is data transfer specifically. Now"
+ },
+ {
+  "start": 604.56,
+  "duration": 6.56,
+  "text": "if we think of an AI model um typically"
+ },
+ {
+  "start": 607.519,
+  "duration": 5.44,
+  "text": "it has grown exponentially in size in in"
+ },
+ {
+  "start": 611.12,
+  "duration": 3.76,
+  "text": "quantity of data that is required to"
+ },
+ {
+  "start": 612.959,
+  "duration": 4.641,
+  "text": "train a frontier AI model. We've gone"
+ },
+ {
+  "start": 614.88,
+  "duration": 4.72,
+  "text": "from uh if you remember Josh billions of"
+ },
+ {
+  "start": 617.6,
+  "duration": 5.12,
+  "text": "parameters to trillions of parameters"
+ },
+ {
+  "start": 619.6,
+  "duration": 5.679,
+  "text": "and now tens of trillions of parameters."
+ },
+ {
+  "start": 622.72,
+  "duration": 5.04,
+  "text": "So the model weights of these actual uh"
+ },
+ {
+  "start": 625.279,
+  "duration": 4.8,
+  "text": "AI models are huge. People are carrying"
+ },
+ {
+  "start": 627.76,
+  "duration": 4.639,
+  "text": "them around in brief briefcases. They're"
+ },
+ {
+  "start": 630.079,
+  "duration": 3.76,
+  "text": "like incredibly dense. And when you're"
+ },
+ {
+  "start": 632.399,
+  "duration": 2.56,
+  "text": "training a model and when you're even"
+ },
+ {
+  "start": 633.839,
+  "duration": 2.161,
+  "text": "inferencing a model, when you're trying"
+ },
+ {
+  "start": 634.959,
+  "duration": 2.801,
+  "text": "to speak to it, when you're trying to"
+ },
+ {
+  "start": 636.0,
+  "duration": 5.2,
+  "text": "send it a prompt and get a response,"
+ },
+ {
+  "start": 637.76,
+  "duration": 5.12,
+  "text": "there is pabytes of data, which is an"
+ },
+ {
+  "start": 641.2,
+  "duration": 3.52,
+  "text": "order of magnitude larger than anything"
+ },
+ {
+  "start": 642.88,
+  "duration": 4.399,
+  "text": "we've ever really spoken about at scale"
+ },
+ {
+  "start": 644.72,
+  "duration": 4.72,
+  "text": "in industry at least before that are"
+ },
+ {
+  "start": 647.279,
+  "duration": 4.0,
+  "text": "transferred between GPUs. So, it's not"
+ },
+ {
+  "start": 649.44,
+  "duration": 3.6,
+  "text": "just good enough to have the GPUs and"
+ },
+ {
+  "start": 651.279,
+  "duration": 3.601,
+  "text": "wiring them up and having the power"
+ },
+ {
+  "start": 653.04,
+  "duration": 3.2,
+  "text": "flowing to them. You need to transfer"
+ },
+ {
+  "start": 654.88,
+  "duration": 3.12,
+  "text": "data between them. They need to talk to"
+ },
+ {
+  "start": 656.24,
+  "duration": 4.0,
+  "text": "each other in rapid pace. If they talk"
+ },
+ {
+  "start": 658.0,
+  "duration": 4.16,
+  "text": "to each other slowly, then they won't be"
+ },
+ {
+  "start": 660.24,
+  "duration": 3.599,
+  "text": "able to work as quickly and as"
+ },
+ {
+  "start": 662.16,
+  "duration": 4.96,
+  "text": "powerfully as you'd expect. Think of it"
+ },
+ {
+  "start": 663.839,
+  "duration": 5.041,
+  "text": "like this. Every single way that a GPU"
+ },
+ {
+  "start": 667.12,
+  "duration": 3.36,
+  "text": "requires to function, the lifeblood of"
+ },
+ {
+  "start": 668.88,
+  "duration": 4.0,
+  "text": "it, the energy, the ability to"
+ },
+ {
+  "start": 670.48,
+  "duration": 4.32,
+  "text": "communicate is a potential constraint."
+ },
+ {
+  "start": 672.88,
+  "duration": 4.24,
+  "text": "And this communication thing is another"
+ },
+ {
+  "start": 674.8,
+  "duration": 4.479,
+  "text": "one. Now, typically the way you achieve"
+ },
+ {
+  "start": 677.12,
+  "duration": 4.399,
+  "text": "this is through copper wiring. Copper"
+ },
+ {
+  "start": 679.279,
+  "duration": 3.921,
+  "text": "has a really uh interesting chemical"
+ },
+ {
+  "start": 681.519,
+  "duration": 4.801,
+  "text": "property that allows you to transmit"
+ },
+ {
+  "start": 683.2,
+  "duration": 5.36,
+  "text": "data at lightning speed without heating"
+ },
+ {
+  "start": 686.32,
+  "duration": 4.8,
+  "text": "up. Except we've run into a problem. We"
+ },
+ {
+  "start": 688.56,
+  "duration": 4.24,
+  "text": "now have too much data. And so, the"
+ },
+ {
+  "start": 691.12,
+  "duration": 4.08,
+  "text": "copper wires are heating up, which"
+ },
+ {
+  "start": 692.8,
+  "duration": 4.4,
+  "text": "causes energy to dissipate and energy"
+ },
+ {
+  "start": 695.2,
+  "duration": 4.079,
+  "text": "efficiency and cost efficiency therefore"
+ },
+ {
+  "start": 697.2,
+  "duration": 4.319,
+  "text": "to not really work in the favor of the"
+ },
+ {
+  "start": 699.279,
+  "duration": 3.68,
+  "text": "AI capex that is being spent on this."
+ },
+ {
+  "start": 701.519,
+  "duration": 2.88,
+  "text": "So, people have started scrambling"
+ },
+ {
+  "start": 702.959,
+  "duration": 3.681,
+  "text": "around. They started looking around for"
+ },
+ {
+  "start": 704.399,
+  "duration": 4.161,
+  "text": "another type of material and you"
+ },
+ {
+  "start": 706.64,
+  "duration": 4.56,
+  "text": "wouldn't believe it, they've settled on"
+ },
+ {
+  "start": 708.56,
+  "duration": 4.399,
+  "text": "light, optical fibers to transmit data"
+ },
+ {
+  "start": 711.2,
+  "duration": 4.56,
+  "text": "using light. And one of the companies"
+ },
+ {
+  "start": 712.959,
+  "duration": 5.041,
+  "text": "that is moving data as light is known as"
+ },
+ {
+  "start": 715.76,
+  "duration": 4.72,
+  "text": "Lumen. They're using optical fibers and"
+ },
+ {
+  "start": 718.0,
+  "duration": 5.44,
+  "text": "laser transmitters to move data between"
+ },
+ {
+  "start": 720.48,
+  "duration": 5.12,
+  "text": "chips as light because copper melts at a"
+ },
+ {
+  "start": 723.44,
+  "duration": 4.0,
+  "text": "certain level where data becomes too"
+ },
+ {
+  "start": 725.6,
+  "duration": 3.44,
+  "text": "burdensome essentially. Yeah, the"
+ },
+ {
+  "start": 727.44,
+  "duration": 2.88,
+  "text": "bottleneck was very much copper and it"
+ },
+ {
+  "start": 729.04,
+  "duration": 2.479,
+  "text": "might still be to some extent because"
+ },
+ {
+  "start": 730.32,
+  "duration": 3.12,
+  "text": "copper is the fastest way of"
+ },
+ {
+  "start": 731.519,
+  "duration": 3.44,
+  "text": "transferring data just because it has so"
+ },
+ {
+  "start": 733.44,
+  "duration": 3.44,
+  "text": "much bandwidth. It is so dense and you"
+ },
+ {
+  "start": 734.959,
+  "duration": 4.081,
+  "text": "could transfer I mean now we have"
+ },
+ {
+  "start": 736.88,
+  "duration": 3.92,
+  "text": "clusters of hopefully soon half a"
+ },
+ {
+  "start": 739.04,
+  "duration": 3.68,
+  "text": "million GPUs. I know that's what people"
+ },
+ {
+  "start": 740.8,
+  "duration": 3.36,
+  "text": "are working on. Um all those GPUs need"
+ },
+ {
+  "start": 742.72,
+  "duration": 3.2,
+  "text": "to communicate. They need to do so as"
+ },
+ {
+  "start": 744.16,
+  "duration": 3.359,
+  "text": "fast as possible. Copper has enough"
+ },
+ {
+  "start": 745.92,
+  "duration": 4.08,
+  "text": "bandwidth. Unfortunately, there's this"
+ },
+ {
+  "start": 747.519,
+  "duration": 5.201,
+  "text": "direct correlation between the amount of"
+ },
+ {
+  "start": 750.0,
+  "duration": 4.8,
+  "text": "data and the length it has to travel."
+ },
+ {
+  "start": 752.72,
+  "duration": 4.4,
+  "text": "It's physically impossible to put that"
+ },
+ {
+  "start": 754.8,
+  "duration": 3.68,
+  "text": "many GPUs that close to each other to"
+ },
+ {
+  "start": 757.12,
+  "duration": 3.2,
+  "text": "make it feasible. There's just not"
+ },
+ {
+  "start": 758.48,
+  "duration": 3.76,
+  "text": "enough space inside of a room to make it"
+ },
+ {
+  "start": 760.32,
+  "duration": 4.079,
+  "text": "happen. So, as these data centers get"
+ },
+ {
+  "start": 762.24,
+  "duration": 4.0,
+  "text": "larger, the distance in which J needs to"
+ },
+ {
+  "start": 764.399,
+  "duration": 4.24,
+  "text": "travel gets further. Copper becomes a"
+ },
+ {
+  "start": 766.24,
+  "duration": 4.0,
+  "text": "worse and worse option because I mean"
+ },
+ {
+  "start": 768.639,
+  "duration": 3.76,
+  "text": "every single bit that has to flow"
+ },
+ {
+  "start": 770.24,
+  "duration": 3.52,
+  "text": "through that it causes heat. It it"
+ },
+ {
+  "start": 772.399,
+  "duration": 2.88,
+  "text": "causes energy and then like you"
+ },
+ {
+  "start": 773.76,
+  "duration": 3.04,
+  "text": "mentioned the copper it's going to start"
+ },
+ {
+  "start": 775.279,
+  "duration": 2.8,
+  "text": "melting and it's really expensive to"
+ },
+ {
+  "start": 776.8,
+  "duration": 3.279,
+  "text": "cool and it's really difficult. So,"
+ },
+ {
+  "start": 778.079,
+  "duration": 4.081,
+  "text": "what's the next best thing is photonics."
+ },
+ {
+  "start": 780.079,
+  "duration": 4.241,
+  "text": "you just use light and you use fiber"
+ },
+ {
+  "start": 782.16,
+  "duration": 3.919,
+  "text": "optics and nothing travels faster than"
+ },
+ {
+  "start": 784.32,
+  "duration": 3.28,
+  "text": "the speed of light. So, it's just a"
+ },
+ {
+  "start": 786.079,
+  "duration": 4.0,
+  "text": "matter of how much bandwidth we could"
+ },
+ {
+  "start": 787.6,
+  "duration": 4.16,
+  "text": "squeeze into those rays of light. And by"
+ },
+ {
+  "start": 790.079,
+  "duration": 3.44,
+  "text": "stacking this fiber and by using this"
+ },
+ {
+  "start": 791.76,
+  "duration": 4.48,
+  "text": "glass fiber, we're able to actually"
+ },
+ {
+  "start": 793.519,
+  "duration": 4.721,
+  "text": "transfer information from one chip to"
+ },
+ {
+  "start": 796.24,
+  "duration": 3.599,
+  "text": "another at the speed of light. And"
+ },
+ {
+  "start": 798.24,
+  "duration": 3.12,
+  "text": "Lummen is a company that's working on"
+ },
+ {
+  "start": 799.839,
+  "duration": 3.201,
+  "text": "that. So, I think that's why people are"
+ },
+ {
+  "start": 801.36,
+  "duration": 3.76,
+  "text": "really excited about this company in"
+ },
+ {
+  "start": 803.04,
+  "duration": 4.56,
+  "text": "particular. As these data centers grow"
+ },
+ {
+  "start": 805.12,
+  "duration": 5.04,
+  "text": "larger in footprint, they are going to"
+ },
+ {
+  "start": 807.6,
+  "duration": 4.4,
+  "text": "require a longer distance in which data"
+ },
+ {
+  "start": 810.16,
+  "duration": 4.0,
+  "text": "has to travel and there's going to be a"
+ },
+ {
+  "start": 812.0,
+  "duration": 4.16,
+  "text": "lot more data, which means copper"
+ },
+ {
+  "start": 814.16,
+  "duration": 3.919,
+  "text": "probably won't be ideal. And unless we"
+ },
+ {
+  "start": 816.16,
+  "duration": 4.0,
+  "text": "solve this material problem, the next"
+ },
+ {
+  "start": 818.079,
+  "duration": 3.921,
+  "text": "best thing is photonics. It's just"
+ },
+ {
+  "start": 820.16,
+  "duration": 4.0,
+  "text": "sending it right over a fiber optic line"
+ },
+ {
+  "start": 822.0,
+  "duration": 4.48,
+  "text": "at the speed of light or I should say"
+ },
+ {
+  "start": 824.16,
+  "duration": 4.56,
+  "text": "many fiber optic lines to store as much"
+ },
+ {
+  "start": 826.48,
+  "duration": 4.159,
+  "text": "data as possible in this transfer. And"
+ },
+ {
+  "start": 828.72,
+  "duration": 3.28,
+  "text": "that's why Lmentum is um I think one of"
+ },
+ {
+  "start": 830.639,
+  "duration": 4.161,
+  "text": "the more exciting companies. This is"
+ },
+ {
+  "start": 832.0,
+  "duration": 3.839,
+  "text": "part of Jensen's portfolio if I am not"
+ },
+ {
+  "start": 834.8,
+  "duration": 3.36,
+  "text": "mistaken, right?"
+ },
+ {
+  "start": 835.839,
+  "duration": 4.081,
+  "text": ">> Yeah. Yeah. He's put in about $2 billion"
+ },
+ {
+  "start": 838.16,
+  "duration": 3.44,
+  "text": "into Lmentium Holdings. But to your"
+ },
+ {
+  "start": 839.92,
+  "duration": 3.919,
+  "text": "point, it's important to mention that"
+ },
+ {
+  "start": 841.6,
+  "duration": 3.919,
+  "text": "this is a relatively new type of"
+ },
+ {
+  "start": 843.839,
+  "duration": 4.8,
+  "text": "technology. It hasn't quite hit that"
+ },
+ {
+  "start": 845.519,
+  "duration": 5.041,
+  "text": "exponential wave that Nvidia GPUs did 2"
+ },
+ {
+  "start": 848.639,
+  "duration": 3.601,
+  "text": "years ago and so we're waiting on that."
+ },
+ {
+  "start": 850.56,
+  "duration": 3.04,
+  "text": "The bet is that that is going to happen"
+ },
+ {
+  "start": 852.24,
+  "duration": 4.0,
+  "text": "for these particular types of"
+ },
+ {
+  "start": 853.6,
+  "duration": 6.16,
+  "text": "transmitters and receivers. Now, um"
+ },
+ {
+  "start": 856.24,
+  "duration": 5.76,
+  "text": "their unit of sales is going up pretty"
+ },
+ {
+  "start": 859.76,
+  "duration": 4.0,
+  "text": "aggressively. Um last year they sold I"
+ },
+ {
+  "start": 862.0,
+  "duration": 3.6,
+  "text": "think around like 20 million units. This"
+ },
+ {
+  "start": 863.76,
+  "duration": 4.079,
+  "text": "year it's now 60 million units. So it's"
+ },
+ {
+  "start": 865.6,
+  "duration": 4.08,
+  "text": "kind of like a two and a half to 3x from"
+ },
+ {
+  "start": 867.839,
+  "duration": 3.841,
+  "text": "what they were last year. Um but they"
+ },
+ {
+  "start": 869.68,
+  "duration": 4.719,
+  "text": "have competitors um in the form of"
+ },
+ {
+  "start": 871.68,
+  "duration": 4.8,
+  "text": "Corning GLW who Nvidia also invested"
+ },
+ {
+  "start": 874.399,
+  "duration": 4.24,
+  "text": "$3.2 billion. Now they're not direct"
+ },
+ {
+  "start": 876.48,
+  "duration": 4.479,
+  "text": "competitors but Corning creates the"
+ },
+ {
+  "start": 878.639,
+  "duration": 3.921,
+  "text": "actual optical glass fibers that uh will"
+ },
+ {
+  "start": 880.959,
+  "duration": 3.921,
+  "text": "be used to kind of like transmit light"
+ },
+ {
+  "start": 882.56,
+  "duration": 3.44,
+  "text": "and data for this. Um and there are many"
+ },
+ {
+  "start": 884.88,
+  "duration": 2.8,
+  "text": "other kind of like companies that are"
+ },
+ {
+  "start": 886.0,
+  "duration": 4.24,
+  "text": "are like highly focused on this. It's"
+ },
+ {
+  "start": 887.68,
+  "duration": 5.599,
+  "text": "worth mentioning though that scaling any"
+ },
+ {
+  "start": 890.24,
+  "duration": 4.24,
+  "text": "of these um material goods, whether it's"
+ },
+ {
+  "start": 893.279,
+  "duration": 2.56,
+  "text": "the glass fibers, whether it's"
+ },
+ {
+  "start": 894.48,
+  "duration": 3.44,
+  "text": "transmitters, whether it's the power"
+ },
+ {
+  "start": 895.839,
+  "duration": 4.881,
+  "text": "switches or whatever that might be,"
+ },
+ {
+  "start": 897.92,
+  "duration": 6.0,
+  "text": "takes an incredible amount of lead time."
+ },
+ {
+  "start": 900.72,
+  "duration": 5.28,
+  "text": "Like one of the major critics of uh the"
+ },
+ {
+  "start": 903.92,
+  "duration": 4.32,
+  "text": "memory bottleneck that everyone is quite"
+ },
+ {
+  "start": 906.0,
+  "duration": 3.279,
+  "text": "familiar with right now is Apple just"
+ },
+ {
+  "start": 908.24,
+  "duration": 2.56,
+  "text": "recently announced that they're raising"
+ },
+ {
+  "start": 909.279,
+  "duration": 3.281,
+  "text": "the prices of all their devices because"
+ },
+ {
+  "start": 910.8,
+  "duration": 3.68,
+  "text": "they can't get their hands on enough"
+ },
+ {
+  "start": 912.56,
+  "duration": 3.92,
+  "text": "memory. Uh Nvidia is facing the same"
+ },
+ {
+  "start": 914.48,
+  "duration": 3.359,
+  "text": "thing. And when they go to SK Hinx and"
+ },
+ {
+  "start": 916.48,
+  "duration": 3.44,
+  "text": "the memory makers and they say, \"Hey,"
+ },
+ {
+  "start": 917.839,
+  "duration": 5.041,
+  "text": "can you just build more please?\" They"
+ },
+ {
+  "start": 919.92,
+  "duration": 5.039,
+  "text": "say it it takes time. The machinery is"
+ },
+ {
+  "start": 922.88,
+  "duration": 3.6,
+  "text": "incredibly detailed like it takes a"
+ },
+ {
+  "start": 924.959,
+  "duration": 3.921,
+  "text": "while and we're going to be in this for"
+ },
+ {
+  "start": 926.48,
+  "duration": 4.56,
+  "text": "a few years and uh the optical fiber"
+ },
+ {
+  "start": 928.88,
+  "duration": 4.639,
+  "text": "side of things, the material side of of"
+ },
+ {
+  "start": 931.04,
+  "duration": 4.08,
+  "text": "power infrastructure in itself is where"
+ },
+ {
+  "start": 933.519,
+  "duration": 3.12,
+  "text": "this is also playing out. Nothing's"
+ },
+ {
+  "start": 935.12,
+  "duration": 3.76,
+  "text": "really changed in that sense."
+ },
+ {
+  "start": 936.639,
+  "duration": 4.081,
+  "text": ">> Also, Asia, I just sent you a a custom"
+ },
+ {
+  "start": 938.88,
+  "duration": 3.199,
+  "text": "link of a post that I'd like to share"
+ },
+ {
+  "start": 940.72,
+  "duration": 2.799,
+  "text": "because this reminded me of an idea that"
+ },
+ {
+  "start": 942.079,
+  "duration": 2.88,
+  "text": "I heard that I think is probably"
+ },
+ {
+  "start": 943.519,
+  "duration": 3.041,
+  "text": "relevant. Um because the metric"
+ },
+ {
+  "start": 944.959,
+  "duration": 3.601,
+  "text": "underneath all of this is jewels per"
+ },
+ {
+  "start": 946.56,
+  "duration": 4.8,
+  "text": "bit. It's the energy cost to move one"
+ },
+ {
+  "start": 948.56,
+  "duration": 4.24,
+  "text": "bit and at scale light wins decisively."
+ },
+ {
+  "start": 951.36,
+  "duration": 3.68,
+  "text": "Like there is nothing that flows"
+ },
+ {
+  "start": 952.8,
+  "duration": 4.32,
+  "text": "smoother than light. And I it reminded"
+ },
+ {
+  "start": 955.04,
+  "duration": 3.76,
+  "text": "me of this post from John Carmarmac. Um"
+ },
+ {
+  "start": 957.12,
+  "duration": 3.76,
+  "text": "he is the guy who created Dune. He's"
+ },
+ {
+  "start": 958.8,
+  "duration": 5.36,
+  "text": "like this internet legend. And basically"
+ },
+ {
+  "start": 960.88,
+  "duration": 6.319,
+  "text": "John was saying that you can store data"
+ },
+ {
+  "start": 964.16,
+  "duration": 5.599,
+  "text": "within this light if it is transferred"
+ },
+ {
+  "start": 967.199,
+  "duration": 3.76,
+  "text": "over a certain space. remember this,"
+ },
+ {
+  "start": 969.759,
+  "duration": 3.281,
+  "text": "right?"
+ },
+ {
+  "start": 970.959,
+  "duration": 3.841,
+  "text": ">> It is amazing. So when we think about"
+ },
+ {
+  "start": 973.04,
+  "duration": 4.64,
+  "text": "memory and we think about data transfer"
+ },
+ {
+  "start": 974.8,
+  "duration": 4.64,
+  "text": "in general, um I think fiber optics is a"
+ },
+ {
+  "start": 977.68,
+  "duration": 3.2,
+  "text": "really interesting industry to consider"
+ },
+ {
+  "start": 979.44,
+  "duration": 4.319,
+  "text": "that can go much further than I think"
+ },
+ {
+  "start": 980.88,
+  "duration": 4.959,
+  "text": "what we imagine it can do today because"
+ },
+ {
+  "start": 983.759,
+  "duration": 3.52,
+  "text": "during the time in which this light or"
+ },
+ {
+  "start": 985.839,
+  "duration": 3.521,
+  "text": "these bits are being transferred at the"
+ },
+ {
+  "start": 987.279,
+  "duration": 4.48,
+  "text": "speed of light, you can transfer a lot"
+ },
+ {
+  "start": 989.36,
+  "duration": 4.479,
+  "text": "of data. And if that's spun over a long"
+ },
+ {
+  "start": 991.759,
+  "duration": 5.121,
+  "text": "enough distance, it can actually store"
+ },
+ {
+  "start": 993.839,
+  "duration": 5.12,
+  "text": "data in a way that is very fast and"
+ },
+ {
+  "start": 996.88,
+  "duration": 4.0,
+  "text": "accessible way faster than we get in"
+ },
+ {
+  "start": 998.959,
+  "duration": 3.361,
+  "text": "memory and RAM because it is actually"
+ },
+ {
+  "start": 1000.88,
+  "duration": 3.04,
+  "text": "moving at the speed of light. And"
+ },
+ {
+  "start": 1002.32,
+  "duration": 3.439,
+  "text": "there's a lot of interesting science"
+ },
+ {
+  "start": 1003.92,
+  "duration": 4.08,
+  "text": "experiments and I think general"
+ },
+ {
+  "start": 1005.759,
+  "duration": 4.0,
+  "text": "experimentation as it relates to fiber"
+ },
+ {
+  "start": 1008.0,
+  "duration": 2.959,
+  "text": "in general, not only as a way of"
+ },
+ {
+  "start": 1009.759,
+  "duration": 2.88,
+  "text": "transferring data, but as a way of"
+ },
+ {
+  "start": 1010.959,
+  "duration": 3.201,
+  "text": "storing data should you stack it and"
+ },
+ {
+  "start": 1012.639,
+  "duration": 3.041,
+  "text": "extend it over a long period of time."
+ },
+ {
+  "start": 1014.16,
+  "duration": 3.52,
+  "text": "And I just wanted to highlight this is"
+ },
+ {
+  "start": 1015.68,
+  "duration": 3.839,
+  "text": "like momentum is hot right now, but I"
+ },
+ {
+  "start": 1017.68,
+  "duration": 3.599,
+  "text": "think the industry of fiber and fiber"
+ },
+ {
+  "start": 1019.519,
+  "duration": 3.44,
+  "text": "optics and moving things around at the"
+ },
+ {
+  "start": 1021.279,
+  "duration": 3.28,
+  "text": "speed of light is ultimately where we're"
+ },
+ {
+  "start": 1022.959,
+  "duration": 3.201,
+  "text": "going to land on. We talk about data"
+ },
+ {
+  "start": 1024.559,
+  "duration": 2.88,
+  "text": "centers in space. They're going to be"
+ },
+ {
+  "start": 1026.16,
+  "duration": 2.56,
+  "text": "traveling at the speed of light. It has"
+ },
+ {
+  "start": 1027.439,
+  "duration": 3.36,
+  "text": "the lowest amount of friction, has the"
+ },
+ {
+  "start": 1028.72,
+  "duration": 3.52,
+  "text": "highest velocity of information if we"
+ },
+ {
+  "start": 1030.799,
+  "duration": 2.801,
+  "text": "can experiment and kind of iterate on"
+ },
+ {
+  "start": 1032.24,
+  "duration": 3.28,
+  "text": "the way that we do that. I think that's"
+ },
+ {
+  "start": 1033.6,
+  "duration": 3.839,
+  "text": "something worth noting. And Lumenum"
+ },
+ {
+  "start": 1035.52,
+  "duration": 3.919,
+  "text": "being the fiber optic company may stand"
+ },
+ {
+  "start": 1037.439,
+  "duration": 3.76,
+  "text": "to benefit over a much longer period of"
+ },
+ {
+  "start": 1039.439,
+  "duration": 2.961,
+  "text": "time than I think people think based on"
+ },
+ {
+  "start": 1041.199,
+  "duration": 2.64,
+  "text": "this current bottleneck. I just wanted"
+ },
+ {
+  "start": 1042.4,
+  "duration": 2.159,
+  "text": "to highlight that cuz I was like, \"Huh,"
+ },
+ {
+  "start": 1043.839,
+  "duration": 2.08,
+  "text": "that's pretty [clears throat] cool. That"
+ },
+ {
+  "start": 1044.559,
+  "duration": 1.841,
+  "text": "reminded me of something I saw back in"
+ },
+ {
+  "start": 1045.919,
+  "duration": 2.801,
+  "text": "the day.\""
+ },
+ {
+  "start": 1046.4,
+  "duration": 4.48,
+  "text": ">> Oh, I love it. Now, you would think that"
+ },
+ {
+  "start": 1048.72,
+  "duration": 4.319,
+  "text": "the entire problem with the power"
+ },
+ {
+  "start": 1050.88,
+  "duration": 5.039,
+  "text": "infrastructure stack is just generating"
+ },
+ {
+  "start": 1053.039,
+  "duration": 5.441,
+  "text": "the power, right, Josh? But there's also"
+ },
+ {
+  "start": 1055.919,
+  "duration": 4.081,
+  "text": "delivering the power, making sure the"
+ },
+ {
+  "start": 1058.48,
+  "duration": 3.199,
+  "text": "right amounts of power go between the"
+ },
+ {
+  "start": 1060.0,
+  "duration": 3.36,
+  "text": "chips at this time, and then when they"
+ },
+ {
+  "start": 1061.679,
+  "duration": 4.081,
+  "text": "are really in demand, delivering even"
+ },
+ {
+  "start": 1063.36,
+  "duration": 5.439,
+  "text": "more power, right? That takes incredibly"
+ },
+ {
+  "start": 1065.76,
+  "duration": 4.56,
+  "text": "complex design patterns. Now, most"
+ },
+ {
+  "start": 1068.799,
+  "duration": 4.0,
+  "text": "people probably aren't aware of this,"
+ },
+ {
+  "start": 1070.32,
+  "duration": 4.96,
+  "text": "but Nvidia isn't a chip manufacturing"
+ },
+ {
+  "start": 1072.799,
+  "duration": 4.641,
+  "text": "company. They're a chip design company."
+ },
+ {
+  "start": 1075.28,
+  "duration": 3.2,
+  "text": "They design what the silicon wafer is"
+ },
+ {
+  "start": 1077.44,
+  "duration": 2.479,
+  "text": "going to look like, and then they send"
+ },
+ {
+  "start": 1078.48,
+  "duration": 4.079,
+  "text": "that over to their friends in Taiwan and"
+ },
+ {
+  "start": 1079.919,
+  "duration": 4.64,
+  "text": "TSMC, and they actually manufacture the"
+ },
+ {
+  "start": 1082.559,
+  "duration": 4.561,
+  "text": "thing for them. Now, one key component"
+ },
+ {
+  "start": 1084.559,
+  "duration": 4.801,
+  "text": "of manufacturing this design is figuring"
+ },
+ {
+  "start": 1087.12,
+  "duration": 4.88,
+  "text": "out how the power is transmitted between"
+ },
+ {
+  "start": 1089.36,
+  "duration": 5.52,
+  "text": "these chips and within the chip itself."
+ },
+ {
+  "start": 1092.0,
+  "duration": 4.4,
+  "text": "And this is uh a huge role that is"
+ },
+ {
+  "start": 1094.88,
+  "duration": 3.52,
+  "text": "played within the power infrastructure"
+ },
+ {
+  "start": 1096.4,
+  "duration": 4.159,
+  "text": "because it determines where the power"
+ },
+ {
+  "start": 1098.4,
+  "duration": 5.279,
+  "text": "gets dispersed. It's an incredibly hard"
+ },
+ {
+  "start": 1100.559,
+  "duration": 6.161,
+  "text": "thing to figure out. Now about 3 weeks"
+ },
+ {
+  "start": 1103.679,
+  "duration": 5.12,
+  "text": "ago, there was this very popular um"
+ },
+ {
+  "start": 1106.72,
+  "duration": 5.04,
+  "text": "compute conference called Computex which"
+ },
+ {
+  "start": 1108.799,
+  "duration": 5.12,
+  "text": "is focus which basically Nvidia GTC 2.0"
+ },
+ {
+  "start": 1111.76,
+  "duration": 4.24,
+  "text": "Jensen was like the the bell of the ball"
+ },
+ {
+  "start": 1113.919,
+  "duration": 4.241,
+  "text": "there. So he goes on stage and he talks"
+ },
+ {
+  "start": 1116.0,
+  "duration": 4.0,
+  "text": "about this company Marvel and he says"
+ },
+ {
+  "start": 1118.16,
+  "duration": 3.68,
+  "text": "this is the next trillion dollar"
+ },
+ {
+  "start": 1120.0,
+  "duration": 3.2,
+  "text": "company. Well, and this isn't investment"
+ },
+ {
+  "start": 1121.84,
+  "duration": 4.959,
+  "text": "advice, by the way. This is literally"
+ },
+ {
+  "start": 1123.2,
+  "duration": 7.12,
+  "text": "verbatim what he said in Taiwan, and the"
+ },
+ {
+  "start": 1126.799,
+  "duration": 5.201,
+  "text": "stock subsequently went up 76% after he"
+ },
+ {
+  "start": 1130.32,
+  "duration": 3.12,
+  "text": "mentioned this. And I was looking up on"
+ },
+ {
+  "start": 1132.0,
+  "duration": 3.28,
+  "text": "this just to see, you know, have they"
+ },
+ {
+  "start": 1133.44,
+  "duration": 4.8,
+  "text": "like, you know, rescindered since then?"
+ },
+ {
+  "start": 1135.28,
+  "duration": 5.92,
+  "text": "Um Josh, they broke into the S&P 500"
+ },
+ {
+  "start": 1138.24,
+  "duration": 5.28,
+  "text": "based off of this single view. And the"
+ },
+ {
+  "start": 1141.2,
+  "duration": 4.08,
+  "text": "reason the TLDDR of why Marvel is"
+ },
+ {
+  "start": 1143.52,
+  "duration": 5.12,
+  "text": "attracting so much attention and capital"
+ },
+ {
+  "start": 1145.28,
+  "duration": 5.68,
+  "text": "right now is because they are experts in"
+ },
+ {
+  "start": 1148.64,
+  "duration": 4.399,
+  "text": "designing that part of the chip which"
+ },
+ {
+  "start": 1150.96,
+  "duration": 3.76,
+  "text": "determines where power gets dispersed,"
+ },
+ {
+  "start": 1153.039,
+  "duration": 4.241,
+  "text": "how it gets dispersed, and where it gets"
+ },
+ {
+  "start": 1154.72,
+  "duration": 4.079,
+  "text": "used within the chip and between chips."
+ },
+ {
+  "start": 1157.28,
+  "duration": 3.279,
+  "text": "And if you're wondering, oh, okay, well,"
+ },
+ {
+  "start": 1158.799,
+  "duration": 4.321,
+  "text": "they're just solely relying on Nvidia,"
+ },
+ {
+  "start": 1160.559,
+  "duration": 4.48,
+  "text": "the answer is no. Broadcom and every"
+ },
+ {
+  "start": 1163.12,
+  "duration": 4.88,
+  "text": "other single AI company that is trying"
+ },
+ {
+  "start": 1165.039,
+  "duration": 6.401,
+  "text": "to design their own chip and diversify"
+ },
+ {
+  "start": 1168.0,
+  "duration": 7.2,
+  "text": "away from Nvidia is using Marvel."
+ },
+ {
+  "start": 1171.44,
+  "duration": 6.0,
+  "text": ">> Wow. It's up 80% on the month in one"
+ },
+ {
+  "start": 1175.2,
+  "duration": 3.839,
+  "text": "month since Jensen mentioned this"
+ },
+ {
+  "start": 1177.44,
+  "duration": 3.04,
+  "text": "company. Um I don't actually don't know"
+ },
+ {
+  "start": 1179.039,
+  "duration": 3.041,
+  "text": "much about Marvel and I feel bad about"
+ },
+ {
+  "start": 1180.48,
+  "duration": 3.52,
+  "text": "it because clearly I missed out. But"
+ },
+ {
+  "start": 1182.08,
+  "duration": 3.76,
+  "text": "it's one of those things where it's been"
+ },
+ {
+  "start": 1184.0,
+  "duration": 4.0,
+  "text": "very lucrative to copy trade the people"
+ },
+ {
+  "start": 1185.84,
+  "duration": 4.32,
+  "text": "in authority. It's like if if someone"
+ },
+ {
+  "start": 1188.0,
+  "duration": 4.4,
+  "text": "who is running the largest company in"
+ },
+ {
+  "start": 1190.16,
+  "duration": 3.84,
+  "text": "the world says this company is going to"
+ },
+ {
+  "start": 1192.4,
+  "duration": 3.36,
+  "text": "a trillion dollars, people are going to"
+ },
+ {
+  "start": 1194.0,
+  "duration": 3.28,
+  "text": "react. And you have to just trust the"
+ },
+ {
+  "start": 1195.76,
+  "duration": 4.24,
+  "text": "fact that he has a good reason to do"
+ },
+ {
+  "start": 1197.28,
+  "duration": 4.56,
+  "text": "this. I mean, Jensen seems like he held"
+ },
+ {
+  "start": 1200.0,
+  "duration": 3.6,
+  "text": "heels pretty strong generally on his"
+ },
+ {
+  "start": 1201.84,
+  "duration": 3.92,
+  "text": "morals. He's not trying to pump and"
+ },
+ {
+  "start": 1203.6,
+  "duration": 3.76,
+  "text": "dump. He genuinely believes this. He has"
+ },
+ {
+  "start": 1205.76,
+  "duration": 2.96,
+  "text": "made a sizable investment. What is the"
+ },
+ {
+  "start": 1207.36,
+  "duration": 4.48,
+  "text": "total amount? It's a couple billion"
+ },
+ {
+  "start": 1208.72,
+  "duration": 4.64,
+  "text": "dollars, right? Billion,"
+ },
+ {
+  "start": 1211.84,
+  "duration": 2.56,
+  "text": "by the way. So, he's up he's up pretty"
+ },
+ {
+  "start": 1213.36,
+  "duration": 2.48,
+  "text": "big now,"
+ },
+ {
+  "start": 1214.4,
+  "duration": 3.44,
+  "text": ">> man. My god. Exactly. That's the point."
+ },
+ {
+  "start": 1215.84,
+  "duration": 3.6,
+  "text": "And it's like, yeah, he he [snorts]"
+ },
+ {
+  "start": 1217.84,
+  "duration": 3.12,
+  "text": "actually has the ability to influence"
+ },
+ {
+  "start": 1219.44,
+  "duration": 2.479,
+  "text": "the success of this company, not just by"
+ },
+ {
+  "start": 1220.96,
+  "duration": 3.04,
+  "text": "talking about it, but by actually"
+ },
+ {
+  "start": 1221.919,
+  "duration": 4.241,
+  "text": "entering the technology into his"
+ },
+ {
+  "start": 1224.0,
+  "duration": 3.36,
+  "text": "company. Same thing happens when you"
+ },
+ {
+  "start": 1226.16,
+  "duration": 2.399,
+  "text": "talk about the person in charge of the"
+ },
+ {
+  "start": 1227.36,
+  "duration": 3.04,
+  "text": "United States of America. Like when"
+ },
+ {
+  "start": 1228.559,
+  "duration": 2.881,
+  "text": "Trump says something, it generally it"
+ },
+ {
+  "start": 1230.4,
+  "duration": 3.2,
+  "text": "goes up. Generally, there's a good"
+ },
+ {
+  "start": 1231.44,
+  "duration": 3.68,
+  "text": "reason. People are looking for projects"
+ },
+ {
+  "start": 1233.6,
+  "duration": 3.76,
+  "text": "to invest in, for companies to invest"
+ },
+ {
+  "start": 1235.12,
+  "duration": 4.72,
+  "text": "in, and Marvel has been one of the most"
+ },
+ {
+  "start": 1237.36,
+  "duration": 4.96,
+  "text": "recent winners. Now, there is another"
+ },
+ {
+  "start": 1239.84,
+  "duration": 4.48,
+  "text": "section of the stack in which you have"
+ },
+ {
+  "start": 1242.32,
+  "duration": 4.32,
+  "text": "to rent out the compute. say that you"
+ },
+ {
+  "start": 1244.32,
+  "duration": 4.08,
+  "text": "are not you don't have hundreds of"
+ },
+ {
+  "start": 1246.64,
+  "duration": 3.6,
+  "text": "billions of dollars of capex at your"
+ },
+ {
+  "start": 1248.4,
+  "duration": 3.2,
+  "text": "disposal this year. Sorry to hear that."
+ },
+ {
+  "start": 1250.24,
+  "duration": 2.96,
+  "text": "Chances are you're not winning the AI"
+ },
+ {
+  "start": 1251.6,
+  "duration": 3.439,
+  "text": "race, but you can at least make an"
+ },
+ {
+  "start": 1253.2,
+  "duration": 3.359,
+  "text": "impact. You could do something novel,"
+ },
+ {
+  "start": 1255.039,
+  "duration": 3.041,
+  "text": "something interesting in AI. And if"
+ },
+ {
+  "start": 1256.559,
+  "duration": 3.281,
+  "text": "that's the case, you're going to need to"
+ },
+ {
+  "start": 1258.08,
+  "duration": 3.04,
+  "text": "rent that compute from someone. There's"
+ },
+ {
+  "start": 1259.84,
+  "duration": 2.8,
+  "text": "a bunch of companies that we've to"
+ },
+ {
+  "start": 1261.12,
+  "duration": 3.2,
+  "text": "talked about on the show in which you"
+ },
+ {
+  "start": 1262.64,
+  "duration": 3.68,
+  "text": "can rent compute from. We talked about"
+ },
+ {
+  "start": 1264.32,
+  "duration": 3.599,
+  "text": "Iron, a lot of the Neoclouds, but we"
+ },
+ {
+  "start": 1266.32,
+  "duration": 3.839,
+  "text": "have a new one to talk about today which"
+ },
+ {
+  "start": 1267.919,
+  "duration": 3.921,
+  "text": "is called Nebius. EJ, can you explain to"
+ },
+ {
+  "start": 1270.159,
+  "duration": 3.281,
+  "text": "everyone what Nebius is? What makes them"
+ },
+ {
+  "start": 1271.84,
+  "duration": 3.6,
+  "text": "so different and unique?"
+ },
+ {
+  "start": 1273.44,
+  "duration": 3.68,
+  "text": "It's it's actually not what makes them"
+ },
+ {
+  "start": 1275.44,
+  "duration": 3.599,
+  "text": "different or unique. It's just it's a"
+ },
+ {
+  "start": 1277.12,
+  "duration": 2.72,
+  "text": "scarce service that they supply. So, if"
+ },
+ {
+  "start": 1279.039,
+  "duration": 3.441,
+  "text": "you've heard [laughter]"
+ },
+ {
+  "start": 1279.84,
+  "duration": 4.48,
+  "text": "it Yeah. Yeah. If you if you've heard of"
+ },
+ {
+  "start": 1282.48,
+  "duration": 3.92,
+  "text": "uh Corewave or if you've heard of Iron"
+ },
+ {
+  "start": 1284.32,
+  "duration": 5.04,
+  "text": "that Josh just mentioned, they're known"
+ },
+ {
+  "start": 1286.4,
+  "duration": 5.44,
+  "text": "as uh a Neocloud. A Neocloud is"
+ },
+ {
+  "start": 1289.36,
+  "duration": 4.48,
+  "text": "basically a company that will come in."
+ },
+ {
+  "start": 1291.84,
+  "duration": 4.0,
+  "text": "They will construct the data center for"
+ },
+ {
+  "start": 1293.84,
+  "duration": 3.68,
+  "text": "you. They will handle all the wiring."
+ },
+ {
+  "start": 1295.84,
+  "duration": 2.8,
+  "text": "They'll make sure that the GPUs talk to"
+ },
+ {
+  "start": 1297.52,
+  "duration": 3.12,
+  "text": "each other. They'll make sure that the"
+ },
+ {
+  "start": 1298.64,
+  "duration": 3.44,
+  "text": "networking and transformers and"
+ },
+ {
+  "start": 1300.64,
+  "duration": 3.12,
+  "text": "receivers, they'll make sure that the"
+ },
+ {
+  "start": 1302.08,
+  "duration": 4.64,
+  "text": "copper doesn't melt and they'll make"
+ },
+ {
+  "start": 1303.76,
+  "duration": 4.56,
+  "text": "sure that these beautiful precious GPUs"
+ },
+ {
+  "start": 1306.72,
+  "duration": 4.72,
+  "text": "that you just spend billions of dollars"
+ },
+ {
+  "start": 1308.32,
+  "duration": 6.16,
+  "text": "on function optimally. The reason why"
+ },
+ {
+  "start": 1311.44,
+  "duration": 5.52,
+  "text": "someone will go to a Nebus or a core is"
+ },
+ {
+  "start": 1314.48,
+  "duration": 4.319,
+  "text": "simple. Google, Amazon, and all of those"
+ },
+ {
+  "start": 1316.96,
+  "duration": 4.079,
+  "text": "companies, they don't want to focus and"
+ },
+ {
+  "start": 1318.799,
+  "duration": 4.721,
+  "text": "spend time operating, maintaining, and"
+ },
+ {
+  "start": 1321.039,
+  "duration": 3.921,
+  "text": "designing the the flow of a data center."
+ },
+ {
+  "start": 1323.52,
+  "duration": 3.84,
+  "text": "They want someone else to handle that."
+ },
+ {
+  "start": 1324.96,
+  "duration": 4.24,
+  "text": "That's what Nebius does. and they do it"
+ },
+ {
+  "start": 1327.36,
+  "duration": 3.679,
+  "text": "pretty damn well. I believe Nebius's"
+ },
+ {
+  "start": 1329.2,
+  "duration": 4.08,
+  "text": "background is they operated a bunch of"
+ },
+ {
+  "start": 1331.039,
+  "duration": 5.041,
+  "text": "data centers that uh focused primarily"
+ },
+ {
+  "start": 1333.28,
+  "duration": 4.08,
+  "text": "on uh maybe it was mining in in the web"
+ },
+ {
+  "start": 1336.08,
+  "duration": 2.719,
+  "text": "3 side of things, maybe it was something"
+ },
+ {
+  "start": 1337.36,
+  "duration": 3.36,
+  "text": "else, but they pivoted pretty"
+ },
+ {
+  "start": 1338.799,
+  "duration": 4.401,
+  "text": "aggressively to focus on AI specifically"
+ },
+ {
+  "start": 1340.72,
+  "duration": 4.48,
+  "text": "and their expertise of managing hardware"
+ },
+ {
+  "start": 1343.2,
+  "duration": 4.08,
+  "text": "and most importantly the software that"
+ },
+ {
+  "start": 1345.2,
+  "duration": 3.839,
+  "text": "talks to each of these GPUs and the"
+ },
+ {
+  "start": 1347.28,
+  "duration": 4.0,
+  "text": "different hardware components is their"
+ },
+ {
+  "start": 1349.039,
+  "duration": 4.0,
+  "text": "expertise. So the answer truthfully is"
+ },
+ {
+  "start": 1351.28,
+  "duration": 3.36,
+  "text": "they do exactly what Coreweave does."
+ },
+ {
+  "start": 1353.039,
+  "duration": 4.0,
+  "text": "They do exactly what Iron does, but they"
+ },
+ {
+  "start": 1354.64,
+  "duration": 5.36,
+  "text": "do it at a massive scale and their Q1"
+ },
+ {
+  "start": 1357.039,
+  "duration": 4.64,
+  "text": "revenue is up almost 700% on the year."
+ },
+ {
+  "start": 1360.0,
+  "duration": 3.6,
+  "text": "It's just insane. Yeah, that's crazy. I"
+ },
+ {
+  "start": 1361.679,
+  "duration": 4.401,
+  "text": "saw it at $400 million. And this is the"
+ },
+ {
+  "start": 1363.6,
+  "duration": 4.0,
+  "text": "thing with the demand issues is that"
+ },
+ {
+  "start": 1366.08,
+  "duration": 3.52,
+  "text": "like if you build it, they will come. It"
+ },
+ {
+  "start": 1367.6,
+  "duration": 4.64,
+  "text": "doesn't matter who you are. One fun fact"
+ },
+ {
+  "start": 1369.6,
+  "duration": 4.4,
+  "text": "about Nebius is they were previously"
+ },
+ {
+  "start": 1372.24,
+  "duration": 3.679,
+  "text": "known as Yandex or this is what was"
+ },
+ {
+  "start": 1374.0,
+  "duration": 3.52,
+  "text": "built from the remains of Yandex. If you"
+ },
+ {
+  "start": 1375.919,
+  "duration": 3.601,
+  "text": "are from Russia, you probably know this"
+ },
+ {
+  "start": 1377.52,
+  "duration": 4.159,
+  "text": "because that was very much the Google of"
+ },
+ {
+  "start": 1379.52,
+  "duration": 4.56,
+  "text": "Russia up until 2024 when they severed"
+ },
+ {
+  "start": 1381.679,
+  "duration": 4.321,
+  "text": "and they started to build a neocloud. So"
+ },
+ {
+  "start": 1384.08,
+  "duration": 5.2,
+  "text": "that's uh yeah they they are familiar"
+ },
+ {
+  "start": 1386.0,
+  "duration": 4.799,
+  "text": "with managing data and storing data and"
+ },
+ {
+  "start": 1389.28,
+  "duration": 3.12,
+  "text": "uptime with servers. Wow."
+ },
+ {
+  "start": 1390.799,
+  "duration": 2.641,
+  "text": ">> Yeah. So that was interesting. And then"
+ },
+ {
+  "start": 1392.4,
+  "duration": 3.44,
+  "text": "I think one of the things that makes"
+ },
+ {
+  "start": 1393.44,
+  "duration": 4.64,
+  "text": "this company special again Nvidia is a"
+ },
+ {
+  "start": 1395.84,
+  "duration": 4.4,
+  "text": "backer. Nvidia has placed $2 billion of"
+ },
+ {
+  "start": 1398.08,
+  "duration": 3.599,
+  "text": "direct equity into this company. Nvidia"
+ },
+ {
+  "start": 1400.24,
+  "duration": 2.88,
+  "text": "should just like Man, if they weren't"
+ },
+ {
+  "start": 1401.679,
+  "duration": 3.441,
+  "text": "making GPUs, Jensen could just make it"
+ },
+ {
+  "start": 1403.12,
+  "duration": 5.4,
+  "text": "as a VC because this dude is making"
+ },
+ {
+  "start": 1405.12,
+  "duration": 3.4,
+  "text": "pretty unbelievable."
+ },
+ {
+  "start": 1408.88,
+  "duration": 3.6,
+  "text": "Yeah, two billion. Yeah, maybe we just"
+ },
+ {
+  "start": 1410.96,
+  "duration": 2.88,
+  "text": "screenshot this portfolio and I just"
+ },
+ {
+  "start": 1412.48,
+  "duration": 2.88,
+  "text": "send it to my broker and say, \"Can you"
+ },
+ {
+  "start": 1413.84,
+  "duration": 3.52,
+  "text": "buy all of these for me? Just split it"
+ },
+ {
+  "start": 1415.36,
+  "duration": 3.679,
+  "text": "across my whole portfolio cuz clearly"
+ },
+ {
+  "start": 1417.36,
+  "duration": 4.08,
+  "text": "Jensen knows what he's doing.\" But the"
+ },
+ {
+  "start": 1419.039,
+  "duration": 4.241,
+  "text": "the company is doing remarkably well"
+ },
+ {
+  "start": 1421.44,
+  "duration": 3.44,
+  "text": "because they have contracts from"
+ },
+ {
+  "start": 1423.28,
+  "duration": 3.519,
+  "text": "companies that you actually have heard"
+ },
+ {
+  "start": 1424.88,
+  "duration": 4.799,
+  "text": "of. They have $20 billion contract from"
+ },
+ {
+  "start": 1426.799,
+  "duration": 5.76,
+  "text": "Microsoft. They have a $27 billion"
+ },
+ {
+  "start": 1429.679,
+  "duration": 5.36,
+  "text": "contract from Meta and then they have a"
+ },
+ {
+  "start": 1432.559,
+  "duration": 5.12,
+  "text": "backlog that's approaching $50 billion"
+ },
+ {
+  "start": 1435.039,
+  "duration": 5.12,
+  "text": "for the years 2027 all the way out to"
+ },
+ {
+  "start": 1437.679,
+  "duration": 5.681,
+  "text": "2031. And this is the thing that we talk"
+ },
+ {
+  "start": 1440.159,
+  "duration": 6.88,
+  "text": "about a lot too is that the the useful"
+ },
+ {
+  "start": 1443.36,
+  "duration": 4.88,
+  "text": "life of a GPU has extended so far that I"
+ },
+ {
+  "start": 1447.039,
+  "duration": 2.88,
+  "text": "think these companies are getting"
+ },
+ {
+  "start": 1448.24,
+  "duration": 3.52,
+  "text": "revalued and reunderwitten based on"
+ },
+ {
+  "start": 1449.919,
+  "duration": 5.441,
+  "text": "that. Because a lot of the time people"
+ },
+ {
+  "start": 1451.76,
+  "duration": 6.08,
+  "text": "would say that, oh, if you have a GB 100"
+ },
+ {
+  "start": 1455.36,
+  "duration": 4.559,
+  "text": "today, it's going to be worth 10% of"
+ },
+ {
+  "start": 1457.84,
+  "duration": 4.16,
+  "text": "what it is today, 5 years from now. And"
+ },
+ {
+  "start": 1459.919,
+  "duration": 4.161,
+  "text": "there's a 5year depreciation schedule."
+ },
+ {
+  "start": 1462.0,
+  "duration": 4.24,
+  "text": "The reality is is that GPU from 3 to 4"
+ },
+ {
+  "start": 1464.08,
+  "duration": 4.16,
+  "text": "years ago is worth more today per hour"
+ },
+ {
+  "start": 1466.24,
+  "duration": 4.48,
+  "text": "than it was back then. And so long as"
+ },
+ {
+  "start": 1468.24,
+  "duration": 4.319,
+  "text": "this demand curve continues, these GPUs,"
+ },
+ {
+  "start": 1470.72,
+  "duration": 4.16,
+  "text": "the useful life of them is going to"
+ },
+ {
+  "start": 1472.559,
+  "duration": 4.24,
+  "text": "continue to extend out over longer and"
+ },
+ {
+  "start": 1474.88,
+  "duration": 3.36,
+  "text": "longer durations, making the inventory"
+ },
+ {
+  "start": 1476.799,
+  "duration": 3.281,
+  "text": "of these companies more and more"
+ },
+ {
+  "start": 1478.24,
+  "duration": 2.96,
+  "text": "valuable. And if that trend continues,"
+ },
+ {
+  "start": 1480.08,
+  "duration": 2.88,
+  "text": "everyone's going to have to continue to"
+ },
+ {
+  "start": 1481.2,
+  "duration": 4.24,
+  "text": "reunderwite these companies based on"
+ },
+ {
+  "start": 1482.96,
+  "duration": 4.0,
+  "text": "this new depreciation scale and that is"
+ },
+ {
+  "start": 1485.44,
+  "duration": 3.2,
+  "text": "going to continue to bring the value of"
+ },
+ {
+  "start": 1486.96,
+  "duration": 2.959,
+  "text": "the company up. They have the scarce"
+ },
+ {
+  "start": 1488.64,
+  "duration": 2.88,
+  "text": "resource which is the ability to"
+ },
+ {
+  "start": 1489.919,
+  "duration": 2.88,
+  "text": "actually build these data centers which"
+ },
+ {
+  "start": 1491.52,
+  "duration": 3.279,
+  "text": "means they have the land, they have the"
+ },
+ {
+  "start": 1492.799,
+  "duration": 3.921,
+  "text": "power, they have the shell and this is"
+ },
+ {
+  "start": 1494.799,
+  "duration": 4.561,
+  "text": "another company that is doing it pretty"
+ },
+ {
+  "start": 1496.72,
+  "duration": 4.88,
+  "text": "well. So Nebius is a good example."
+ },
+ {
+  "start": 1499.36,
+  "duration": 6.24,
+  "text": "Neoclouds in general are a good example"
+ },
+ {
+  "start": 1501.6,
+  "duration": 5.52,
+  "text": "of just like this insane demand that is"
+ },
+ {
+  "start": 1505.6,
+  "duration": 3.28,
+  "text": "insatiable. It's like no one can"
+ },
+ {
+  "start": 1507.12,
+  "duration": 4.32,
+  "text": "actually provide enough energy, enough"
+ },
+ {
+  "start": 1508.88,
+  "duration": 4.159,
+  "text": "GPUs that are powered online and any"
+ },
+ {
+  "start": 1511.44,
+  "duration": 3.76,
+  "text": "company that's able to contribute to"
+ },
+ {
+  "start": 1513.039,
+  "duration": 3.681,
+  "text": "that is just going to continue to grow"
+ },
+ {
+  "start": 1515.2,
+  "duration": 3.28,
+  "text": "so long as this demand stays there and"
+ },
+ {
+  "start": 1516.72,
+  "duration": 4.64,
+  "text": "there's no signs of it slowing down. you"
+ },
+ {
+  "start": 1518.48,
+  "duration": 5.199,
+  "text": "you know as we talk about this it's so"
+ },
+ {
+  "start": 1521.36,
+  "duration": 5.28,
+  "text": "interesting to see this sort of"
+ },
+ {
+  "start": 1523.679,
+  "duration": 6.88,
+  "text": ">> it's like this entire ecosystem that has"
+ },
+ {
+  "start": 1526.64,
+  "duration": 5.84,
+  "text": "built around the GPU is GPUs are"
+ },
+ {
+  "start": 1530.559,
+  "duration": 3.921,
+  "text": "basically the new gold bar right there's"
+ },
+ {
+  "start": 1532.48,
+  "duration": 3.679,
+  "text": "this whole economy around this this"
+ },
+ {
+  "start": 1534.48,
+  "duration": 4.48,
+  "text": "there this news that I was seeing um"
+ },
+ {
+  "start": 1536.159,
+  "duration": 5.921,
+  "text": "earlier this week that um the Chicago"
+ },
+ {
+  "start": 1538.96,
+  "duration": 6.319,
+  "text": "mercantile exchange CMMC I believe is"
+ },
+ {
+  "start": 1542.08,
+  "duration": 5.839,
+  "text": "setting up a compute futures trading"
+ },
+ {
+  "start": 1545.279,
+  "duration": 4.88,
+  "text": "index so that you can like hedge trade"
+ },
+ {
+  "start": 1547.919,
+  "duration": 4.721,
+  "text": "trades and do trades based off of"
+ },
+ {
+  "start": 1550.159,
+  "duration": 4.88,
+  "text": "compute and GPU infrastructure. It is"
+ },
+ {
+  "start": 1552.64,
+  "duration": 5.039,
+  "text": "becoming a financial instrument that you"
+ },
+ {
+  "start": 1555.039,
+  "duration": 4.321,
+  "text": "can kind of like eventually borrow money"
+ },
+ {
+  "start": 1557.679,
+  "duration": 3.36,
+  "text": "off of. Yeah, that's what Nvidia and a"
+ },
+ {
+  "start": 1559.36,
+  "duration": 3.76,
+  "text": "ton of other companies are doing. Um,"
+ },
+ {
+  "start": 1561.039,
+  "duration": 4.24,
+  "text": "and so it's this kind of like pseudo"
+ },
+ {
+  "start": 1563.12,
+  "duration": 3.76,
+  "text": "proxy investment vehicle where it's just"
+ },
+ {
+  "start": 1565.279,
+  "duration": 3.681,
+  "text": "based around GPUs and this whole"
+ },
+ {
+  "start": 1566.88,
+  "duration": 4.0,
+  "text": "ecosystem is now blossoming around it."
+ },
+ {
+  "start": 1568.96,
+  "duration": 3.76,
+  "text": "Whether it's neoclouds, whether it's"
+ },
+ {
+  "start": 1570.88,
+  "duration": 3.52,
+  "text": "optical light fibers, whether it's the"
+ },
+ {
+  "start": 1572.72,
+  "duration": 3.76,
+  "text": "silicon itself, whether it's the chip"
+ },
+ {
+  "start": 1574.4,
+  "duration": 4.24,
+  "text": "design that helps transmit all this kind"
+ },
+ {
+  "start": 1576.48,
+  "duration": 3.92,
+  "text": "of power, it is formed around the"
+ },
+ {
+  "start": 1578.64,
+  "duration": 4.639,
+  "text": "gravitational pull of these GPUs is"
+ },
+ {
+  "start": 1580.4,
+  "duration": 4.32,
+  "text": "pretty insane. Um, one final note that I"
+ },
+ {
+  "start": 1583.279,
+  "duration": 3.041,
+  "text": "wanted to mention for Nebia"
+ },
+ {
+  "start": 1584.72,
+  "duration": 4.16,
+  "text": "specifically, and they have the same"
+ },
+ {
+  "start": 1586.32,
+  "duration": 4.959,
+  "text": "advantage that coreweave and iron has is"
+ },
+ {
+  "start": 1588.88,
+  "duration": 4.48,
+  "text": "permitting and licenses like yawn,"
+ },
+ {
+  "start": 1591.279,
+  "duration": 4.161,
+  "text": "right? Like who the hell cares? As we"
+ },
+ {
+  "start": 1593.36,
+  "duration": 4.559,
+  "text": "mentioned earlier, a lot of the"
+ },
+ {
+  "start": 1595.44,
+  "duration": 6.16,
+  "text": "five-year lead time to get like power"
+ },
+ {
+  "start": 1597.919,
+  "duration": 6.0,
+  "text": "and energy to your GPUs is regulatory."
+ },
+ {
+  "start": 1601.6,
+  "duration": 3.92,
+  "text": "It's red tape. It's trying to jump"
+ },
+ {
+  "start": 1603.919,
+  "duration": 4.961,
+  "text": "through the government hoops to get all"
+ },
+ {
+  "start": 1605.52,
+  "duration": 6.56,
+  "text": "of this figured out. Nebus, Iron,"
+ },
+ {
+  "start": 1608.88,
+  "duration": 5.279,
+  "text": "Coreweave all have this permitting in"
+ },
+ {
+  "start": 1612.08,
+  "duration": 3.92,
+  "text": "advanced stages and that's why they're"
+ },
+ {
+  "start": 1614.159,
+  "duration": 4.64,
+  "text": "signing these multi-billion dollar deals"
+ },
+ {
+  "start": 1616.0,
+  "duration": 5.2,
+  "text": "with Meta, um, Google, and all the other"
+ },
+ {
+  "start": 1618.799,
+  "duration": 4.24,
+  "text": "hyperscalers because they have this"
+ },
+ {
+  "start": 1621.2,
+  "duration": 4.079,
+  "text": "advantage. It's all a regulatory game."
+ },
+ {
+  "start": 1623.039,
+  "duration": 5.201,
+  "text": "It's all a hardware game. Whoever can"
+ },
+ {
+  "start": 1625.279,
+  "duration": 4.64,
+  "text": "figure out a way to arbitrage the the"
+ },
+ {
+  "start": 1628.24,
+  "duration": 3.52,
+  "text": "the red tape that they're currently"
+ },
+ {
+  "start": 1629.919,
+  "duration": 4.561,
+  "text": "facing will end up winning pretty"
+ },
+ {
+  "start": 1631.76,
+  "duration": 4.72,
+  "text": "hugely. And if you look at what Leopold"
+ },
+ {
+  "start": 1634.48,
+  "duration": 4.24,
+  "text": "Ashenbr is investing in, if you look at"
+ },
+ {
+  "start": 1636.48,
+  "duration": 3.439,
+  "text": "what uh Jensen is investing in, the"
+ },
+ {
+  "start": 1638.72,
+  "duration": 3.199,
+  "text": "people who are on the ground that are"
+ },
+ {
+  "start": 1639.919,
+  "duration": 3.441,
+  "text": "seeing these bottlenecks in real time,"
+ },
+ {
+  "start": 1641.919,
+  "duration": 3.12,
+  "text": "that can kind of give you an idea of"
+ },
+ {
+  "start": 1643.36,
+  "duration": 2.72,
+  "text": "where that AI capital is eventually"
+ },
+ {
+  "start": 1645.039,
+  "duration": 2.64,
+  "text": "going to flow."
+ },
+ {
+  "start": 1646.08,
+  "duration": 3.04,
+  "text": ">> Yeah. And then one one final point on"
+ },
+ {
+  "start": 1647.679,
+  "duration": 2.961,
+  "text": "the neoclouds which I think is fun and"
+ },
+ {
+  "start": 1649.12,
+  "duration": 3.28,
+  "text": "underrated and a lot of people don't"
+ },
+ {
+  "start": 1650.64,
+  "duration": 3.68,
+  "text": "recognize what the incentive is to go"
+ },
+ {
+  "start": 1652.4,
+  "duration": 3.36,
+  "text": "with them as if you don't need the GPUs"
+ },
+ {
+  "start": 1654.32,
+  "duration": 3.52,
+  "text": "but if you're a large company like Meta"
+ },
+ {
+  "start": 1655.76,
+  "duration": 4.159,
+  "text": "for example who has that $27 billion"
+ },
+ {
+  "start": 1657.84,
+  "duration": 4.4,
+  "text": "deal with Nebius you can actually write"
+ },
+ {
+  "start": 1659.919,
+  "duration": 4.401,
+  "text": "off that spend as an expense spread over"
+ },
+ {
+  "start": 1662.24,
+  "duration": 3.679,
+  "text": "years instead of just like hammering"
+ },
+ {
+  "start": 1664.32,
+  "duration": 4.0,
+  "text": "your free cash flow with this increased"
+ },
+ {
+  "start": 1665.919,
+  "duration": 4.321,
+  "text": "capex today. And for a lot of earnings"
+ },
+ {
+  "start": 1668.32,
+  "duration": 3.839,
+  "text": "reports we see the first numbers we go"
+ },
+ {
+  "start": 1670.24,
+  "duration": 3.36,
+  "text": "to look at are the capex. How much are"
+ },
+ {
+  "start": 1672.159,
+  "duration": 3.041,
+  "text": "they going to be spending on building"
+ },
+ {
+  "start": 1673.6,
+  "duration": 3.04,
+  "text": "out compute? And if that number is too"
+ },
+ {
+  "start": 1675.2,
+  "duration": 3.359,
+  "text": "high based on what the market believes"
+ },
+ {
+  "start": 1676.64,
+  "duration": 3.919,
+  "text": "they can actually build, then they get"
+ },
+ {
+  "start": 1678.559,
+  "duration": 3.921,
+  "text": "crushed for it. So a way to kind of"
+ },
+ {
+  "start": 1680.559,
+  "duration": 4.0,
+  "text": "obuscate that is by investing in these"
+ },
+ {
+  "start": 1682.48,
+  "duration": 3.84,
+  "text": "neoclouds signing these deals that can"
+ },
+ {
+  "start": 1684.559,
+  "duration": 3.281,
+  "text": "then be extended out over the years and"
+ },
+ {
+  "start": 1686.32,
+  "duration": 2.719,
+  "text": "don't immediately crush your balance"
+ },
+ {
+  "start": 1687.84,
+  "duration": 3.68,
+  "text": "sheet like we're seeing a lot of these"
+ },
+ {
+  "start": 1689.039,
+  "duration": 4.0,
+  "text": "companies doing. Um Google being one,"
+ },
+ {
+  "start": 1691.52,
+  "duration": 3.039,
+  "text": "Nvidia being one where they just raised"
+ },
+ {
+  "start": 1693.039,
+  "duration": 3.12,
+  "text": "$25 billion. So it's an interesting"
+ },
+ {
+  "start": 1694.559,
+  "duration": 3.521,
+  "text": "financial instrument as well that these"
+ },
+ {
+  "start": 1696.159,
+  "duration": 5.201,
+  "text": "companies are using. But I think that is"
+ },
+ {
+  "start": 1698.08,
+  "duration": 5.68,
+  "text": "mostly it in the hardware energy stack."
+ },
+ {
+  "start": 1701.36,
+  "duration": 4.799,
+  "text": "That's where we are. Um, how do we how"
+ },
+ {
+  "start": 1703.76,
+  "duration": 3.84,
+  "text": "do we do how do we do I'm curious. Like"
+ },
+ {
+  "start": 1706.159,
+  "duration": 3.921,
+  "text": "people have been asking for this episode"
+ },
+ {
+  "start": 1707.6,
+  "duration": 4.88,
+  "text": "for a while. I I feel like we did a good"
+ },
+ {
+  "start": 1710.08,
+  "duration": 4.0,
+  "text": "job kind of shephering the story between"
+ },
+ {
+  "start": 1712.48,
+  "duration": 2.16,
+  "text": "these companies. Josh, do you feel the"
+ },
+ {
+  "start": 1714.08,
+  "duration": 2.959,
+  "text": "same?"
+ },
+ {
+  "start": 1714.64,
+  "duration": 3.919,
+  "text": ">> I feel pretty good about it. I think"
+ },
+ {
+  "start": 1717.039,
+  "duration": 3.441,
+  "text": "there's this like"
+ },
+ {
+  "start": 1718.559,
+  "duration": 4.321,
+  "text": ">> the layers go so deep and you could even"
+ },
+ {
+  "start": 1720.48,
+  "duration": 5.199,
+  "text": "go deeper than this with like the actual"
+ },
+ {
+  "start": 1722.88,
+  "duration": 5.44,
+  "text": "um manufacturing of this and like who is"
+ },
+ {
+  "start": 1725.679,
+  "duration": 4.24,
+  "text": "supplying all the raw materials in. But"
+ },
+ {
+  "start": 1728.32,
+  "duration": 3.359,
+  "text": "I think this is about as low as you need"
+ },
+ {
+  "start": 1729.919,
+  "duration": 3.201,
+  "text": "to get because this is the this is the"
+ },
+ {
+  "start": 1731.679,
+  "duration": 2.801,
+  "text": "interesting part. Past this, you start"
+ },
+ {
+  "start": 1733.12,
+  "duration": 3.039,
+  "text": "getting into all the science and physics"
+ },
+ {
+  "start": 1734.48,
+  "duration": 3.199,
+  "text": "that I'm not sure super interesting, but"
+ },
+ {
+  "start": 1736.159,
+  "duration": 3.12,
+  "text": "I feel good about this. I actually"
+ },
+ {
+  "start": 1737.679,
+  "duration": 3.761,
+  "text": "learned a lot in preparing and recording"
+ },
+ {
+  "start": 1739.279,
+  "duration": 3.681,
+  "text": "for this episode as it relates to just"
+ },
+ {
+  "start": 1741.44,
+  "duration": 3.28,
+  "text": "like where the bottlenecks are, who's"
+ },
+ {
+  "start": 1742.96,
+  "duration": 3.439,
+  "text": "responsible for them. I didn't even know"
+ },
+ {
+  "start": 1744.72,
+  "duration": 3.28,
+  "text": "what Marvel was until Jensen talked"
+ },
+ {
+  "start": 1746.399,
+  "duration": 3.201,
+  "text": "about them on stage. So, we're learning"
+ },
+ {
+  "start": 1748.0,
+  "duration": 3.039,
+  "text": "a lot about them. There's a lot of alpha"
+ },
+ {
+  "start": 1749.6,
+  "duration": 3.28,
+  "text": "in coming across these early. I mean,"
+ },
+ {
+  "start": 1751.039,
+  "duration": 3.841,
+  "text": "all the companies so far, they've done"
+ },
+ {
+  "start": 1752.88,
+  "duration": 3.76,
+  "text": "pretty well. It's no lie. Like, people"
+ },
+ {
+  "start": 1754.88,
+  "duration": 4.399,
+  "text": "know about this. This is not this like"
+ },
+ {
+  "start": 1756.64,
+  "duration": 4.0,
+  "text": "deep alpha, but there is a really great"
+ },
+ {
+  "start": 1759.279,
+  "duration": 3.76,
+  "text": "opportunity and these companies are"
+ },
+ {
+  "start": 1760.64,
+  "duration": 5.44,
+  "text": "building valuable goods and services for"
+ },
+ {
+  "start": 1763.039,
+  "duration": 4.721,
+  "text": "companies that need them. So yeah, I"
+ },
+ {
+  "start": 1766.08,
+  "duration": 3.839,
+  "text": "think that's probably it. That covers"
+ },
+ {
+  "start": 1767.76,
+  "duration": 4.399,
+  "text": "the whole thing. We we went through the"
+ },
+ {
+  "start": 1769.919,
+  "duration": 4.161,
+  "text": "stack all the way down to the bottom. We"
+ },
+ {
+  "start": 1772.159,
+  "duration": 3.281,
+  "text": "previously covered the higher parts of"
+ },
+ {
+  "start": 1774.08,
+  "duration": 2.959,
+  "text": "the stack. If you're interested in that"
+ },
+ {
+  "start": 1775.44,
+  "duration": 3.119,
+  "text": "episode, you can find it. Uh we'll link"
+ },
+ {
+  "start": 1777.039,
+  "duration": 2.961,
+  "text": "it in the description. It's also in our"
+ },
+ {
+  "start": 1778.559,
+  "duration": 2.801,
+  "text": "channel. You may have heard it if you've"
+ },
+ {
+  "start": 1780.0,
+  "duration": 3.279,
+  "text": "been around. But yeah, I think that's"
+ },
+ {
+  "start": 1781.36,
+  "duration": 4.88,
+  "text": "pretty much it. That is covering the"
+ },
+ {
+  "start": 1783.279,
+  "duration": 6.081,
+  "text": "base layer, the energy infra layer of"
+ },
+ {
+  "start": 1786.24,
+  "duration": 6.4,
+  "text": "this AI stack. There is one more layer"
+ },
+ {
+  "start": 1789.36,
+  "duration": 5.52,
+  "text": "Josh that I not today, not next week,"
+ },
+ {
+  "start": 1792.64,
+  "duration": 3.919,
+  "text": "but maybe in a few months time that we"
+ },
+ {
+  "start": 1794.88,
+  "duration": 4.56,
+  "text": "need to prep hard for which is the"
+ },
+ {
+  "start": 1796.559,
+  "duration": 5.041,
+  "text": "substrate layer. That is the the one at"
+ },
+ {
+  "start": 1799.44,
+  "duration": 3.44,
+  "text": "the bottom of the bottom. That is we're"
+ },
+ {
+  "start": 1801.6,
+  "duration": 2.88,
+  "text": "talking we're going back to old school"
+ },
+ {
+  "start": 1802.88,
+  "duration": 4.48,
+  "text": "days. We're talking about raw materials"
+ },
+ {
+  "start": 1804.48,
+  "duration": 5.04,
+  "text": "here that uh actually help form the"
+ },
+ {
+  "start": 1807.36,
+  "duration": 3.919,
+  "text": "materials, the silicon itself, the"
+ },
+ {
+  "start": 1809.52,
+  "duration": 3.759,
+  "text": "wiring that we've been speaking about."
+ },
+ {
+  "start": 1811.279,
+  "duration": 4.161,
+  "text": "Where do those materials come from? And"
+ },
+ {
+  "start": 1813.279,
+  "duration": 4.081,
+  "text": "like fun little nugget, an Easter egg"
+ },
+ {
+  "start": 1815.44,
+  "duration": 3.599,
+  "text": "before you even hear anything about this"
+ },
+ {
+  "start": 1817.36,
+  "duration": 4.88,
+  "text": "episode is the majority of those"
+ },
+ {
+  "start": 1819.039,
+  "duration": 5.921,
+  "text": "materials, they're in Japan. And Japan"
+ },
+ {
+  "start": 1822.24,
+  "duration": 4.319,
+  "text": "has a company that manufactures toilets."
+ },
+ {
+  "start": 1824.96,
+  "duration": 3.12,
+  "text": "It's known as Toto. In fact, if you look"
+ },
+ {
+  "start": 1826.559,
+  "duration": 2.48,
+  "text": "at your toilet right now, you might"
+ },
+ {
+  "start": 1828.08,
+  "duration": 3.199,
+  "text": "filmed an episode about this."
+ },
+ {
+  "start": 1829.039,
+  "duration": 4.401,
+  "text": ">> We filmed an episode about Toto. They"
+ },
+ {
+  "start": 1831.279,
+  "duration": 4.721,
+  "text": "happen to have machines which get access"
+ },
+ {
+  "start": 1833.44,
+  "duration": 4.32,
+  "text": "to this really funky material that is"
+ },
+ {
+  "start": 1836.0,
+  "duration": 4.08,
+  "text": "only accessible in Japan or primarily"
+ },
+ {
+  "start": 1837.76,
+  "duration": 4.96,
+  "text": "based in Japan that is used to make"
+ },
+ {
+  "start": 1840.08,
+  "duration": 4.8,
+  "text": "GPUs. It is an essential component in"
+ },
+ {
+  "start": 1842.72,
+  "duration": 3.12,
+  "text": "Nvidia's manufacturing stack. Just a"
+ },
+ {
+  "start": 1844.88,
+  "duration": 2.799,
+  "text": "little fun fact for you. We're going to"
+ },
+ {
+  "start": 1845.84,
+  "duration": 3.439,
+  "text": "make an episode on that eventually."
+ },
+ {
+  "start": 1847.679,
+  "duration": 3.681,
+  "text": "There's a teaser. What do toilet bowls"
+ },
+ {
+  "start": 1849.279,
+  "duration": 2.961,
+  "text": "and AI have in common? Ceramic is one"
+ },
+ {
+  "start": 1851.36,
+  "duration": 3.679,
+  "text": "answer."
+ },
+ {
+  "start": 1852.24,
+  "duration": 4.64,
+  "text": ">> Billions of dollars of market cap."
+ },
+ {
+  "start": 1855.039,
+  "duration": 4.161,
+  "text": ">> Maybe we can do this again. We'll do it"
+ },
+ {
+  "start": 1856.88,
+  "duration": 4.159,
+  "text": "for the furthest down the stack. It's"
+ },
+ {
+  "start": 1859.2,
+  "duration": 3.68,
+  "text": "amazing how granular it gets. Like when"
+ },
+ {
+  "start": 1861.039,
+  "duration": 3.601,
+  "text": "we talk about these two nanometer chips"
+ },
+ {
+  "start": 1862.88,
+  "duration": 3.36,
+  "text": "that are coming down the line, the"
+ },
+ {
+  "start": 1864.64,
+  "duration": 3.12,
+  "text": "difference is a matter of atoms. Like"
+ },
+ {
+  "start": 1866.24,
+  "duration": 3.84,
+  "text": "they are literally constructing on the"
+ },
+ {
+  "start": 1867.76,
+  "duration": 4.0,
+  "text": "atomic level five atoms. And if one of"
+ },
+ {
+  "start": 1870.08,
+  "duration": 3.599,
+  "text": "them is in the wrong spot, then these"
+ },
+ {
+  "start": 1871.76,
+  "duration": 3.68,
+  "text": "things don't work. So the the precision"
+ },
+ {
+  "start": 1873.679,
+  "duration": 3.201,
+  "text": "required to make this happen is is like"
+ },
+ {
+  "start": 1875.44,
+  "duration": 3.599,
+  "text": "it's unbelievable. There's nothing else"
+ },
+ {
+  "start": 1876.88,
+  "duration": 4.96,
+  "text": "in the history of humanity that has ever"
+ },
+ {
+  "start": 1879.039,
+  "duration": 4.0,
+  "text": "been so complex as this. There's just"
+ },
+ {
+  "start": 1881.84,
+  "duration": 3.36,
+  "text": "nothing that that humans have made at"
+ },
+ {
+  "start": 1883.039,
+  "duration": 4.081,
+  "text": "least. And going down the stack, it's"
+ },
+ {
+  "start": 1885.2,
+  "duration": 3.68,
+  "text": "just unbelievable to see. And the"
+ },
+ {
+  "start": 1887.12,
+  "duration": 3.679,
+  "text": "resulting output is you could type into"
+ },
+ {
+  "start": 1888.88,
+  "duration": 3.679,
+  "text": "your chat box and you get intelligence"
+ },
+ {
+  "start": 1890.799,
+  "duration": 4.801,
+  "text": "out and it seems imperceivable from"
+ },
+ {
+  "start": 1892.559,
+  "duration": 5.12,
+  "text": "magic. So that is the AI energy stack"
+ },
+ {
+  "start": 1895.6,
+  "duration": 4.4,
+  "text": "episode. I hope you enjoyed. If you did,"
+ },
+ {
+  "start": 1897.679,
+  "duration": 3.521,
+  "text": "please be sure to leave a comment, share"
+ },
+ {
+  "start": 1900.0,
+  "duration": 2.48,
+  "text": "with a friend who you think might be"
+ },
+ {
+  "start": 1901.2,
+  "duration": 2.959,
+  "text": "interested. Be like, \"Yo, bro, you"
+ },
+ {
+  "start": 1902.48,
+  "duration": 3.039,
+  "text": "should check out this uh this company."
+ },
+ {
+  "start": 1904.159,
+  "duration": 2.88,
+  "text": "These guys on Limitless talked about it"
+ },
+ {
+  "start": 1905.519,
+  "duration": 3.121,
+  "text": "and they made a pretty interesting"
+ },
+ {
+  "start": 1907.039,
+  "duration": 3.36,
+  "text": "case.\" Again, none of this is investment"
+ },
+ {
+  "start": 1908.64,
+  "duration": 3.326,
+  "text": "advice. I'm not exposed to half these"
+ },
+ {
+  "start": 1910.399,
+  "duration": 1.601,
+  "text": "companies for better or worse."
+ },
+ {
+  "start": 1911.966,
+  "duration": 1.794,
+  "text": ">> [laughter]"
+ },
+ {
+  "start": 1912.0,
+  "duration": 4.08,
+  "text": ">> But"
+ },
+ {
+  "start": 1913.76,
+  "duration": 3.44,
+  "text": ">> and we should start following Yeah, we"
+ },
+ {
+  "start": 1916.08,
+  "duration": 3.04,
+  "text": "probably should. We should just copy"
+ },
+ {
+  "start": 1917.2,
+  "duration": 3.04,
+  "text": "trade our own episodes because like"
+ },
+ {
+  "start": 1919.12,
+  "duration": 3.039,
+  "text": "everything that we mentioned has been"
+ },
+ {
+  "start": 1920.24,
+  "duration": 3.2,
+  "text": "going nuclear. That's where that's the"
+ },
+ {
+  "start": 1922.159,
+  "duration": 3.12,
+  "text": "current state of the union. So if you"
+ },
+ {
+  "start": 1923.44,
+  "duration": 3.44,
+  "text": "invest, listen, that's on you. We're"
+ },
+ {
+  "start": 1925.279,
+  "duration": 4.081,
+  "text": "we're too stupid to take our own advice"
+ },
+ {
+  "start": 1926.88,
+  "duration": 4.32,
+  "text": "sometimes. But that is the episode."
+ },
+ {
+  "start": 1929.36,
+  "duration": 4.4,
+  "text": "Thank you all so much for watching. Um"
+ },
+ {
+  "start": 1931.2,
+  "duration": 4.479,
+  "text": "don't forget to share, like, subscribe,"
+ },
+ {
+  "start": 1933.76,
+  "duration": 3.2,
+  "text": "leave a comment on something we missed."
+ },
+ {
+  "start": 1935.679,
+  "duration": 2.321,
+  "text": "Is there another one? Is there another"
+ },
+ {
+  "start": 1936.96,
+  "duration": 2.719,
+  "text": "layer of the stack that we're missing?"
+ },
+ {
+  "start": 1938.0,
+  "duration": 3.76,
+  "text": "Is there another company that is going"
+ },
+ {
+  "start": 1939.679,
+  "duration": 4.48,
+  "text": "to go nuclear? That'd be [music] good to"
+ },
+ {
+  "start": 1941.76,
+  "duration": 3.6,
+  "text": "know just out of curiosity. But yeah, I"
+ },
+ {
+  "start": 1944.159,
+  "duration": 5.0,
+  "text": "think that's it. So, we'll see you in"
+ },
+ {
+  "start": 1945.36,
+  "duration": 3.799,
+  "text": "the next one. See you [music] guys."
+ }
+]

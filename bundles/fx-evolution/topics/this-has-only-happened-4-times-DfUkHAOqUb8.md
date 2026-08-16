@@ -61,3 +61,4 @@ The channel expects the semiconductor overbought extreme to resolve the way hist
 - [This Is Absolutely Wild…](/topics/this-is-absolutely-wild-dM6fuV6HLk8.md) — continuation — the 37% SOX month prints fourth-ever RSI-above-80 reading
 - [Could This Really Happen?](/topics/could-this-really-happen-hgGZK02YAY4.md) — outcome — Berkshire's record cash finally deploys, $23.5B under Abel
 - [Are We In A Buy The Rumor... Sell The Fact Market?](/topics/are-we-in-a-buy-the-rumor-sell-the-fact-market-xoYnqz4zPHQ.md) — outcome — Meta's -11% earnings punishment confirms the sell-the-fact read
+- [The AI Hardware Cycle Top Watch](../../theses/topics/ai-hardware-cycle-2026.md) — synthesis — this episode is a source for the thesis

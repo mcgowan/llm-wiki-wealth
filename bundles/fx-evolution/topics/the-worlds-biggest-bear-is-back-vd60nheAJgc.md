@@ -64,3 +64,4 @@ The channel expects the calm-before-the-storm phase of the midterm-year VIX cycl
 - [YOU CAN’T UNSEE THIS…](/topics/you-cant-unsee-this-ozxv--dgLmw.md) — outcome — the mega-IPO wave Burry warned about arrives at $2.1T
 - [This Is Pretty Weird... SP500, Nasdaq, SPCX, TSM](/topics/this-is-pretty-weird-sp500-nasdaq-spcx-tsm-p9hX43795bM.md) — outcome — the IPO-wave top call lands as SpaceX breaks issue price
 - [This Is Not Normal… [SP500, Nasdaq]](/topics/this-is-not-normal-sp500-nasdaq-0szBBplN-rk.md) — outcome — dollar-yen breaches the 160 Bank of Japan line despite hikes
+- [The AI Hardware Cycle Top Watch](../../theses/topics/ai-hardware-cycle-2026.md) — synthesis — this episode is a source for the thesis

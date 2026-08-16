@@ -1,0 +1,3392 @@
+[
+ {
+  "start": 0.0,
+  "duration": 4.16,
+  "text": "The number one question we keep getting"
+ },
+ {
+  "start": 1.36,
+  "duration": 4.36,
+  "text": "asked is will AI replace my job? Well,"
+ },
+ {
+  "start": 4.16,
+  "duration": 3.76,
+  "text": "now we have an answer. The Godfather of"
+ },
+ {
+  "start": 5.72,
+  "duration": 3.84,
+  "text": "AI, Andrej Karpathy, released a report"
+ },
+ {
+  "start": 7.92,
+  "duration": 3.96,
+  "text": "which tells us which jobs are at most"
+ },
+ {
+  "start": 9.56,
+  "duration": 4.04,
+  "text": "risk of being replaced by AI, and it's"
+ },
+ {
+  "start": 11.88,
+  "duration": 3.56,
+  "text": "not quite what you might think. Jobs"
+ },
+ {
+  "start": 13.6,
+  "duration": 3.48,
+  "text": "like financial analysts, computer"
+ },
+ {
+  "start": 15.44,
+  "duration": 3.48,
+  "text": "programming, and transcriptioning are at"
+ },
+ {
+  "start": 17.08,
+  "duration": 3.24,
+  "text": "most risk, but what shocks me the most"
+ },
+ {
+  "start": 18.92,
+  "duration": 3.8,
+  "text": "are the ones that are the safest."
+ },
+ {
+  "start": 20.32,
+  "duration": 5.08,
+  "text": "Plumbing, bartending, being a mechanic."
+ },
+ {
+  "start": 22.72,
+  "duration": 4.28,
+  "text": "Turns out AI won't replace manual labor"
+ },
+ {
+  "start": 25.4,
+  "duration": 3.84,
+  "text": "because it just doesn't have any hands."
+ },
+ {
+  "start": 27.0,
+  "duration": 3.92,
+  "text": "It still requires human bodies. But on"
+ },
+ {
+  "start": 29.24,
+  "duration": 3.88,
+  "text": "the other hand, if your job involves a"
+ },
+ {
+  "start": 30.92,
+  "duration": 3.88,
+  "text": "computer, you might be kind of cooked at"
+ },
+ {
+  "start": 33.12,
+  "duration": 3.92,
+  "text": "this point. But it's not all doom and"
+ },
+ {
+  "start": 34.8,
+  "duration": 3.68,
+  "text": "gloom. The report measures AI exposure,"
+ },
+ {
+  "start": 37.04,
+  "duration": 4.24,
+  "text": "which doesn't necessarily imply"
+ },
+ {
+  "start": 38.48,
+  "duration": 4.36,
+  "text": "replacement, but rather the evolution of"
+ },
+ {
+  "start": 41.28,
+  "duration": 3.56,
+  "text": "job roles. What your job looks like"
+ },
+ {
+  "start": 42.84,
+  "duration": 4.16,
+  "text": "today is very much going to look very"
+ },
+ {
+  "start": 44.84,
+  "duration": 3.68,
+  "text": "different a few years from now. Yeah, so"
+ },
+ {
+  "start": 47.0,
+  "duration": 3.04,
+  "text": "brief timeline on how all this stuff"
+ },
+ {
+  "start": 48.52,
+  "duration": 3.16,
+  "text": "unfolded. On Saturday morning, Andrej"
+ },
+ {
+  "start": 50.04,
+  "duration": 3.88,
+  "text": "Karpathy, this is the guy who coined"
+ },
+ {
+  "start": 51.68,
+  "duration": 4.2,
+  "text": "vibe coding. He co-founded OpenAI. He"
+ },
+ {
+  "start": 53.92,
+  "duration": 3.8,
+  "text": "led AI at Tesla. I mean, this this is"
+ },
+ {
+  "start": 55.88,
+  "duration": 3.2,
+  "text": "the guy. He spent a few hours vibe"
+ },
+ {
+  "start": 57.72,
+  "duration": 3.76,
+  "text": "coding this project that scores every"
+ },
+ {
+  "start": 59.08,
+  "duration": 3.8,
+  "text": "job in America on a zero to one scale."
+ },
+ {
+  "start": 61.48,
+  "duration": 3.039,
+  "text": "Based on, like you said, Ejas, how"
+ },
+ {
+  "start": 62.88,
+  "duration": 3.44,
+  "text": "exposed is to AI. Now, this is not a"
+ },
+ {
+  "start": 64.519,
+  "duration": 3.601,
+  "text": "direct correlation to how likely it is"
+ },
+ {
+  "start": 66.32,
+  "duration": 3.2,
+  "text": "to be replaced, although there is some"
+ },
+ {
+  "start": 68.12,
+  "duration": 2.84,
+  "text": "indication of that. Basically, he"
+ },
+ {
+  "start": 69.52,
+  "duration": 3.36,
+  "text": "publishes this project and it goes"
+ },
+ {
+  "start": 70.96,
+  "duration": 3.64,
+  "text": "absolutely nuclear. Elon's replying,"
+ },
+ {
+  "start": 72.88,
+  "duration": 4.0,
+  "text": "Fortune picks it up. It's in all of the"
+ },
+ {
+  "start": 74.6,
+  "duration": 4.64,
+  "text": "major publications all within hours, and"
+ },
+ {
+  "start": 76.88,
+  "duration": 5.0,
+  "text": "then he deleted the repo. It was gone"
+ },
+ {
+  "start": 79.24,
+  "duration": 4.16,
+  "text": "off of the web completely and entirely."
+ },
+ {
+  "start": 81.88,
+  "duration": 4.36,
+  "text": "Thankfully, I was playing around with it"
+ },
+ {
+  "start": 83.4,
+  "duration": 4.32,
+  "text": "that night. I forked the repo and I"
+ },
+ {
+  "start": 86.24,
+  "duration": 3.56,
+  "text": "republished it on GitHub, and that's"
+ },
+ {
+  "start": 87.72,
+  "duration": 4.4,
+  "text": "what we're looking at here. And this is"
+ },
+ {
+  "start": 89.8,
+  "duration": 3.2,
+  "text": "the project. This is what shows all"
+ },
+ {
+  "start": 92.12,
+  "duration": 2.52,
+  "text": "these jobs that are going to be"
+ },
+ {
+  "start": 93.0,
+  "duration": 2.72,
+  "text": "replaced. If you see your job here,"
+ },
+ {
+  "start": 94.64,
+  "duration": 2.96,
+  "text": "that's okay. We're going to walk through"
+ },
+ {
+  "start": 95.72,
+  "duration": 3.72,
+  "text": "a bunch of categories about what is most"
+ },
+ {
+  "start": 97.6,
+  "duration": 3.12,
+  "text": "affected, what is least affected, and I"
+ },
+ {
+  "start": 99.44,
+  "duration": 2.68,
+  "text": "guess kind of the impact that AI is"
+ },
+ {
+  "start": 100.72,
+  "duration": 3.68,
+  "text": "going to have. So, Ejas, there's some"
+ },
+ {
+  "start": 102.12,
+  "duration": 3.24,
+  "text": "high numbers here on this left tab here"
+ },
+ {
+  "start": 104.4,
+  "duration": 2.36,
+  "text": "that maybe we can start by walking"
+ },
+ {
+  "start": 105.36,
+  "duration": 4.44,
+  "text": "through. Yeah, so what you're looking at"
+ },
+ {
+  "start": 106.76,
+  "duration": 4.36,
+  "text": "on the left is the total number of jobs"
+ },
+ {
+  "start": 109.8,
+  "duration": 4.4,
+  "text": "that are affected, and it's quite a big"
+ },
+ {
+  "start": 111.12,
+  "duration": 4.8,
+  "text": "number. It's almost 150 million. Um now,"
+ },
+ {
+  "start": 114.2,
+  "duration": 4.04,
+  "text": "if you scroll down, you'll see the"
+ },
+ {
+  "start": 115.92,
+  "duration": 3.72,
+  "text": "number of uh or the amount of wages that"
+ },
+ {
+  "start": 118.24,
+  "duration": 5.12,
+  "text": "are exposed to potentially being"
+ },
+ {
+  "start": 119.64,
+  "duration": 5.52,
+  "text": "automated by AI. $3.7"
+ },
+ {
+  "start": 123.36,
+  "duration": 3.44,
+  "text": "That is like one of the larger numbers"
+ },
+ {
+  "start": 125.16,
+  "duration": 3.76,
+  "text": "that we've seen when it comes to"
+ },
+ {
+  "start": 126.8,
+  "duration": 3.52,
+  "text": "displacement. But if I shift your focus"
+ },
+ {
+  "start": 128.92,
+  "duration": 3.08,
+  "text": "to the right here on the the main"
+ },
+ {
+  "start": 130.32,
+  "duration": 3.52,
+  "text": "graphic, you notice that there's a lot"
+ },
+ {
+  "start": 132.0,
+  "duration": 4.28,
+  "text": "of red and a lot of green. It's pretty"
+ },
+ {
+  "start": 133.84,
+  "duration": 4.84,
+  "text": "self-explanatory. If you see your job"
+ },
+ {
+  "start": 136.28,
+  "duration": 4.24,
+  "text": "and it's red, it's at at most risk. It's"
+ },
+ {
+  "start": 138.68,
+  "duration": 3.76,
+  "text": "at the highest exposure. If it's green,"
+ },
+ {
+  "start": 140.52,
+  "duration": 3.96,
+  "text": "it's probably the most safest. So let's"
+ },
+ {
+  "start": 142.44,
+  "duration": 3.76,
+  "text": "start with the worst. Medical"
+ },
+ {
+  "start": 144.48,
+  "duration": 4.0,
+  "text": "transcriptionist."
+ },
+ {
+  "start": 146.2,
+  "duration": 3.6,
+  "text": "AI exposure 10 out of 10."
+ },
+ {
+  "start": 148.48,
+  "duration": 4.2,
+  "text": ">> 10 out of 10. Josh, we're looking at a"
+ },
+ {
+  "start": 149.8,
+  "duration": 6.28,
+  "text": "median pay of almost $40,000 and there"
+ },
+ {
+  "start": 152.68,
+  "duration": 5.68,
+  "text": "are 44,000 jobs that do this in the US."
+ },
+ {
+  "start": 156.08,
+  "duration": 4.76,
+  "text": "How How much is that worth? That is"
+ },
+ {
+  "start": 158.36,
+  "duration": 5.599,
+  "text": "about $1.65 billion"
+ },
+ {
+  "start": 160.84,
+  "duration": 4.68,
+  "text": "of value that has 10 out of 10 exposure."
+ },
+ {
+  "start": 163.959,
+  "duration": 3.161,
+  "text": "Now, there aren't many 10 out of 10s. In"
+ },
+ {
+  "start": 165.52,
+  "duration": 3.24,
+  "text": "fact, I think this might be the only one"
+ },
+ {
+  "start": 167.12,
+  "duration": 3.2,
+  "text": "that is truly 10 out of 10. I'm not"
+ },
+ {
+  "start": 168.76,
+  "duration": 3.32,
+  "text": "going to lie, this one might be kind of"
+ },
+ {
+  "start": 170.32,
+  "duration": 3.6,
+  "text": "And the way this is categorized is kind"
+ },
+ {
+  "start": 172.08,
+  "duration": 3.56,
+  "text": "of in these like higher-level brackets."
+ },
+ {
+  "start": 173.92,
+  "duration": 3.16,
+  "text": "So there's the the 10 out of 10, which"
+ },
+ {
+  "start": 175.64,
+  "duration": 3.08,
+  "text": "is the medical transcriptionist. If you"
+ },
+ {
+  "start": 177.08,
+  "duration": 4.4,
+  "text": "are a transcriptionist, I would work"
+ },
+ {
+  "start": 178.72,
+  "duration": 3.92,
+  "text": "very hard to try to use AI and maintain"
+ },
+ {
+  "start": 181.48,
+  "duration": 2.72,
+  "text": "your position as best as possible. But"
+ },
+ {
+  "start": 182.64,
+  "duration": 2.92,
+  "text": "then beneath that, I think one of the"
+ },
+ {
+  "start": 184.2,
+  "duration": 3.96,
+  "text": "categories that surprised a lot of"
+ },
+ {
+  "start": 185.56,
+  "duration": 4.08,
+  "text": "people is a very popular subcategory of"
+ },
+ {
+  "start": 188.16,
+  "duration": 3.24,
+  "text": "jobs, which is like the software"
+ },
+ {
+  "start": 189.64,
+  "duration": 3.16,
+  "text": "developers, the designers, the people"
+ },
+ {
+  "start": 191.4,
+  "duration": 3.119,
+  "text": "who are working on computers every"
+ },
+ {
+  "start": 192.8,
+  "duration": 3.32,
+  "text": "single day. A lot of these jobs are at"
+ },
+ {
+  "start": 194.519,
+  "duration": 3.601,
+  "text": "an eight or a nine out of 10. They're"
+ },
+ {
+  "start": 196.12,
+  "duration": 3.88,
+  "text": "very high relative to a lot of others."
+ },
+ {
+  "start": 198.12,
+  "duration": 3.839,
+  "text": "And there's a lot of them. If you look"
+ },
+ {
+  "start": 200.0,
+  "duration": 3.56,
+  "text": "at the software engineering section,"
+ },
+ {
+  "start": 201.959,
+  "duration": 3.121,
+  "text": "we've got an average median pay of"
+ },
+ {
+  "start": 203.56,
+  "duration": 3.76,
+  "text": "$130,000"
+ },
+ {
+  "start": 205.08,
+  "duration": 3.84,
+  "text": "a year, but there are almost 2 million"
+ },
+ {
+  "start": 207.32,
+  "duration": 3.56,
+  "text": "of these jobs. And this is taken from"
+ },
+ {
+  "start": 208.92,
+  "duration": 4.44,
+  "text": "like I think 2024 data, so it's probably"
+ },
+ {
+  "start": 210.88,
+  "duration": 4.2,
+  "text": "a lot more today. But it's not just"
+ },
+ {
+  "start": 213.36,
+  "duration": 4.2,
+  "text": "technical roles, it's also graphic"
+ },
+ {
+  "start": 215.08,
+  "duration": 4.48,
+  "text": "designers, data scientists. They're all"
+ },
+ {
+  "start": 217.56,
+  "duration": 3.959,
+  "text": "exposed. Wait, did I see anything about"
+ },
+ {
+  "start": 219.56,
+  "duration": 4.0,
+  "text": "podcasting in there? Oh my god. I saw"
+ },
+ {
+  "start": 221.519,
+  "duration": 3.561,
+  "text": "video production. Oh, that seems scary."
+ },
+ {
+  "start": 223.56,
+  "duration": 2.76,
+  "text": "No, you know what, Joshua? I actually"
+ },
+ {
+  "start": 225.08,
+  "duration": 2.439,
+  "text": "haven't seen this at all. So I think"
+ },
+ {
+  "start": 226.32,
+  "duration": 3.12,
+  "text": "we're actually safe and I'm going to"
+ },
+ {
+  "start": 227.519,
+  "duration": 4.281,
+  "text": "choose to ignore it and not look for it."
+ },
+ {
+  "start": 229.44,
+  "duration": 5.16,
+  "text": "But market research analysts are"
+ },
+ {
+  "start": 231.8,
+  "duration": 4.6,
+  "text": "exposed. Customer service reps, 2.8"
+ },
+ {
+  "start": 234.6,
+  "duration": 3.88,
+  "text": "million jobs, nine out of 10. General"
+ },
+ {
+  "start": 236.4,
+  "duration": 3.8,
+  "text": "office clerks. So, what I'm seeing here,"
+ },
+ {
+  "start": 238.48,
+  "duration": 3.72,
+  "text": "I'm noticing a trend in the jobs that"
+ },
+ {
+  "start": 240.2,
+  "duration": 4.08,
+  "text": "are affected. It largely involves"
+ },
+ {
+  "start": 242.2,
+  "duration": 4.759,
+  "text": "computer-based tasks, but ones that are"
+ },
+ {
+  "start": 244.28,
+  "duration": 4.24,
+  "text": "very repetitious and most likely to be"
+ },
+ {
+  "start": 246.959,
+  "duration": 2.921,
+  "text": "automated. Kind of like low-hanging"
+ },
+ {
+  "start": 248.52,
+  "duration": 3.64,
+  "text": "fruit, like back office work, like"
+ },
+ {
+  "start": 249.88,
+  "duration": 4.24,
+  "text": "moving files around, basic analyst"
+ },
+ {
+  "start": 252.16,
+  "duration": 4.919,
+  "text": "stuff. The other trend I'm noticing is"
+ },
+ {
+  "start": 254.12,
+  "duration": 4.36,
+  "text": "these sound a lot like entry-level jobs,"
+ },
+ {
+  "start": 257.079,
+  "duration": 3.201,
+  "text": "Josh. Like, when I'm reading the"
+ },
+ {
+  "start": 258.48,
+  "duration": 3.2,
+  "text": "descriptions of software engineers here,"
+ },
+ {
+  "start": 260.28,
+  "duration": 3.68,
+  "text": "it's it's mainly talking about like"
+ },
+ {
+  "start": 261.68,
+  "duration": 3.96,
+  "text": "tasks that junior-level engineers might"
+ },
+ {
+  "start": 263.96,
+  "duration": 3.88,
+  "text": "do or junior-level graphic designers"
+ },
+ {
+  "start": 265.64,
+  "duration": 3.56,
+  "text": "might do, which kind of mirrors the"
+ },
+ {
+  "start": 267.84,
+  "duration": 3.0,
+  "text": "trends that we're seeing on the job"
+ },
+ {
+  "start": 269.2,
+  "duration": 3.6,
+  "text": "market right now, where entry-level jobs"
+ },
+ {
+  "start": 270.84,
+  "duration": 4.0,
+  "text": "in the US, at least, are completely"
+ },
+ {
+  "start": 272.8,
+  "duration": 3.92,
+  "text": "evaporating. And it's also important to"
+ },
+ {
+  "start": 274.84,
+  "duration": 4.24,
+  "text": "note that the AI exposure does not"
+ },
+ {
+  "start": 276.72,
+  "duration": 4.52,
+  "text": "directly correlate to the job loss. It's"
+ },
+ {
+  "start": 279.08,
+  "duration": 3.56,
+  "text": "just the involvement of AI in the actual"
+ },
+ {
+  "start": 281.24,
+  "duration": 3.32,
+  "text": "job. So, we're seeing at companies like"
+ },
+ {
+  "start": 282.64,
+  "duration": 3.48,
+  "text": "Anthropic, OpenAI, the companies that"
+ },
+ {
+  "start": 284.56,
+  "duration": 4.0,
+  "text": "are building this software, they're"
+ },
+ {
+  "start": 286.12,
+  "duration": 4.0,
+  "text": "hiring faster than than ever. And"
+ },
+ {
+  "start": 288.56,
+  "duration": 3.359,
+  "text": "they're they're limited purely by the"
+ },
+ {
+  "start": 290.12,
+  "duration": 3.64,
+  "text": "constraint of quality people to hire"
+ },
+ {
+  "start": 291.919,
+  "duration": 3.881,
+  "text": "versus the actual need and the want to"
+ },
+ {
+  "start": 293.76,
+  "duration": 3.36,
+  "text": "hire. There are some places in which"
+ },
+ {
+  "start": 295.8,
+  "duration": 2.64,
+  "text": "this could harm people. So, like if"
+ },
+ {
+  "start": 297.12,
+  "duration": 3.08,
+  "text": "you're a software developer right now,"
+ },
+ {
+  "start": 298.44,
+  "duration": 3.16,
+  "text": "if you're a designer right now, AI is"
+ },
+ {
+  "start": 300.2,
+  "duration": 2.96,
+  "text": "such a great tool for leverage. You can"
+ },
+ {
+  "start": 301.6,
+  "duration": 3.6,
+  "text": "do so much more. You can get so much"
+ },
+ {
+  "start": 303.16,
+  "duration": 4.0,
+  "text": "more output if you use these tools for"
+ },
+ {
+  "start": 305.2,
+  "duration": 3.84,
+  "text": "leverage. In the case that you don't, or"
+ },
+ {
+  "start": 307.16,
+  "duration": 3.92,
+  "text": "in the case that you can't, in the case"
+ },
+ {
+  "start": 309.04,
+  "duration": 4.28,
+  "text": "of the medical transcriptionist in which"
+ },
+ {
+  "start": 311.08,
+  "duration": 4.52,
+  "text": "it literally is just like dictating"
+ },
+ {
+  "start": 313.32,
+  "duration": 4.64,
+  "text": "notes into a page, it's going to be"
+ },
+ {
+  "start": 315.6,
+  "duration": 4.48,
+  "text": "tough. So, this isn't directly a job"
+ },
+ {
+  "start": 317.96,
+  "duration": 4.36,
+  "text": "replacement board, but it just shows how"
+ },
+ {
+  "start": 320.08,
+  "duration": 4.44,
+  "text": "much of an an impact AI will actually"
+ },
+ {
+  "start": 322.32,
+  "duration": 4.68,
+  "text": "have on your job. Now, there's a lot on"
+ },
+ {
+  "start": 324.52,
+  "duration": 4.68,
+  "text": "this board that is green. Yeah. And that"
+ },
+ {
+  "start": 327.0,
+  "duration": 4.0,
+  "text": "means that not only is AI not going to"
+ },
+ {
+  "start": 329.2,
+  "duration": 4.16,
+  "text": "replace the job, but there's not much AI"
+ },
+ {
+  "start": 331.0,
+  "duration": 3.8,
+  "text": "involvement at all in the job. And I"
+ },
+ {
+  "start": 333.36,
+  "duration": 3.12,
+  "text": "think this is a bigger conversation"
+ },
+ {
+  "start": 334.8,
+  "duration": 3.84,
+  "text": "around these lagging indicators in the"
+ },
+ {
+  "start": 336.48,
+  "duration": 4.0,
+  "text": "physical world, where AI is really going"
+ },
+ {
+  "start": 338.64,
+  "duration": 3.36,
+  "text": "to have an impact where but when it"
+ },
+ {
+  "start": 340.48,
+  "duration": 3.32,
+  "text": "comes to just your your dude down the"
+ },
+ {
+  "start": 342.0,
+  "duration": 3.56,
+  "text": "street who's coming to fix your your"
+ },
+ {
+  "start": 343.8,
+  "duration": 4.0,
+  "text": "sink or your toilet or paint the walls,"
+ },
+ {
+  "start": 345.56,
+  "duration": 2.92,
+  "text": "like there is no competition for that at"
+ },
+ {
+  "start": 347.8,
+  "duration": 2.2,
+  "text": "all, right?"
+ },
+ {
+  "start": 348.48,
+  "duration": 4.24,
+  "text": ">> Yeah, it's completely inverted. Where"
+ },
+ {
+  "start": 350.0,
+  "duration": 5.32,
+  "text": "typically technology advances will kind"
+ },
+ {
+  "start": 352.72,
+  "duration": 4.48,
+  "text": "of kill blue-collar jobs or completely"
+ },
+ {
+  "start": 355.32,
+  "duration": 4.12,
+  "text": "evolve that landscape, we're seeing the"
+ },
+ {
+  "start": 357.2,
+  "duration": 4.36,
+  "text": "opposite here. So, if you are a janitor"
+ },
+ {
+  "start": 359.44,
+  "duration": 4.24,
+  "text": "or a building cleaner, one out of 10,"
+ },
+ {
+  "start": 361.56,
+  "duration": 5.0,
+  "text": "you're not exposed, you're safe. If you"
+ },
+ {
+  "start": 363.68,
+  "duration": 5.04,
+  "text": "are a grounds maintenance worker, again,"
+ },
+ {
+  "start": 366.56,
+  "duration": 4.24,
+  "text": "safe. If you are working in some any"
+ },
+ {
+  "start": 368.72,
+  "duration": 4.32,
+  "text": "kind of labor, construction, home health"
+ },
+ {
+  "start": 370.8,
+  "duration": 4.8,
+  "text": "perspectives, things that require your"
+ },
+ {
+  "start": 373.04,
+  "duration": 4.72,
+  "text": "hands or a human body or human intuition"
+ },
+ {
+  "start": 375.6,
+  "duration": 4.28,
+  "text": "in that sense, you're pretty much safe"
+ },
+ {
+  "start": 377.76,
+  "duration": 5.0,
+  "text": "for now. And the main reason for this is"
+ },
+ {
+  "start": 379.88,
+  "duration": 5.2,
+  "text": "probably obvious. AI or AI models can"
+ },
+ {
+  "start": 382.76,
+  "duration": 4.12,
+  "text": "only really talk and do computer-based"
+ },
+ {
+  "start": 385.08,
+  "duration": 4.12,
+  "text": "tasks. They can spit out characters and"
+ },
+ {
+  "start": 386.88,
+  "duration": 4.48,
+  "text": "words and numbers and analysis, but they"
+ },
+ {
+  "start": 389.2,
+  "duration": 4.64,
+  "text": "can't action that in the physical world"
+ },
+ {
+  "start": 391.36,
+  "duration": 4.32,
+  "text": "yet. Robotics is still comparatively"
+ },
+ {
+  "start": 393.84,
+  "duration": 2.92,
+  "text": "very young at this point, a young"
+ },
+ {
+  "start": 395.68,
+  "duration": 2.56,
+  "text": "industry, and it's probably going to"
+ },
+ {
+  "start": 396.76,
+  "duration": 4.24,
+  "text": "advance, but it's going to take a little"
+ },
+ {
+  "start": 398.24,
+  "duration": 4.52,
+  "text": "longer than AI LLMs will right now. And"
+ },
+ {
+  "start": 401.0,
+  "duration": 4.44,
+  "text": "it's a really stark contrast. Like, what"
+ },
+ {
+  "start": 402.76,
+  "duration": 4.12,
+  "text": "when I think about technology replacing"
+ },
+ {
+  "start": 405.44,
+  "duration": 3.0,
+  "text": "people's jobs, I always think that it"
+ },
+ {
+  "start": 406.88,
+  "duration": 2.88,
+  "text": "might start from the bottom up, but I"
+ },
+ {
+  "start": 408.44,
+  "duration": 3.12,
+  "text": "think this is a clear example of it"
+ },
+ {
+  "start": 409.76,
+  "duration": 3.28,
+  "text": "happening from the top down."
+ },
+ {
+  "start": 411.56,
+  "duration": 3.04,
+  "text": "Yeah, and it's funny because when you"
+ },
+ {
+  "start": 413.04,
+  "duration": 3.52,
+  "text": "look at the people most exposed, they're"
+ },
+ {
+  "start": 414.6,
+  "duration": 4.0,
+  "text": "generally the highest earners. The The"
+ },
+ {
+  "start": 416.56,
+  "duration": 4.0,
+  "text": "people least exposed are the lowest"
+ },
+ {
+  "start": 418.6,
+  "duration": 4.16,
+  "text": "earners. When you look at the average"
+ },
+ {
+  "start": 420.56,
+  "duration": 3.6,
+  "text": "the median pay for all of these jobs,"
+ },
+ {
+  "start": 422.76,
+  "duration": 3.32,
+  "text": "it's normally the ones with the highest"
+ },
+ {
+  "start": 424.16,
+  "duration": 3.32,
+  "text": "median pay that are most susceptible."
+ },
+ {
+  "start": 426.08,
+  "duration": 2.96,
+  "text": "And I think it's because I mean,"
+ },
+ {
+  "start": 427.48,
+  "duration": 4.04,
+  "text": "generally speaking, software has been"
+ },
+ {
+  "start": 429.04,
+  "duration": 4.16,
+  "text": "such a lever in terms of how much"
+ },
+ {
+  "start": 431.52,
+  "duration": 3.68,
+  "text": "productive output you can generate"
+ },
+ {
+  "start": 433.2,
+  "duration": 3.6,
+  "text": "relative to the physical world which you"
+ },
+ {
+  "start": 435.2,
+  "duration": 3.28,
+  "text": "are one person. And that lever has"
+ },
+ {
+  "start": 436.8,
+  "duration": 3.64,
+  "text": "created a lot of value, but now that"
+ },
+ {
+  "start": 438.48,
+  "duration": 4.32,
+  "text": "value is able to start to become either"
+ },
+ {
+  "start": 440.44,
+  "duration": 4.32,
+  "text": "subsidized or replaced by these AI"
+ },
+ {
+  "start": 442.8,
+  "duration": 3.96,
+  "text": "tools, so long as you're not using them"
+ },
+ {
+  "start": 444.76,
+  "duration": 3.92,
+  "text": "for it the leverage yourself. So, it's"
+ },
+ {
+  "start": 446.76,
+  "duration": 3.32,
+  "text": "this interesting chart. I really enjoyed"
+ },
+ {
+  "start": 448.68,
+  "duration": 3.239,
+  "text": "looking through it. Like, if you are"
+ },
+ {
+  "start": 450.08,
+  "duration": 4.08,
+  "text": "What do we have? Childcare workers safe."
+ },
+ {
+  "start": 451.919,
+  "duration": 4.321,
+  "text": "General maintenance are safe. Software"
+ },
+ {
+  "start": 454.16,
+  "duration": 3.52,
+  "text": "developers not. Cashiers, maybe not."
+ },
+ {
+  "start": 456.24,
+  "duration": 3.0,
+  "text": "There's this middle section that I find"
+ },
+ {
+  "start": 457.68,
+  "duration": 3.32,
+  "text": "interesting where it's like the the"
+ },
+ {
+  "start": 459.24,
+  "duration": 3.44,
+  "text": "heavy tractor drivers kind of towards"
+ },
+ {
+  "start": 461.0,
+  "duration": 3.8,
+  "text": "the top. And there's the retail sales"
+ },
+ {
+  "start": 462.68,
+  "duration": 3.8,
+  "text": "workers and the cashiers. So, if you're"
+ },
+ {
+  "start": 464.8,
+  "duration": 3.36,
+  "text": "in in retail, you're probably okay for"
+ },
+ {
+  "start": 466.48,
+  "duration": 3.96,
+  "text": "now. Is there anyone who's truly safe,"
+ },
+ {
+  "start": 468.16,
+  "duration": 3.6,
+  "text": "EJ, who has zero exposure to AI?"
+ },
+ {
+  "start": 470.44,
+  "duration": 3.32,
+  "text": ">> I can't find it right now cuz it's"
+ },
+ {
+  "start": 471.76,
+  "duration": 4.4,
+  "text": "probably minuscule, but if you are a"
+ },
+ {
+  "start": 473.76,
+  "duration": 5.04,
+  "text": "truck driver, you are at a zero out of"
+ },
+ {
+  "start": 476.16,
+  "duration": 4.52,
+  "text": "10 AI exposure. So, you're the safest"
+ },
+ {
+  "start": 478.8,
+  "duration": 3.52,
+  "text": "job in America and in the world right"
+ },
+ {
+  "start": 480.68,
+  "duration": 2.76,
+  "text": "now. Congrats. And I hope you're"
+ },
+ {
+  "start": 482.32,
+  "duration": 1.84,
+  "text": "listening to Limitless on your truck"
+ },
+ {
+  "start": 483.44,
+  "duration": 3.32,
+  "text": "ride this morning."
+ },
+ {
+  "start": 484.16,
+  "duration": 4.52,
+  "text": ">> Yeah. Exactly. But anyway, to to kind of"
+ },
+ {
+  "start": 486.76,
+  "duration": 4.88,
+  "text": "like tie a loop around this, the"
+ },
+ {
+  "start": 488.68,
+  "duration": 4.84,
+  "text": "directional trend is pretty clear. AI is"
+ },
+ {
+  "start": 491.64,
+  "duration": 3.4,
+  "text": "going to automate a large amount of"
+ },
+ {
+  "start": 493.52,
+  "duration": 3.04,
+  "text": "jobs. It's not just going to be in one"
+ },
+ {
+  "start": 495.04,
+  "duration": 3.6,
+  "text": "industry or one vertical. It's going to"
+ },
+ {
+  "start": 496.56,
+  "duration": 4.28,
+  "text": "be across the entire board. And"
+ },
+ {
+  "start": 498.64,
+  "duration": 4.04,
+  "text": "actually, Elon had a very poignant tweet"
+ },
+ {
+  "start": 500.84,
+  "duration": 3.92,
+  "text": "that he put out here, which was he said,"
+ },
+ {
+  "start": 502.68,
+  "duration": 3.76,
+  "text": "\"All jobs will be optional. There will"
+ },
+ {
+  "start": 504.76,
+  "duration": 4.159,
+  "text": "be universal high income.\" And this was"
+ },
+ {
+  "start": 506.44,
+  "duration": 4.2,
+  "text": "in response to Cap Gemini releasing this"
+ },
+ {
+  "start": 508.919,
+  "duration": 4.601,
+  "text": "report. And the point that he's making"
+ },
+ {
+  "start": 510.64,
+  "duration": 4.839,
+  "text": "here is no job is safe, but equally, the"
+ },
+ {
+  "start": 513.52,
+  "duration": 4.639,
+  "text": "optimistic take is in a world where no"
+ },
+ {
+  "start": 515.479,
+  "duration": 4.481,
+  "text": "job is safe and humans don't really have"
+ },
+ {
+  "start": 518.159,
+  "duration": 3.44,
+  "text": "a purpose when it comes to whether it's"
+ },
+ {
+  "start": 519.96,
+  "duration": 4.2,
+  "text": "physical or software"
+ },
+ {
+  "start": 521.599,
+  "duration": 5.361,
+  "text": "based labor, they will still get paid"
+ },
+ {
+  "start": 524.16,
+  "duration": 4.08,
+  "text": "not just a basic income, but a very high"
+ },
+ {
+  "start": 526.96,
+  "duration": 2.68,
+  "text": "amount of money, which I'm still trying"
+ },
+ {
+  "start": 528.24,
+  "duration": 3.16,
+  "text": "to wrap my head around and understand,"
+ },
+ {
+  "start": 529.64,
+  "duration": 3.76,
+  "text": "but it gives us a more optimistic end to"
+ },
+ {
+  "start": 531.4,
+  "duration": 4.36,
+  "text": "the story. Yeah, and some caveats, too."
+ },
+ {
+  "start": 533.4,
+  "duration": 3.88,
+  "text": "This doesn't cover the entire US job"
+ },
+ {
+  "start": 535.76,
+  "duration": 4.079,
+  "text": "economy. I mean, the way it works is the"
+ },
+ {
+  "start": 537.28,
+  "duration": 4.96,
+  "text": "data source he scraped 342 occupations"
+ },
+ {
+  "start": 539.839,
+  "duration": 5.121,
+  "text": "from the Bureau of Labor Statistics. And"
+ },
+ {
+  "start": 542.24,
+  "duration": 6.0,
+  "text": "this covers about 143 million total US"
+ },
+ {
+  "start": 544.96,
+  "duration": 4.76,
+  "text": "jobs. And then he fed that into ChatGPT,"
+ },
+ {
+  "start": 548.24,
+  "duration": 3.44,
+  "text": "scored each one. So, this is a very"
+ },
+ {
+  "start": 549.72,
+  "duration": 3.88,
+  "text": "generalized approach that isn't quite"
+ },
+ {
+  "start": 551.68,
+  "duration": 3.12,
+  "text": "accurate, but it's enough to make you"
+ },
+ {
+  "start": 553.6,
+  "duration": 2.84,
+  "text": "think about it, right? It's enough to"
+ },
+ {
+  "start": 554.8,
+  "duration": 3.2,
+  "text": "kind of give you a generalized sense of"
+ },
+ {
+  "start": 556.44,
+  "duration": 4.16,
+  "text": "where things are going, who's most"
+ },
+ {
+  "start": 558.0,
+  "duration": 5.8,
+  "text": "affected. Overall, the weighted average"
+ },
+ {
+  "start": 560.6,
+  "duration": 4.6,
+  "text": "of the AI impact was 4.9 out of 10. Wow."
+ },
+ {
+  "start": 563.8,
+  "duration": 3.84,
+  "text": ">> So, almost everyone is feeling the"
+ },
+ {
+  "start": 565.2,
+  "duration": 4.08,
+  "text": "effect of this to some extent. Jobs"
+ },
+ {
+  "start": 567.64,
+  "duration": 4.12,
+  "text": "paying over $100,000 a year, like we"
+ },
+ {
+  "start": 569.28,
+  "duration": 4.76,
+  "text": "mentioned, 6.7, which is much higher"
+ },
+ {
+  "start": 571.76,
+  "duration": 5.56,
+  "text": "than jobs paying under $35,000 a year,"
+ },
+ {
+  "start": 574.04,
+  "duration": 6.12,
+  "text": "which is 3.4. And then, 42% of all jobs"
+ },
+ {
+  "start": 577.32,
+  "duration": 5.72,
+  "text": "scored seven or higher, representing 60"
+ },
+ {
+  "start": 580.16,
+  "duration": 5.24,
+  "text": "million workers and 3.7 trillion dollars"
+ },
+ {
+  "start": 583.04,
+  "duration": 4.84,
+  "text": "in wages. So, the impact is real. I"
+ },
+ {
+  "start": 585.4,
+  "duration": 4.92,
+  "text": "think when you talk to people who are um"
+ },
+ {
+  "start": 587.88,
+  "duration": 4.0,
+  "text": "employing AI, they're not quite seeing"
+ },
+ {
+  "start": 590.32,
+  "duration": 3.32,
+  "text": "the productive output just yet where"
+ },
+ {
+  "start": 591.88,
+  "duration": 4.16,
+  "text": "it's replacing jobs. But, the impact of"
+ },
+ {
+  "start": 593.64,
+  "duration": 4.64,
+  "text": "this was clearly noticed because shortly"
+ },
+ {
+  "start": 596.04,
+  "duration": 3.6,
+  "text": "after publishing this, Andre deleted it."
+ },
+ {
+  "start": 598.28,
+  "duration": 3.52,
+  "text": "He took down the entire thing."
+ },
+ {
+  "start": 599.64,
+  "duration": 4.0,
+  "text": ">> He deleted it because of this exact"
+ },
+ {
+  "start": 601.8,
+  "duration": 3.32,
+  "text": "response that it conjured up. Everyone"
+ },
+ {
+  "start": 603.64,
+  "duration": 3.72,
+  "text": "started freaking out and thinking, \"Oh"
+ },
+ {
+  "start": 605.12,
+  "duration": 3.64,
+  "text": "my god, my job has a 50% risk of getting"
+ },
+ {
+  "start": 607.36,
+  "duration": 2.96,
+  "text": "replaced by AI. I don't know how much"
+ },
+ {
+  "start": 608.76,
+  "duration": 3.28,
+  "text": "time I have left. I should start"
+ },
+ {
+  "start": 610.32,
+  "duration": 3.48,
+  "text": "panicking.\" And the reason why he"
+ },
+ {
+  "start": 612.04,
+  "duration": 4.28,
+  "text": "deleted it was he said, \"Listen, this"
+ },
+ {
+  "start": 613.8,
+  "duration": 4.32,
+  "text": "was a 2-hour vibe coded project that I"
+ },
+ {
+  "start": 616.32,
+  "duration": 3.76,
+  "text": "did over the weekend. I didn't even"
+ },
+ {
+  "start": 618.12,
+  "duration": 4.32,
+  "text": "announce it online. You guys just found"
+ },
+ {
+  "start": 620.08,
+  "duration": 5.28,
+  "text": "it and you massively extrapolated it"
+ },
+ {
+  "start": 622.44,
+  "duration": 4.76,
+  "text": "into your own story and caused fear.\" Uh"
+ },
+ {
+  "start": 625.36,
+  "duration": 4.2,
+  "text": "and his point is, \"This is based off of"
+ },
+ {
+  "start": 627.2,
+  "duration": 3.92,
+  "text": "raw data, but again, we don't quite know"
+ },
+ {
+  "start": 629.56,
+  "duration": 3.28,
+  "text": "how any of this is going to pan out and"
+ },
+ {
+  "start": 631.12,
+  "duration": 3.4,
+  "text": "I'm likely going to be very wrong about"
+ },
+ {
+  "start": 632.84,
+  "duration": 4.52,
+  "text": "it.\" The point he made was, \"Although"
+ },
+ {
+  "start": 634.52,
+  "duration": 4.32,
+  "text": "these jobs are exposed to AI, it's not"
+ },
+ {
+  "start": 637.36,
+  "duration": 3.44,
+  "text": "necessarily going to take away people's"
+ },
+ {
+  "start": 638.84,
+  "duration": 3.56,
+  "text": "jobs. It's going to evolve those roles"
+ },
+ {
+  "start": 640.8,
+  "duration": 3.52,
+  "text": "into different kinds of jobs. Like, for"
+ },
+ {
+  "start": 642.4,
+  "duration": 3.4,
+  "text": "example, if we take software"
+ },
+ {
+  "start": 644.32,
+  "duration": 4.88,
+  "text": "engineering, everyone's freaking out"
+ },
+ {
+  "start": 645.8,
+  "duration": 5.92,
+  "text": "about AI replacing coders. The truth is,"
+ },
+ {
+  "start": 649.2,
+  "duration": 4.88,
+  "text": "the coders will just become uh managers"
+ },
+ {
+  "start": 651.72,
+  "duration": 3.96,
+  "text": "of AI agents that do the code for them."
+ },
+ {
+  "start": 654.08,
+  "duration": 3.16,
+  "text": "Have we ever had a job like that before?"
+ },
+ {
+  "start": 655.68,
+  "duration": 3.72,
+  "text": "No. So, it's the same as like the"
+ },
+ {
+  "start": 657.24,
+  "duration": 3.8,
+  "text": "Industrial Revolution where we have this"
+ },
+ {
+  "start": 659.4,
+  "duration": 3.04,
+  "text": "like weird evolutionary period where we"
+ },
+ {
+  "start": 661.04,
+  "duration": 2.68,
+  "text": "don't quite know what's happening, but"
+ },
+ {
+  "start": 662.44,
+  "duration": 2.76,
+  "text": "we know that hopefully we're going to be"
+ },
+ {
+  "start": 663.72,
+  "duration": 2.84,
+  "text": "okay by the end of it.\" Yeah, and he"
+ },
+ {
+  "start": 665.2,
+  "duration": 3.52,
+  "text": "followed up that original post with,"
+ },
+ {
+  "start": 666.56,
+  "duration": 3.68,
+  "text": "\"The exposure was scored by an LLM based"
+ },
+ {
+  "start": 668.72,
+  "duration": 3.44,
+  "text": "on how digital the job is. This has no"
+ },
+ {
+  "start": 670.24,
+  "duration": 3.72,
+  "text": "bearing on what actually happens to"
+ },
+ {
+  "start": 672.16,
+  "duration": 4.52,
+  "text": "these occupations, which has to do with"
+ },
+ {
+  "start": 673.96,
+  "duration": 3.879,
+  "text": "demand elasticity and a lot more.\" Um"
+ },
+ {
+  "start": 676.68,
+  "duration": 2.84,
+  "text": "this is"
+ },
+ {
+  "start": 677.839,
+  "duration": 3.761,
+  "text": "noteworthy. And I think, again, the"
+ },
+ {
+  "start": 679.52,
+  "duration": 3.76,
+  "text": "backlash comes from there are strong"
+ },
+ {
+  "start": 681.6,
+  "duration": 2.8,
+  "text": "headwinds that point the opposite"
+ },
+ {
+  "start": 683.28,
+  "duration": 3.0,
+  "text": "direction, right? Like, just recently we"
+ },
+ {
+  "start": 684.4,
+  "duration": 3.84,
+  "text": "had a jobs report that came out in"
+ },
+ {
+  "start": 686.28,
+  "duration": 4.52,
+  "text": "February where the US economy lost"
+ },
+ {
+  "start": 688.24,
+  "duration": 5.36,
+  "text": "92,000 jobs in February and unemployment"
+ },
+ {
+  "start": 690.8,
+  "duration": 4.52,
+  "text": "rate it ticked back up to 4.4%"
+ },
+ {
+  "start": 693.6,
+  "duration": 4.44,
+  "text": "um healthcare, which was an industry"
+ },
+ {
+  "start": 695.32,
+  "duration": 5.36,
+  "text": "that was really holding the jobs economy"
+ },
+ {
+  "start": 698.04,
+  "duration": 5.36,
+  "text": "together, it shed 28,000 jobs in"
+ },
+ {
+  "start": 700.68,
+  "duration": 5.2,
+  "text": "February, and December was then revised"
+ },
+ {
+  "start": 703.4,
+  "duration": 3.6,
+  "text": "down to lose 17,000. So, unemployment"
+ },
+ {
+  "start": 705.88,
+  "duration": 2.48,
+  "text": "rate is much higher. I mean, when you"
+ },
+ {
+  "start": 707.0,
+  "duration": 3.2,
+  "text": "look at this chart, if you scroll down"
+ },
+ {
+  "start": 708.36,
+  "duration": 3.52,
+  "text": "just a little bit more, it shows"
+ },
+ {
+  "start": 710.2,
+  "duration": 4.08,
+  "text": "there's some serious losses that haven't"
+ },
+ {
+  "start": 711.88,
+  "duration": 3.8,
+  "text": "been happening in a couple years. Is"
+ },
+ {
+  "start": 714.28,
+  "duration": 3.28,
+  "text": "this a lagging indicator of the"
+ },
+ {
+  "start": 715.68,
+  "duration": 3.76,
+  "text": "over-hiring that happened in COVID? Is"
+ },
+ {
+  "start": 717.56,
+  "duration": 4.56,
+  "text": "this an effect of AI? It's probably a"
+ },
+ {
+  "start": 719.44,
+  "duration": 3.92,
+  "text": "mixture of sorts. We can go to our"
+ },
+ {
+  "start": 722.12,
+  "duration": 3.24,
+  "text": "friends over at Polymarket to kind of"
+ },
+ {
+  "start": 723.36,
+  "duration": 3.12,
+  "text": "seek truth and understand this a little"
+ },
+ {
+  "start": 725.36,
+  "duration": 2.92,
+  "text": "bit better, and we'll take a look at"
+ },
+ {
+  "start": 726.48,
+  "duration": 3.68,
+  "text": "this Polymarket that shows how many jobs"
+ },
+ {
+  "start": 728.28,
+  "duration": 4.2,
+  "text": "will be added in March. Now, you'll"
+ },
+ {
+  "start": 730.16,
+  "duration": 4.76,
+  "text": "notice the the number was much higher"
+ },
+ {
+  "start": 732.48,
+  "duration": 4.92,
+  "text": "recently before crashing down"
+ },
+ {
+  "start": 734.92,
+  "duration": 6.12,
+  "text": "um of 50 to 100k. We were at what? It"
+ },
+ {
+  "start": 737.4,
+  "duration": 6.8,
+  "text": "was 44%, and now it's dropped down to"
+ },
+ {
+  "start": 741.04,
+  "duration": 5.76,
+  "text": "significantly less uh under 30%. So, it"
+ },
+ {
+  "start": 744.2,
+  "duration": 5.12,
+  "text": "looks like the Polymarket is kind of"
+ },
+ {
+  "start": 746.8,
+  "duration": 4.92,
+  "text": "guiding towards a worse jobs report than"
+ },
+ {
+  "start": 749.32,
+  "duration": 5.28,
+  "text": "we think. How high will US employment go"
+ },
+ {
+  "start": 751.72,
+  "duration": 6.0,
+  "text": "in 2026? There's a 58% chance now that"
+ },
+ {
+  "start": 754.6,
+  "duration": 4.28,
+  "text": "it will be up to over 5%. Um which is"
+ },
+ {
+  "start": 757.72,
+  "duration": 3.56,
+  "text": "noteworthy because we're currently at"
+ },
+ {
+  "start": 758.88,
+  "duration": 4.2,
+  "text": "4.4. So, this is a trend that Polymarket"
+ },
+ {
+  "start": 761.28,
+  "duration": 3.8,
+  "text": "sees happening, and then I guess we have"
+ },
+ {
+  "start": 763.08,
+  "duration": 3.28,
+  "text": "to ask the question, will there be a US"
+ },
+ {
+  "start": 765.08,
+  "duration": 3.72,
+  "text": "recession classified this by the end of"
+ },
+ {
+  "start": 766.36,
+  "duration": 4.92,
+  "text": "2026? Thankfully, the number is staying"
+ },
+ {
+  "start": 768.8,
+  "duration": 4.48,
+  "text": "strong at 31% and trending downwards, it"
+ },
+ {
+  "start": 771.28,
+  "duration": 3.72,
+  "text": "looks like, over the course of the time"
+ },
+ {
+  "start": 773.28,
+  "duration": 3.88,
+  "text": "that this market's been in place. So, it"
+ },
+ {
+  "start": 775.0,
+  "duration": 3.56,
+  "text": "seems like maybe we're losing some jobs,"
+ },
+ {
+  "start": 777.16,
+  "duration": 3.64,
+  "text": "but it's not going to cause a recession,"
+ },
+ {
+  "start": 778.56,
+  "duration": 4.44,
+  "text": "and it's just it's a good time to learn"
+ },
+ {
+  "start": 780.8,
+  "duration": 3.92,
+  "text": "how to use these AI tools, leverage them"
+ },
+ {
+  "start": 783.0,
+  "duration": 3.36,
+  "text": "for your own well-being, for your own"
+ },
+ {
+  "start": 784.72,
+  "duration": 2.88,
+  "text": "productive gain. And thank you very much"
+ },
+ {
+  "start": 786.36,
+  "duration": 2.12,
+  "text": "for Polymarket for sponsoring this part"
+ },
+ {
+  "start": 787.6,
+  "duration": 3.64,
+  "text": "of the episode."
+ },
+ {
+  "start": 788.48,
+  "duration": 5.2,
+  "text": ">> I think it's important to mention that"
+ },
+ {
+  "start": 791.24,
+  "duration": 4.48,
+  "text": "Carpediem's report doesn't live in a"
+ },
+ {
+  "start": 793.68,
+  "duration": 4.56,
+  "text": "silo. There are a bunch of other reports"
+ },
+ {
+  "start": 795.72,
+  "duration": 4.48,
+  "text": "and studies which actually confirm his"
+ },
+ {
+  "start": 798.24,
+  "duration": 4.36,
+  "text": "data. A topic themselves released a"
+ },
+ {
+  "start": 800.2,
+  "duration": 4.639,
+  "text": "study a few weeks ago which looked at"
+ },
+ {
+  "start": 802.6,
+  "duration": 5.4,
+  "text": "the labor market impacts of AI, and they"
+ },
+ {
+  "start": 804.839,
+  "duration": 6.401,
+  "text": "had this pretty crazy chart on the left"
+ },
+ {
+  "start": 808.0,
+  "duration": 5.8,
+  "text": "here, which basically shows the ability"
+ },
+ {
+  "start": 811.24,
+  "duration": 4.2,
+  "text": "for AI to automate particular jobs or"
+ },
+ {
+  "start": 813.8,
+  "duration": 3.92,
+  "text": "skills. So, like business and finance,"
+ },
+ {
+  "start": 815.44,
+  "duration": 5.0,
+  "text": "computer and math, you'll see the blue"
+ },
+ {
+  "start": 817.72,
+  "duration": 4.8,
+  "text": "section shows that AI can basically do a"
+ },
+ {
+  "start": 820.44,
+  "duration": 4.44,
+  "text": "lot of that job right now. And then the"
+ },
+ {
+  "start": 822.52,
+  "duration": 5.32,
+  "text": "red basically shows how much AI has"
+ },
+ {
+  "start": 824.88,
+  "duration": 5.2,
+  "text": "actually penetrated that particular job"
+ },
+ {
+  "start": 827.84,
+  "duration": 4.92,
+  "text": "or market in the real world. So, the"
+ },
+ {
+  "start": 830.08,
+  "duration": 5.0,
+  "text": "point being made here is AI today can"
+ },
+ {
+  "start": 832.76,
+  "duration": 4.84,
+  "text": "actually do a lot of the work that a lot"
+ },
+ {
+  "start": 835.08,
+  "duration": 5.24,
+  "text": "of human employees and workers do. It"
+ },
+ {
+  "start": 837.6,
+  "duration": 5.28,
+  "text": "just hasn't diffused yet, which is a lot"
+ },
+ {
+  "start": 840.32,
+  "duration": 3.68,
+  "text": "of scarier of a proposition than I"
+ },
+ {
+  "start": 842.88,
+  "duration": 3.2,
+  "text": "initially thought. I thought, \"Okay,"
+ },
+ {
+  "start": 844.0,
+  "duration": 3.68,
+  "text": "well, AI isn't just smart enough yet,"
+ },
+ {
+  "start": 846.08,
+  "duration": 3.52,
+  "text": "and so it's going to take some time.\""
+ },
+ {
+  "start": 847.68,
+  "duration": 4.16,
+  "text": "But the truth is, it's already here. We"
+ },
+ {
+  "start": 849.6,
+  "duration": 4.04,
+  "text": "just haven't dispersed it into"
+ },
+ {
+  "start": 851.84,
+  "duration": 4.16,
+  "text": "everyone's hands just yet, and it's more"
+ },
+ {
+  "start": 853.64,
+  "duration": 4.04,
+  "text": "of an adoption issue going forwards. And"
+ },
+ {
+  "start": 856.0,
+  "duration": 4.04,
+  "text": "this is the take I think a lot of people"
+ },
+ {
+  "start": 857.68,
+  "duration": 4.68,
+  "text": "might not realize when they they want to"
+ },
+ {
+  "start": 860.04,
+  "duration": 4.28,
+  "text": "ask AI to slow down. They want to"
+ },
+ {
+  "start": 862.36,
+  "duration": 3.8,
+  "text": "decelerate. And the reality is is that"
+ },
+ {
+  "start": 864.32,
+  "duration": 3.72,
+  "text": "these models are so powerful now, and"
+ },
+ {
+  "start": 866.16,
+  "duration": 3.48,
+  "text": "they're so capable, that it's no longer"
+ },
+ {
+  "start": 868.04,
+  "duration": 3.84,
+  "text": "a matter of increased intelligence, it's"
+ },
+ {
+  "start": 869.64,
+  "duration": 4.72,
+  "text": "more a matter of diffusion. I I find"
+ },
+ {
+  "start": 871.88,
+  "duration": 4.92,
+  "text": "that most of the impact that AI will"
+ },
+ {
+  "start": 874.36,
+  "duration": 3.76,
+  "text": "have on the world around us, we have the"
+ },
+ {
+  "start": 876.8,
+  "duration": 3.68,
+  "text": "models that are sufficient in order to"
+ },
+ {
+  "start": 878.12,
+  "duration": 3.64,
+  "text": "act that enact that change. It's like"
+ },
+ {
+  "start": 880.48,
+  "duration": 3.24,
+  "text": "what do we need more intelligent models"
+ },
+ {
+  "start": 881.76,
+  "duration": 3.92,
+  "text": "for? Solving new physics, solving new"
+ },
+ {
+  "start": 883.72,
+  "duration": 3.36,
+  "text": "math, solving new science, for solving"
+ },
+ {
+  "start": 885.68,
+  "duration": 3.28,
+  "text": "novel breakthroughs. But the things that"
+ },
+ {
+  "start": 887.08,
+  "duration": 3.08,
+  "text": "we do every day, it's really a"
+ },
+ {
+  "start": 888.96,
+  "duration": 3.4,
+  "text": "dispersion problem. It's a matter of"
+ },
+ {
+  "start": 890.16,
+  "duration": 4.04,
+  "text": "getting the AI into these systems and"
+ },
+ {
+  "start": 892.36,
+  "duration": 4.44,
+  "text": "automating them because it exists today."
+ },
+ {
+  "start": 894.2,
+  "duration": 4.56,
+  "text": "It is here. And I think one of the I"
+ },
+ {
+  "start": 896.8,
+  "duration": 3.64,
+  "text": "mean, if you don't believe us, we can"
+ },
+ {
+  "start": 898.76,
+  "duration": 4.6,
+  "text": "defer to Elon's post, which I think was"
+ },
+ {
+  "start": 900.44,
+  "duration": 4.52,
+  "text": "one of the more noteworthy comments on"
+ },
+ {
+  "start": 903.36,
+  "duration": 4.4,
+  "text": "this whole Andre story, because he"
+ },
+ {
+  "start": 904.96,
+  "duration": 4.32,
+  "text": "replied to it saying, \"All jobs will be"
+ },
+ {
+  "start": 907.76,
+  "duration": 3.36,
+  "text": "optional. There will be universal high"
+ },
+ {
+  "start": 909.28,
+  "duration": 4.36,
+  "text": "income.\" And I think he really believes"
+ },
+ {
+  "start": 911.12,
+  "duration": 3.88,
+  "text": "this. I've listened to Elon in a series"
+ },
+ {
+  "start": 913.64,
+  "duration": 2.88,
+  "text": "of conversations in which he's kind of"
+ },
+ {
+  "start": 915.0,
+  "duration": 4.28,
+  "text": "laid out the path for the future and"
+ },
+ {
+  "start": 916.52,
+  "duration": 4.76,
+  "text": "what that looks like. And it seems like"
+ },
+ {
+  "start": 919.28,
+  "duration": 4.68,
+  "text": "it's going to be a a difficult train to"
+ },
+ {
+  "start": 921.28,
+  "duration": 4.44,
+  "text": "stop, particularly once we get humanoid"
+ },
+ {
+  "start": 923.96,
+  "duration": 3.48,
+  "text": "robots. So, one of the problems with"
+ },
+ {
+  "start": 925.72,
+  "duration": 3.88,
+  "text": "this publication that a lot of people"
+ },
+ {
+  "start": 927.44,
+  "duration": 3.88,
+  "text": "mentioned on X is that it doesn't factor"
+ },
+ {
+  "start": 929.6,
+  "duration": 3.48,
+  "text": "into account what the world looks like"
+ },
+ {
+  "start": 931.32,
+  "duration": 4.48,
+  "text": "once AI breaks out of its box, once"
+ },
+ {
+  "start": 933.08,
+  "duration": 4.72,
+  "text": "there are physical robots kind of moving"
+ },
+ {
+  "start": 935.8,
+  "duration": 4.2,
+  "text": "around, once there robots in factories,"
+ },
+ {
+  "start": 937.8,
+  "duration": 4.36,
+  "text": "robots going down the street. Recently,"
+ },
+ {
+  "start": 940.0,
+  "duration": 4.04,
+  "text": "last weekend, uh Travis Kalanick"
+ },
+ {
+  "start": 942.16,
+  "duration": 3.2,
+  "text": "released his new company, the founder of"
+ },
+ {
+  "start": 944.04,
+  "duration": 3.36,
+  "text": "Uber. He created the follow-up called"
+ },
+ {
+  "start": 945.36,
+  "duration": 4.24,
+  "text": "Atoms. And Atoms is entirely based"
+ },
+ {
+  "start": 947.4,
+  "duration": 4.16,
+  "text": "around moving these physical atoms and"
+ },
+ {
+  "start": 949.6,
+  "duration": 4.88,
+  "text": "automating the movement of these atoms."
+ },
+ {
+  "start": 951.56,
+  "duration": 4.36,
+  "text": "So, I think as we start to move forward"
+ },
+ {
+  "start": 954.48,
+  "duration": 4.0,
+  "text": "into the Elon-based world, into the"
+ },
+ {
+  "start": 955.92,
+  "duration": 3.68,
+  "text": "Travis-based world, where the AI breaks"
+ },
+ {
+  "start": 958.48,
+  "duration": 2.76,
+  "text": "out of the box. Oh, yeah, here we have"
+ },
+ {
+  "start": 959.6,
+  "duration": 3.6,
+  "text": "it here. This is the vision from Travis"
+ },
+ {
+  "start": 961.24,
+  "duration": 4.32,
+  "text": "Kalanick's uh new company named Atoms."
+ },
+ {
+  "start": 963.2,
+  "duration": 3.84,
+  "text": "And the idea is that AI is breaking out"
+ },
+ {
+  "start": 965.56,
+  "duration": 3.36,
+  "text": "of a box, it is becoming physically"
+ },
+ {
+  "start": 967.04,
+  "duration": 3.4,
+  "text": "manifested through these robots. These"
+ },
+ {
+  "start": 968.92,
+  "duration": 4.52,
+  "text": "robots will become so efficient that the"
+ },
+ {
+  "start": 970.44,
+  "duration": 5.52,
+  "text": "cost of doing a um productive service or"
+ },
+ {
+  "start": 973.44,
+  "duration": 4.2,
+  "text": "task will basically collapse to the net"
+ },
+ {
+  "start": 975.96,
+  "duration": 3.48,
+  "text": "goods, the cost of the net goods, and"
+ },
+ {
+  "start": 977.64,
+  "duration": 3.48,
+  "text": "the cost of the energy expenditure. And"
+ },
+ {
+  "start": 979.44,
+  "duration": 3.64,
+  "text": "that labor cost will be removed from the"
+ },
+ {
+  "start": 981.12,
+  "duration": 3.68,
+  "text": "equation, and a lot of these people are"
+ },
+ {
+  "start": 983.08,
+  "duration": 3.759,
+  "text": "betting their entire companies on this"
+ },
+ {
+  "start": 984.8,
+  "duration": 3.2,
+  "text": "equation being true. The craziest part"
+ },
+ {
+  "start": 986.839,
+  "duration": 4.0,
+  "text": "of just going back to this anthropic"
+ },
+ {
+  "start": 988.0,
+  "duration": 5.2,
+  "text": "report, Josh, is this came from a"
+ },
+ {
+  "start": 990.839,
+  "duration": 3.521,
+  "text": "Frontier AI lab. So, they're building"
+ },
+ {
+  "start": 993.2,
+  "duration": 3.36,
+  "text": "the tool"
+ },
+ {
+  "start": 994.36,
+  "duration": 5.28,
+  "text": "that's going to replace or automate a"
+ },
+ {
+  "start": 996.56,
+  "duration": 5.72,
+  "text": "bunch of this stuff. So, it's a stark"
+ },
+ {
+  "start": 999.64,
+  "duration": 4.88,
+  "text": "display of honesty and transparency,"
+ },
+ {
+  "start": 1002.28,
+  "duration": 3.12,
+  "text": "which I'm I'm quite impressed by. But,"
+ },
+ {
+  "start": 1004.52,
+  "duration": 3.08,
+  "text": "the other point I want to I want to"
+ },
+ {
+  "start": 1005.4,
+  "duration": 5.72,
+  "text": "make, and I I want to end on a positive"
+ },
+ {
+  "start": 1007.6,
+  "duration": 7.92,
+  "text": "note, is I think a lot of this AI stuff"
+ },
+ {
+  "start": 1011.12,
+  "duration": 6.84,
+  "text": "is going to result in more demand for"
+ },
+ {
+  "start": 1015.52,
+  "duration": 4.72,
+  "text": "human jobs, which might be a very hot"
+ },
+ {
+  "start": 1017.96,
+  "duration": 5.72,
+  "text": "take at this point. But, I think what"
+ },
+ {
+  "start": 1020.24,
+  "duration": 4.92,
+  "text": "what's the law, Josh, where if we have"
+ },
+ {
+  "start": 1023.68,
+  "duration": 3.72,
+  "text": "more of the thing, it actually leads to"
+ },
+ {
+  "start": 1025.16,
+  "duration": 2.76,
+  "text": "a higher demand? That is Jevons paradox,"
+ },
+ {
+  "start": 1027.4,
+  "duration": 2.76,
+  "text": "my friend."
+ },
+ {
+  "start": 1027.92,
+  "duration": 4.399,
+  "text": ">> Jevons, thank you. Jevons paradox. Um"
+ },
+ {
+  "start": 1030.16,
+  "duration": 4.24,
+  "text": "so, Jevons paradox basically states that"
+ },
+ {
+  "start": 1032.319,
+  "duration": 3.601,
+  "text": "if you have kind of like if you if you"
+ },
+ {
+  "start": 1034.4,
+  "duration": 3.64,
+  "text": "have more supply of something, let's say"
+ },
+ {
+  "start": 1035.92,
+  "duration": 4.64,
+  "text": "more compute out there, You might argue"
+ },
+ {
+  "start": 1038.04,
+  "duration": 4.799,
+  "text": "that, okay, well, it's going to cheapen"
+ },
+ {
+  "start": 1040.56,
+  "duration": 4.759,
+  "text": "the use of AI. The result is often the"
+ },
+ {
+  "start": 1042.839,
+  "duration": 4.841,
+  "text": "opposite, which is more people can do"
+ },
+ {
+  "start": 1045.319,
+  "duration": 4.281,
+  "text": "things with this cheap AI. So, they"
+ },
+ {
+  "start": 1047.68,
+  "duration": 4.2,
+  "text": "start creating more jobs and more use"
+ },
+ {
+  "start": 1049.6,
+  "duration": 4.48,
+  "text": "cases and consumption and production"
+ },
+ {
+  "start": 1051.88,
+  "duration": 3.68,
+  "text": "absolutely go exponential. And that's"
+ },
+ {
+  "start": 1054.08,
+  "duration": 2.84,
+  "text": "what I think is going to happen in the"
+ },
+ {
+  "start": 1055.56,
+  "duration": 3.88,
+  "text": "job market. I think initially we're"
+ },
+ {
+  "start": 1056.92,
+  "duration": 4.2,
+  "text": "going to come across a bit of turmoil"
+ },
+ {
+  "start": 1059.44,
+  "duration": 4.32,
+  "text": "cuz people don't really know what that"
+ },
+ {
+  "start": 1061.12,
+  "duration": 4.16,
+  "text": "next level of their job looks like. But"
+ },
+ {
+  "start": 1063.76,
+  "duration": 2.72,
+  "text": "once things settle, once the dust"
+ },
+ {
+  "start": 1065.28,
+  "duration": 2.52,
+  "text": "settles and once people realize, oh,"
+ },
+ {
+  "start": 1066.48,
+  "duration": 3.08,
+  "text": "we're living in this new world where AI"
+ },
+ {
+  "start": 1067.8,
+  "duration": 3.88,
+  "text": "agents can do things for me, where my"
+ },
+ {
+  "start": 1069.56,
+  "duration": 3.52,
+  "text": "personal agent can handle all my"
+ },
+ {
+  "start": 1071.68,
+  "duration": 3.4,
+  "text": "payments and shopping and all that kind"
+ },
+ {
+  "start": 1073.08,
+  "duration": 4.2,
+  "text": "of stuff for me, it frees you up to do"
+ },
+ {
+  "start": 1075.08,
+  "duration": 3.84,
+  "text": "much larger, bigger things. Everyone can"
+ },
+ {
+  "start": 1077.28,
+  "duration": 3.2,
+  "text": "write code their own app or product or"
+ },
+ {
+  "start": 1078.92,
+  "duration": 3.52,
+  "text": "launch their own company and run it"
+ },
+ {
+  "start": 1080.48,
+  "duration": 3.56,
+  "text": "completely by themselves. And that's a"
+ },
+ {
+  "start": 1082.44,
+  "duration": 2.88,
+  "text": "new world order, which I don't think"
+ },
+ {
+  "start": 1084.04,
+  "duration": 2.64,
+  "text": "people have wrapped their heads around."
+ },
+ {
+  "start": 1085.32,
+  "duration": 2.88,
+  "text": "I certainly haven't. I don't really know"
+ },
+ {
+  "start": 1086.68,
+  "duration": 4.24,
+  "text": "what that looks like. But I do think"
+ },
+ {
+  "start": 1088.2,
+  "duration": 4.6,
+  "text": "it's going to result in more jobs and"
+ },
+ {
+  "start": 1090.92,
+  "duration": 3.4,
+  "text": "maybe even higher pay per person. I"
+ },
+ {
+  "start": 1092.8,
+  "duration": 4.24,
+  "text": "think people will become smarter as a"
+ },
+ {
+  "start": 1094.32,
+  "duration": 4.04,
+  "text": "result of AI and become more productive."
+ },
+ {
+  "start": 1097.04,
+  "duration": 3.16,
+  "text": "And it's it's okay that we don't know"
+ },
+ {
+  "start": 1098.36,
+  "duration": 3.52,
+  "text": "what it looks like and I wouldn't expect"
+ },
+ {
+  "start": 1100.2,
+  "duration": 2.92,
+  "text": "anyone to know what it looks like. We're"
+ },
+ {
+  "start": 1101.88,
+  "duration": 2.92,
+  "text": "going from a very certain thing to a"
+ },
+ {
+  "start": 1103.12,
+  "duration": 3.0,
+  "text": "very uncertain thing. We know what the"
+ },
+ {
+  "start": 1104.8,
+  "duration": 2.68,
+  "text": "jobs market looks like. We had a very"
+ },
+ {
+  "start": 1106.12,
+  "duration": 3.72,
+  "text": "clear projection of what was going to"
+ },
+ {
+  "start": 1107.48,
+  "duration": 4.64,
+  "text": "happen and now that has changed. Does it"
+ },
+ {
+  "start": 1109.84,
+  "duration": 4.6,
+  "text": "mean that it will result in less jobs?"
+ },
+ {
+  "start": 1112.12,
+  "duration": 4.8,
+  "text": "Perhaps in the intermediary, in certain"
+ },
+ {
+  "start": 1114.44,
+  "duration": 4.12,
+  "text": "subcategories, but net net at the end of"
+ },
+ {
+  "start": 1116.92,
+  "duration": 3.04,
+  "text": "this, I mean, we we've just we've"
+ },
+ {
+  "start": 1118.56,
+  "duration": 2.92,
+  "text": "continued to evolve. We've gone through"
+ },
+ {
+  "start": 1119.96,
+  "duration": 3.52,
+  "text": "the agricultural revolution, the"
+ },
+ {
+  "start": 1121.48,
+  "duration": 4.32,
+  "text": "industrial revolution. Each one of those"
+ },
+ {
+  "start": 1123.48,
+  "duration": 5.2,
+  "text": "times jobs disappeared and then"
+ },
+ {
+  "start": 1125.8,
+  "duration": 3.92,
+  "text": "reappeared in so much more abundance."
+ },
+ {
+  "start": 1128.68,
+  "duration": 2.52,
+  "text": "And every time there is more"
+ },
+ {
+  "start": 1129.72,
+  "duration": 3.44,
+  "text": "opportunities, they're more fun"
+ },
+ {
+  "start": 1131.2,
+  "duration": 3.8,
+  "text": "opportunities. I mean, we solve a series"
+ },
+ {
+  "start": 1133.16,
+  "duration": 3.96,
+  "text": "of pretty mediocre problems. How many"
+ },
+ {
+  "start": 1135.0,
+  "duration": 4.48,
+  "text": "people really grow up wanting to be a"
+ },
+ {
+  "start": 1137.12,
+  "duration": 4.48,
+  "text": "medical transcriber? Is that your dream?"
+ },
+ {
+  "start": 1139.48,
+  "duration": 3.84,
+  "text": "Perhaps not. Perhaps it just enables you"
+ },
+ {
+  "start": 1141.6,
+  "duration": 3.4,
+  "text": "to do something that is more valuable,"
+ },
+ {
+  "start": 1143.32,
+  "duration": 2.64,
+  "text": "more exciting, more interesting. And I"
+ },
+ {
+  "start": 1145.0,
+  "duration": 2.76,
+  "text": "think we're going to continue to see"
+ },
+ {
+  "start": 1145.96,
+  "duration": 3.72,
+  "text": "that across the stack. So, it's scary"
+ },
+ {
+  "start": 1147.76,
+  "duration": 3.76,
+  "text": "because it's uncertain, but I think the"
+ },
+ {
+  "start": 1149.68,
+  "duration": 4.68,
+  "text": "one certain thing is that we have"
+ },
+ {
+  "start": 1151.52,
+  "duration": 5.2,
+  "text": "continued to evolve to create more ways"
+ },
+ {
+  "start": 1154.36,
+  "duration": 4.16,
+  "text": "to spend our time that yield in a better"
+ },
+ {
+  "start": 1156.72,
+  "duration": 3.4,
+  "text": "result of living, a better quality of"
+ },
+ {
+  "start": 1158.52,
+  "duration": 2.88,
+  "text": "life for everyone. And I guess that's"
+ },
+ {
+  "start": 1160.12,
+  "duration": 2.96,
+  "text": "the optimistic hopeful take at the end"
+ },
+ {
+  "start": 1161.4,
+  "duration": 3.04,
+  "text": "is things will be uncertain, things will"
+ },
+ {
+  "start": 1163.08,
+  "duration": 3.28,
+  "text": "be weird, it's moving very quickly, it's"
+ },
+ {
+  "start": 1164.44,
+  "duration": 3.8,
+  "text": "changing quickly, but hopefully everyone"
+ },
+ {
+  "start": 1166.36,
+  "duration": 3.68,
+  "text": "wins. And at the worst case scenario,"
+ },
+ {
+  "start": 1168.24,
+  "duration": 2.68,
+  "text": "Elon's giving universal high income for"
+ },
+ {
+  "start": 1170.04,
+  "duration": 3.2,
+  "text": "everyone, right? So"
+ },
+ {
+  "start": 1170.92,
+  "duration": 6.16,
+  "text": ">> Yeah. I know. He'll take care of it."
+ },
+ {
+  "start": 1173.24,
+  "duration": 5.04,
+  "text": "Yeah. So, to summarize, if you are a"
+ },
+ {
+  "start": 1177.08,
+  "duration": 3.4,
+  "text": "college grad right now and you're"
+ },
+ {
+  "start": 1178.28,
+  "duration": 4.2,
+  "text": "freaking out about what job you're going"
+ },
+ {
+  "start": 1180.48,
+  "duration": 4.04,
+  "text": "to have, the most highest leverage thing"
+ },
+ {
+  "start": 1182.48,
+  "duration": 4.2,
+  "text": "you can do, even if you are currently"
+ },
+ {
+  "start": 1184.52,
+  "duration": 4.36,
+  "text": "employed, is to start using these AI"
+ },
+ {
+  "start": 1186.68,
+  "duration": 3.48,
+  "text": "tools. Josh and I try and use it"
+ },
+ {
+  "start": 1188.88,
+  "duration": 2.88,
+  "text": "day-to-day"
+ },
+ {
+  "start": 1190.16,
+  "duration": 4.04,
+  "text": "in everything that we do, whether it's"
+ },
+ {
+  "start": 1191.76,
+  "duration": 4.24,
+  "text": "research for the podcast or whether it's"
+ },
+ {
+  "start": 1194.2,
+  "duration": 3.4,
+  "text": "trying to help teach us ourselves"
+ },
+ {
+  "start": 1196.0,
+  "duration": 3.64,
+  "text": "something that we don't understand. We"
+ },
+ {
+  "start": 1197.6,
+  "duration": 4.08,
+  "text": "use it for everything. And the point is"
+ },
+ {
+  "start": 1199.64,
+  "duration": 3.56,
+  "text": "the earlier you can start using these"
+ },
+ {
+  "start": 1201.68,
+  "duration": 3.08,
+  "text": "tools, the more acquainted you're going"
+ },
+ {
+  "start": 1203.2,
+  "duration": 3.2,
+  "text": "to become with what this new world order"
+ },
+ {
+  "start": 1204.76,
+  "duration": 4.08,
+  "text": "is going to look like and the better"
+ },
+ {
+  "start": 1206.4,
+  "duration": 4.4,
+  "text": "proposed you are to evolving into"
+ },
+ {
+  "start": 1208.84,
+  "duration": 3.36,
+  "text": "whatever that job eventually becomes."
+ },
+ {
+  "start": 1210.8,
+  "duration": 3.32,
+  "text": "The jobs that you're probably going to"
+ },
+ {
+  "start": 1212.2,
+  "duration": 3.72,
+  "text": "take in the future probably haven't even"
+ },
+ {
+  "start": 1214.12,
+  "duration": 4.12,
+  "text": "existed yet or haven't even been created"
+ },
+ {
+  "start": 1215.92,
+  "duration": 4.36,
+  "text": "yet. So, there is a cautiously"
+ },
+ {
+  "start": 1218.24,
+  "duration": 3.6,
+  "text": "optimistic approach to all of this and I"
+ },
+ {
+  "start": 1220.28,
+  "duration": 3.8,
+  "text": "truly think that if you use the tools,"
+ },
+ {
+  "start": 1221.84,
+  "duration": 4.8,
+  "text": "you will better set yourself up for"
+ },
+ {
+  "start": 1224.08,
+  "duration": 4.48,
+  "text": "success. Very well said. And if you're"
+ },
+ {
+  "start": 1226.64,
+  "duration": 3.68,
+  "text": "interested to see just how affected your"
+ },
+ {
+  "start": 1228.56,
+  "duration": 3.4,
+  "text": "industry is, we'll include a link to"
+ },
+ {
+  "start": 1230.32,
+  "duration": 3.0,
+  "text": "this project in the description so you"
+ },
+ {
+  "start": 1231.96,
+  "duration": 3.2,
+  "text": "can go and check it out for yourself. I"
+ },
+ {
+  "start": 1233.32,
+  "duration": 4.76,
+  "text": "would love to know what profession you"
+ },
+ {
+  "start": 1235.16,
+  "duration": 4.36,
+  "text": "are in. How cooked are you? How affected"
+ },
+ {
+  "start": 1238.08,
+  "duration": 3.4,
+  "text": "are you? If"
+ },
+ {
+  "start": 1239.52,
+  "duration": 3.6,
+  "text": ">> Are you one of these or that? Yeah, are"
+ },
+ {
+  "start": 1241.48,
+  "duration": 3.52,
+  "text": "you in the box? Are you one of these"
+ },
+ {
+  "start": 1243.12,
+  "duration": 3.2,
+  "text": "people? Let us know. I'd love to know"
+ },
+ {
+  "start": 1245.0,
+  "duration": 3.04,
+  "text": "kind of what everyone's up to, what is"
+ },
+ {
+  "start": 1246.32,
+  "duration": 3.88,
+  "text": "their exposure, if they're worried or"
+ },
+ {
+  "start": 1248.04,
+  "duration": 3.4,
+  "text": "not. I think there is a lot of worry,"
+ },
+ {
+  "start": 1250.2,
+  "duration": 2.28,
+  "text": "but some people also are kind of"
+ },
+ {
+  "start": 1251.44,
+  "duration": 2.48,
+  "text": "pragmatic about it. They're like, \"Hey,"
+ },
+ {
+  "start": 1252.48,
+  "duration": 2.68,
+  "text": "I'm actually using AI and it's making my"
+ },
+ {
+  "start": 1253.92,
+  "duration": 3.0,
+  "text": "job better, it's making me better at my"
+ },
+ {
+  "start": 1255.16,
+  "duration": 3.56,
+  "text": "job.\" So that's a good point. Like, are"
+ },
+ {
+  "start": 1256.92,
+  "duration": 3.4,
+  "text": "you using it in your job right now? If"
+ },
+ {
+  "start": 1258.72,
+  "duration": 3.28,
+  "text": "you're If you see your job here and it's"
+ },
+ {
+  "start": 1260.32,
+  "duration": 3.04,
+  "text": "red, like are you Do you see the"
+ },
+ {
+  "start": 1262.0,
+  "duration": 3.32,
+  "text": "opposite? Like, are you getting more"
+ },
+ {
+  "start": 1263.36,
+  "duration": 3.88,
+  "text": "productive? I'm curious. Would love to"
+ },
+ {
+  "start": 1265.32,
+  "duration": 4.2,
+  "text": "know. But that wraps up our Andre"
+ },
+ {
+  "start": 1267.24,
+  "duration": 4.4,
+  "text": "Karpathy job support episode. Um thank"
+ },
+ {
+  "start": 1269.52,
+  "duration": 3.28,
+  "text": "you as always for watching. If you"
+ },
+ {
+  "start": 1271.64,
+  "duration": 3.2,
+  "text": "enjoyed this episode, share it with a"
+ },
+ {
+  "start": 1272.8,
+  "duration": 4.08,
+  "text": "friend to either scare them or enlighten"
+ },
+ {
+  "start": 1274.84,
+  "duration": 3.8,
+  "text": "them or excite them. However, whatever"
+ },
+ {
+  "start": 1276.88,
+  "duration": 4.44,
+  "text": "emotion you wish to elicit, I hope it"
+ },
+ {
+  "start": 1278.64,
+  "duration": 4.32,
+  "text": "finds its way into their inbox. Um if"
+ },
+ {
+  "start": 1281.32,
+  "duration": 3.0,
+  "text": "you enjoyed, please don't forget to"
+ },
+ {
+  "start": 1282.96,
+  "duration": 3.2,
+  "text": "rating it on your favorite podcast"
+ },
+ {
+  "start": 1284.32,
+  "duration": 3.08,
+  "text": "player, commenting, subscribing on"
+ },
+ {
+  "start": 1286.16,
+  "duration": 2.68,
+  "text": "YouTube, all of the good things. It's"
+ },
+ {
+  "start": 1287.4,
+  "duration": 3.0,
+  "text": "really been helpful. We've been doing"
+ },
+ {
+  "start": 1288.84,
+  "duration": 3.24,
+  "text": "great. The numbers are up into the"
+ },
+ {
+  "start": 1290.4,
+  "duration": 3.32,
+  "text": "right. We had our best week ever last"
+ },
+ {
+  "start": 1292.08,
+  "duration": 3.28,
+  "text": "week following a best week ever the week"
+ },
+ {
+  "start": 1293.72,
+  "duration": 3.08,
+  "text": "before. And it's all thanks to you and"
+ },
+ {
+  "start": 1295.36,
+  "duration": 3.28,
+  "text": "all of the support. So thank you so much"
+ },
+ {
+  "start": 1296.8,
+  "duration": 4.08,
+  "text": "as always for watching. Just one last"
+ },
+ {
+  "start": 1298.64,
+  "duration": 4.28,
+  "text": "thing, there's 3,500"
+ },
+ {
+  "start": 1300.88,
+  "duration": 3.76,
+  "text": "newbies here, right? Is that right? Did"
+ },
+ {
+  "start": 1302.92,
+  "duration": 2.92,
+  "text": "I get that figure right? We're getting a"
+ },
+ {
+  "start": 1304.64,
+  "duration": 1.72,
+  "text": "lot of new subscribers. They're pouring"
+ },
+ {
+  "start": 1305.84,
+  "duration": 2.32,
+  "text": "in thousands."
+ },
+ {
+  "start": 1306.36,
+  "duration": 4.16,
+  "text": ">> Thousands. Thousands. Well, welcome. Um"
+ },
+ {
+  "start": 1308.16,
+  "duration": 4.92,
+  "text": "if you are new to Limitless, please"
+ },
+ {
+  "start": 1310.52,
+  "duration": 4.24,
+  "text": "subscribe. We post four times a week"
+ },
+ {
+  "start": 1313.08,
+  "duration": 3.8,
+  "text": "covering the latest and greatest things"
+ },
+ {
+  "start": 1314.76,
+  "duration": 3.48,
+  "text": "in AI and frontier tech. And publish"
+ },
+ {
+  "start": 1316.88,
+  "duration": 2.4,
+  "text": "great newsletter twice a week, which is"
+ },
+ {
+  "start": 1318.24,
+  "duration": 2.96,
+  "text": "also linked in the description. You can"
+ },
+ {
+  "start": 1319.28,
+  "duration": 3.16,
+  "text": "find links to everything and anything"
+ },
+ {
+  "start": 1321.2,
+  "duration": 2.76,
+  "text": "down below. Thank you so much for"
+ },
+ {
+  "start": 1322.44,
+  "duration": 4.64,
+  "text": "watching as always, and we will see you"
+ },
+ {
+  "start": 1323.96,
+  "duration": 3.12,
+  "text": "guys in the next one."
+ }
+]

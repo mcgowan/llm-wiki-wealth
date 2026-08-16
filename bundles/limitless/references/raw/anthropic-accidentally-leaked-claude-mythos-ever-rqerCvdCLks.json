@@ -1,0 +1,2657 @@
+[
+ {
+  "start": 0.0,
+  "duration": 4.92,
+  "text": "3 weeks ago, rumors broke that a major"
+ },
+ {
+  "start": 2.44,
+  "duration": 4.11,
+  "text": "AI lab had built a model more powerful,"
+ },
+ {
+  "start": 4.92,
+  "duration": 2.16,
+  "text": "more dangerous, and more expensive"
+ },
+ {
+  "start": 6.55,
+  "duration": 2.61,
+  "text": "[music]"
+ },
+ {
+  "start": 7.08,
+  "duration": 3.96,
+  "text": "than any AI model that we had seen"
+ },
+ {
+  "start": 9.16,
+  "duration": 3.32,
+  "text": "before. We didn't know which model lab"
+ },
+ {
+  "start": 11.04,
+  "duration": 3.56,
+  "text": "it would be. We didn't know what the"
+ },
+ {
+  "start": 12.48,
+  "duration": 4.6,
+  "text": "model was called. And then just a few"
+ },
+ {
+  "start": 14.6,
+  "duration": 4.68,
+  "text": "days ago, Anthropic [music] leaked a"
+ },
+ {
+  "start": 17.08,
+  "duration": 4.04,
+  "text": "model called Claude Mythos, which is"
+ },
+ {
+  "start": 19.28,
+  "duration": 3.68,
+  "text": "supposedly more powerful than any model"
+ },
+ {
+  "start": 21.12,
+  "duration": 4.8,
+  "text": "that they've ever built before, a tier"
+ },
+ {
+  "start": 22.96,
+  "duration": 5.08,
+  "text": "above Opus 4.6, which is what we see"
+ },
+ {
+  "start": 25.92,
+  "duration": 4.12,
+  "text": "today. This model is actually so good"
+ },
+ {
+  "start": 28.04,
+  "duration": 3.92,
+  "text": "that it is considered a cyber"
+ },
+ {
+  "start": 30.04,
+  "duration": 3.72,
+  "text": ">> security threat and can't be rolled out"
+ },
+ {
+  "start": 31.96,
+  "duration": 3.4,
+  "text": "to the public just yet. But it's not"
+ },
+ {
+  "start": 33.76,
+  "duration": 3.88,
+  "text": "just Anthropic that's building a model"
+ },
+ {
+  "start": 35.36,
+  "duration": 4.76,
+  "text": "that is close to AGI like this. OpenAI"
+ },
+ {
+  "start": 37.64,
+  "duration": 4.48,
+  "text": "has a model code named Spud. Google has"
+ },
+ {
+  "start": 40.12,
+  "duration": 3.92,
+  "text": "a model code named Agent Smith. And"
+ },
+ {
+  "start": 42.12,
+  "duration": 3.88,
+  "text": "there's many more to come this year. But"
+ },
+ {
+  "start": 44.04,
+  "duration": 4.04,
+  "text": "the Anthropic leak wasn't intentional."
+ },
+ {
+  "start": 46.0,
+  "duration": 4.0,
+  "text": "This was discovered by accident last"
+ },
+ {
+  "start": 48.08,
+  "duration": 4.4,
+  "text": "Thursday, March 26th, by a Fortune"
+ },
+ {
+  "start": 50.0,
+  "duration": 4.04,
+  "text": "reporter who discovered that Anthropic's"
+ },
+ {
+  "start": 52.48,
+  "duration": 2.88,
+  "text": "content management system had a"
+ },
+ {
+  "start": 54.04,
+  "duration": 2.84,
+  "text": "configuration error. And for those who"
+ },
+ {
+  "start": 55.36,
+  "duration": 3.88,
+  "text": "aren't familiar, the content management"
+ },
+ {
+  "start": 56.88,
+  "duration": 3.84,
+  "text": "system, it's how the web server serves"
+ },
+ {
+  "start": 59.24,
+  "duration": 4.4,
+  "text": "files. And within that there was a"
+ },
+ {
+  "start": 60.72,
+  "duration": 5.32,
+  "text": "config error that leaked nearly 3,000"
+ },
+ {
+  "start": 63.64,
+  "duration": 4.76,
+  "text": "unpublished assets sitting in this"
+ },
+ {
+  "start": 66.04,
+  "duration": 3.84,
+  "text": "publicly searchable database. Anyone"
+ },
+ {
+  "start": 68.4,
+  "duration": 3.52,
+  "text": "could find them. So two independent"
+ },
+ {
+  "start": 69.88,
+  "duration": 4.36,
+  "text": "security researchers, they went through,"
+ },
+ {
+  "start": 71.92,
+  "duration": 5.24,
+  "text": "they confirmed, and among these files"
+ },
+ {
+  "start": 74.24,
+  "duration": 6.04,
+  "text": "were two blog posts of two models named"
+ },
+ {
+  "start": 77.16,
+  "duration": 5.56,
+  "text": "Claude Mythos and a new tier named"
+ },
+ {
+  "start": 80.28,
+  "duration": 4.52,
+  "text": "Capybara. Anthropic immediately removed"
+ },
+ {
+  "start": 82.72,
+  "duration": 3.96,
+  "text": "access to all of this as soon as it came"
+ },
+ {
+  "start": 84.8,
+  "duration": 3.48,
+  "text": "out. But then later on, an Anthropic"
+ },
+ {
+  "start": 86.68,
+  "duration": 3.48,
+  "text": "spokesperson confirmed that it"
+ },
+ {
+  "start": 88.28,
+  "duration": 3.72,
+  "text": "represents a step change in AI"
+ },
+ {
+  "start": 90.16,
+  "duration": 3.12,
+  "text": "performance and is the most capable"
+ },
+ {
+  "start": 92.0,
+  "duration": 3.32,
+  "text": "model we've ever built. So they"
+ },
+ {
+  "start": 93.28,
+  "duration": 4.32,
+  "text": "confirmed what we're seeing here is"
+ },
+ {
+  "start": 95.32,
+  "duration": 4.44,
+  "text": "real. Now the problem is, like this"
+ },
+ {
+  "start": 97.6,
+  "duration": 4.16,
+  "text": "image suggests on screen, we're missing"
+ },
+ {
+  "start": 99.76,
+  "duration": 3.44,
+  "text": "a lot of information. This is a leak"
+ },
+ {
+  "start": 101.76,
+  "duration": 3.2,
+  "text": "that something like this exists, but we"
+ },
+ {
+  "start": 103.2,
+  "duration": 4.0,
+  "text": "don't we're not sure exactly what. What"
+ },
+ {
+  "start": 104.96,
+  "duration": 3.56,
+  "text": "we do know is that there's a new model"
+ },
+ {
+  "start": 107.2,
+  "duration": 3.84,
+  "text": "tier, EJ as like you mentioned, named"
+ },
+ {
+  "start": 108.52,
+  "duration": 4.44,
+  "text": "Capybara. It is the new tier that sits"
+ },
+ {
+  "start": 111.04,
+  "duration": 4.72,
+  "text": "above Opus. So now the lineup will kind"
+ },
+ {
+  "start": 112.96,
+  "duration": 4.68,
+  "text": "of look like Haiku, Sonnet, Opus, and"
+ },
+ {
+  "start": 115.76,
+  "duration": 3.2,
+  "text": "then Capybara at the top. It doesn't"
+ },
+ {
+  "start": 117.64,
+  "duration": 3.6,
+  "text": "really sound quite right. Maybe that's"
+ },
+ {
+  "start": 118.96,
+  "duration": 4.6,
+  "text": "an experimental name. They might And"
+ },
+ {
+  "start": 121.24,
+  "duration": 3.68,
+  "text": "then Mythos is the specific model name"
+ },
+ {
+  "start": 123.56,
+  "duration": 3.28,
+  "text": "within that tier. So you can think of"
+ },
+ {
+  "start": 124.92,
+  "duration": 3.479,
+  "text": "Capybara as the weight class and Mythos"
+ },
+ {
+  "start": 126.84,
+  "duration": 3.52,
+  "text": "as like the fighter. It's the specific"
+ },
+ {
+  "start": 128.399,
+  "duration": 3.961,
+  "text": "model. Now, according to the leaked"
+ },
+ {
+  "start": 130.36,
+  "duration": 4.8,
+  "text": "documents, this dramatically outperforms"
+ },
+ {
+  "start": 132.36,
+  "duration": 4.36,
+  "text": "Claude Opus 4.6 on basically everything,"
+ },
+ {
+  "start": 135.16,
+  "duration": 3.44,
+  "text": "but particularly coding, academic"
+ },
+ {
+  "start": 136.72,
+  "duration": 2.84,
+  "text": "reasoning, and the cybersecurity"
+ },
+ {
+  "start": 138.6,
+  "duration": 2.8,
+  "text": "benchmarks. And I think the"
+ },
+ {
+  "start": 139.56,
+  "duration": 4.08,
+  "text": "cybersecurity one is one of the more"
+ },
+ {
+  "start": 141.4,
+  "duration": 3.96,
+  "text": "interesting points here because it's so"
+ },
+ {
+  "start": 143.64,
+  "duration": 3.0,
+  "text": "powerful at cybersecurity that one of"
+ },
+ {
+  "start": 145.36,
+  "duration": 2.96,
+  "text": "the main reasons why they can't release"
+ },
+ {
+  "start": 146.64,
+  "duration": 3.36,
+  "text": "it is to actually prevent people from"
+ },
+ {
+  "start": 148.32,
+  "duration": 3.72,
+  "text": "using it maliciously. Is that right?"
+ },
+ {
+  "start": 150.0,
+  "duration": 4.76,
+  "text": "Yeah, so actually if we rewind to about"
+ },
+ {
+  "start": 152.04,
+  "duration": 4.92,
+  "text": "a month and a half ago, um Anthropic's"
+ },
+ {
+  "start": 154.76,
+  "duration": 4.88,
+  "text": "head of AI security, who's actually a"
+ },
+ {
+  "start": 156.96,
+  "duration": 5.44,
+  "text": "legend in the industry, gave a talk"
+ },
+ {
+  "start": 159.64,
+  "duration": 5.84,
+  "text": "about Claude Opus 4.6 when it had just"
+ },
+ {
+  "start": 162.4,
+  "duration": 6.92,
+  "text": "released. And his talk described how the"
+ },
+ {
+  "start": 165.48,
+  "duration": 6.6,
+  "text": "model was pointed at five to 10 very"
+ },
+ {
+  "start": 169.32,
+  "duration": 4.68,
+  "text": "popular open-source codebases with no"
+ },
+ {
+  "start": 172.08,
+  "duration": 5.12,
+  "text": "instructions given. And what the model"
+ },
+ {
+  "start": 174.0,
+  "duration": 5.16,
+  "text": "did was very, very interesting. It"
+ },
+ {
+  "start": 177.2,
+  "duration": 6.12,
+  "text": "scanned all those codebases and"
+ },
+ {
+  "start": 179.16,
+  "duration": 6.92,
+  "text": "discovered 500 major security flaws that"
+ },
+ {
+  "start": 183.32,
+  "duration": 5.36,
+  "text": "expert human AI security researchers"
+ },
+ {
+  "start": 186.08,
+  "duration": 4.68,
+  "text": "couldn't discover in decades that they'd"
+ },
+ {
+  "start": 188.68,
+  "duration": 4.6,
+  "text": "been staring and using these exact"
+ },
+ {
+  "start": 190.76,
+  "duration": 4.32,
+  "text": "codebases. So Claude did in a couple of"
+ },
+ {
+  "start": 193.28,
+  "duration": 3.08,
+  "text": "hours what many security researchers"
+ },
+ {
+  "start": 195.08,
+  "duration": 3.44,
+  "text": "couldn't do. We're talking about like"
+ },
+ {
+  "start": 196.36,
+  "duration": 4.04,
+  "text": "millions of compute hours and time spent"
+ },
+ {
+  "start": 198.52,
+  "duration": 4.56,
+  "text": "staring at these codebases, testing it."
+ },
+ {
+  "start": 200.4,
+  "duration": 4.92,
+  "text": "Claude Opus 4.6 managed to figure this"
+ },
+ {
+  "start": 203.08,
+  "duration": 4.28,
+  "text": "out. Now, this created a lot of"
+ },
+ {
+  "start": 205.32,
+  "duration": 4.2,
+  "text": "excitement, but also a lot of concern."
+ },
+ {
+  "start": 207.36,
+  "duration": 4.4,
+  "text": "Now, because these AI security"
+ },
+ {
+  "start": 209.52,
+  "duration": 3.92,
+  "text": "researchers had a good heart, they"
+ },
+ {
+  "start": 211.76,
+  "duration": 3.24,
+  "text": "weren't using this maliciously. But if"
+ },
+ {
+  "start": 213.44,
+  "duration": 4.12,
+  "text": "you could imagine if this model had been"
+ },
+ {
+  "start": 215.0,
+  "duration": 4.6,
+  "text": "placed to, say, a malicious actor, they"
+ },
+ {
+  "start": 217.56,
+  "duration": 4.52,
+  "text": "could have exploited these for many"
+ },
+ {
+  "start": 219.6,
+  "duration": 4.56,
+  "text": "different reasons. And so these exploits"
+ },
+ {
+  "start": 222.08,
+  "duration": 4.32,
+  "text": "were surfaced and they were fixed. But"
+ },
+ {
+  "start": 224.16,
+  "duration": 3.92,
+  "text": "the question now becomes, what if a more"
+ },
+ {
+  "start": 226.4,
+  "duration": 4.48,
+  "text": "powerful model was made more readily"
+ },
+ {
+  "start": 228.08,
+  "duration": 4.56,
+  "text": "available to anyone or an attacker, for"
+ },
+ {
+  "start": 230.88,
+  "duration": 4.64,
+  "text": "example, a foreign adversary that could"
+ },
+ {
+  "start": 232.64,
+  "duration": 4.76,
+  "text": "discover and exploit any future bugs?"
+ },
+ {
+  "start": 235.52,
+  "duration": 3.56,
+  "text": "That's the concern that's around that I"
+ },
+ {
+  "start": 237.4,
+  "duration": 4.44,
+  "text": "have personally around Claude Mythos or"
+ },
+ {
+  "start": 239.08,
+  "duration": 4.08,
+  "text": "Capybara. This model is supposedly meant"
+ },
+ {
+  "start": 241.84,
+  "duration": 3.36,
+  "text": "to be a tier above anything that we've"
+ },
+ {
+  "start": 243.16,
+  "duration": 4.72,
+  "text": "ever seen before. Apparently it is"
+ },
+ {
+  "start": 245.2,
+  "duration": 5.32,
+  "text": "amazing at discovering and exploiting"
+ },
+ {
+  "start": 247.88,
+  "duration": 3.92,
+  "text": "exploits. So if it is, let's say, two"
+ },
+ {
+  "start": 250.52,
+  "duration": 2.72,
+  "text": "orders of magnitude, let's be"
+ },
+ {
+  "start": 251.8,
+  "duration": 3.48,
+  "text": "conservative, two orders of magnitude"
+ },
+ {
+  "start": 253.24,
+  "duration": 4.08,
+  "text": "better than Opus 4.6, we could have a"
+ },
+ {
+  "start": 255.28,
+  "duration": 3.88,
+  "text": "real problem on our hands. And so what"
+ },
+ {
+  "start": 257.32,
+  "duration": 4.36,
+  "text": "Anthropic has done now is they've"
+ },
+ {
+  "start": 259.16,
+  "duration": 5.64,
+  "text": "started to slow release this secret"
+ },
+ {
+  "start": 261.68,
+  "duration": 5.96,
+  "text": "model, Mythos and Capybara, to"
+ },
+ {
+  "start": 264.8,
+  "duration": 4.32,
+  "text": "cybersecurity experts first. Why?"
+ },
+ {
+  "start": 267.64,
+  "duration": 3.08,
+  "text": "Because they want them to figure out how"
+ },
+ {
+  "start": 269.12,
+  "duration": 3.24,
+  "text": "they can harden their own defense"
+ },
+ {
+  "start": 270.72,
+  "duration": 3.32,
+  "text": "systems before they publicly release"
+ },
+ {
+  "start": 272.36,
+  "duration": 4.16,
+  "text": "this model and someone, maybe a"
+ },
+ {
+  "start": 274.04,
+  "duration": 4.4,
+  "text": "nefarious attacker, might use it for"
+ },
+ {
+  "start": 276.52,
+  "duration": 3.0,
+  "text": "unachievable gain. I think it's ironic"
+ },
+ {
+  "start": 278.44,
+  "duration": 3.08,
+  "text": "that the company building what it"
+ },
+ {
+  "start": 279.52,
+  "duration": 3.8,
+  "text": "describes as an AI with unprecedented"
+ },
+ {
+  "start": 281.52,
+  "duration": 3.04,
+  "text": "cybersecurity capabilities leaked it"
+ },
+ {
+  "start": 283.32,
+  "duration": 3.92,
+  "text": "because someone misconfigured their"
+ },
+ {
+  "start": 284.56,
+  "duration": 3.96,
+  "text": "blog. And like the irony there is too"
+ },
+ {
+  "start": 287.24,
+  "duration": 2.92,
+  "text": "strong. And you have to wonder, you have"
+ },
+ {
+  "start": 288.52,
+  "duration": 3.2,
+  "text": "to really ask yourself the question,"
+ },
+ {
+  "start": 290.16,
+  "duration": 3.08,
+  "text": "well, what if this model is so smart"
+ },
+ {
+  "start": 291.72,
+  "duration": 3.72,
+  "text": "that it's leaking itself? If it's like"
+ },
+ {
+  "start": 293.24,
+  "duration": 5.08,
+  "text": "poking holes to like let people secretly"
+ },
+ {
+  "start": 295.44,
+  "duration": 4.68,
+  "text": "find it? I don't know. But the one thing"
+ },
+ {
+  "start": 298.32,
+  "duration": 3.72,
+  "text": "for sure is that one, this model is"
+ },
+ {
+  "start": 300.12,
+  "duration": 3.76,
+  "text": "going to be incredibly expensive to run,"
+ },
+ {
+  "start": 302.04,
+  "duration": 3.16,
+  "text": "currently at least. That's part of the"
+ },
+ {
+  "start": 303.88,
+  "duration": 2.48,
+  "text": "reason why we're not seeing it now. But"
+ },
+ {
+  "start": 305.2,
+  "duration": 3.16,
+  "text": "the second is it's going to be"
+ },
+ {
+  "start": 306.36,
+  "duration": 4.0,
+  "text": "unbelievably powerful. And the progress"
+ },
+ {
+  "start": 308.36,
+  "duration": 3.88,
+  "text": "that we've had in the last year is going"
+ },
+ {
+  "start": 310.36,
+  "duration": 3.2,
+  "text": "to probably look like nothing compared"
+ },
+ {
+  "start": 312.24,
+  "duration": 2.92,
+  "text": "to what we're going to get for the next"
+ },
+ {
+  "start": 313.56,
+  "duration": 3.32,
+  "text": "three quarters. The market also very"
+ },
+ {
+  "start": 315.16,
+  "duration": 3.36,
+  "text": "much felt the effects of this because oh"
+ },
+ {
+  "start": 316.88,
+  "duration": 3.48,
+  "text": "my god, these stock charts look"
+ },
+ {
+  "start": 318.52,
+  "duration": 3.76,
+  "text": "absolutely horrendous. Yeah,"
+ },
+ {
+  "start": 320.36,
+  "duration": 4.12,
+  "text": "CrowdStrike, uh which is like the major"
+ },
+ {
+  "start": 322.28,
+  "duration": 4.48,
+  "text": "cybersecurity firm, was down a couple"
+ },
+ {
+  "start": 324.48,
+  "duration": 3.4,
+  "text": "billion uh on the news. And Palo Alto"
+ },
+ {
+  "start": 326.76,
+  "duration": 3.32,
+  "text": "Networks, which is another similar"
+ },
+ {
+  "start": 327.88,
+  "duration": 4.28,
+  "text": "company that competes in this firm, also"
+ },
+ {
+  "start": 330.08,
+  "duration": 3.32,
+  "text": "suffered from this. Now, these two"
+ },
+ {
+  "start": 332.16,
+  "duration": 3.88,
+  "text": "charts that I'm looking at right now for"
+ },
+ {
+  "start": 333.4,
+  "duration": 5.12,
+  "text": "these specific companies, Josh, uh gives"
+ },
+ {
+  "start": 336.04,
+  "duration": 5.12,
+  "text": "me uh a little PTSD or déjà vu because"
+ },
+ {
+  "start": 338.52,
+  "duration": 4.8,
+  "text": "we were talking about this I think 4"
+ },
+ {
+  "start": 341.16,
+  "duration": 5.04,
+  "text": "weeks ago when Anthropic released their"
+ },
+ {
+  "start": 343.32,
+  "duration": 4.36,
+  "text": "security review Claude feature, which uh"
+ },
+ {
+  "start": 346.2,
+  "duration": 3.64,
+  "text": "you know, wasn't anything to do about"
+ },
+ {
+  "start": 347.68,
+  "duration": 4.44,
+  "text": "Mythos, but basically helped review the"
+ },
+ {
+  "start": 349.84,
+  "duration": 4.0,
+  "text": "vibe code that you produced using"
+ },
+ {
+  "start": 352.12,
+  "duration": 3.84,
+  "text": "Claude. And so cybersecurity stocks"
+ },
+ {
+  "start": 353.84,
+  "duration": 4.04,
+  "text": "dumped again. This is happening uh"
+ },
+ {
+  "start": 355.96,
+  "duration": 3.8,
+  "text": "seemingly on a monthly basis at this"
+ },
+ {
+  "start": 357.88,
+  "duration": 4.28,
+  "text": "point. Even though these charts are down"
+ },
+ {
+  "start": 359.76,
+  "duration": 3.8,
+  "text": "quite a bit, I'm not sure how concerned"
+ },
+ {
+  "start": 362.16,
+  "duration": 4.04,
+  "text": "the market needs to be immediately"
+ },
+ {
+  "start": 363.56,
+  "duration": 4.08,
+  "text": "because it appears as if this new model"
+ },
+ {
+  "start": 366.2,
+  "duration": 4.48,
+  "text": "that's coming, this new cybersecurity"
+ },
+ {
+  "start": 367.64,
+  "duration": 5.04,
+  "text": "specialist, is really compute-intensive."
+ },
+ {
+  "start": 370.68,
+  "duration": 5.16,
+  "text": "So much so that it's almost going to be"
+ },
+ {
+  "start": 372.68,
+  "duration": 5.32,
+  "text": "impossible for them to run across all"
+ },
+ {
+  "start": 375.84,
+  "duration": 3.92,
+  "text": "the accounts currently without some"
+ },
+ {
+  "start": 378.0,
+  "duration": 2.6,
+  "text": "serious compression and iteration and"
+ },
+ {
+  "start": 379.76,
+  "duration": 2.36,
+  "text": "figuring out how to run this more"
+ },
+ {
+  "start": 380.6,
+  "duration": 3.56,
+  "text": "optimally. And it seems like we're"
+ },
+ {
+  "start": 382.12,
+  "duration": 3.8,
+  "text": "starting to see those growing pains,"
+ },
+ {
+  "start": 384.16,
+  "duration": 2.8,
+  "text": "right? It's like as they're training"
+ },
+ {
+  "start": 385.92,
+  "duration": 2.8,
+  "text": "models like this, as they're running"
+ },
+ {
+  "start": 386.96,
+  "duration": 3.68,
+  "text": "them on their own servers, it's starting"
+ },
+ {
+  "start": 388.72,
+  "duration": 3.04,
+  "text": "to affect the average user. I know"
+ },
+ {
+  "start": 390.64,
+  "duration": 2.52,
+  "text": "sometimes I'll wake up and I'll feel"
+ },
+ {
+  "start": 391.76,
+  "duration": 2.68,
+  "text": "like my Opus is running a little bit"
+ },
+ {
+  "start": 393.16,
+  "duration": 2.44,
+  "text": "dumber than it was the day before. And"
+ },
+ {
+  "start": 394.44,
+  "duration": 3.48,
+  "text": "we actually have data that backs this"
+ },
+ {
+  "start": 395.6,
+  "duration": 5.24,
+  "text": "up. Yeah, so basically over the weekend,"
+ },
+ {
+  "start": 397.92,
+  "duration": 5.68,
+  "text": "um Claude servers basically went down or"
+ },
+ {
+  "start": 400.84,
+  "duration": 4.12,
+  "text": "were majorly impaired. Um there were a"
+ },
+ {
+  "start": 403.6,
+  "duration": 4.08,
+  "text": "bunch of different outages. People were"
+ },
+ {
+  "start": 404.96,
+  "duration": 4.6,
+  "text": "reporting very, very reduced quality in"
+ },
+ {
+  "start": 407.68,
+  "duration": 4.24,
+  "text": "their interactions with Claude. And this"
+ },
+ {
+  "start": 409.56,
+  "duration": 4.28,
+  "text": "has been kind of like a repeating trend"
+ },
+ {
+  "start": 411.92,
+  "duration": 3.4,
+  "text": "over the last couple of weeks. And now"
+ },
+ {
+  "start": 413.84,
+  "duration": 4.08,
+  "text": "we might have the answer why. Um"
+ },
+ {
+  "start": 415.32,
+  "duration": 4.0,
+  "text": "typically major AI labs, um the last"
+ },
+ {
+  "start": 417.92,
+  "duration": 5.04,
+  "text": "public bit of information that we had"
+ },
+ {
+  "start": 419.32,
+  "duration": 5.68,
+  "text": "was from OpenAI's 2025 run of a major"
+ },
+ {
+  "start": 422.96,
+  "duration": 4.88,
+  "text": "model. They dedicated 30% of their"
+ },
+ {
+  "start": 425.0,
+  "duration": 4.88,
+  "text": "available compute to a training run. Now"
+ },
+ {
+  "start": 427.84,
+  "duration": 3.84,
+  "text": "the rumors state that for Claude Mythos,"
+ },
+ {
+  "start": 429.88,
+  "duration": 3.76,
+  "text": "they've dedicated even more. And that's"
+ },
+ {
+  "start": 431.68,
+  "duration": 4.0,
+  "text": "like the major architect- architectural"
+ },
+ {
+  "start": 433.64,
+  "duration": 3.6,
+  "text": "breakthroughs that they've made. Um if"
+ },
+ {
+  "start": 435.68,
+  "duration": 3.72,
+  "text": "they've done that, that might be the"
+ },
+ {
+  "start": 437.24,
+  "duration": 4.28,
+  "text": "reason why we aren't being able to use"
+ },
+ {
+  "start": 439.4,
+  "duration": 3.32,
+  "text": "the best version of Claude as consumers"
+ },
+ {
+  "start": 441.52,
+  "duration": 3.8,
+  "text": "because they're too busy using the"
+ },
+ {
+  "start": 442.72,
+  "duration": 5.52,
+  "text": "compute to train the next step uh or"
+ },
+ {
+  "start": 445.32,
+  "duration": 5.0,
+  "text": "tier in model. Um I don't know if this"
+ },
+ {
+  "start": 448.24,
+  "duration": 3.68,
+  "text": "is a good or bad thing, but one thing it"
+ },
+ {
+  "start": 450.32,
+  "duration": 4.8,
+  "text": "definitely like screams at me is like we"
+ },
+ {
+  "start": 451.92,
+  "duration": 5.04,
+  "text": "need a ton more compute. Big time. And"
+ },
+ {
+  "start": 455.12,
+  "duration": 4.16,
+  "text": "it's amazing to think about how far"
+ },
+ {
+  "start": 456.96,
+  "duration": 4.24,
+  "text": "we've come just in the last 3 months"
+ },
+ {
+  "start": 459.28,
+  "duration": 3.04,
+  "text": "leading up to this moment here. I mean,"
+ },
+ {
+  "start": 461.2,
+  "duration": 2.44,
+  "text": "when you think about over the winter"
+ },
+ {
+  "start": 462.32,
+  "duration": 3.28,
+  "text": "break is when people really started to"
+ },
+ {
+  "start": 463.64,
+  "duration": 3.44,
+  "text": "take vibe coding seriously. And since"
+ },
+ {
+  "start": 465.6,
+  "duration": 4.2,
+  "text": "then companies have gone from a very"
+ },
+ {
+  "start": 467.08,
+  "duration": 4.96,
+  "text": "small percentage of code to almost 100%"
+ },
+ {
+  "start": 469.8,
+  "duration": 3.6,
+  "text": "of code. I mean, this is saying 80% plus"
+ },
+ {
+  "start": 472.04,
+  "duration": 3.52,
+  "text": "of all code deployed is written by"
+ },
+ {
+  "start": 473.4,
+  "duration": 6.04,
+  "text": "Claude code just for Anthropic. It's"
+ },
+ {
+  "start": 475.56,
+  "duration": 5.92,
+  "text": "unbelievable. We started with Opus 4.5,"
+ },
+ {
+  "start": 479.44,
+  "duration": 4.28,
+  "text": "which was released in November. And then"
+ },
+ {
+  "start": 481.48,
+  "duration": 4.4,
+  "text": "Opus 4.6 came in February, which took us"
+ },
+ {
+  "start": 483.72,
+  "duration": 4.48,
+  "text": "from a 200,000 token context window to a"
+ },
+ {
+  "start": 485.88,
+  "duration": 3.96,
+  "text": "million. And now whatever this new thing"
+ },
+ {
+  "start": 488.2,
+  "duration": 3.88,
+  "text": "is is going to really"
+ },
+ {
+  "start": 489.84,
+  "duration": 4.6,
+  "text": "drive up the coding capabilities in a"
+ },
+ {
+  "start": 492.08,
+  "duration": 3.92,
+  "text": "really big way. And I think it's"
+ },
+ {
+  "start": 494.44,
+  "duration": 3.08,
+  "text": "probably worth checking in on which"
+ },
+ {
+  "start": 496.0,
+  "duration": 3.28,
+  "text": "model is going to be the strongest"
+ },
+ {
+  "start": 497.52,
+  "duration": 2.92,
+  "text": "model, which company has the best model"
+ },
+ {
+  "start": 499.28,
+  "duration": 2.88,
+  "text": "through the end of June. And thanks to"
+ },
+ {
+  "start": 500.44,
+  "duration": 3.6,
+  "text": "Polymarket, we have some interesting"
+ },
+ {
+  "start": 502.16,
+  "duration": 4.44,
+  "text": "stats on this. So the people are betting"
+ },
+ {
+  "start": 504.04,
+  "duration": 5.2,
+  "text": "that Anthropic has a 66% chance of"
+ },
+ {
+  "start": 506.6,
+  "duration": 4.8,
+  "text": "having the best AI model in June, which"
+ },
+ {
+  "start": 509.24,
+  "duration": 4.479,
+  "text": "is huge. And that number has increased"
+ },
+ {
+  "start": 511.4,
+  "duration": 4.319,
+  "text": "very significantly recently. If you look"
+ },
+ {
+  "start": 513.719,
+  "duration": 4.76,
+  "text": "just back in February, it was Google who"
+ },
+ {
+  "start": 515.719,
+  "duration": 5.44,
+  "text": "was the heavy favorite with a almost 80%"
+ },
+ {
+  "start": 518.479,
+  "duration": 5.0,
+  "text": "chance or 70% chance of having the best"
+ },
+ {
+  "start": 521.159,
+  "duration": 4.641,
+  "text": "model. That has changed recently in a"
+ },
+ {
+  "start": 523.479,
+  "duration": 4.441,
+  "text": "big way, perhaps because of this leak."
+ },
+ {
+  "start": 525.8,
+  "duration": 3.68,
+  "text": "But I'm not sure if this is fully up to"
+ },
+ {
+  "start": 527.92,
+  "duration": 4.12,
+  "text": "date and it may be missing some"
+ },
+ {
+  "start": 529.48,
+  "duration": 4.88,
+  "text": "information because we have some news on"
+ },
+ {
+  "start": 532.04,
+  "duration": 4.08,
+  "text": "OpenAI and Google who are planning to"
+ },
+ {
+  "start": 534.36,
+  "duration": 2.76,
+  "text": "release something really important, too."
+ },
+ {
+  "start": 536.12,
+  "duration": 2.12,
+  "text": "And thank you for your Polymarket for"
+ },
+ {
+  "start": 537.12,
+  "duration": 3.08,
+  "text": "sponsoring that part of the show. But"
+ },
+ {
+  "start": 538.24,
+  "duration": 4.48,
+  "text": "let's talk about OpenAI. There is a new"
+ },
+ {
+  "start": 540.2,
+  "duration": 3.8,
+  "text": "code named Spud model that's coming. And"
+ },
+ {
+  "start": 542.72,
+  "duration": 2.48,
+  "text": "this is probably going to be the Mythos"
+ },
+ {
+  "start": 544.0,
+  "duration": 1.6,
+  "text": "competitor. So what is this looking"
+ },
+ {
+  "start": 545.2,
+  "duration": 2.32,
+  "text": "like?"
+ },
+ {
+  "start": 545.6,
+  "duration": 3.08,
+  "text": ">> Yeah, um that's the issue. We we don't"
+ },
+ {
+  "start": 547.52,
+  "duration": 2.76,
+  "text": "really know. All of these models, we"
+ },
+ {
+  "start": 548.68,
+  "duration": 4.04,
+  "text": "don't have the the specs. We need the"
+ },
+ {
+  "start": 550.28,
+  "duration": 3.92,
+  "text": "specs to talk about them. But um there's"
+ },
+ {
+  "start": 552.72,
+  "duration": 3.96,
+  "text": "a few trends or patterns that are"
+ },
+ {
+  "start": 554.2,
+  "duration": 5.28,
+  "text": "happening amongst the hottest, or should"
+ },
+ {
+  "start": 556.68,
+  "duration": 4.48,
+  "text": "I say, top two or three AI labs. Um"
+ },
+ {
+  "start": 559.48,
+  "duration": 4.28,
+  "text": "we've got Anthropic releasing Mythos,"
+ },
+ {
+  "start": 561.16,
+  "duration": 4.72,
+  "text": "which is their AGI or pre-AGI model, a"
+ },
+ {
+  "start": 563.76,
+  "duration": 3.32,
+  "text": "massive, massive leap ahead. OpenAI is"
+ },
+ {
+  "start": 565.88,
+  "duration": 4.4,
+  "text": "working on the same thing. They've been"
+ },
+ {
+  "start": 567.08,
+  "duration": 4.72,
+  "text": "secretively working on a a larger model."
+ },
+ {
+  "start": 570.28,
+  "duration": 2.88,
+  "text": "This has gone through a few different"
+ },
+ {
+  "start": 571.8,
+  "duration": 2.76,
+  "text": "names. If you remember, Josh, by the end"
+ },
+ {
+  "start": 573.16,
+  "duration": 4.0,
+  "text": "of the year, I think it was referred to"
+ },
+ {
+  "start": 574.56,
+  "duration": 4.04,
+  "text": "as code name Sprout. And now it's uh"
+ },
+ {
+  "start": 577.16,
+  "duration": 2.76,
+  "text": "referred to as Spud. So I don't know if"
+ },
+ {
+  "start": 578.6,
+  "duration": 3.92,
+  "text": "that implies that it's it's grown"
+ },
+ {
+  "start": 579.92,
+  "duration": 4.12,
+  "text": "massively since then. But these models"
+ },
+ {
+  "start": 582.52,
+  "duration": 4.64,
+  "text": "are supposedly meant to be anywhere"
+ },
+ {
+  "start": 584.04,
+  "duration": 5.36,
+  "text": "between 10 to 20 trillion parameter"
+ },
+ {
+  "start": 587.16,
+  "duration": 3.88,
+  "text": "models. Now, for context, the largest"
+ },
+ {
+  "start": 589.4,
+  "duration": 3.96,
+  "text": "models that we currently look at right"
+ },
+ {
+  "start": 591.04,
+  "duration": 5.32,
+  "text": "now is between one to two trillion. So"
+ },
+ {
+  "start": 593.36,
+  "duration": 4.8,
+  "text": "this is like major order of magnitude um"
+ },
+ {
+  "start": 596.36,
+  "duration": 3.08,
+  "text": "larger model. Um they're going to be"
+ },
+ {
+  "start": 598.16,
+  "duration": 3.0,
+  "text": "compute intensive. They're going to be"
+ },
+ {
+  "start": 599.44,
+  "duration": 3.28,
+  "text": "very expensive to serve. So, we need to"
+ },
+ {
+  "start": 601.16,
+  "duration": 2.76,
+  "text": "figure out kind of like how to scale AI"
+ },
+ {
+  "start": 602.72,
+  "duration": 3.24,
+  "text": "infrastructure and a bunch of other"
+ },
+ {
+  "start": 603.92,
+  "duration": 3.48,
+  "text": "things. But, Open AI's model is code"
+ },
+ {
+  "start": 605.96,
+  "duration": 3.08,
+  "text": "name Spud and it's meant to be the"
+ },
+ {
+  "start": 607.4,
+  "duration": 4.08,
+  "text": "competitor to Meta's. People are"
+ },
+ {
+  "start": 609.04,
+  "duration": 6.64,
+  "text": "anticipating that it might be something,"
+ },
+ {
+  "start": 611.48,
+  "duration": 6.84,
+  "text": "uh, like GPT 5.5 or rather GPT 6. So,"
+ },
+ {
+  "start": 615.68,
+  "duration": 4.28,
+  "text": "again, a tier above what we see today."
+ },
+ {
+  "start": 618.32,
+  "duration": 2.68,
+  "text": "It's going to be advanced in coding,"
+ },
+ {
+  "start": 619.96,
+  "duration": 3.48,
+  "text": "reasoning, and a lot of the things that"
+ },
+ {
+  "start": 621.0,
+  "duration": 4.92,
+  "text": "Anthropic's is as well. Um, when I look"
+ },
+ {
+  "start": 623.44,
+  "duration": 5.76,
+  "text": "at this, Josh, personally to me, this"
+ },
+ {
+  "start": 625.92,
+  "duration": 5.36,
+  "text": "seems to be, um, one, a massive bid to"
+ },
+ {
+  "start": 629.2,
+  "duration": 4.08,
+  "text": "try and leapfrog each other. And number"
+ },
+ {
+  "start": 631.28,
+  "duration": 3.84,
+  "text": "two, maybe try and juice their numbers"
+ },
+ {
+  "start": 633.28,
+  "duration": 3.0,
+  "text": "ahead of a potential IPO. I don't know I"
+ },
+ {
+  "start": 635.12,
+  "duration": 2.2,
+  "text": "don't know whether your reaction to this"
+ },
+ {
+  "start": 636.28,
+  "duration": 3.36,
+  "text": "is the same, but that's like my gut"
+ },
+ {
+  "start": 637.32,
+  "duration": 4.04,
+  "text": "reaction when I read news like this."
+ },
+ {
+  "start": 639.64,
+  "duration": 3.12,
+  "text": "Yeah, it's probably both. They want to"
+ },
+ {
+  "start": 641.36,
+  "duration": 3.24,
+  "text": "juice up things before the IPO, but they"
+ },
+ {
+  "start": 642.76,
+  "duration": 3.68,
+  "text": "also just want to win. And I have some"
+ },
+ {
+  "start": 644.6,
+  "duration": 3.08,
+  "text": "pretty strong speculations just based on"
+ },
+ {
+  "start": 646.44,
+  "duration": 3.04,
+  "text": "vibes of what this is going to look"
+ },
+ {
+  "start": 647.68,
+  "duration": 4.64,
+  "text": "like. I think we've been seeing this"
+ },
+ {
+  "start": 649.48,
+  "duration": 5.04,
+  "text": "recent convergence around Open AI, uh,"
+ },
+ {
+  "start": 652.32,
+  "duration": 3.8,
+  "text": "of like particularly on focus. And on"
+ },
+ {
+  "start": 654.52,
+  "duration": 3.84,
+  "text": "really dialing in what they're focused"
+ },
+ {
+  "start": 656.12,
+  "duration": 3.92,
+  "text": "on. And we saw a big move last week when"
+ },
+ {
+  "start": 658.36,
+  "duration": 3.84,
+  "text": "they released when they removed Sora."
+ },
+ {
+  "start": 660.04,
+  "duration": 4.2,
+  "text": "They totally destroyed Sora. They moved"
+ },
+ {
+  "start": 662.2,
+  "duration": 5.68,
+  "text": "a lot of the teams together. They made"
+ },
+ {
+  "start": 664.24,
+  "duration": 6.44,
+  "text": "their chief of product, um, the chief of"
+ },
+ {
+  "start": 667.88,
+  "duration": 4.48,
+  "text": "like AGI release. And it appears as if"
+ },
+ {
+  "start": 670.68,
+  "duration": 2.92,
+  "text": "they're building a mega app based on the"
+ },
+ {
+  "start": 672.36,
+  "duration": 2.64,
+  "text": "rumors. So,"
+ },
+ {
+  "start": 673.6,
+  "duration": 3.92,
+  "text": "part of the reason why I have a"
+ },
+ {
+  "start": 675.0,
+  "duration": 3.839,
+  "text": "difficult time using Open AI's products"
+ },
+ {
+  "start": 677.52,
+  "duration": 3.48,
+  "text": "is they're just kind of spread out"
+ },
+ {
+  "start": 678.839,
+  "duration": 4.041,
+  "text": "everywhere. There's like the Sora app"
+ },
+ {
+  "start": 681.0,
+  "duration": 3.96,
+  "text": "was one, there's Codex, then there's"
+ },
+ {
+  "start": 682.88,
+  "duration": 3.72,
+  "text": "their browser, then there's ChatGPT, and"
+ },
+ {
+  "start": 684.96,
+  "duration": 2.92,
+  "text": "there's a lot of different software. And"
+ },
+ {
+  "start": 686.6,
+  "duration": 3.44,
+  "text": "the same is true with their models, or"
+ },
+ {
+  "start": 687.88,
+  "duration": 4.68,
+  "text": "it was at least, where there was"
+ },
+ {
+  "start": 690.04,
+  "duration": 4.76,
+  "text": "GPT 5.3 Codex, and there was 5.3 high,"
+ },
+ {
+  "start": 692.56,
+  "duration": 3.96,
+  "text": "mid, low. There's this all this"
+ },
+ {
+  "start": 694.8,
+  "duration": 3.72,
+  "text": "different models that really complicate"
+ },
+ {
+  "start": 696.52,
+  "duration": 4.28,
+  "text": "things and confuse things. With 5.4,"
+ },
+ {
+  "start": 698.52,
+  "duration": 3.44,
+  "text": "they made a singular model. Now, 5.4"
+ },
+ {
+  "start": 700.8,
+  "duration": 2.8,
+  "text": "does your coding and it does the"
+ },
+ {
+  "start": 701.96,
+  "duration": 3.68,
+  "text": "reasoning all in one. And I what I"
+ },
+ {
+  "start": 703.6,
+  "duration": 4.28,
+  "text": "suspect with this new model code name"
+ },
+ {
+  "start": 705.64,
+  "duration": 3.96,
+  "text": "Spud is going to be the kind of pinnacle"
+ },
+ {
+  "start": 707.88,
+  "duration": 3.92,
+  "text": "of this focus, where I'm hoping they"
+ },
+ {
+  "start": 709.6,
+  "duration": 4.52,
+  "text": "release this with their new application"
+ },
+ {
+  "start": 711.8,
+  "duration": 3.8,
+  "text": "with a singular model. So, there is one"
+ },
+ {
+  "start": 714.12,
+  "duration": 3.04,
+  "text": "model that is all knowing. There's one"
+ },
+ {
+  "start": 715.6,
+  "duration": 3.16,
+  "text": "application similar to what Anthropic"
+ },
+ {
+  "start": 717.16,
+  "duration": 2.96,
+  "text": "does with the Claude desktop app that"
+ },
+ {
+  "start": 718.76,
+  "duration": 3.2,
+  "text": "has all of the functionality under one"
+ },
+ {
+  "start": 720.12,
+  "duration": 4.32,
+  "text": "roof. And I think they're going to"
+ },
+ {
+  "start": 721.96,
+  "duration": 4.0,
+  "text": "probably use this as a point to really"
+ },
+ {
+  "start": 724.44,
+  "duration": 3.0,
+  "text": "lean into that focus instead of"
+ },
+ {
+  "start": 725.96,
+  "duration": 3.92,
+  "text": "distributing this across a lot of"
+ },
+ {
+  "start": 727.44,
+  "duration": 4.0,
+  "text": "different areas. And I'm hopeful that"
+ },
+ {
+  "start": 729.88,
+  "duration": 3.0,
+  "text": "that will meaningfully change Open AI"
+ },
+ {
+  "start": 731.44,
+  "duration": 3.68,
+  "text": "more so than it'll change Anthropic"
+ },
+ {
+  "start": 732.88,
+  "duration": 3.84,
+  "text": "because it actually changes the way that"
+ },
+ {
+  "start": 735.12,
+  "duration": 3.24,
+  "text": "users interface with the product, and it"
+ },
+ {
+  "start": 736.72,
+  "duration": 3.24,
+  "text": "becomes a much better product. Yeah, I"
+ },
+ {
+  "start": 738.36,
+  "duration": 5.0,
+  "text": "think for the majority of last year, I"
+ },
+ {
+  "start": 739.96,
+  "duration": 5.16,
+  "text": "was pretty upset with the way that Sam"
+ },
+ {
+  "start": 743.36,
+  "duration": 2.8,
+  "text": "and Open AI were focusing on so many"
+ },
+ {
+  "start": 745.12,
+  "duration": 3.04,
+  "text": "different things. I was just like, \"Just"
+ },
+ {
+  "start": 746.16,
+  "duration": 3.64,
+  "text": "focus on creating a really good model."
+ },
+ {
+  "start": 748.16,
+  "duration": 2.84,
+  "text": "You're being left behind in coding."
+ },
+ {
+  "start": 749.8,
+  "duration": 3.039,
+  "text": "Anthropic's eating your lunch. Like,"
+ },
+ {
+  "start": 751.0,
+  "duration": 3.44,
+  "text": "figure this out.\" And then since they"
+ },
+ {
+  "start": 752.839,
+  "duration": 2.681,
+  "text": "code red of like, what was it, November"
+ },
+ {
+  "start": 754.44,
+  "duration": 4.04,
+  "text": "last year, they've been like"
+ },
+ {
+  "start": 755.52,
+  "duration": 4.6,
+  "text": "reallocating compute, money, data, and"
+ },
+ {
+  "start": 758.48,
+  "duration": 3.92,
+  "text": "all their resources to focus on building"
+ },
+ {
+  "start": 760.12,
+  "duration": 3.56,
+  "text": "the best general model and the best"
+ },
+ {
+  "start": 762.4,
+  "duration": 3.08,
+  "text": "coding model. So, we're starting to see"
+ },
+ {
+  "start": 763.68,
+  "duration": 3.36,
+  "text": "the fruits of that labor. I have a lot"
+ },
+ {
+  "start": 765.48,
+  "duration": 3.359,
+  "text": "of faith now in Open AI that they're"
+ },
+ {
+  "start": 767.04,
+  "duration": 3.12,
+  "text": "going to produce a really good product"
+ },
+ {
+  "start": 768.839,
+  "duration": 2.601,
+  "text": "that will compete with the likes of"
+ },
+ {
+  "start": 770.16,
+  "duration": 2.8,
+  "text": "Anthropic, which have been eating their"
+ },
+ {
+  "start": 771.44,
+  "duration": 3.92,
+  "text": "lunch. When I look at like the last"
+ },
+ {
+  "start": 772.96,
+  "duration": 3.52,
+  "text": "week, it seems like it's pretty negative"
+ },
+ {
+  "start": 775.36,
+  "duration": 3.36,
+  "text": "for Open AI. You mentioned that they"
+ },
+ {
+  "start": 776.48,
+  "duration": 3.48,
+  "text": "killed Sora. They also killed the $1"
+ },
+ {
+  "start": 778.72,
+  "duration": 3.4,
+  "text": "billion deal that they'd signed with"
+ },
+ {
+  "start": 779.96,
+  "duration": 4.16,
+  "text": "Disney. And they also shut down ChatGPT"
+ },
+ {
+  "start": 782.12,
+  "duration": 3.68,
+  "text": "adult mode and a bunch of like consumer"
+ },
+ {
+  "start": 784.12,
+  "duration": 3.36,
+  "text": "shopping apps and their like app"
+ },
+ {
+  "start": 785.8,
+  "duration": 4.16,
+  "text": "marketplace as well. They're just"
+ },
+ {
+  "start": 787.48,
+  "duration": 5.32,
+  "text": "focused on these few things right now."
+ },
+ {
+  "start": 789.96,
+  "duration": 5.48,
+  "text": "other thing is Sam is also kind of"
+ },
+ {
+  "start": 792.8,
+  "duration": 5.0,
+  "text": "defaulting on a few of the major GPU and"
+ },
+ {
+  "start": 795.44,
+  "duration": 4.44,
+  "text": "data center deals, right? So, we had the"
+ },
+ {
+  "start": 797.8,
+  "duration": 3.44,
+  "text": "Open AI and Oracle Abilene deal fall"
+ },
+ {
+  "start": 799.88,
+  "duration": 3.2,
+  "text": "through where they couldn't finance it"
+ },
+ {
+  "start": 801.24,
+  "duration": 3.64,
+  "text": "for a various different variety of"
+ },
+ {
+  "start": 803.08,
+  "duration": 3.68,
+  "text": "different reasons. Then the other thing"
+ },
+ {
+  "start": 804.88,
+  "duration": 4.84,
+  "text": "is, uh, they're defaulting on purchasing"
+ },
+ {
+  "start": 806.76,
+  "duration": 4.32,
+  "text": "up to 40% of the world's memory supply"
+ },
+ {
+  "start": 809.72,
+  "duration": 3.44,
+  "text": "because they haven't sort figured out"
+ },
+ {
+  "start": 811.08,
+  "duration": 3.8,
+  "text": "their finances right now. So, I think"
+ },
+ {
+  "start": 813.16,
+  "duration": 3.24,
+  "text": "that, uh, Open AI is going through kind"
+ },
+ {
+  "start": 814.88,
+  "duration": 3.12,
+  "text": "of like a puberty period where they're"
+ },
+ {
+  "start": 816.4,
+  "duration": 3.36,
+  "text": "figuring their stuff out and where to"
+ },
+ {
+  "start": 818.0,
+  "duration": 3.16,
+  "text": "reallocate resources, but I think"
+ },
+ {
+  "start": 819.76,
+  "duration": 3.32,
+  "text": "they're going to pull through. And it"
+ },
+ {
+  "start": 821.16,
+  "duration": 3.52,
+  "text": "also seems like this is indeed a serious"
+ },
+ {
+  "start": 823.08,
+  "duration": 3.52,
+  "text": "breakthrough. I mean, Sam in an internal"
+ },
+ {
+  "start": 824.68,
+  "duration": 3.36,
+  "text": "memo that got leaked out to employees,"
+ },
+ {
+  "start": 826.6,
+  "duration": 3.76,
+  "text": "um, he said things are moving faster"
+ },
+ {
+  "start": 828.04,
+  "duration": 3.88,
+  "text": "than many of us expected. And he called"
+ },
+ {
+  "start": 830.36,
+  "duration": 4.96,
+  "text": "it a very strong model that can really"
+ },
+ {
+  "start": 831.92,
+  "duration": 5.88,
+  "text": "accelerate the economy. That seems like"
+ },
+ {
+  "start": 835.32,
+  "duration": 4.519,
+  "text": "pretty large claims for to make"
+ },
+ {
+  "start": 837.8,
+  "duration": 3.28,
+  "text": "internally with employees who are also"
+ },
+ {
+  "start": 839.839,
+  "duration": 4.401,
+  "text": "kind of in the know and aware of what's"
+ },
+ {
+  "start": 841.08,
+  "duration": 4.6,
+  "text": "going on. And I just I think that a lot"
+ },
+ {
+  "start": 844.24,
+  "duration": 3.84,
+  "text": "of us who are sitting outside these labs"
+ },
+ {
+  "start": 845.68,
+  "duration": 4.72,
+  "text": "are not entirely wrapping our head"
+ },
+ {
+  "start": 848.08,
+  "duration": 4.12,
+  "text": "around how much progress is actually"
+ },
+ {
+  "start": 850.4,
+  "duration": 3.32,
+  "text": "about to hit us over the next couple of"
+ },
+ {
+  "start": 852.2,
+  "duration": 2.879,
+  "text": "months with these new model releases. It"
+ },
+ {
+  "start": 853.72,
+  "duration": 3.32,
+  "text": "seems like they're step function"
+ },
+ {
+  "start": 855.079,
+  "duration": 3.441,
+  "text": "improvements. Um, and one of the"
+ },
+ {
+  "start": 857.04,
+  "duration": 3.16,
+  "text": "employees from Open AI actually hinted"
+ },
+ {
+  "start": 858.52,
+  "duration": 2.84,
+  "text": "that Spud contains a capability that is"
+ },
+ {
+  "start": 860.2,
+  "duration": 2.56,
+  "text": "very different from what we've seen"
+ },
+ {
+  "start": 861.36,
+  "duration": 3.719,
+  "text": "before. So, while there aren't"
+ },
+ {
+  "start": 862.76,
+  "duration": 4.36,
+  "text": "specifics, there are clearly a lot of"
+ },
+ {
+  "start": 865.079,
+  "duration": 4.481,
+  "text": "these huge novel breakthroughs incoming,"
+ },
+ {
+  "start": 867.12,
+  "duration": 4.92,
+  "text": "which is worth looking out for. There's"
+ },
+ {
+  "start": 869.56,
+  "duration": 5.16,
+  "text": "one final model release model leak that"
+ },
+ {
+  "start": 872.04,
+  "duration": 3.919,
+  "text": "we have from Google, who has been doing"
+ },
+ {
+  "start": 874.72,
+  "duration": 3.239,
+  "text": "well, kind of chugging along slowly in"
+ },
+ {
+  "start": 875.959,
+  "duration": 3.641,
+  "text": "the background. And this is called Agent"
+ },
+ {
+  "start": 877.959,
+  "duration": 3.0,
+  "text": "Smith. It's a secret AI tool. Do you"
+ },
+ {
+  "start": 879.6,
+  "duration": 3.4,
+  "text": "have any information on this one, EJ?"
+ },
+ {
+  "start": 880.959,
+  "duration": 4.441,
+  "text": "Yeah, so so that was like, uh, a leaked"
+ },
+ {
+  "start": 883.0,
+  "duration": 3.72,
+  "text": "report, uh, from an insider at Google."
+ },
+ {
+  "start": 885.4,
+  "duration": 3.2,
+  "text": "Um, apparently Google employees are"
+ },
+ {
+  "start": 886.72,
+  "duration": 3.64,
+  "text": "using a new internal tool called Agent"
+ },
+ {
+  "start": 888.6,
+  "duration": 3.76,
+  "text": "Smith that can automate tasks such as"
+ },
+ {
+  "start": 890.36,
+  "duration": 3.84,
+  "text": "coding, uh, according to three people"
+ },
+ {
+  "start": 892.36,
+  "duration": 3.76,
+  "text": "that were familiar with it. Um, the way"
+ },
+ {
+  "start": 894.2,
+  "duration": 4.12,
+  "text": "that this product is supposed to work is"
+ },
+ {
+  "start": 896.12,
+  "duration": 4.839,
+  "text": "within their Vibe coding platform called"
+ },
+ {
+  "start": 898.32,
+  "duration": 5.28,
+  "text": "Antigravity, uh, which exists today, but"
+ },
+ {
+  "start": 900.959,
+  "duration": 4.321,
+  "text": "hasn't really had a major upgrade for,"
+ },
+ {
+  "start": 903.6,
+  "duration": 4.0,
+  "text": "um, let's say a couple months now, which"
+ },
+ {
+  "start": 905.28,
+  "duration": 3.92,
+  "text": "is like an eternity in their AI world."
+ },
+ {
+  "start": 907.6,
+  "duration": 3.8,
+  "text": "So, they're releasing a new AI model"
+ },
+ {
+  "start": 909.2,
+  "duration": 4.96,
+  "text": "called Agent Smith that is supposed to"
+ },
+ {
+  "start": 911.4,
+  "duration": 5.439,
+  "text": "take a multi-agent approach and use an"
+ },
+ {
+  "start": 914.16,
+  "duration": 4.24,
+  "text": "upgraded version of Gemini 3.1. So, it's"
+ },
+ {
+  "start": 916.839,
+  "duration": 3.841,
+  "text": "probably not going to be 3.1. It might"
+ },
+ {
+  "start": 918.4,
+  "duration": 4.04,
+  "text": "be 3.5 or maybe even four. Again,"
+ },
+ {
+  "start": 920.68,
+  "duration": 3.24,
+  "text": "another order of magnitude leap up. So,"
+ },
+ {
+  "start": 922.44,
+  "duration": 4.04,
+  "text": "what we're seeing here is Google working"
+ },
+ {
+  "start": 923.92,
+  "duration": 3.919,
+  "text": "on, uh, an AI coding model competitor to"
+ },
+ {
+  "start": 926.48,
+  "duration": 3.56,
+  "text": "try and catch up to Anthropic and the"
+ },
+ {
+  "start": 927.839,
+  "duration": 4.24,
+  "text": "likes of Open AI's Codex. You've got"
+ },
+ {
+  "start": 930.04,
+  "duration": 3.72,
+  "text": "Open AI trying to reallocate resources"
+ },
+ {
+  "start": 932.079,
+  "duration": 3.281,
+  "text": "and focus on building the best general"
+ },
+ {
+  "start": 933.76,
+  "duration": 3.28,
+  "text": "model and catch up with Anthropic, which"
+ },
+ {
+  "start": 935.36,
+  "duration": 3.96,
+  "text": "they have at coding. Then you have"
+ },
+ {
+  "start": 937.04,
+  "duration": 4.32,
+  "text": "Anthropic trying to keep these two at"
+ },
+ {
+  "start": 939.32,
+  "duration": 3.48,
+  "text": "bay and and and make the next order of"
+ },
+ {
+  "start": 941.36,
+  "duration": 3.08,
+  "text": "magnitude up, spending all their"
+ },
+ {
+  "start": 942.8,
+  "duration": 3.279,
+  "text": "compute, but coming at the expense of"
+ },
+ {
+  "start": 944.44,
+  "duration": 3.48,
+  "text": "serving their existing users, which"
+ },
+ {
+  "start": 946.079,
+  "duration": 3.641,
+  "text": "they're adding like a million a day, uh,"
+ },
+ {
+  "start": 947.92,
+  "duration": 3.72,
+  "text": "reporting, you know, Claude service"
+ },
+ {
+  "start": 949.72,
+  "duration": 4.44,
+  "text": "being down and reduced quality of usage."
+ },
+ {
+  "start": 951.64,
+  "duration": 3.96,
+  "text": "So, they this is a very, uh, I can like"
+ },
+ {
+  "start": 954.16,
+  "duration": 3.0,
+  "text": "feel the tension in the air between"
+ },
+ {
+  "start": 955.6,
+  "duration": 2.84,
+  "text": "these three companies right now. I don't"
+ },
+ {
+  "start": 957.16,
+  "duration": 3.0,
+  "text": "know what Meta's doing. I don't know"
+ },
+ {
+  "start": 958.44,
+  "duration": 3.16,
+  "text": "what Grok is. I'm I'm rooting for them."
+ },
+ {
+  "start": 960.16,
+  "duration": 3.76,
+  "text": "I hope they catch up, but it seems to be"
+ },
+ {
+  "start": 961.6,
+  "duration": 3.64,
+  "text": "these three major competitors right now"
+ },
+ {
+  "start": 963.92,
+  "duration": 3.0,
+  "text": "that are in the running for winning this"
+ },
+ {
+  "start": 965.24,
+  "duration": 3.2,
+  "text": "race. They're firing. I mean, in the"
+ },
+ {
+  "start": 966.92,
+  "duration": 3.6,
+  "text": "last 90 days since we started this year"
+ },
+ {
+  "start": 968.44,
+  "duration": 4.08,
+  "text": "to now, we went from 200,000 context"
+ },
+ {
+  "start": 970.52,
+  "duration": 4.24,
+  "text": "windows to a million. We went from these"
+ },
+ {
+  "start": 972.52,
+  "duration": 3.92,
+  "text": "coding assistants to compiler writing"
+ },
+ {
+  "start": 974.76,
+  "duration": 3.72,
+  "text": "agents who are completely capable of"
+ },
+ {
+  "start": 976.44,
+  "duration": 3.519,
+  "text": "writing a very small amount now over a"
+ },
+ {
+  "start": 978.48,
+  "duration": 3.88,
+  "text": "quarter of Google's production software"
+ },
+ {
+  "start": 979.959,
+  "duration": 3.481,
+  "text": "and 80% plus of Anthropic's software."
+ },
+ {
+  "start": 982.36,
+  "duration": 2.96,
+  "text": "Everything we learn this week, the"
+ },
+ {
+  "start": 983.44,
+  "duration": 4.88,
+  "text": "frontier is going to keep moving faster"
+ },
+ {
+  "start": 985.32,
+  "duration": 5.88,
+  "text": "and faster. So, we're in for a crazy Q2,"
+ },
+ {
+  "start": 988.32,
+  "duration": 4.92,
+  "text": "Q3, Q4, just a crazy 2026. And as all"
+ },
+ {
+  "start": 991.2,
+  "duration": 3.36,
+  "text": "these things happen, as these IPOs start"
+ },
+ {
+  "start": 993.24,
+  "duration": 3.28,
+  "text": "to happen, and they get even more"
+ },
+ {
+  "start": 994.56,
+  "duration": 3.6,
+  "text": "fundraising to deploy these AI data"
+ },
+ {
+  "start": 996.52,
+  "duration": 3.6,
+  "text": "centers at scale, things are really"
+ },
+ {
+  "start": 998.16,
+  "duration": 4.16,
+  "text": "going to get weird in a hurry. But, we"
+ },
+ {
+  "start": 1000.12,
+  "duration": 3.44,
+  "text": "will be here to cover it as always. Um,"
+ },
+ {
+  "start": 1002.32,
+  "duration": 2.12,
+  "text": "if you enjoyed this episode, please"
+ },
+ {
+  "start": 1003.56,
+  "duration": 2.88,
+  "text": "don't forget to share it with your"
+ },
+ {
+  "start": 1004.44,
+  "duration": 4.76,
+  "text": "friends. Uh, like it on YouTube. Don't"
+ },
+ {
+  "start": 1006.44,
+  "duration": 4.84,
+  "text": "forget to subscribe. If you listen on a"
+ },
+ {
+  "start": 1009.2,
+  "duration": 3.36,
+  "text": "podcast player like Spotify or RSS, you"
+ },
+ {
+  "start": 1011.28,
+  "duration": 3.44,
+  "text": "could rate us five stars there. It's"
+ },
+ {
+  "start": 1012.56,
+  "duration": 3.92,
+  "text": "always really appreciated. EJ, any final"
+ },
+ {
+  "start": 1014.72,
+  "duration": 3.68,
+  "text": "notes before we sign off for the day?"
+ },
+ {
+  "start": 1016.48,
+  "duration": 3.84,
+  "text": "We've been absolutely killing it over on"
+ },
+ {
+  "start": 1018.4,
+  "duration": 3.32,
+  "text": "our side. Uh, loads of new subscribers,"
+ },
+ {
+  "start": 1020.32,
+  "duration": 3.8,
+  "text": "loads of new listeners. Thank you guys"
+ },
+ {
+  "start": 1021.72,
+  "duration": 4.04,
+  "text": "so much for for joining us. Um, and"
+ },
+ {
+  "start": 1024.12,
+  "duration": 2.959,
+  "text": "yeah, I have a a request cuz we always"
+ },
+ {
+  "start": 1025.76,
+  "duration": 3.199,
+  "text": "like to give out homework at the end of"
+ },
+ {
+  "start": 1027.079,
+  "duration": 5.201,
+  "text": "the episode. Um, if you're listening to"
+ },
+ {
+  "start": 1028.959,
+  "duration": 5.321,
+  "text": "this and you are a insider at Anthropic,"
+ },
+ {
+  "start": 1032.28,
+  "duration": 3.399,
+  "text": "Open AI, or Google and you are willing"
+ },
+ {
+  "start": 1034.28,
+  "duration": 2.96,
+  "text": "to give an anonymous tip to our"
+ },
+ {
+  "start": 1035.679,
+  "duration": 4.361,
+  "text": "accounts, please spin up an an on"
+ },
+ {
+  "start": 1037.24,
+  "duration": 4.24,
+  "text": "account [music] on X/Twitter and DM us."
+ },
+ {
+  "start": 1040.04,
+  "duration": 2.56,
+  "text": "I would love to hear from you."
+ },
+ {
+  "start": 1041.48,
+  "duration": 1.946,
+  "text": "That'd be great. Cool, yeah. Thank you"
+ },
+ {
+  "start": 1042.6,
+  "duration": 3.239,
+  "text": "guys for watching and we'll see you in"
+ },
+ {
+  "start": 1043.426,
+  "duration": 2.413,
+  "text": "[music] the next one."
+ }
+]

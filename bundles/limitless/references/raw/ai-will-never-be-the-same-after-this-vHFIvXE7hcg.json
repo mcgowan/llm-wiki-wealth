@@ -1,0 +1,4692 @@
+[
+ {
+  "start": 0.0,
+  "duration": 3.12,
+  "text": "Last Tuesday, Anthropic released the"
+ },
+ {
+  "start": 1.56,
+  "duration": 3.16,
+  "text": "most powerful AI model the world has"
+ },
+ {
+  "start": 3.12,
+  "duration": 4.04,
+  "text": "ever seen. And that [music] exact same"
+ },
+ {
+  "start": 4.72,
+  "duration": 4.24,
+  "text": "week, by Friday at 5:21 p.m., they"
+ },
+ {
+  "start": 7.16,
+  "duration": 3.975,
+  "text": "received a letter from the government"
+ },
+ {
+  "start": 8.96,
+  "duration": 4.08,
+  "text": "asking them to shut down access to their"
+ },
+ {
+  "start": 11.135,
+  "duration": 3.865,
+  "text": "[music] latest Claude Fable and Claude"
+ },
+ {
+  "start": 13.04,
+  "duration": 4.04,
+  "text": "Mythos models. 90 minutes later,"
+ },
+ {
+  "start": 15.0,
+  "duration": 4.2,
+  "text": "Anthropic shut down access for everyone,"
+ },
+ {
+  "start": 17.08,
+  "duration": 4.68,
+  "text": "citing that anyone who [music] isn't an"
+ },
+ {
+  "start": 19.2,
+  "duration": 4.2,
+  "text": "American citizen or American by nature"
+ },
+ {
+  "start": 21.76,
+  "duration": 3.72,
+  "text": "doesn't get access to this model. Now,"
+ },
+ {
+  "start": 23.4,
+  "duration": 3.48,
+  "text": "the official reason for this was"
+ },
+ {
+  "start": 25.48,
+  "duration": 3.64,
+  "text": "security researchers [music]"
+ },
+ {
+  "start": 26.88,
+  "duration": 5.52,
+  "text": "external to Anthropic had discovered a"
+ },
+ {
+  "start": 29.12,
+  "duration": 5.36,
+  "text": "jailbreak away to access or bypass the"
+ },
+ {
+  "start": 32.4,
+  "duration": 3.84,
+  "text": "safeguards of Anthropic's Fable model to"
+ },
+ {
+  "start": 34.48,
+  "duration": 3.4,
+  "text": "get access to a restricted version which"
+ },
+ {
+  "start": 36.24,
+  "duration": 3.48,
+  "text": "could be used for nefarious purposes"
+ },
+ {
+  "start": 37.88,
+  "duration": 4.2,
+  "text": "such as designing dangerous bioweapons"
+ },
+ {
+  "start": 39.72,
+  "duration": 4.2,
+  "text": "or exploiting cybersecurity weaknesses"
+ },
+ {
+  "start": 42.08,
+  "duration": 3.8,
+  "text": "in software. Now, in the hands of the"
+ },
+ {
+  "start": 43.92,
+  "duration": 4.32,
+  "text": "wrong people, this could be potentially"
+ },
+ {
+  "start": 45.88,
+  "duration": 3.96,
+  "text": "dangerous such as China versus the US."
+ },
+ {
+  "start": 48.24,
+  "duration": 3.64,
+  "text": "The craziest part about all of this is"
+ },
+ {
+  "start": 49.84,
+  "duration": 4.16,
+  "text": "it came from an internal partner,"
+ },
+ {
+  "start": 51.88,
+  "duration": 4.56,
+  "text": "Amazon, who owns the largest individual"
+ },
+ {
+  "start": 54.0,
+  "duration": 4.32,
+  "text": "stake in Anthropic as an investor, were"
+ },
+ {
+  "start": 56.44,
+  "duration": 3.2,
+  "text": "the ones that released details to the"
+ },
+ {
+  "start": 58.32,
+  "duration": 2.4,
+  "text": "jailbreak to the government. They had"
+ },
+ {
+  "start": 59.64,
+  "duration": 2.64,
+  "text": "the option of picking up the phone and"
+ },
+ {
+  "start": 60.72,
+  "duration": 3.2,
+  "text": "calling Dario and saying, \"Hey, there's"
+ },
+ {
+  "start": 62.28,
+  "duration": 3.6,
+  "text": "a jailbreak. Let's figure out how to fix"
+ },
+ {
+  "start": 63.92,
+  "duration": 4.04,
+  "text": "this.\" But they decided to contact Trump"
+ },
+ {
+  "start": 65.88,
+  "duration": 4.12,
+  "text": "himself and report this. And so it"
+ },
+ {
+  "start": 67.96,
+  "duration": 3.88,
+  "text": "unpacks and unravels this entire story"
+ },
+ {
+  "start": 70.0,
+  "duration": 4.32,
+  "text": "around governments taking a nationalized"
+ },
+ {
+  "start": 71.84,
+  "duration": 4.44,
+  "text": "stake in the frontier AI labs and"
+ },
+ {
+  "start": 74.32,
+  "duration": 3.92,
+  "text": "determining who gets access to which"
+ },
+ {
+  "start": 76.28,
+  "duration": 4.08,
+  "text": "model. Last week was a roller coaster of"
+ },
+ {
+  "start": 78.24,
+  "duration": 3.92,
+  "text": "a week. I mean, we got Fable 5 finally."
+ },
+ {
+  "start": 80.36,
+  "duration": 5.2,
+  "text": "The Mythos class model was delivered on"
+ },
+ {
+  "start": 82.16,
+  "duration": 5.24,
+  "text": "Tuesday. And Friday at 5:21 p.m., after"
+ },
+ {
+  "start": 85.56,
+  "duration": 3.88,
+  "text": "everyone is getting ready to go home,"
+ },
+ {
+  "start": 87.4,
+  "duration": 3.4,
+  "text": "the US government drops this notice on"
+ },
+ {
+  "start": 89.44,
+  "duration": 3.8,
+  "text": "their desk saying that they are"
+ },
+ {
+  "start": 90.8,
+  "duration": 4.6,
+  "text": "initiating an export control directive"
+ },
+ {
+  "start": 93.24,
+  "duration": 4.6,
+  "text": "citing national security authorities."
+ },
+ {
+  "start": 95.4,
+  "duration": 4.56,
+  "text": "The order was to suspend all access to"
+ },
+ {
+  "start": 97.84,
+  "duration": 3.64,
+  "text": "Fable 5 and Mythos 5 by any foreign"
+ },
+ {
+  "start": 99.96,
+  "duration": 3.56,
+  "text": "national, whether inside or outside of"
+ },
+ {
+  "start": 101.48,
+  "duration": 5.44,
+  "text": "the United States, including Anthropic's"
+ },
+ {
+  "start": 103.52,
+  "duration": 5.24,
+  "text": "own foreign national employees. This, of"
+ },
+ {
+  "start": 106.92,
+  "duration": 4.28,
+  "text": "course, is almost impossible to enforce."
+ },
+ {
+  "start": 108.76,
+  "duration": 4.64,
+  "text": "How do you tell where anyone is from? So"
+ },
+ {
+  "start": 111.2,
+  "duration": 3.96,
+  "text": "Anthropic says there's no clean way to"
+ },
+ {
+  "start": 113.4,
+  "duration": 3.52,
+  "text": "wall off foreign nationals across global"
+ },
+ {
+  "start": 115.16,
+  "duration": 4.24,
+  "text": "consumer products. So, in order to"
+ },
+ {
+  "start": 116.92,
+  "duration": 5.12,
+  "text": "comply, they disabled models for all"
+ },
+ {
+  "start": 119.4,
+  "duration": 4.12,
+  "text": "customers, both Mythos and Fable class"
+ },
+ {
+  "start": 122.04,
+  "duration": 3.04,
+  "text": "models. Following this, they also shared"
+ },
+ {
+  "start": 123.52,
+  "duration": 3.72,
+  "text": "the initiative with AWS, which revoked"
+ },
+ {
+  "start": 125.08,
+  "duration": 4.039,
+  "text": "Fable 5 all their cloud services. And"
+ },
+ {
+  "start": 127.24,
+  "duration": 4.6,
+  "text": "now, where we sit today, everybody is"
+ },
+ {
+  "start": 129.119,
+  "duration": 5.161,
+  "text": "using Opus 4.8 and Sonic models because"
+ },
+ {
+  "start": 131.84,
+  "duration": 5.48,
+  "text": "Fable and Mythos are no longer allowed"
+ },
+ {
+  "start": 134.28,
+  "duration": 5.76,
+  "text": "to be used. This sucks. Um I was getting"
+ },
+ {
+  "start": 137.32,
+  "duration": 5.24,
+  "text": "really used to using Fable as a model."
+ },
+ {
+  "start": 140.04,
+  "duration": 4.12,
+  "text": "It is an unbelievably remarkable model"
+ },
+ {
+  "start": 142.56,
+  "duration": 3.16,
+  "text": "in terms of how powerful it is. And it"
+ },
+ {
+  "start": 144.16,
+  "duration": 4.08,
+  "text": "feels like now I woke up today, I went"
+ },
+ {
+  "start": 145.72,
+  "duration": 4.72,
+  "text": "to use Claude, and being faced with Opus"
+ },
+ {
+  "start": 148.24,
+  "duration": 4.36,
+  "text": "4.8, I'm like, \"Oh man, like it's a good"
+ },
+ {
+  "start": 150.44,
+  "duration": 4.8,
+  "text": "model, but I really miss my my crown"
+ },
+ {
+  "start": 152.6,
+  "duration": 4.24,
+  "text": "jewel. I miss I feel like I am less"
+ },
+ {
+  "start": 155.24,
+  "duration": 3.68,
+  "text": "capable today than I was yesterday.\" And"
+ },
+ {
+  "start": 156.84,
+  "duration": 4.6,
+  "text": "that that feeling alone kind of sucks."
+ },
+ {
+  "start": 158.92,
+  "duration": 4.0,
+  "text": ">> We've we've crossed a very important"
+ },
+ {
+  "start": 161.44,
+  "duration": 2.519,
+  "text": "boundary, and it's the first time we've"
+ },
+ {
+  "start": 162.92,
+  "duration": 3.2,
+  "text": "ever done this. This is the first"
+ },
+ {
+  "start": 163.959,
+  "duration": 5.281,
+  "text": "instance of an AI model which has been"
+ },
+ {
+  "start": 166.12,
+  "duration": 4.52,
+  "text": "publicly released and then withdrawn. Um"
+ },
+ {
+  "start": 169.24,
+  "duration": 3.48,
+  "text": "and I'm I'm feeling the withdrawal"
+ },
+ {
+  "start": 170.64,
+  "duration": 4.36,
+  "text": "effects. Uh as as you know, like I I've"
+ },
+ {
+  "start": 172.72,
+  "duration": 4.08,
+  "text": "been using Fable 24/7 since it got"
+ },
+ {
+  "start": 175.0,
+  "duration": 3.64,
+  "text": "released. And when it got pulled, I was"
+ },
+ {
+  "start": 176.8,
+  "duration": 3.92,
+  "text": "like I don't I think it was like out on"
+ },
+ {
+  "start": 178.64,
+  "duration": 2.96,
+  "text": "a Friday night and I saw the news. Uh"
+ },
+ {
+  "start": 180.72,
+  "duration": 2.48,
+  "text": "and that was the other thing, by the"
+ },
+ {
+  "start": 181.6,
+  "duration": 3.68,
+  "text": "way. This happened like at the end of"
+ },
+ {
+  "start": 183.2,
+  "duration": 3.319,
+  "text": "day, at the end of the week, when no one"
+ },
+ {
+  "start": 185.28,
+  "duration": 2.08,
+  "text": "was going to notice. Yeah, we got a lot"
+ },
+ {
+  "start": 186.519,
+  "duration": 1.601,
+  "text": "of complaints to get into about this"
+ },
+ {
+  "start": 187.36,
+  "duration": 2.28,
+  "text": "Yeah, there's there's a lot of"
+ },
+ {
+  "start": 188.12,
+  "duration": 3.36,
+  "text": "complaints that I have and that I'm sure"
+ },
+ {
+  "start": 189.64,
+  "duration": 4.4,
+  "text": "many other people have. But the point is"
+ },
+ {
+  "start": 191.48,
+  "duration": 5.44,
+  "text": "um this is the first uh"
+ },
+ {
+  "start": 194.04,
+  "duration": 5.04,
+  "text": "clear example of a retail accessible"
+ },
+ {
+  "start": 196.92,
+  "duration": 4.08,
+  "text": "model being pulled, and it was"
+ },
+ {
+  "start": 199.08,
+  "duration": 3.24,
+  "text": "government-determined. And so, it brings"
+ },
+ {
+  "start": 201.0,
+  "duration": 2.56,
+  "text": "into question, obviously, a host of"
+ },
+ {
+  "start": 202.32,
+  "duration": 3.36,
+  "text": "different topics and discussions, but"
+ },
+ {
+  "start": 203.56,
+  "duration": 5.0,
+  "text": "the main one being is the government"
+ },
+ {
+  "start": 205.68,
+  "duration": 4.68,
+  "text": "overreach too much? Is this a a line too"
+ },
+ {
+  "start": 208.56,
+  "duration": 3.32,
+  "text": "far? Um and then it gets into an"
+ },
+ {
+  "start": 210.36,
+  "duration": 3.96,
+  "text": "interesting discussion around who gets"
+ },
+ {
+  "start": 211.88,
+  "duration": 3.639,
+  "text": "access to this, right? So, the the the"
+ },
+ {
+  "start": 214.32,
+  "duration": 3.56,
+  "text": "clear statement that's been made by the"
+ },
+ {
+  "start": 215.519,
+  "duration": 3.521,
+  "text": "government is if you aren't an American"
+ },
+ {
+  "start": 217.88,
+  "duration": 2.88,
+  "text": "citizen, or rather, if you aren't"
+ },
+ {
+  "start": 219.04,
+  "duration": 2.88,
+  "text": "American, if you weren't born here, you"
+ },
+ {
+  "start": 220.76,
+  "duration": 2.92,
+  "text": "don't get access to this model. So,"
+ },
+ {
+  "start": 221.92,
+  "duration": 3.16,
+  "text": "technically, on this show, Josh, that"
+ },
+ {
+  "start": 223.68,
+  "duration": 2.4,
+  "text": "would mean that, you know, you get"
+ },
+ {
+  "start": 225.08,
+  "duration": 2.72,
+  "text": "access There's a world where you get"
+ },
+ {
+  "start": 226.08,
+  "duration": 3.68,
+  "text": "access to this uh model and future"
+ },
+ {
+  "start": 227.8,
+  "duration": 3.76,
+  "text": "models, and I don't, purely because of"
+ },
+ {
+  "start": 229.76,
+  "duration": 3.4,
+  "text": "nationality-based stuff. So, it gets"
+ },
+ {
+  "start": 231.56,
+  "duration": 3.28,
+  "text": "into a bunch of different things that"
+ },
+ {
+  "start": 233.16,
+  "duration": 4.32,
+  "text": "I'm I have some pretty strong opinions"
+ },
+ {
+  "start": 234.84,
+  "duration": 4.48,
+  "text": "on, but firstly like one earth is a is"
+ },
+ {
+  "start": 237.48,
+  "duration": 2.88,
+  "text": "an expo export control. Like what does"
+ },
+ {
+  "start": 239.32,
+  "duration": 2.28,
+  "text": "that mean exactly?"
+ },
+ {
+  "start": 240.36,
+  "duration": 3.72,
+  "text": ">> I had to look this up cuz I wasn't sure"
+ },
+ {
+  "start": 241.6,
+  "duration": 5.0,
+  "text": "myself and it's basically these US rules"
+ },
+ {
+  "start": 244.08,
+  "duration": 4.48,
+  "text": "that govern the transfer of sensitive"
+ },
+ {
+  "start": 246.6,
+  "duration": 4.359,
+  "text": "technology and information to foreign"
+ },
+ {
+  "start": 248.56,
+  "duration": 4.36,
+  "text": "persons in a foreign destination. So"
+ },
+ {
+  "start": 250.959,
+  "duration": 3.801,
+  "text": "basically, you don't want to export the"
+ },
+ {
+  "start": 252.92,
+  "duration": 3.76,
+  "text": "technology or the information to other"
+ },
+ {
+  "start": 254.76,
+  "duration": 3.4,
+  "text": "countries because it is dangerous. It"
+ },
+ {
+  "start": 256.68,
+  "duration": 2.839,
+  "text": "can be used for a malpractice. Same"
+ },
+ {
+  "start": 258.16,
+  "duration": 3.72,
+  "text": "issue with a lot of military"
+ },
+ {
+  "start": 259.519,
+  "duration": 4.801,
+  "text": "information. This is being treated as"
+ },
+ {
+  "start": 261.88,
+  "duration": 3.96,
+  "text": "such. So for dual use technology they"
+ },
+ {
+  "start": 264.32,
+  "duration": 4.28,
+  "text": "call it, it has to run through the"
+ },
+ {
+  "start": 265.84,
+  "duration": 4.92,
+  "text": "Bureau of Industry and Security which is"
+ },
+ {
+  "start": 268.6,
+  "duration": 3.92,
+  "text": "inside the Commerce Department which is"
+ },
+ {
+  "start": 270.76,
+  "duration": 3.48,
+  "text": "under the export administration"
+ },
+ {
+  "start": 272.52,
+  "duration": 3.32,
+  "text": "regulation. There's just like a lot of"
+ },
+ {
+  "start": 274.24,
+  "duration": 4.04,
+  "text": "regulation involved in this. But"
+ },
+ {
+  "start": 275.84,
+  "duration": 4.88,
+  "text": "basically, the United States deemed this"
+ },
+ {
+  "start": 278.28,
+  "duration": 4.76,
+  "text": "as something that is not safe to be"
+ },
+ {
+  "start": 280.72,
+  "duration": 4.28,
+  "text": "exported and because Mythos class models"
+ },
+ {
+  "start": 283.04,
+  "duration": 3.76,
+  "text": "and Fable are being used by foreign"
+ },
+ {
+  "start": 285.0,
+  "duration": 3.84,
+  "text": "entities regardless of the foreign"
+ },
+ {
+  "start": 286.8,
+  "duration": 4.28,
+  "text": "entity status, they must be shut down"
+ },
+ {
+  "start": 288.84,
+  "duration": 3.88,
+  "text": "immediately. And because it is nearly"
+ },
+ {
+  "start": 291.08,
+  "duration": 3.56,
+  "text": "impossible to tell"
+ },
+ {
+  "start": 292.72,
+  "duration": 2.88,
+  "text": "where the source of that API key is"
+ },
+ {
+  "start": 294.64,
+  "duration": 2.36,
+  "text": "coming from or where that the"
+ },
+ {
+  "start": 295.6,
+  "duration": 3.2,
+  "text": "destination of that API is coming from"
+ },
+ {
+  "start": 297.0,
+  "duration": 4.68,
+  "text": "that API call. They can't actually"
+ },
+ {
+  "start": 298.8,
+  "duration": 4.08,
+  "text": "determine with 100% certainty that"
+ },
+ {
+  "start": 301.68,
+  "duration": 3.76,
+  "text": "all the people that are being delivered"
+ },
+ {
+  "start": 302.88,
+  "duration": 4.64,
+  "text": "tokens are not from foreign entities,"
+ },
+ {
+  "start": 305.44,
+  "duration": 4.04,
+  "text": "they are no longer allowed to serve"
+ },
+ {
+  "start": 307.52,
+  "duration": 4.24,
+  "text": "tokens to anybody. And then there's this"
+ },
+ {
+  "start": 309.48,
+  "duration": 3.92,
+  "text": "nuance worth noting where US citizens"
+ },
+ {
+  "start": 311.76,
+  "duration": 4.04,
+  "text": "and green card holders and other certain"
+ },
+ {
+  "start": 313.4,
+  "duration": 4.32,
+  "text": "protected individuals are exempt from"
+ },
+ {
+  "start": 315.8,
+  "duration": 3.56,
+  "text": "this deemed export rule, but it gets"
+ },
+ {
+  "start": 317.72,
+  "duration": 3.4,
+  "text": "really messy and it's just this"
+ },
+ {
+  "start": 319.36,
+  "duration": 3.6,
+  "text": "incredibly complicated and impossible"
+ },
+ {
+  "start": 321.12,
+  "duration": 3.76,
+  "text": "situation that I would imagine Anthropic"
+ },
+ {
+  "start": 322.96,
+  "duration": 3.56,
+  "text": "navigate because you just can't really"
+ },
+ {
+  "start": 324.88,
+  "duration": 3.16,
+  "text": "tell. So as a result, the models are"
+ },
+ {
+  "start": 326.52,
+  "duration": 3.96,
+  "text": "gone and we're in this weird limbo"
+ },
+ {
+  "start": 328.04,
+  "duration": 3.64,
+  "text": "period now where the frontier model has"
+ },
+ {
+  "start": 330.48,
+  "duration": 2.08,
+  "text": "actually been removed and the frontier"
+ },
+ {
+  "start": 331.68,
+  "duration": 2.56,
+  "text": "for the first time ever, like you"
+ },
+ {
+  "start": 332.56,
+  "duration": 3.28,
+  "text": "mentioned, it's actually moved backwards"
+ },
+ {
+  "start": 334.24,
+  "duration": 2.88,
+  "text": "a notch instead of forwards in terms of"
+ },
+ {
+  "start": 335.84,
+  "duration": 3.64,
+  "text": "public facing capability. And that's"
+ },
+ {
+  "start": 337.12,
+  "duration": 4.48,
+  "text": "been it's set a really interesting and"
+ },
+ {
+  "start": 339.48,
+  "duration": 3.52,
+  "text": "kind of like unnerving precedent as we"
+ },
+ {
+  "start": 341.6,
+  "duration": 3.0,
+  "text": "move forward through this like as we"
+ },
+ {
+  "start": 343.0,
+  "duration": 2.28,
+  "text": "navigate through this new world that"
+ },
+ {
+  "start": 344.6,
+  "duration": 2.48,
+  "text": "we're going through."
+ },
+ {
+  "start": 345.28,
+  "duration": 3.52,
+  "text": ">> Well, I mean this isn't the first time"
+ },
+ {
+  "start": 347.08,
+  "duration": 3.8,
+  "text": "that Anthropic and the government have"
+ },
+ {
+  "start": 348.8,
+  "duration": 3.24,
+  "text": "got into a fight. These guys have had a"
+ },
+ {
+  "start": 350.88,
+  "duration": 2.44,
+  "text": "relationship. They have a They have a"
+ },
+ {
+  "start": 352.04,
+  "duration": 3.6,
+  "text": "past. And I think it's important to kind"
+ },
+ {
+  "start": 353.32,
+  "duration": 4.48,
+  "text": "of like recap what that past looked"
+ },
+ {
+  "start": 355.64,
+  "duration": 4.52,
+  "text": "like. So, literally in the last 12"
+ },
+ {
+  "start": 357.8,
+  "duration": 3.2,
+  "text": "months, Anthropic has got into spats and"
+ },
+ {
+  "start": 360.16,
+  "duration": 2.8,
+  "text": "fights with the government,"
+ },
+ {
+  "start": 361.0,
+  "duration": 4.72,
+  "text": "disagreements, and they've tried to kind"
+ },
+ {
+  "start": 362.96,
+  "duration": 4.88,
+  "text": "of resolve their outcomes, but there's a"
+ },
+ {
+  "start": 365.72,
+  "duration": 3.8,
+  "text": "bit of bitterness between the two. So, I"
+ },
+ {
+  "start": 367.84,
+  "duration": 4.52,
+  "text": "think running through this,"
+ },
+ {
+  "start": 369.52,
+  "duration": 4.56,
+  "text": "Feb 27th, 2026, so that's literally, you"
+ },
+ {
+  "start": 372.36,
+  "duration": 3.8,
+  "text": "know, a couple months ago, there was a"
+ },
+ {
+  "start": 374.08,
+  "duration": 3.88,
+  "text": "federal blacklist that was put out for"
+ },
+ {
+  "start": 376.16,
+  "duration": 4.04,
+  "text": "Anthropic. Now, the reason why the"
+ },
+ {
+  "start": 377.96,
+  "duration": 3.72,
+  "text": "surface was Anthropic's models were"
+ },
+ {
+  "start": 380.2,
+  "duration": 3.8,
+  "text": "being used by the Pentagon or the"
+ },
+ {
+  "start": 381.68,
+  "duration": 4.68,
+  "text": "Department of War to carry out military"
+ },
+ {
+  "start": 384.0,
+  "duration": 3.84,
+  "text": "operations, to design and and strategize"
+ },
+ {
+  "start": 386.36,
+  "duration": 2.8,
+  "text": "around how they execute on that. And"
+ },
+ {
+  "start": 387.84,
+  "duration": 3.48,
+  "text": "this was the first known instance,"
+ },
+ {
+  "start": 389.16,
+  "duration": 3.56,
+  "text": "Claude was the default model that was"
+ },
+ {
+  "start": 391.32,
+  "duration": 4.08,
+  "text": "used by every single government"
+ },
+ {
+  "start": 392.72,
+  "duration": 4.28,
+  "text": "institute. Anthropic expressed disdain"
+ },
+ {
+  "start": 395.4,
+  "duration": 2.56,
+  "text": "and disinterest in this, saying that,"
+ },
+ {
+  "start": 397.0,
+  "duration": 2.16,
+  "text": "you know, there should be more"
+ },
+ {
+  "start": 397.96,
+  "duration": 3.2,
+  "text": "regulation about this, there should be"
+ },
+ {
+  "start": 399.16,
+  "duration": 3.56,
+  "text": "more transparent comms. The government"
+ },
+ {
+  "start": 401.16,
+  "duration": 2.8,
+  "text": "did not like that. They got into a back"
+ },
+ {
+  "start": 402.72,
+  "duration": 3.199,
+  "text": "and forth about it. They tried to come"
+ },
+ {
+  "start": 403.96,
+  "duration": 4.08,
+  "text": "to an agreement. Ultimately, they did"
+ },
+ {
+  "start": 405.919,
+  "duration": 4.561,
+  "text": "not, and the government's response was"
+ },
+ {
+  "start": 408.04,
+  "duration": 4.04,
+  "text": "to blacklist Anthropic's models. Now,"
+ },
+ {
+  "start": 410.48,
+  "duration": 4.04,
+  "text": "what the blacklist basically looked like"
+ },
+ {
+  "start": 412.08,
+  "duration": 4.32,
+  "text": "was no government entity is allowed to"
+ },
+ {
+  "start": 414.52,
+  "duration": 3.48,
+  "text": "use Claude. They can't use it, and they"
+ },
+ {
+  "start": 416.4,
+  "duration": 3.76,
+  "text": "started signing partnerships with"
+ },
+ {
+  "start": 418.0,
+  "duration": 5.2,
+  "text": "Anthropic's rivals, such as"
+ },
+ {
+  "start": 420.16,
+  "duration": 5.36,
+  "text": "xAI, OpenAI, and Google. Now, since"
+ },
+ {
+  "start": 423.2,
+  "duration": 4.28,
+  "text": "then, they've reverted back on that."
+ },
+ {
+  "start": 425.52,
+  "duration": 3.44,
+  "text": "Why? Because Anthropic created this new"
+ },
+ {
+  "start": 427.48,
+  "duration": 3.439,
+  "text": "model called Metis 5, which was"
+ },
+ {
+  "start": 428.96,
+  "duration": 4.76,
+  "text": "originally restricted. The original"
+ },
+ {
+  "start": 430.919,
+  "duration": 4.241,
+  "text": "Metis preview model was ready around"
+ },
+ {
+  "start": 433.72,
+  "duration": 3.64,
+  "text": "around this time, actually. I think like"
+ },
+ {
+  "start": 435.16,
+  "duration": 4.56,
+  "text": "in February or or maybe just after that."
+ },
+ {
+  "start": 437.36,
+  "duration": 4.04,
+  "text": "And it's been kind of like within"
+ },
+ {
+  "start": 439.72,
+  "duration": 3.72,
+  "text": "restricted boundaries for a while, and"
+ },
+ {
+  "start": 441.4,
+  "duration": 4.519,
+  "text": "then we have this new safeguarded"
+ },
+ {
+  "start": 443.44,
+  "duration": 4.16,
+  "text": "version, Fable 5, which is also more"
+ },
+ {
+  "start": 445.919,
+  "duration": 3.761,
+  "text": "advanced than preview, that has been"
+ },
+ {
+  "start": 447.6,
+  "duration": 3.68,
+  "text": "publicly released and then withdrawn."
+ },
+ {
+  "start": 449.68,
+  "duration": 2.68,
+  "text": "And so, since then, the government has"
+ },
+ {
+  "start": 451.28,
+  "duration": 2.2,
+  "text": "kind of gone back on their word and"
+ },
+ {
+  "start": 452.36,
+  "duration": 2.8,
+  "text": "saying, \"Well, actually, because this"
+ },
+ {
+  "start": 453.48,
+  "duration": 3.28,
+  "text": "model is so powerful, we need to"
+ },
+ {
+  "start": 455.16,
+  "duration": 3.44,
+  "text": "understand how to harden our own"
+ },
+ {
+  "start": 456.76,
+  "duration": 3.8,
+  "text": "security systems.\" So, they've worked"
+ },
+ {
+  "start": 458.6,
+  "duration": 3.84,
+  "text": "with Anthropic, and it's been kind of"
+ },
+ {
+  "start": 460.56,
+  "duration": 4.44,
+  "text": "like this bittersweet sort of"
+ },
+ {
+  "start": 462.44,
+  "duration": 4.32,
+  "text": "relationship. And finally, when uh uh"
+ },
+ {
+  "start": 465.0,
+  "duration": 3.68,
+  "text": "Anthropic started to file for an IPO"
+ },
+ {
+  "start": 466.76,
+  "duration": 3.76,
+  "text": "confidentially and publicly released"
+ },
+ {
+  "start": 468.68,
+  "duration": 3.8,
+  "text": "this new model, apparently, according to"
+ },
+ {
+  "start": 470.52,
+  "duration": 3.64,
+  "text": "reports, the government didn't want them"
+ },
+ {
+  "start": 472.48,
+  "duration": 3.12,
+  "text": "to publicly release it. But Anthropic"
+ },
+ {
+  "start": 474.16,
+  "duration": 3.04,
+  "text": "was like, \"We need to do this. We need"
+ },
+ {
+  "start": 475.6,
+  "duration": 3.44,
+  "text": "to give this to the public. We'll give"
+ },
+ {
+  "start": 477.2,
+  "duration": 3.92,
+  "text": "you a safe version of this. Like, look"
+ },
+ {
+  "start": 479.04,
+  "duration": 4.56,
+  "text": "at how restrictive our safeguards are."
+ },
+ {
+  "start": 481.12,
+  "duration": 4.36,
+  "text": "You can't get behind us.\" And then, when"
+ },
+ {
+  "start": 483.6,
+  "duration": 3.16,
+  "text": "this jailbreak was exposed to the"
+ },
+ {
+  "start": 485.48,
+  "duration": 2.44,
+  "text": "government, this was the final line"
+ },
+ {
+  "start": 486.76,
+  "duration": 3.0,
+  "text": "drawn and they've gone back on it and"
+ },
+ {
+  "start": 487.92,
+  "duration": 3.2,
+  "text": "basically saying, \"Anthropic, ban this"
+ },
+ {
+  "start": 489.76,
+  "duration": 2.76,
+  "text": "or there'll be repercussions.\" And"
+ },
+ {
+  "start": 491.12,
+  "duration": 2.88,
+  "text": "that's what Anthropic has had to do."
+ },
+ {
+  "start": 492.52,
+  "duration": 3.6,
+  "text": ">> Yeah, and now maybe an interesting time"
+ },
+ {
+  "start": 494.0,
+  "duration": 4.68,
+  "text": "to actually note the specifics of what"
+ },
+ {
+  "start": 496.12,
+  "duration": 4.52,
+  "text": "they deemed unsafe in order to cause"
+ },
+ {
+  "start": 498.68,
+  "duration": 3.6,
+  "text": "this ban to happen. Because it wasn't"
+ },
+ {
+  "start": 500.64,
+  "duration": 3.68,
+  "text": "just like, \"Oh, no, we don't like this."
+ },
+ {
+  "start": 502.28,
+  "duration": 3.92,
+  "text": "This is a ban.\" It was actually came in"
+ },
+ {
+  "start": 504.32,
+  "duration": 4.68,
+  "text": "the form of a perceived jailbreak. So,"
+ },
+ {
+  "start": 506.2,
+  "duration": 4.76,
+  "text": "the report is that uh someone who we"
+ },
+ {
+  "start": 509.0,
+  "duration": 3.4,
+  "text": "kind of may might have an idea of. It's"
+ },
+ {
+  "start": 510.96,
+  "duration": 3.48,
+  "text": "been publicly reported that we might"
+ },
+ {
+  "start": 512.4,
+  "duration": 3.68,
+  "text": "have an idea of someone someone credible"
+ },
+ {
+  "start": 514.44,
+  "duration": 3.159,
+  "text": "reported a jailbreak to the United"
+ },
+ {
+  "start": 516.08,
+  "duration": 2.92,
+  "text": "States government. And that is the thing"
+ },
+ {
+  "start": 517.599,
+  "duration": 3.721,
+  "text": "that they blamed it on. And and like you"
+ },
+ {
+  "start": 519.0,
+  "duration": 3.44,
+  "text": "mentioned, I find this really troubling"
+ },
+ {
+  "start": 521.32,
+  "duration": 2.96,
+  "text": "and difficult to wrap my head around"
+ },
+ {
+  "start": 522.44,
+  "duration": 4.96,
+  "text": "because so much of the backlash that"
+ },
+ {
+  "start": 524.28,
+  "duration": 5.28,
+  "text": "came from Fable 5 being released was the"
+ },
+ {
+  "start": 527.4,
+  "duration": 4.24,
+  "text": "fact that it was so sensitive to these"
+ },
+ {
+  "start": 529.56,
+  "duration": 3.88,
+  "text": "bio threats. It was so sensitive to"
+ },
+ {
+  "start": 531.64,
+  "duration": 2.92,
+  "text": "cybersecurity that it actually wouldn't"
+ },
+ {
+  "start": 533.44,
+  "duration": 2.32,
+  "text": "answer a lot of questions that were"
+ },
+ {
+  "start": 534.56,
+  "duration": 2.6,
+  "text": "adjacent. Like I remember EJ, as you"
+ },
+ {
+  "start": 535.76,
+  "duration": 2.76,
+  "text": "mentioned, you asked what is"
+ },
+ {
+  "start": 537.16,
+  "duration": 2.44,
+  "text": "mitochondria and it it couldn't even"
+ },
+ {
+  "start": 538.52,
+  "duration": 3.12,
+  "text": "answer that because it was related to"
+ },
+ {
+  "start": 539.6,
+  "duration": 3.32,
+  "text": "bio. So, it routed it through Opus 4.8,"
+ },
+ {
+  "start": 541.64,
+  "duration": 2.76,
+  "text": "the safer model that you know you could"
+ },
+ {
+  "start": 542.92,
+  "duration": 3.8,
+  "text": "trust the safeguards from. So, there was"
+ },
+ {
+  "start": 544.4,
+  "duration": 3.64,
+  "text": "every effort in the world to go through"
+ },
+ {
+  "start": 546.72,
+  "duration": 2.76,
+  "text": "and make sure that this was safe enough"
+ },
+ {
+  "start": 548.04,
+  "duration": 3.64,
+  "text": "to be released to the public and then"
+ },
+ {
+  "start": 549.48,
+  "duration": 3.76,
+  "text": "give the public access to this amazing"
+ },
+ {
+  "start": 551.68,
+  "duration": 3.88,
+  "text": "frontier model. That way it wasn't"
+ },
+ {
+  "start": 553.24,
+  "duration": 3.88,
+  "text": "gatekept and held privately only for"
+ },
+ {
+  "start": 555.56,
+  "duration": 3.68,
+  "text": "specific set of companies that are in"
+ },
+ {
+  "start": 557.12,
+  "duration": 4.24,
+  "text": "Project Glass Wing. This clearly wasn't"
+ },
+ {
+  "start": 559.24,
+  "duration": 4.0,
+  "text": "enough. There was an alleged jailbreak"
+ },
+ {
+  "start": 561.36,
+  "duration": 3.24,
+  "text": "that was discovered that was reported to"
+ },
+ {
+  "start": 563.24,
+  "duration": 3.08,
+  "text": "the government. The government said,"
+ },
+ {
+  "start": 564.6,
+  "duration": 3.6,
+  "text": "\"No, no, no, we can't have this.\" And"
+ },
+ {
+  "start": 566.32,
+  "duration": 3.6,
+  "text": "then went to Anthropic and that's where"
+ },
+ {
+  "start": 568.2,
+  "duration": 2.88,
+  "text": "the problems started."
+ },
+ {
+  "start": 569.92,
+  "duration": 4.44,
+  "text": ">> I mean, at this point we should probably"
+ },
+ {
+  "start": 571.08,
+  "duration": 5.08,
+  "text": "reveal who uh broke the news to the"
+ },
+ {
+  "start": 574.36,
+  "duration": 3.84,
+  "text": "government that led to Anthropic needing"
+ },
+ {
+  "start": 576.16,
+  "duration": 5.52,
+  "text": "to ban their models. Uh, it was none"
+ },
+ {
+  "start": 578.2,
+  "duration": 6.44,
+  "text": "other than Amazon, specifically the CEO"
+ },
+ {
+  "start": 581.68,
+  "duration": 4.92,
+  "text": "Andy Jassy. So, to give some context"
+ },
+ {
+  "start": 584.64,
+  "duration": 3.64,
+  "text": "here, Amazon is"
+ },
+ {
+  "start": 586.6,
+  "duration": 3.88,
+  "text": "if not I think it's the biggest"
+ },
+ {
+  "start": 588.28,
+  "duration": 5.24,
+  "text": "individual uh investor in Anthropic."
+ },
+ {
+  "start": 590.48,
+  "duration": 5.28,
+  "text": "They own around 17 to 20% but they're"
+ },
+ {
+  "start": 593.52,
+  "duration": 4.16,
+  "text": "also their main cloud partner. All of"
+ },
+ {
+  "start": 595.76,
+  "duration": 4.2,
+  "text": "the chip and cloud infrastructure that"
+ },
+ {
+  "start": 597.68,
+  "duration": 4.72,
+  "text": "is used to train, inference, and"
+ },
+ {
+  "start": 599.96,
+  "duration": 4.6,
+  "text": "distribute Claude to all government"
+ },
+ {
+  "start": 602.4,
+  "duration": 4.68,
+  "text": "partners, enterprise, which by the way"
+ },
+ {
+  "start": 604.56,
+  "duration": 5.4,
+  "text": "is Anthropic's biggest revenue income"
+ },
+ {
+  "start": 607.08,
+  "duration": 4.96,
+  "text": "provider, uh as well as retail, kind of"
+ },
+ {
+  "start": 609.96,
+  "duration": 4.6,
+  "text": "is facilitated through AWS, through"
+ },
+ {
+  "start": 612.04,
+  "duration": 4.92,
+  "text": "Amazon's cloud service. So, major"
+ },
+ {
+  "start": 614.56,
+  "duration": 5.12,
+  "text": "alignment between these two companies."
+ },
+ {
+  "start": 616.96,
+  "duration": 4.48,
+  "text": "Andy Jassy has a security team and they"
+ },
+ {
+  "start": 619.68,
+  "duration": 4.2,
+  "text": "were testing out uh called Fable,"
+ },
+ {
+  "start": 621.44,
+  "duration": 5.12,
+  "text": "specifically its safeguards, and they"
+ },
+ {
+  "start": 623.88,
+  "duration": 4.8,
+  "text": "surfaced um a potential jailbreak which"
+ },
+ {
+  "start": 626.56,
+  "duration": 3.76,
+  "text": "could be exploited by China. Now, if"
+ },
+ {
+  "start": 628.68,
+  "duration": 3.12,
+  "text": "you're Andy Jassy, you have two"
+ },
+ {
+  "start": 630.32,
+  "duration": 4.28,
+  "text": "decisions to make here. You have"
+ },
+ {
+  "start": 631.8,
+  "duration": 4.56,
+  "text": "probably uh some form of a government"
+ },
+ {
+  "start": 634.6,
+  "duration": 3.0,
+  "text": "obligation because they've done work"
+ },
+ {
+  "start": 636.36,
+  "duration": 2.76,
+  "text": "with a lot of the government officials"
+ },
+ {
+  "start": 637.6,
+  "duration": 2.68,
+  "text": "to reach out to them and say, \"Hey,"
+ },
+ {
+  "start": 639.12,
+  "duration": 2.68,
+  "text": "like, you know, there's this jailbreak"
+ },
+ {
+  "start": 640.28,
+  "duration": 3.4,
+  "text": "by the way, like, let's work on this to"
+ },
+ {
+  "start": 641.8,
+  "duration": 2.84,
+  "text": "to fix this with Anthropic.\" And then"
+ },
+ {
+  "start": 643.68,
+  "duration": 2.0,
+  "text": "you're like a major investor in"
+ },
+ {
+  "start": 644.64,
+  "duration": 2.0,
+  "text": "Anthropic, you should go to them and"
+ },
+ {
+  "start": 645.68,
+  "duration": 2.44,
+  "text": "say, \"Hey, by the way, there's this"
+ },
+ {
+  "start": 646.64,
+  "duration": 3.08,
+  "text": "jailbreak, like, let's try and fix"
+ },
+ {
+  "start": 648.12,
+  "duration": 3.52,
+  "text": "this.\" Andy Jassy could have gone to"
+ },
+ {
+  "start": 649.72,
+  "duration": 3.68,
+  "text": "both people. He just went to one. It was"
+ },
+ {
+  "start": 651.64,
+  "duration": 2.96,
+  "text": "the government and he uh the Department"
+ },
+ {
+  "start": 653.4,
+  "duration": 2.68,
+  "text": "of Commerce but I think also the"
+ },
+ {
+  "start": 654.6,
+  "duration": 3.16,
+  "text": "Department of War specifically and said,"
+ },
+ {
+  "start": 656.08,
+  "duration": 3.72,
+  "text": "\"Hey, if China gets access to this"
+ },
+ {
+  "start": 657.76,
+  "duration": 4.0,
+  "text": "particular jailbreak that we found, uh"
+ },
+ {
+  "start": 659.8,
+  "duration": 4.56,
+  "text": "there's going to be an issue.\" So, Pete"
+ },
+ {
+  "start": 661.76,
+  "duration": 3.92,
+  "text": "Hoekstra and uh Scott Bessent, Secretary"
+ },
+ {
+  "start": 664.36,
+  "duration": 3.16,
+  "text": "Scott Bessent,"
+ },
+ {
+  "start": 665.68,
+  "duration": 3.4,
+  "text": "panic and they're like, \"Okay, this"
+ },
+ {
+  "start": 667.52,
+  "duration": 3.319,
+  "text": "jailbreak is real.\" They validate it"
+ },
+ {
+  "start": 669.08,
+  "duration": 3.36,
+  "text": "internally and they reach out to"
+ },
+ {
+  "start": 670.839,
+  "duration": 3.641,
+  "text": "Anthropic within the hour. And they"
+ },
+ {
+  "start": 672.44,
+  "duration": 3.92,
+  "text": "basically say, \"Hey, we've found this"
+ },
+ {
+  "start": 674.48,
+  "duration": 3.56,
+  "text": "jailbreak. We need to speak to Dario.\""
+ },
+ {
+  "start": 676.36,
+  "duration": 4.16,
+  "text": "Now, the funniest part about all of"
+ },
+ {
+  "start": 678.04,
+  "duration": 4.56,
+  "text": "these reports is apparently Dario was at"
+ },
+ {
+  "start": 680.52,
+  "duration": 4.319,
+  "text": "a wellness retreat. Now, I don't know if"
+ },
+ {
+  "start": 682.6,
+  "duration": 4.2,
+  "text": "that is true, but he was unreachable for"
+ },
+ {
+  "start": 684.839,
+  "duration": 3.681,
+  "text": "about an hour and 15 minutes to which he"
+ },
+ {
+  "start": 686.8,
+  "duration": 3.12,
+  "text": "then responded, got on a call with the"
+ },
+ {
+  "start": 688.52,
+  "duration": 3.24,
+  "text": "government, and they had this"
+ },
+ {
+  "start": 689.92,
+  "duration": 4.36,
+  "text": "discussion. Now, Dario had a very"
+ },
+ {
+  "start": 691.76,
+  "duration": 5.0,
+  "text": "important statement to make, which was"
+ },
+ {
+  "start": 694.28,
+  "duration": 6.12,
+  "text": "if this is a jailbreak, it's likely a"
+ },
+ {
+  "start": 696.76,
+  "duration": 5.76,
+  "text": "types of jailbreaks. There's"
+ },
+ {
+  "start": 700.4,
+  "duration": 3.88,
+  "text": "universal and non-universal. A"
+ },
+ {
+  "start": 702.52,
+  "duration": 4.04,
+  "text": "non-universal jailbreak is a"
+ },
+ {
+  "start": 704.28,
+  "duration": 4.92,
+  "text": "hyper-localized specific jailbreak that"
+ },
+ {
+  "start": 706.56,
+  "duration": 5.76,
+  "text": "only a few niche actors, if they wanted"
+ },
+ {
+  "start": 709.2,
+  "duration": 5.2,
+  "text": "to exploit it, could end up doing. A"
+ },
+ {
+  "start": 712.32,
+  "duration": 3.36,
+  "text": "universal jailbreak is usually the ones"
+ },
+ {
+  "start": 714.4,
+  "duration": 2.96,
+  "text": "that people get scared about, where"
+ },
+ {
+  "start": 715.68,
+  "duration": 3.72,
+  "text": "anyone and everyone with access to"
+ },
+ {
+  "start": 717.36,
+  "duration": 3.64,
+  "text": "Claude Fable, for instance, would be"
+ },
+ {
+  "start": 719.4,
+  "duration": 3.24,
+  "text": "able to get round it and go to the"
+ },
+ {
+  "start": 721.0,
+  "duration": 3.92,
+  "text": "restricted version. What Dario was"
+ },
+ {
+  "start": 722.64,
+  "duration": 4.44,
+  "text": "saying is this is a very specific"
+ },
+ {
+  "start": 724.92,
+  "duration": 4.2,
+  "text": "instance that not a not really a lot of"
+ },
+ {
+  "start": 727.08,
+  "duration": 3.32,
+  "text": "people know about, and we can patch, and"
+ },
+ {
+  "start": 729.12,
+  "duration": 4.32,
+  "text": "it's not really a big deal. We don't"
+ },
+ {
+  "start": 730.4,
+  "duration": 4.48,
+  "text": "need to impose a a worldwide ban on"
+ },
+ {
+  "start": 733.44,
+  "duration": 2.64,
+  "text": "people that aren't American individuals."
+ },
+ {
+  "start": 734.88,
+  "duration": 3.16,
+  "text": "We can fix this. China's not going to"
+ },
+ {
+  "start": 736.08,
+  "duration": 3.4,
+  "text": "get access to this. And reportedly,"
+ },
+ {
+  "start": 738.04,
+  "duration": 2.44,
+  "text": "there's been a back-and-forth where,"
+ },
+ {
+  "start": 739.48,
+  "duration": 2.96,
+  "text": "again,"
+ },
+ {
+  "start": 740.48,
+  "duration": 3.28,
+  "text": "um both of these entities, Anthropic and"
+ },
+ {
+  "start": 742.44,
+  "duration": 3.44,
+  "text": "the government, can't come to an"
+ },
+ {
+  "start": 743.76,
+  "duration": 4.48,
+  "text": "agreement on any of this."
+ },
+ {
+  "start": 745.88,
+  "duration": 4.52,
+  "text": ">> Yeah, it's a lot of like finger-pointing"
+ },
+ {
+  "start": 748.24,
+  "duration": 4.24,
+  "text": "and speculation, and we're trying to"
+ },
+ {
+  "start": 750.4,
+  "duration": 3.16,
+  "text": "like piece together the puzzle based on"
+ },
+ {
+  "start": 752.48,
+  "duration": 2.92,
+  "text": "these public reports from news"
+ },
+ {
+  "start": 753.56,
+  "duration": 3.6,
+  "text": "publications, but we do have some"
+ },
+ {
+  "start": 755.4,
+  "duration": 3.04,
+  "text": "official commentary from Anthropic"
+ },
+ {
+  "start": 757.16,
+  "duration": 3.32,
+  "text": "themselves. They published a blog post"
+ },
+ {
+  "start": 758.44,
+  "duration": 3.48,
+  "text": "all about it. And just to kind of"
+ },
+ {
+  "start": 760.48,
+  "duration": 3.52,
+  "text": "double-click on that jailbreak feature,"
+ },
+ {
+  "start": 761.92,
+  "duration": 3.64,
+  "text": "they they walked through exactly what"
+ },
+ {
+  "start": 764.0,
+  "duration": 3.48,
+  "text": "happened and their take on what"
+ },
+ {
+  "start": 765.56,
+  "duration": 3.4,
+  "text": "happened. And they said, \"No testers"
+ },
+ {
+  "start": 767.48,
+  "duration": 2.48,
+  "text": "have been able to find a universal"
+ },
+ {
+  "start": 768.96,
+  "duration": 2.6,
+  "text": "jailbreak.\" Like you mentioned, a"
+ },
+ {
+  "start": 769.96,
+  "duration": 3.6,
+  "text": "jailbreak method that can very broadly"
+ },
+ {
+  "start": 771.56,
+  "duration": 3.44,
+  "text": "bypass the model safeguards, unlocking a"
+ },
+ {
+  "start": 773.56,
+  "duration": 3.76,
+  "text": "wide range of cyber capabilities. So,"
+ },
+ {
+  "start": 775.0,
+  "duration": 4.32,
+  "text": "they said, \"We suspect that perfect"
+ },
+ {
+  "start": 777.32,
+  "duration": 4.36,
+  "text": "jailbreak resistance is not currently"
+ },
+ {
+  "start": 779.32,
+  "duration": 3.68,
+  "text": "possible for any model provider. Every"
+ },
+ {
+  "start": 781.68,
+  "duration": 3.52,
+  "text": "safeguard used in the industry is"
+ },
+ {
+  "start": 783.0,
+  "duration": 4.08,
+  "text": "vulnerable to non-universal jailbreaks,"
+ },
+ {
+  "start": 785.2,
+  "duration": 3.84,
+  "text": "which can elicit some cyber information"
+ },
+ {
+  "start": 787.08,
+  "duration": 3.72,
+  "text": "in specific circumstances, and it is"
+ },
+ {
+  "start": 789.04,
+  "duration": 3.799,
+  "text": "likely that universal jailbreaks will"
+ },
+ {
+  "start": 790.8,
+  "duration": 3.36,
+  "text": "eventually be found in the future.\" And"
+ },
+ {
+  "start": 792.839,
+  "duration": 3.201,
+  "text": "they stated this clearly when they"
+ },
+ {
+  "start": 794.16,
+  "duration": 3.08,
+  "text": "released Fable 5. \"Given that perfect"
+ },
+ {
+  "start": 796.04,
+  "duration": 3.16,
+  "text": "jailbreak resistance does not appear to"
+ },
+ {
+  "start": 797.24,
+  "duration": 3.96,
+  "text": "be widely possible today, Anthropic"
+ },
+ {
+  "start": 799.2,
+  "duration": 3.6,
+  "text": "adopted a defense-in-depth strategy with"
+ },
+ {
+  "start": 801.2,
+  "duration": 3.48,
+  "text": "Fable 5, where they aim to make"
+ },
+ {
+  "start": 802.8,
+  "duration": 3.24,
+  "text": "jailbreaks either narrow,"
+ },
+ {
+  "start": 804.68,
+  "duration": 4.08,
+  "text": "in the case of non-trivial jailbreaks,"
+ },
+ {
+  "start": 806.04,
+  "duration": 4.44,
+  "text": "or very expensive to produce. So, the"
+ },
+ {
+  "start": 808.76,
+  "duration": 3.24,
+  "text": "average person is just not going to be"
+ },
+ {
+  "start": 810.48,
+  "duration": 3.44,
+  "text": "able to do this. And then they combine"
+ },
+ {
+  "start": 812.0,
+  "duration": 3.8,
+  "text": "this with this monitoring to detect and"
+ },
+ {
+  "start": 813.92,
+  "duration": 4.48,
+  "text": "shut down any successful attacks. So,"
+ },
+ {
+  "start": 815.8,
+  "duration": 4.68,
+  "text": "they're saying, \"Hey, it's not possible"
+ },
+ {
+  "start": 818.4,
+  "duration": 3.68,
+  "text": "to protect a jailbreak"
+ },
+ {
+  "start": 820.48,
+  "duration": 3.04,
+  "text": "from any model. Like all of these models"
+ },
+ {
+  "start": 822.08,
+  "duration": 3.04,
+  "text": "are susceptible to them, but they're"
+ },
+ {
+  "start": 823.52,
+  "duration": 3.4,
+  "text": "susceptible to them on a very narrow"
+ },
+ {
+  "start": 825.12,
+  "duration": 4.48,
+  "text": "band in which it can be detected and"
+ },
+ {
+  "start": 826.92,
+  "duration": 5.32,
+  "text": "then quickly shut down. And if your"
+ },
+ {
+  "start": 829.6,
+  "duration": 3.92,
+  "text": "basis for shutting down a model is on"
+ },
+ {
+  "start": 832.24,
+  "duration": 2.8,
+  "text": "one of these narrow jailbreaks that is"
+ },
+ {
+  "start": 833.52,
+  "duration": 3.76,
+  "text": "available across every model, then that"
+ },
+ {
+  "start": 835.04,
+  "duration": 4.56,
+  "text": "is unfair and improper.\" Is kind of the"
+ },
+ {
+  "start": 837.28,
+  "duration": 4.04,
+  "text": "argument that they're making. And"
+ },
+ {
+  "start": 839.6,
+  "duration": 3.56,
+  "text": "that logic seems to make sense. Like if"
+ },
+ {
+  "start": 841.32,
+  "duration": 3.16,
+  "text": "you go on X, there's this guy Pliny the"
+ },
+ {
+  "start": 843.16,
+  "duration": 3.56,
+  "text": "Liberator, I think his name is. And he"
+ },
+ {
+  "start": 844.48,
+  "duration": 3.72,
+  "text": "always has these very like weird obscure"
+ },
+ {
+  "start": 846.72,
+  "duration": 3.28,
+  "text": "narrow use cases in which he can get the"
+ },
+ {
+  "start": 848.2,
+  "duration": 3.44,
+  "text": "model to say funny things that like it's"
+ },
+ {
+  "start": 850.0,
+  "duration": 4.2,
+  "text": "not really supposed to say. But that is"
+ },
+ {
+  "start": 851.64,
+  "duration": 4.28,
+  "text": "an a novel case that is narrow in scope"
+ },
+ {
+  "start": 854.2,
+  "duration": 4.08,
+  "text": "and a lot of his accounts get shut down."
+ },
+ {
+  "start": 855.92,
+  "duration": 4.0,
+  "text": "It's not a broad facing, you could"
+ },
+ {
+  "start": 858.28,
+  "duration": 3.92,
+  "text": "almost say malware, where there's like a"
+ },
+ {
+  "start": 859.92,
+  "duration": 4.04,
+  "text": "prompt that I could put into my LLM and"
+ },
+ {
+  "start": 862.2,
+  "duration": 3.16,
+  "text": "then it will surface me these unfiltered"
+ },
+ {
+  "start": 863.96,
+  "duration": 2.68,
+  "text": "results. And that's kind of where the"
+ },
+ {
+  "start": 865.36,
+  "duration": 3.24,
+  "text": "discrepancies are. It feels like"
+ },
+ {
+  "start": 866.64,
+  "duration": 4.199,
+  "text": "Anthropic is like, \"Dude, you guys don't"
+ },
+ {
+  "start": 868.6,
+  "duration": 3.64,
+  "text": "understand. Like we we know this model,"
+ },
+ {
+  "start": 870.839,
+  "duration": 3.161,
+  "text": "we understand the risk, we've been very"
+ },
+ {
+  "start": 872.24,
+  "duration": 3.24,
+  "text": "public about the risks of this. Here's"
+ },
+ {
+  "start": 874.0,
+  "duration": 3.28,
+  "text": "what we're doing to stop them. Here's"
+ },
+ {
+  "start": 875.48,
+  "duration": 3.24,
+  "text": "how we put in the safeguards.\""
+ },
+ {
+  "start": 877.28,
+  "duration": 3.2,
+  "text": "And the government is saying, \"Oh, no,"
+ },
+ {
+  "start": 878.72,
+  "duration": 3.32,
+  "text": "but there there is risk. And because"
+ },
+ {
+  "start": 880.48,
+  "duration": 2.92,
+  "text": "there's a non-zero percent chance of"
+ },
+ {
+  "start": 882.04,
+  "duration": 2.96,
+  "text": "risk, you got to shut this whole thing"
+ },
+ {
+  "start": 883.4,
+  "duration": 3.52,
+  "text": "down.\" And they're like, \"No, but this"
+ },
+ {
+  "start": 885.0,
+  "duration": 3.8,
+  "text": "is this every model has risk. That's the"
+ },
+ {
+  "start": 886.92,
+  "duration": 3.84,
+  "text": "nature of the technology. And for some"
+ },
+ {
+  "start": 888.8,
+  "duration": 4.12,
+  "text": "reason in this instance, there's a zero"
+ },
+ {
+  "start": 890.76,
+  "duration": 3.6,
+  "text": "tolerance policy for this and therefore"
+ },
+ {
+  "start": 892.92,
+  "duration": 2.919,
+  "text": "there's no availability currently to"
+ },
+ {
+  "start": 894.36,
+  "duration": 3.52,
+  "text": "actually use the model.\""
+ },
+ {
+  "start": 895.839,
+  "duration": 5.361,
+  "text": ">> I I I think it's important to understand"
+ },
+ {
+  "start": 897.88,
+  "duration": 4.72,
+  "text": "like both parties' sides of the stories,"
+ },
+ {
+  "start": 901.2,
+  "duration": 4.28,
+  "text": "right? Like if you're the government,"
+ },
+ {
+  "start": 902.6,
+  "duration": 4.76,
+  "text": "right? Your uh default thinking is if a"
+ },
+ {
+  "start": 905.48,
+  "duration": 4.64,
+  "text": "tool, an unrestricted version of this"
+ },
+ {
+  "start": 907.36,
+  "duration": 4.88,
+  "text": "tool, gets into the wrong hands, they"
+ },
+ {
+  "start": 910.12,
+  "duration": 3.44,
+  "text": "could hack our government databases and"
+ },
+ {
+  "start": 912.24,
+  "duration": 3.96,
+  "text": "get access to really important"
+ },
+ {
+  "start": 913.56,
+  "duration": 4.52,
+  "text": "information about military operations,"
+ },
+ {
+  "start": 916.2,
+  "duration": 3.36,
+  "text": "um stuff that we're doing that we don't"
+ },
+ {
+  "start": 918.08,
+  "duration": 3.28,
+  "text": "want our adversaries to know about,"
+ },
+ {
+  "start": 919.56,
+  "duration": 4.0,
+  "text": "security access, all these kinds of"
+ },
+ {
+  "start": 921.36,
+  "duration": 3.8,
+  "text": "things which could be used against them."
+ },
+ {
+  "start": 923.56,
+  "duration": 3.68,
+  "text": "And their kind of view is these"
+ },
+ {
+  "start": 925.16,
+  "duration": 4.0,
+  "text": "adversaries do not care. They have no"
+ },
+ {
+  "start": 927.24,
+  "duration": 2.8,
+  "text": "kind of like maybe moral ethics around"
+ },
+ {
+  "start": 929.16,
+  "duration": 2.36,
+  "text": "any of this. They're not going to be"
+ },
+ {
+  "start": 930.04,
+  "duration": 3.0,
+  "text": "like, \"Oh, okay. Well, yeah, this model"
+ },
+ {
+  "start": 931.52,
+  "duration": 3.04,
+  "text": "could be super dangerous.\" They're just"
+ },
+ {
+  "start": 933.04,
+  "duration": 3.76,
+  "text": "going to use it, right? And so, they"
+ },
+ {
+  "start": 934.56,
+  "duration": 4.12,
+  "text": "take a strict kind of like black or"
+ },
+ {
+  "start": 936.8,
+  "duration": 3.4,
+  "text": "white policy where if there's any kind"
+ },
+ {
+  "start": 938.68,
+  "duration": 3.2,
+  "text": "of possibility or chance for this to"
+ },
+ {
+  "start": 940.2,
+  "duration": 3.52,
+  "text": "happen, they're going to put a ban on it"
+ },
+ {
+  "start": 941.88,
+  "duration": 3.48,
+  "text": "until they figure out what that fix is."
+ },
+ {
+  "start": 943.72,
+  "duration": 3.6,
+  "text": "And on Tropic's side, they're like,"
+ },
+ {
+  "start": 945.36,
+  "duration": 3.72,
+  "text": "\"Hey, listen. We are the experts in"
+ },
+ {
+  "start": 947.32,
+  "duration": 3.8,
+  "text": "knowing how to protect against this. You"
+ },
+ {
+  "start": 949.08,
+  "duration": 3.8,
+  "text": "need to give more"
+ },
+ {
+  "start": 951.12,
+  "duration": 4.24,
+  "text": "weight to our wording, like to our"
+ },
+ {
+  "start": 952.88,
+  "duration": 3.88,
+  "text": "voice, rather than just outright kind of"
+ },
+ {
+  "start": 955.36,
+  "duration": 2.8,
+  "text": "like ban it.\" So, I see like even if"
+ },
+ {
+  "start": 956.76,
+  "duration": 3.88,
+  "text": "there's a 1% chance that this could"
+ },
+ {
+  "start": 958.16,
+  "duration": 4.16,
+  "text": "potentially happen, that 1% if it does"
+ },
+ {
+  "start": 960.64,
+  "duration": 3.44,
+  "text": "happen could be catastrophic for the"
+ },
+ {
+  "start": 962.32,
+  "duration": 3.76,
+  "text": "entire kind of like world in the"
+ },
+ {
+  "start": 964.08,
+  "duration": 3.76,
+  "text": "government's kind of view. Now, the"
+ },
+ {
+  "start": 966.08,
+  "duration": 3.08,
+  "text": "funny thing about this is before we"
+ },
+ {
+  "start": 967.84,
+  "duration": 3.0,
+  "text": "started recording,"
+ },
+ {
+  "start": 969.16,
+  "duration": 3.6,
+  "text": "Josh, you mentioned that like usually"
+ },
+ {
+  "start": 970.84,
+  "duration": 3.4,
+  "text": "when you have a product release that's"
+ },
+ {
+  "start": 972.76,
+  "duration": 3.32,
+  "text": "specifically software, like the"
+ },
+ {
+  "start": 974.24,
+  "duration": 4.24,
+  "text": "jailbreaks uh they come out pretty"
+ },
+ {
+  "start": 976.08,
+  "duration": 4.68,
+  "text": "quickly, right? And that happened in the"
+ },
+ {
+  "start": 978.48,
+  "duration": 4.24,
+  "text": "case of Claude Fable. Like when it got"
+ },
+ {
+  "start": 980.76,
+  "duration": 3.4,
+  "text": "released, there were one or two"
+ },
+ {
+  "start": 982.72,
+  "duration": 2.76,
+  "text": "jailbreaks. One was discovered by"
+ },
+ {
+  "start": 984.16,
+  "duration": 3.2,
+  "text": "playing the Liberator that you just"
+ },
+ {
+  "start": 985.48,
+  "duration": 3.0,
+  "text": "mentioned, but the other one was was"
+ },
+ {
+  "start": 987.36,
+  "duration": 2.72,
+  "text": "this one. And I want to give you guys an"
+ },
+ {
+  "start": 988.48,
+  "duration": 4.64,
+  "text": "idea of like this is an example of like"
+ },
+ {
+  "start": 990.08,
+  "duration": 5.84,
+  "text": "a non-universal jailbreak where you can"
+ },
+ {
+  "start": 993.12,
+  "duration": 4.76,
+  "text": "kind of like share your ideas of prompts"
+ },
+ {
+  "start": 995.92,
+  "duration": 4.24,
+  "text": "and examples of how to use a model on a"
+ },
+ {
+  "start": 997.88,
+  "duration": 5.36,
+  "text": "public forum, on a public domain, right?"
+ },
+ {
+  "start": 1000.16,
+  "duration": 4.84,
+  "text": "And what one individual realized is the"
+ },
+ {
+  "start": 1003.24,
+  "duration": 5.4,
+  "text": "way that these safeguards are set up."
+ },
+ {
+  "start": 1005.0,
+  "duration": 5.36,
+  "text": "So, Claude Fable 5 is frustrating or was"
+ },
+ {
+  "start": 1008.64,
+  "duration": 3.199,
+  "text": "frustrating to a lot of people because"
+ },
+ {
+  "start": 1010.36,
+  "duration": 3.52,
+  "text": "you couldn't ask simple questions about"
+ },
+ {
+  "start": 1011.839,
+  "duration": 4.521,
+  "text": "biology, chemistry,"
+ },
+ {
+  "start": 1013.88,
+  "duration": 4.36,
+  "text": "how a model works, or even you know, how"
+ },
+ {
+  "start": 1016.36,
+  "duration": 2.96,
+  "text": "you might want to build a model because"
+ },
+ {
+  "start": 1018.24,
+  "duration": 3.36,
+  "text": "there were strict safeguards put in"
+ },
+ {
+  "start": 1019.32,
+  "duration": 3.64,
+  "text": "place saying that you might be using"
+ },
+ {
+  "start": 1021.6,
+  "duration": 2.76,
+  "text": "this for nefarious purposes. Therefore,"
+ },
+ {
+  "start": 1022.96,
+  "duration": 3.8,
+  "text": "I'm going to redirect you to an old"
+ },
+ {
+  "start": 1024.36,
+  "duration": 3.64,
+  "text": "model Claude Opus 4.8. And that annoyed"
+ },
+ {
+  "start": 1026.76,
+  "duration": 3.04,
+  "text": "a lot of people. So, people tried to"
+ },
+ {
+  "start": 1028.0,
+  "duration": 4.48,
+  "text": "kind of circumvent that barrier. And"
+ },
+ {
+  "start": 1029.8,
+  "duration": 5.12,
+  "text": "what one person realized was there is a"
+ },
+ {
+  "start": 1032.48,
+  "duration": 5.479,
+  "text": "AI model reviewer for every single"
+ },
+ {
+  "start": 1034.92,
+  "duration": 5.519,
+  "text": "request. And you could inject malicious"
+ },
+ {
+  "start": 1037.959,
+  "duration": 4.441,
+  "text": "code or malicious prompts just by"
+ },
+ {
+  "start": 1040.439,
+  "duration": 3.0,
+  "text": "triggering that safeguard intentionally."
+ },
+ {
+  "start": 1042.4,
+  "duration": 2.64,
+  "text": "And I'm not going to walk through how"
+ },
+ {
+  "start": 1043.439,
+  "duration": 3.441,
+  "text": "this worked, but the idea is they're"
+ },
+ {
+  "start": 1045.04,
+  "duration": 2.88,
+  "text": "kind of like walk around about how all"
+ },
+ {
+  "start": 1046.88,
+  "duration": 3.08,
+  "text": "of these different exploits could"
+ },
+ {
+  "start": 1047.92,
+  "duration": 4.88,
+  "text": "potentially happen. And it ranges from"
+ },
+ {
+  "start": 1049.96,
+  "duration": 5.12,
+  "text": "like low risk and hyper-localized to"
+ },
+ {
+  "start": 1052.8,
+  "duration": 4.08,
+  "text": "high risk and like accessible to all."
+ },
+ {
+  "start": 1055.08,
+  "duration": 4.2,
+  "text": "And like at this end is where like the"
+ },
+ {
+  "start": 1056.88,
+  "duration": 3.6,
+  "text": "highest risk kind of sits. And that's"
+ },
+ {
+  "start": 1059.28,
+  "duration": 3.8,
+  "text": "how the government is treating this"
+ },
+ {
+  "start": 1060.48,
+  "duration": 3.8,
+  "text": "current jailbreak that they discovered."
+ },
+ {
+  "start": 1063.08,
+  "duration": 3.6,
+  "text": "The issue is like I want to know what"
+ },
+ {
+  "start": 1064.28,
+  "duration": 4.44,
+  "text": "this jailbreak is. I want to know what"
+ },
+ {
+  "start": 1066.68,
+  "duration": 3.48,
+  "text": "Amazon discovered. I want to know that"
+ },
+ {
+  "start": 1068.72,
+  "duration": 3.2,
+  "text": "you know, what the details of that were"
+ },
+ {
+  "start": 1070.16,
+  "duration": 3.32,
+  "text": "because if we do have information on"
+ },
+ {
+  "start": 1071.92,
+  "duration": 3.6,
+  "text": "that, we'll have an idea of where on"
+ },
+ {
+  "start": 1073.48,
+  "duration": 4.56,
+  "text": "that spectrum that I just described this"
+ },
+ {
+  "start": 1075.52,
+  "duration": 3.88,
+  "text": "sits and it'll inform whether the stance"
+ },
+ {
+  "start": 1078.04,
+  "duration": 3.4,
+  "text": "that the government took was actually"
+ },
+ {
+  "start": 1079.4,
+  "duration": 3.4,
+  "text": "valid or whether it's not at all."
+ },
+ {
+  "start": 1081.44,
+  "duration": 2.64,
+  "text": ">> Yeah, and there's some weird things"
+ },
+ {
+  "start": 1082.8,
+  "duration": 2.96,
+  "text": "going on with this this one in"
+ },
+ {
+  "start": 1084.08,
+  "duration": 3.68,
+  "text": "particular because of that history"
+ },
+ {
+  "start": 1085.76,
+  "duration": 4.6,
+  "text": "between Anthropic and the government. It"
+ },
+ {
+  "start": 1087.76,
+  "duration": 4.4,
+  "text": "seems like there is a very low tolerance"
+ },
+ {
+  "start": 1090.36,
+  "duration": 3.6,
+  "text": "and low empathy towards the company. I"
+ },
+ {
+  "start": 1092.16,
+  "duration": 4.36,
+  "text": "mean, we had um we had there was this"
+ },
+ {
+  "start": 1093.96,
+  "duration": 4.52,
+  "text": "funny post from Keith Hex at the"
+ },
+ {
+  "start": 1096.52,
+  "duration": 3.24,
+  "text": "Department of War, the person who's in"
+ },
+ {
+  "start": 1098.48,
+  "duration": 2.84,
+  "text": "charge of the Department of War actually"
+ },
+ {
+  "start": 1099.76,
+  "duration": 2.92,
+  "text": "got community noted here where he was"
+ },
+ {
+  "start": 1101.32,
+  "duration": 2.6,
+  "text": "making a comment that said 3 months ago"
+ },
+ {
+  "start": 1102.68,
+  "duration": 2.96,
+  "text": "the Department of War kicked Anthropic"
+ },
+ {
+  "start": 1103.92,
+  "duration": 3.08,
+  "text": "out of the building forever. And then"
+ },
+ {
+  "start": 1105.64,
+  "duration": 2.8,
+  "text": "the community note was saying, \"The"
+ },
+ {
+  "start": 1107.0,
+  "duration": 2.92,
+  "text": "official statement is not accurate or"
+ },
+ {
+  "start": 1108.44,
+  "duration": 3.28,
+  "text": "truthful. The Department of War didn't"
+ },
+ {
+  "start": 1109.92,
+  "duration": 3.08,
+  "text": "kick out Anthropic forever. They invited"
+ },
+ {
+  "start": 1111.72,
+  "duration": 3.24,
+  "text": "Anthropic back when they launched the"
+ },
+ {
+  "start": 1113.0,
+  "duration": 4.04,
+  "text": "Mythos model.\" And even continue to use"
+ },
+ {
+  "start": 1114.96,
+  "duration": 4.8,
+  "text": "Mythos in high-stakes military ops. So"
+ },
+ {
+  "start": 1117.04,
+  "duration": 4.36,
+  "text": "there's a lot of"
+ },
+ {
+  "start": 1119.76,
+  "duration": 3.84,
+  "text": "I don't want to say like sci-opping, but"
+ },
+ {
+  "start": 1121.4,
+  "duration": 4.08,
+  "text": "there's like a lot of social"
+ },
+ {
+  "start": 1123.6,
+  "duration": 2.96,
+  "text": "signaling that's happening that is"
+ },
+ {
+  "start": 1125.48,
+  "duration": 2.24,
+  "text": "probably getting in the way of what"
+ },
+ {
+  "start": 1126.56,
+  "duration": 2.76,
+  "text": "actually happened at the core. And I"
+ },
+ {
+  "start": 1127.72,
+  "duration": 3.64,
+  "text": "think that's something that I'm most"
+ },
+ {
+  "start": 1129.32,
+  "duration": 3.16,
+  "text": "interested in is is like what's actually"
+ },
+ {
+  "start": 1131.36,
+  "duration": 3.48,
+  "text": "going on behind the scenes that is"
+ },
+ {
+  "start": 1132.48,
+  "duration": 4.44,
+  "text": "triggering these because Anthropic as an"
+ },
+ {
+  "start": 1134.84,
+  "duration": 4.56,
+  "text": "entity has said publicly that they that"
+ },
+ {
+  "start": 1136.92,
+  "duration": 3.88,
+  "text": "the government should have the power to"
+ },
+ {
+  "start": 1139.4,
+  "duration": 4.36,
+  "text": "kind of make governmental decisions."
+ },
+ {
+  "start": 1140.8,
+  "duration": 4.32,
+  "text": "It's just through a transparent"
+ },
+ {
+  "start": 1143.76,
+  "duration": 2.56,
+  "text": "statutory process. Like something that"
+ },
+ {
+  "start": 1145.12,
+  "duration": 3.08,
+  "text": "people can follow, something that people"
+ },
+ {
+  "start": 1146.32,
+  "duration": 3.72,
+  "text": "can understand. And this seems very"
+ },
+ {
+  "start": 1148.2,
+  "duration": 2.88,
+  "text": "opaque where there's a lot of finger"
+ },
+ {
+  "start": 1150.04,
+  "duration": 3.2,
+  "text": "pointing and there's a lot of name"
+ },
+ {
+  "start": 1151.08,
+  "duration": 3.12,
+  "text": "calling. And community notes is saying"
+ },
+ {
+  "start": 1153.24,
+  "duration": 3.24,
+  "text": "like, \"Hey, this stuff that you're"
+ },
+ {
+  "start": 1154.2,
+  "duration": 3.68,
+  "text": "saying actually, it's not true and"
+ },
+ {
+  "start": 1156.48,
+  "duration": 2.96,
+  "text": "you're being a little like hyperbolic"
+ },
+ {
+  "start": 1157.88,
+  "duration": 2.96,
+  "text": "about how you address this stuff.\" And"
+ },
+ {
+  "start": 1159.44,
+  "duration": 3.68,
+  "text": "it sets this kind of dangerous precedent"
+ },
+ {
+  "start": 1160.84,
+  "duration": 4.48,
+  "text": "because we're at this point in time in"
+ },
+ {
+  "start": 1163.12,
+  "duration": 4.2,
+  "text": "which the AI labs and the federal"
+ },
+ {
+  "start": 1165.32,
+  "duration": 3.32,
+  "text": "government are like at odds with each"
+ },
+ {
+  "start": 1167.32,
+  "duration": 3.0,
+  "text": "other in a way that is is not"
+ },
+ {
+  "start": 1168.64,
+  "duration": 5.04,
+  "text": "productive. It's like the AI labs, they"
+ },
+ {
+  "start": 1170.32,
+  "duration": 4.92,
+  "text": "feel like the whiz kid child who is like"
+ },
+ {
+  "start": 1173.68,
+  "duration": 2.76,
+  "text": "in class, they're the genius, they know"
+ },
+ {
+  "start": 1175.24,
+  "duration": 3.28,
+  "text": "everything, they understand the ins and"
+ },
+ {
+  "start": 1176.44,
+  "duration": 3.72,
+  "text": "outs, and they're trying to say"
+ },
+ {
+  "start": 1178.52,
+  "duration": 5.16,
+  "text": "how they plan to deploy this in a way"
+ },
+ {
+  "start": 1180.16,
+  "duration": 4.92,
+  "text": "that is safe and is good for the public"
+ },
+ {
+  "start": 1183.68,
+  "duration": 2.68,
+  "text": "as we move forward. And then it's the"
+ },
+ {
+  "start": 1185.08,
+  "duration": 3.2,
+  "text": "government who is perhaps the teacher"
+ },
+ {
+  "start": 1186.36,
+  "duration": 3.4,
+  "text": "who has been around for a long time, has"
+ },
+ {
+  "start": 1188.28,
+  "duration": 2.84,
+  "text": "all of the authority in the room as it"
+ },
+ {
+  "start": 1189.76,
+  "duration": 3.2,
+  "text": "relates to our country or in the"
+ },
+ {
+  "start": 1191.12,
+  "duration": 2.72,
+  "text": "classroom, and they're saying, \"No, you"
+ },
+ {
+  "start": 1192.96,
+  "duration": 2.72,
+  "text": "don't understand. We've been here"
+ },
+ {
+  "start": 1193.84,
+  "duration": 3.48,
+  "text": "before. This is not how this works. I"
+ },
+ {
+  "start": 1195.68,
+  "duration": 3.04,
+  "text": "make the decisions. I'm going to tell"
+ },
+ {
+  "start": 1197.32,
+  "duration": 3.36,
+  "text": "you how this is done.\" And those two"
+ },
+ {
+  "start": 1198.72,
+  "duration": 4.04,
+  "text": "things are at odds. And the student is"
+ },
+ {
+  "start": 1200.68,
+  "duration": 4.08,
+  "text": "growing very powerful, and the"
+ },
+ {
+  "start": 1202.76,
+  "duration": 3.04,
+  "text": "government or the teacher in this case"
+ },
+ {
+  "start": 1204.76,
+  "duration": 2.88,
+  "text": "has the power and they're just"
+ },
+ {
+  "start": 1205.8,
+  "duration": 4.0,
+  "text": "continuing to sort of clash in these"
+ },
+ {
+  "start": 1207.64,
+  "duration": 4.4,
+  "text": "ways that are now harming the public."
+ },
+ {
+  "start": 1209.8,
+  "duration": 3.52,
+  "text": "Like I I love using Fable 5. It was an"
+ },
+ {
+  "start": 1212.04,
+  "duration": 3.08,
+  "text": "incredible model I used every single"
+ },
+ {
+  "start": 1213.32,
+  "duration": 3.08,
+  "text": "day. And now it's gone. And that that"
+ },
+ {
+  "start": 1215.12,
+  "duration": 2.96,
+  "text": "really sucks. That seems to be the"
+ },
+ {
+  "start": 1216.4,
+  "duration": 4.96,
+  "text": "dynamic that we're stuck in now. It's"
+ },
+ {
+  "start": 1218.08,
+  "duration": 5.2,
+  "text": "just these two ideas at odds. And our"
+ },
+ {
+  "start": 1221.36,
+  "duration": 3.52,
+  "text": "producer, Luke actually, he made this"
+ },
+ {
+  "start": 1223.28,
+  "duration": 2.48,
+  "text": "great comment earlier before we were"
+ },
+ {
+  "start": 1224.88,
+  "duration": 2.48,
+  "text": "recording that I thought was"
+ },
+ {
+  "start": 1225.76,
+  "duration": 2.96,
+  "text": "interesting. It's like, \"Well, a lot of"
+ },
+ {
+  "start": 1227.36,
+  "duration": 3.16,
+  "text": "the people in government, they're like,"
+ },
+ {
+  "start": 1228.72,
+  "duration": 4.08,
+  "text": "'Make America great again.' Like looking"
+ },
+ {
+  "start": 1230.52,
+  "duration": 4.44,
+  "text": "backwards to kind of cherry-pick the"
+ },
+ {
+  "start": 1232.8,
+  "duration": 3.88,
+  "text": "best parts of it and then getting back"
+ },
+ {
+  "start": 1234.96,
+  "duration": 3.4,
+  "text": "to that.\" And these AI labs are kind of"
+ },
+ {
+  "start": 1236.68,
+  "duration": 3.0,
+  "text": "like, \"Wait a second. Like we we"
+ },
+ {
+  "start": 1238.36,
+  "duration": 3.32,
+  "text": "actually we're doing really great work"
+ },
+ {
+  "start": 1239.68,
+  "duration": 4.6,
+  "text": "and we are we are looking to make things"
+ },
+ {
+  "start": 1241.68,
+  "duration": 4.36,
+  "text": "great in a new way.\" And it seems like"
+ },
+ {
+  "start": 1244.28,
+  "duration": 4.44,
+  "text": "those two things have been at odds with"
+ },
+ {
+  "start": 1246.04,
+  "duration": 4.04,
+  "text": "each other is kind of the the view that"
+ },
+ {
+  "start": 1248.72,
+  "duration": 2.32,
+  "text": "seems like it makes the most sense right"
+ },
+ {
+  "start": 1250.08,
+  "duration": 3.72,
+  "text": "now."
+ },
+ {
+  "start": 1251.04,
+  "duration": 4.8,
+  "text": ">> I I think fear drives a lot of it,"
+ },
+ {
+  "start": 1253.8,
+  "duration": 3.84,
+  "text": "right? You automatically default to"
+ },
+ {
+  "start": 1255.84,
+  "duration": 5.04,
+  "text": "thinking about the worst-case scenario"
+ },
+ {
+  "start": 1257.64,
+  "duration": 4.84,
+  "text": "and then chastising whoever is creating"
+ },
+ {
+  "start": 1260.88,
+  "duration": 3.2,
+  "text": "or distributing the tool that could"
+ },
+ {
+  "start": 1262.48,
+  "duration": 3.16,
+  "text": "potentially be dangerous, right? So, you"
+ },
+ {
+  "start": 1264.08,
+  "duration": 4.08,
+  "text": "kind of like slam your fist shut and you"
+ },
+ {
+  "start": 1265.64,
+  "duration": 5.24,
+  "text": "say like, \"No, we're making this crazy"
+ },
+ {
+  "start": 1268.16,
+  "duration": 5.04,
+  "text": "decision to shut it down until we can"
+ },
+ {
+  "start": 1270.88,
+  "duration": 4.32,
+  "text": "figure out what the best move is going"
+ },
+ {
+  "start": 1273.2,
+  "duration": 3.64,
+  "text": "forward.\" That being said,"
+ },
+ {
+  "start": 1275.2,
+  "duration": 3.08,
+  "text": "whether it was Anthropic that came out"
+ },
+ {
+  "start": 1276.84,
+  "duration": 3.6,
+  "text": "with this frontier model that posed"
+ },
+ {
+  "start": 1278.28,
+  "duration": 5.56,
+  "text": "itself as a threat or it was OpenAI or"
+ },
+ {
+  "start": 1280.44,
+  "duration": 5.72,
+  "text": "Google or Elon Musk's xAI, it would have"
+ },
+ {
+  "start": 1283.84,
+  "duration": 3.96,
+  "text": "inevitably happened because a big"
+ },
+ {
+  "start": 1286.16,
+  "duration": 4.56,
+  "text": "transition has happened over the last"
+ },
+ {
+  "start": 1287.8,
+  "duration": 5.04,
+  "text": "year where the attack vector isn't"
+ },
+ {
+  "start": 1290.72,
+  "duration": 4.32,
+  "text": "software code anymore. No one's Number"
+ },
+ {
+  "start": 1292.84,
+  "duration": 3.76,
+  "text": "one, no one's like writing code anymore"
+ },
+ {
+  "start": 1295.04,
+  "duration": 3.56,
+  "text": "or at least at the top level. They're"
+ },
+ {
+  "start": 1296.6,
+  "duration": 3.56,
+  "text": "using AIs to do it all for them and the"
+ },
+ {
+  "start": 1298.6,
+  "duration": 3.72,
+  "text": "AI is being used to check the code"
+ },
+ {
+  "start": 1300.16,
+  "duration": 3.68,
+  "text": "themselves. So, that means that humans"
+ },
+ {
+  "start": 1302.32,
+  "duration": 2.96,
+  "text": "themselves have less of a good"
+ },
+ {
+  "start": 1303.84,
+  "duration": 2.64,
+  "text": "understanding as to the code that is"
+ },
+ {
+  "start": 1305.28,
+  "duration": 2.6,
+  "text": "being written, less of a good"
+ },
+ {
+  "start": 1306.48,
+  "duration": 3.04,
+  "text": "understanding how the code actually"
+ },
+ {
+  "start": 1307.88,
+  "duration": 4.0,
+  "text": "works, and then less of a good"
+ },
+ {
+  "start": 1309.52,
+  "duration": 4.0,
+  "text": "understanding how the weaknesses are"
+ },
+ {
+  "start": 1311.88,
+  "duration": 3.48,
+  "text": "surfaced and exploited itself. So,"
+ },
+ {
+  "start": 1313.52,
+  "duration": 4.16,
+  "text": "you're kind of like relying more and"
+ },
+ {
+  "start": 1315.36,
+  "duration": 5.28,
+  "text": "more increasingly on an AI model. The"
+ },
+ {
+  "start": 1317.68,
+  "duration": 6.24,
+  "text": "second thing is the attack vector is no"
+ },
+ {
+  "start": 1320.64,
+  "duration": 5.48,
+  "text": "longer code specifically, it's words. We"
+ },
+ {
+  "start": 1323.92,
+  "duration": 5.0,
+  "text": "spoke about the meta exploit, I think,"
+ },
+ {
+  "start": 1326.12,
+  "duration": 4.84,
+  "text": "like 1 and 1/2 weeks ago where someone"
+ },
+ {
+  "start": 1328.92,
+  "duration": 4.04,
+  "text": "stole $8 million worth of Instagram"
+ },
+ {
+  "start": 1330.96,
+  "duration": 5.0,
+  "text": "accounts just because they sweet-talked"
+ },
+ {
+  "start": 1332.96,
+  "duration": 4.52,
+  "text": "Meta's AI assistant into giving them the"
+ },
+ {
+  "start": 1335.96,
+  "duration": 3.48,
+  "text": "keys or resetting the password and"
+ },
+ {
+  "start": 1337.48,
+  "duration": 3.64,
+  "text": "sending a setting their email as the"
+ },
+ {
+  "start": 1339.44,
+  "duration": 2.96,
+  "text": "kind of like main account owner. And"
+ },
+ {
+  "start": 1341.12,
+  "duration": 2.92,
+  "text": "they resold those accounts for like"
+ },
+ {
+  "start": 1342.4,
+  "duration": 3.2,
+  "text": "millions of dollars including Obama's"
+ },
+ {
+  "start": 1344.04,
+  "duration": 3.68,
+  "text": "White House official account. So, the"
+ },
+ {
+  "start": 1345.6,
+  "duration": 4.12,
+  "text": "point being is we are transitioning from"
+ },
+ {
+  "start": 1347.72,
+  "duration": 4.32,
+  "text": "like a world where it's like hard-coded"
+ },
+ {
+  "start": 1349.72,
+  "duration": 3.92,
+  "text": "zero and ones to a world where you can"
+ },
+ {
+  "start": 1352.04,
+  "duration": 3.44,
+  "text": "just like kind of sweet-talk an AI and"
+ },
+ {
+  "start": 1353.64,
+  "duration": 3.84,
+  "text": "kind of like coax it into figuring it"
+ },
+ {
+  "start": 1355.48,
+  "duration": 3.44,
+  "text": "out and that's like stopping. The AI"
+ },
+ {
+  "start": 1357.48,
+  "duration": 3.36,
+  "text": "models are going to keep releasing"
+ },
+ {
+  "start": 1358.92,
+  "duration": 3.52,
+  "text": "whether publicly or privately and we"
+ },
+ {
+  "start": 1360.84,
+  "duration": 3.16,
+  "text": "need to figure out a way to eventually"
+ },
+ {
+  "start": 1362.44,
+  "duration": 3.96,
+  "text": "distribute this technology because it's"
+ },
+ {
+  "start": 1364.0,
+  "duration": 4.12,
+  "text": "going to improve facets of every single"
+ },
+ {
+  "start": 1366.4,
+  "duration": 3.72,
+  "text": "industry. So, if we assume that is the"
+ },
+ {
+  "start": 1368.12,
+  "duration": 3.76,
+  "text": "case, you kind of want to see a"
+ },
+ {
+  "start": 1370.12,
+  "duration": 4.72,
+  "text": "government that takes a more proactive"
+ },
+ {
+  "start": 1371.88,
+  "duration": 4.56,
+  "text": "approach in terms of helping figure out"
+ },
+ {
+  "start": 1374.84,
+  "duration": 3.32,
+  "text": "what this framework looks like. And"
+ },
+ {
+  "start": 1376.44,
+  "duration": 3.32,
+  "text": "listen, in the government's defense,"
+ },
+ {
+  "start": 1378.16,
+  "duration": 3.04,
+  "text": "maybe that's what they're trying to do."
+ },
+ {
+  "start": 1379.76,
+  "duration": 2.52,
+  "text": "Like like you said earlier, like we"
+ },
+ {
+  "start": 1381.2,
+  "duration": 2.48,
+  "text": "don't know the discussions that are"
+ },
+ {
+  "start": 1382.28,
+  "duration": 2.92,
+  "text": "happening behind the scenes. I would"
+ },
+ {
+  "start": 1383.68,
+  "duration": 3.32,
+  "text": "love to be a fly on the wall, but we"
+ },
+ {
+  "start": 1385.2,
+  "duration": 3.52,
+  "text": "don't know. So, maybe they're trying to"
+ },
+ {
+  "start": 1387.0,
+  "duration": 4.2,
+  "text": "figure out a framework that allows them"
+ },
+ {
+  "start": 1388.72,
+  "duration": 4.56,
+  "text": "to re-release Fable 5 to everyone, or"
+ },
+ {
+  "start": 1391.2,
+  "duration": 3.28,
+  "text": "maybe they tweak a certain safeguard"
+ },
+ {
+  "start": 1393.28,
+  "duration": 2.84,
+  "text": "depending on what that jailbreak"
+ },
+ {
+  "start": 1394.48,
+  "duration": 3.2,
+  "text": "specifically is. But, the jailbreak's"
+ },
+ {
+  "start": 1396.12,
+  "duration": 3.68,
+  "text": "not going away because we haven't"
+ },
+ {
+  "start": 1397.68,
+  "duration": 3.64,
+  "text": "figured out this new wild west of how"
+ },
+ {
+  "start": 1399.8,
+  "duration": 3.24,
+  "text": "prompting works, or how to defend"
+ },
+ {
+  "start": 1401.32,
+  "duration": 4.44,
+  "text": "against a nefarious attacker that"
+ },
+ {
+  "start": 1403.04,
+  "duration": 4.0,
+  "text": "distills an account using a foreign API"
+ },
+ {
+  "start": 1405.76,
+  "duration": 2.52,
+  "text": "that gets to kind of like query"
+ },
+ {
+  "start": 1407.04,
+  "duration": 2.48,
+  "text": "Anthropic even though legally they're"
+ },
+ {
+  "start": 1408.28,
+  "duration": 3.36,
+  "text": "not able to do it. Like, Anthropic"
+ },
+ {
+  "start": 1409.52,
+  "duration": 3.36,
+  "text": "hasn't figured this out. Google, OpenAI,"
+ },
+ {
+  "start": 1411.64,
+  "duration": 3.52,
+  "text": "Anthropic have all been distillation"
+ },
+ {
+  "start": 1412.88,
+  "duration": 4.04,
+  "text": "attacked by Chinese entities, by Chinese"
+ },
+ {
+  "start": 1415.16,
+  "duration": 2.92,
+  "text": "AI labs over the last couple of months."
+ },
+ {
+  "start": 1416.92,
+  "duration": 2.84,
+  "text": "So, like, you know, how do we stop that?"
+ },
+ {
+  "start": 1418.08,
+  "duration": 3.04,
+  "text": "We haven't figured out that out just"
+ },
+ {
+  "start": 1419.76,
+  "duration": 2.84,
+  "text": "yet. And"
+ },
+ {
+  "start": 1421.12,
+  "duration": 2.84,
+  "text": "if we assume that these AI models are"
+ },
+ {
+  "start": 1422.6,
+  "duration": 3.44,
+  "text": "getting more powerful, which they are"
+ },
+ {
+  "start": 1423.96,
+  "duration": 3.68,
+  "text": "increasingly at a frequent rate every"
+ },
+ {
+  "start": 1426.04,
+  "duration": 2.96,
+  "text": "couple of months now,"
+ },
+ {
+  "start": 1427.64,
+  "duration": 2.88,
+  "text": "you need to kind of take a more"
+ },
+ {
+  "start": 1429.0,
+  "duration": 3.16,
+  "text": "proactive approach. You can't just kind"
+ },
+ {
+  "start": 1430.52,
+  "duration": 2.64,
+  "text": "of like the genie's out the bottle. You"
+ },
+ {
+  "start": 1432.16,
+  "duration": 2.68,
+  "text": "can't put it back in."
+ },
+ {
+  "start": 1433.16,
+  "duration": 3.6,
+  "text": ">> And I have to ask the question of like,"
+ },
+ {
+  "start": 1434.84,
+  "duration": 4.2,
+  "text": "what happened if this was a different AI"
+ },
+ {
+  "start": 1436.76,
+  "duration": 5.52,
+  "text": "lab? Like, Anthropic is the most"
+ },
+ {
+  "start": 1439.04,
+  "duration": 5.32,
+  "text": "safety-focused company in the world. And"
+ },
+ {
+  "start": 1442.28,
+  "duration": 3.92,
+  "text": "their entire ethos is built around"
+ },
+ {
+  "start": 1444.36,
+  "duration": 4.84,
+  "text": "safety and security. What happens if"
+ },
+ {
+  "start": 1446.2,
+  "duration": 4.68,
+  "text": "this was was OpenAI or was Gemini? Would"
+ },
+ {
+  "start": 1449.2,
+  "duration": 3.48,
+  "text": "it have been treated as seriously, or is"
+ },
+ {
+  "start": 1450.88,
+  "duration": 2.96,
+  "text": "this just a vendetta that they have?"
+ },
+ {
+  "start": 1452.68,
+  "duration": 3.04,
+  "text": "It's a It's really interesting to think"
+ },
+ {
+  "start": 1453.84,
+  "duration": 3.56,
+  "text": "about the implications if this was"
+ },
+ {
+  "start": 1455.72,
+  "duration": 3.8,
+  "text": "someone else. And And it creates this"
+ },
+ {
+  "start": 1457.4,
+  "duration": 3.64,
+  "text": "kind of like bummer of a precedent where"
+ },
+ {
+  "start": 1459.52,
+  "duration": 2.84,
+  "text": "because Anthropic went first, because"
+ },
+ {
+  "start": 1461.04,
+  "duration": 3.04,
+  "text": "they tried their best to make it safe,"
+ },
+ {
+  "start": 1462.36,
+  "duration": 3.48,
+  "text": "but they released this new frontier"
+ },
+ {
+  "start": 1464.08,
+  "duration": 3.56,
+  "text": "model, they were the one to face all the"
+ },
+ {
+  "start": 1465.84,
+  "duration": 3.4,
+  "text": "penalties. And if if OpenAI, for"
+ },
+ {
+  "start": 1467.64,
+  "duration": 3.84,
+  "text": "example, had released a Mythos class"
+ },
+ {
+  "start": 1469.24,
+  "duration": 3.64,
+  "text": "model first, would they have felt the"
+ },
+ {
+  "start": 1471.48,
+  "duration": 3.36,
+  "text": "backlash of it? And does it create this"
+ },
+ {
+  "start": 1472.88,
+  "duration": 3.8,
+  "text": "precedent where maybe you should keep"
+ },
+ {
+  "start": 1474.84,
+  "duration": 3.2,
+  "text": "the models private for longer because"
+ },
+ {
+  "start": 1476.68,
+  "duration": 2.64,
+  "text": "you don't have to deal with the public"
+ },
+ {
+  "start": 1478.04,
+  "duration": 3.44,
+  "text": "repercussions of it. You don't have to"
+ },
+ {
+  "start": 1479.32,
+  "duration": 4.16,
+  "text": "deal with not only the the backlash, but"
+ },
+ {
+  "start": 1481.48,
+  "duration": 3.32,
+  "text": "then the actual government slamming down"
+ },
+ {
+  "start": 1483.48,
+  "duration": 2.2,
+  "text": "the hammer on you,"
+ },
+ {
+  "start": 1484.8,
+  "duration": 2.84,
+  "text": "and who you're allowed to serve this"
+ },
+ {
+  "start": 1485.68,
+  "duration": 4.0,
+  "text": "model to and not. So, does this create"
+ },
+ {
+  "start": 1487.64,
+  "duration": 4.4,
+  "text": "this like slowed precedent in which AI"
+ },
+ {
+  "start": 1489.68,
+  "duration": 3.8,
+  "text": "models and AI labs are kind of"
+ },
+ {
+  "start": 1492.04,
+  "duration": 3.48,
+  "text": "incentivized to keep their models"
+ },
+ {
+  "start": 1493.48,
+  "duration": 4.2,
+  "text": "private for longer because they don't"
+ },
+ {
+  "start": 1495.52,
+  "duration": 3.56,
+  "text": "want to be the first mover. They don't"
+ },
+ {
+  "start": 1497.68,
+  "duration": 3.44,
+  "text": "want to push the frontier forward"
+ },
+ {
+  "start": 1499.08,
+  "duration": 3.8,
+  "text": "because of the backlash and downstream"
+ },
+ {
+  "start": 1501.12,
+  "duration": 3.6,
+  "text": "implications of that. And what does that"
+ },
+ {
+  "start": 1502.88,
+  "duration": 4.12,
+  "text": "mean for the industry at large? Is that"
+ },
+ {
+  "start": 1504.72,
+  "duration": 4.32,
+  "text": "going to push people towards more open"
+ },
+ {
+  "start": 1507.0,
+  "duration": 4.24,
+  "text": "source models? Are they going to want to"
+ },
+ {
+  "start": 1509.04,
+  "duration": 4.44,
+  "text": "kind of have more control because the"
+ },
+ {
+  "start": 1511.24,
+  "duration": 4.8,
+  "text": "uncertainty of these public facing"
+ },
+ {
+  "start": 1513.48,
+  "duration": 4.72,
+  "text": "closed models is there. Like, what if"
+ },
+ {
+  "start": 1516.04,
+  "duration": 5.36,
+  "text": "you build your business on the next"
+ },
+ {
+  "start": 1518.2,
+  "duration": 5.24,
+  "text": "version of Fable or Chat GPT 9.0 or"
+ },
+ {
+  "start": 1521.4,
+  "duration": 3.72,
+  "text": "something and at any given time it could"
+ },
+ {
+  "start": 1523.44,
+  "duration": 2.8,
+  "text": "be pulled out from underneath you. It's"
+ },
+ {
+  "start": 1525.12,
+  "duration": 2.84,
+  "text": "That's just like really challenging and"
+ },
+ {
+  "start": 1526.24,
+  "duration": 3.0,
+  "text": "difficult precedent that hopefully, I"
+ },
+ {
+  "start": 1527.96,
+  "duration": 2.88,
+  "text": "mean like with the Department of War"
+ },
+ {
+  "start": 1529.24,
+  "duration": 3.28,
+  "text": "Saga earlier in the year,"
+ },
+ {
+  "start": 1530.84,
+  "duration": 3.44,
+  "text": "we'll start to build a new framework in"
+ },
+ {
+  "start": 1532.52,
+  "duration": 2.76,
+  "text": "which companies can move forward to and"
+ },
+ {
+  "start": 1534.28,
+  "duration": 2.84,
+  "text": "stand on a little bit more stable"
+ },
+ {
+  "start": 1535.28,
+  "duration": 3.64,
+  "text": "ground. But for now, we're sitting in"
+ },
+ {
+  "start": 1537.12,
+  "duration": 4.32,
+  "text": "this limbo where the best model in the"
+ },
+ {
+  "start": 1538.92,
+  "duration": 4.24,
+  "text": "world is is only available for the"
+ },
+ {
+  "start": 1541.44,
+  "duration": 3.52,
+  "text": "private government and for private"
+ },
+ {
+  "start": 1543.16,
+  "duration": 3.28,
+  "text": "companies and it is not available to the"
+ },
+ {
+  "start": 1544.96,
+  "duration": 3.2,
+  "text": "public and and that's just kind of a"
+ },
+ {
+  "start": 1546.44,
+  "duration": 3.44,
+  "text": "bummer. And"
+ },
+ {
+  "start": 1548.16,
+  "duration": 3.2,
+  "text": "I hope I hope coming out of this we"
+ },
+ {
+  "start": 1549.88,
+  "duration": 2.68,
+  "text": "start to build a better understanding of"
+ },
+ {
+  "start": 1551.36,
+  "duration": 2.4,
+  "text": "where everyone stand and what's allowed"
+ },
+ {
+  "start": 1552.56,
+  "duration": 3.64,
+  "text": "and what's not."
+ },
+ {
+  "start": 1553.76,
+  "duration": 3.44,
+  "text": ">> To to draw a bit of a silver lining on"
+ },
+ {
+  "start": 1556.2,
+  "duration": 3.08,
+  "text": "this,"
+ },
+ {
+  "start": 1557.2,
+  "duration": 3.88,
+  "text": "as we round this episode up, and this"
+ },
+ {
+  "start": 1559.28,
+  "duration": 4.56,
+  "text": "might be a hot take, but"
+ },
+ {
+  "start": 1561.08,
+  "duration": 4.48,
+  "text": "I think it's ultimately good that it is"
+ },
+ {
+  "start": 1563.84,
+  "duration": 3.4,
+  "text": "happening in the way that it's happening"
+ },
+ {
+  "start": 1565.56,
+  "duration": 3.84,
+  "text": "right now because typically these"
+ },
+ {
+  "start": 1567.24,
+  "duration": 3.96,
+  "text": "conversations around potential"
+ },
+ {
+  "start": 1569.4,
+  "duration": 3.12,
+  "text": "nationalization of a government that,"
+ },
+ {
+  "start": 1571.2,
+  "duration": 3.52,
+  "text": "you know, government taking equity"
+ },
+ {
+  "start": 1572.52,
+  "duration": 4.52,
+  "text": "stakes and controlling how technology is"
+ },
+ {
+  "start": 1574.72,
+  "duration": 4.4,
+  "text": "built in their own domain"
+ },
+ {
+  "start": 1577.04,
+  "duration": 4.2,
+  "text": "uh happens behind closed doors. Like, we"
+ },
+ {
+  "start": 1579.12,
+  "duration": 4.92,
+  "text": "don't usually have a public outwards"
+ },
+ {
+  "start": 1581.24,
+  "duration": 4.84,
+  "text": "facing type situation, but you know,"
+ },
+ {
+  "start": 1584.04,
+  "duration": 4.28,
+  "text": "thankfully we have Anthropic that is not"
+ },
+ {
+  "start": 1586.08,
+  "duration": 4.64,
+  "text": "only at the frontier, but they are"
+ },
+ {
+  "start": 1588.32,
+  "duration": 4.52,
+  "text": "openly speaking about this in blog posts"
+ },
+ {
+  "start": 1590.72,
+  "duration": 3.72,
+  "text": "and commentary online and trying to keep"
+ },
+ {
+  "start": 1592.84,
+  "duration": 3.12,
+  "text": "us up to date with, you know, their"
+ },
+ {
+  "start": 1594.44,
+  "duration": 3.04,
+  "text": "different stances and how the government"
+ },
+ {
+  "start": 1595.96,
+  "duration": 4.16,
+  "text": "is responding to that. And as a result,"
+ },
+ {
+  "start": 1597.48,
+  "duration": 5.2,
+  "text": "the government has to engage publicly"
+ },
+ {
+  "start": 1600.12,
+  "duration": 4.48,
+  "text": "and and that gives the public an idea of"
+ },
+ {
+  "start": 1602.68,
+  "duration": 4.28,
+  "text": "number one, how dangerous these models"
+ },
+ {
+  "start": 1604.6,
+  "duration": 4.36,
+  "text": "are. Number two, what's being restricted"
+ },
+ {
+  "start": 1606.96,
+  "duration": 4.32,
+  "text": "and prevented for them. And then number"
+ },
+ {
+  "start": 1608.96,
+  "duration": 4.52,
+  "text": "three, how how might shape a framework"
+ },
+ {
+  "start": 1611.28,
+  "duration": 3.4,
+  "text": "of interacting with future more powerful"
+ },
+ {
+  "start": 1613.48,
+  "duration": 3.52,
+  "text": "AI models. I don't think the debate or"
+ },
+ {
+  "start": 1614.68,
+  "duration": 4.32,
+  "text": "question is really about Fable 5 at all"
+ },
+ {
+  "start": 1617.0,
+  "duration": 3.6,
+  "text": "at this point. It's about, you know, the"
+ },
+ {
+  "start": 1619.0,
+  "duration": 2.76,
+  "text": "future powerful AI models that we"
+ },
+ {
+  "start": 1620.6,
+  "duration": 3.36,
+  "text": "haven't created just yet that are"
+ },
+ {
+  "start": 1621.76,
+  "duration": 4.16,
+  "text": "currently uh undergoing training. You"
+ },
+ {
+  "start": 1623.96,
+  "duration": 3.76,
+  "text": "know, who gets access to that? Uh how is"
+ },
+ {
+  "start": 1625.92,
+  "duration": 3.84,
+  "text": "it determined? Is it by race, creed,"
+ },
+ {
+  "start": 1627.72,
+  "duration": 3.56,
+  "text": "nationality, income bracket? Like, what"
+ },
+ {
+  "start": 1629.76,
+  "duration": 3.6,
+  "text": "does that look like? And starting to"
+ },
+ {
+  "start": 1631.28,
+  "duration": 4.88,
+  "text": "have those discussions is now, right"
+ },
+ {
+  "start": 1633.36,
+  "duration": 4.84,
+  "text": "now, is net net very good for us. And I"
+ },
+ {
+  "start": 1636.16,
+  "duration": 3.96,
+  "text": "think that uh you know, if it wasn't"
+ },
+ {
+  "start": 1638.2,
+  "duration": 4.88,
+  "text": "Anthropic, it'll also maybe happening"
+ },
+ {
+  "start": 1640.12,
+  "duration": 4.72,
+  "text": "with OpenAI or Google. And I hope we"
+ },
+ {
+  "start": 1643.08,
+  "duration": 3.76,
+  "text": "start to see more of these happen uh"
+ },
+ {
+  "start": 1644.84,
+  "duration": 3.48,
+  "text": "between government and AI labs because I"
+ },
+ {
+  "start": 1646.84,
+  "duration": 3.04,
+  "text": "think the public forum of discussion is"
+ },
+ {
+  "start": 1648.32,
+  "duration": 2.68,
+  "text": "very important here."
+ },
+ {
+  "start": 1649.88,
+  "duration": 3.16,
+  "text": ">> Yeah, we're very much witnessing"
+ },
+ {
+  "start": 1651.0,
+  "duration": 3.48,
+  "text": "history. This is another week in which"
+ },
+ {
+  "start": 1653.04,
+  "duration": 2.92,
+  "text": "um we're going to establish new"
+ },
+ {
+  "start": 1654.48,
+  "duration": 3.0,
+  "text": "precedents for how things move forward"
+ },
+ {
+  "start": 1655.96,
+  "duration": 3.12,
+  "text": "in the world of AI. So, it feels like"
+ },
+ {
+  "start": 1657.48,
+  "duration": 2.92,
+  "text": "every week there is something. There's"
+ },
+ {
+  "start": 1659.08,
+  "duration": 3.44,
+  "text": "something huge that happens that is"
+ },
+ {
+  "start": 1660.4,
+  "duration": 4.76,
+  "text": "changing, that is like creating history"
+ },
+ {
+  "start": 1662.52,
+  "duration": 4.36,
+  "text": "or altering it, and this is no different"
+ },
+ {
+  "start": 1665.16,
+  "duration": 3.76,
+  "text": "than that. So, that's the update. If"
+ },
+ {
+  "start": 1666.88,
+  "duration": 3.8,
+  "text": "you're watching this, um you currently"
+ },
+ {
+  "start": 1668.92,
+  "duration": 3.24,
+  "text": "can't use Fable. Hopefully, that changes"
+ },
+ {
+  "start": 1670.68,
+  "duration": 3.12,
+  "text": "soon. Hopefully, we establish some new"
+ },
+ {
+  "start": 1672.16,
+  "duration": 3.4,
+  "text": "precedents. But, yeah, it's it's a"
+ },
+ {
+  "start": 1673.8,
+  "duration": 3.32,
+  "text": "really interesting story that is still"
+ },
+ {
+  "start": 1675.56,
+  "duration": 2.76,
+  "text": "ongoing and evolving. So, as we get"
+ },
+ {
+  "start": 1677.12,
+  "duration": 2.76,
+  "text": "updates, we will continue to share them"
+ },
+ {
+  "start": 1678.32,
+  "duration": 3.64,
+  "text": "on the show. But, I think that's the"
+ },
+ {
+  "start": 1679.88,
+  "duration": 3.76,
+  "text": "update for today. E guys, anything else"
+ },
+ {
+  "start": 1681.96,
+  "duration": 3.12,
+  "text": "that you wanted to add or that we missed"
+ },
+ {
+  "start": 1683.64,
+  "duration": 3.52,
+  "text": "or that's noteworthy?"
+ },
+ {
+  "start": 1685.08,
+  "duration": 3.84,
+  "text": ">> No, but I do have a prompt. Now, it's"
+ },
+ {
+  "start": 1687.16,
+  "duration": 3.24,
+  "text": "funny, typically the prompt for every"
+ },
+ {
+  "start": 1688.92,
+  "duration": 2.92,
+  "text": "episode is, \"Hey, we have this new"
+ },
+ {
+  "start": 1690.4,
+  "duration": 3.36,
+  "text": "feature, this new model. Like, tell us"
+ },
+ {
+  "start": 1691.84,
+  "duration": 3.96,
+  "text": "what you're using it for.\" Uh I want you"
+ },
+ {
+  "start": 1693.76,
+  "duration": 3.72,
+  "text": "to tell us what you miss from Cloud"
+ },
+ {
+  "start": 1695.8,
+  "duration": 3.88,
+  "text": "Fable. For those of you who had access"
+ },
+ {
+  "start": 1697.48,
+  "duration": 3.76,
+  "text": "to it, um who were using it, um what do"
+ },
+ {
+  "start": 1699.68,
+  "duration": 3.48,
+  "text": "you miss the most? What's the the"
+ },
+ {
+  "start": 1701.24,
+  "duration": 3.92,
+  "text": "difference that you're noticing more now"
+ },
+ {
+  "start": 1703.16,
+  "duration": 3.84,
+  "text": "that you're using an older model, 4.8?"
+ },
+ {
+  "start": 1705.16,
+  "duration": 4.12,
+  "text": "Like, you know, where's that gap? Like,"
+ },
+ {
+  "start": 1707.0,
+  "duration": 3.68,
+  "text": "kind of tell us in the comments or DM us"
+ },
+ {
+  "start": 1709.28,
+  "duration": 3.52,
+  "text": "or whatever that might be. Tell us, you"
+ },
+ {
+  "start": 1710.68,
+  "duration": 4.56,
+  "text": "know, what you were using Fable 5 for"
+ },
+ {
+  "start": 1712.8,
+  "duration": 4.68,
+  "text": "and why like this this gap, this"
+ },
+ {
+  "start": 1715.24,
+  "duration": 3.4,
+  "text": "restriction is kind of uh bad for you."
+ },
+ {
+  "start": 1717.48,
+  "duration": 3.36,
+  "text": "Or maybe it's useful for you. Maybe you"
+ },
+ {
+  "start": 1718.64,
+  "duration": 3.84,
+  "text": "realize Opus 4.8 is actually a better"
+ },
+ {
+  "start": 1720.84,
+  "duration": 3.24,
+  "text": "model in many ways and that you don't"
+ },
+ {
+  "start": 1722.48,
+  "duration": 3.6,
+  "text": "really need the frontier model. That"
+ },
+ {
+  "start": 1724.08,
+  "duration": 3.52,
+  "text": "might be a hot take. But, let us know uh"
+ },
+ {
+  "start": 1726.08,
+  "duration": 4.12,
+  "text": "in the comments. But, aside from that,"
+ },
+ {
+  "start": 1727.6,
+  "duration": 4.44,
+  "text": "um thank you so much for listening. Um"
+ },
+ {
+  "start": 1730.2,
+  "duration": 3.56,
+  "text": "For those of you out there listening to"
+ },
+ {
+  "start": 1732.04,
+  "duration": 3.24,
+  "text": "this right now who aren't subscribed or"
+ },
+ {
+  "start": 1733.76,
+  "duration": 3.32,
+  "text": "haven't left us a comment, please do so."
+ },
+ {
+  "start": 1735.28,
+  "duration": 3.72,
+  "text": "We get hundreds of comments on every"
+ },
+ {
+  "start": 1737.08,
+  "duration": 3.6,
+  "text": "single episode. We read every single one"
+ },
+ {
+  "start": 1739.0,
+  "duration": 3.16,
+  "text": "of them. Maybe Justin and I reply to"
+ },
+ {
+  "start": 1740.68,
+  "duration": 2.6,
+  "text": "every one one of them. I don't know. You"
+ },
+ {
+  "start": 1742.16,
+  "duration": 2.88,
+  "text": "need to find out. You maybe you need to"
+ },
+ {
+  "start": 1743.28,
+  "duration": 3.64,
+  "text": "post a reply. And if you haven't rated"
+ },
+ {
+  "start": 1745.04,
+  "duration": 3.28,
+  "text": "us on Spotify or Apple Music or wherever"
+ },
+ {
+  "start": 1746.92,
+  "duration": 3.0,
+  "text": "you listen to us, please do. Give us a"
+ },
+ {
+  "start": 1748.32,
+  "duration": 4.2,
+  "text": "five-star rating. It helps us out"
+ },
+ {
+  "start": 1749.92,
+  "duration": 4.4,
+  "text": "massively. And aside from that, we will"
+ },
+ {
+  "start": 1752.52,
+  "duration": 3.555,
+  "text": "see you on the next one."
+ },
+ {
+  "start": 1754.32,
+  "duration": 3.775,
+  "text": ">> Awesome. See you guys tomorrow."
+ },
+ {
+  "start": 1756.075,
+  "duration": 2.02,
+  "text": ">> [music]"
+ },
+ {
+  "start": 1760.66,
+  "duration": 2.02,
+  "text": "[music]"
+ }
+]

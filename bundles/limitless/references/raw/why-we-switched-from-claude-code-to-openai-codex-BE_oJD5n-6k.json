@@ -1,0 +1,4972 @@
+[
+ {
+  "start": 0.0,
+  "duration": 3.68,
+  "text": "A few months ago, we told you to use"
+ },
+ {
+  "start": 1.72,
+  "duration": 3.36,
+  "text": "Claude. Now, we're telling you to switch"
+ },
+ {
+  "start": 3.68,
+  "duration": 3.04,
+  "text": "back because for those of you who aren't"
+ },
+ {
+  "start": 5.08,
+  "duration": 3.2,
+  "text": "familiar, well, over Christmas break,"
+ },
+ {
+  "start": 6.72,
+  "duration": 3.08,
+  "text": "there was a major vibe shift where AI"
+ },
+ {
+  "start": 8.28,
+  "duration": 3.52,
+  "text": "coding went from this like fun tool to"
+ },
+ {
+  "start": 9.8,
+  "duration": 3.32,
+  "text": "things that developers actually use when"
+ },
+ {
+  "start": 11.8,
+  "duration": 2.52,
+  "text": "they're shipping code. And even if"
+ },
+ {
+  "start": 13.12,
+  "duration": 2.96,
+  "text": "you're not a developer, the amount of"
+ },
+ {
+  "start": 14.32,
+  "duration": 3.36,
+  "text": "use cases and applications that were"
+ },
+ {
+  "start": 16.08,
+  "duration": 3.52,
+  "text": "created around that time were really"
+ },
+ {
+  "start": 17.68,
+  "duration": 3.2,
+  "text": "strong. And since then, Anthropic has"
+ },
+ {
+  "start": 19.6,
+  "duration": 2.84,
+  "text": "gone on this generational run of"
+ },
+ {
+  "start": 20.88,
+  "duration": 3.0,
+  "text": "shipping these incredible products"
+ },
+ {
+  "start": 22.44,
+  "duration": 2.96,
+  "text": "seemingly every single day that has"
+ },
+ {
+  "start": 23.88,
+  "duration": 3.76,
+  "text": "turned Claude Code into this"
+ },
+ {
+  "start": 25.4,
+  "duration": 4.2,
+  "text": "supercharged super app that is the place"
+ },
+ {
+  "start": 27.64,
+  "duration": 3.8,
+  "text": "that Ejas, I know you've gone to, I've"
+ },
+ {
+  "start": 29.6,
+  "duration": 4.32,
+  "text": "gone there too in order to get all of"
+ },
+ {
+  "start": 31.44,
+  "duration": 4.68,
+  "text": "our AI progress done. Any work that we"
+ },
+ {
+  "start": 33.92,
+  "duration": 3.72,
+  "text": "have, we've gone to Claude Code. Now,"
+ },
+ {
+  "start": 36.12,
+  "duration": 2.8,
+  "text": "OpenAI has woken up and over the last"
+ },
+ {
+  "start": 37.64,
+  "duration": 3.52,
+  "text": "few weeks, Codex has shipped more"
+ },
+ {
+  "start": 38.92,
+  "duration": 4.2,
+  "text": "features than most companies ship in a"
+ },
+ {
+  "start": 41.16,
+  "duration": 3.12,
+  "text": "year and I bet, I guarantee that you"
+ },
+ {
+  "start": 43.12,
+  "duration": 2.36,
+  "text": "haven't heard of some of these features"
+ },
+ {
+  "start": 44.28,
+  "duration": 2.96,
+  "text": "that we're going to talk about in this"
+ },
+ {
+  "start": 45.48,
+  "duration": 3.44,
+  "text": "episode. The pendulum has fully swung"
+ },
+ {
+  "start": 47.24,
+  "duration": 3.72,
+  "text": "back, or at least I believe because I'm"
+ },
+ {
+  "start": 48.92,
+  "duration": 3.52,
+  "text": "totally Codex pilled. In this episode,"
+ },
+ {
+  "start": 50.96,
+  "duration": 3.36,
+  "text": "we're going to kind of walk through the"
+ },
+ {
+  "start": 52.44,
+  "duration": 2.96,
+  "text": "differences between these two and why"
+ },
+ {
+  "start": 54.32,
+  "duration": 2.92,
+  "text": "the model that you're using today"
+ },
+ {
+  "start": 55.4,
+  "duration": 3.48,
+  "text": "probably won't be the model you're using"
+ },
+ {
+  "start": 57.24,
+  "duration": 3.12,
+  "text": "tomorrow. And I don't think we're going"
+ },
+ {
+  "start": 58.88,
+  "duration": 4.08,
+  "text": "to convince you, but maybe we could show"
+ },
+ {
+  "start": 60.36,
+  "duration": 4.28,
+  "text": "you why you might want to consider using"
+ },
+ {
+  "start": 62.96,
+  "duration": 3.2,
+  "text": "something else here. I just want to talk"
+ },
+ {
+  "start": 64.64,
+  "duration": 3.36,
+  "text": "through some of the crazy stats here"
+ },
+ {
+  "start": 66.16,
+  "duration": 3.52,
+  "text": "because the script has genuinely"
+ },
+ {
+  "start": 68.0,
+  "duration": 3.88,
+  "text": "flipped. A few months ago, Claude Code"
+ },
+ {
+  "start": 69.68,
+  "duration": 4.36,
+  "text": "was anything everyone could talk about"
+ },
+ {
+  "start": 71.88,
+  "duration": 3.72,
+  "text": "and every software engineer was using"
+ },
+ {
+  "start": 74.04,
+  "duration": 4.32,
+  "text": "Claude Code. Every enterprise was"
+ },
+ {
+  "start": 75.6,
+  "duration": 3.68,
+  "text": "installing it. It was crazy. But just"
+ },
+ {
+  "start": 78.36,
+  "duration": 3.44,
+  "text": "over the last couple of weeks,"
+ },
+ {
+  "start": 79.28,
+  "duration": 4.96,
+  "text": "specifically by the end of April,"
+ },
+ {
+  "start": 81.8,
+  "duration": 4.68,
+  "text": "ChatGPT 5.5 was released and that was"
+ },
+ {
+  "start": 84.24,
+  "duration": 4.36,
+  "text": "plugged into the coding AI model. It's"
+ },
+ {
+  "start": 86.48,
+  "duration": 3.76,
+  "text": "all one in the same and OpenAI went on"
+ },
+ {
+  "start": 88.6,
+  "duration": 3.56,
+  "text": "this code red run where they focused on"
+ },
+ {
+  "start": 90.24,
+  "duration": 4.6,
+  "text": "nothing but building the best coding AI"
+ },
+ {
+  "start": 92.16,
+  "duration": 4.8,
+  "text": "model and the best LLM. And the numbers"
+ },
+ {
+  "start": 94.84,
+  "duration": 4.48,
+  "text": "show that it's worked. Over the last"
+ },
+ {
+  "start": 96.96,
+  "duration": 5.4,
+  "text": "week, Codex has been downloaded over or"
+ },
+ {
+  "start": 99.32,
+  "duration": 6.12,
+  "text": "installed over 46 million times. Claude"
+ },
+ {
+  "start": 102.36,
+  "duration": 4.68,
+  "text": "Code, under 500,000 times. Now, that is"
+ },
+ {
+  "start": 105.44,
+  "duration": 3.88,
+  "text": "crazy to say because if you look at the"
+ },
+ {
+  "start": 107.04,
+  "duration": 4.2,
+  "text": "historical data, Claude Code downloads"
+ },
+ {
+  "start": 109.32,
+  "duration": 3.72,
+  "text": "and installs has absolutely dwarfed"
+ },
+ {
+  "start": 111.24,
+  "duration": 4.56,
+  "text": "Codex, but something changed over the"
+ },
+ {
+  "start": 113.04,
+  "duration": 5.4,
+  "text": "last couple of weeks. That something was"
+ },
+ {
+  "start": 115.8,
+  "duration": 3.96,
+  "text": "OpenAI putting out just a better model."
+ },
+ {
+  "start": 118.44,
+  "duration": 3.6,
+  "text": "You mentioned that you were Codex pal,"
+ },
+ {
+  "start": 119.76,
+  "duration": 4.6,
+  "text": "Josh. I think so am I. I've spent the"
+ },
+ {
+  "start": 122.04,
+  "duration": 4.0,
+  "text": "last couple of days playing around with"
+ },
+ {
+  "start": 124.36,
+  "duration": 3.48,
+  "text": "Codex. This morning we prepped a bunch"
+ },
+ {
+  "start": 126.04,
+  "duration": 4.439,
+  "text": "of really cool demos and it is just"
+ },
+ {
+  "start": 127.84,
+  "duration": 4.0,
+  "text": "completely flipped script. But it's one"
+ },
+ {
+  "start": 130.479,
+  "duration": 3.041,
+  "text": "thing saying it, it's another thing"
+ },
+ {
+  "start": 131.84,
+  "duration": 3.84,
+  "text": "actually showing the direct comparison."
+ },
+ {
+  "start": 133.52,
+  "duration": 4.2,
+  "text": "So we created this visual artifact to"
+ },
+ {
+  "start": 135.68,
+  "duration": 4.08,
+  "text": "kind of give you the scoreboard and you"
+ },
+ {
+  "start": 137.72,
+  "duration": 4.68,
+  "text": "can see it at the top here. It's open AI"
+ },
+ {
+  "start": 139.76,
+  "duration": 5.12,
+  "text": "Codex at 11 and Anthropic Claude at two,"
+ },
+ {
+  "start": 142.4,
+  "duration": 6.44,
+  "text": "but let me explain why. Okay, so number"
+ },
+ {
+  "start": 144.88,
+  "duration": 6.079,
+  "text": "one, computer use. Codex and Claude code"
+ },
+ {
+  "start": 148.84,
+  "duration": 3.76,
+  "text": "can use your computer. It can take over"
+ },
+ {
+  "start": 150.959,
+  "duration": 3.961,
+  "text": "your desktop and it can like move your"
+ },
+ {
+  "start": 152.6,
+  "duration": 4.24,
+  "text": "cursor around. Now Claude pioneered it."
+ },
+ {
+  "start": 154.92,
+  "duration": 4.2,
+  "text": "They were the first ones there, but it"
+ },
+ {
+  "start": 156.84,
+  "duration": 3.68,
+  "text": "was super slow. It kind of runs into a"
+ },
+ {
+  "start": 159.12,
+  "duration": 3.48,
+  "text": "bunch of obstacles and you have to kind"
+ },
+ {
+  "start": 160.52,
+  "duration": 4.36,
+  "text": "of like handhold it and approve it to do"
+ },
+ {
+  "start": 162.6,
+  "duration": 4.16,
+  "text": "a bunch of different things. Codex is"
+ },
+ {
+  "start": 164.88,
+  "duration": 3.56,
+  "text": "not only quicker than me, it's quicker"
+ },
+ {
+  "start": 166.76,
+  "duration": 3.48,
+  "text": "than the average person. In fact, I can"
+ },
+ {
+  "start": 168.44,
+  "duration": 3.72,
+  "text": "actually see the cursor move around so"
+ },
+ {
+  "start": 170.24,
+  "duration": 3.8,
+  "text": "quickly and it's like using a computer,"
+ },
+ {
+  "start": 172.16,
+  "duration": 4.6,
+  "text": "but it's a superhuman and it can run"
+ },
+ {
+  "start": 174.04,
+  "duration": 5.68,
+  "text": "pretty much 24/7 at this point. Um long"
+ },
+ {
+  "start": 176.76,
+  "duration": 5.44,
+  "text": "horizon autonomy. Codex can work for"
+ },
+ {
+  "start": 179.72,
+  "duration": 4.88,
+  "text": "longer in a much more intelligent manner"
+ },
+ {
+  "start": 182.2,
+  "duration": 4.2,
+  "text": "versus Claude code, which is again crazy"
+ },
+ {
+  "start": 184.6,
+  "duration": 3.68,
+  "text": "to say because literally a month ago it"
+ },
+ {
+  "start": 186.4,
+  "duration": 4.28,
+  "text": "was the inverse of this. Claude right"
+ },
+ {
+  "start": 188.28,
+  "duration": 4.8,
+  "text": "now can run for a decent number of times"
+ },
+ {
+  "start": 190.68,
+  "duration": 4.4,
+  "text": "or amount of time, but not as long as"
+ },
+ {
+  "start": 193.08,
+  "duration": 4.0,
+  "text": "Codex can. And then the last two that I"
+ },
+ {
+  "start": 195.08,
+  "duration": 4.52,
+  "text": "want to talk about here is browser use."
+ },
+ {
+  "start": 197.08,
+  "duration": 4.64,
+  "text": "So um Codex can take over your browser."
+ },
+ {
+  "start": 199.6,
+  "duration": 3.84,
+  "text": "It can do um a lot more intentional"
+ },
+ {
+  "start": 201.72,
+  "duration": 3.44,
+  "text": "things. It understands what it's looking"
+ },
+ {
+  "start": 203.44,
+  "duration": 3.44,
+  "text": "at very importantly. Previously it could"
+ },
+ {
+  "start": 205.16,
+  "duration": 4.359,
+  "text": "not do that. Claude can do the same, but"
+ },
+ {
+  "start": 206.88,
+  "duration": 5.56,
+  "text": "not as intelligently. And then finally,"
+ },
+ {
+  "start": 209.519,
+  "duration": 5.281,
+  "text": "chat GPT images 2.0 got released. What"
+ },
+ {
+  "start": 212.44,
+  "duration": 4.24,
+  "text": "was it? Like two weeks ago now? Um and"
+ },
+ {
+  "start": 214.8,
+  "duration": 4.8,
+  "text": "it is Yeah, it's the image generation"
+ },
+ {
+  "start": 216.68,
+  "duration": 4.8,
+  "text": "model from open AI and it is absolutely"
+ },
+ {
+  "start": 219.6,
+  "duration": 5.04,
+  "text": "astounding. In fact, it beat all the"
+ },
+ {
+  "start": 221.48,
+  "duration": 3.72,
+  "text": "other uh predecessors including Google's"
+ },
+ {
+  "start": 224.64,
+  "duration": 3.72,
+  "text": "um"
+ },
+ {
+  "start": 225.2,
+  "duration": 5.12,
+  "text": "what is it? Nano banana uh 2.0 pro, uh"
+ },
+ {
+  "start": 228.36,
+  "duration": 3.84,
+  "text": "which previously held the lead. It it"
+ },
+ {
+  "start": 230.32,
+  "duration": 3.4,
+  "text": "beat it across every single benchmark."
+ },
+ {
+  "start": 232.2,
+  "duration": 3.76,
+  "text": "Anthropic on the other hand doesn't even"
+ },
+ {
+  "start": 233.72,
+  "duration": 4.08,
+  "text": "have an image gen model. So,"
+ },
+ {
+  "start": 235.96,
+  "duration": 3.48,
+  "text": "it so far it's crushing."
+ },
+ {
+  "start": 237.8,
+  "duration": 3.2,
+  "text": ">> Yeah, I think a lot of the best is now"
+ },
+ {
+  "start": 239.44,
+  "duration": 3.48,
+  "text": "bundled into Codex. The image gen for"
+ },
+ {
+  "start": 241.0,
+  "duration": 3.56,
+  "text": "anyone who uses any sort of visual work"
+ },
+ {
+  "start": 242.92,
+  "duration": 3.76,
+  "text": "is unbelievable and being able to use"
+ },
+ {
+  "start": 244.56,
+  "duration": 3.84,
+  "text": "that directly in your software is"
+ },
+ {
+  "start": 246.68,
+  "duration": 3.68,
+  "text": "awesome. One thing that you mentioned is"
+ },
+ {
+  "start": 248.4,
+  "duration": 3.76,
+  "text": "the long horizon autonomy. I think that"
+ },
+ {
+  "start": 250.36,
+  "duration": 4.36,
+  "text": "needs a double clicking on because it's"
+ },
+ {
+  "start": 252.16,
+  "duration": 3.56,
+  "text": "really impressive how well it works."
+ },
+ {
+  "start": 254.72,
+  "duration": 2.44,
+  "text": "Traditionally there's been this thing"
+ },
+ {
+  "start": 255.72,
+  "duration": 2.68,
+  "text": "called a Ralph loop that we use. It's"
+ },
+ {
+  "start": 257.16,
+  "duration": 3.68,
+  "text": "actually named after the character from"
+ },
+ {
+  "start": 258.4,
+  "duration": 4.76,
+  "text": "The Simpsons who's very persistent and"
+ },
+ {
+  "start": 260.84,
+  "duration": 4.56,
+  "text": "it's basically a planning mode where you"
+ },
+ {
+  "start": 263.16,
+  "duration": 3.68,
+  "text": "give the AI a goal and it will continue"
+ },
+ {
+  "start": 265.4,
+  "duration": 2.92,
+  "text": "to iterate towards that goal until it"
+ },
+ {
+  "start": 266.84,
+  "duration": 4.0,
+  "text": "accomplishes it. So, like let's say you"
+ },
+ {
+  "start": 268.32,
+  "duration": 4.08,
+  "text": "want to build a Lego car or something"
+ },
+ {
+  "start": 270.84,
+  "duration": 3.16,
+  "text": "and you give it the exact parameters, it"
+ },
+ {
+  "start": 272.4,
+  "duration": 2.92,
+  "text": "will go and go and go until it solves"
+ },
+ {
+  "start": 274.0,
+  "duration": 3.08,
+  "text": "that problem and gives you exactly what"
+ },
+ {
+  "start": 275.32,
+  "duration": 4.08,
+  "text": "you want in a way that other AI models"
+ },
+ {
+  "start": 277.08,
+  "duration": 3.72,
+  "text": "haven't. Codex did that and this is the"
+ },
+ {
+  "start": 279.4,
+  "duration": 3.56,
+  "text": "only native implementation that you can"
+ },
+ {
+  "start": 280.8,
+  "duration": 4.119,
+  "text": "get of this long horizon thinking where"
+ },
+ {
+  "start": 282.96,
+  "duration": 3.28,
+  "text": "it actually will go for days on end."
+ },
+ {
+  "start": 284.919,
+  "duration": 3.401,
+  "text": "I've seen screenshots of some thinking"
+ },
+ {
+  "start": 286.24,
+  "duration": 3.04,
+  "text": "for as long as 36 hours to accomplish"
+ },
+ {
+  "start": 288.32,
+  "duration": 3.2,
+  "text": "the goal. So, if you have really"
+ },
+ {
+  "start": 289.28,
+  "duration": 3.6,
+  "text": "difficult tasks, Codex is going to be"
+ },
+ {
+  "start": 291.52,
+  "duration": 2.48,
+  "text": "really good at solving those. Now,"
+ },
+ {
+  "start": 292.88,
+  "duration": 2.52,
+  "text": "continuing to scroll down there was"
+ },
+ {
+  "start": 294.0,
+  "duration": 3.84,
+  "text": "another feature that was just released"
+ },
+ {
+  "start": 295.4,
+  "duration": 4.12,
+  "text": "this week called auto review and a huge"
+ },
+ {
+  "start": 297.84,
+  "duration": 3.28,
+  "text": "pain in the ass for people who are"
+ },
+ {
+  "start": 299.52,
+  "duration": 3.68,
+  "text": "creating code for working on complex"
+ },
+ {
+  "start": 301.12,
+  "duration": 3.52,
+  "text": "projects, whatever it may be, is you're"
+ },
+ {
+  "start": 303.2,
+  "duration": 3.48,
+  "text": "constantly having to sit there and"
+ },
+ {
+  "start": 304.64,
+  "duration": 3.16,
+  "text": "approve things because the permission"
+ },
+ {
+  "start": 306.68,
+  "duration": 2.16,
+  "text": "system's a little finicky, right? You"
+ },
+ {
+  "start": 307.8,
+  "duration": 3.28,
+  "text": "don't want to give it full access to"
+ },
+ {
+  "start": 308.84,
+  "duration": 3.56,
+  "text": "your computer, but you also don't want"
+ },
+ {
+  "start": 311.08,
+  "duration": 2.6,
+  "text": "to sit there and approving every time it"
+ },
+ {
+  "start": 312.4,
+  "duration": 3.48,
+  "text": "wants to use Chrome or every time it"
+ },
+ {
+  "start": 313.68,
+  "duration": 3.6,
+  "text": "wanted to access your file. So, Codex"
+ },
+ {
+  "start": 315.88,
+  "duration": 2.84,
+  "text": "created auto review and they rolled it"
+ },
+ {
+  "start": 317.28,
+  "duration": 3.52,
+  "text": "out last week where"
+ },
+ {
+  "start": 318.72,
+  "duration": 4.32,
+  "text": "the agent is kind of smart. It knows"
+ },
+ {
+  "start": 320.8,
+  "duration": 4.48,
+  "text": "which things are going to possibly be"
+ },
+ {
+  "start": 323.04,
+  "duration": 3.72,
+  "text": "systemic existential threats and which"
+ },
+ {
+  "start": 325.28,
+  "duration": 2.88,
+  "text": "approvals aren't and it will just"
+ },
+ {
+  "start": 326.76,
+  "duration": 2.84,
+  "text": "automatically approve all the things"
+ },
+ {
+  "start": 328.16,
+  "duration": 3.4,
+  "text": "that aren't going to get you in a lot of"
+ },
+ {
+  "start": 329.6,
+  "duration": 3.04,
+  "text": "trouble. It creates a much easier user"
+ },
+ {
+  "start": 331.56,
+  "duration": 2.44,
+  "text": "interface where you can just kind of"
+ },
+ {
+  "start": 332.64,
+  "duration": 3.84,
+  "text": "walk away from the computer for a little"
+ },
+ {
+  "start": 334.0,
+  "duration": 4.36,
+  "text": "while and come back and things get done."
+ },
+ {
+  "start": 336.48,
+  "duration": 3.68,
+  "text": "Uh memory and context is pretty strong."
+ },
+ {
+  "start": 338.36,
+  "duration": 3.36,
+  "text": "I'd say the one thing and we haven't"
+ },
+ {
+  "start": 340.16,
+  "duration": 3.36,
+  "text": "mentioned many Claude winners. The place"
+ },
+ {
+  "start": 341.72,
+  "duration": 3.24,
+  "text": "where Claude wins currently is on their"
+ },
+ {
+  "start": 343.52,
+  "duration": 3.32,
+  "text": "open claw capability, funny enough,"
+ },
+ {
+  "start": 344.96,
+  "duration": 4.48,
+  "text": "because OpenAI bought open claw. But"
+ },
+ {
+  "start": 346.84,
+  "duration": 4.6,
+  "text": "Dispatch is the mobile app feature for"
+ },
+ {
+  "start": 349.44,
+  "duration": 4.0,
+  "text": "Claude in which you can actually engage"
+ },
+ {
+  "start": 351.44,
+  "duration": 3.68,
+  "text": "with Claude code remotely. That doesn't"
+ },
+ {
+  "start": 353.44,
+  "duration": 3.32,
+  "text": "currently exist on Codex, and while the"
+ },
+ {
+  "start": 355.12,
+  "duration": 3.48,
+  "text": "team has promised to ship that, you"
+ },
+ {
+  "start": 356.76,
+  "duration": 3.76,
+  "text": "don't actually have that currently"
+ },
+ {
+  "start": 358.6,
+  "duration": 3.6,
+  "text": "today. Claude has that. Also, in terms"
+ },
+ {
+  "start": 360.52,
+  "duration": 3.32,
+  "text": "of the personality and UI, Claude is"
+ },
+ {
+  "start": 362.2,
+  "duration": 3.12,
+  "text": "just so much better. I think we're going"
+ },
+ {
+  "start": 363.84,
+  "duration": 4.0,
+  "text": "to get into our our personal takes, but"
+ },
+ {
+  "start": 365.32,
+  "duration": 4.64,
+  "text": "whenever you're using an LLM versus an"
+ },
+ {
+  "start": 367.84,
+  "duration": 4.2,
+  "text": "actual tool set or a harness, Claude is"
+ },
+ {
+  "start": 369.96,
+  "duration": 3.72,
+  "text": "pretty great and the UI is very warm."
+ },
+ {
+  "start": 372.04,
+  "duration": 3.04,
+  "text": "So, there's there's some kind of"
+ },
+ {
+  "start": 373.68,
+  "duration": 2.88,
+  "text": "instances in which Claude is better, but"
+ },
+ {
+  "start": 375.08,
+  "duration": 3.2,
+  "text": "for the most part,"
+ },
+ {
+  "start": 376.56,
+  "duration": 3.359,
+  "text": "Codex is really just kind of crushing"
+ },
+ {
+  "start": 378.28,
+  "duration": 4.08,
+  "text": "it, and I've really enjoyed using it."
+ },
+ {
+  "start": 379.919,
+  "duration": 4.561,
+  "text": "One of the fun things is pets. I mean,"
+ },
+ {
+  "start": 382.36,
+  "duration": 3.68,
+  "text": "just recently they released pets, and"
+ },
+ {
+  "start": 384.48,
+  "duration": 2.96,
+  "text": "Claude also released pets, but these"
+ },
+ {
+  "start": 386.04,
+  "duration": 3.24,
+  "text": "pets are a little bit different. This is"
+ },
+ {
+  "start": 387.44,
+  "duration": 3.08,
+  "text": "an example of Angry Dario we're seeing"
+ },
+ {
+  "start": 389.28,
+  "duration": 2.28,
+  "text": "on the screen."
+ },
+ {
+  "start": 390.52,
+  "duration": 2.52,
+  "text": "And it's fun because you have this"
+ },
+ {
+  "start": 391.56,
+  "duration": 3.6,
+  "text": "persistent character that exists"
+ },
+ {
+  "start": 393.04,
+  "duration": 3.92,
+  "text": "throughout your computer use, and as"
+ },
+ {
+  "start": 395.16,
+  "duration": 3.28,
+  "text": "you're engaging with Codex, it'll just"
+ },
+ {
+  "start": 396.96,
+  "duration": 2.52,
+  "text": "kind of chat with you in the background"
+ },
+ {
+  "start": 398.44,
+  "duration": 2.68,
+  "text": "so you could see your progress, see"
+ },
+ {
+  "start": 399.48,
+  "duration": 2.92,
+  "text": "where you're at. It's fun, it's playful,"
+ },
+ {
+  "start": 401.12,
+  "duration": 2.88,
+  "text": "and it just shows that they kind of care"
+ },
+ {
+  "start": 402.4,
+  "duration": 3.56,
+  "text": "about the user experience. Now, one"
+ },
+ {
+  "start": 404.0,
+  "duration": 3.28,
+  "text": "feature I would guarantee most people"
+ },
+ {
+  "start": 405.96,
+  "duration": 2.44,
+  "text": "don't know is Chronicle. Josh, you were"
+ },
+ {
+  "start": 407.28,
+  "duration": 2.96,
+  "text": "just telling me about Chronicle and how"
+ },
+ {
+  "start": 408.4,
+  "duration": 3.16,
+  "text": "cool it is, how it kind of monitors your"
+ },
+ {
+  "start": 410.24,
+  "duration": 3.04,
+  "text": "screen as you go. This seems like novel"
+ },
+ {
+  "start": 411.56,
+  "duration": 4.12,
+  "text": "technology that we haven't seen yet."
+ },
+ {
+  "start": 413.28,
+  "duration": 4.6,
+  "text": ">> Yeah. So, one of the earliest episodes"
+ },
+ {
+  "start": 415.68,
+  "duration": 4.56,
+  "text": "that we did here on Limitless was an"
+ },
+ {
+  "start": 417.88,
+  "duration": 4.64,
+  "text": "interview with the folks at OpenAI that"
+ },
+ {
+  "start": 420.24,
+  "duration": 4.2,
+  "text": "created uh something called What was it"
+ },
+ {
+  "start": 422.52,
+  "duration": 4.48,
+  "text": "called, Josh? Do you remember? It was"
+ },
+ {
+  "start": 424.44,
+  "duration": 3.64,
+  "text": "like uh agent mode or personal mode,"
+ },
+ {
+  "start": 427.0,
+  "duration": 2.4,
+  "text": "something like that."
+ },
+ {
+  "start": 428.08,
+  "duration": 1.76,
+  "text": ">> Yes, it thought overnight for you,"
+ },
+ {
+  "start": 429.4,
+  "duration": 2.72,
+  "text": "right?"
+ },
+ {
+  "start": 429.84,
+  "duration": 3.64,
+  "text": ">> Yes, it basically took all the"
+ },
+ {
+  "start": 432.12,
+  "duration": 3.84,
+  "text": "conversations that you'd had with"
+ },
+ {
+  "start": 433.48,
+  "duration": 4.6,
+  "text": "ChatGPT uh the night before or the day"
+ },
+ {
+  "start": 435.96,
+  "duration": 4.84,
+  "text": "before or the week before, and it"
+ },
+ {
+  "start": 438.08,
+  "duration": 4.839,
+  "text": "created important context around you in"
+ },
+ {
+  "start": 440.8,
+  "duration": 5.119,
+  "text": "the form of something called memories."
+ },
+ {
+  "start": 442.919,
+  "duration": 5.281,
+  "text": "This is where AI memory was birthed from"
+ },
+ {
+  "start": 445.919,
+  "duration": 4.0,
+  "text": "OpenAI themselves from the OpenAI team,"
+ },
+ {
+  "start": 448.2,
+  "duration": 3.6,
+  "text": "and what it would do is it would feed"
+ },
+ {
+  "start": 449.919,
+  "duration": 3.281,
+  "text": "you a report in the morning that would"
+ },
+ {
+  "start": 451.8,
+  "duration": 3.24,
+  "text": "update you on information that it"
+ },
+ {
+  "start": 453.2,
+  "duration": 3.64,
+  "text": "thought you would be interested to read"
+ },
+ {
+  "start": 455.04,
+  "duration": 2.96,
+  "text": "about. Um so, say for example, you're"
+ },
+ {
+  "start": 456.84,
+  "duration": 2.12,
+  "text": "interested in the stock market, it'll"
+ },
+ {
+  "start": 458.0,
+  "duration": 3.04,
+  "text": "give you an update on a bunch of"
+ },
+ {
+  "start": 458.96,
+  "duration": 3.64,
+  "text": "advancements that had happened overnight"
+ },
+ {
+  "start": 461.04,
+  "duration": 3.68,
+  "text": "or the last week or whatever it might"
+ },
+ {
+  "start": 462.6,
+  "duration": 4.4,
+  "text": "be, right? Now, fast forward today,"
+ },
+ {
+  "start": 464.72,
+  "duration": 4.72,
+  "text": "memory is embedded across every single"
+ },
+ {
+  "start": 467.0,
+  "duration": 4.52,
+  "text": "AI model and tool. The reason why is"
+ },
+ {
+  "start": 469.44,
+  "duration": 4.36,
+  "text": "context is so important. It's one thing"
+ },
+ {
+  "start": 471.52,
+  "duration": 4.04,
+  "text": "a user asking for something explicitly"
+ },
+ {
+  "start": 473.8,
+  "duration": 3.52,
+  "text": "and directly, it's a complete other"
+ },
+ {
+  "start": 475.56,
+  "duration": 3.76,
+  "text": "thing for an AI to actually understand"
+ },
+ {
+  "start": 477.32,
+  "duration": 3.8,
+  "text": "what you mean, the nuance in the"
+ },
+ {
+  "start": 479.32,
+  "duration": 4.32,
+  "text": "sentence that you've created, and even"
+ },
+ {
+  "start": 481.12,
+  "duration": 4.64,
+  "text": "better, to predict what you want. But,"
+ },
+ {
+  "start": 483.64,
+  "duration": 4.28,
+  "text": "there was still an obstacle, which was"
+ },
+ {
+  "start": 485.76,
+  "duration": 4.32,
+  "text": "you needed to feed it the context and"
+ },
+ {
+  "start": 487.92,
+  "duration": 5.32,
+  "text": "say, \"Hey, Claude, hey ChatGPT, do you"
+ },
+ {
+  "start": 490.08,
+  "duration": 5.839,
+  "text": "remember this?\" OpenAI recently released"
+ },
+ {
+  "start": 493.24,
+  "duration": 5.679,
+  "text": "a feature called Chronicle, where it"
+ },
+ {
+  "start": 495.919,
+  "duration": 5.761,
+  "text": "observes what you scroll through, what"
+ },
+ {
+  "start": 498.919,
+  "duration": 4.761,
+  "text": "you click on, what you type, and it"
+ },
+ {
+  "start": 501.68,
+  "duration": 3.84,
+  "text": "builds its own context and memories"
+ },
+ {
+  "start": 503.68,
+  "duration": 4.36,
+  "text": "around you without you needing to feed"
+ },
+ {
+  "start": 505.52,
+  "duration": 4.24,
+  "text": "it, which actually led to a really cool"
+ },
+ {
+  "start": 508.04,
+  "duration": 3.999,
+  "text": "prompt that you pointed out, Josh, or"
+ },
+ {
+  "start": 509.76,
+  "duration": 3.8,
+  "text": "that you found, which was, \"What have I"
+ },
+ {
+  "start": 512.039,
+  "duration": 3.521,
+  "text": "been doing very inefficiently on my"
+ },
+ {
+  "start": 513.56,
+  "duration": 4.0,
+  "text": "computer according to Chronicle?\" Which"
+ },
+ {
+  "start": 515.56,
+  "duration": 4.52,
+  "text": "is this new memory feature. \"Make some"
+ },
+ {
+  "start": 517.56,
+  "duration": 4.0,
+  "text": "recommendations. Be direct. Tell me what"
+ },
+ {
+  "start": 520.08,
+  "duration": 3.2,
+  "text": "I need to hear.\" That's That's pretty"
+ },
+ {
+  "start": 521.56,
+  "duration": 3.52,
+  "text": "awesome. Yeah, so this is alpha, because"
+ },
+ {
+  "start": 523.28,
+  "duration": 3.8,
+  "text": "I don't think a lot of people recognize"
+ },
+ {
+  "start": 525.08,
+  "duration": 3.32,
+  "text": "that this is a possibility because Codex"
+ },
+ {
+  "start": 527.08,
+  "duration": 2.84,
+  "text": "and OpenAI didn't do a good job of"
+ },
+ {
+  "start": 528.4,
+  "duration": 3.12,
+  "text": "explaining this. When they released"
+ },
+ {
+  "start": 529.92,
+  "duration": 3.64,
+  "text": "Chronicle, they said it's a way of the"
+ },
+ {
+  "start": 531.52,
+  "duration": 3.4,
+  "text": "system to review your code as you've"
+ },
+ {
+  "start": 533.56,
+  "duration": 2.88,
+  "text": "gone, because it's been taking"
+ },
+ {
+  "start": 534.92,
+  "duration": 2.96,
+  "text": "sequential screenshots. But, it's The"
+ },
+ {
+  "start": 536.44,
+  "duration": 2.72,
+  "text": "reality is is that it's much bigger than"
+ },
+ {
+  "start": 537.88,
+  "duration": 2.959,
+  "text": "this. And I suspect they didn't market"
+ },
+ {
+  "start": 539.16,
+  "duration": 3.48,
+  "text": "it this way because it could be a bit of"
+ },
+ {
+  "start": 540.839,
+  "duration": 3.601,
+  "text": "a privacy issue. But, it's essentially"
+ },
+ {
+  "start": 542.64,
+  "duration": 3.48,
+  "text": "constantly monitoring your screen and"
+ },
+ {
+  "start": 544.44,
+  "duration": 3.64,
+  "text": "taking screenshots of what's happening"
+ },
+ {
+  "start": 546.12,
+  "duration": 4.2,
+  "text": "on your screen and interpreting it, so"
+ },
+ {
+  "start": 548.08,
+  "duration": 3.96,
+  "text": "it understands your habits, that you"
+ },
+ {
+  "start": 550.32,
+  "duration": 3.4,
+  "text": "work, the thing that you do. Then, you"
+ },
+ {
+  "start": 552.04,
+  "duration": 3.0,
+  "text": "can ask it, \"What have I been doing very"
+ },
+ {
+  "start": 553.72,
+  "duration": 3.0,
+  "text": "inefficiently on my computer according"
+ },
+ {
+  "start": 555.04,
+  "duration": 3.36,
+  "text": "to Chronicle? Make some recommendations."
+ },
+ {
+  "start": 556.72,
+  "duration": 3.2,
+  "text": "Be direct. Tell me what I need to hear.\""
+ },
+ {
+  "start": 558.4,
+  "duration": 3.439,
+  "text": "And it'll actually evaluate how you've"
+ },
+ {
+  "start": 559.92,
+  "duration": 2.919,
+  "text": "been using your computer, how long"
+ },
+ {
+  "start": 561.839,
+  "duration": 2.841,
+  "text": "you've been scrolling on Twitter,"
+ },
+ {
+  "start": 562.839,
+  "duration": 2.801,
+  "text": "perhaps, how long you haven't been doing"
+ },
+ {
+  "start": 564.68,
+  "duration": 3.08,
+  "text": "the things you're supposed to be working"
+ },
+ {
+  "start": 565.64,
+  "duration": 3.68,
+  "text": "on, or just generally how to improve"
+ },
+ {
+  "start": 567.76,
+  "duration": 3.6,
+  "text": "your workflow, and give you real"
+ },
+ {
+  "start": 569.32,
+  "duration": 3.48,
+  "text": "feedback based on your actual actions"
+ },
+ {
+  "start": 571.36,
+  "duration": 3.36,
+  "text": "that it's seen. I think this is a super"
+ },
+ {
+  "start": 572.8,
+  "duration": 3.88,
+  "text": "powerful thing, currently only available"
+ },
+ {
+  "start": 574.72,
+  "duration": 4.28,
+  "text": "to pro members. So, if you pay for the"
+ },
+ {
+  "start": 576.68,
+  "duration": 4.24,
+  "text": "$100, $200 a month subscription, you get"
+ },
+ {
+  "start": 579.0,
+  "duration": 3.52,
+  "text": "access to this. But, I suspect this is"
+ },
+ {
+  "start": 580.92,
+  "duration": 3.04,
+  "text": "the early signs of a very important"
+ },
+ {
+  "start": 582.52,
+  "duration": 4.36,
+  "text": "feature they're going to roll out, which"
+ },
+ {
+  "start": 583.96,
+  "duration": 5.16,
+  "text": "is that entire computer monitoring"
+ },
+ {
+  "start": 586.88,
+  "duration": 3.68,
+  "text": "system to improve your system and also"
+ },
+ {
+  "start": 589.12,
+  "duration": 2.8,
+  "text": "probably train the models to get better"
+ },
+ {
+  "start": 590.56,
+  "duration": 3.04,
+  "text": "at engaging with your system. But, I"
+ },
+ {
+  "start": 591.92,
+  "duration": 3.04,
+  "text": "found Chronicle to be one of those kind"
+ },
+ {
+  "start": 593.6,
+  "duration": 3.04,
+  "text": "of secret features that not a lot of"
+ },
+ {
+  "start": 594.96,
+  "duration": 2.88,
+  "text": "people know about, but has a lot of"
+ },
+ {
+  "start": 596.64,
+  "duration": 2.84,
+  "text": "upside if you use it to your advantage"
+ },
+ {
+  "start": 597.84,
+  "duration": 2.92,
+  "text": "and let it monitor what you're doing and"
+ },
+ {
+  "start": 599.48,
+  "duration": 1.92,
+  "text": "improve your workflow on a day-to-day"
+ },
+ {
+  "start": 600.76,
+  "duration": 2.72,
+  "text": "basis."
+ },
+ {
+  "start": 601.4,
+  "duration": 4.0,
+  "text": ">> Yep. So, the point is from both of these"
+ },
+ {
+  "start": 603.48,
+  "duration": 4.16,
+  "text": "companies, Anthropic and OpenAI, we are"
+ },
+ {
+  "start": 605.4,
+  "duration": 4.6,
+  "text": "getting feature releases every single"
+ },
+ {
+  "start": 607.64,
+  "duration": 3.92,
+  "text": "week. In fact, every single day. And"
+ },
+ {
+  "start": 610.0,
+  "duration": 3.36,
+  "text": "it's becoming"
+ },
+ {
+  "start": 611.56,
+  "duration": 3.4,
+  "text": "I'm being bombarded by this and it's"
+ },
+ {
+  "start": 613.36,
+  "duration": 3.96,
+  "text": "hard to keep track with all of this. So,"
+ },
+ {
+  "start": 614.96,
+  "duration": 3.92,
+  "text": "what is the number one litmus test for"
+ },
+ {
+  "start": 617.32,
+  "duration": 3.48,
+  "text": "both of these models and products and"
+ },
+ {
+  "start": 618.88,
+  "duration": 3.64,
+  "text": "companies? It's to actually use the"
+ },
+ {
+  "start": 620.8,
+  "duration": 4.8,
+  "text": "thing. It's to build"
+ },
+ {
+  "start": 622.52,
+  "duration": 4.48,
+  "text": "the thing. And we have two special demos"
+ },
+ {
+  "start": 625.6,
+  "duration": 3.28,
+  "text": "that we have prepared for you that we're"
+ },
+ {
+  "start": 627.0,
+  "duration": 3.84,
+  "text": "about to jump into. Now, Josh, can you"
+ },
+ {
+  "start": 628.88,
+  "duration": 2.36,
+  "text": "guess what my first demo is about? The"
+ },
+ {
+  "start": 630.84,
+  "duration": 1.88,
+  "text": "theme?"
+ },
+ {
+  "start": 631.24,
+  "duration": 2.64,
+  "text": ">> First one's a game. We're gamers, man. I"
+ },
+ {
+  "start": 632.72,
+  "duration": 2.4,
+  "text": "want to play a game. I want to see how"
+ },
+ {
+  "start": 633.88,
+  "duration": 2.68,
+  "text": "well it does on a game."
+ },
+ {
+  "start": 635.12,
+  "duration": 3.48,
+  "text": ">> I know we did this demo in the past,"
+ },
+ {
+  "start": 636.56,
+  "duration": 3.44,
+  "text": "months ago. It left a lot to be desired,"
+ },
+ {
+  "start": 638.6,
+  "duration": 3.44,
+  "text": "so I'm curious to see the current"
+ },
+ {
+  "start": 640.0,
+  "duration": 4.08,
+  "text": "up-to-date status as it relates to"
+ },
+ {
+  "start": 642.04,
+  "duration": 3.56,
+  "text": "Claude Code versus Codex. Who's winning"
+ },
+ {
+  "start": 644.08,
+  "duration": 4.24,
+  "text": "on the one-shot game prompt?"
+ },
+ {
+  "start": 645.6,
+  "duration": 4.92,
+  "text": ">> Indeed. Okay, so I am a nostalgic kind"
+ },
+ {
+  "start": 648.32,
+  "duration": 5.04,
+  "text": "of guy. And so, I was like, \"Ah, back in"
+ },
+ {
+  "start": 650.52,
+  "duration": 5.76,
+  "text": "the day I loved Mario.\" So, I want you"
+ },
+ {
+  "start": 653.36,
+  "duration": 5.44,
+  "text": "both of these models to create the best"
+ },
+ {
+  "start": 656.28,
+  "duration": 4.88,
+  "text": "Mario-type or inspired game, a side"
+ },
+ {
+  "start": 658.8,
+  "duration": 3.96,
+  "text": "scroller, but make it futuristic. Maybe"
+ },
+ {
+  "start": 661.16,
+  "duration": 4.0,
+  "text": "add a little bit of neon, sprinkle a bit"
+ },
+ {
+  "start": 662.76,
+  "duration": 4.24,
+  "text": "of neon in there. Create levels. I want"
+ },
+ {
+  "start": 665.16,
+  "duration": 3.52,
+  "text": "game design. I want there to be enemies."
+ },
+ {
+  "start": 667.0,
+  "duration": 3.4,
+  "text": "I want there to be pitfalls. And I also"
+ },
+ {
+  "start": 668.68,
+  "duration": 3.2,
+  "text": "want there to be a scoreboard. And also,"
+ },
+ {
+  "start": 670.4,
+  "duration": 3.36,
+  "text": "tell me how to do this thing. I want"
+ },
+ {
+  "start": 671.88,
+  "duration": 5.72,
+  "text": "Give me the whole package, basically. I"
+ },
+ {
+  "start": 673.76,
+  "duration": 5.48,
+  "text": "fed this prompt or idea into ChatGPT and"
+ },
+ {
+  "start": 677.6,
+  "duration": 3.16,
+  "text": "Claude and I said, \"Can you create a"
+ },
+ {
+  "start": 679.24,
+  "duration": 3.56,
+  "text": "detailed prompt that I can then feed"
+ },
+ {
+  "start": 680.76,
+  "duration": 3.64,
+  "text": "into your coding models?\" I then set"
+ },
+ {
+  "start": 682.8,
+  "duration": 3.52,
+  "text": "each of the coding models to their"
+ },
+ {
+  "start": 684.4,
+  "duration": 3.52,
+  "text": "highest settings. So, what you're about"
+ },
+ {
+  "start": 686.32,
+  "duration": 3.2,
+  "text": "to see is the best of the best for the"
+ },
+ {
+  "start": 687.92,
+  "duration": 4.2,
+  "text": "most detailed prompt that they came up"
+ },
+ {
+  "start": 689.52,
+  "duration": 5.12,
+  "text": "with. And let's see what they did. So,"
+ },
+ {
+  "start": 692.12,
+  "duration": 5.72,
+  "text": "step number one, or example number one,"
+ },
+ {
+  "start": 694.64,
+  "duration": 5.04,
+  "text": "is Claude Opus 4.7. So, this is Claude"
+ },
+ {
+  "start": 697.84,
+  "duration": 3.24,
+  "text": "code at the highest setting with their"
+ },
+ {
+  "start": 699.68,
+  "duration": 3.2,
+  "text": "latest model."
+ },
+ {
+  "start": 701.08,
+  "duration": 4.88,
+  "text": "Um okay, it took the prompt pretty"
+ },
+ {
+  "start": 702.88,
+  "duration": 4.92,
+  "text": "literally. It's titled as Neon Plumber"
+ },
+ {
+  "start": 705.96,
+  "duration": 3.36,
+  "text": "Moon Base Run, which is obviously Mario"
+ },
+ {
+  "start": 707.8,
+  "duration": 2.96,
+  "text": "inspired, and it said, \"Hey, this is a"
+ },
+ {
+  "start": 709.32,
+  "duration": 3.08,
+  "text": "demo edition, by the way. This is not"
+ },
+ {
+  "start": 710.76,
+  "duration": 3.32,
+  "text": "production ready.\" What I like about"
+ },
+ {
+  "start": 712.4,
+  "duration": 4.16,
+  "text": "this is it's giving me the instructions,"
+ },
+ {
+  "start": 714.08,
+  "duration": 4.28,
+  "text": "but how does the game actually play out?"
+ },
+ {
+  "start": 716.56,
+  "duration": 2.6,
+  "text": "Let's see. Looks good. Can you see me"
+ },
+ {
+  "start": 718.36,
+  "duration": 3.56,
+  "text": "here, Josh?"
+ },
+ {
+  "start": 719.16,
+  "duration": 4.28,
+  "text": ">> I can. Yes, I can, and it looks like"
+ },
+ {
+  "start": 721.92,
+  "duration": 2.8,
+  "text": ">> The animations are pretty good. I'm"
+ },
+ {
+  "start": 723.44,
+  "duration": 2.8,
+  "text": "jumping around. I think I'm like a"
+ },
+ {
+  "start": 724.72,
+  "duration": 3.44,
+  "text": "little robot. I can see my feet"
+ },
+ {
+  "start": 726.24,
+  "duration": 3.16,
+  "text": "pitter-pattering. Now, I'm guessing this"
+ },
+ {
+  "start": 728.16,
+  "duration": 3.76,
+  "text": "thing is about to kill me, so let's see"
+ },
+ {
+  "start": 729.4,
+  "duration": 5.48,
+  "text": "if I can jump. Oh, I can jump. There we"
+ },
+ {
+  "start": 731.92,
+  "duration": 5.4,
+  "text": "go. That's awesome. Um one bit, can I"
+ },
+ {
+  "start": 734.88,
+  "duration": 4.6,
+  "text": "kill this guy? Oh, yes, I can. Now, one"
+ },
+ {
+  "start": 737.32,
+  "duration": 4.24,
+  "text": "bit of feedback I've noticed is"
+ },
+ {
+  "start": 739.48,
+  "duration": 3.72,
+  "text": "uh I can't double jump."
+ },
+ {
+  "start": 741.56,
+  "duration": 3.32,
+  "text": "And it told me in the menu that I could"
+ },
+ {
+  "start": 743.2,
+  "duration": 3.28,
+  "text": "double jump. So, that's weird. So, the"
+ },
+ {
+  "start": 744.88,
+  "duration": 3.76,
+  "text": "physics hasn't really paid off. Can I"
+ },
+ {
+  "start": 746.48,
+  "duration": 3.6,
+  "text": "die?"
+ },
+ {
+  "start": 748.64,
+  "duration": 4.12,
+  "text": ">> Oh, it certainly looks like you"
+ },
+ {
+  "start": 750.08,
+  "duration": 5.2,
+  "text": ">> I can I can die. Great. Okay. So, that"
+ },
+ {
+  "start": 752.76,
+  "duration": 3.72,
+  "text": "is uh Claude's attempt at it. Um what's"
+ },
+ {
+  "start": 755.28,
+  "duration": 2.32,
+  "text": "your feedback on this, Josh? I think the"
+ },
+ {
+  "start": 756.48,
+  "duration": 2.92,
+  "text": "graphics are pretty good."
+ },
+ {
+  "start": 757.6,
+  "duration": 3.44,
+  "text": ">> The graphics are great. For one shot, I"
+ },
+ {
+  "start": 759.4,
+  "duration": 3.28,
+  "text": "mean, granted, this is only one single"
+ },
+ {
+  "start": 761.04,
+  "duration": 3.52,
+  "text": "prompt. So, for one prompt, it created"
+ },
+ {
+  "start": 762.68,
+  "duration": 3.159,
+  "text": "great graphics. It had sound design that"
+ },
+ {
+  "start": 764.56,
+  "duration": 3.32,
+  "text": "actually sounds pretty accurate to what"
+ },
+ {
+  "start": 765.839,
+  "duration": 3.441,
+  "text": "you would expect in a game. It has"
+ },
+ {
+  "start": 767.88,
+  "duration": 2.48,
+  "text": "similar principles. It's following"
+ },
+ {
+  "start": 769.28,
+  "duration": 3.0,
+  "text": "gaming principles. You kind of"
+ },
+ {
+  "start": 770.36,
+  "duration": 3.64,
+  "text": "understand what looks dangerous, what"
+ },
+ {
+  "start": 772.28,
+  "duration": 3.12,
+  "text": "doesn't. You knew that those spikes were"
+ },
+ {
+  "start": 774.0,
+  "duration": 2.839,
+  "text": "going to hurt you, and they hurt you."
+ },
+ {
+  "start": 775.4,
+  "duration": 2.8,
+  "text": "The logic seems to be a little bit"
+ },
+ {
+  "start": 776.839,
+  "duration": 3.481,
+  "text": "flawed. I think it's having problems"
+ },
+ {
+  "start": 778.2,
+  "duration": 3.44,
+  "text": "with gravity, or at least that that"
+ },
+ {
+  "start": 780.32,
+  "duration": 2.96,
+  "text": "double jump functionality, because it"
+ },
+ {
+  "start": 781.64,
+  "duration": 2.96,
+  "text": "looks like those coins that you probably"
+ },
+ {
+  "start": 783.28,
+  "duration": 2.84,
+  "text": "want to collect, you can't actually"
+ },
+ {
+  "start": 784.6,
+  "duration": 4.08,
+  "text": "reach, because you can't do the double"
+ },
+ {
+  "start": 786.12,
+  "duration": 4.52,
+  "text": "jump. So, in terms of logic, not so hot."
+ },
+ {
+  "start": 788.68,
+  "duration": 3.84,
+  "text": "In terms of visuals, aesthetics, in"
+ },
+ {
+  "start": 790.64,
+  "duration": 3.64,
+  "text": "terms of I mean, how good this game is"
+ },
+ {
+  "start": 792.52,
+  "duration": 4.08,
+  "text": "for one shot, very impressive."
+ },
+ {
+  "start": 794.28,
+  "duration": 4.72,
+  "text": ">> Yeah, I think it's important to"
+ },
+ {
+  "start": 796.6,
+  "duration": 4.52,
+  "text": "understand that I started from zero. It"
+ },
+ {
+  "start": 799.0,
+  "duration": 3.68,
+  "text": "literally asked me to give it a folder"
+ },
+ {
+  "start": 801.12,
+  "duration": 3.52,
+  "text": "to build in, and the folder was"
+ },
+ {
+  "start": 802.68,
+  "duration": 3.64,
+  "text": "completely empty. So, all the visual"
+ },
+ {
+  "start": 804.64,
+  "duration": 4.72,
+  "text": "renderings, all the graphics, the"
+ },
+ {
+  "start": 806.32,
+  "duration": 5.4,
+  "text": "animation style, the scoring system, the"
+ },
+ {
+  "start": 809.36,
+  "duration": 3.96,
+  "text": "way that the avatar moves and looks was"
+ },
+ {
+  "start": 811.72,
+  "duration": 3.48,
+  "text": "created from scratch from a bunch of"
+ },
+ {
+  "start": 813.32,
+  "duration": 4.64,
+  "text": "characters from this AI model. So, this"
+ },
+ {
+  "start": 815.2,
+  "duration": 4.4,
+  "text": "is Claude Code's current best attempt,"
+ },
+ {
+  "start": 817.96,
+  "duration": 4.0,
+  "text": "and it is way better than what we tested"
+ },
+ {
+  "start": 819.6,
+  "duration": 4.76,
+  "text": "out and honestly demoed on the show"
+ },
+ {
+  "start": 821.96,
+  "duration": 5.68,
+  "text": "about a month ago. But, now let's see"
+ },
+ {
+  "start": 824.36,
+  "duration": 5.2,
+  "text": "what OpenAI's ChatGPT 5.5 Codex at the"
+ },
+ {
+  "start": 827.64,
+  "duration": 3.36,
+  "text": "highest possible setting cooked up."
+ },
+ {
+  "start": 829.56,
+  "duration": 2.6,
+  "text": "Okay, and this is using the same prompt,"
+ },
+ {
+  "start": 831.0,
+  "duration": 2.92,
+  "text": "correct? So, you you just fed the model"
+ },
+ {
+  "start": 832.16,
+  "duration": 2.68,
+  "text": "the same prompt. I never see the output."
+ },
+ {
+  "start": 833.92,
+  "duration": 2.6,
+  "text": "Identical."
+ },
+ {
+  "start": 834.84,
+  "duration": 3.04,
+  "text": ">> Oh, codem, excited. I hope Codex did"
+ },
+ {
+  "start": 836.52,
+  "duration": 3.16,
+  "text": "well cuz now now that I'm a fan, I'm"
+ },
+ {
+  "start": 837.88,
+  "duration": 4.56,
+  "text": "gassing it up, it better perform here."
+ },
+ {
+  "start": 839.68,
+  "duration": 4.36,
+  "text": ">> Okay, so this is GPT 5.5's attempt. Now,"
+ },
+ {
+  "start": 842.44,
+  "duration": 3.72,
+  "text": "you might notice that this isn't the"
+ },
+ {
+  "start": 844.04,
+  "duration": 4.72,
+  "text": "entire browser. That's because Codex has"
+ },
+ {
+  "start": 846.16,
+  "duration": 4.36,
+  "text": "a very unique feature, which is not only"
+ },
+ {
+  "start": 848.76,
+  "duration": 4.88,
+  "text": "can it do all the coding in a single app"
+ },
+ {
+  "start": 850.52,
+  "duration": 5.0,
+  "text": "for you, but it has an in-app browser."
+ },
+ {
+  "start": 853.64,
+  "duration": 3.68,
+  "text": "So, it can live test the thing in the"
+ },
+ {
+  "start": 855.52,
+  "duration": 3.72,
+  "text": "app without you needing to go to Google"
+ },
+ {
+  "start": 857.32,
+  "duration": 4.04,
+  "text": "Chrome or whatever. But, anyway, we have"
+ },
+ {
+  "start": 859.24,
+  "duration": 5.68,
+  "text": "the starting screen here. It has also"
+ },
+ {
+  "start": 861.36,
+  "duration": 5.44,
+  "text": "called it Neo Neon Plumber Moonbase Run."
+ },
+ {
+  "start": 864.92,
+  "duration": 3.64,
+  "text": "It looks a little more rudimentary from"
+ },
+ {
+  "start": 866.8,
+  "duration": 3.48,
+  "text": "the start, but I do like the background"
+ },
+ {
+  "start": 868.56,
+  "duration": 3.36,
+  "text": "animation, Josh. We didn't get this in"
+ },
+ {
+  "start": 870.28,
+  "duration": 3.559,
+  "text": "the previous one, at least not the"
+ },
+ {
+  "start": 871.92,
+  "duration": 4.919,
+  "text": "side-scrolling thing. Well, let's"
+ },
+ {
+  "start": 873.839,
+  "duration": 3.761,
+  "text": "Oh. Oh, this is nice. This is nice. I"
+ },
+ {
+  "start": 876.839,
+  "duration": 2.801,
+  "text": "think this"
+ },
+ {
+  "start": 877.6,
+  "duration": 4.28,
+  "text": ">> this has good logic."
+ },
+ {
+  "start": 879.64,
+  "duration": 4.64,
+  "text": ">> Wait, but this is no music. There's no"
+ },
+ {
+  "start": 881.88,
+  "duration": 3.68,
+  "text": "music. I can't double jump."
+ },
+ {
+  "start": 884.28,
+  "duration": 2.72,
+  "text": "Might be a skill issue. Might be a"
+ },
+ {
+  "start": 885.56,
+  "duration": 3.76,
+  "text": "prompt issue. Let's have a look."
+ },
+ {
+  "start": 887.0,
+  "duration": 3.8,
+  "text": ">> Did it say you can double jump?"
+ },
+ {
+  "start": 889.32,
+  "duration": 2.96,
+  "text": ">> That's a good question, actually. Let me"
+ },
+ {
+  "start": 890.8,
+  "duration": 2.2,
+  "text": "go. This is looking This is a fully"
+ },
+ {
+  "start": 892.28,
+  "duration": 2.76,
+  "text": "playable game."
+ },
+ {
+  "start": 893.0,
+  "duration": 3.6,
+  "text": ">> Yes, this is and I like that it's like"
+ },
+ {
+  "start": 895.04,
+  "duration": 3.88,
+  "text": "zoomed in."
+ },
+ {
+  "start": 896.6,
+  "duration": 3.56,
+  "text": "There's like Oh, we got the boost. I can"
+ },
+ {
+  "start": 898.92,
+  "duration": 3.76,
+  "text": "jump on the platforms. Let's see if I"
+ },
+ {
+  "start": 900.16,
+  "duration": 2.92,
+  "text": "can kill this guy."
+ },
+ {
+  "start": 902.68,
+  "duration": 2.2,
+  "text": "Yes."
+ },
+ {
+  "start": 903.08,
+  "duration": 2.8,
+  "text": ">> Nice. Okay, and can I jump to the gap?"
+ },
+ {
+  "start": 904.88,
+  "duration": 2.88,
+  "text": "There's a scoring system."
+ },
+ {
+  "start": 905.88,
+  "duration": 2.72,
+  "text": ">> can see your hearts. Oh, dude, this is"
+ },
+ {
+  "start": 907.76,
+  "duration": 3.04,
+  "text": "way better."
+ },
+ {
+  "start": 908.6,
+  "duration": 4.239,
+  "text": ">> power-up. Wait, oh my god, I want the"
+ },
+ {
+  "start": 910.8,
+  "duration": 3.52,
+  "text": "power-up. I'm still annoyed that I can't"
+ },
+ {
+  "start": 912.839,
+  "duration": 3.281,
+  "text": "double jump. No, you you can. You could"
+ },
+ {
+  "start": 914.32,
+  "duration": 3.16,
+  "text": "go back. Go back to the last platform."
+ },
+ {
+  "start": 916.12,
+  "duration": 2.44,
+  "text": "Oh god, I died."
+ },
+ {
+  "start": 917.48,
+  "duration": 1.64,
+  "text": ">> I'm going I'm going to the last"
+ },
+ {
+  "start": 918.56,
+  "duration": 2.2,
+  "text": "platform. Here we go."
+ },
+ {
+  "start": 919.12,
+  "duration": 4.08,
+  "text": ">> Well, it looks like they're sequentially"
+ },
+ {
+  "start": 920.76,
+  "duration": 3.84,
+  "text": "gaining height, which is interesting."
+ },
+ {
+  "start": 923.2,
+  "duration": 2.72,
+  "text": "Oh, but okay, so if I'm comparing these"
+ },
+ {
+  "start": 924.6,
+  "duration": 2.92,
+  "text": "two, I'm actually I'm not feeling very"
+ },
+ {
+  "start": 925.92,
+  "duration": 3.24,
+  "text": "let down. This is good. Aside from the"
+ },
+ {
+  "start": 927.52,
+  "duration": 3.92,
+  "text": "music not existing, which we may not"
+ },
+ {
+  "start": 929.16,
+  "duration": 4.04,
+  "text": "have explicitly asked, um this it looks"
+ },
+ {
+  "start": 931.44,
+  "duration": 5.16,
+  "text": "like the logic plays better, the actual"
+ },
+ {
+  "start": 933.2,
+  "duration": 4.4,
+  "text": "gameplay is usable. This is a full"
+ },
+ {
+  "start": 936.6,
+  "duration": 1.8,
+  "text": "I don't know if it's glitching or if"
+ },
+ {
+  "start": 937.6,
+  "duration": 2.36,
+  "text": "this is you glitching."
+ },
+ {
+  "start": 938.4,
+  "duration": 2.08,
+  "text": ">> No, no, that is it's glitching. It's"
+ },
+ {
+  "start": 939.96,
+  "duration": 2.2,
+  "text": "glitching a bit."
+ },
+ {
+  "start": 940.48,
+  "duration": 2.32,
+  "text": ">> Okay, so it's still There are some edge"
+ },
+ {
+  "start": 942.16,
+  "duration": 1.0,
+  "text": "case errors."
+ },
+ {
+  "start": 942.8,
+  "duration": 1.44,
+  "text": ">> Yeah."
+ },
+ {
+  "start": 943.16,
+  "duration": 3.24,
+  "text": ">> But this is different in the sense that"
+ },
+ {
+  "start": 944.24,
+  "duration": 3.88,
+  "text": "you have your hearts clearly projected,"
+ },
+ {
+  "start": 946.4,
+  "duration": 3.08,
+  "text": "you have a score system that's clearly"
+ },
+ {
+  "start": 948.12,
+  "duration": 3.24,
+  "text": "in place, you're able to get these"
+ },
+ {
+  "start": 949.48,
+  "duration": 3.0,
+  "text": "power-ups and work, they function. I"
+ },
+ {
+  "start": 951.36,
+  "duration": 2.88,
+  "text": "mean, this is a very clean and"
+ },
+ {
+  "start": 952.48,
+  "duration": 4.4,
+  "text": "functional game. So, I would give this"
+ },
+ {
+  "start": 954.24,
+  "duration": 5.52,
+  "text": "to Codex. I think the experience, maybe"
+ },
+ {
+  "start": 956.88,
+  "duration": 5.2,
+  "text": "perhaps the design of Claude was better,"
+ },
+ {
+  "start": 959.76,
+  "duration": 3.72,
+  "text": "and perhaps the music I mean, music was"
+ },
+ {
+  "start": 962.08,
+  "duration": 3.2,
+  "text": "definitely better versus none. But"
+ },
+ {
+  "start": 963.48,
+  "duration": 3.28,
+  "text": "Claude in terms of just or Codex in"
+ },
+ {
+  "start": 965.28,
+  "duration": 3.28,
+  "text": "terms of just coding logic and making a"
+ },
+ {
+  "start": 966.76,
+  "duration": 3.76,
+  "text": "better game, I give I give this to"
+ },
+ {
+  "start": 968.56,
+  "duration": 5.28,
+  "text": "Codex. Do you have a take?"
+ },
+ {
+  "start": 970.52,
+  "duration": 6.04,
+  "text": ">> Yeah, so on the build side of things, I"
+ },
+ {
+  "start": 973.84,
+  "duration": 5.16,
+  "text": "had a much more pleasant experience"
+ },
+ {
+  "start": 976.56,
+  "duration": 5.04,
+  "text": "using Codex as well. So, I think Codex"
+ },
+ {
+  "start": 979.0,
+  "duration": 4.28,
+  "text": "wins on this. Um I one-shotted it in the"
+ },
+ {
+  "start": 981.6,
+  "duration": 3.4,
+  "text": "true sense where I just gave it a single"
+ },
+ {
+  "start": 983.28,
+  "duration": 3.6,
+  "text": "prompt, and Codex didn't ask for any"
+ },
+ {
+  "start": 985.0,
+  "duration": 5.0,
+  "text": "permissions. It just kind of went on and"
+ },
+ {
+  "start": 986.88,
+  "duration": 6.56,
+  "text": "did the thing. I saw it it's thinking,"
+ },
+ {
+  "start": 990.0,
+  "duration": 5.64,
+  "text": "and at points where it was unsure, it"
+ },
+ {
+  "start": 993.44,
+  "duration": 4.16,
+  "text": "thought amongst itself and then made the"
+ },
+ {
+  "start": 995.64,
+  "duration": 3.92,
+  "text": "decision to progress forwards. Whereas"
+ },
+ {
+  "start": 997.6,
+  "duration": 3.68,
+  "text": "with Claude Code, it would come to me."
+ },
+ {
+  "start": 999.56,
+  "duration": 4.16,
+  "text": "Now, that might just be a developer"
+ },
+ {
+  "start": 1001.28,
+  "duration": 3.76,
+  "text": "engineer's preference, right? Like if"
+ },
+ {
+  "start": 1003.72,
+  "duration": 3.0,
+  "text": "you're building a production-ready app"
+ },
+ {
+  "start": 1005.04,
+  "duration": 3.36,
+  "text": "for like, I don't know, a big company"
+ },
+ {
+  "start": 1006.72,
+  "duration": 3.68,
+  "text": "that you work for, you probably want to"
+ },
+ {
+  "start": 1008.4,
+  "duration": 3.24,
+  "text": "have more hands-on involvement. Whereas"
+ },
+ {
+  "start": 1010.4,
+  "duration": 2.52,
+  "text": "if you're just building a game like we"
+ },
+ {
+  "start": 1011.64,
+  "duration": 3.44,
+  "text": "did today where I don't really care what"
+ },
+ {
+  "start": 1012.92,
+  "duration": 4.24,
+  "text": "it ends up looking like or what it does,"
+ },
+ {
+  "start": 1015.08,
+  "duration": 3.84,
+  "text": "um then the hands-off preference is"
+ },
+ {
+  "start": 1017.16,
+  "duration": 4.2,
+  "text": "probably something that uh you would use"
+ },
+ {
+  "start": 1018.92,
+  "duration": 4.2,
+  "text": "Codex for. But I think Codex wins this."
+ },
+ {
+  "start": 1021.36,
+  "duration": 3.2,
+  "text": ">> So, for our second demo, we have this"
+ },
+ {
+  "start": 1023.12,
+  "duration": 3.52,
+  "text": "handwritten piece of paper that I"
+ },
+ {
+  "start": 1024.56,
+  "duration": 4.48,
+  "text": "actually wrote and took a picture of. Um"
+ },
+ {
+  "start": 1026.64,
+  "duration": 3.76,
+  "text": "I I didn't. It's GPT image gen 2.0, but"
+ },
+ {
+  "start": 1029.04,
+  "duration": 1.64,
+  "text": "it looks like it's handwritten. It has"
+ },
+ {
+  "start": 1030.4,
+  "duration": 1.559,
+  "text": "the"
+ },
+ {
+  "start": 1030.68,
+  "duration": 1.639,
+  "text": ">> was too nice, Josh. That was the"
+ },
+ {
+  "start": 1031.959,
+  "duration": 1.601,
+  "text": "giveaway."
+ },
+ {
+  "start": 1032.319,
+  "duration": 3.0,
+  "text": ">> Yeah, that Yeah, my handwriting is far"
+ },
+ {
+  "start": 1033.56,
+  "duration": 3.279,
+  "text": "sloppier than this. But the idea is that"
+ },
+ {
+  "start": 1035.319,
+  "duration": 3.481,
+  "text": "you can even write things on the back of"
+ },
+ {
+  "start": 1036.839,
+  "duration": 3.761,
+  "text": "a napkin, and you could turn that into"
+ },
+ {
+  "start": 1038.8,
+  "duration": 3.56,
+  "text": "an application. So, what we did here is"
+ },
+ {
+  "start": 1040.6,
+  "duration": 3.839,
+  "text": "we just asked for it to create a generic"
+ },
+ {
+  "start": 1042.36,
+  "duration": 3.76,
+  "text": "Limitless dashboard application on the"
+ },
+ {
+  "start": 1044.439,
+  "duration": 3.4,
+  "text": "back of a piece of paper, fed it into"
+ },
+ {
+  "start": 1046.12,
+  "duration": 4.08,
+  "text": "the model, and this is what we got. So,"
+ },
+ {
+  "start": 1047.839,
+  "duration": 3.921,
+  "text": "it looks like it did a pretty good job."
+ },
+ {
+  "start": 1050.2,
+  "duration": 3.8,
+  "text": "I could tell this is Claude before you"
+ },
+ {
+  "start": 1051.76,
+  "duration": 4.24,
+  "text": "even tell me which model it is because"
+ },
+ {
+  "start": 1054.0,
+  "duration": 6.36,
+  "text": "it has the standard design principles."
+ },
+ {
+  "start": 1056.0,
+  "duration": 6.48,
+  "text": "Claude design is so basic, and it's so"
+ },
+ {
+  "start": 1060.36,
+  "duration": 3.92,
+  "text": "predictable where like, \"Okay, I've seen"
+ },
+ {
+  "start": 1062.48,
+  "duration": 2.6,
+  "text": "this dashboard before. It looks like it"
+ },
+ {
+  "start": 1064.28,
+  "duration": 2.4,
+  "text": "was a mission success.\""
+ },
+ {
+  "start": 1065.08,
+  "duration": 3.52,
+  "text": ">> There's a lot of text on this page. A"
+ },
+ {
+  "start": 1066.68,
+  "duration": 4.64,
+  "text": "lot of stuff going on. But, I give it a"
+ },
+ {
+  "start": 1068.6,
+  "duration": 4.48,
+  "text": "lot of credit for kind of inferring what"
+ },
+ {
+  "start": 1071.32,
+  "duration": 2.64,
+  "text": "we would want to be seeing from"
+ },
+ {
+  "start": 1073.08,
+  "duration": 2.64,
+  "text": "something like this where we have a"
+ },
+ {
+  "start": 1073.96,
+  "duration": 4.24,
+  "text": "proper trip budget. I don't think we"
+ },
+ {
+  "start": 1075.72,
+  "duration": 4.48,
+  "text": "asked for a trip budget. Um"
+ },
+ {
+  "start": 1078.2,
+  "duration": 3.32,
+  "text": "But, okay. I think"
+ },
+ {
+  "start": 1080.2,
+  "duration": 2.64,
+  "text": "it looks like it made a it did a lot of"
+ },
+ {
+  "start": 1081.52,
+  "duration": 2.52,
+  "text": "inferring, right? Like, it kind of made"
+ },
+ {
+  "start": 1082.84,
+  "duration": 2.32,
+  "text": "a lot of assumptions, but in the end of"
+ },
+ {
+  "start": 1084.04,
+  "duration": 4.04,
+  "text": "the day, it did take what we had on the"
+ },
+ {
+  "start": 1085.16,
+  "duration": 5.52,
+  "text": "napkin, and it turned it into a pretty"
+ },
+ {
+  "start": 1088.08,
+  "duration": 3.92,
+  "text": "generic dashboard of sorts based on the"
+ },
+ {
+  "start": 1090.68,
+  "duration": 2.28,
+  "text": "very limited information that we gave"
+ },
+ {
+  "start": 1092.0,
+  "duration": 3.32,
+  "text": "it."
+ },
+ {
+  "start": 1092.96,
+  "duration": 3.76,
+  "text": ">> I think the issue with this is we asked"
+ },
+ {
+  "start": 1095.32,
+  "duration": 3.56,
+  "text": "for something completely different. It"
+ },
+ {
+  "start": 1096.72,
+  "duration": 3.92,
+  "text": "created a dashboard,"
+ },
+ {
+  "start": 1098.88,
+  "duration": 3.32,
+  "text": "but we asked it for it to be based"
+ },
+ {
+  "start": 1100.64,
+  "duration": 3.8,
+  "text": "around the Limitless podcast, and it"
+ },
+ {
+  "start": 1102.2,
+  "duration": 4.2,
+  "text": "created a travel planning boards. I"
+ },
+ {
+  "start": 1104.44,
+  "duration": 3.36,
+  "text": "don't know whether that was a prompt"
+ },
+ {
+  "start": 1106.4,
+  "duration": 3.0,
+  "text": "issue, or whether we just fed it the"
+ },
+ {
+  "start": 1107.8,
+  "duration": 3.84,
+  "text": "wrong image. But, that But, here we go."
+ },
+ {
+  "start": 1109.4,
+  "duration": 5.64,
+  "text": "Here Here is where we're at."
+ },
+ {
+  "start": 1111.64,
+  "duration": 6.08,
+  "text": "Um Now, let's take a look at what OpenAI"
+ },
+ {
+  "start": 1115.04,
+  "duration": 6.84,
+  "text": "did. Okay, so here we have the same"
+ },
+ {
+  "start": 1117.72,
+  "duration": 6.28,
+  "text": "prompt fed into GPT-3.5, and it's funny."
+ },
+ {
+  "start": 1121.88,
+  "duration": 3.92,
+  "text": "I can instantly tell this is GPT-3.5 cuz"
+ },
+ {
+  "start": 1124.0,
+  "duration": 3.0,
+  "text": "it's cleaner, and it's not neon, and"
+ },
+ {
+  "start": 1125.8,
+  "duration": 3.4,
+  "text": "it's not trying to go for some"
+ },
+ {
+  "start": 1127.0,
+  "duration": 3.4,
+  "text": "futuristic spin."
+ },
+ {
+  "start": 1129.2,
+  "duration": 4.04,
+  "text": "It looks very simple. I think this is"
+ },
+ {
+  "start": 1130.4,
+  "duration": 4.76,
+  "text": "actually a website or app that I would"
+ },
+ {
+  "start": 1133.24,
+  "duration": 4.24,
+  "text": "probably be more inclined to engage"
+ },
+ {
+  "start": 1135.16,
+  "duration": 3.96,
+  "text": "with. It's also more visually perceptive"
+ },
+ {
+  "start": 1137.48,
+  "duration": 3.92,
+  "text": "to me, right? Like, what do I have at"
+ },
+ {
+  "start": 1139.12,
+  "duration": 3.28,
+  "text": "the front here? It's this 5-day trip"
+ },
+ {
+  "start": 1141.4,
+  "duration": 2.72,
+  "text": "that,"
+ },
+ {
+  "start": 1142.4,
+  "duration": 3.12,
+  "text": "you know, I want to go on. It's giving"
+ },
+ {
+  "start": 1144.12,
+  "duration": 3.16,
+  "text": "me the basic information that I need to"
+ },
+ {
+  "start": 1145.52,
+  "duration": 3.92,
+  "text": "know at the start. It has a bunch of"
+ },
+ {
+  "start": 1147.28,
+  "duration": 4.12,
+  "text": "different tabs as well. But, again, it"
+ },
+ {
+  "start": 1149.44,
+  "duration": 3.2,
+  "text": "isn't what I specified on the napkin."
+ },
+ {
+  "start": 1151.4,
+  "duration": 3.08,
+  "text": "So, I think this might be a skill issue"
+ },
+ {
+  "start": 1152.64,
+  "duration": 3.2,
+  "text": "on our side, Josh. Um but otherwise,"
+ },
+ {
+  "start": 1154.48,
+  "duration": 3.08,
+  "text": "like look at these graphics. They're"
+ },
+ {
+  "start": 1155.84,
+  "duration": 4.52,
+  "text": "like really good. One thing I've noticed"
+ },
+ {
+  "start": 1157.56,
+  "duration": 5.36,
+  "text": "is stylistically, although both models"
+ },
+ {
+  "start": 1160.36,
+  "duration": 5.96,
+  "text": "create very different-looking things,"
+ },
+ {
+  "start": 1162.92,
+  "duration": 5.04,
+  "text": "the animation style looks the same. Have"
+ },
+ {
+  "start": 1166.32,
+  "duration": 3.52,
+  "text": "you noticed that? Even with the game"
+ },
+ {
+  "start": 1167.96,
+  "duration": 4.0,
+  "text": "previously that we just demoed, the"
+ },
+ {
+  "start": 1169.84,
+  "duration": 4.92,
+  "text": "avatar looked the same, it was given the"
+ },
+ {
+  "start": 1171.96,
+  "duration": 4.76,
+  "text": "same sort of title, and the objects"
+ },
+ {
+  "start": 1174.76,
+  "duration": 3.92,
+  "text": "interacted in the same way. We're seeing"
+ },
+ {
+  "start": 1176.72,
+  "duration": 3.36,
+  "text": "this here. So, maybe it's just uh a"
+ },
+ {
+  "start": 1178.68,
+  "duration": 3.64,
+  "text": "change in quality actually"
+ },
+ {
+  "start": 1180.08,
+  "duration": 4.12,
+  "text": ">> prefer GPT 5.5 on this"
+ },
+ {
+  "start": 1182.32,
+  "duration": 4.0,
+  "text": "Yeah, this is crazy. I'm just going to"
+ },
+ {
+  "start": 1184.2,
+  "duration": 3.08,
+  "text": "suspect there's a prompt issue there."
+ },
+ {
+  "start": 1186.32,
+  "duration": 2.36,
+  "text": "Where"
+ },
+ {
+  "start": 1187.28,
+  "duration": 3.2,
+  "text": "like we clearly we asked for something"
+ },
+ {
+  "start": 1188.68,
+  "duration": 3.24,
+  "text": "that we didn't actually want. But here"
+ },
+ {
+  "start": 1190.48,
+  "duration": 4.08,
+  "text": "it is. I think if you're just comparing"
+ },
+ {
+  "start": 1191.92,
+  "duration": 4.68,
+  "text": "them apples to apples, uh ChatGPT and"
+ },
+ {
+  "start": 1194.56,
+  "duration": 4.2,
+  "text": "Codex is like no-brainer 10 times"
+ },
+ {
+  "start": 1196.6,
+  "duration": 3.96,
+  "text": "better. I far prefer this. If you look"
+ },
+ {
+  "start": 1198.76,
+  "duration": 3.12,
+  "text": "at the original napkin photo, this is"
+ },
+ {
+  "start": 1200.56,
+  "duration": 3.24,
+  "text": "much more accurate to what the design"
+ },
+ {
+  "start": 1201.88,
+  "duration": 3.52,
+  "text": "looked like on that original piece of"
+ },
+ {
+  "start": 1203.8,
+  "duration": 3.08,
+  "text": "paper. And then if you also just compare"
+ },
+ {
+  "start": 1205.4,
+  "duration": 3.2,
+  "text": "the general design, this is far easier"
+ },
+ {
+  "start": 1206.88,
+  "duration": 3.28,
+  "text": "to understand. It's just a lot less"
+ },
+ {
+  "start": 1208.6,
+  "duration": 3.68,
+  "text": "dense, it's designed better. I"
+ },
+ {
+  "start": 1210.16,
+  "duration": 3.92,
+  "text": ">> wouldn't even say this is really"
+ },
+ {
+  "start": 1212.28,
+  "duration": 3.52,
+  "text": "a fair comparison. It seems like Codex"
+ },
+ {
+  "start": 1214.08,
+  "duration": 3.0,
+  "text": "just like completely crushed this. And"
+ },
+ {
+  "start": 1215.8,
+  "duration": 3.96,
+  "text": "it has all the functionality built in,"
+ },
+ {
+  "start": 1217.08,
+  "duration": 4.44,
+  "text": "it looks good. I'm giving another win to"
+ },
+ {
+  "start": 1219.76,
+  "duration": 2.8,
+  "text": "Codex here. That's two for two."
+ },
+ {
+  "start": 1221.52,
+  "duration": 2.56,
+  "text": ">> Wow, look, I've got like a"
+ },
+ {
+  "start": 1222.56,
+  "duration": 3.04,
+  "text": "re-optimization"
+ },
+ {
+  "start": 1224.08,
+  "duration": 3.44,
+  "text": "uh toggle at the top, and it actually"
+ },
+ {
+  "start": 1225.6,
+  "duration": 3.08,
+  "text": "updated. I wonder where it's pulling"
+ },
+ {
+  "start": 1227.52,
+  "duration": 2.84,
+  "text": "that data from or maybe"
+ },
+ {
+  "start": 1228.68,
+  "duration": 2.56,
+  "text": ">> hooked into data. Look at that. Yeah,"
+ },
+ {
+  "start": 1230.36,
+  "duration": 3.32,
+  "text": "impressive stuff."
+ },
+ {
+  "start": 1231.24,
+  "duration": 4.64,
+  "text": ">> Very, very cool. Now, one major reason"
+ },
+ {
+  "start": 1233.68,
+  "duration": 3.76,
+  "text": "why both of these models have advanced"
+ },
+ {
+  "start": 1235.88,
+  "duration": 4.08,
+  "text": "so rapidly over the last couple of"
+ },
+ {
+  "start": 1237.44,
+  "duration": 4.84,
+  "text": "months is something known as the AI"
+ },
+ {
+  "start": 1239.96,
+  "duration": 4.12,
+  "text": "model harness. Now, you have the AI"
+ },
+ {
+  "start": 1242.28,
+  "duration": 3.68,
+  "text": "model, which is something that you and I"
+ },
+ {
+  "start": 1244.08,
+  "duration": 4.92,
+  "text": "have interacted with quite a lot. It's"
+ },
+ {
+  "start": 1245.96,
+  "duration": 4.64,
+  "text": "via ChatGPT or Claude itself. But"
+ },
+ {
+  "start": 1249.0,
+  "duration": 3.04,
+  "text": "there's an added layer that you can put"
+ },
+ {
+  "start": 1250.6,
+  "duration": 4.36,
+  "text": "on top of this model, which comes in the"
+ },
+ {
+  "start": 1252.04,
+  "duration": 5.44,
+  "text": "form of pre- prescriptive prompts that"
+ },
+ {
+  "start": 1254.96,
+  "duration": 4.92,
+  "text": "are engineered to make the model act in"
+ },
+ {
+  "start": 1257.48,
+  "duration": 4.08,
+  "text": "a particular way. But it's also the"
+ },
+ {
+  "start": 1259.88,
+  "duration": 3.96,
+  "text": "environment that the model works in."
+ },
+ {
+  "start": 1261.56,
+  "duration": 3.64,
+  "text": "It's also the policies that you set to"
+ },
+ {
+  "start": 1263.84,
+  "duration": 4.48,
+  "text": "make sure that the model acts and"
+ },
+ {
+  "start": 1265.2,
+  "duration": 4.52,
+  "text": "behaves and sounds in a particular way."
+ },
+ {
+  "start": 1268.32,
+  "duration": 4.0,
+  "text": "That's why we talked about Claude's"
+ },
+ {
+  "start": 1269.72,
+  "duration": 4.84,
+  "text": "personality earlier being better than"
+ },
+ {
+  "start": 1272.32,
+  "duration": 4.76,
+  "text": "ChatGPT. It all plays into the product"
+ },
+ {
+  "start": 1274.56,
+  "duration": 4.56,
+  "text": "experience. And what we figured out was"
+ },
+ {
+  "start": 1277.08,
+  "duration": 5.24,
+  "text": "it's an entirely new product category on"
+ },
+ {
+  "start": 1279.12,
+  "duration": 4.92,
+  "text": "its own. In fact, Cursor had some news"
+ },
+ {
+  "start": 1282.32,
+  "duration": 5.44,
+  "text": "over the last couple of days where they"
+ },
+ {
+  "start": 1284.04,
+  "duration": 5.28,
+  "text": "made their harness Cursor SDK available"
+ },
+ {
+  "start": 1287.76,
+  "duration": 5.2,
+  "text": "via API. And the reason why this is such"
+ },
+ {
+  "start": 1289.32,
+  "duration": 5.76,
+  "text": "a big deal is critics criticized Cursor"
+ },
+ {
+  "start": 1292.96,
+  "duration": 3.88,
+  "text": "for being an AI wrapper, which meant"
+ },
+ {
+  "start": 1295.08,
+  "duration": 4.68,
+  "text": "that Cursor doesn't have a model of its"
+ },
+ {
+  "start": 1296.84,
+  "duration": 4.92,
+  "text": "own. It would just create this harness,"
+ },
+ {
+  "start": 1299.76,
+  "duration": 5.52,
+  "text": "a set of prompts and environments"
+ },
+ {
+  "start": 1301.76,
+  "duration": 5.16,
+  "text": "around, say, Claude or ChatGPT. And so"
+ },
+ {
+  "start": 1305.28,
+  "duration": 4.2,
+  "text": "people would say, \"Mm, Cursor isn't"
+ },
+ {
+  "start": 1306.92,
+  "duration": 4.24,
+  "text": "actually special.\" Turns out the wrapper"
+ },
+ {
+  "start": 1309.48,
+  "duration": 3.96,
+  "text": "or the harness actually made these"
+ },
+ {
+  "start": 1311.16,
+  "duration": 4.36,
+  "text": "models way more intelligent. In fact, if"
+ },
+ {
+  "start": 1313.44,
+  "duration": 5.72,
+  "text": "you added Cursor's harness on top of"
+ },
+ {
+  "start": 1315.52,
+  "duration": 5.24,
+  "text": "GPT-5.5 and Claude Opus 4.7 right now,"
+ },
+ {
+  "start": 1319.16,
+  "duration": 3.84,
+  "text": "you end up with a smarter, more"
+ },
+ {
+  "start": 1320.76,
+  "duration": 3.76,
+  "text": "intelligent, more efficient model than"
+ },
+ {
+  "start": 1323.0,
+  "duration": 3.52,
+  "text": "the actual base models themselves. Now,"
+ },
+ {
+  "start": 1324.52,
+  "duration": 3.2,
+  "text": "remember, AI labs spent hundreds of"
+ },
+ {
+  "start": 1326.52,
+  "duration": 2.68,
+  "text": "millions of dollars to train these"
+ },
+ {
+  "start": 1327.72,
+  "duration": 3.32,
+  "text": "models and to create the best thing and"
+ },
+ {
+  "start": 1329.2,
+  "duration": 3.36,
+  "text": "put their best foot forward. And still"
+ },
+ {
+  "start": 1331.04,
+  "duration": 3.4,
+  "text": "you have a startup which is worth What"
+ },
+ {
+  "start": 1332.56,
+  "duration": 3.52,
+  "text": "is it now? $10 million right now?"
+ },
+ {
+  "start": 1334.44,
+  "duration": 4.12,
+  "text": "Potentially being acquired by xAI for"
+ },
+ {
+  "start": 1336.08,
+  "duration": 4.64,
+  "text": "$60 million creating a better model on"
+ },
+ {
+  "start": 1338.56,
+  "duration": 4.36,
+  "text": "top. So, the harness and the AI model"
+ },
+ {
+  "start": 1340.72,
+  "duration": 3.68,
+  "text": "are arguably one in the same at this"
+ },
+ {
+  "start": 1342.92,
+  "duration": 3.12,
+  "text": "point. And it's just a valuable mode to"
+ },
+ {
+  "start": 1344.4,
+  "duration": 3.2,
+  "text": "point out that these models aren't just"
+ },
+ {
+  "start": 1346.04,
+  "duration": 3.2,
+  "text": "better at coding because of the base"
+ },
+ {
+  "start": 1347.6,
+  "duration": 3.68,
+  "text": "model itself. It's because of this thing"
+ },
+ {
+  "start": 1349.24,
+  "duration": 3.64,
+  "text": "known as a harness."
+ },
+ {
+  "start": 1351.28,
+  "duration": 2.96,
+  "text": ">> Yeah, and the harness is the the"
+ },
+ {
+  "start": 1352.88,
+  "duration": 2.92,
+  "text": "difference maker when it comes to"
+ },
+ {
+  "start": 1354.24,
+  "duration": 3.6,
+  "text": "building the super app. It's like every"
+ },
+ {
+  "start": 1355.8,
+  "duration": 4.36,
+  "text": "single company is trying to build the"
+ },
+ {
+  "start": 1357.84,
+  "duration": 3.92,
+  "text": "super app, the all-in-one application"
+ },
+ {
+  "start": 1360.16,
+  "duration": 3.4,
+  "text": "that kind of serves as your operating"
+ },
+ {
+  "start": 1361.76,
+  "duration": 3.52,
+  "text": "system. Anytime you need to engage with"
+ },
+ {
+  "start": 1363.56,
+  "duration": 3.44,
+  "text": "AI, this is the place that you could do"
+ },
+ {
+  "start": 1365.28,
+  "duration": 2.84,
+  "text": "it. And it's all-encompassing. It's"
+ },
+ {
+  "start": 1367.0,
+  "duration": 2.84,
+  "text": "all-in-one. Now, one of the best"
+ },
+ {
+  "start": 1368.12,
+  "duration": 3.32,
+  "text": "applications we've seen for this in the"
+ },
+ {
+  "start": 1369.84,
+  "duration": 3.64,
+  "text": "early days has been something like Open"
+ },
+ {
+  "start": 1371.44,
+  "duration": 4.0,
+  "text": "Claude, where it's this extension of"
+ },
+ {
+  "start": 1373.48,
+  "duration": 5.08,
+  "text": "what an operating system could look like"
+ },
+ {
+  "start": 1375.44,
+  "duration": 4.52,
+  "text": "starting with AI at the foundation. And"
+ },
+ {
+  "start": 1378.56,
+  "duration": 3.08,
+  "text": "Open Claude did a really amazing job of"
+ },
+ {
+  "start": 1379.96,
+  "duration": 4.88,
+  "text": "that. And now in some news this week,"
+ },
+ {
+  "start": 1381.64,
+  "duration": 4.48,
+  "text": "you can now use your ChatGPT account to"
+ },
+ {
+  "start": 1384.84,
+  "duration": 3.04,
+  "text": "generate tokens with Openclaw. So,"
+ },
+ {
+  "start": 1386.12,
+  "duration": 3.28,
+  "text": "previously you had to use the API,"
+ },
+ {
+  "start": 1387.88,
+  "duration": 3.28,
+  "text": "whether you were using Anthropic or"
+ },
+ {
+  "start": 1389.4,
+  "duration": 3.44,
+  "text": "OpenAI or any of the other models, and"
+ },
+ {
+  "start": 1391.16,
+  "duration": 3.76,
+  "text": "it was pretty expensive. It cost a lot"
+ },
+ {
+  "start": 1392.84,
+  "duration": 3.68,
+  "text": "of money. Now, thanks to Sam Altman this"
+ },
+ {
+  "start": 1394.92,
+  "duration": 2.72,
+  "text": "week announcing, you can actually use"
+ },
+ {
+  "start": 1396.52,
+  "duration": 2.72,
+  "text": "your account connected with it. And I"
+ },
+ {
+  "start": 1397.64,
+  "duration": 3.28,
+  "text": "think this is the beginning of a"
+ },
+ {
+  "start": 1399.24,
+  "duration": 3.44,
+  "text": "multi-step plan"
+ },
+ {
+  "start": 1400.92,
+  "duration": 4.08,
+  "text": "to really integrate Openclaw directly"
+ },
+ {
+  "start": 1402.68,
+  "duration": 4.12,
+  "text": "into Codex in a way that Anthropic"
+ },
+ {
+  "start": 1405.0,
+  "duration": 4.24,
+  "text": "can't, because if you'll remember,"
+ },
+ {
+  "start": 1406.8,
+  "duration": 3.8,
+  "text": "OpenAI owns Openclaw. They bought Peter"
+ },
+ {
+  "start": 1409.24,
+  "duration": 3.12,
+  "text": "and granted Openclaw will stay open"
+ },
+ {
+  "start": 1410.6,
+  "duration": 3.24,
+  "text": "source forever, but they have the"
+ },
+ {
+  "start": 1412.36,
+  "duration": 2.6,
+  "text": "ability to actually integrate directly"
+ },
+ {
+  "start": 1413.84,
+  "duration": 2.76,
+  "text": "into their products, and I suspect"
+ },
+ {
+  "start": 1414.96,
+  "duration": 3.32,
+  "text": "that's what we're going to see. In fact,"
+ },
+ {
+  "start": 1416.6,
+  "duration": 3.32,
+  "text": "we even got some confirmation from"
+ },
+ {
+  "start": 1418.28,
+  "duration": 3.96,
+  "text": "another post from one of the Codex"
+ },
+ {
+  "start": 1419.92,
+  "duration": 4.56,
+  "text": "developers who replied to a post that"
+ },
+ {
+  "start": 1422.24,
+  "duration": 4.28,
+  "text": "was saying, \"Codex only needs a native"
+ },
+ {
+  "start": 1424.48,
+  "duration": 4.0,
+  "text": "editor, an iOS app, a full browser, and"
+ },
+ {
+  "start": 1426.52,
+  "duration": 4.04,
+  "text": "Openclaw.\" And the developer, Tibo,"
+ },
+ {
+  "start": 1428.48,
+  "duration": 4.24,
+  "text": "said, \"All of this and more is coming.\""
+ },
+ {
+  "start": 1430.56,
+  "duration": 4.0,
+  "text": "To which Sam Altman retweeted it. So, we"
+ },
+ {
+  "start": 1432.72,
+  "duration": 3.72,
+  "text": "are indeed getting Openclaw inside of"
+ },
+ {
+  "start": 1434.56,
+  "duration": 3.68,
+  "text": "Codex. We're getting a mobile iOS app so"
+ },
+ {
+  "start": 1436.44,
+  "duration": 3.2,
+  "text": "that you can access it remotely. And"
+ },
+ {
+  "start": 1438.24,
+  "duration": 3.44,
+  "text": "soon there's going to be no reason to"
+ },
+ {
+  "start": 1439.64,
+  "duration": 4.08,
+  "text": "really use a different app because it's"
+ },
+ {
+  "start": 1441.68,
+  "duration": 3.92,
+  "text": "going to be all-encompassing. Now, are"
+ },
+ {
+  "start": 1443.72,
+  "duration": 3.96,
+  "text": "there still downfalls? Yes. Computer use"
+ },
+ {
+  "start": 1445.6,
+  "duration": 3.68,
+  "text": "20% faster on Codex, but yesterday I was"
+ },
+ {
+  "start": 1447.68,
+  "duration": 4.2,
+  "text": "playing around with it. I told it to"
+ },
+ {
+  "start": 1449.28,
+  "duration": 4.36,
+  "text": "increase the volume of my music, and it"
+ },
+ {
+  "start": 1451.88,
+  "duration": 3.56,
+  "text": "took 10 minutes to do it because it"
+ },
+ {
+  "start": 1453.64,
+  "duration": 3.56,
+  "text": "tried to increase the slider on Spotify"
+ },
+ {
+  "start": 1455.44,
+  "duration": 3.52,
+  "text": "even though it was max without actually"
+ },
+ {
+  "start": 1457.2,
+  "duration": 3.68,
+  "text": "increasing my system audio. So, it's"
+ },
+ {
+  "start": 1458.96,
+  "duration": 4.04,
+  "text": "still a little dumb, but it is getting"
+ },
+ {
+  "start": 1460.88,
+  "duration": 3.84,
+  "text": "better. And I think this leads me to"
+ },
+ {
+  "start": 1463.0,
+  "duration": 4.72,
+  "text": "this post that I really love, the the"
+ },
+ {
+  "start": 1464.72,
+  "duration": 5.48,
+  "text": "vanilla maxing post"
+ },
+ {
+  "start": 1467.72,
+  "duration": 4.88,
+  "text": "which starts by saying, \"You should 100%"
+ },
+ {
+  "start": 1470.2,
+  "duration": 4.48,
+  "text": "be vanilla maxing. Just use the tools as"
+ },
+ {
+  "start": 1472.6,
+  "duration": 3.44,
+  "text": "they're handed to you. That's it.\""
+ },
+ {
+  "start": 1474.68,
+  "duration": 2.84,
+  "text": "Because a lot of people, and I've I've"
+ },
+ {
+  "start": 1476.04,
+  "duration": 3.16,
+  "text": "found this personally, and in fact, I've"
+ },
+ {
+  "start": 1477.52,
+  "duration": 2.92,
+  "text": "been caught by this personally, is that"
+ },
+ {
+  "start": 1479.2,
+  "duration": 2.48,
+  "text": "you try to get caught up in using all"
+ },
+ {
+  "start": 1480.44,
+  "duration": 3.36,
+  "text": "these different repos and these skills"
+ },
+ {
+  "start": 1481.68,
+  "duration": 4.0,
+  "text": "and these plugins, when the reality is"
+ },
+ {
+  "start": 1483.8,
+  "duration": 3.08,
+  "text": "is if you just wait, the AI labs are"
+ },
+ {
+  "start": 1485.68,
+  "duration": 2.48,
+  "text": "shipping fast enough, they'll just"
+ },
+ {
+  "start": 1486.88,
+  "duration": 3.16,
+  "text": "integrate it into your own native"
+ },
+ {
+  "start": 1488.16,
+  "duration": 2.76,
+  "text": "applications. So, I'm I'm vanilla"
+ },
+ {
+  "start": 1490.04,
+  "duration": 2.88,
+  "text": "maxing, you guys."
+ },
+ {
+  "start": 1490.92,
+  "duration": 4.92,
+  "text": ">> I I'm totally vanilla maxing as well,"
+ },
+ {
+  "start": 1492.92,
+  "duration": 5.4,
+  "text": "dude. Like, listen, Openclaw, uh, when"
+ },
+ {
+  "start": 1495.84,
+  "duration": 3.84,
+  "text": "it was hyped up, is was incredibly"
+ },
+ {
+  "start": 1498.32,
+  "duration": 3.2,
+  "text": "impressive and still is incredibly"
+ },
+ {
+  "start": 1499.68,
+  "duration": 3.68,
+  "text": "impressive. It opened up an entirely new"
+ },
+ {
+  "start": 1501.52,
+  "duration": 5.04,
+  "text": "product market and segment. That's why"
+ },
+ {
+  "start": 1503.36,
+  "duration": 4.84,
+  "text": "Open AI acquired them. But, something's"
+ },
+ {
+  "start": 1506.56,
+  "duration": 3.56,
+  "text": "majorly changed over the last couple of"
+ },
+ {
+  "start": 1508.2,
+  "duration": 3.56,
+  "text": "months, which is Open Claw has kind of"
+ },
+ {
+  "start": 1510.12,
+  "duration": 3.4,
+  "text": "fallen off. No one talks about it"
+ },
+ {
+  "start": 1511.76,
+  "duration": 3.48,
+  "text": "anymore. People have like who were"
+ },
+ {
+  "start": 1513.52,
+  "duration": 3.16,
+  "text": "complaining about the errors and bugs"
+ },
+ {
+  "start": 1515.24,
+  "duration": 2.76,
+  "text": "that they were facing have kind of gone"
+ },
+ {
+  "start": 1516.68,
+  "duration": 2.52,
+  "text": "silent because they've just grown bored"
+ },
+ {
+  "start": 1518.0,
+  "duration": 3.08,
+  "text": "and they don't want to put their energy"
+ },
+ {
+  "start": 1519.2,
+  "duration": 3.64,
+  "text": "and effort into it. And the reason why"
+ },
+ {
+  "start": 1521.08,
+  "duration": 4.4,
+  "text": "is because although these tools are"
+ },
+ {
+  "start": 1522.84,
+  "duration": 4.72,
+  "text": "very, uh, frontier level, they can't"
+ },
+ {
+  "start": 1525.48,
+  "duration": 4.24,
+  "text": "actually be scaled to a practical use."
+ },
+ {
+  "start": 1527.56,
+  "duration": 3.52,
+  "text": "You you don't feel safe integrating Open"
+ },
+ {
+  "start": 1529.72,
+  "duration": 3.32,
+  "text": "Claw into your desktop where you have"
+ },
+ {
+  "start": 1531.08,
+  "duration": 3.96,
+  "text": "personal files. I've seen horror stories"
+ },
+ {
+  "start": 1533.04,
+  "duration": 4.2,
+  "text": "where they access credit card data and"
+ },
+ {
+  "start": 1535.04,
+  "duration": 3.84,
+  "text": "expose that or where they delete deleted"
+ },
+ {
+  "start": 1537.24,
+  "duration": 3.16,
+  "text": "old wedding photos and the wife was"
+ },
+ {
+  "start": 1538.88,
+  "duration": 4.04,
+  "text": "super angry. Bunch of the stuff like"
+ },
+ {
+  "start": 1540.4,
+  "duration": 4.32,
+  "text": "that. If you are able to get given or"
+ },
+ {
+  "start": 1542.92,
+  "duration": 4.88,
+  "text": "access to a tool that comes under a"
+ },
+ {
+  "start": 1544.72,
+  "duration": 7.0,
+  "text": "branded reputation such as, uh, chat"
+ },
+ {
+  "start": 1547.8,
+  "duration": 5.2,
+  "text": "GPT, um, Codex or Claude Co-work where"
+ },
+ {
+  "start": 1551.72,
+  "duration": 3.92,
+  "text": "it kind of like takes over your computer"
+ },
+ {
+  "start": 1553.0,
+  "duration": 4.36,
+  "text": "but in a sandboxed environment. that"
+ },
+ {
+  "start": 1555.64,
+  "duration": 4.32,
+  "text": "Nvidia also released Nemo Claw, which is"
+ },
+ {
+  "start": 1557.36,
+  "duration": 4.56,
+  "text": "like the enterprise grade secure version"
+ },
+ {
+  "start": 1559.96,
+  "duration": 3.2,
+  "text": "of Open Claw. You're vanilla maxing."
+ },
+ {
+  "start": 1561.92,
+  "duration": 2.88,
+  "text": "That is the way to do it and there's no"
+ },
+ {
+  "start": 1563.16,
+  "duration": 4.44,
+  "text": "need to rush ahead and lose all your"
+ },
+ {
+  "start": 1564.8,
+  "duration": 4.0,
+  "text": "data, uh, as a consequence. So, that"
+ },
+ {
+  "start": 1567.6,
+  "duration": 2.68,
+  "text": "that that's basically it for the"
+ },
+ {
+  "start": 1568.8,
+  "duration": 3.72,
+  "text": "episode. We wanted to give you a"
+ },
+ {
+  "start": 1570.28,
+  "duration": 5.68,
+  "text": "comprehensive guide and insight into"
+ },
+ {
+  "start": 1572.52,
+  "duration": 4.84,
+  "text": "Codex GPT 5.5 versus Claude Opus 4.7."
+ },
+ {
+  "start": 1575.96,
+  "duration": 2.96,
+  "text": "There's a lot of numbers in there but"
+ },
+ {
+  "start": 1577.36,
+  "duration": 4.04,
+  "text": "basically the best coding models from"
+ },
+ {
+  "start": 1578.92,
+  "duration": 5.12,
+  "text": "both sides to see which is better and"
+ },
+ {
+  "start": 1581.4,
+  "duration": 4.76,
+  "text": "the truth is there isn't a clear winner"
+ },
+ {
+  "start": 1584.04,
+  "duration": 5.48,
+  "text": "right now. I would say it's probably"
+ },
+ {
+  "start": 1586.16,
+  "duration": 6.72,
+  "text": "Codex GPT 5.5 but the narrative switched"
+ },
+ {
+  "start": 1589.52,
+  "duration": 4.8,
+  "text": "so recently that maybe maybe Claude can"
+ },
+ {
+  "start": 1592.88,
+  "duration": 3.64,
+  "text": "still catch up. And the only reason why"
+ },
+ {
+  "start": 1594.32,
+  "duration": 3.32,
+  "text": "I say that, Josh, is there's a model"
+ },
+ {
+  "start": 1596.52,
+  "duration": 3.24,
+  "text": "that we haven't discussed or"
+ },
+ {
+  "start": 1597.64,
+  "duration": 5.04,
+  "text": "demonstrated yet because we can't. It's"
+ },
+ {
+  "start": 1599.76,
+  "duration": 5.2,
+  "text": "called Claude Mythos. Um, it was kind of"
+ },
+ {
+  "start": 1602.68,
+  "duration": 5.12,
+  "text": "pseudo released, uh, about, uh, a few"
+ },
+ {
+  "start": 1604.96,
+  "duration": 5.4,
+  "text": "weeks ago and on all benchmarks it is"
+ },
+ {
+  "start": 1607.8,
+  "duration": 4.68,
+  "text": "technically better than 5.5. But the"
+ },
+ {
+  "start": 1610.36,
+  "duration": 4.52,
+  "text": "reason why we can't demo it is we can't"
+ },
+ {
+  "start": 1612.48,
+  "duration": 4.04,
+  "text": "get access to it. And the reason cited"
+ },
+ {
+  "start": 1614.88,
+  "duration": 3.44,
+  "text": "by Anthropic was because it's too"
+ },
+ {
+  "start": 1616.52,
+  "duration": 3.32,
+  "text": "dangerous. It's a cybersecurity risk. In"
+ },
+ {
+  "start": 1618.32,
+  "duration": 3.48,
+  "text": "fact, it wasn't just Anthropic saying"
+ },
+ {
+  "start": 1619.84,
+  "duration": 3.6,
+  "text": "it, it was Peter Heskett of the US"
+ },
+ {
+  "start": 1621.8,
+  "duration": 3.56,
+  "text": "Department of War also saying this,"
+ },
+ {
+  "start": 1623.44,
+  "duration": 4.16,
+  "text": "right? So there's concerns around that."
+ },
+ {
+  "start": 1625.36,
+  "duration": 3.84,
+  "text": "OpenAI has created a Mitos-level type"
+ },
+ {
+  "start": 1627.6,
+  "duration": 3.32,
+  "text": "model here, but has made it available to"
+ },
+ {
+  "start": 1629.2,
+  "duration": 3.08,
+  "text": "everyone. And so the argument could be"
+ },
+ {
+  "start": 1630.92,
+  "duration": 2.92,
+  "text": "made that it's just because Anthropic"
+ },
+ {
+  "start": 1632.28,
+  "duration": 2.76,
+  "text": "doesn't have enough compute. So there's"
+ },
+ {
+  "start": 1633.84,
+  "duration": 2.56,
+  "text": "a lot of rumors around this, but I'm"
+ },
+ {
+  "start": 1635.04,
+  "duration": 2.72,
+  "text": "excited to get my hands on the best"
+ },
+ {
+  "start": 1636.4,
+  "duration": 2.28,
+  "text": "models from each of these and compare"
+ },
+ {
+  "start": 1637.76,
+  "duration": 2.08,
+  "text": "them directly."
+ },
+ {
+  "start": 1638.68,
+  "duration": 1.56,
+  "text": ">> Yeah, and the compute has actually been"
+ },
+ {
+  "start": 1639.84,
+  "duration": 1.92,
+  "text": "degrading."
+ },
+ {
+  "start": 1640.24,
+  "duration": 3.28,
+  "text": ">> So I think I want to wrap this up on"
+ },
+ {
+  "start": 1641.76,
+  "duration": 3.36,
+  "text": "like what what do you actually currently"
+ },
+ {
+  "start": 1643.52,
+  "duration": 3.56,
+  "text": "use? What is the Limitless production"
+ },
+ {
+  "start": 1645.12,
+  "duration": 3.52,
+  "text": "stack? How are we using these AI models?"
+ },
+ {
+  "start": 1647.08,
+  "duration": 3.24,
+  "text": "And for me at least, it's not even"
+ },
+ {
+  "start": 1648.64,
+  "duration": 4.12,
+  "text": "close. I'm Codex pilled. I'm fully"
+ },
+ {
+  "start": 1650.32,
+  "duration": 4.48,
+  "text": "switched over. I am Codex superior"
+ },
+ {
+  "start": 1652.76,
+  "duration": 4.4,
+  "text": "domination. It's going to be the month"
+ },
+ {
+  "start": 1654.8,
+  "duration": 3.84,
+  "text": "of Codex. Maybe Anthropic will have a"
+ },
+ {
+  "start": 1657.16,
+  "duration": 4.08,
+  "text": "comeback, but that's not happening till"
+ },
+ {
+  "start": 1658.64,
+  "duration": 4.36,
+  "text": "at least June, July because this month"
+ },
+ {
+  "start": 1661.24,
+  "duration": 3.56,
+  "text": "is Codex month. So I've been using Codex"
+ },
+ {
+  "start": 1663.0,
+  "duration": 4.04,
+  "text": "for basically everything. All of the"
+ },
+ {
+  "start": 1664.8,
+  "duration": 5.48,
+  "text": "difficult tasks that I need. What I have"
+ },
+ {
+  "start": 1667.04,
+  "duration": 4.76,
+  "text": "found is that GPT 5.5 as an LLM as a"
+ },
+ {
+  "start": 1670.28,
+  "duration": 4.28,
+  "text": "language model, as a chatbot, is a"
+ },
+ {
+  "start": 1671.8,
+  "duration": 4.0,
+  "text": "little bit inferior to Opus 4.7, which I"
+ },
+ {
+  "start": 1674.56,
+  "duration": 2.48,
+  "text": "believe to be the better model better"
+ },
+ {
+  "start": 1675.8,
+  "duration": 3.52,
+  "text": "model if you're just chatting with an"
+ },
+ {
+  "start": 1677.04,
+  "duration": 4.12,
+  "text": "AI. I like its personality. It's warmer."
+ },
+ {
+  "start": 1679.32,
+  "duration": 3.84,
+  "text": "It's more precise. It normally gets the"
+ },
+ {
+  "start": 1681.16,
+  "duration": 3.6,
+  "text": "idea of what I want. So if I am building"
+ },
+ {
+  "start": 1683.16,
+  "duration": 4.68,
+  "text": "a complex project,"
+ },
+ {
+  "start": 1684.76,
+  "duration": 5.04,
+  "text": "Opus 4.7 is the orchestrator and Codex"
+ },
+ {
+  "start": 1687.84,
+  "duration": 4.0,
+  "text": "is the actual implementer, the executor"
+ },
+ {
+  "start": 1689.8,
+  "duration": 4.84,
+  "text": "of this code, of this plan. I've also"
+ },
+ {
+  "start": 1691.84,
+  "duration": 4.52,
+  "text": "noticed that Opus 4.7 is a bit inferior"
+ },
+ {
+  "start": 1694.64,
+  "duration": 3.36,
+  "text": "to 4.6 at a few things. And I think this"
+ },
+ {
+  "start": 1696.36,
+  "duration": 4.44,
+  "text": "is another piece of alpha here. I"
+ },
+ {
+  "start": 1698.0,
+  "duration": 4.88,
+  "text": "actually use Opus 4.6 whenever I'm doing"
+ },
+ {
+  "start": 1700.8,
+  "duration": 3.64,
+  "text": "anything relating to writing or word"
+ },
+ {
+  "start": 1702.88,
+  "duration": 3.08,
+  "text": "ingestion. So one of the projects I've"
+ },
+ {
+  "start": 1704.44,
+  "duration": 4.28,
+  "text": "been doing recently"
+ },
+ {
+  "start": 1705.96,
+  "duration": 4.84,
+  "text": "is Andrej Karpathy. He created this like"
+ },
+ {
+  "start": 1708.72,
+  "duration": 3.52,
+  "text": "wiki for your own person, where it then"
+ },
+ {
+  "start": 1710.8,
+  "duration": 3.0,
+  "text": "just files and it kind of writes these"
+ },
+ {
+  "start": 1712.24,
+  "duration": 4.2,
+  "text": "summaries for you and it creates a"
+ },
+ {
+  "start": 1713.8,
+  "duration": 4.96,
+  "text": "personal knowledge wiki. I use Opus 4.6"
+ },
+ {
+  "start": 1716.44,
+  "duration": 4.68,
+  "text": "exclusively for that because Opus 4.7 I"
+ },
+ {
+  "start": 1718.76,
+  "duration": 3.84,
+  "text": "think is far inferior at summarizing and"
+ },
+ {
+  "start": 1721.12,
+  "duration": 3.48,
+  "text": "kind of rewriting these topics that I"
+ },
+ {
+  "start": 1722.6,
+  "duration": 4.44,
+  "text": "use in my Obsidian. So that's kind of my"
+ },
+ {
+  "start": 1724.6,
+  "duration": 3.6,
+  "text": "stack. I use Opus for LLMs, Codex for"
+ },
+ {
+  "start": 1727.04,
+  "duration": 2.88,
+  "text": "everything else. It is what are you"
+ },
+ {
+  "start": 1728.2,
+  "duration": 2.36,
+  "text": "currently optimizing for? What are you"
+ },
+ {
+  "start": 1729.92,
+  "duration": 4.12,
+  "text": "planning on here?"
+ },
+ {
+  "start": 1730.56,
+  "duration": 5.0,
+  "text": ">> so, it's two things. When I have a my"
+ },
+ {
+  "start": 1734.04,
+  "duration": 3.16,
+  "text": "stack is actually way more"
+ },
+ {
+  "start": 1735.56,
+  "duration": 3.6,
+  "text": "diverse when it comes to just like the"
+ },
+ {
+  "start": 1737.2,
+  "duration": 3.8,
+  "text": "research side of things, only because"
+ },
+ {
+  "start": 1739.16,
+  "duration": 4.12,
+  "text": "I'm using the AI that's like available"
+ },
+ {
+  "start": 1741.0,
+  "duration": 4.2,
+  "text": "readily wherever I am, right? So, if I'm"
+ },
+ {
+  "start": 1743.28,
+  "duration": 4.56,
+  "text": "on X a lot and I see breaking news, I'm"
+ },
+ {
+  "start": 1745.2,
+  "duration": 4.24,
+  "text": "just tapping Grok because honestly, it's"
+ },
+ {
+  "start": 1747.84,
+  "duration": 3.72,
+  "text": "recent model. I think it's like Grok"
+ },
+ {
+  "start": 1749.44,
+  "duration": 3.16,
+  "text": "what is it? 4.3 at this point is"
+ },
+ {
+  "start": 1751.56,
+  "duration": 2.48,
+  "text": "actually pretty good and they have"
+ },
+ {
+  "start": 1752.6,
+  "duration": 3.32,
+  "text": "multiple agents that are kind of like"
+ },
+ {
+  "start": 1754.04,
+  "duration": 3.72,
+  "text": "running at this, right? But, for the"
+ },
+ {
+  "start": 1755.92,
+  "duration": 4.64,
+  "text": "core bulk of the work, I've started"
+ },
+ {
+  "start": 1757.76,
+  "duration": 5.76,
+  "text": "shifting towards uh GPT 5.5 for the"
+ },
+ {
+  "start": 1760.56,
+  "duration": 5.28,
+  "text": "research because 5.5 research, it thinks"
+ },
+ {
+  "start": 1763.52,
+  "duration": 3.64,
+  "text": "for so much longer and it has a much"
+ },
+ {
+  "start": 1765.84,
+  "duration": 3.32,
+  "text": "more in-depth discussion. In fact, I"
+ },
+ {
+  "start": 1767.16,
+  "duration": 3.64,
+  "text": "tested it out today because I was"
+ },
+ {
+  "start": 1769.16,
+  "duration": 4.08,
+  "text": "curious about"
+ },
+ {
+  "start": 1770.8,
+  "duration": 4.48,
+  "text": "the AI power stack and what stocks I"
+ },
+ {
+  "start": 1773.24,
+  "duration": 3.52,
+  "text": "should be investing in to get exposure"
+ },
+ {
+  "start": 1775.28,
+  "duration": 3.2,
+  "text": "to the power grid lines that are"
+ },
+ {
+  "start": 1776.76,
+  "duration": 2.96,
+  "text": "currently constraining AI data centers,"
+ },
+ {
+  "start": 1778.48,
+  "duration": 3.2,
+  "text": "right? I was like, all right, I give a"
+ },
+ {
+  "start": 1779.72,
+  "duration": 6.8,
+  "text": "detailed prompt to both Claude Opus 4.7"
+ },
+ {
+  "start": 1781.68,
+  "duration": 7.4,
+  "text": "and 5.5 and 5.5 completely cooked 4.7"
+ },
+ {
+  "start": 1786.52,
+  "duration": 5.16,
+  "text": "and it gave good reasoning why of"
+ },
+ {
+  "start": 1789.08,
+  "duration": 4.92,
+  "text": "whereas um 4.7 did not allow me to like"
+ },
+ {
+  "start": 1791.68,
+  "duration": 4.52,
+  "text": "kind of like ask it more questions. So,"
+ },
+ {
+  "start": 1794.0,
+  "duration": 4.24,
+  "text": "all in all, I think 5.5 is my preference"
+ },
+ {
+  "start": 1796.2,
+  "duration": 4.36,
+  "text": "right now. I still use 4.7 because of"
+ },
+ {
+  "start": 1798.24,
+  "duration": 5.44,
+  "text": "the personality. It's like less of an AI"
+ },
+ {
+  "start": 1800.56,
+  "duration": 4.84,
+  "text": "type of voice versus GPT 5.5. But again,"
+ },
+ {
+  "start": 1803.68,
+  "duration": 3.32,
+  "text": "I feel like Open AI is on a generational"
+ },
+ {
+  "start": 1805.4,
+  "duration": 3.92,
+  "text": "one right now and they might just kind"
+ },
+ {
+  "start": 1807.0,
+  "duration": 3.16,
+  "text": "of fix this in the next couple of hours"
+ },
+ {
+  "start": 1809.32,
+  "duration": 2.64,
+  "text": "at this point."
+ },
+ {
+  "start": 1810.16,
+  "duration": 3.0,
+  "text": ">> Yeah, it's coming it's coming quick and"
+ },
+ {
+  "start": 1811.96,
+  "duration": 2.68,
+  "text": "I think now is a good time to kind of"
+ },
+ {
+  "start": 1813.16,
+  "duration": 3.24,
+  "text": "get familiar with Codex to understand"
+ },
+ {
+  "start": 1814.64,
+  "duration": 3.0,
+  "text": "the way it works and as they implement"
+ },
+ {
+  "start": 1816.4,
+  "duration": 3.6,
+  "text": "these features, you'll be able to adopt"
+ },
+ {
+  "start": 1817.64,
+  "duration": 4.2,
+  "text": "them within the hour, within the day."
+ },
+ {
+  "start": 1820.0,
+  "duration": 3.08,
+  "text": "It's pretty amazing and it's been fun to"
+ },
+ {
+  "start": 1821.84,
+  "duration": 2.92,
+  "text": "just experiment, it's been fun to try"
+ },
+ {
+  "start": 1823.08,
+  "duration": 3.36,
+  "text": "something new and it's again,"
+ },
+ {
+  "start": 1824.76,
+  "duration": 4.08,
+  "text": "competition is just better for everyone."
+ },
+ {
+  "start": 1826.44,
+  "duration": 4.16,
+  "text": "So, the end winner of this is the user"
+ },
+ {
+  "start": 1828.84,
+  "duration": 2.92,
+  "text": "because for as low as $20 a month, you"
+ },
+ {
+  "start": 1830.6,
+  "duration": 3.28,
+  "text": "get access to all of this frontier"
+ },
+ {
+  "start": 1831.76,
+  "duration": 3.48,
+  "text": "intelligence, all of these capabilities"
+ },
+ {
+  "start": 1833.88,
+  "duration": 3.12,
+  "text": "and it's just it's really been"
+ },
+ {
+  "start": 1835.24,
+  "duration": 3.84,
+  "text": "unbelievable to watch. So, that is the"
+ },
+ {
+  "start": 1837.0,
+  "duration": 4.4,
+  "text": "comparison, Codex versus Opus. If you"
+ },
+ {
+  "start": 1839.08,
+  "duration": 4.32,
+  "text": "have not tried both of them, I encourage"
+ },
+ {
+  "start": 1841.4,
+  "duration": 3.44,
+  "text": "you to give it a try. Test the prompts"
+ },
+ {
+  "start": 1843.4,
+  "duration": 3.2,
+  "text": "against one another if you have any type"
+ },
+ {
+  "start": 1844.84,
+  "duration": 3.68,
+  "text": "of work that you need. If you're working"
+ },
+ {
+  "start": 1846.6,
+  "duration": 3.8,
+  "text": "on a computer at all, chances are you"
+ },
+ {
+  "start": 1848.52,
+  "duration": 3.96,
+  "text": "can use AI to help you do your job even"
+ },
+ {
+  "start": 1850.4,
+  "duration": 3.56,
+  "text": "better. Or you could just use it to help"
+ },
+ {
+  "start": 1852.48,
+  "duration": 2.72,
+  "text": "you do hobbies and side projects that"
+ },
+ {
+  "start": 1853.96,
+  "duration": 2.2,
+  "text": "you've always wanted to do. So, give it"
+ },
+ {
+  "start": 1855.2,
+  "duration": 2.32,
+  "text": "a try."
+ },
+ {
+  "start": 1856.16,
+  "duration": 3.16,
+  "text": "Let us know your preference, Codex,"
+ },
+ {
+  "start": 1857.52,
+  "duration": 3.48,
+  "text": "Cloud Code, which one is it going to be?"
+ },
+ {
+  "start": 1859.32,
+  "duration": 2.8,
+  "text": "Um, I think that's probably it for the"
+ },
+ {
+  "start": 1861.0,
+  "duration": 2.24,
+  "text": "episode. Thank you guys so much for"
+ },
+ {
+  "start": 1862.12,
+  "duration": 2.24,
+  "text": "watching. If you enjoyed it, please"
+ },
+ {
+  "start": 1863.24,
+  "duration": 3.16,
+  "text": "don't forget to share it with your"
+ },
+ {
+  "start": 1864.36,
+  "duration": 4.08,
+  "text": "friends. Let them know which model they"
+ },
+ {
+  "start": 1866.4,
+  "duration": 3.84,
+  "text": "picked. And also, don't forget to rate"
+ },
+ {
+  "start": 1868.44,
+  "duration": 3.28,
+  "text": "it five stars on your favorite podcast"
+ },
+ {
+  "start": 1870.24,
+  "duration": 3.76,
+  "text": "listening platform. Any thoughts CJ"
+ },
+ {
+  "start": 1871.72,
+  "duration": 3.64,
+  "text": "before we we go? No, that's it. Thank"
+ },
+ {
+  "start": 1874.0,
+  "duration": 4.52,
+  "text": "you guys so much for listening and we'll"
+ },
+ {
+  "start": 1875.36,
+  "duration": 3.16,
+  "text": "see you on the next one."
+ }
+]

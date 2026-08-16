@@ -1,0 +1,1247 @@
+[
+ {
+  "start": 0.0,
+  "duration": 5.12,
+  "text": "Figure just dropped a new demo, and"
+ },
+ {
+  "start": 2.64,
+  "duration": 4.52,
+  "text": "honestly, I had to watch it three times"
+ },
+ {
+  "start": 5.12,
+  "duration": 5.24,
+  "text": "because what you're looking at right now"
+ },
+ {
+  "start": 7.16,
+  "duration": 6.44,
+  "text": "isn't CGI. This is Figure 03, their"
+ },
+ {
+  "start": 10.36,
+  "duration": 5.96,
+  "text": "brand new humanoid autonomously tidying"
+ },
+ {
+  "start": 13.6,
+  "duration": 2.72,
+  "text": "a living room."
+ },
+ {
+  "start": 16.375,
+  "duration": 2.02,
+  "text": ">> [music]"
+ },
+ {
+  "start": 38.8,
+  "duration": 4.28,
+  "text": ">> Watch this. It sprays a surface and"
+ },
+ {
+  "start": 41.32,
+  "duration": 4.2,
+  "text": "wipes it down, [music] picks up a bin"
+ },
+ {
+  "start": 43.08,
+  "duration": 4.84,
+  "text": "with both hands, collects objects off a"
+ },
+ {
+  "start": 45.52,
+  "duration": 4.36,
+  "text": "table and a sofa, tucks the bin under"
+ },
+ {
+  "start": 47.92,
+  "duration": 4.12,
+  "text": "one arm to free its hand, [music] pushes"
+ },
+ {
+  "start": 49.88,
+  "duration": 4.485,
+  "text": "a pillow back onto the couch, picks up a"
+ },
+ {
+  "start": 52.04,
+  "duration": 4.68,
+  "text": "TV remote, reorientates it in its"
+ },
+ {
+  "start": 54.365,
+  "duration": 4.915,
+  "text": "[music] hand, and turns off the TV. All"
+ },
+ {
+  "start": 56.72,
+  "duration": 4.84,
+  "text": "of that in a messy, unpredictable living"
+ },
+ {
+  "start": 59.28,
+  "duration": 4.4,
+  "text": "room. No instructions, no human in the"
+ },
+ {
+  "start": 61.56,
+  "duration": 4.24,
+  "text": "loop, just a robot figuring it [music]"
+ },
+ {
+  "start": 63.68,
+  "duration": 4.4,
+  "text": "out. Every robot demo before this"
+ },
+ {
+  "start": 65.8,
+  "duration": 3.8,
+  "text": "happened in a structured environment."
+ },
+ {
+  "start": 68.08,
+  "duration": 4.48,
+  "text": "Factory floor, dishwasher [music]"
+ },
+ {
+  "start": 69.6,
+  "duration": 5.52,
+  "text": "station, laundry room, very controlled,"
+ },
+ {
+  "start": 72.56,
+  "duration": 4.56,
+  "text": "predictable, step-by-step. A living room"
+ },
+ {
+  "start": 75.12,
+  "duration": 4.4,
+  "text": "is none of these things. Objects"
+ },
+ {
+  "start": 77.12,
+  "duration": 4.8,
+  "text": "scattered randomly, no two days look the"
+ },
+ {
+  "start": 79.52,
+  "duration": 4.72,
+  "text": "same, and Figure's robot handled it with"
+ },
+ {
+  "start": 81.92,
+  "duration": 4.52,
+  "text": "a single unified [music] AI model. No"
+ },
+ {
+  "start": 84.24,
+  "duration": 4.28,
+  "text": "specialized controllers for each task."
+ },
+ {
+  "start": 86.44,
+  "duration": 5.32,
+  "text": "That's new. The system running this is"
+ },
+ {
+  "start": 88.52,
+  "duration": 3.24,
+  "text": "called Helix 2."
+ },
+ {
+  "start": 99.4,
+  "duration": 3.24,
+  "text": "Three layers [music] working"
+ },
+ {
+  "start": 100.56,
+  "duration": 4.04,
+  "text": "simultaneously. The top layer handles"
+ },
+ {
+  "start": 102.64,
+  "duration": 3.76,
+  "text": "reasoning, understanding the scene,"
+ },
+ {
+  "start": 104.6,
+  "duration": 3.8,
+  "text": "deciding what to [music] do. The middle"
+ },
+ {
+  "start": 106.4,
+  "duration": 4.8,
+  "text": "layer converts that into full body"
+ },
+ {
+  "start": 108.4,
+  "duration": 4.56,
+  "text": "movements at 200 times per second. The"
+ },
+ {
+  "start": 111.2,
+  "duration": 4.081,
+  "text": "bottom layer manages balance and"
+ },
+ {
+  "start": 112.96,
+  "duration": 4.08,
+  "text": "coordination at 1,000 times per second."
+ },
+ {
+  "start": 115.281,
+  "duration": 4.199,
+  "text": "[music] From what it sees to how it"
+ },
+ {
+  "start": 117.04,
+  "duration": 4.36,
+  "text": "moves, all happening in real time."
+ },
+ {
+  "start": 119.48,
+  "duration": 3.661,
+  "text": "That's why the motion looks so fluid."
+ },
+ {
+  "start": 121.4,
+  "duration": 2.36,
+  "text": "That's years of AI training compressed"
+ },
+ {
+  "start": 123.141,
+  "duration": 2.979,
+  "text": "[music]"
+ },
+ {
+  "start": 123.76,
+  "duration": 4.621,
+  "text": "into split-second decisions. But, the"
+ },
+ {
+  "start": 126.12,
+  "duration": 4.359,
+  "text": "hardware is worth walking through, too."
+ },
+ {
+  "start": 128.381,
+  "duration": 4.779,
+  "text": "[music] Figure 03 is lighter than its"
+ },
+ {
+  "start": 130.479,
+  "duration": 4.841,
+  "text": "predecessor, safer, soft textiles"
+ },
+ {
+  "start": 133.16,
+  "duration": 3.64,
+  "text": "instead of hard exposed joints, wireless"
+ },
+ {
+  "start": 135.32,
+  "duration": 3.44,
+  "text": "charging [music] through its feet. It"
+ },
+ {
+  "start": 136.8,
+  "duration": 4.52,
+  "text": "just walks over to a charge pad and"
+ },
+ {
+  "start": 138.76,
+  "duration": 5.04,
+  "text": "powers up. No plugging in required, but"
+ },
+ {
+  "start": 141.32,
+  "duration": 4.48,
+  "text": "the real story is the hands. Cameras"
+ },
+ {
+  "start": 143.8,
+  "duration": 3.8,
+  "text": "embedded in the palms even when the"
+ },
+ {
+  "start": 145.8,
+  "duration": 3.44,
+  "text": "fingers are wrapped around an object and"
+ },
+ {
+  "start": 147.6,
+  "duration": 3.56,
+  "text": "blocking the main cameras, [music]"
+ },
+ {
+  "start": 149.24,
+  "duration": 4.44,
+  "text": "it can still see what it's doing."
+ },
+ {
+  "start": 151.16,
+  "duration": 4.84,
+  "text": "Tactile sensors that detect forces as"
+ },
+ {
+  "start": 153.68,
+  "duration": 4.92,
+  "text": "light [music] as 3 g. That's why it can"
+ },
+ {
+  "start": 156.0,
+  "duration": 4.04,
+  "text": "pick up a TV remote and reorientate it"
+ },
+ {
+  "start": 158.6,
+  "duration": 3.52,
+  "text": "without crushing it. That's why it can"
+ },
+ {
+  "start": 160.04,
+  "duration": 3.711,
+  "text": "handle objects it's never seen before."
+ },
+ {
+  "start": 162.12,
+  "duration": 3.88,
+  "text": "And the timing on this isn't random."
+ },
+ {
+  "start": 163.751,
+  "duration": 4.369,
+  "text": "[music] The humanoid robotics market is"
+ },
+ {
+  "start": 166.0,
+  "duration": 4.28,
+  "text": "exploding. Elon Musk has said Optimus"
+ },
+ {
+  "start": 168.12,
+  "duration": 4.56,
+  "text": "alone [music] could take Tesla into the"
+ },
+ {
+  "start": 170.28,
+  "duration": 3.2,
+  "text": "tens of trillions of dollars range."
+ },
+ {
+  "start": 172.68,
+  "duration": 2.72,
+  "text": "Three things [music]"
+ },
+ {
+  "start": 173.48,
+  "duration": 4.479,
+  "text": "are hitting at once. Massive labor"
+ },
+ {
+  "start": 175.4,
+  "duration": 3.96,
+  "text": "shortages, aging populations, and AI"
+ },
+ {
+  "start": 177.959,
+  "duration": 3.481,
+  "text": "that finally got good enough to make"
+ },
+ {
+  "start": 179.36,
+  "duration": 4.24,
+  "text": "these machines actually [music] useful."
+ },
+ {
+  "start": 181.44,
+  "duration": 4.44,
+  "text": "For decades, humanoid robots were stuck"
+ },
+ {
+  "start": 183.6,
+  "duration": 5.042,
+  "text": "in labs. In 2025, they're learning to"
+ },
+ {
+  "start": 185.88,
+  "duration": 2.8,
+  "text": "adapt on the fly in real environments,"
+ },
+ {
+  "start": 188.642,
+  "duration": 2.438,
+  "text": ">> [music]"
+ },
+ {
+  "start": 188.68,
+  "duration": 5.16,
+  "text": ">> just like humans do. Now, Figure isn't"
+ },
+ {
+  "start": 191.08,
+  "duration": 4.64,
+  "text": "alone in this race. Tesla's Optimus is"
+ },
+ {
+  "start": 193.84,
+  "duration": 4.399,
+  "text": "their [music] biggest competitor. Elon's"
+ },
+ {
+  "start": 195.72,
+  "duration": 5.367,
+  "text": "been making bold claims. Optimus taking"
+ },
+ {
+  "start": 198.239,
+  "duration": 5.401,
+  "text": "Tesla to be a $25 trillion company,"
+ },
+ {
+  "start": 201.087,
+  "duration": 5.152,
+  "text": "[music] and robots being sold by next"
+ },
+ {
+  "start": 203.64,
+  "duration": 4.599,
+  "text": "year. Tesla's angle is scale. Use their"
+ },
+ {
+  "start": 206.239,
+  "duration": 4.361,
+  "text": "manufacturing infrastructure to produce"
+ },
+ {
+  "start": 208.239,
+  "duration": 5.441,
+  "text": "cheap [music] and fast. Figure's angle"
+ },
+ {
+  "start": 210.6,
+  "duration": 5.04,
+  "text": "is intelligence. Helix 02, embedded palm"
+ },
+ {
+  "start": 213.68,
+  "duration": 4.437,
+  "text": "cameras, tactile sensors that detect"
+ },
+ {
+  "start": 215.64,
+  "duration": 5.04,
+  "text": "forces as light as 3 g. Two different"
+ },
+ {
+  "start": 218.117,
+  "duration": 4.323,
+  "text": "[music] bets on how you win this market."
+ },
+ {
+  "start": 220.68,
+  "duration": 3.64,
+  "text": "And right now, both of them are moving"
+ },
+ {
+  "start": 222.44,
+  "duration": 3.799,
+  "text": "faster than almost anyone [music]"
+ },
+ {
+  "start": 224.32,
+  "duration": 3.88,
+  "text": "expected. And I know what some of you"
+ },
+ {
+  "start": 226.239,
+  "duration": 3.961,
+  "text": "are thinking. Robots taking jobs. But"
+ },
+ {
+  "start": 228.2,
+  "duration": 3.319,
+  "text": "the honest version of this story is less"
+ },
+ {
+  "start": 230.2,
+  "duration": 3.8,
+  "text": "dramatic than that, [music] and"
+ },
+ {
+  "start": 231.519,
+  "duration": 4.401,
+  "text": "honestly, a lot more interesting. Think"
+ },
+ {
+  "start": 234.0,
+  "duration": 3.8,
+  "text": "about what human labor actually looks"
+ },
+ {
+  "start": 235.92,
+  "duration": 4.84,
+  "text": "like at [music] scale right now. There"
+ },
+ {
+  "start": 237.8,
+  "duration": 4.8,
+  "text": "are 1.8 billion manual labor jobs on the"
+ },
+ {
+  "start": 240.76,
+  "duration": 3.4,
+  "text": "planet. A huge chunk of them are jobs"
+ },
+ {
+  "start": 242.6,
+  "duration": 3.027,
+  "text": "that nobody wants. Jobs that are"
+ },
+ {
+  "start": 244.16,
+  "duration": 2.84,
+  "text": "physically destroying people. Jobs"
+ },
+ {
+  "start": 245.627,
+  "duration": 3.733,
+  "text": "[music] in environments that are"
+ },
+ {
+  "start": 247.0,
+  "duration": 5.2,
+  "text": "genuinely dangerous. Jobs so repetitive"
+ },
+ {
+  "start": 249.36,
+  "duration": 5.24,
+  "text": "that turnover runs at a 100% a year"
+ },
+ {
+  "start": 252.2,
+  "duration": 4.68,
+  "text": "because humans, understandably, won't"
+ },
+ {
+  "start": 254.6,
+  "duration": 4.32,
+  "text": "stay in those jobs. Warehouse work,"
+ },
+ {
+  "start": 256.88,
+  "duration": 4.199,
+  "text": "elderly care, disaster response,"
+ },
+ {
+  "start": 258.92,
+  "duration": 4.32,
+  "text": "deep-sea operations, wildfire [music]"
+ },
+ {
+  "start": 261.079,
+  "duration": 4.201,
+  "text": "containment. Jobs that are essential to"
+ },
+ {
+  "start": 263.24,
+  "duration": 4.12,
+  "text": "how civilization functions and that"
+ },
+ {
+  "start": 265.28,
+  "duration": 3.92,
+  "text": "we've never been able to fully staff"
+ },
+ {
+  "start": 267.36,
+  "duration": 3.84,
+  "text": "because no human should [music] have to"
+ },
+ {
+  "start": 269.2,
+  "duration": 4.08,
+  "text": "do them. That's the current reality and"
+ },
+ {
+  "start": 271.2,
+  "duration": 4.04,
+  "text": "that's the problem humanoid robots"
+ },
+ {
+  "start": 273.28,
+  "duration": 3.639,
+  "text": "actually solve first. But let's [music]"
+ },
+ {
+  "start": 275.24,
+  "duration": 3.679,
+  "text": "go deeper because I think the more"
+ },
+ {
+  "start": 276.919,
+  "duration": 3.921,
+  "text": "interesting question isn't what robots"
+ },
+ {
+  "start": 278.919,
+  "duration": 4.041,
+  "text": "replace, it's [music] what they unlock."
+ },
+ {
+  "start": 280.84,
+  "duration": 3.92,
+  "text": "Every major shift in history freed up"
+ },
+ {
+  "start": 282.96,
+  "duration": 3.68,
+  "text": "human energy for things [music] that"
+ },
+ {
+  "start": 284.76,
+  "duration": 3.64,
+  "text": "didn't exist before. The agricultural"
+ },
+ {
+  "start": 286.64,
+  "duration": 4.04,
+  "text": "revolution didn't just make farming more"
+ },
+ {
+  "start": 288.4,
+  "duration": 4.36,
+  "text": "efficient, it created conditions for"
+ },
+ {
+  "start": 290.68,
+  "duration": 2.8,
+  "text": "cities, for trade, for art, and for"
+ },
+ {
+  "start": 292.76,
+  "duration": 2.32,
+  "text": "science. [music]"
+ },
+ {
+  "start": 293.48,
+  "duration": 3.52,
+  "text": "The industrial revolution didn't just"
+ },
+ {
+  "start": 295.08,
+  "duration": 4.6,
+  "text": "move people off farms, it built the"
+ },
+ {
+  "start": 297.0,
+  "duration": 3.88,
+  "text": "middle class, created leisure time, and"
+ },
+ {
+  "start": 299.68,
+  "duration": 2.88,
+  "text": "generated [music] entirely new"
+ },
+ {
+  "start": 300.88,
+  "duration": 3.6,
+  "text": "categories of work that nobody could"
+ },
+ {
+  "start": 302.56,
+  "duration": 3.76,
+  "text": "have predicted. The digital revolution"
+ },
+ {
+  "start": 304.48,
+  "duration": 3.68,
+  "text": "didn't just automate data entry, [music]"
+ },
+ {
+  "start": 306.32,
+  "duration": 4.24,
+  "text": "it created the internet economy, the"
+ },
+ {
+  "start": 308.16,
+  "duration": 4.12,
+  "text": "creator economy, entirely new ways for"
+ },
+ {
+  "start": 310.56,
+  "duration": 3.96,
+  "text": "individuals to build things [music] and"
+ },
+ {
+  "start": 312.28,
+  "duration": 4.36,
+  "text": "reach people that would have seemed like"
+ },
+ {
+  "start": 314.52,
+  "duration": 3.8,
+  "text": "science fiction 30 years ago. Every"
+ },
+ {
+  "start": 316.64,
+  "duration": 4.0,
+  "text": "single time the pattern [music] is the"
+ },
+ {
+  "start": 318.32,
+  "duration": 4.598,
+  "text": "same. A wave of automation removes a"
+ },
+ {
+  "start": 320.64,
+  "duration": 4.72,
+  "text": "category of work. People panic and then"
+ },
+ {
+  "start": 322.918,
+  "duration": 4.442,
+  "text": "[music] something new gets built on top"
+ },
+ {
+  "start": 325.36,
+  "duration": 3.96,
+  "text": "of the freed up capacity that turns out"
+ },
+ {
+  "start": 327.36,
+  "duration": 3.96,
+  "text": "to be [music] more valuable than what"
+ },
+ {
+  "start": 329.32,
+  "duration": 4.56,
+  "text": "was replaced. We are at the beginning of"
+ },
+ {
+  "start": 331.32,
+  "duration": 4.32,
+  "text": "that wave right now and this time it's"
+ },
+ {
+  "start": 333.88,
+  "duration": 3.68,
+  "text": "physical. [music] Think about what it"
+ },
+ {
+  "start": 335.64,
+  "duration": 4.08,
+  "text": "actually means when a humanoid robot can"
+ },
+ {
+  "start": 337.56,
+  "duration": 4.08,
+  "text": "walk into any environment and handle the"
+ },
+ {
+  "start": 339.72,
+  "duration": 4.4,
+  "text": "physical tasks that currently [music]"
+ },
+ {
+  "start": 341.64,
+  "duration": 4.48,
+  "text": "consume billions of hours of human time"
+ },
+ {
+  "start": 344.12,
+  "duration": 3.92,
+  "text": "every year. Think about the surgeon who"
+ },
+ {
+  "start": 346.12,
+  "duration": 4.32,
+  "text": "right now spends half their day on"
+ },
+ {
+  "start": 348.04,
+  "duration": 3.96,
+  "text": "administrative tasks, moving equipment,"
+ },
+ {
+  "start": 350.44,
+  "duration": 3.88,
+  "text": "doing things that don't require her"
+ },
+ {
+  "start": 352.0,
+  "duration": 4.12,
+  "text": "training. Give her a physical AI system"
+ },
+ {
+  "start": 354.32,
+  "duration": 3.88,
+  "text": "and [music] that time goes back to"
+ },
+ {
+  "start": 356.12,
+  "duration": 3.92,
+  "text": "patients. The small business owner who"
+ },
+ {
+  "start": 358.2,
+  "duration": 3.48,
+  "text": "can't afford to hire staff for every"
+ },
+ {
+  "start": 360.04,
+  "duration": 4.8,
+  "text": "function, now running operations [music]"
+ },
+ {
+  "start": 361.68,
+  "duration": 5.12,
+  "text": "at scale that used to require 10 people."
+ },
+ {
+  "start": 364.84,
+  "duration": 4.12,
+  "text": "The elderly person who wants to stay in"
+ },
+ {
+  "start": 366.8,
+  "duration": 4.04,
+  "text": "their own home but can't because there"
+ },
+ {
+  "start": 368.96,
+  "duration": 3.52,
+  "text": "aren't enough caregivers, [music] now"
+ },
+ {
+  "start": 370.84,
+  "duration": 3.2,
+  "text": "able to live independently because"
+ },
+ {
+  "start": 372.48,
+  "duration": 3.56,
+  "text": "there's a robot that can help with the"
+ },
+ {
+  "start": 374.04,
+  "duration": 3.64,
+  "text": "physical tasks that were becoming"
+ },
+ {
+  "start": 376.04,
+  "duration": 3.56,
+  "text": "impossible. And then there's the"
+ },
+ {
+  "start": 377.68,
+  "duration": 4.239,
+  "text": "category that really gets me, [music]"
+ },
+ {
+  "start": 379.6,
+  "duration": 3.8,
+  "text": "the jobs that don't exist yet. Right"
+ },
+ {
+  "start": 381.919,
+  "duration": 3.401,
+  "text": "now, there are people whose entire"
+ },
+ {
+  "start": 383.4,
+  "duration": 4.0,
+  "text": "career is going to be built around"
+ },
+ {
+  "start": 385.32,
+  "duration": 3.76,
+  "text": "working with humanoid robots, managing"
+ },
+ {
+  "start": 387.4,
+  "duration": 2.984,
+  "text": "them, training them, deploying them in"
+ },
+ {
+  "start": 389.08,
+  "duration": 3.16,
+  "text": "new environments, designing the software"
+ },
+ {
+  "start": 390.384,
+  "duration": 3.776,
+  "text": "[music] layer that gives them the new"
+ },
+ {
+  "start": 392.24,
+  "duration": 4.2,
+  "text": "skills, building the businesses that run"
+ },
+ {
+  "start": 394.16,
+  "duration": 4.72,
+  "text": "on top of them. None of these jobs exist"
+ },
+ {
+  "start": 396.44,
+  "duration": 3.8,
+  "text": "today [music] in a meaningful way. In 10"
+ },
+ {
+  "start": 398.88,
+  "duration": 3.24,
+  "text": "years, they'll be some of the most"
+ },
+ {
+  "start": 400.24,
+  "duration": 3.76,
+  "text": "in-demand roles on the [music] planet."
+ },
+ {
+  "start": 402.12,
+  "duration": 4.08,
+  "text": "The creator economy didn't exist before"
+ },
+ {
+  "start": 404.0,
+  "duration": 4.08,
+  "text": "YouTube. The app economy didn't exist"
+ },
+ {
+  "start": 406.2,
+  "duration": 4.44,
+  "text": "before the iPhone. The robot economy"
+ },
+ {
+  "start": 408.08,
+  "duration": 4.24,
+  "text": "doesn't exist yet before this moment."
+ },
+ {
+  "start": 410.64,
+  "duration": 3.6,
+  "text": "But [music] it's coming and the people"
+ },
+ {
+  "start": 412.32,
+  "duration": 3.56,
+  "text": "who understand it early, who build"
+ },
+ {
+  "start": 414.24,
+  "duration": 3.52,
+  "text": "skills around it, who position"
+ },
+ {
+  "start": 415.88,
+  "duration": 3.88,
+  "text": "themselves on the right side of this"
+ },
+ {
+  "start": 417.76,
+  "duration": 3.8,
+  "text": "transition, those are the people who are"
+ },
+ {
+  "start": 419.76,
+  "duration": 4.159,
+  "text": "going to do extremely [music] well in"
+ },
+ {
+  "start": 421.56,
+  "duration": 4.52,
+  "text": "the next 20 years. And look, I'm not"
+ },
+ {
+  "start": 423.919,
+  "duration": 4.401,
+  "text": "naive about the transition costs. The"
+ },
+ {
+  "start": 426.08,
+  "duration": 4.04,
+  "text": "middle of these shifts are always messy."
+ },
+ {
+  "start": 428.32,
+  "duration": 4.08,
+  "text": "There will be disruption. There will be"
+ },
+ {
+  "start": 430.12,
+  "duration": 3.76,
+  "text": "industries that don't adapt fast enough."
+ },
+ {
+  "start": 432.4,
+  "duration": 2.96,
+  "text": "There will be workers who need real"
+ },
+ {
+  "start": 433.88,
+  "duration": 3.4,
+  "text": "support [music] getting to the other"
+ },
+ {
+  "start": 435.36,
+  "duration": 4.4,
+  "text": "side of this. And I'm not dismissing any"
+ },
+ {
+  "start": 437.28,
+  "duration": 4.195,
+  "text": "of that, but zoom out, really zoom out."
+ },
+ {
+  "start": 439.76,
+  "duration": 3.84,
+  "text": "A world where the dangerous, repetitive,"
+ },
+ {
+  "start": 441.475,
+  "duration": 4.765,
+  "text": "[music] physically brutal work gets"
+ },
+ {
+  "start": 443.6,
+  "duration": 4.6,
+  "text": "handled by machines and humans redirect"
+ },
+ {
+  "start": 446.24,
+  "duration": 4.679,
+  "text": "that energy towards creativity, [music]"
+ },
+ {
+  "start": 448.2,
+  "duration": 5.08,
+  "text": "connection, care, building, inventing,"
+ },
+ {
+  "start": 450.919,
+  "duration": 4.311,
+  "text": "that's closer to the best version of"
+ },
+ {
+  "start": 453.28,
+  "duration": 3.639,
+  "text": "what we could be. We spent the last"
+ },
+ {
+  "start": 455.23,
+  "duration": 3.81,
+  "text": "[music] 2 years watching AI transform"
+ },
+ {
+  "start": 456.919,
+  "duration": 3.841,
+  "text": "what's possible in the digital world."
+ },
+ {
+  "start": 459.04,
+  "duration": 3.44,
+  "text": "Every week something new that seemed"
+ },
+ {
+  "start": 460.76,
+  "duration": 4.0,
+  "text": "impossible, code [music] written in"
+ },
+ {
+  "start": 462.48,
+  "duration": 4.32,
+  "text": "seconds, design generated instantly,"
+ },
+ {
+  "start": 464.76,
+  "duration": 4.52,
+  "text": "knowledge that used to take years to"
+ },
+ {
+  "start": 466.8,
+  "duration": 4.15,
+  "text": "accumulate now accessible to anyone."
+ },
+ {
+  "start": 469.28,
+  "duration": 4.08,
+  "text": "That transformation is accelerating"
+ },
+ {
+  "start": 470.95,
+  "duration": 4.21,
+  "text": "[music] and now that same wave is moving"
+ },
+ {
+  "start": 473.36,
+  "duration": 3.84,
+  "text": "into the physical world. The same"
+ },
+ {
+  "start": 475.16,
+  "duration": 3.65,
+  "text": "exponential curve, the same compounding"
+ },
+ {
+  "start": 477.2,
+  "duration": 1.76,
+  "text": "capacity, except now"
+ },
+ {
+  "start": 478.81,
+  "duration": 2.79,
+  "text": ">> [music]"
+ },
+ {
+  "start": 478.96,
+  "duration": 5.16,
+  "text": ">> it has hands. Figure 03 tidying a living"
+ },
+ {
+  "start": 481.6,
+  "duration": 4.8,
+  "text": "room is the first frame of that story"
+ },
+ {
+  "start": 484.12,
+  "duration": 4.2,
+  "text": "and I genuinely think if this goes the"
+ },
+ {
+  "start": 486.4,
+  "duration": 3.96,
+  "text": "way the [music] technology is pointing,"
+ },
+ {
+  "start": 488.32,
+  "duration": 3.72,
+  "text": "we're headed towards a world where the"
+ },
+ {
+  "start": 490.36,
+  "duration": 4.0,
+  "text": "biggest limit on [music] what humans can"
+ },
+ {
+  "start": 492.04,
+  "duration": 4.12,
+  "text": "build and create and experience isn't"
+ },
+ {
+  "start": 494.36,
+  "duration": 3.559,
+  "text": "physical labor anymore. It's"
+ },
+ {
+  "start": 496.16,
+  "duration": 3.88,
+  "text": "imagination. That's worth paying"
+ },
+ {
+  "start": 497.919,
+  "duration": 3.481,
+  "text": "attention to. Over half a million"
+ },
+ {
+  "start": 500.04,
+  "duration": 3.8,
+  "text": "industrial robots were installed"
+ },
+ {
+  "start": 501.4,
+  "duration": 4.265,
+  "text": "globally last year, double what it was a"
+ },
+ {
+  "start": 503.84,
+  "duration": 3.8,
+  "text": "decade ago. Those are mostly arms"
+ },
+ {
+  "start": 505.665,
+  "duration": 3.215,
+  "text": "[music] bolted to factory floors."
+ },
+ {
+  "start": 507.64,
+  "duration": 3.8,
+  "text": "Humanoids are different. They're"
+ },
+ {
+  "start": 508.88,
+  "duration": 5.159,
+  "text": "designed to work in our world using our"
+ },
+ {
+  "start": 511.44,
+  "duration": 4.92,
+  "text": "tools in our spaces. They don't need"
+ },
+ {
+  "start": 514.039,
+  "duration": 4.721,
+  "text": "custom facilities. A robot [music] can"
+ },
+ {
+  "start": 516.36,
+  "duration": 4.239,
+  "text": "walk into any home, any office, any"
+ },
+ {
+  "start": 518.76,
+  "duration": 4.12,
+  "text": "warehouse and just [music] start"
+ },
+ {
+  "start": 520.599,
+  "duration": 4.24,
+  "text": "working. Most robotic demos are built to"
+ },
+ {
+  "start": 522.88,
+  "duration": 4.0,
+  "text": "impress. This one is built to"
+ },
+ {
+  "start": 524.839,
+  "duration": 3.961,
+  "text": "generalize. That's a different thing. So"
+ },
+ {
+  "start": 526.88,
+  "duration": 3.6,
+  "text": "the next time someone tells you this is"
+ },
+ {
+  "start": 528.8,
+  "duration": 4.16,
+  "text": "still a decade away, show them this"
+ },
+ {
+  "start": 530.48,
+  "duration": 4.359,
+  "text": "video. Show them Figure 03 because this"
+ },
+ {
+  "start": 532.96,
+  "duration": 3.6,
+  "text": "isn't coming eventually, it's already"
+ },
+ {
+  "start": 534.839,
+  "duration": 3.041,
+  "text": "happening. So [music] if you want to"
+ },
+ {
+  "start": 536.56,
+  "duration": 5.48,
+  "text": "stay ahead of the curve, why not"
+ },
+ {
+  "start": 537.88,
+  "duration": 4.16,
+  "text": "consider hitting subscribe. Cheers."
+ }
+]

@@ -10,3 +10,11 @@ bundles:
     title: Theses
     description: Cross-cutting investment theses synthesized from the source bundles
       — market narratives that span many sources rather than per-source notes.
+  limitless:
+    title: Limitless
+    description: Episodes of the Limitless Podcast (@Limitless-FM) — AI, tech, and
+      future-of-everything conversations mirrored as transcripts.
+  david-carbutt:
+    title: David Carbutt
+    description: Videos from David Carbutt's YouTube channel (@DavidCarbutt) — tech-stock
+      and markets commentary (Palantir, Nvidia, AI trade) mirrored as transcripts.

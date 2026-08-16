@@ -1,0 +1,2407 @@
+[
+ {
+  "start": 0.0,
+  "duration": 4.2,
+  "text": "Okay, ladies and gentlemen, I've got"
+ },
+ {
+  "start": 2.04,
+  "duration": 4.96,
+  "text": "some interesting clips to react to today"
+ },
+ {
+  "start": 4.2,
+  "duration": 5.44,
+  "text": "for you. In the first one, three Amazon"
+ },
+ {
+  "start": 7.0,
+  "duration": 5.8,
+  "text": "data centers in the Gulf have been hit"
+ },
+ {
+  "start": 9.64,
+  "duration": 6.24,
+  "text": "by Iranian drone strikes. In clip two,"
+ },
+ {
+  "start": 12.8,
+  "duration": 6.2,
+  "text": "Nvidia is funding a photonics company to"
+ },
+ {
+  "start": 15.88,
+  "duration": 6.04,
+  "text": "rewire how data centers physically move"
+ },
+ {
+  "start": 19.0,
+  "duration": 5.36,
+  "text": "data. Two clips, one theme, the physical"
+ },
+ {
+  "start": 21.92,
+  "duration": 5.24,
+  "text": "infrastructure that runs AI is suddenly"
+ },
+ {
+  "start": 24.36,
+  "duration": 4.68,
+  "text": "way more fragile and way more important"
+ },
+ {
+  "start": 27.16,
+  "duration": 3.96,
+  "text": "than any of us could have imagined a few"
+ },
+ {
+  "start": 29.04,
+  "duration": 4.64,
+  "text": "years ago. And then finally, we'll see a"
+ },
+ {
+  "start": 31.12,
+  "duration": 4.8,
+  "text": "discussion that helps you understand who"
+ },
+ {
+  "start": 33.68,
+  "duration": 5.2,
+  "text": "will be the winners and the losers from"
+ },
+ {
+  "start": 35.92,
+  "duration": 4.72,
+  "text": "this AI race in our third segment."
+ },
+ {
+  "start": 38.88,
+  "duration": 5.28,
+  "text": ">> Now, data centers appear to have become"
+ },
+ {
+  "start": 40.64,
+  "duration": 5.68,
+  "text": "a target as we move into day six of Iran"
+ },
+ {
+  "start": 44.16,
+  "duration": 4.64,
+  "text": "war. Drone strikes have damaged three"
+ },
+ {
+  "start": 46.32,
+  "duration": 4.72,
+  "text": "facilities operated by Amazon in the UAE"
+ },
+ {
+  "start": 48.8,
+  "duration": 3.96,
+  "text": "and Bahrain. The threat of multiple data"
+ },
+ {
+  "start": 51.04,
+  "duration": 3.96,
+  "text": "centers coming under attack at once"
+ },
+ {
+  "start": 52.76,
+  "duration": 3.96,
+  "text": "during wartime is forcing tech companies"
+ },
+ {
+  "start": 55.0,
+  "duration": 3.44,
+  "text": "to rethink their strategy. So, let's"
+ },
+ {
+  "start": 56.72,
+  "duration": 3.68,
+  "text": "bring Bloomberg's technology editor"
+ },
+ {
+  "start": 58.44,
+  "duration": 3.08,
+  "text": "Olivia Solon. Olivia, thank you so much"
+ },
+ {
+  "start": 60.4,
+  "duration": 3.08,
+  "text": "for joining us. I mean, this is"
+ },
+ {
+  "start": 61.52,
+  "duration": 3.679,
+  "text": "something that we've, you know, really"
+ },
+ {
+  "start": 63.48,
+  "duration": 4.44,
+  "text": "been trying to follow because it exposes"
+ },
+ {
+  "start": 65.199,
+  "duration": 4.841,
+  "text": "some of the new risks out there. Talk us"
+ },
+ {
+  "start": 67.92,
+  "duration": 4.2,
+  "text": "through what has happened."
+ },
+ {
+  "start": 70.04,
+  "duration": 3.92,
+  "text": ">> Right. So, the Gulf region has about 200"
+ },
+ {
+  "start": 72.12,
+  "duration": 4.6,
+  "text": "data centers, and earlier this week,"
+ },
+ {
+  "start": 73.96,
+  "duration": 6.24,
+  "text": "three of them were hit. All of them were"
+ },
+ {
+  "start": 76.72,
+  "duration": 6.12,
+  "text": "Amazon Web Services data centers. Now,"
+ },
+ {
+  "start": 80.2,
+  "duration": 5.32,
+  "text": "we don't know for sure like if they were"
+ },
+ {
+  "start": 82.84,
+  "duration": 4.72,
+  "text": "targeted, but it sure looks like it"
+ },
+ {
+  "start": 85.52,
+  "duration": 4.2,
+  "text": "could be. And the Fars news news agency,"
+ },
+ {
+  "start": 87.56,
+  "duration": 3.88,
+  "text": "Iranian news agency, did say that it was"
+ },
+ {
+  "start": 89.72,
+  "duration": 3.08,
+  "text": "because of Amazon's work with the"
+ },
+ {
+  "start": 91.44,
+  "duration": 3.52,
+  "text": "military. We haven't been able to"
+ },
+ {
+  "start": 92.8,
+  "duration": 4.16,
+  "text": "confirm that. There were some"
+ },
+ {
+  "start": 94.96,
+  "duration": 4.56,
+  "text": "disruptions in the region."
+ },
+ {
+  "start": 96.96,
+  "duration": 4.2,
+  "text": "Amazon The data centers are basically"
+ },
+ {
+  "start": 99.52,
+  "duration": 5.36,
+  "text": "down, and Amazon's telling people to"
+ },
+ {
+  "start": 101.16,
+  "duration": 5.88,
+  "text": "move their data to other regions. Um"
+ },
+ {
+  "start": 104.88,
+  "duration": 3.96,
+  "text": "and yeah, and and and we we still don't"
+ },
+ {
+  "start": 107.04,
+  "duration": 3.28,
+  "text": "know whether it's kind of a particular"
+ },
+ {
+  "start": 108.84,
+  "duration": 4.72,
+  "text": "they were particular target, but what is"
+ },
+ {
+  "start": 110.32,
+  "duration": 4.96,
+  "text": "clear is Amazon was one of the only big"
+ },
+ {
+  "start": 113.56,
+  "duration": 3.6,
+  "text": "US companies in the region that had its"
+ },
+ {
+  "start": 115.28,
+  "duration": 3.44,
+  "text": "own data centers. A lot of the others"
+ },
+ {
+  "start": 117.16,
+  "duration": 3.36,
+  "text": "like Google"
+ },
+ {
+  "start": 118.72,
+  "duration": 3.64,
+  "text": "and Microsoft, they have a presence in"
+ },
+ {
+  "start": 120.52,
+  "duration": 3.76,
+  "text": "the region, but they tend to operate"
+ },
+ {
+  "start": 122.36,
+  "duration": 3.24,
+  "text": "through local partners. So, they rent"
+ },
+ {
+  "start": 124.28,
+  "duration": 3.04,
+  "text": "out space in other people's data"
+ },
+ {
+  "start": 125.6,
+  "duration": 2.68,
+  "text": "centers. So, they're slightly more like"
+ },
+ {
+  "start": 127.32,
+  "duration": 3.4,
+  "text": "under the radar."
+ },
+ {
+  "start": 128.28,
+  "duration": 5.16,
+  "text": ">> So, how much of the setback is it for"
+ },
+ {
+  "start": 130.72,
+  "duration": 4.16,
+  "text": "the industry in the region?"
+ },
+ {
+  "start": 133.44,
+  "duration": 4.04,
+  "text": ">> I think it's a little bit early to say"
+ },
+ {
+  "start": 134.88,
+  "duration": 4.2,
+  "text": "for sure, but you know, this is a region"
+ },
+ {
+  "start": 137.48,
+  "duration": 3.64,
+  "text": "that is investing a huge amount in"
+ },
+ {
+  "start": 139.08,
+  "duration": 4.04,
+  "text": "digital infrastructure. It's like got"
+ },
+ {
+  "start": 141.12,
+  "duration": 6.04,
+  "text": "billions going in to sort of support the"
+ },
+ {
+  "start": 143.12,
+  "duration": 5.56,
+  "text": "AI boom in the region. And clearly, if"
+ },
+ {
+  "start": 147.16,
+  "duration": 3.64,
+  "text": "we start to see data centers as a"
+ },
+ {
+  "start": 148.68,
+  "duration": 4.48,
+  "text": "target, a legitimate target in in"
+ },
+ {
+  "start": 150.8,
+  "duration": 3.52,
+  "text": "wartime, um"
+ },
+ {
+  "start": 153.16,
+  "duration": 4.04,
+  "text": "there're going to be these additional"
+ },
+ {
+  "start": 154.32,
+  "duration": 4.52,
+  "text": "costs, security costs, insurance costs."
+ },
+ {
+  "start": 157.2,
+  "duration": 3.16,
+  "text": "Um again, it's it's very early. I've"
+ },
+ {
+  "start": 158.84,
+  "duration": 2.84,
+  "text": "been asking kind of all my sources in"
+ },
+ {
+  "start": 160.36,
+  "duration": 3.48,
+  "text": "the industry like does this mean you're"
+ },
+ {
+  "start": 161.68,
+  "duration": 4.32,
+  "text": "going to have like drone jammers on the"
+ },
+ {
+  "start": 163.84,
+  "duration": 5.6,
+  "text": "roof of data centers or, you know,"
+ },
+ {
+  "start": 166.0,
+  "duration": 5.36,
+  "text": "rugged uh roofs or I mean, Israel has"
+ },
+ {
+  "start": 169.44,
+  "duration": 3.4,
+  "text": "some of its data centers on underground,"
+ },
+ {
+  "start": 171.36,
+  "duration": 3.64,
+  "text": "but like most of these things are"
+ },
+ {
+  "start": 172.84,
+  "duration": 4.6,
+  "text": "enormous and very recognizable from"
+ },
+ {
+  "start": 175.0,
+  "duration": 4.32,
+  "text": "satellite imagery. So, it's quite"
+ },
+ {
+  "start": 177.44,
+  "duration": 2.96,
+  "text": "difficult to see how you would protect"
+ },
+ {
+  "start": 179.32,
+  "duration": 2.12,
+  "text": "them entirely."
+ },
+ {
+  "start": 180.4,
+  "duration": 3.16,
+  "text": ">> Olivia, I mean, there there are so many"
+ },
+ {
+  "start": 181.44,
+  "duration": 4.92,
+  "text": "questions also in this, you know, war"
+ },
+ {
+  "start": 183.56,
+  "duration": 4.679,
+  "text": "about the AI and how AI's being used."
+ },
+ {
+  "start": 186.36,
+  "duration": 3.72,
+  "text": "Again, there's, um"
+ },
+ {
+  "start": 188.239,
+  "duration": 3.72,
+  "text": "you know, talk about Claude, which is"
+ },
+ {
+  "start": 190.08,
+  "duration": 3.36,
+  "text": "owned by Anthropic, being used, for"
+ },
+ {
+  "start": 191.959,
+  "duration": 3.0,
+  "text": "example, look at targets. Like, what do"
+ },
+ {
+  "start": 193.44,
+  "duration": 3.36,
+  "text": "we actually know about this?"
+ },
+ {
+  "start": 194.959,
+  "duration": 4.601,
+  "text": ">> Right. So, I don't know exactly how"
+ },
+ {
+  "start": 196.8,
+  "duration": 4.4,
+  "text": "Claude is being used by the US um DOW,"
+ },
+ {
+  "start": 199.56,
+  "duration": 4.8,
+  "text": "as we now call it."
+ },
+ {
+  "start": 201.2,
+  "duration": 5.72,
+  "text": "Um but what what we do know is that AI"
+ },
+ {
+  "start": 204.36,
+  "duration": 5.4,
+  "text": "is used for surveillance, for analyzing"
+ },
+ {
+  "start": 206.92,
+  "duration": 4.52,
+  "text": "images, for identifying targets. I mean,"
+ },
+ {
+  "start": 209.76,
+  "duration": 3.4,
+  "text": "the line that Anthropic was trying to"
+ },
+ {
+  "start": 211.44,
+  "duration": 3.92,
+  "text": "draw that was that it shouldn't be used"
+ },
+ {
+  "start": 213.16,
+  "duration": 4.48,
+  "text": "for fully autonomous weapons, but it's"
+ },
+ {
+  "start": 215.36,
+  "duration": 2.84,
+  "text": "very very useful in in an age of drone"
+ },
+ {
+  "start": 217.64,
+  "duration": 2.28,
+  "text": "warfare."
+ },
+ {
+  "start": 218.2,
+  "duration": 3.319,
+  "text": ">> Yeah. I mean, th- this also comes, you"
+ },
+ {
+  "start": 219.92,
+  "duration": 3.08,
+  "text": "know, last week's big story. This also"
+ },
+ {
+  "start": 221.519,
+  "duration": 3.801,
+  "text": "comes at a time where Anthropic's"
+ },
+ {
+  "start": 223.0,
+  "duration": 4.88,
+  "text": "founders are fighting with the Trump"
+ },
+ {
+  "start": 225.32,
+  "duration": 4.24,
+  "text": "administration about controlling"
+ },
+ {
+  "start": 227.88,
+  "duration": 4.16,
+  "text": "basically so- so- some of what's going"
+ },
+ {
+  "start": 229.56,
+  "duration": 4.2,
+  "text": "on with the data and some of the use of"
+ },
+ {
+  "start": 232.04,
+  "duration": 4.48,
+  "text": "AI. What do we know about that?"
+ },
+ {
+  "start": 233.76,
+  "duration": 6.08,
+  "text": ">> So, Anthropic has a couple of"
+ },
+ {
+  "start": 236.52,
+  "duration": 5.44,
+  "text": "very small things. I Again, the grand"
+ },
+ {
+  "start": 239.84,
+  "duration": 3.0,
+  "text": "scheme of things, a few red lines. One"
+ },
+ {
+  "start": 241.96,
+  "duration": 2.48,
+  "text": "is it doesn't want to do mass"
+ },
+ {
+  "start": 242.84,
+  "duration": 3.52,
+  "text": "surveillance of Americans, and the"
+ },
+ {
+  "start": 244.44,
+  "duration": 3.4,
+  "text": "second one it doesn't want to allow um"
+ },
+ {
+  "start": 246.36,
+  "duration": 3.76,
+  "text": "its technology to be used in fully"
+ },
+ {
+  "start": 247.84,
+  "duration": 4.48,
+  "text": "autonomous weapons. The US government"
+ },
+ {
+  "start": 250.12,
+  "duration": 4.44,
+  "text": "has has pushed back against that and has"
+ },
+ {
+  "start": 252.32,
+  "duration": 4.24,
+  "text": "started to make threats that they might"
+ },
+ {
+  "start": 254.56,
+  "duration": 4.239,
+  "text": "designate Anthropic as a supply chain"
+ },
+ {
+  "start": 256.56,
+  "duration": 5.84,
+  "text": "risk. And you know, that's a designation"
+ },
+ {
+  "start": 258.799,
+  "duration": 5.681,
+  "text": "usually we we um reserve for adversary"
+ },
+ {
+  "start": 262.4,
+  "duration": 4.92,
+  "text": "companies like kind of China's Huawei,"
+ },
+ {
+  "start": 264.48,
+  "duration": 3.96,
+  "text": "for example. Um so, at the moment as as"
+ },
+ {
+  "start": 267.32,
+  "duration": 3.28,
+  "text": "as we understand it, they've just"
+ },
+ {
+  "start": 268.44,
+  "duration": 4.36,
+  "text": "reopened negotiations on that front"
+ },
+ {
+  "start": 270.6,
+  "duration": 4.16,
+  "text": "after a sort of a toys out of the pram"
+ },
+ {
+  "start": 272.8,
+  "duration": 3.48,
+  "text": "moment. But, it's a little worrying that"
+ },
+ {
+  "start": 274.76,
+  "duration": 3.88,
+  "text": "you know, we have to rely on these"
+ },
+ {
+  "start": 276.28,
+  "duration": 4.32,
+  "text": "enormous companies to sort of"
+ },
+ {
+  "start": 278.64,
+  "duration": 3.36,
+  "text": "create the rules around how AI can be"
+ },
+ {
+  "start": 280.6,
+  "duration": 3.4,
+  "text": "used in a military context, and then"
+ },
+ {
+  "start": 282.0,
+  "duration": 4.24,
+  "text": "those are just being kind of trampled"
+ },
+ {
+  "start": 284.0,
+  "duration": 4.2,
+  "text": "all over um by the US government."
+ },
+ {
+  "start": 286.24,
+  "duration": 3.8,
+  "text": ">> Now, before we continue, I want to say"
+ },
+ {
+  "start": 288.2,
+  "duration": 4.719,
+  "text": "something directly. If you're a business"
+ },
+ {
+  "start": 290.04,
+  "duration": 4.76,
+  "text": "owner, a coach, consultant, or service"
+ },
+ {
+  "start": 292.919,
+  "duration": 3.801,
+  "text": "provider who wants to stop chasing"
+ },
+ {
+  "start": 294.8,
+  "duration": 4.0,
+  "text": "clients and start having them come to"
+ },
+ {
+  "start": 296.72,
+  "duration": 4.76,
+  "text": "you already convinced, what I'm about to"
+ },
+ {
+  "start": 298.8,
+  "duration": 4.6,
+  "text": "share is exactly what you need. You"
+ },
+ {
+  "start": 301.48,
+  "duration": 3.72,
+  "text": "found this channel, you kept watching,"
+ },
+ {
+  "start": 303.4,
+  "duration": 3.68,
+  "text": "and right now if I mentioned a service,"
+ },
+ {
+  "start": 305.2,
+  "duration": 3.44,
+  "text": "you'd actually listen because you're"
+ },
+ {
+  "start": 307.08,
+  "duration": 4.28,
+  "text": "already warm to me. That didn't happen"
+ },
+ {
+  "start": 308.64,
+  "duration": 4.32,
+  "text": "by accident. That's the system working."
+ },
+ {
+  "start": 311.36,
+  "duration": 3.72,
+  "text": "I put together a free training that"
+ },
+ {
+  "start": 312.96,
+  "duration": 4.2,
+  "text": "shows you how to build this exact"
+ },
+ {
+  "start": 315.08,
+  "duration": 4.52,
+  "text": "dynamic for your own business. And I"
+ },
+ {
+  "start": 317.16,
+  "duration": 4.44,
+  "text": "want to be up front about what's inside."
+ },
+ {
+  "start": 319.6,
+  "duration": 4.4,
+  "text": "In this training, I slow down the part"
+ },
+ {
+  "start": 321.6,
+  "duration": 4.4,
+  "text": "that most people skip entirely, which is"
+ },
+ {
+  "start": 324.0,
+  "duration": 4.4,
+  "text": "understanding what YouTube is actually"
+ },
+ {
+  "start": 326.0,
+  "duration": 4.56,
+  "text": "supposed to do inside your business"
+ },
+ {
+  "start": 328.4,
+  "duration": 4.28,
+  "text": "before you post a single video. Because"
+ },
+ {
+  "start": 330.56,
+  "duration": 3.88,
+  "text": "that's where most businesses go wrong."
+ },
+ {
+  "start": 332.68,
+  "duration": 3.84,
+  "text": "They start creating content without a"
+ },
+ {
+  "start": 334.44,
+  "duration": 4.36,
+  "text": "clear job for it, and then wonder why"
+ },
+ {
+  "start": 336.52,
+  "duration": 4.36,
+  "text": "nothing connects back to revenue. In the"
+ },
+ {
+  "start": 338.8,
+  "duration": 4.64,
+  "text": "training, I walk through how YouTube"
+ },
+ {
+  "start": 340.88,
+  "duration": 4.56,
+  "text": "fits into real business models, why the"
+ },
+ {
+  "start": 343.44,
+  "duration": 4.84,
+  "text": "wrong content strategy can quietly push"
+ },
+ {
+  "start": 345.44,
+  "duration": 4.92,
+  "text": "away your ideal clients, and what needs"
+ },
+ {
+  "start": 348.28,
+  "duration": 4.08,
+  "text": "to be in place first so that when you do"
+ },
+ {
+  "start": 350.36,
+  "duration": 4.08,
+  "text": "invest time and effort into this, it's"
+ },
+ {
+  "start": 352.36,
+  "duration": 4.04,
+  "text": "actually set up to work. Everything I"
+ },
+ {
+  "start": 354.44,
+  "duration": 4.08,
+  "text": "cover comes from building my own channel"
+ },
+ {
+  "start": 356.4,
+  "duration": 4.44,
+  "text": "and working with businesses that wanted"
+ },
+ {
+  "start": 358.52,
+  "duration": 4.4,
+  "text": "YouTube to do something specific, not"
+ },
+ {
+  "start": 360.84,
+  "duration": 3.92,
+  "text": "just exist. It's completely free. Here's"
+ },
+ {
+  "start": 362.92,
+  "duration": 3.88,
+  "text": "what to do. Find the first link in the"
+ },
+ {
+  "start": 364.76,
+  "duration": 4.2,
+  "text": "description below, click it, and you'll"
+ },
+ {
+  "start": 366.8,
+  "duration": 4.6,
+  "text": "land on a page, enter your name, and"
+ },
+ {
+  "start": 368.96,
+  "duration": 4.8,
+  "text": "you'll get full access to the training"
+ },
+ {
+  "start": 371.4,
+  "duration": 4.12,
+  "text": "right away. Go sign up now and come back"
+ },
+ {
+  "start": 373.76,
+  "duration": 3.84,
+  "text": "to finish the video, which we'll get"
+ },
+ {
+  "start": 375.52,
+  "duration": 4.48,
+  "text": "cracking on with now. Data centers have"
+ },
+ {
+  "start": 377.6,
+  "duration": 4.44,
+  "text": "become military targets, and the AI"
+ },
+ {
+  "start": 380.0,
+  "duration": 4.56,
+  "text": "industry's physical infrastructure just"
+ },
+ {
+  "start": 382.04,
+  "duration": 6.44,
+  "text": "became a front line in geopolitical"
+ },
+ {
+  "start": 384.56,
+  "duration": 7.359,
+  "text": "conflict. So, three AWS facilities in"
+ },
+ {
+  "start": 388.48,
+  "duration": 4.84,
+  "text": "the UAE and Bahrain get hit by drones,"
+ },
+ {
+  "start": 391.919,
+  "duration": 3.481,
+  "text": "and that reveals something the whole"
+ },
+ {
+  "start": 393.32,
+  "duration": 5.32,
+  "text": "industry has been ignoring. The Gulf"
+ },
+ {
+  "start": 395.4,
+  "duration": 5.48,
+  "text": "region has roughly 200 data centers, and"
+ },
+ {
+  "start": 398.64,
+  "duration": 4.48,
+  "text": "they're almost comically exposed."
+ },
+ {
+  "start": 400.88,
+  "duration": 4.36,
+  "text": "Enormous buildings, total visibility"
+ },
+ {
+  "start": 403.12,
+  "duration": 3.6,
+  "text": "from satellites, filled with kind of"
+ },
+ {
+  "start": 405.24,
+  "duration": 4.64,
+  "text": "infrastructure that runs financial"
+ },
+ {
+  "start": 406.72,
+  "duration": 5.12,
+  "text": "systems, cloud services, AI workloads,"
+ },
+ {
+  "start": 409.88,
+  "duration": 3.8,
+  "text": "not to mention that sometimes military"
+ },
+ {
+  "start": 411.84,
+  "duration": 4.64,
+  "text": "workloads. They weren't designed with"
+ },
+ {
+  "start": 413.68,
+  "duration": 4.36,
+  "text": "military threat modeling in mind. For"
+ },
+ {
+  "start": 416.48,
+  "duration": 3.92,
+  "text": "the last decade, when people talked"
+ },
+ {
+  "start": 418.04,
+  "duration": 4.8,
+  "text": "about data center risk, they meant power"
+ },
+ {
+  "start": 420.4,
+  "duration": 4.84,
+  "text": "outages, cooling failures, maybe a fiber"
+ },
+ {
+  "start": 422.84,
+  "duration": 5.0,
+  "text": "cut. Now you've got to add drone strike"
+ },
+ {
+  "start": 425.24,
+  "duration": 4.76,
+  "text": "to that list. Nobody has a clean answer"
+ },
+ {
+  "start": 427.84,
+  "duration": 3.92,
+  "text": "on how you actually protect these things"
+ },
+ {
+  "start": 430.0,
+  "duration": 3.84,
+  "text": "because they're massive. You can't just"
+ },
+ {
+  "start": 431.76,
+  "duration": 4.08,
+  "text": "harden a facility that covers multiple"
+ },
+ {
+  "start": 433.84,
+  "duration": 4.32,
+  "text": "city blocks. But what makes this"
+ },
+ {
+  "start": 435.84,
+  "duration": 4.64,
+  "text": "genuinely complicated is the ownership"
+ },
+ {
+  "start": 438.16,
+  "duration": 4.12,
+  "text": "structure. Amazon had its own data"
+ },
+ {
+  "start": 440.48,
+  "duration": 3.8,
+  "text": "centers in the region. Google and"
+ },
+ {
+  "start": 442.28,
+  "duration": 4.56,
+  "text": "Microsoft operate mostly through local"
+ },
+ {
+  "start": 444.28,
+  "duration": 4.68,
+  "text": "partners, renting space in third-party"
+ },
+ {
+  "start": 446.84,
+  "duration": 3.92,
+  "text": "facilities. So, Amazon had more"
+ },
+ {
+  "start": 448.96,
+  "duration": 4.16,
+  "text": "exposure, and if you're a hyperscaler"
+ },
+ {
+  "start": 450.76,
+  "duration": 4.32,
+  "text": "drawing up your next regional expansion"
+ },
+ {
+  "start": 453.12,
+  "duration": 4.0,
+  "text": "plan, you're now running a different"
+ },
+ {
+  "start": 455.08,
+  "duration": 4.88,
+  "text": "calculus. Physical presence in"
+ },
+ {
+  "start": 457.12,
+  "duration": 5.84,
+  "text": "geopolitically volatile regions just got"
+ },
+ {
+  "start": 459.96,
+  "duration": 5.56,
+  "text": "a new line item, not just cost, but risk"
+ },
+ {
+  "start": 462.96,
+  "duration": 5.36,
+  "text": "to continuity. The question of who"
+ },
+ {
+  "start": 465.52,
+  "duration": 5.24,
+  "text": "controls how AI gets used in military"
+ },
+ {
+  "start": 468.32,
+  "duration": 4.8,
+  "text": "context, that's been simmering away for"
+ },
+ {
+  "start": 470.76,
+  "duration": 4.16,
+  "text": "a little while now, but this clip shows"
+ },
+ {
+  "start": 473.12,
+  "duration": 3.8,
+  "text": "a different version of that problem. You"
+ },
+ {
+  "start": 474.92,
+  "duration": 3.76,
+  "text": "don't need to debate AI ethics to see"
+ },
+ {
+  "start": 476.92,
+  "duration": 4.28,
+  "text": "the issue. If the infrastructure running"
+ },
+ {
+  "start": 478.68,
+  "duration": 5.08,
+  "text": "the models can be physically destroyed,"
+ },
+ {
+  "start": 481.2,
+  "duration": 4.68,
+  "text": "the whole stack is fragile in a way that"
+ },
+ {
+  "start": 483.76,
+  "duration": 4.08,
+  "text": "software solutions can't fix. Cloud"
+ },
+ {
+  "start": 485.88,
+  "duration": 4.4,
+  "text": "redundancy helps, geographic"
+ },
+ {
+  "start": 487.84,
+  "duration": 4.48,
+  "text": "distribution helps, but at some point,"
+ },
+ {
+  "start": 490.28,
+  "duration": 4.36,
+  "text": "every bit of compute still lives in a"
+ },
+ {
+  "start": 492.32,
+  "duration": 4.12,
+  "text": "building somewhere, and now those"
+ },
+ {
+  "start": 494.64,
+  "duration": 3.279,
+  "text": "buildings are being targeted. And if"
+ },
+ {
+  "start": 496.44,
+  "duration": 3.24,
+  "text": "data centers are now physically"
+ },
+ {
+  "start": 497.919,
+  "duration": 3.401,
+  "text": "vulnerable, that makes the engineering"
+ },
+ {
+  "start": 499.68,
+  "duration": 3.76,
+  "text": "happening inside them even more"
+ },
+ {
+  "start": 501.32,
+  "duration": 4.88,
+  "text": "important, because the next constraint"
+ },
+ {
+  "start": 503.44,
+  "duration": 5.4,
+  "text": "is physics. Nvidia just invested in a"
+ },
+ {
+  "start": 506.2,
+  "duration": 4.12,
+  "text": "photonics company called Coherent, and"
+ },
+ {
+  "start": 508.84,
+  "duration": 3.56,
+  "text": "the reason why it tells you a lot about"
+ },
+ {
+  "start": 510.32,
+  "duration": 4.04,
+  "text": "where data center infrastructure is"
+ },
+ {
+  "start": 512.4,
+  "duration": 3.8,
+  "text": "heading. The copper wires that currently"
+ },
+ {
+  "start": 514.36,
+  "duration": 4.359,
+  "text": "move data inside these facilities are"
+ },
+ {
+  "start": 516.2,
+  "duration": 3.88,
+  "text": "running into a hard limit, and the"
+ },
+ {
+  "start": 518.719,
+  "duration": 2.641,
+  "text": "industry knows it."
+ },
+ {
+  "start": 520.08,
+  "duration": 3.399,
+  "text": ">> In this arrangement, you you will take"
+ },
+ {
+  "start": 521.36,
+  "duration": 4.28,
+  "text": "the funds for R&D purposes, but in in"
+ },
+ {
+  "start": 523.479,
+  "duration": 4.521,
+  "text": "inside of it, there is a purchase, you"
+ },
+ {
+  "start": 525.64,
+  "duration": 3.64,
+  "text": "know, opportunity for for Nvidia."
+ },
+ {
+  "start": 528.0,
+  "duration": 2.76,
+  "text": "Nvidia's done a lot on silicon"
+ },
+ {
+  "start": 529.28,
+  "duration": 3.76,
+  "text": "photonics. They've told me about it for"
+ },
+ {
+  "start": 530.76,
+  "duration": 3.48,
+  "text": "quite a while now. What what's new in it"
+ },
+ {
+  "start": 533.04,
+  "duration": 2.36,
+  "text": "for them? You know, what is it that"
+ },
+ {
+  "start": 534.24,
+  "duration": 2.4,
+  "text": "they're able to now do that they"
+ },
+ {
+  "start": 535.4,
+  "duration": 3.48,
+  "text": "couldn't do themselves?"
+ },
+ {
+  "start": 536.64,
+  "duration": 4.72,
+  "text": ">> Well, they're relying on us to bring the"
+ },
+ {
+  "start": 538.88,
+  "duration": 4.8,
+  "text": "photonics expertise, right? So, Nvidia"
+ },
+ {
+  "start": 541.36,
+  "duration": 5.92,
+  "text": "for us has been a long-term partner,"
+ },
+ {
+  "start": 543.68,
+  "duration": 4.84,
+  "text": "actually over 20 years as a customer and"
+ },
+ {
+  "start": 547.28,
+  "duration": 2.48,
+  "text": "a partner through their Mellanox"
+ },
+ {
+  "start": 548.52,
+  "duration": 3.64,
+  "text": "acquisition. So, we've had a long"
+ },
+ {
+  "start": 549.76,
+  "duration": 4.36,
+  "text": "history with Nvidia, and and really what"
+ },
+ {
+  "start": 552.16,
+  "duration": 4.84,
+  "text": "we're doing is working together to use"
+ },
+ {
+  "start": 554.12,
+  "duration": 5.32,
+  "text": "photonics to advance the architecture of"
+ },
+ {
+  "start": 557.0,
+  "duration": 4.6,
+  "text": "data centers, to to find new innovation"
+ },
+ {
+  "start": 559.44,
+  "duration": 4.8,
+  "text": "within data centers. And the And the key"
+ },
+ {
+  "start": 561.6,
+  "duration": 4.88,
+  "text": "thing that photonics or optics brings is"
+ },
+ {
+  "start": 564.24,
+  "duration": 4.2,
+  "text": "incredibly power efficient data"
+ },
+ {
+  "start": 566.48,
+  "duration": 2.2,
+  "text": "transmission, because again, there's no"
+ },
+ {
+  "start": 568.44,
+  "duration": 1.24,
+  "text": "more"
+ },
+ {
+  "start": 568.68,
+  "duration": 1.52,
+  "text": ">> As opposed to transferring via"
+ },
+ {
+  "start": 569.68,
+  "duration": 3.159,
+  "text": "electrons."
+ },
+ {
+  "start": 570.2,
+  "duration": 4.44,
+  "text": ">> Exactly. So, as you increase the data"
+ },
+ {
+  "start": 572.839,
+  "duration": 4.201,
+  "text": "rates, as you increase the amount of"
+ },
+ {
+  "start": 574.64,
+  "duration": 3.84,
+  "text": "data that's being transmitted,"
+ },
+ {
+  "start": 577.04,
+  "duration": 3.4,
+  "text": "um you have to if you're using"
+ },
+ {
+  "start": 578.48,
+  "duration": 3.72,
+  "text": "electrical today, eventually you'll hit"
+ },
+ {
+  "start": 580.44,
+  "duration": 3.48,
+  "text": "a physics limit and you'll be kind of"
+ },
+ {
+  "start": 582.2,
+  "duration": 3.08,
+  "text": "forced to switch to optical. And so"
+ },
+ {
+  "start": 583.92,
+  "duration": 3.0,
+  "text": "we'll see more and more of the"
+ },
+ {
+  "start": 585.28,
+  "duration": 3.4,
+  "text": "connections within the data center move"
+ },
+ {
+  "start": 586.92,
+  "duration": 4.6,
+  "text": "to optical. And that's really where we"
+ },
+ {
+  "start": 588.68,
+  "duration": 5.48,
+  "text": "come in. We're you know, a global expert"
+ },
+ {
+  "start": 591.52,
+  "duration": 4.52,
+  "text": "in photonics and optical communication."
+ },
+ {
+  "start": 594.16,
+  "duration": 3.92,
+  "text": ">> And the market is forward-looking. They"
+ },
+ {
+  "start": 596.04,
+  "duration": 3.92,
+  "text": "understood the call for the optical vibe"
+ },
+ {
+  "start": 598.08,
+  "duration": 4.48,
+  "text": "for a few months if not years and your"
+ },
+ {
+  "start": 599.96,
+  "duration": 4.8,
+  "text": "shares have shown that. But what's"
+ },
+ {
+  "start": 602.56,
+  "duration": 3.76,
+  "text": "interesting is Lumentum CEO was speaking"
+ },
+ {
+  "start": 604.76,
+  "duration": 3.44,
+  "text": "at an event yesterday, Michael, and he"
+ },
+ {
+  "start": 606.32,
+  "duration": 3.64,
+  "text": "was talking about he even with scaling"
+ },
+ {
+  "start": 608.2,
+  "duration": 3.32,
+  "text": "of their supply,"
+ },
+ {
+  "start": 609.96,
+  "duration": 3.4,
+  "text": "they're still way back they're falling"
+ },
+ {
+  "start": 611.52,
+  "duration": 3.36,
+  "text": "further behind where demand is. Is that"
+ },
+ {
+  "start": 613.36,
+  "duration": 3.28,
+  "text": "something similar for you as well?"
+ },
+ {
+  "start": 614.88,
+  "duration": 3.8,
+  "text": ">> Well, demand there's no doubt demand is"
+ },
+ {
+  "start": 616.64,
+  "duration": 3.76,
+  "text": "incredibly strong and that is both in"
+ },
+ {
+  "start": 618.68,
+  "duration": 3.48,
+  "text": "the near term and in the long term. I"
+ },
+ {
+  "start": 620.4,
+  "duration": 4.44,
+  "text": "mean the forecast that we're seeing from"
+ },
+ {
+  "start": 622.16,
+  "duration": 4.44,
+  "text": "our customers, not just Nvidia, but"
+ },
+ {
+  "start": 624.84,
+  "duration": 4.24,
+  "text": "large hyperscalers, cloud service"
+ },
+ {
+  "start": 626.6,
+  "duration": 5.32,
+  "text": "providers, are just"
+ },
+ {
+  "start": 629.08,
+  "duration": 4.48,
+  "text": "exceptionally strong. And so what we are"
+ },
+ {
+  "start": 631.92,
+  "duration": 3.28,
+  "text": "doing about that is we are rapidly"
+ },
+ {
+  "start": 633.56,
+  "duration": 3.6,
+  "text": "expanding our capacity. I mean we are"
+ },
+ {
+  "start": 635.2,
+  "duration": 3.8,
+  "text": "building capacity as fast as we can."
+ },
+ {
+  "start": 637.16,
+  "duration": 2.44,
+  "text": ">> What's that look like in terms of supply"
+ },
+ {
+  "start": 639.0,
+  "duration": 3.32,
+  "text": "chain?"
+ },
+ {
+  "start": 639.6,
+  "duration": 4.16,
+  "text": ">> going to say just as one example, you"
+ },
+ {
+  "start": 642.32,
+  "duration": 1.96,
+  "text": "asked about the lasers. Let's take the"
+ },
+ {
+  "start": 643.76,
+  "duration": 2.077,
+  "text": "lasers."
+ },
+ {
+  "start": 644.28,
+  "duration": 1.72,
+  "text": ">> I mean we all want to talk about lasers."
+ },
+ {
+  "start": 645.837,
+  "duration": 2.523,
+  "text": ">> [laughter]"
+ },
+ {
+  "start": 646.0,
+  "duration": 5.04,
+  "text": ">> So if you look at the lasers, we're"
+ },
+ {
+  "start": 648.36,
+  "duration": 4.84,
+  "text": "doubling our capacity this year, right?"
+ },
+ {
+  "start": 651.04,
+  "duration": 3.96,
+  "text": "So we're coming out with twice as much"
+ },
+ {
+  "start": 653.2,
+  "duration": 3.88,
+  "text": "indium phosphide, that's the key"
+ },
+ {
+  "start": 655.0,
+  "duration": 3.48,
+  "text": "material underneath the lasers, but"
+ },
+ {
+  "start": 657.08,
+  "duration": 3.0,
+  "text": "twice as much indium phosphide"
+ },
+ {
+  "start": 658.48,
+  "duration": 4.44,
+  "text": "production. So we are ramping our"
+ },
+ {
+  "start": 660.08,
+  "duration": 4.92,
+  "text": "capacity as fast as possible. But back"
+ },
+ {
+  "start": 662.92,
+  "duration": 4.44,
+  "text": "to as we see more and more of the data"
+ },
+ {
+  "start": 665.0,
+  "duration": 4.76,
+  "text": "center convert from electrical to"
+ },
+ {
+  "start": 667.36,
+  "duration": 5.4,
+  "text": "optical, you've got kind of two big"
+ },
+ {
+  "start": 669.76,
+  "duration": 4.8,
+  "text": "secular growth trends underneath us and"
+ },
+ {
+  "start": 672.76,
+  "duration": 2.96,
+  "text": "number one, the data center growth, but"
+ },
+ {
+  "start": 674.56,
+  "duration": 2.8,
+  "text": "number two, this conversion of"
+ },
+ {
+  "start": 675.72,
+  "duration": 3.28,
+  "text": "electrical to optical. And so that just"
+ },
+ {
+  "start": 677.36,
+  "duration": 3.68,
+  "text": "generates an incredible amount of"
+ },
+ {
+  "start": 679.0,
+  "duration": 3.88,
+  "text": "demand. So we're trying to stay ahead of"
+ },
+ {
+  "start": 681.04,
+  "duration": 4.4,
+  "text": "that. We're ramping capacity. This"
+ },
+ {
+  "start": 682.88,
+  "duration": 4.72,
+  "text": "Nvidia partnership is part of that. That"
+ },
+ {
+  "start": 685.44,
+  "duration": 5.6,
+  "text": "investment that they made into Coherent"
+ },
+ {
+  "start": 687.6,
+  "duration": 4.84,
+  "text": "is will help us ramp capacity faster and"
+ },
+ {
+  "start": 691.04,
+  "duration": 2.04,
+  "text": "make sure that we've got the right"
+ },
+ {
+  "start": 692.44,
+  "duration": 2.92,
+  "text": "capacity."
+ },
+ {
+  "start": 693.08,
+  "duration": 4.84,
+  "text": ">> Nvidia's investment in Coherent"
+ },
+ {
+  "start": 695.36,
+  "duration": 5.12,
+  "text": "positions optical data transmission as"
+ },
+ {
+  "start": 697.92,
+  "duration": 5.8,
+  "text": "the infrastructure layer that determines"
+ },
+ {
+  "start": 700.48,
+  "duration": 6.16,
+  "text": "how fast AI scales from here. So, the"
+ },
+ {
+  "start": 703.72,
+  "duration": 5.12,
+  "text": "basic problem is this. As GP clusters"
+ },
+ {
+  "start": 706.64,
+  "duration": 4.4,
+  "text": "get denser, they're getting dramatically"
+ },
+ {
+  "start": 708.84,
+  "duration": 4.96,
+  "text": "denser each generation, the amount of"
+ },
+ {
+  "start": 711.04,
+  "duration": 5.56,
+  "text": "data moving between chips inside a data"
+ },
+ {
+  "start": 713.8,
+  "duration": 5.6,
+  "text": "center scales with it. Copper wires only"
+ },
+ {
+  "start": 716.6,
+  "duration": 5.12,
+  "text": "move so much data before the heat and"
+ },
+ {
+  "start": 719.4,
+  "duration": 4.48,
+  "text": "signal degradation become a physical"
+ },
+ {
+  "start": 721.72,
+  "duration": 4.08,
+  "text": "ceiling. You hit that ceiling, and the"
+ },
+ {
+  "start": 723.88,
+  "duration": 4.28,
+  "text": "whole system slows down regardless of"
+ },
+ {
+  "start": 725.8,
+  "duration": 4.8,
+  "text": "how good your chips are. The compute can"
+ },
+ {
+  "start": 728.16,
+  "duration": 4.88,
+  "text": "handle more, but the interconnects can't"
+ },
+ {
+  "start": 730.6,
+  "duration": 4.68,
+  "text": "keep up. Optical transmission, moving"
+ },
+ {
+  "start": 733.04,
+  "duration": 4.36,
+  "text": "data with light instead of electronics,"
+ },
+ {
+  "start": 735.28,
+  "duration": 4.48,
+  "text": "solves that. Photons generate"
+ },
+ {
+  "start": 737.4,
+  "duration": 5.12,
+  "text": "essentially no heat relative to the data"
+ },
+ {
+  "start": 739.76,
+  "duration": 5.36,
+  "text": "rates that can carry, and they don't"
+ },
+ {
+  "start": 742.52,
+  "duration": 5.0,
+  "text": "degrade over distance the way electrical"
+ },
+ {
+  "start": 745.12,
+  "duration": 3.72,
+  "text": "signals do. This isn't new science. The"
+ },
+ {
+  "start": 747.52,
+  "duration": 4.36,
+  "text": "telecom industry has known this for"
+ },
+ {
+  "start": 748.84,
+  "duration": 5.0,
+  "text": "decades. What's new is that the density"
+ },
+ {
+  "start": 751.88,
+  "duration": 4.44,
+  "text": "inside an AI data center is now pushing"
+ },
+ {
+  "start": 753.84,
+  "duration": 4.96,
+  "text": "the problem into the near term. The"
+ },
+ {
+  "start": 756.32,
+  "duration": 4.519,
+  "text": "Coherent CEO basically says, \"If you're"
+ },
+ {
+  "start": 758.8,
+  "duration": 4.2,
+  "text": "running electrical interconnects today,"
+ },
+ {
+  "start": 760.839,
+  "duration": 4.281,
+  "text": "you'll be forced to switch to optical."
+ },
+ {
+  "start": 763.0,
+  "duration": 4.24,
+  "text": "The only question is when.\" Nvidia's"
+ },
+ {
+  "start": 765.12,
+  "duration": 3.96,
+  "text": "investment here is strategic on multiple"
+ },
+ {
+  "start": 767.24,
+  "duration": 4.2,
+  "text": "levels. They've been a Coherent customer"
+ },
+ {
+  "start": 769.08,
+  "duration": 4.44,
+  "text": "through the Mellanox acquisition for 20"
+ },
+ {
+  "start": 771.44,
+  "duration": 4.16,
+  "text": "years, so this deepens a relationship"
+ },
+ {
+  "start": 773.52,
+  "duration": 3.92,
+  "text": "that already exists. More importantly,"
+ },
+ {
+  "start": 775.6,
+  "duration": 4.16,
+  "text": "by funding Coherent's capacity"
+ },
+ {
+  "start": 777.44,
+  "duration": 4.88,
+  "text": "expansion, Nvidia is helping ensure"
+ },
+ {
+  "start": 779.76,
+  "duration": 4.4,
+  "text": "supply can keep up with what its own"
+ },
+ {
+  "start": 782.32,
+  "duration": 3.4,
+  "text": "chips are going to demand. The"
+ },
+ {
+  "start": 784.16,
+  "duration": 4.72,
+  "text": "bottleneck in AI infrastructure right"
+ },
+ {
+  "start": 785.72,
+  "duration": 6.08,
+  "text": "now is the full stack: memory bandwidth,"
+ },
+ {
+  "start": 788.88,
+  "duration": 5.12,
+  "text": "networking, power, cooling, and yes, how"
+ },
+ {
+  "start": 791.8,
+  "duration": 3.8,
+  "text": "data physically moves inside the rack."
+ },
+ {
+  "start": 794.0,
+  "duration": 3.76,
+  "text": "Nvidia understands this. They're"
+ },
+ {
+  "start": 795.6,
+  "duration": 4.32,
+  "text": "designing the full system, not just the"
+ },
+ {
+  "start": 797.76,
+  "duration": 4.16,
+  "text": "GPU. And Coherent is doubling"
+ },
+ {
+  "start": 799.92,
+  "duration": 4.12,
+  "text": "production, which tells you demand is"
+ },
+ {
+  "start": 801.92,
+  "duration": 4.36,
+  "text": "serious enough to justify massive"
+ },
+ {
+  "start": 804.04,
+  "duration": 4.12,
+  "text": "capacity bets right now. The CEO"
+ },
+ {
+  "start": 806.28,
+  "duration": 4.92,
+  "text": "mentioned they're falling further behind"
+ },
+ {
+  "start": 808.16,
+  "duration": 4.84,
+  "text": "demand even while scaling supply. That's"
+ },
+ {
+  "start": 811.2,
+  "duration": 3.88,
+  "text": "the same pattern we've seen with HBM"
+ },
+ {
+  "start": 813.0,
+  "duration": 3.76,
+  "text": "memory with advanced packaging with"
+ },
+ {
+  "start": 815.08,
+  "duration": 4.36,
+  "text": "power infrastructure. Every physical"
+ },
+ {
+  "start": 816.76,
+  "duration": 4.92,
+  "text": "layer of AI is capacity constrained."
+ },
+ {
+  "start": 819.44,
+  "duration": 4.68,
+  "text": "Optical interconnects are just the next"
+ },
+ {
+  "start": 821.68,
+  "duration": 3.8,
+  "text": "one becoming visible. Now, and finally,"
+ },
+ {
+  "start": 824.12,
+  "duration": 3.44,
+  "text": "let's watch this bonus clip, a"
+ },
+ {
+  "start": 825.48,
+  "duration": 5.08,
+  "text": "discussion on which software companies"
+ },
+ {
+  "start": 827.56,
+  "duration": 3.84,
+  "text": "will actually survive the AI wave. This"
+ },
+ {
+  "start": 830.56,
+  "duration": 1.92,
+  "text": "is a juicy one."
+ },
+ {
+  "start": 831.4,
+  "duration": 2.92,
+  "text": ">> All right, then till this week and"
+ },
+ {
+  "start": 832.48,
+  "duration": 3.92,
+  "text": "probably still really the biggest story"
+ },
+ {
+  "start": 834.32,
+  "duration": 4.32,
+  "text": "of 2026 has been the unmitigated"
+ },
+ {
+  "start": 836.4,
+  "duration": 3.92,
+  "text": "destruction of software names and other"
+ },
+ {
+  "start": 838.64,
+  "duration": 4.36,
+  "text": "industries that might be vulnerable to"
+ },
+ {
+  "start": 840.32,
+  "duration": 5.4,
+  "text": "AI disruption. Now, there there is a a"
+ },
+ {
+  "start": 843.0,
+  "duration": 4.16,
+  "text": "belief that software is irreparably"
+ },
+ {
+  "start": 845.72,
+  "duration": 2.84,
+  "text": "damaged, right? Even if some of these"
+ },
+ {
+  "start": 847.16,
+  "duration": 3.24,
+  "text": "names come back, they'll never command"
+ },
+ {
+  "start": 848.56,
+  "duration": 4.12,
+  "text": "the same kind of premiums. Uh and"
+ },
+ {
+  "start": 850.4,
+  "duration": 4.28,
+  "text": "despite that despite the huge drawdown,"
+ },
+ {
+  "start": 852.68,
+  "duration": 4.0,
+  "text": "you can see this big big move, the"
+ },
+ {
+  "start": 854.68,
+  "duration": 4.16,
+  "text": "shorts keep piling on. Look at this."
+ },
+ {
+  "start": 856.68,
+  "duration": 4.2,
+  "text": "Only 7% of the time have shorts ever had"
+ },
+ {
+  "start": 858.84,
+  "duration": 4.32,
+  "text": "a bigger position. really going for what"
+ },
+ {
+  "start": 860.88,
+  "duration": 4.64,
+  "text": "I say is the coup de grace. Uh my next"
+ },
+ {
+  "start": 863.16,
+  "duration": 5.12,
+  "text": "guest is saying though, not so fast."
+ },
+ {
+  "start": 865.52,
+  "duration": 4.48,
+  "text": "Let's bring in RIA advisor CIO Lance"
+ },
+ {
+  "start": 868.28,
+  "duration": 3.44,
+  "text": "Roberts. All right, Lance."
+ },
+ {
+  "start": 870.0,
+  "duration": 2.76,
+  "text": "You know, without knowing anything about"
+ },
+ {
+  "start": 871.72,
+  "duration": 4.56,
+  "text": "the industry, right? We're going to pull"
+ },
+ {
+  "start": 872.76,
+  "duration": 6.2,
+  "text": "up uh the uh the IGV chart. Just simply"
+ },
+ {
+  "start": 876.28,
+  "duration": 4.84,
+  "text": "looking at this chart uh with the naked"
+ },
+ {
+  "start": 878.96,
+  "duration": 3.76,
+  "text": "eye, I'm seeing it resting right on that"
+ },
+ {
+  "start": 881.12,
+  "duration": 3.68,
+  "text": "200-day moving average, but it feels"
+ },
+ {
+  "start": 882.72,
+  "duration": 4.64,
+  "text": "like if it doesn't hold there, this"
+ },
+ {
+  "start": 884.8,
+  "duration": 4.68,
+  "text": "thing could get cooked even more."
+ },
+ {
+  "start": 887.36,
+  "duration": 3.84,
+  "text": ">> It it it it really could. And you know,"
+ },
+ {
+  "start": 889.48,
+  "duration": 3.28,
+  "text": "one of the the things that I wrote in"
+ },
+ {
+  "start": 891.2,
+  "duration": 4.56,
+  "text": "our in our article about this"
+ },
+ {
+  "start": 892.76,
+  "duration": 5.28,
+  "text": "specifically is owning an entire index,"
+ },
+ {
+  "start": 895.76,
+  "duration": 4.84,
+  "text": "you get the winners and the losers. And"
+ },
+ {
+  "start": 898.04,
+  "duration": 5.44,
+  "text": "look, there's no doubt that AI is going"
+ },
+ {
+  "start": 900.6,
+  "duration": 4.36,
+  "text": "to replace some companies for sure. But"
+ },
+ {
+  "start": 903.48,
+  "duration": 2.72,
+  "text": "there are going to be winners out of"
+ },
+ {
+  "start": 904.96,
+  "duration": 3.0,
+  "text": "this. You know, Charles, think back to"
+ },
+ {
+  "start": 906.2,
+  "duration": 4.52,
+  "text": "the dot-com crisis, right? A lot of"
+ },
+ {
+  "start": 907.96,
+  "duration": 5.72,
+  "text": "companies went away. Uh Global Crossing,"
+ },
+ {
+  "start": 910.72,
+  "duration": 4.84,
+  "text": "Lucent Technologies, gone, right? Apple,"
+ },
+ {
+  "start": 913.68,
+  "duration": 3.24,
+  "text": "Amazon, those companies survived and"
+ },
+ {
+  "start": 915.56,
+  "duration": 2.96,
+  "text": "grew into the behemoths that they are"
+ },
+ {
+  "start": 916.92,
+  "duration": 3.36,
+  "text": "today. So, you know, I think for"
+ },
+ {
+  "start": 918.52,
+  "duration": 3.24,
+  "text": "investors, the challenge is going going"
+ },
+ {
+  "start": 920.28,
+  "duration": 3.44,
+  "text": "really digging down into the"
+ },
+ {
+  "start": 921.76,
+  "duration": 4.04,
+  "text": "fundamentals, looking at these companies"
+ },
+ {
+  "start": 923.72,
+  "duration": 3.76,
+  "text": "in these sectors, and even if the whole"
+ },
+ {
+  "start": 925.8,
+  "duration": 3.68,
+  "text": "sector is weaker, there's going to be"
+ },
+ {
+  "start": 927.48,
+  "duration": 3.08,
+  "text": "some winners that emerge out of this"
+ },
+ {
+  "start": 929.48,
+  "duration": 2.72,
+  "text": "eventually."
+ },
+ {
+  "start": 930.56,
+  "duration": 4.04,
+  "text": ">> Now, your note is interesting because"
+ },
+ {
+  "start": 932.2,
+  "duration": 5.2,
+  "text": "you say the sell-off is analytically"
+ },
+ {
+  "start": 934.6,
+  "duration": 4.8,
+  "text": "lazy and underscores the fact that AI"
+ },
+ {
+  "start": 937.4,
+  "duration": 3.6,
+  "text": "has serious issues of its own,"
+ },
+ {
+  "start": 939.4,
+  "duration": 3.48,
+  "text": "including, you know, we've talked about"
+ },
+ {
+  "start": 941.0,
+  "duration": 4.24,
+  "text": "this many reports, the hallucinations"
+ },
+ {
+  "start": 942.88,
+  "duration": 4.4,
+  "text": "and the level of hallucinations"
+ },
+ {
+  "start": 945.24,
+  "duration": 4.72,
+  "text": "just really phenomenal and how little AI"
+ },
+ {
+  "start": 947.28,
+  "duration": 4.0,
+  "text": "is verified for accuracy. I mean, is it"
+ },
+ {
+  "start": 949.96,
+  "duration": 2.6,
+  "text": "really is it really"
+ },
+ {
+  "start": 951.28,
+  "duration": 2.64,
+  "text": "it's essentially you're saying it's not"
+ },
+ {
+  "start": 952.56,
+  "duration": 3.32,
+  "text": "ready for prime time, certainly not"
+ },
+ {
+  "start": 953.92,
+  "duration": 3.4,
+  "text": "enough to displace some of these major"
+ },
+ {
+  "start": 955.88,
+  "duration": 2.52,
+  "text": "businesses."
+ },
+ {
+  "start": 957.32,
+  "duration": 3.0,
+  "text": ">> Well, that's right. And and you know,"
+ },
+ {
+  "start": 958.4,
+  "duration": 3.52,
+  "text": "you think about it, too, Charles, is you"
+ },
+ {
+  "start": 960.32,
+  "duration": 4.32,
+  "text": "know, let you know, if you've got a"
+ },
+ {
+  "start": 961.92,
+  "duration": 4.04,
+  "text": "company with a thousand employees and"
+ },
+ {
+  "start": 964.64,
+  "duration": 3.32,
+  "text": "you're in the service business with a"
+ },
+ {
+  "start": 965.96,
+  "duration": 4.2,
+  "text": "lot of customers or you got inventory to"
+ },
+ {
+  "start": 967.96,
+  "duration": 4.16,
+  "text": "deliver, are you going to really trust"
+ },
+ {
+  "start": 970.16,
+  "duration": 4.08,
+  "text": "something that, you know, AI just"
+ },
+ {
+  "start": 972.12,
+  "duration": 4.16,
+  "text": "develops off the shelf and and that"
+ },
+ {
+  "start": 974.24,
+  "duration": 3.68,
+  "text": "you're going to run your business on or"
+ },
+ {
+  "start": 976.28,
+  "duration": 4.16,
+  "text": "are you going to use software that's"
+ },
+ {
+  "start": 977.92,
+  "duration": 4.48,
+  "text": "been historically tested, has had bugs,"
+ },
+ {
+  "start": 980.44,
+  "duration": 4.56,
+  "text": "has had issues that have been fixed,"
+ },
+ {
+  "start": 982.4,
+  "duration": 4.64,
+  "text": "have had challenges and customizations?"
+ },
+ {
+  "start": 985.0,
+  "duration": 3.72,
+  "text": "It's very hard for these for major"
+ },
+ {
+  "start": 987.04,
+  "duration": 3.76,
+  "text": "companies in particular to just make a"
+ },
+ {
+  "start": 988.72,
+  "duration": 5.16,
+  "text": "switch on a dime. That it's going to be"
+ },
+ {
+  "start": 990.8,
+  "duration": 4.68,
+  "text": "a very long process to make switches"
+ },
+ {
+  "start": 993.88,
+  "duration": 3.68,
+  "text": "from these companies because they have"
+ },
+ {
+  "start": 995.48,
+  "duration": 4.12,
+  "text": "such an a deep embedded moat around"
+ },
+ {
+  "start": 997.56,
+  "duration": 4.48,
+  "text": "their businesses and control of that"
+ },
+ {
+  "start": 999.6,
+  "duration": 4.56,
+  "text": "data that companies are going to rely on"
+ },
+ {
+  "start": 1002.04,
+  "duration": 5.799,
+  "text": "stability and security before they just"
+ },
+ {
+  "start": 1004.16,
+  "duration": 3.679,
+  "text": "accept something off the internet."
+ }
+]

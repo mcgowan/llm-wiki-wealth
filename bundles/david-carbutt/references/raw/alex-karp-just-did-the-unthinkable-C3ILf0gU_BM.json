@@ -1,0 +1,2197 @@
+[
+ {
+  "start": 0.0,
+  "duration": 5.88,
+  "text": "Alex Karp just did the unthinkable in"
+ },
+ {
+  "start": 3.32,
+  "duration": 5.84,
+  "text": "today's video. I'm reacting to two clips"
+ },
+ {
+  "start": 5.88,
+  "duration": 6.04,
+  "text": "from Karp's recent CNBC interview. He's"
+ },
+ {
+  "start": 9.16,
+  "duration": 5.24,
+  "text": "the CEO of Palantir. In the first clip,"
+ },
+ {
+  "start": 11.92,
+  "duration": 5.6,
+  "text": "he explains why enterprises and even the"
+ },
+ {
+  "start": 14.4,
+  "duration": 5.64,
+  "text": "US military don't fully trust OpenAI and"
+ },
+ {
+  "start": 17.52,
+  "duration": 5.24,
+  "text": "Anthropic with their data and how that"
+ },
+ {
+  "start": 20.04,
+  "duration": 5.4,
+  "text": "distrust is fueling this massive new"
+ },
+ {
+  "start": 22.76,
+  "duration": 5.2,
+  "text": "partnership between Palantir and Nvidia."
+ },
+ {
+  "start": 25.44,
+  "duration": 4.6,
+  "text": "And then in a second clip, Alex Karp"
+ },
+ {
+  "start": 27.96,
+  "duration": 4.04,
+  "text": "talks about why Wall Street keeps"
+ },
+ {
+  "start": 30.04,
+  "duration": 4.44,
+  "text": "misreading Palantir's business. He"
+ },
+ {
+  "start": 32.0,
+  "duration": 4.72,
+  "text": "throws out a completely unthinkable free"
+ },
+ {
+  "start": 34.48,
+  "duration": 5.84,
+  "text": "cash flow number, which he's expecting"
+ },
+ {
+  "start": 36.72,
+  "duration": 5.24,
+  "text": "Palantir to hit in the next 2 years."
+ },
+ {
+  "start": 40.32,
+  "duration": 2.72,
+  "text": "This is huge."
+ },
+ {
+  "start": 41.96,
+  "duration": 2.96,
+  "text": ">> There's so many things I think we all"
+ },
+ {
+  "start": 43.04,
+  "duration": 3.52,
+  "text": "want to talk about, but but let's get to"
+ },
+ {
+  "start": 44.92,
+  "duration": 3.8,
+  "text": "the Nvidia deal first."
+ },
+ {
+  "start": 46.56,
+  "duration": 3.72,
+  "text": ">> I have so much respect for Nvidia and"
+ },
+ {
+  "start": 48.72,
+  "duration": 4.68,
+  "text": "Jensen Huang, I'm going to try to keep"
+ },
+ {
+  "start": 50.28,
+  "duration": 4.96,
+  "text": "this more adult than I usually do, but"
+ },
+ {
+  "start": 53.4,
+  "duration": 3.92,
+  "text": "the truth is, if you want to know how"
+ },
+ {
+  "start": 55.24,
+  "duration": 3.84,
+  "text": "this came together from my perspective,"
+ },
+ {
+  "start": 57.32,
+  "duration": 3.4,
+  "text": "it was uh it was there's a there are a"
+ },
+ {
+  "start": 59.08,
+  "duration": 3.04,
+  "text": "lot of technical issues, who controls"
+ },
+ {
+  "start": 60.72,
+  "duration": 3.2,
+  "text": "the models, who controls the weights,"
+ },
+ {
+  "start": 62.12,
+  "duration": 5.76,
+  "text": "who controls the value of your business."
+ },
+ {
+  "start": 63.92,
+  "duration": 5.44,
+  "text": "Um but um you know, we're on we're we're"
+ },
+ {
+  "start": 67.88,
+  "duration": 3.8,
+  "text": "sitting on critical infrastructure"
+ },
+ {
+  "start": 69.36,
+  "duration": 4.08,
+  "text": "across America, Ukraine, Israel."
+ },
+ {
+  "start": 71.68,
+  "duration": 4.56,
+  "text": "Everyone who uses LLMs on the"
+ },
+ {
+  "start": 73.44,
+  "duration": 6.36,
+  "text": "battlefield runs on top of our ontology."
+ },
+ {
+  "start": 76.24,
+  "duration": 5.76,
+  "text": "Um and our clients are just to say"
+ },
+ {
+  "start": 79.8,
+  "duration": 3.88,
+  "text": "they're unhappy with the frontier labs"
+ },
+ {
+  "start": 82.0,
+  "duration": 4.36,
+  "text": "is to say I'm welcome at the Berkeley"
+ },
+ {
+  "start": 83.68,
+  "duration": 6.16,
+  "text": "faculty. It's like there's just a level"
+ },
+ {
+  "start": 86.36,
+  "duration": 5.44,
+  "text": "of discomfort and loss of trust that"
+ },
+ {
+  "start": 89.84,
+  "duration": 3.28,
+  "text": "also made it it really really"
+ },
+ {
+  "start": 91.8,
+  "duration": 2.16,
+  "text": ">> Okay, unpack that. What do you mean by"
+ },
+ {
+  "start": 93.12,
+  "duration": 3.6,
+  "text": "that?"
+ },
+ {
+  "start": 93.96,
+  "duration": 4.68,
+  "text": ">> Well, you have Okay, so when you're on"
+ },
+ {
+  "start": 96.72,
+  "duration": 3.64,
+  "text": "when you're using large language models,"
+ },
+ {
+  "start": 98.64,
+  "duration": 3.2,
+  "text": "they are it's like a"
+ },
+ {
+  "start": 100.36,
+  "duration": 3.36,
+  "text": "at this point everyone technical"
+ },
+ {
+  "start": 101.84,
+  "duration": 4.04,
+  "text": "realizes they're like a critical"
+ },
+ {
+  "start": 103.72,
+  "duration": 4.28,
+  "text": "resource. To make them valuable in an"
+ },
+ {
+  "start": 105.88,
+  "duration": 4.28,
+  "text": "enterprise like battlefield context or"
+ },
+ {
+  "start": 108.0,
+  "duration": 3.12,
+  "text": "regulated context or manufacturing, you"
+ },
+ {
+  "start": 110.16,
+  "duration": 3.0,
+  "text": "have to have what's called an"
+ },
+ {
+  "start": 111.12,
+  "duration": 3.28,
+  "text": "application layer. We We have this thing"
+ },
+ {
+  "start": 113.16,
+  "duration": 3.08,
+  "text": "called ontology that now everyone's"
+ },
+ {
+  "start": 114.4,
+  "duration": 4.0,
+  "text": "copying, but de facto, it takes a large"
+ },
+ {
+  "start": 116.24,
+  "duration": 5.76,
+  "text": "language model, it makes it safe and"
+ },
+ {
+  "start": 118.4,
+  "duration": 5.32,
+  "text": "useful and precise. So, safe because it"
+ },
+ {
+  "start": 122.0,
+  "duration": 3.16,
+  "text": "doesn't touch your underlying data, safe"
+ },
+ {
+  "start": 123.72,
+  "duration": 3.2,
+  "text": "because it prevents the large language"
+ },
+ {
+  "start": 125.16,
+  "duration": 3.68,
+  "text": "model from caching your data and"
+ },
+ {
+  "start": 126.92,
+  "duration": 4.4,
+  "text": "replicating your business."
+ },
+ {
+  "start": 128.84,
+  "duration": 4.92,
+  "text": "Uh safe because it doesn't transfer your"
+ },
+ {
+  "start": 131.32,
+  "duration": 5.0,
+  "text": "IP of how to fight secret data, top"
+ },
+ {
+  "start": 133.76,
+  "duration": 5.24,
+  "text": "secret data or in a clinical context."
+ },
+ {
+  "start": 136.32,
+  "duration": 5.84,
+  "text": "So, the the general way these things"
+ },
+ {
+  "start": 139.0,
+  "duration": 4.44,
+  "text": "were sold and these people are I Sam and"
+ },
+ {
+  "start": 142.16,
+  "duration": 2.56,
+  "text": "and and Dario"
+ },
+ {
+  "start": 143.44,
+  "duration": 3.72,
+  "text": "You There's nothing more fun than"
+ },
+ {
+  "start": 144.72,
+  "duration": 3.8,
+  "text": "debating Dario in private. So, is is I'm"
+ },
+ {
+  "start": 147.16,
+  "duration": 1.56,
+  "text": "not throwing shade at them."
+ },
+ {
+  "start": 148.52,
+  "duration": 2.36,
+  "text": ">> Okay."
+ },
+ {
+  "start": 148.72,
+  "duration": 5.48,
+  "text": ">> But something has gone completely wrong"
+ },
+ {
+  "start": 150.88,
+  "duration": 6.88,
+  "text": "and the basic view among enterprises in"
+ },
+ {
+  "start": 154.2,
+  "duration": 5.6,
+  "text": "this country is I'm going to chillax and"
+ },
+ {
+  "start": 157.76,
+  "duration": 3.76,
+  "text": "waste my time with tokens. I'm going to"
+ },
+ {
+  "start": 159.8,
+  "duration": 2.28,
+  "text": "get no value and they're going to get my"
+ },
+ {
+  "start": 161.52,
+  "duration": 2.12,
+  "text": "IP."
+ },
+ {
+  "start": 162.08,
+  "duration": 3.24,
+  "text": ">> Now that sounds like shade."
+ },
+ {
+  "start": 163.64,
+  "duration": 2.52,
+  "text": ">> Okay. And not to shade, it sounds like"
+ },
+ {
+  "start": 165.32,
+  "duration": 2.04,
+  "text": "if you're saying these"
+ },
+ {
+  "start": 166.16,
+  "duration": 1.96,
+  "text": ">> No, no, no, no, no, sorry. This is"
+ },
+ {
+  "start": 167.36,
+  "duration": 1.2,
+  "text": "reporting."
+ },
+ {
+  "start": 168.12,
+  "duration": 2.92,
+  "text": ">> Okay."
+ },
+ {
+  "start": 168.56,
+  "duration": 5.2,
+  "text": ">> And I this is reporting that I've I've"
+ },
+ {
+  "start": 171.04,
+  "duration": 4.72,
+  "text": "literally against my own interest called"
+ },
+ {
+  "start": 173.76,
+  "duration": 4.4,
+  "text": "These are like I'm profiting from this,"
+ },
+ {
+  "start": 175.76,
+  "duration": 4.88,
+  "text": "right? So, the reality is you may not"
+ },
+ {
+  "start": 178.16,
+  "duration": 4.48,
+  "text": "like us at my former school Haverford or"
+ },
+ {
+  "start": 180.64,
+  "duration": 4.56,
+  "text": "at Berkeley, but enterprises in this"
+ },
+ {
+  "start": 182.64,
+  "duration": 4.68,
+  "text": "country trust and love us, especially"
+ },
+ {
+  "start": 185.2,
+  "duration": 4.319,
+  "text": "ones that are involved in critical"
+ },
+ {
+  "start": 187.32,
+  "duration": 4.52,
+  "text": "infrastructure, both public and private."
+ },
+ {
+  "start": 189.519,
+  "duration": 4.121,
+  "text": "Okay. So, I want for those countries"
+ },
+ {
+  "start": 191.84,
+  "duration": 5.119,
+  "text": "We're coming up to July 4th. I want"
+ },
+ {
+  "start": 193.64,
+  "duration": 5.84,
+  "text": "those I want for us and our our our our"
+ },
+ {
+  "start": 196.959,
+  "duration": 5.0,
+  "text": "our our friends across the globe to have"
+ },
+ {
+  "start": 199.48,
+  "duration": 4.4,
+  "text": "the very best tech resources. In fact,"
+ },
+ {
+  "start": 201.959,
+  "duration": 3.761,
+  "text": "the whole secret of Palantir is the"
+ },
+ {
+  "start": 203.88,
+  "duration": 3.6,
+  "text": "forward deployed model, the products"
+ },
+ {
+  "start": 205.72,
+  "duration": 2.92,
+  "text": "that have been 5 years ahead. Do you"
+ },
+ {
+  "start": 207.48,
+  "duration": 3.72,
+  "text": "know You've been with me for a long"
+ },
+ {
+  "start": 208.64,
+  "duration": 4.52,
+  "text": "time. Everyone Everyone Everyone said"
+ },
+ {
+  "start": 211.2,
+  "duration": 3.36,
+  "text": "FDEs were services. They said we don't"
+ },
+ {
+  "start": 213.16,
+  "duration": 3.359,
+  "text": "even know what an ontology is."
+ },
+ {
+  "start": 214.56,
+  "duration": 4.44,
+  "text": ">> By the way, if you don't know what"
+ },
+ {
+  "start": 216.519,
+  "duration": 4.521,
+  "text": "Palantir's ontology is or want to"
+ },
+ {
+  "start": 219.0,
+  "duration": 4.92,
+  "text": "finally take the time to understand this"
+ },
+ {
+  "start": 221.04,
+  "duration": 6.0,
+  "text": "beast of a business, I first invested in"
+ },
+ {
+  "start": 223.92,
+  "duration": 4.56,
+  "text": "Palantir before its heroic 20x run and"
+ },
+ {
+  "start": 227.04,
+  "duration": 4.52,
+  "text": "have dumped everything I know about the"
+ },
+ {
+  "start": 228.48,
+  "duration": 5.32,
+  "text": "company into an easy-to-digest course."
+ },
+ {
+  "start": 231.56,
+  "duration": 4.48,
+  "text": "Links below if you're interested."
+ },
+ {
+  "start": 233.8,
+  "duration": 5.24,
+  "text": ">> The secret was we delivered the best"
+ },
+ {
+  "start": 236.04,
+  "duration": 4.2,
+  "text": "things for the war fighters. Those war"
+ },
+ {
+  "start": 239.04,
+  "duration": 2.96,
+  "text": "fighters"
+ },
+ {
+  "start": 240.24,
+  "duration": 4.24,
+  "text": "have serious trust issues. But it's not"
+ },
+ {
+  "start": 242.0,
+  "duration": 4.4,
+  "text": "just the word vis-a-vis Frontier Labs."
+ },
+ {
+  "start": 244.48,
+  "duration": 4.08,
+  "text": "Then you have my enterprises in the"
+ },
+ {
+  "start": 246.4,
+  "duration": 4.2,
+  "text": "private sector who have the same issues."
+ },
+ {
+  "start": 248.56,
+  "duration": 3.8,
+  "text": "They're like, why would they get access"
+ },
+ {
+  "start": 250.6,
+  "duration": 3.68,
+  "text": "to my data if they're going to build my"
+ },
+ {
+  "start": 252.36,
+  "duration": 3.36,
+  "text": "alpha? Why wouldn't I control the"
+ },
+ {
+  "start": 254.28,
+  "duration": 3.28,
+  "text": "weights? Why wouldn't And that's why you"
+ },
+ {
+  "start": 255.72,
+  "duration": 5.639,
+  "text": "get this partnership."
+ },
+ {
+  "start": 257.56,
+  "duration": 5.68,
+  "text": "What what aligns me with Nvidia and I"
+ },
+ {
+  "start": 261.359,
+  "duration": 4.841,
+  "text": "think is what the cost technical"
+ },
+ {
+  "start": 263.24,
+  "duration": 4.88,
+  "text": "customers want, which is control over"
+ },
+ {
+  "start": 266.2,
+  "duration": 3.36,
+  "text": "their compute,"
+ },
+ {
+  "start": 268.12,
+  "duration": 4.16,
+  "text": "their models,"
+ },
+ {
+  "start": 269.56,
+  "duration": 4.44,
+  "text": "their data stack, and their alpha. They"
+ },
+ {
+  "start": 272.28,
+  "duration": 3.08,
+  "text": "want to know they own the means of"
+ },
+ {
+  "start": 274.0,
+  "duration": 2.84,
+  "text": "production. It's not being transferred"
+ },
+ {
+  "start": 275.36,
+  "duration": 3.92,
+  "text": "to someone else. They're not interested"
+ },
+ {
+  "start": 276.84,
+  "duration": 4.56,
+  "text": "in some fake deploy co that somehow is"
+ },
+ {
+  "start": 279.28,
+  "duration": 4.36,
+  "text": "deploying tokens that transfers the"
+ },
+ {
+  "start": 281.4,
+  "duration": 4.24,
+  "text": "alpha to a third party. And the jig is"
+ },
+ {
+  "start": 283.64,
+  "duration": 3.24,
+  "text": "up. And so, we have to figure out a way"
+ },
+ {
+  "start": 285.64,
+  "duration": 3.44,
+  "text": "both"
+ },
+ {
+  "start": 286.88,
+  "duration": 4.2,
+  "text": "Our Our products are agnostic. We We We"
+ },
+ {
+  "start": 289.08,
+  "duration": 4.08,
+  "text": "now sell a product to customers that"
+ },
+ {
+  "start": 291.08,
+  "duration": 4.32,
+  "text": "allows you to switch from model to model"
+ },
+ {
+  "start": 293.16,
+  "duration": 4.759,
+  "text": "because and we're completely agnostic."
+ },
+ {
+  "start": 295.4,
+  "duration": 4.56,
+  "text": "But we need to rebuild trust. And that"
+ },
+ {
+  "start": 297.919,
+  "duration": 4.081,
+  "text": "trust is going to happen where everyone"
+ },
+ {
+  "start": 299.96,
+  "duration": 4.68,
+  "text": "gets to ask ask and answer basic"
+ },
+ {
+  "start": 302.0,
+  "duration": 5.52,
+  "text": "questions. Who owns the data? Where is"
+ },
+ {
+  "start": 304.64,
+  "duration": 5.04,
+  "text": "it cached? Are the prompts secure? Is"
+ },
+ {
+  "start": 307.52,
+  "duration": 4.52,
+  "text": "this being transferred to you? Are you"
+ },
+ {
+  "start": 309.68,
+  "duration": 3.52,
+  "text": "being comp Okay, if it was so valuable,"
+ },
+ {
+  "start": 312.04,
+  "duration": 3.52,
+  "text": "let's say I can make you a billion"
+ },
+ {
+  "start": 313.2,
+  "duration": 3.68,
+  "text": "dollars right tomorrow. Wouldn't I say,"
+ },
+ {
+  "start": 315.56,
+  "duration": 2.88,
+  "text": "I'll make you a billion dollars and I"
+ },
+ {
+  "start": 316.88,
+  "duration": 3.2,
+  "text": "want 30%?"
+ },
+ {
+  "start": 318.44,
+  "duration": 2.28,
+  "text": "Why are they charging for tokens if it's"
+ },
+ {
+  "start": 320.08,
+  "duration": 2.68,
+  "text": "so valuable?"
+ },
+ {
+  "start": 320.72,
+  "duration": 3.6,
+  "text": ">> Palantir's ontology is becoming the"
+ },
+ {
+  "start": 322.76,
+  "duration": 4.2,
+  "text": "trust layer that decides whether"
+ },
+ {
+  "start": 324.32,
+  "duration": 4.92,
+  "text": "Frontier AI actually gets used in"
+ },
+ {
+  "start": 326.96,
+  "duration": 4.0,
+  "text": "high-stakes environments. Alex is making"
+ },
+ {
+  "start": 329.24,
+  "duration": 4.12,
+  "text": "the case that control over the"
+ },
+ {
+  "start": 330.96,
+  "duration": 4.8,
+  "text": "application layer matters more than the"
+ },
+ {
+  "start": 333.36,
+  "duration": 4.2,
+  "text": "model underneath it. And I think he's"
+ },
+ {
+  "start": 335.76,
+  "duration": 3.44,
+  "text": "completely right. Nvidia's been"
+ },
+ {
+  "start": 337.56,
+  "duration": 4.64,
+  "text": "explaining that a generalist model"
+ },
+ {
+  "start": 339.2,
+  "duration": 5.56,
+  "text": "behind an API will never perform as well"
+ },
+ {
+  "start": 342.2,
+  "duration": 5.12,
+  "text": "as one shaped by your actual data in"
+ },
+ {
+  "start": 344.76,
+  "duration": 4.96,
+  "text": "your actual domain. The real value sits"
+ },
+ {
+  "start": 347.32,
+  "duration": 4.76,
+  "text": "with whoever controls the layer that"
+ },
+ {
+  "start": 349.72,
+  "duration": 4.72,
+  "text": "connects the model to the messy,"
+ },
+ {
+  "start": 352.08,
+  "duration": 4.36,
+  "text": "specific reality of your business."
+ },
+ {
+  "start": 354.44,
+  "duration": 4.32,
+  "text": "That's the seat Palantir is fighting to"
+ },
+ {
+  "start": 356.44,
+  "duration": 4.6,
+  "text": "own, and it's the same seat Nvidia is"
+ },
+ {
+  "start": 358.76,
+  "duration": 4.0,
+  "text": "fighting to own with its own software"
+ },
+ {
+  "start": 361.04,
+  "duration": 4.08,
+  "text": "stack. Think about what that actually"
+ },
+ {
+  "start": 362.76,
+  "duration": 4.36,
+  "text": "looks like day-to-day. Nvidia's own team"
+ },
+ {
+  "start": 365.12,
+  "duration": 4.16,
+  "text": "has talked about the idea of an AI"
+ },
+ {
+  "start": 367.12,
+  "duration": 4.96,
+  "text": "factory. Every company that delivers a"
+ },
+ {
+  "start": 369.28,
+  "duration": 5.28,
+  "text": "service now needs one, the same way it"
+ },
+ {
+  "start": 372.08,
+  "duration": 4.76,
+  "text": "used to need a warehouse or a fleet of"
+ },
+ {
+  "start": 374.56,
+  "duration": 4.8,
+  "text": "trucks. Caterpillar needs one to train"
+ },
+ {
+  "start": 376.84,
+  "duration": 6.28,
+  "text": "self-driving tractors. Tesla needs one"
+ },
+ {
+  "start": 379.36,
+  "duration": 5.24,
+  "text": "to train FSD. Uber needs one just to run"
+ },
+ {
+  "start": 383.12,
+  "duration": 3.32,
+  "text": "customer service. None of those"
+ },
+ {
+  "start": 384.6,
+  "duration": 4.72,
+  "text": "companies want a setup where the model"
+ },
+ {
+  "start": 386.44,
+  "duration": 4.84,
+  "text": "provider can see their operational data,"
+ },
+ {
+  "start": 389.32,
+  "duration": 4.28,
+  "text": "then learn from it, and then potentially"
+ },
+ {
+  "start": 391.28,
+  "duration": 4.52,
+  "text": "use what it learned somewhere else,"
+ },
+ {
+  "start": 393.6,
+  "duration": 4.4,
+  "text": "which is exactly the fear Karp is"
+ },
+ {
+  "start": 395.8,
+  "duration": 4.2,
+  "text": "describing. So, when Karp says"
+ },
+ {
+  "start": 398.0,
+  "duration": 4.96,
+  "text": "enterprises want to own their weights,"
+ },
+ {
+  "start": 400.0,
+  "duration": 5.8,
+  "text": "their data, and their alpha, he's really"
+ },
+ {
+  "start": 402.96,
+  "duration": 4.76,
+  "text": "describing the AI factory model just"
+ },
+ {
+  "start": 405.8,
+  "duration": 4.32,
+  "text": "from the customer's side of the table."
+ },
+ {
+  "start": 407.72,
+  "duration": 4.68,
+  "text": "This is a total reverse of how people"
+ },
+ {
+  "start": 410.12,
+  "duration": 4.4,
+  "text": "used to talk about Palantir. Alex says"
+ },
+ {
+  "start": 412.4,
+  "duration": 4.76,
+  "text": "it himself, people used to write them"
+ },
+ {
+  "start": 414.52,
+  "duration": 5.08,
+  "text": "off as a services company, a bunch of"
+ },
+ {
+  "start": 417.16,
+  "duration": 4.12,
+  "text": "consultants dressed up as software. And"
+ },
+ {
+  "start": 419.6,
+  "duration": 3.52,
+  "text": "then the thing that got massively"
+ },
+ {
+  "start": 421.28,
+  "duration": 4.04,
+  "text": "mocked, which was forward deployed"
+ },
+ {
+  "start": 423.12,
+  "duration": 4.56,
+  "text": "engineers, actually having engineers"
+ },
+ {
+  "start": 425.32,
+  "duration": 5.04,
+  "text": "sitting inside a client's operation,"
+ },
+ {
+  "start": 427.68,
+  "duration": 4.8,
+  "text": "hand-building the client's ontology, is"
+ },
+ {
+  "start": 430.36,
+  "duration": 4.76,
+  "text": "the exact thing every AI company is"
+ },
+ {
+  "start": 432.48,
+  "duration": 4.36,
+  "text": "racing to copy because it turns out"
+ },
+ {
+  "start": 435.12,
+  "duration": 3.6,
+  "text": "that's what makes a model trustworthy"
+ },
+ {
+  "start": 436.84,
+  "duration": 4.44,
+  "text": "enough to run inside, let's say, a"
+ },
+ {
+  "start": 438.72,
+  "duration": 4.56,
+  "text": "hospital or on the battlefield or on the"
+ },
+ {
+  "start": 441.28,
+  "duration": 4.44,
+  "text": "factory floor. The labs built something"
+ },
+ {
+  "start": 443.28,
+  "duration": 4.56,
+  "text": "historic with the models themselves, and"
+ },
+ {
+  "start": 445.72,
+  "duration": 4.4,
+  "text": "Karp is right to call Darius Rana"
+ },
+ {
+  "start": 447.84,
+  "duration": 4.16,
+  "text": "Anthropic generally historic, but"
+ },
+ {
+  "start": 450.12,
+  "duration": 4.24,
+  "text": "building the model and making it safe to"
+ },
+ {
+  "start": 452.0,
+  "duration": 4.96,
+  "text": "use in regulated, high-stakes"
+ },
+ {
+  "start": 454.36,
+  "duration": 5.64,
+  "text": "environments turned out to be two"
+ },
+ {
+  "start": 456.96,
+  "duration": 5.08,
+  "text": "completely different jobs. Now, all that"
+ },
+ {
+  "start": 460.0,
+  "duration": 4.16,
+  "text": "trust and control stuff is exactly why"
+ },
+ {
+  "start": 462.04,
+  "duration": 5.48,
+  "text": "Karp thinks Wall Street keeps getting"
+ },
+ {
+  "start": 464.16,
+  "duration": 6.08,
+  "text": "Palantir so wrong. So, let's get into"
+ },
+ {
+  "start": 467.52,
+  "duration": 5.24,
+  "text": "the numbers. In this next clip, Alex"
+ },
+ {
+  "start": 470.24,
+  "duration": 4.2,
+  "text": "Karp gets asked about Palantir's stock,"
+ },
+ {
+  "start": 472.76,
+  "duration": 4.84,
+  "text": "and he throws out a free cash flow"
+ },
+ {
+  "start": 474.44,
+  "duration": 5.08,
+  "text": "number for a few years out, which is way"
+ },
+ {
+  "start": 477.6,
+  "duration": 4.16,
+  "text": "bigger than anything the company's"
+ },
+ {
+  "start": 479.52,
+  "duration": 4.52,
+  "text": "actually guiding to. He also gets into"
+ },
+ {
+  "start": 481.76,
+  "duration": 4.96,
+  "text": "why investors misunderstand what"
+ },
+ {
+  "start": 484.04,
+  "duration": 5.12,
+  "text": "enterprises actually use AI for, and"
+ },
+ {
+  "start": 486.72,
+  "duration": 3.0,
+  "text": "gives his take on the AI race with"
+ },
+ {
+  "start": 489.16,
+  "duration": 3.32,
+  "text": "China."
+ },
+ {
+  "start": 489.72,
+  "duration": 5.64,
+  "text": ">> In my business, we have much more demand"
+ },
+ {
+  "start": 492.48,
+  "duration": 5.2,
+  "text": "than we can supply. That's like and and"
+ },
+ {
+  "start": 495.36,
+  "duration": 4.12,
+  "text": "by the way, it may be somewhat maybe"
+ },
+ {
+  "start": 497.68,
+  "duration": 3.44,
+  "text": "I'll be maybe the crazy person that"
+ },
+ {
+  "start": 499.48,
+  "duration": 4.2,
+  "text": "still only cares about free cash flow,"
+ },
+ {
+  "start": 501.12,
+  "duration": 4.84,
+  "text": "but we have more business than we can"
+ },
+ {
+  "start": 503.68,
+  "duration": 5.4,
+  "text": "supply, and we have Look, if you just"
+ },
+ {
+  "start": 505.96,
+  "duration": 3.92,
+  "text": "look at our financials, you can see like"
+ },
+ {
+  "start": 509.08,
+  "duration": 3.24,
+  "text": "a"
+ },
+ {
+  "start": 509.88,
+  "duration": 3.52,
+  "text": "2 years out, you can see 15 18 billion"
+ },
+ {
+  "start": 512.32,
+  "duration": 2.56,
+  "text": "dollars in free cash flow."
+ },
+ {
+  "start": 513.4,
+  "duration": 3.04,
+  "text": ">> Sorry, are you frustrated by the stock's"
+ },
+ {
+  "start": 514.88,
+  "duration": 2.36,
+  "text": "performance over the last"
+ },
+ {
+  "start": 516.44,
+  "duration": 1.36,
+  "text": ">> You know what?"
+ },
+ {
+  "start": 517.24,
+  "duration": 2.799,
+  "text": ">> over the last"
+ },
+ {
+  "start": 517.8,
+  "duration": 3.6,
+  "text": ">> at this for 20 years. We've been at this"
+ },
+ {
+  "start": 520.039,
+  "duration": 3.12,
+  "text": ">> talking is When we first started"
+ },
+ {
+  "start": 521.4,
+  "duration": 4.28,
+  "text": "talking, people were like, is this a"
+ },
+ {
+  "start": 523.159,
+  "duration": 5.361,
+  "text": "services company? Is it worthless? Yeah,"
+ },
+ {
+  "start": 525.68,
+  "duration": 5.2,
+  "text": "the the the markets are short-term, very"
+ },
+ {
+  "start": 528.52,
+  "duration": 4.6,
+  "text": "fickle, and also quite frankly, where I"
+ },
+ {
+  "start": 530.88,
+  "duration": 4.84,
+  "text": "would throw some shade,"
+ },
+ {
+  "start": 533.12,
+  "duration": 5.16,
+  "text": "what investors actually understand tech?"
+ },
+ {
+  "start": 535.72,
+  "duration": 3.84,
+  "text": "They think because they're very high IQ,"
+ },
+ {
+  "start": 538.28,
+  "duration": 2.36,
+  "text": "and they understand certain things, they"
+ },
+ {
+  "start": 539.56,
+  "duration": 2.88,
+  "text": "understand what they're using."
+ },
+ {
+  "start": 540.64,
+  "duration": 3.52,
+  "text": "Basically, the fault of investors is"
+ },
+ {
+  "start": 542.44,
+  "duration": 4.04,
+  "text": "typically, I use it, therefore it's"
+ },
+ {
+  "start": 544.16,
+  "duration": 4.6,
+  "text": "valuable. Yeah, when an enterprise uses"
+ },
+ {
+  "start": 546.48,
+  "duration": 4.52,
+  "text": "it doing complicated manufacturing or"
+ },
+ {
+  "start": 548.76,
+  "duration": 4.12,
+  "text": "pharmacological research, or putting a"
+ },
+ {
+  "start": 551.0,
+  "duration": 3.52,
+  "text": "bomb on or bringing special forces"
+ },
+ {
+  "start": 552.88,
+  "duration": 2.959,
+  "text": "people home safely, they're very"
+ },
+ {
+  "start": 554.52,
+  "duration": 2.04,
+  "text": "different than what you're using."
+ },
+ {
+  "start": 555.839,
+  "duration": 2.161,
+  "text": ">> if you were like if you were a"
+ },
+ {
+  "start": 556.56,
+  "duration": 3.52,
+  "text": "pharmaceutical company or you're the"
+ },
+ {
+  "start": 558.0,
+  "duration": 6.36,
+  "text": "government, should you not be therefore"
+ },
+ {
+  "start": 560.08,
+  "duration": 6.12,
+  "text": "using Anthropic or an Open AI without"
+ },
+ {
+  "start": 564.36,
+  "duration": 3.8,
+  "text": "your layer on top? I mean, is that is"
+ },
+ {
+  "start": 566.2,
+  "duration": 4.24,
+  "text": "Would you say that's dangerous for them?"
+ },
+ {
+  "start": 568.16,
+  "duration": 3.72,
+  "text": ">> You you Look, first of all, honestly,"
+ },
+ {
+  "start": 570.44,
+  "duration": 3.56,
+  "text": "the one thing that I am slightly"
+ },
+ {
+  "start": 571.88,
+  "duration": 4.959,
+  "text": "frustrated about, these these the when"
+ },
+ {
+  "start": 574.0,
+  "duration": 4.96,
+  "text": "they when when when Open AI or Anthropic"
+ },
+ {
+  "start": 576.839,
+  "duration": 4.241,
+  "text": "especially are talking about critical"
+ },
+ {
+  "start": 578.96,
+  "duration": 4.0,
+  "text": "infrastructure, it only is being used in"
+ },
+ {
+  "start": 581.08,
+  "duration": 4.16,
+  "text": "our product, my product. And there's a"
+ },
+ {
+  "start": 582.96,
+  "duration": 3.92,
+  "text": "reason for that. These things are very,"
+ },
+ {
+  "start": 585.24,
+  "duration": 4.4,
+  "text": "very valuable."
+ },
+ {
+  "start": 586.88,
+  "duration": 5.16,
+  "text": "What what what they have done in"
+ },
+ {
+  "start": 589.64,
+  "duration": 4.32,
+  "text": "building models is world historic. And"
+ },
+ {
+  "start": 592.04,
+  "duration": 4.52,
+  "text": "just so you see I'm not throwing shade,"
+ },
+ {
+  "start": 593.96,
+  "duration": 5.52,
+  "text": "Dario is a literally historic figure."
+ },
+ {
+  "start": 596.56,
+  "duration": 4.16,
+  "text": "And he he came from behind and he's now"
+ },
+ {
+  "start": 599.48,
+  "duration": 2.8,
+  "text": "number one."
+ },
+ {
+  "start": 600.72,
+  "duration": 2.92,
+  "text": "No almost no one in the I I've been in"
+ },
+ {
+  "start": 602.28,
+  "duration": 2.88,
+  "text": "business, whatever you want to call I"
+ },
+ {
+  "start": 603.64,
+  "duration": 4.08,
+  "text": "do, for a long time, never seen anything"
+ },
+ {
+  "start": 605.16,
+  "duration": 4.28,
+  "text": "like this. Okay. So, the reality is"
+ },
+ {
+  "start": 607.72,
+  "duration": 3.52,
+  "text": "critical infrastructure does not run"
+ },
+ {
+  "start": 609.44,
+  "duration": 4.56,
+  "text": "these models without an application"
+ },
+ {
+  "start": 611.24,
+  "duration": 4.28,
+  "text": "layer. In almost all cases, and maybe it"
+ },
+ {
+  "start": 614.0,
+  "duration": 3.16,
+  "text": "won't be all cases someday, that"
+ },
+ {
+  "start": 615.52,
+  "duration": 3.2,
+  "text": "application layer is our ontology."
+ },
+ {
+  "start": 617.16,
+  "duration": 3.36,
+  "text": "That's a fact. And there's a reason for"
+ },
+ {
+  "start": 618.72,
+  "duration": 3.32,
+  "text": "it. It's not that, as you know, some"
+ },
+ {
+  "start": 620.52,
+  "duration": 2.96,
+  "text": "people love me, some people hate me."
+ },
+ {
+  "start": 622.04,
+  "duration": 2.92,
+  "text": "They're not buying They're not buying it"
+ },
+ {
+  "start": 623.48,
+  "duration": 3.16,
+  "text": "because of that, they're buying because"
+ },
+ {
+  "start": 624.96,
+  "duration": 4.28,
+  "text": "these things have to be made safe. And"
+ },
+ {
+  "start": 626.64,
+  "duration": 4.52,
+  "text": "the I I'm going to trust you, you should"
+ },
+ {
+  "start": 629.24,
+  "duration": 3.96,
+  "text": "trust me because I've never lied, BS"
+ },
+ {
+  "start": 631.16,
+  "duration": 3.16,
+  "text": "thing, that just doesn't cut it at this"
+ },
+ {
+  "start": 633.2,
+  "duration": 3.52,
+  "text": "level."
+ },
+ {
+  "start": 634.32,
+  "duration": 5.2,
+  "text": "And and enterprises are run by the"
+ },
+ {
+  "start": 636.72,
+  "duration": 5.72,
+  "text": "shrewdest American enterprises are run"
+ },
+ {
+  "start": 639.52,
+  "duration": 4.64,
+  "text": "by the shrewdest, most wily, intelligent"
+ },
+ {
+  "start": 642.44,
+  "duration": 3.88,
+  "text": "people on the planet. If you think"
+ },
+ {
+  "start": 644.16,
+  "duration": 4.44,
+  "text": "they're going for that, you can go try"
+ },
+ {
+  "start": 646.32,
+  "duration": 4.04,
+  "text": "to sell me, like my my parents still"
+ },
+ {
+  "start": 648.6,
+  "duration": 3.6,
+  "text": "want me to get a job as a faculty member"
+ },
+ {
+  "start": 650.36,
+  "duration": 3.68,
+  "text": "at Berkeley. Go try to get me a job at"
+ },
+ {
+  "start": 652.2,
+  "duration": 3.4,
+  "text": "Berkeley. I'm very qualified, it's not"
+ },
+ {
+  "start": 654.04,
+  "duration": 3.72,
+  "text": "happening."
+ },
+ {
+  "start": 655.6,
+  "duration": 4.96,
+  "text": ">> Do you agree with the notion of the most"
+ },
+ {
+  "start": 657.76,
+  "duration": 4.16,
+  "text": "robust, powerful AI models should be"
+ },
+ {
+  "start": 660.56,
+  "duration": 2.52,
+  "text": "withheld from the public due to"
+ },
+ {
+  "start": 661.92,
+  "duration": 1.64,
+  "text": "cybersecurity risks?"
+ },
+ {
+  "start": 663.08,
+  "duration": 1.92,
+  "text": ">> Look, I"
+ },
+ {
+  "start": 663.56,
+  "duration": 3.16,
+  "text": ">> from Anthropic and Open AI?"
+ },
+ {
+  "start": 665.0,
+  "duration": 3.16,
+  "text": ">> You really have to make the one of the"
+ },
+ {
+  "start": 666.72,
+  "duration": 3.8,
+  "text": "one of the things we're really trying to"
+ },
+ {
+  "start": 668.16,
+  "duration": 3.84,
+  "text": "get the West to do is move away from"
+ },
+ {
+  "start": 670.52,
+  "duration": 3.04,
+  "text": "like not like and These are very"
+ },
+ {
+  "start": 672.0,
+  "duration": 3.4,
+  "text": "technical. What does the model do? Who"
+ },
+ {
+  "start": 673.56,
+  "duration": 4.08,
+  "text": "is restricted to do? I would say it is a"
+ },
+ {
+  "start": 675.4,
+  "duration": 3.76,
+  "text": "loser to restrict something from the"
+ },
+ {
+  "start": 677.64,
+  "duration": 3.16,
+  "text": "government because you don't want to"
+ },
+ {
+  "start": 679.16,
+  "duration": 3.6,
+  "text": "agree with how the government fights war"
+ },
+ {
+  "start": 680.8,
+  "duration": 4.08,
+  "text": "and then open it up to the world,"
+ },
+ {
+  "start": 682.76,
+  "duration": 3.2,
+  "text": "including our adversaries. Go sell that"
+ },
+ {
+  "start": 684.88,
+  "duration": 2.44,
+  "text": "to the American people where they"
+ },
+ {
+  "start": 685.96,
+  "duration": 2.96,
+  "text": "already don't like you."
+ },
+ {
+  "start": 687.32,
+  "duration": 3.72,
+  "text": ">> You have a lot of data that you look at."
+ },
+ {
+  "start": 688.92,
+  "duration": 3.96,
+  "text": "Do you think China is getting better at"
+ },
+ {
+  "start": 691.04,
+  "duration": 3.48,
+  "text": "AI? How is the gap narrowing?"
+ },
+ {
+  "start": 692.88,
+  "duration": 4.44,
+  "text": ">> there are two relevant tech centers and"
+ },
+ {
+  "start": 694.52,
+  "duration": 4.76,
+  "text": "two and a half. America, China, Israel."
+ },
+ {
+  "start": 697.32,
+  "duration": 4.68,
+  "text": "Those are the tech centers of the world."
+ },
+ {
+  "start": 699.28,
+  "duration": 4.4,
+  "text": "And we like I spend half my life in"
+ },
+ {
+  "start": 702.0,
+  "duration": 3.32,
+  "text": "Europe. I want Europe to be relevant."
+ },
+ {
+  "start": 703.68,
+  "duration": 3.56,
+  "text": "The And And Sweden has a real tech"
+ },
+ {
+  "start": 705.32,
+  "duration": 3.84,
+  "text": "scene. There's You have to be can't just"
+ },
+ {
+  "start": 707.24,
+  "duration": 3.0,
+  "text": "like, you know, but the relevant tech"
+ },
+ {
+  "start": 709.16,
+  "duration": 4.36,
+  "text": "centers"
+ },
+ {
+  "start": 710.24,
+  "duration": 6.0,
+  "text": "we are we have a peer-to-peer adversary"
+ },
+ {
+  "start": 713.52,
+  "duration": 5.32,
+  "text": "in China. China has a lot of managers,"
+ },
+ {
+  "start": 716.24,
+  "duration": 4.6,
+  "text": "including quite frankly, we have to find"
+ },
+ {
+  "start": 718.84,
+  "duration": 3.8,
+  "text": "ways to make these models"
+ },
+ {
+  "start": 720.84,
+  "duration": 3.96,
+  "text": "raise the standard of living for every"
+ },
+ {
+  "start": 722.64,
+  "duration": 3.92,
+  "text": "American and we need a sense Americans"
+ },
+ {
+  "start": 724.8,
+  "duration": 3.28,
+  "text": "need to have a sense it's not just the"
+ },
+ {
+  "start": 726.56,
+  "duration": 2.96,
+  "text": "people at this table, people watching it"
+ },
+ {
+  "start": 728.08,
+  "duration": 4.28,
+  "text": "getting rich. And there are real issues"
+ },
+ {
+  "start": 729.52,
+  "duration": 4.08,
+  "text": "there and we have And then we have left"
+ },
+ {
+  "start": 732.36,
+  "duration": 2.8,
+  "text": "and right"
+ },
+ {
+  "start": 733.6,
+  "duration": 3.6,
+  "text": "far left, far right gone completely"
+ },
+ {
+  "start": 735.16,
+  "duration": 3.68,
+  "text": "nuts. You would think that the greatest"
+ },
+ {
+  "start": 737.2,
+  "duration": 4.8,
+  "text": "problem in the world, if you were on the"
+ },
+ {
+  "start": 738.84,
+  "duration": 5.08,
+  "text": "far left, is somehow it's like if things"
+ },
+ {
+  "start": 742.0,
+  "duration": 3.84,
+  "text": "work, it's evil and bad."
+ },
+ {
+  "start": 743.92,
+  "duration": 3.88,
+  "text": "By the way, I've been wholesale kicked"
+ },
+ {
+  "start": 745.84,
+  "duration": 3.12,
+  "text": "out of my own party because I warned"
+ },
+ {
+  "start": 747.8,
+  "duration": 3.64,
+  "text": "that this was going to happen on the"
+ },
+ {
+  "start": 748.96,
+  "duration": 4.92,
+  "text": "left. And it is happening. Then you have"
+ },
+ {
+  "start": 751.44,
+  "duration": 4.6,
+  "text": "on the far right like it's like on both"
+ },
+ {
+  "start": 753.88,
+  "duration": 4.24,
+  "text": "sides you think the biggest problem of"
+ },
+ {
+  "start": 756.04,
+  "duration": 3.88,
+  "text": "our society are like warlocks roaming"
+ },
+ {
+  "start": 758.12,
+  "duration": 3.4,
+  "text": "the street building technology. They Of"
+ },
+ {
+  "start": 759.92,
+  "duration": 3.24,
+  "text": "course they can't understand it. Like"
+ },
+ {
+  "start": 761.52,
+  "duration": 3.76,
+  "text": "they attack Palantir for the craziest"
+ },
+ {
+  "start": 763.16,
+  "duration": 4.24,
+  "text": "China doesn't have that problem."
+ },
+ {
+  "start": 765.28,
+  "duration": 6.4,
+  "text": "But it also doesn't have the creativity,"
+ },
+ {
+  "start": 767.4,
+  "duration": 7.2,
+  "text": "ingenuity and and deep tech"
+ },
+ {
+  "start": 771.68,
+  "duration": 4.76,
+  "text": "creativity we have. But the reality is"
+ },
+ {
+  "start": 774.6,
+  "duration": 4.12,
+  "text": "it's not a foregone conclusion that we"
+ },
+ {
+  "start": 776.44,
+  "duration": 4.08,
+  "text": "win. That we have we have"
+ },
+ {
+  "start": 778.72,
+  "duration": 3.6,
+  "text": "the biggest problem in this country on"
+ },
+ {
+  "start": 780.52,
+  "duration": 3.8,
+  "text": "these debates is we debate these things"
+ },
+ {
+  "start": 782.32,
+  "duration": 4.76,
+  "text": "as if we don't have adversaries. It's"
+ },
+ {
+  "start": 784.32,
+  "duration": 4.48,
+  "text": "not actually true. It's binary. They"
+ },
+ {
+  "start": 787.08,
+  "duration": 4.12,
+  "text": "will win or we will win."
+ },
+ {
+  "start": 788.8,
+  "duration": 4.92,
+  "text": ">> Palantir's free cash flow trajectory is"
+ },
+ {
+  "start": 791.2,
+  "duration": 5.04,
+  "text": "turning it into one of the most possible"
+ },
+ {
+  "start": 793.72,
+  "duration": 6.48,
+  "text": "growth stories in software. Alex Karp"
+ },
+ {
+  "start": 796.24,
+  "duration": 6.36,
+  "text": "throws out a gigantic 15 to 18 billion"
+ },
+ {
+  "start": 800.2,
+  "duration": 4.8,
+  "text": "dollars in free cash flow prediction"
+ },
+ {
+  "start": 802.6,
+  "duration": 3.88,
+  "text": "within two years and he says it like"
+ },
+ {
+  "start": 805.0,
+  "duration": 3.32,
+  "text": "it's obvious. And when you actually"
+ },
+ {
+  "start": 806.48,
+  "duration": 4.32,
+  "text": "check that number against what Palantir"
+ },
+ {
+  "start": 808.32,
+  "duration": 6.24,
+  "text": "is guided to, the gap is pretty wild."
+ },
+ {
+  "start": 810.8,
+  "duration": 6.48,
+  "text": "The official 2026 guide is $4.2 to $4.4"
+ },
+ {
+  "start": 814.56,
+  "duration": 4.72,
+  "text": "billion in adjusted free cash flow. So,"
+ },
+ {
+  "start": 817.28,
+  "duration": 6.04,
+  "text": "Alex Karp is talking about roughly a"
+ },
+ {
+  "start": 819.28,
+  "duration": 6.04,
+  "text": "triple to quadruple by 2028. If you run"
+ },
+ {
+  "start": 823.32,
+  "duration": 3.6,
+  "text": "the maths on that backwards, that only"
+ },
+ {
+  "start": 825.32,
+  "duration": 5.16,
+  "text": "works if Palantir is pulling in"
+ },
+ {
+  "start": 826.92,
+  "duration": 5.56,
+  "text": "something like $25 to $30 billion in"
+ },
+ {
+  "start": 830.48,
+  "duration": 4.08,
+  "text": "revenue at similar margins to what"
+ },
+ {
+  "start": 832.48,
+  "duration": 4.64,
+  "text": "they're operating on now compared to the"
+ },
+ {
+  "start": 834.56,
+  "duration": 4.96,
+  "text": "$7.65 billion"
+ },
+ {
+  "start": 837.12,
+  "duration": 4.56,
+  "text": "they're guiding to this year. That is"
+ },
+ {
+  "start": 839.52,
+  "duration": 3.88,
+  "text": "Alex Karp's personal read on where he"
+ },
+ {
+  "start": 841.68,
+  "duration": 3.6,
+  "text": "thinks the business is heading, and it's"
+ },
+ {
+  "start": 843.4,
+  "duration": 3.72,
+  "text": "a lot more bullish than what most Wall"
+ },
+ {
+  "start": 845.28,
+  "duration": 4.32,
+  "text": "Street models are actually assuming."
+ },
+ {
+  "start": 847.12,
+  "duration": 4.84,
+  "text": "But, the trend is backing him up."
+ },
+ {
+  "start": 849.6,
+  "duration": 5.56,
+  "text": "Palantir did about $700 million in free"
+ },
+ {
+  "start": 851.96,
+  "duration": 5.72,
+  "text": "cash flow for all of 2023. In 2024, that"
+ },
+ {
+  "start": 855.16,
+  "duration": 4.92,
+  "text": "grew to around $1.1 billion."
+ },
+ {
+  "start": 857.68,
+  "duration": 5.76,
+  "text": "And in the first quarter of 2026 alone,"
+ },
+ {
+  "start": 860.08,
+  "duration": 6.2,
+  "text": "they generated $925 million,"
+ },
+ {
+  "start": 863.44,
+  "duration": 5.52,
+  "text": "almost a whole year's worth of 2023's"
+ },
+ {
+  "start": 866.28,
+  "duration": 5.04,
+  "text": "total cash flow in just 3 months. That"
+ },
+ {
+  "start": 868.96,
+  "duration": 4.0,
+  "text": "is the kind of compounding Karp is"
+ },
+ {
+  "start": 871.32,
+  "duration": 3.36,
+  "text": "pointing out when he tells people to"
+ },
+ {
+  "start": 872.96,
+  "duration": 4.28,
+  "text": "stop worrying about the stock's"
+ },
+ {
+  "start": 874.68,
+  "duration": 4.76,
+  "text": "short-term moves and just look at the"
+ },
+ {
+  "start": 877.24,
+  "duration": 4.64,
+  "text": "long-term financials. That ties straight"
+ },
+ {
+  "start": 879.44,
+  "duration": 4.72,
+  "text": "back to the first clip. Karp is saying"
+ },
+ {
+  "start": 881.88,
+  "duration": 4.44,
+  "text": "he's got more demand than he can supply."
+ },
+ {
+  "start": 884.16,
+  "duration": 4.04,
+  "text": "And if you believe him about enterprises"
+ },
+ {
+  "start": 886.32,
+  "duration": 4.56,
+  "text": "wanting to own their weights and their"
+ },
+ {
+  "start": 888.2,
+  "duration": 4.639,
+  "text": "data instead of renting tokens, that"
+ },
+ {
+  "start": 890.88,
+  "duration": 4.12,
+  "text": "demand looks like it's not stopping"
+ },
+ {
+  "start": 892.839,
+  "duration": 4.241,
+  "text": "anytime soon. Because once a client"
+ },
+ {
+  "start": 895.0,
+  "duration": 4.72,
+  "text": "builds their ontology and workflows"
+ },
+ {
+  "start": 897.08,
+  "duration": 4.6,
+  "text": "around Palantir, ripping that out is a"
+ },
+ {
+  "start": 899.72,
+  "duration": 3.92,
+  "text": "multi-year project. That's a very"
+ },
+ {
+  "start": 901.68,
+  "duration": 4.44,
+  "text": "different growth engine than a company"
+ },
+ {
+  "start": 903.64,
+  "duration": 5.08,
+  "text": "selling API access where a customer can"
+ },
+ {
+  "start": 906.12,
+  "duration": 4.44,
+  "text": "switch providers in literally a few"
+ },
+ {
+  "start": 908.72,
+  "duration": 3.92,
+  "text": "minutes. If Karp's right about"
+ },
+ {
+  "start": 910.56,
+  "duration": 4.279,
+  "text": "enterprises wanting control over their"
+ },
+ {
+  "start": 912.64,
+  "duration": 5.64,
+  "text": "stack, Palantir has built exactly the"
+ },
+ {
+  "start": 914.839,
+  "duration": 6.041,
+  "text": "kind of sticky, hard-to-replace position"
+ },
+ {
+  "start": 918.28,
+  "duration": 4.36,
+  "text": "that supports numbers like this. If you"
+ },
+ {
+  "start": 920.88,
+  "duration": 3.52,
+  "text": "appreciate this kind of video, why not"
+ },
+ {
+  "start": 922.64,
+  "duration": 3.96,
+  "text": "consider hitting subscribe? And if you"
+ },
+ {
+  "start": 924.4,
+  "duration": 4.64,
+  "text": "want to help fund the channel, feel free"
+ },
+ {
+  "start": 926.6,
+  "duration": 5.0,
+  "text": "to become a member, too. Thank you for"
+ },
+ {
+  "start": 929.04,
+  "duration": 2.56,
+  "text": "watching."
+ }
+]

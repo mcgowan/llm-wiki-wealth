@@ -1,0 +1,2057 @@
+[
+ {
+  "start": 0.0,
+  "duration": 6.12,
+  "text": "The chip Nvidia CEO should be worried"
+ },
+ {
+  "start": 2.56,
+  "duration": 7.12,
+  "text": "about is one he'll never get to sell. On"
+ },
+ {
+  "start": 6.12,
+  "duration": 6.92,
+  "text": "April the 15th, 2026, Tesla taped out a"
+ },
+ {
+  "start": 9.68,
+  "duration": 5.84,
+  "text": "processor called AI 5, and Elon Musk"
+ },
+ {
+  "start": 13.04,
+  "duration": 5.0,
+  "text": "says a pair of them roughly matches"
+ },
+ {
+  "start": 15.52,
+  "duration": 4.36,
+  "text": "Nvidia's best data center silicon. And"
+ },
+ {
+  "start": 18.04,
+  "duration": 4.88,
+  "text": "we're not talking about a chip sat in"
+ },
+ {
+  "start": 19.88,
+  "duration": 5.56,
+  "text": "some chill data center. This is inside a"
+ },
+ {
+  "start": 22.92,
+  "duration": 4.88,
+  "text": "car running the next generation of"
+ },
+ {
+  "start": 25.44,
+  "duration": 4.68,
+  "text": "Tesla's autonomous driving and AI"
+ },
+ {
+  "start": 27.8,
+  "duration": 4.4,
+  "text": "systems. Elon actually laid out this"
+ },
+ {
+  "start": 30.12,
+  "duration": 5.36,
+  "text": "comparison himself earlier on in the"
+ },
+ {
+  "start": 32.2,
+  "duration": 6.92,
+  "text": "year. A single AI 5 is roughly a match"
+ },
+ {
+  "start": 35.48,
+  "duration": 5.84,
+  "text": "for Nvidia's H100. A dual AI 5 setup is"
+ },
+ {
+  "start": 39.12,
+  "duration": 5.52,
+  "text": "in the range of Nvidia's Blackwell. And"
+ },
+ {
+  "start": 41.32,
+  "duration": 6.04,
+  "text": "the H100 is a 700-W chip that costs"
+ },
+ {
+  "start": 44.64,
+  "duration": 5.88,
+  "text": "around $30,000 and needs a data center"
+ },
+ {
+  "start": 47.36,
+  "duration": 5.12,
+  "text": "built around it just to stay cool. Tesla"
+ },
+ {
+  "start": 50.52,
+  "duration": 4.6,
+  "text": "says it's got close to that in a package"
+ },
+ {
+  "start": 52.48,
+  "duration": 5.68,
+  "text": "small enough to sit in a car sipping"
+ },
+ {
+  "start": 55.12,
+  "duration": 5.92,
+  "text": "power very gently for a fraction of the"
+ },
+ {
+  "start": 58.16,
+  "duration": 5.44,
+  "text": "price. And Elon has put an actual number"
+ },
+ {
+  "start": 61.04,
+  "duration": 4.88,
+  "text": "on it. He told Ron Baron, \"The chip is"
+ },
+ {
+  "start": 63.6,
+  "duration": 5.48,
+  "text": "two to three times better than Nvidia"
+ },
+ {
+  "start": 65.92,
+  "duration": 5.68,
+  "text": "for its job at 10% of the cost.\" And"
+ },
+ {
+  "start": 69.08,
+  "duration": 4.64,
+  "text": "that job is inference, the part where a"
+ },
+ {
+  "start": 71.6,
+  "duration": 4.8,
+  "text": "trained model actually runs and makes"
+ },
+ {
+  "start": 73.72,
+  "duration": 5.32,
+  "text": "decisions. Now, is this the whole story?"
+ },
+ {
+  "start": 76.4,
+  "duration": 4.96,
+  "text": "No, and I'll get to why the timeline"
+ },
+ {
+  "start": 79.04,
+  "duration": 4.36,
+  "text": "makes some of this a little bit less"
+ },
+ {
+  "start": 81.36,
+  "duration": 4.96,
+  "text": "certain than some of the recent Elon"
+ },
+ {
+  "start": 83.4,
+  "duration": 4.96,
+  "text": "tweets suggest. But the design itself is"
+ },
+ {
+  "start": 86.32,
+  "duration": 4.32,
+  "text": "real. So, tape out is the point where a"
+ },
+ {
+  "start": 88.36,
+  "duration": 4.56,
+  "text": "chip goes from a design on a screen to"
+ },
+ {
+  "start": 90.64,
+  "duration": 4.68,
+  "text": "something a factory can actually build,"
+ },
+ {
+  "start": 92.92,
+  "duration": 4.8,
+  "text": "and Tesla is there. So, now let's take a"
+ },
+ {
+  "start": 95.32,
+  "duration": 4.64,
+  "text": "look at the specs. A single AI 5 does"
+ },
+ {
+  "start": 97.72,
+  "duration": 5.56,
+  "text": "about five times the useful work of the"
+ },
+ {
+  "start": 99.96,
+  "duration": 5.6,
+  "text": "two-chip AI 4 setup running in today's"
+ },
+ {
+  "start": 103.28,
+  "duration": 4.6,
+  "text": "Teslas, and it's got nine times the"
+ },
+ {
+  "start": 105.56,
+  "duration": 4.8,
+  "text": "memory. Elon called solving this chip"
+ },
+ {
+  "start": 107.88,
+  "duration": 4.56,
+  "text": "existential to Tesla, and he says he"
+ },
+ {
+  "start": 110.36,
+  "duration": 4.52,
+  "text": "personally spent every Saturday for"
+ },
+ {
+  "start": 112.44,
+  "duration": 4.32,
+  "text": "months on it. And when a CEO tells you"
+ },
+ {
+  "start": 114.88,
+  "duration": 4.4,
+  "text": "he gave up his weekends for a piece of"
+ },
+ {
+  "start": 116.76,
+  "duration": 4.4,
+  "text": "hardware, you know that bit of hardware"
+ },
+ {
+  "start": 119.28,
+  "duration": 3.8,
+  "text": "is carrying the whole company. Quickly,"
+ },
+ {
+  "start": 121.16,
+  "duration": 4.16,
+  "text": "before we go deeper, we went through the"
+ },
+ {
+  "start": 123.08,
+  "duration": 4.16,
+  "text": "chip specs, the foundry contracts, the"
+ },
+ {
+  "start": 125.32,
+  "duration": 4.52,
+  "text": "analyst notes, and the filings on this"
+ },
+ {
+  "start": 127.24,
+  "duration": 4.84,
+  "text": "so you guys don't have to, and that is a"
+ },
+ {
+  "start": 129.84,
+  "duration": 3.119,
+  "text": "solid few hours we're not getting back."
+ },
+ {
+  "start": 132.08,
+  "duration": 2.96,
+  "text": "So, if you want to show your"
+ },
+ {
+  "start": 132.959,
+  "duration": 4.121,
+  "text": "appreciation for me running through this"
+ },
+ {
+  "start": 135.04,
+  "duration": 4.56,
+  "text": "with you, please consider hitting"
+ },
+ {
+  "start": 137.08,
+  "duration": 4.2,
+  "text": "subscribe. Most of you haven't, and it"
+ },
+ {
+  "start": 139.6,
+  "duration": 4.08,
+  "text": "really does help me grow the channel."
+ },
+ {
+  "start": 141.28,
+  "duration": 4.96,
+  "text": "Right, back to it. So, why should Nvidia"
+ },
+ {
+  "start": 143.68,
+  "duration": 4.8,
+  "text": "care about a chip Tesla builds only for"
+ },
+ {
+  "start": 146.24,
+  "duration": 4.44,
+  "text": "itself? Well, because of what it takes"
+ },
+ {
+  "start": 148.48,
+  "duration": 4.32,
+  "text": "off of Nvidia's future. Nvidia's growth"
+ },
+ {
+  "start": 150.68,
+  "duration": 4.04,
+  "text": "story isn't just about the cloud"
+ },
+ {
+  "start": 152.8,
+  "duration": 4.24,
+  "text": "anymore. Jensen Huang has been telling"
+ },
+ {
+  "start": 154.72,
+  "duration": 4.88,
+  "text": "everyone that the next wave is physical"
+ },
+ {
+  "start": 157.04,
+  "duration": 5.08,
+  "text": "AI, so robots that reason and move"
+ },
+ {
+  "start": 159.6,
+  "duration": 5.4,
+  "text": "around in the real world, and Nvidia"
+ },
+ {
+  "start": 162.12,
+  "duration": 5.28,
+  "text": "sells the brains for those robots. The"
+ },
+ {
+  "start": 165.0,
+  "duration": 4.959,
+  "text": "companies building humanoids, so Figure,"
+ },
+ {
+  "start": 167.4,
+  "duration": 4.64,
+  "text": "1X, Boston Dynamics, they mostly buy"
+ },
+ {
+  "start": 169.959,
+  "duration": 4.361,
+  "text": "Nvidia's modules to run them, and they"
+ },
+ {
+  "start": 172.04,
+  "duration": 4.76,
+  "text": "pay Nvidia's markup for the robotic"
+ },
+ {
+  "start": 174.32,
+  "duration": 4.56,
+  "text": "software that comes with it. Now,"
+ },
+ {
+  "start": 176.8,
+  "duration": 4.719,
+  "text": "Tesla's building the single largest"
+ },
+ {
+  "start": 178.88,
+  "duration": 5.32,
+  "text": "humanoid program on Earth in Optimus,"
+ },
+ {
+  "start": 181.519,
+  "duration": 5.161,
+  "text": "and AI5 is aimed straight at it. Every"
+ },
+ {
+  "start": 184.2,
+  "duration": 4.24,
+  "text": "Optimus that ships with a Tesla chip is"
+ },
+ {
+  "start": 186.68,
+  "duration": 4.08,
+  "text": "one that never buys from Nvidia, and"
+ },
+ {
+  "start": 188.44,
+  "duration": 4.24,
+  "text": "it's the same with the cars. Tesla"
+ },
+ {
+  "start": 190.76,
+  "duration": 4.4,
+  "text": "stopped putting Nvidia silicon in its"
+ },
+ {
+  "start": 192.68,
+  "duration": 5.08,
+  "text": "vehicles years ago, and AI5 pushes that"
+ },
+ {
+  "start": 195.16,
+  "duration": 4.72,
+  "text": "independence further into robotics and"
+ },
+ {
+  "start": 197.76,
+  "duration": 4.96,
+  "text": "into Tesla's own training clusters. Now,"
+ },
+ {
+  "start": 199.88,
+  "duration": 5.16,
+  "text": "one small caveat here, AI5 isn't going"
+ },
+ {
+  "start": 202.72,
+  "duration": 4.72,
+  "text": "into your car first. Musk has been clear"
+ },
+ {
+  "start": 205.04,
+  "duration": 4.36,
+  "text": "that the early ships go to Optimus and"
+ },
+ {
+  "start": 207.44,
+  "duration": 4.32,
+  "text": "to Tesla's own supercomputers, and that"
+ },
+ {
+  "start": 209.4,
+  "duration": 4.52,
+  "text": "today's AI4 is already enough for"
+ },
+ {
+  "start": 211.76,
+  "duration": 4.08,
+  "text": "self-driving that beats humans. The"
+ },
+ {
+  "start": 213.92,
+  "duration": 5.2,
+  "text": "Cybertruck robot taxi rolling out this"
+ },
+ {
+  "start": 215.84,
+  "duration": 5.2,
+  "text": "year runs AI4, not AI5. Part of that is"
+ },
+ {
+  "start": 219.12,
+  "duration": 4.399,
+  "text": "due to production because there simply"
+ },
+ {
+  "start": 221.04,
+  "duration": 4.36,
+  "text": "won't be enough AI5 chips, and part of"
+ },
+ {
+  "start": 223.519,
+  "duration": 4.121,
+  "text": "it is a promise to millions of existing"
+ },
+ {
+  "start": 225.4,
+  "duration": 4.08,
+  "text": "owners that the cars they already bought"
+ },
+ {
+  "start": 227.64,
+  "duration": 3.68,
+  "text": "aren't about to get left behind. It's"
+ },
+ {
+  "start": 229.48,
+  "duration": 4.4,
+  "text": "worth mentioning though that Elon isn't"
+ },
+ {
+  "start": 231.32,
+  "duration": 5.08,
+  "text": "actually walking away from Nvidia. He's"
+ },
+ {
+  "start": 233.88,
+  "duration": 4.76,
+  "text": "called himself a huge admirer of Jensen."
+ },
+ {
+  "start": 236.4,
+  "duration": 4.32,
+  "text": "He said Nvidia's $4 trillion market cap"
+ },
+ {
+  "start": 238.64,
+  "duration": 4.56,
+  "text": "is well deserved, and he's confirmed"
+ },
+ {
+  "start": 240.72,
+  "duration": 5.08,
+  "text": "that both Tesla and SpaceX expect to"
+ },
+ {
+  "start": 243.2,
+  "duration": 5.0,
+  "text": "keep ordering Nvidia chips at scale. He"
+ },
+ {
+  "start": 245.8,
+  "duration": 5.08,
+  "text": "even said that Tesla wouldn't use any"
+ },
+ {
+  "start": 248.2,
+  "duration": 4.68,
+  "text": "other chips in its cars and robots even"
+ },
+ {
+  "start": 250.88,
+  "duration": 4.48,
+  "text": "if they were free. So, even if the other"
+ },
+ {
+  "start": 252.88,
+  "duration": 4.32,
+  "text": "chips are free, they still lose to the"
+ },
+ {
+  "start": 255.36,
+  "duration": 3.719,
+  "text": "one that's built for the job, which"
+ },
+ {
+  "start": 257.2,
+  "duration": 4.24,
+  "text": "means the picture isn't Tesla killing"
+ },
+ {
+  "start": 259.079,
+  "duration": 5.001,
+  "text": "Nvidia. It's Tesla carving out one"
+ },
+ {
+  "start": 261.44,
+  "duration": 5.36,
+  "text": "specific, enormous slice, what's called"
+ },
+ {
+  "start": 264.08,
+  "duration": 5.12,
+  "text": "in-body inference, so AI running inside"
+ },
+ {
+  "start": 266.8,
+  "duration": 4.2,
+  "text": "physical machines like cars and robots,"
+ },
+ {
+  "start": 269.2,
+  "duration": 3.96,
+  "text": "and building that slice itself while"
+ },
+ {
+  "start": 271.0,
+  "duration": 3.68,
+  "text": "still buying Nvidia's training hardware"
+ },
+ {
+  "start": 273.16,
+  "duration": 3.52,
+  "text": "by the rack. Now, that is a smaller"
+ },
+ {
+  "start": 274.68,
+  "duration": 3.64,
+  "text": "threat than it could be, but it's also"
+ },
+ {
+  "start": 276.68,
+  "duration": 3.64,
+  "text": "still worth tens of billions of dollars"
+ },
+ {
+  "start": 278.32,
+  "duration": 3.76,
+  "text": "a year that Nvidia could have been"
+ },
+ {
+  "start": 280.32,
+  "duration": 4.52,
+  "text": "benefiting from. And Nvidia knows"
+ },
+ {
+  "start": 282.08,
+  "duration": 5.2,
+  "text": "exactly where this fight is heading. The"
+ },
+ {
+  "start": 284.84,
+  "duration": 4.52,
+  "text": "reason Elon keeps saying inference over"
+ },
+ {
+  "start": 287.28,
+  "duration": 4.12,
+  "text": "and over is that inference is where the"
+ },
+ {
+  "start": 289.36,
+  "duration": 4.12,
+  "text": "volume lives. Training a model happens"
+ },
+ {
+  "start": 291.4,
+  "duration": 5.24,
+  "text": "once, running it happens billions of"
+ },
+ {
+  "start": 293.48,
+  "duration": 5.36,
+  "text": "times a day in every car, every robot,"
+ },
+ {
+  "start": 296.64,
+  "duration": 4.72,
+  "text": "every search query. So, whoever makes"
+ },
+ {
+  "start": 298.84,
+  "duration": 4.76,
+  "text": "the cheapest chip for that job wins the"
+ },
+ {
+  "start": 301.36,
+  "duration": 4.48,
+  "text": "biggest market in computing, and Nvidia"
+ },
+ {
+  "start": 303.6,
+  "duration": 5.319,
+  "text": "sees it the same way, which is why its"
+ },
+ {
+  "start": 305.84,
+  "duration": 5.04,
+  "text": "next platform, Vera Rubin, is built to"
+ },
+ {
+  "start": 308.919,
+  "duration": 4.481,
+  "text": "cut the cost of running a model by"
+ },
+ {
+  "start": 310.88,
+  "duration": 4.92,
+  "text": "roughly 10 times. So, Elon isn't"
+ },
+ {
+  "start": 313.4,
+  "duration": 4.32,
+  "text": "sneaking up on a sleeping giant here."
+ },
+ {
+  "start": 315.8,
+  "duration": 4.28,
+  "text": "He's aiming at the exact same ground"
+ },
+ {
+  "start": 317.72,
+  "duration": 4.76,
+  "text": "Nvidia is sprinting to defend, and"
+ },
+ {
+  "start": 320.08,
+  "duration": 4.56,
+  "text": "Nvidia has a 30-year head start in chip"
+ },
+ {
+  "start": 322.48,
+  "duration": 3.88,
+  "text": "design and the deepest relationships"
+ },
+ {
+  "start": 324.64,
+  "duration": 4.96,
+  "text": "with the world's best manufacturers"
+ },
+ {
+  "start": 326.36,
+  "duration": 5.84,
+  "text": "behind it. And this is where, for me, it"
+ },
+ {
+  "start": 329.6,
+  "duration": 5.52,
+  "text": "stops being a chip story and turns into"
+ },
+ {
+  "start": 332.2,
+  "duration": 5.08,
+  "text": "an empire story. Silicon isn't a side"
+ },
+ {
+  "start": 335.12,
+  "duration": 4.56,
+  "text": "project for Musk. It's the one shared"
+ },
+ {
+  "start": 337.28,
+  "duration": 4.56,
+  "text": "bottleneck under everything, and I mean"
+ },
+ {
+  "start": 339.68,
+  "duration": 4.68,
+  "text": "everything, he's trying to build. Full"
+ },
+ {
+  "start": 341.84,
+  "duration": 5.64,
+  "text": "self-driving needs it, Optimus needs it,"
+ },
+ {
+  "start": 344.36,
+  "duration": 5.24,
+  "text": "and SpaceX, remember, wants to fly data"
+ },
+ {
+  "start": 347.48,
+  "duration": 4.44,
+  "text": "centers into orbit, which means it needs"
+ },
+ {
+  "start": 349.6,
+  "duration": 4.36,
+  "text": "its own space-hardened chips, too. So,"
+ },
+ {
+  "start": 351.92,
+  "duration": 5.0,
+  "text": "that's three separate moonshots with one"
+ },
+ {
+  "start": 353.96,
+  "duration": 5.92,
+  "text": "common ingredient, and that ingredient"
+ },
+ {
+  "start": 356.92,
+  "duration": 5.36,
+  "text": "is in desperately short supply. TSMC's"
+ },
+ {
+  "start": 359.88,
+  "duration": 4.84,
+  "text": "newest 2-nanometer line is already in"
+ },
+ {
+  "start": 362.28,
+  "duration": 5.16,
+  "text": "high demand by Apple, Nvidia, AMD, and"
+ },
+ {
+  "start": 364.72,
+  "duration": 5.44,
+  "text": "Qualcomm. Nvidia's top GPUs are sold out"
+ },
+ {
+  "start": 367.44,
+  "duration": 4.48,
+  "text": "well into the year. There's just no"
+ },
+ {
+  "start": 370.16,
+  "duration": 4.36,
+  "text": "spare capacity in the system for a"
+ },
+ {
+  "start": 371.92,
+  "duration": 4.96,
+  "text": "latecomer, no matter how much money Elon"
+ },
+ {
+  "start": 374.52,
+  "duration": 5.16,
+  "text": "waves. And Elon's answer there isn't to"
+ },
+ {
+  "start": 376.88,
+  "duration": 5.2,
+  "text": "wait in line, it's to become the line."
+ },
+ {
+  "start": 379.68,
+  "duration": 4.56,
+  "text": "And that answer is called Terafab. In"
+ },
+ {
+  "start": 382.08,
+  "duration": 4.24,
+  "text": "March, Elon announced the project, the"
+ },
+ {
+  "start": 384.24,
+  "duration": 5.6,
+  "text": "groundbreaking followed in April in"
+ },
+ {
+  "start": 386.32,
+  "duration": 5.56,
+  "text": "Austin, Texas, and the ambition is,"
+ },
+ {
+  "start": 389.84,
+  "duration": 3.6,
+  "text": "honestly, completely gigantic. He's"
+ },
+ {
+  "start": 391.88,
+  "duration": 4.88,
+  "text": "talking about a facility running the"
+ },
+ {
+  "start": 393.44,
+  "duration": 4.92,
+  "text": "same 2-nanometer process that only TSMC"
+ },
+ {
+  "start": 396.76,
+  "duration": 4.6,
+  "text": "can do in sustained high-volume"
+ },
+ {
+  "start": 398.36,
+  "duration": 5.52,
+  "text": "production today, starting at 100,000"
+ },
+ {
+  "start": 401.36,
+  "duration": 5.559,
+  "text": "wafers a month, and climbing towards a"
+ },
+ {
+  "start": 403.88,
+  "duration": 5.08,
+  "text": "million by 2030. The long-term target"
+ },
+ {
+  "start": 406.919,
+  "duration": 4.281,
+  "text": "Elon has floated is a terawatt of"
+ },
+ {
+  "start": 408.96,
+  "duration": 5.24,
+  "text": "compute hardware a year out of a"
+ },
+ {
+  "start": 411.2,
+  "duration": 5.16,
+  "text": "building around 100 million square feet,"
+ },
+ {
+  "start": 414.2,
+  "duration": 4.28,
+  "text": "which is roughly 10 times the size of"
+ },
+ {
+  "start": 416.36,
+  "duration": 4.08,
+  "text": "Tesla's Gigafactory car plant. And"
+ },
+ {
+  "start": 418.48,
+  "duration": 3.64,
+  "text": "Elon's own words at the reveal were"
+ },
+ {
+  "start": 420.44,
+  "duration": 4.24,
+  "text": "about as blunt as it gets."
+ },
+ {
+  "start": 422.12,
+  "duration": 4.6,
+  "text": ">> We either build the Terafab or we don't"
+ },
+ {
+  "start": 424.68,
+  "duration": 3.12,
+  "text": "have the chips. And we need the chips,"
+ },
+ {
+  "start": 426.72,
+  "duration": 2.96,
+  "text": "so we're going to build the Terafab."
+ },
+ {
+  "start": 427.8,
+  "duration": 4.32,
+  "text": ">> \"We either build the Terafab,\" Elon"
+ },
+ {
+  "start": 429.68,
+  "duration": 5.44,
+  "text": "says, \"or we don't have the chips. And"
+ },
+ {
+  "start": 432.12,
+  "duration": 5.88,
+  "text": "we need the chips, so we need to build"
+ },
+ {
+  "start": 435.12,
+  "duration": 4.88,
+  "text": "Terafab.\" And AI 5 is only the start of"
+ },
+ {
+  "start": 438.0,
+  "duration": 4.12,
+  "text": "the list. Elon has a chip roadmap"
+ },
+ {
+  "start": 440.0,
+  "duration": 5.0,
+  "text": "stretching out to something he calls AI"
+ },
+ {
+  "start": 442.12,
+  "duration": 6.0,
+  "text": "9, with a new design roughly every year,"
+ },
+ {
+  "start": 445.0,
+  "duration": 5.6,
+  "text": "and a goal of 9-month cycles, which is a"
+ },
+ {
+  "start": 448.12,
+  "duration": 3.48,
+  "text": "pace no other carmaker gets anywhere"
+ },
+ {
+  "start": 450.6,
+  "duration": 3.84,
+  "text": "near."
+ },
+ {
+  "start": 451.6,
+  "duration": 6.48,
+  "text": "AI 6 is meant to tape out by the end of"
+ },
+ {
+  "start": 454.44,
+  "duration": 6.28,
+  "text": "2026, and roughly double AI 5, built at"
+ },
+ {
+  "start": 458.08,
+  "duration": 5.48,
+  "text": "Samsung's Texas fab under an 8-year deal"
+ },
+ {
+  "start": 460.72,
+  "duration": 5.32,
+  "text": "that runs through 2033. And a version"
+ },
+ {
+  "start": 463.56,
+  "duration": 4.44,
+  "text": "after that shifts to TSMC's 2-nanometer"
+ },
+ {
+  "start": 466.04,
+  "duration": 4.24,
+  "text": "line in Arizona. Now, the reason he"
+ },
+ {
+  "start": 468.0,
+  "duration": 5.04,
+  "text": "wants his own fab sitting under all of"
+ },
+ {
+  "start": 470.28,
+  "duration": 5.6,
+  "text": "this comes back to capacity. There's no"
+ },
+ {
+  "start": 473.04,
+  "duration": 5.0,
+  "text": "room to rent. TSMC's newest node is"
+ },
+ {
+  "start": 475.88,
+  "duration": 4.84,
+  "text": "fully booked by Apple, Nvidia, and a"
+ },
+ {
+  "start": 478.04,
+  "duration": 5.28,
+  "text": "handful of others. ASML can only build"
+ },
+ {
+  "start": 480.72,
+  "duration": 5.0,
+  "text": "its most advanced machines so fast, and"
+ },
+ {
+  "start": 483.32,
+  "duration": 4.16,
+  "text": "even Intel's future process is now part"
+ },
+ {
+  "start": 485.72,
+  "duration": 5.16,
+  "text": "of the conversation. So, if Musk wants"
+ },
+ {
+  "start": 487.48,
+  "duration": 5.88,
+  "text": "chips on his timeline, at his volume,"
+ },
+ {
+  "start": 490.88,
+  "duration": 3.92,
+  "text": "nobody has a spare capacity to sell him,"
+ },
+ {
+  "start": 493.36,
+  "duration": 4.6,
+  "text": "which means he builds the capacity"
+ },
+ {
+  "start": 494.8,
+  "duration": 5.72,
+  "text": "himself. Now, Terafab is really two"
+ },
+ {
+  "start": 497.96,
+  "duration": 4.64,
+  "text": "factories under one plan. One side makes"
+ },
+ {
+  "start": 500.52,
+  "duration": 5.24,
+  "text": "the AI chips for Tesla's cars and"
+ },
+ {
+  "start": 502.6,
+  "duration": 5.36,
+  "text": "Optimus. The other is aimed at SpaceX."
+ },
+ {
+  "start": 505.76,
+  "duration": 5.2,
+  "text": "So, a chip built to survive radiation"
+ },
+ {
+  "start": 507.96,
+  "duration": 5.32,
+  "text": "and heat, so it can run AI on satellites"
+ },
+ {
+  "start": 510.96,
+  "duration": 5.04,
+  "text": "in orbit. Musk has even described a"
+ },
+ {
+  "start": 513.28,
+  "duration": 5.24,
+  "text": "separate research fab that puts logic,"
+ },
+ {
+  "start": 516.0,
+  "duration": 4.84,
+  "text": "memory, packaging, and mask making under"
+ },
+ {
+  "start": 518.52,
+  "duration": 4.68,
+  "text": "a single roof, so his teams can spin a"
+ },
+ {
+  "start": 520.84,
+  "duration": 5.08,
+  "text": "new chip design in months instead of"
+ },
+ {
+  "start": 523.2,
+  "duration": 5.48,
+  "text": "years. He called that setup his idea of"
+ },
+ {
+  "start": 525.92,
+  "duration": 5.04,
+  "text": "heaven. Intel has signed on a possible"
+ },
+ {
+  "start": 528.68,
+  "duration": 4.64,
+  "text": "manufacturing partnership, and the head"
+ },
+ {
+  "start": 530.96,
+  "duration": 5.12,
+  "text": "of ASML, the one company that makes the"
+ },
+ {
+  "start": 533.32,
+  "duration": 5.12,
+  "text": "machines any 2-nanometer fab needs,"
+ },
+ {
+  "start": 536.08,
+  "duration": 4.6,
+  "text": "confirmed Musk is serious and that"
+ },
+ {
+  "start": 538.44,
+  "duration": 4.68,
+  "text": "they're in direct talks. And that space"
+ },
+ {
+  "start": 540.68,
+  "duration": 4.08,
+  "text": "chip tells you this was never only about"
+ },
+ {
+  "start": 543.12,
+  "duration": 3.6,
+  "text": "cars. Look at what Musk is actually"
+ },
+ {
+  "start": 544.76,
+  "duration": 4.36,
+  "text": "putting together here. The same factory"
+ },
+ {
+  "start": 546.72,
+  "duration": 4.48,
+  "text": "that prints the brain for a Tesla also"
+ },
+ {
+  "start": 549.12,
+  "duration": 3.6,
+  "text": "prints the brain for a robot meant to"
+ },
+ {
+  "start": 551.2,
+  "duration": 3.76,
+  "text": "walk around your house, plus a third"
+ },
+ {
+  "start": 552.72,
+  "duration": 4.24,
+  "text": "chip built to run AI on a satellite in"
+ },
+ {
+  "start": 554.96,
+  "duration": 4.879,
+  "text": "orbit. So, three of the boldest bets in"
+ },
+ {
+  "start": 556.96,
+  "duration": 5.12,
+  "text": "technology, cars that drive themselves,"
+ },
+ {
+  "start": 559.839,
+  "duration": 5.0,
+  "text": "robots that work, and computing in"
+ },
+ {
+  "start": 562.08,
+  "duration": 5.16,
+  "text": "space, all drawing from one plant he"
+ },
+ {
+  "start": 564.839,
+  "duration": 4.441,
+  "text": "owns outright. And if any single one of"
+ },
+ {
+  "start": 567.24,
+  "duration": 5.12,
+  "text": "them needs more silicon than the world"
+ },
+ {
+  "start": 569.28,
+  "duration": 5.72,
+  "text": "can supply, and right now all three do,"
+ },
+ {
+  "start": 572.36,
+  "duration": 4.64,
+  "text": "the fab is a thing that keeps the plan"
+ },
+ {
+  "start": 575.0,
+  "duration": 3.12,
+  "text": "from stalling. That's why, you know,"
+ },
+ {
+  "start": 577.0,
+  "duration": 4.08,
+  "text": "Musk treats"
+ },
+ {
+  "start": 578.12,
+  "duration": 5.52,
+  "text": "as survival and not just a side project."
+ },
+ {
+  "start": 581.08,
+  "duration": 5.2,
+  "text": "And if Terafab works even halfway,"
+ },
+ {
+  "start": 583.64,
+  "duration": 4.96,
+  "text": "Nvidia isn't the only loser. TSMC and"
+ },
+ {
+  "start": 586.28,
+  "duration": 5.16,
+  "text": "Samsung, the foundries printing Tesla"
+ },
+ {
+  "start": 588.6,
+  "duration": 6.36,
+  "text": "chips today, get hit, too. Right now, AI"
+ },
+ {
+  "start": 591.44,
+  "duration": 5.72,
+  "text": "5 runs through TSMC, starting in Taiwan"
+ },
+ {
+  "start": 594.96,
+  "duration": 4.32,
+  "text": "and shifting to Arizona's plant, and"
+ },
+ {
+  "start": 597.16,
+  "duration": 4.64,
+  "text": "through Samsung's new fab in Taylor,"
+ },
+ {
+  "start": 599.28,
+  "duration": 4.24,
+  "text": "Texas. Bring that in-house and those"
+ },
+ {
+  "start": 601.8,
+  "duration": 4.16,
+  "text": "orders vanish. And there's a bigger"
+ },
+ {
+  "start": 603.52,
+  "duration": 4.48,
+  "text": "prize uh buried in that soup, and it's"
+ },
+ {
+  "start": 605.96,
+  "duration": 4.2,
+  "text": "geopolitical. Almost every advanced chip"
+ },
+ {
+  "start": 608.0,
+  "duration": 4.36,
+  "text": "on the planet is made in Taiwan, a"
+ },
+ {
+  "start": 610.16,
+  "duration": 4.24,
+  "text": "hundred miles off the coast of a country"
+ },
+ {
+  "start": 612.36,
+  "duration": 3.96,
+  "text": "that says it'll take back the island one"
+ },
+ {
+  "start": 614.4,
+  "duration": 5.2,
+  "text": "day. So, any company that depends on"
+ },
+ {
+  "start": 616.32,
+  "duration": 6.36,
+  "text": "TSMC is one blockade away from a very"
+ },
+ {
+  "start": 619.6,
+  "duration": 5.6,
+  "text": "bad year. A fab in Texas that Tesla owns"
+ },
+ {
+  "start": 622.68,
+  "duration": 4.92,
+  "text": "outright cuts that cord. And that's a"
+ },
+ {
+  "start": 625.2,
+  "duration": 5.2,
+  "text": "large part of why Washington is cheering"
+ },
+ {
+  "start": 627.6,
+  "duration": 4.96,
+  "text": "this on, and why Elon keeps calling it"
+ },
+ {
+  "start": 630.4,
+  "duration": 4.2,
+  "text": "American chip independence, rather than"
+ },
+ {
+  "start": 632.56,
+  "duration": 4.12,
+  "text": "just a Tesla project. So, that's the"
+ },
+ {
+  "start": 634.6,
+  "duration": 3.48,
+  "text": "bull case, and it's a strong one. Now,"
+ },
+ {
+  "start": 636.68,
+  "duration": 3.96,
+  "text": "let me give you the reason that the"
+ },
+ {
+  "start": 638.08,
+  "duration": 4.48,
+  "text": "whole thing could fall apart, because"
+ },
+ {
+  "start": 640.64,
+  "duration": 3.84,
+  "text": "there's a real reason, and any fair"
+ },
+ {
+  "start": 642.56,
+  "duration": 4.0,
+  "text": "version of this story does need to"
+ },
+ {
+  "start": 644.48,
+  "duration": 4.44,
+  "text": "include it. So, let's start with the guy"
+ },
+ {
+  "start": 646.56,
+  "duration": 4.4,
+  "text": "whose profit this whole thing threatens"
+ },
+ {
+  "start": 648.92,
+  "duration": 4.28,
+  "text": "to eat. Last November, standing in"
+ },
+ {
+  "start": 650.96,
+  "duration": 4.76,
+  "text": "Taiwan, Jensen Huang was asked about"
+ },
+ {
+  "start": 653.2,
+  "duration": 4.52,
+  "text": "Musk's fab plans, and he didn't bother"
+ },
+ {
+  "start": 655.72,
+  "duration": 4.44,
+  "text": "being diplomatic. Building an advanced"
+ },
+ {
+  "start": 657.72,
+  "duration": 4.32,
+  "text": "chip factory is extremely hard, Jensen"
+ },
+ {
+  "start": 660.16,
+  "duration": 4.4,
+  "text": "said, and it's not about pouring"
+ },
+ {
+  "start": 662.04,
+  "duration": 4.92,
+  "text": "concrete, it's about the engineering,"
+ },
+ {
+  "start": 664.56,
+  "duration": 5.24,
+  "text": "the science, and the artistry that took"
+ },
+ {
+  "start": 666.96,
+  "duration": 4.12,
+  "text": "TSMC three decades to master. Intel has"
+ },
+ {
+  "start": 669.8,
+  "duration": 3.52,
+  "text": "spent more than a hundred billion"
+ },
+ {
+  "start": 671.08,
+  "duration": 4.2,
+  "text": "dollars chasing the leading edge, and"
+ },
+ {
+  "start": 673.32,
+  "duration": 3.56,
+  "text": "they're still behind. And Elon is"
+ },
+ {
+  "start": 675.28,
+  "duration": 4.48,
+  "text": "basically saying he's going to just walk"
+ },
+ {
+  "start": 676.88,
+  "duration": 5.68,
+  "text": "in and match all of this. Even by his"
+ },
+ {
+  "start": 679.76,
+  "duration": 5.04,
+  "text": "standards, and I'm a big fan of Elon,"
+ },
+ {
+  "start": 682.56,
+  "duration": 3.84,
+  "text": "that is a hell of a swing. The mountain"
+ },
+ {
+  "start": 684.8,
+  "duration": 4.52,
+  "text": "he's climbing here is absolutely"
+ },
+ {
+  "start": 686.4,
+  "duration": 4.439,
+  "text": "gigantic. In its most recent quarter,"
+ },
+ {
+  "start": 689.32,
+  "duration": 3.52,
+  "text": "Nvidia pulled in more than eighty"
+ },
+ {
+  "start": 690.839,
+  "duration": 5.201,
+  "text": "billion dollars in revenue, Crude oil"
+ },
+ {
+  "start": 692.84,
+  "duration": 5.68,
+  "text": "centers sales more than 90% and posted"
+ },
+ {
+  "start": 696.04,
+  "duration": 4.52,
+  "text": "gross margins around 75%. That's the"
+ },
+ {
+  "start": 698.52,
+  "duration": 4.24,
+  "text": "kind of numbers most companies never see"
+ },
+ {
+  "start": 700.56,
+  "duration": 4.16,
+  "text": "even once. Jensen has told investors to"
+ },
+ {
+  "start": 702.76,
+  "duration": 5.04,
+  "text": "expect something like a trillion dollars"
+ },
+ {
+  "start": 704.72,
+  "duration": 5.04,
+  "text": "in chip orders through 2027 and Elon is"
+ },
+ {
+  "start": 707.8,
+  "duration": 4.48,
+  "text": "trying to find a fab out of a business"
+ },
+ {
+  "start": 709.76,
+  "duration": 4.4,
+  "text": "Tesla that made under $4 billion in"
+ },
+ {
+  "start": 712.28,
+  "duration": 4.04,
+  "text": "profit last year. So the distance"
+ },
+ {
+  "start": 714.16,
+  "duration": 4.12,
+  "text": "between the challenger and the champion"
+ },
+ {
+  "start": 716.32,
+  "duration": 4.44,
+  "text": "isn't small and anyone telling you Tesla"
+ },
+ {
+  "start": 718.28,
+  "duration": 4.64,
+  "text": "is about to knock in video office perch"
+ },
+ {
+  "start": 720.76,
+  "duration": 4.24,
+  "text": "probably isn't reliable or telling you"
+ },
+ {
+  "start": 722.92,
+  "duration": 4.68,
+  "text": "the whole truth. And then there's Dojo."
+ },
+ {
+  "start": 725.0,
+  "duration": 5.32,
+  "text": "For years, Elon talked up Dojo as"
+ },
+ {
+  "start": 727.6,
+  "duration": 4.64,
+  "text": "Tesla's custom supercomputer, the chip"
+ },
+ {
+  "start": 730.32,
+  "duration": 5.08,
+  "text": "that was going to train its self-driving"
+ },
+ {
+  "start": 732.24,
+  "duration": 6.04,
+  "text": "brain in-house and free from Nvidia. And"
+ },
+ {
+  "start": 735.4,
+  "duration": 5.64,
+  "text": "then in August 2025, Tesla disbanded the"
+ },
+ {
+  "start": 738.28,
+  "duration": 5.4,
+  "text": "entire Dojo team. Musk called the"
+ },
+ {
+  "start": 741.04,
+  "duration": 4.6,
+  "text": "project an evolutionary dead end. Around"
+ },
+ {
+  "start": 743.68,
+  "duration": 4.84,
+  "text": "20 engineers walked out and started"
+ },
+ {
+  "start": 745.64,
+  "duration": 5.08,
+  "text": "their own company. A key architect left"
+ },
+ {
+  "start": 748.52,
+  "duration": 4.2,
+  "text": "and Tesla scrubbed Dojo from its annual"
+ },
+ {
+  "start": 750.72,
+  "duration": 4.76,
+  "text": "report. And then Tesla went and built a"
+ },
+ {
+  "start": 752.72,
+  "duration": 5.56,
+  "text": "new training supercomputer called Cortex"
+ },
+ {
+  "start": 755.48,
+  "duration": 4.84,
+  "text": "running on of all things Nvidia's chips."
+ },
+ {
+  "start": 758.28,
+  "duration": 4.72,
+  "text": "So the last time Musk promised to build"
+ },
+ {
+  "start": 760.32,
+  "duration": 4.76,
+  "text": "his way around Nvidia, it ended with a"
+ },
+ {
+  "start": 763.0,
+  "duration": 4.48,
+  "text": "bigger Nvidia order. And that to be"
+ },
+ {
+  "start": 765.08,
+  "duration": 4.84,
+  "text": "honest does hang a bit over Terafab. The"
+ },
+ {
+  "start": 767.48,
+  "duration": 5.12,
+  "text": "timelines are also a bit of a classic"
+ },
+ {
+  "start": 769.92,
+  "duration": 4.48,
+  "text": "Elon problem as well. AI 5 was supposed"
+ },
+ {
+  "start": 772.6,
+  "duration": 5.32,
+  "text": "to be in cars in the second half of"
+ },
+ {
+  "start": 774.4,
+  "duration": 5.439,
+  "text": "2025. It taped out in April 2026 and"
+ },
+ {
+  "start": 777.92,
+  "duration": 4.64,
+  "text": "won't hit real volume until mid to late"
+ },
+ {
+  "start": 779.839,
+  "duration": 5.761,
+  "text": "2027 which is a slip of nearly two"
+ },
+ {
+  "start": 782.56,
+  "duration": 5.12,
+  "text": "years. Terafab so far is basically a"
+ },
+ {
+  "start": 785.6,
+  "duration": 4.28,
+  "text": "construction site and obviously not a"
+ },
+ {
+  "start": 787.68,
+  "duration": 3.88,
+  "text": "running factory. A fab like that takes"
+ },
+ {
+  "start": 789.88,
+  "duration": 3.72,
+  "text": "years to build and just getting the"
+ },
+ {
+  "start": 791.56,
+  "duration": 4.72,
+  "text": "machines it needs takes months and"
+ },
+ {
+  "start": 793.6,
+  "duration": 5.8,
+  "text": "months. Also, a fab like that could cost"
+ },
+ {
+  "start": 796.28,
+  "duration": 5.48,
+  "text": "20 to 40 billion dollars which is likely"
+ },
+ {
+  "start": 799.4,
+  "duration": 5.6,
+  "text": "why Elon has been raising some serious"
+ },
+ {
+  "start": 801.76,
+  "duration": 5.92,
+  "text": "money as of late. So do you bet on it or"
+ },
+ {
+  "start": 805.0,
+  "duration": 4.12,
+  "text": "do you bet against it? Well, this is"
+ },
+ {
+  "start": 807.68,
+  "duration": 3.52,
+  "text": "where you've got to hold two things in"
+ },
+ {
+  "start": 809.12,
+  "duration": 4.76,
+  "text": "your head at the same time. Everything"
+ },
+ {
+  "start": 811.2,
+  "duration": 4.96,
+  "text": "the skeptics say is true, and Elon has"
+ },
+ {
+  "start": 813.88,
+  "duration": 4.12,
+  "text": "still done this exact move before. Like"
+ },
+ {
+  "start": 816.16,
+  "duration": 4.0,
+  "text": "he's literally done this before, like"
+ },
+ {
+  "start": 818.0,
+  "duration": 4.68,
+  "text": "when he said he'd land and reuse orbital"
+ },
+ {
+  "start": 820.16,
+  "duration": 4.44,
+  "text": "rockets, the entire industry laughed,"
+ },
+ {
+  "start": 822.68,
+  "duration": 3.68,
+  "text": "and now SpaceX flies most of the mass"
+ },
+ {
+  "start": 824.6,
+  "duration": 3.4,
+  "text": "that goes to space. When he said he'd"
+ },
+ {
+  "start": 826.36,
+  "duration": 4.36,
+  "text": "build the world's most valuable car"
+ },
+ {
+  "start": 828.0,
+  "duration": 4.36,
+  "text": "company out of a near-bankrupt startup,"
+ },
+ {
+  "start": 830.72,
+  "duration": 4.6,
+  "text": "everyone laughed at that one, too. So,"
+ },
+ {
+  "start": 832.36,
+  "duration": 5.6,
+  "text": "his timelines are almost always fantasy,"
+ },
+ {
+  "start": 835.32,
+  "duration": 5.16,
+  "text": "but the thing does usually arrive, just"
+ },
+ {
+  "start": 837.96,
+  "duration": 4.56,
+  "text": "quite often years late. Dan Ives, who"
+ },
+ {
+  "start": 840.48,
+  "duration": 4.56,
+  "text": "recently left Wedbush to launch a new"
+ },
+ {
+  "start": 842.52,
+  "duration": 4.64,
+  "text": "venture, had called AI 5 the most"
+ },
+ {
+  "start": 845.04,
+  "duration": 4.16,
+  "text": "important silicon Tesla has ever"
+ },
+ {
+  "start": 847.16,
+  "duration": 4.6,
+  "text": "produced, and he read the pivot towards"
+ },
+ {
+  "start": 849.2,
+  "duration": 5.04,
+  "text": "Optimus as Elon betting that humanoid"
+ },
+ {
+  "start": 851.76,
+  "duration": 4.96,
+  "text": "robots becomes bigger than cars. And if"
+ },
+ {
+  "start": 854.24,
+  "duration": 5.52,
+  "text": "AI 5 ships into a million Optimus units"
+ },
+ {
+  "start": 856.72,
+  "duration": 5.28,
+  "text": "a year at robot prices, Tesla's chip"
+ },
+ {
+  "start": 859.76,
+  "duration": 4.76,
+  "text": "line alone becomes a business worth tens"
+ },
+ {
+  "start": 862.0,
+  "duration": 4.8,
+  "text": "of billions, completely separate from"
+ },
+ {
+  "start": 864.52,
+  "duration": 4.48,
+  "text": "selling cars. And for me, that's the"
+ },
+ {
+  "start": 866.8,
+  "duration": 4.68,
+  "text": "real reason this chip should keep Jensen"
+ },
+ {
+  "start": 869.0,
+  "duration": 4.52,
+  "text": "Huang up at night, even with all the"
+ },
+ {
+  "start": 871.48,
+  "duration": 4.359,
+  "text": "caveats. Not because Tesla is going to"
+ },
+ {
+  "start": 873.52,
+  "duration": 5.52,
+  "text": "outsell Nvidia next year, definitely"
+ },
+ {
+  "start": 875.839,
+  "duration": 6.121,
+  "text": "isn't. It's because AI 5 and Terafab, if"
+ },
+ {
+  "start": 879.04,
+  "duration": 4.76,
+  "text": "they land, change what Tesla even is. A"
+ },
+ {
+  "start": 881.96,
+  "duration": 4.28,
+  "text": "car company that buys its brains from"
+ },
+ {
+  "start": 883.8,
+  "duration": 4.76,
+  "text": "Nvidia is a customer, but a company that"
+ },
+ {
+  "start": 886.24,
+  "duration": 5.32,
+  "text": "designs its own chips, builds its own"
+ },
+ {
+  "start": 888.56,
+  "duration": 5.72,
+  "text": "fab, and stamps out silicon for cars,"
+ },
+ {
+  "start": 891.56,
+  "duration": 4.84,
+  "text": "its robots, and its rockets is a"
+ },
+ {
+  "start": 894.28,
+  "duration": 4.2,
+  "text": "competitor. And it's one of the very few"
+ },
+ {
+  "start": 896.4,
+  "duration": 4.72,
+  "text": "with cash, the demand, and the"
+ },
+ {
+  "start": 898.48,
+  "duration": 4.4,
+  "text": "stubbornness to actually try. Nvidia's"
+ },
+ {
+  "start": 901.12,
+  "duration": 4.12,
+  "text": "whole trillion-dollar forecast assumes"
+ },
+ {
+  "start": 902.88,
+  "duration": 4.84,
+  "text": "the biggest AI spenders keep buying and"
+ },
+ {
+  "start": 905.24,
+  "duration": 4.8,
+  "text": "never build themselves, and Musk is the"
+ },
+ {
+  "start": 907.72,
+  "duration": 5.04,
+  "text": "one name on that list openly trying to"
+ },
+ {
+  "start": 910.04,
+  "duration": 4.36,
+  "text": "build instead. So, if I were you, here's"
+ },
+ {
+  "start": 912.76,
+  "duration": 4.68,
+  "text": "the three things I'd watch over the next"
+ },
+ {
+  "start": 914.4,
+  "duration": 5.84,
+  "text": "18 months. First, whether AI 5 actually"
+ },
+ {
+  "start": 917.44,
+  "duration": 5.24,
+  "text": "reaches volume in 2027 or if that slips"
+ },
+ {
+  "start": 920.24,
+  "duration": 5.12,
+  "text": "again, because, and I could be wrong"
+ },
+ {
+  "start": 922.68,
+  "duration": 4.04,
+  "text": "here, Elon's history says bet on it"
+ },
+ {
+  "start": 925.36,
+  "duration": 3.36,
+  "text": "being late."
+ },
+ {
+  "start": 926.72,
+  "duration": 4.48,
+  "text": "Second, whether Terafab produces a"
+ },
+ {
+  "start": 928.72,
+  "duration": 4.32,
+  "text": "single working chip on its own line"
+ },
+ {
+  "start": 931.2,
+  "duration": 3.68,
+  "text": "because that's the moment Tesla is"
+ },
+ {
+  "start": 933.04,
+  "duration": 4.16,
+  "text": "actually building their own chips. And"
+ },
+ {
+  "start": 934.88,
+  "duration": 4.2,
+  "text": "third, whether Tesla raises the money to"
+ },
+ {
+  "start": 937.2,
+  "duration": 3.92,
+  "text": "pay for all of it without spooking the"
+ },
+ {
+  "start": 939.08,
+  "duration": 4.28,
+  "text": "market. Of course, there's a SpaceX"
+ },
+ {
+  "start": 941.12,
+  "duration": 4.32,
+  "text": "merger which could play an impact there."
+ },
+ {
+  "start": 943.36,
+  "duration": 4.24,
+  "text": "And if those three land, the man who"
+ },
+ {
+  "start": 945.44,
+  "duration": 4.76,
+  "text": "sells the shovels to every gold miner in"
+ },
+ {
+  "start": 947.6,
+  "duration": 4.96,
+  "text": "AI, just watch one of his biggest miners"
+ },
+ {
+  "start": 950.2,
+  "duration": 4.76,
+  "text": "start making their own shovels. Now,"
+ },
+ {
+  "start": 952.56,
+  "duration": 4.52,
+  "text": "this kind of deep chip breakdown takes a"
+ },
+ {
+  "start": 954.96,
+  "duration": 3.76,
+  "text": "long time to make and the members are"
+ },
+ {
+  "start": 957.08,
+  "duration": 3.36,
+  "text": "the reason I can keep spending time on"
+ },
+ {
+  "start": 958.72,
+  "duration": 3.0,
+  "text": "it instead of chasing whatever's"
+ },
+ {
+  "start": 960.44,
+  "duration": 3.36,
+  "text": "trending. So, if you want to become a"
+ },
+ {
+  "start": 961.72,
+  "duration": 4.68,
+  "text": "member and you'll get early access to"
+ },
+ {
+  "start": 963.8,
+  "duration": 5.0,
+  "text": "videos and some members exclusives, you"
+ },
+ {
+  "start": 966.4,
+  "duration": 6.8,
+  "text": "can do so below. Whatever you decide, I"
+ },
+ {
+  "start": 968.8,
+  "duration": 4.4,
+  "text": "hope this video was helpful. Cheers."
+ }
+]

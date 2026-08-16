@@ -1,0 +1,2372 @@
+[
+ {
+  "start": 0.16,
+  "duration": 4.0,
+  "text": "Hello ladies and gentlemen. I've got a"
+ },
+ {
+  "start": 1.839,
+  "duration": 4.401,
+  "text": "big show for you today. In clip one,"
+ },
+ {
+  "start": 4.16,
+  "duration": 5.359,
+  "text": "we've got the guys from the Moonshot"
+ },
+ {
+  "start": 6.24,
+  "duration": 5.76,
+  "text": "podcast calling Claude 4.0 the Gutenberg"
+ },
+ {
+  "start": 9.519,
+  "duration": 5.12,
+  "text": "press of software creation, basically"
+ },
+ {
+  "start": 12.0,
+  "duration": 4.72,
+  "text": "the printing press, and we'll dig into"
+ },
+ {
+  "start": 14.639,
+  "duration": 4.961,
+  "text": "why they think many software companies"
+ },
+ {
+  "start": 16.72,
+  "duration": 4.639,
+  "text": "are about to become obsolete. Then in"
+ },
+ {
+  "start": 19.6,
+  "duration": 4.88,
+  "text": "clip two, we're looking at something"
+ },
+ {
+  "start": 21.359,
+  "duration": 5.441,
+  "text": "that seemed impossible 2 years ago. A"
+ },
+ {
+  "start": 24.48,
+  "duration": 4.799,
+  "text": "Tesla Model Y driving around Austin with"
+ },
+ {
+  "start": 26.8,
+  "duration": 5.04,
+  "text": "nobody inside. No safety driver, no"
+ },
+ {
+  "start": 29.279,
+  "duration": 4.161,
+  "text": "supervisor, just cameras and AI. And"
+ },
+ {
+  "start": 31.84,
+  "duration": 4.0,
+  "text": "then finally, we'll see a clip from"
+ },
+ {
+  "start": 33.44,
+  "duration": 5.36,
+  "text": "Jensen Hang who comments on what's"
+ },
+ {
+  "start": 35.84,
+  "duration": 6.879,
+  "text": "coming for AI in the next few months."
+ },
+ {
+  "start": 38.8,
+  "duration": 7.36,
+  "text": "And the teaser is it's huge. Uh, you"
+ },
+ {
+  "start": 42.719,
+  "duration": 5.761,
+  "text": "know, Claude 4.5 is making waves and uh"
+ },
+ {
+  "start": 46.16,
+  "duration": 4.96,
+  "text": "let's chat a little about it and the"
+ },
+ {
+  "start": 48.48,
+  "duration": 6.0,
+  "text": "hyperscaler growth that's coming. Uh, I"
+ },
+ {
+  "start": 51.12,
+  "duration": 6.72,
+  "text": "love this quote from Sergey Karv. Uh he"
+ },
+ {
+  "start": 54.48,
+  "duration": 5.04,
+  "text": "says Claude code with Opus 4.5 is a"
+ },
+ {
+  "start": 57.84,
+  "duration": 3.92,
+  "text": "watershed moment moving software"
+ },
+ {
+  "start": 59.52,
+  "duration": 4.8,
+  "text": "creation from an artisal craftsman"
+ },
+ {
+  "start": 61.76,
+  "duration": 4.16,
+  "text": "activity to a true industrial process."
+ },
+ {
+  "start": 64.32,
+  "duration": 4.479,
+  "text": "It's the Gutenberg press, the sewing"
+ },
+ {
+  "start": 65.92,
+  "duration": 4.559,
+  "text": "machine and the photo camera."
+ },
+ {
+  "start": 68.799,
+  "duration": 3.921,
+  "text": ">> And I I think this is an inflection"
+ },
+ {
+  "start": 70.479,
+  "duration": 4.64,
+  "text": "point. Some are calling it AGI. I think"
+ },
+ {
+  "start": 72.72,
+  "duration": 5.439,
+  "text": "that's that's nonsense because I I would"
+ },
+ {
+  "start": 75.119,
+  "duration": 4.801,
+  "text": "argue we've had some form of generality"
+ },
+ {
+  "start": 78.159,
+  "duration": 3.6,
+  "text": "regardless of how you know as we've"
+ },
+ {
+  "start": 79.92,
+  "duration": 3.68,
+  "text": "quibbled in past over what AGI itself"
+ },
+ {
+  "start": 81.759,
+  "duration": 4.481,
+  "text": "means. We've had arguably some form of"
+ },
+ {
+  "start": 83.6,
+  "duration": 4.96,
+  "text": "generality for now the past 5 and a half"
+ },
+ {
+  "start": 86.24,
+  "duration": 4.64,
+  "text": "or so years. But there's an inflection"
+ },
+ {
+  "start": 88.56,
+  "duration": 4.0,
+  "text": "point of some sort that's been reached."
+ },
+ {
+  "start": 90.88,
+  "duration": 4.8,
+  "text": "Caveat caveat. Every point on an"
+ },
+ {
+  "start": 92.56,
+  "duration": 5.12,
+  "text": "exponential curve feels like a knee and"
+ },
+ {
+  "start": 95.68,
+  "duration": 3.84,
+  "text": "almost a hyper exponential inflection"
+ },
+ {
+  "start": 97.68,
+  "duration": 4.799,
+  "text": "point in terms of these autonomy"
+ },
+ {
+  "start": 99.52,
+  "duration": 4.32,
+  "text": "horizons. And it's to the point where it"
+ },
+ {
+  "start": 102.479,
+  "duration": 4.96,
+  "text": "we've talked in the pod in the past"
+ },
+ {
+  "start": 103.84,
+  "duration": 5.76,
+  "text": "about the AI 2027 forecast. there was an"
+ },
+ {
+  "start": 107.439,
+  "duration": 4.96,
+  "text": "alternative forecast, a derivative of"
+ },
+ {
+  "start": 109.6,
+  "duration": 4.4,
+  "text": "that rather than projecting autonomy"
+ },
+ {
+  "start": 112.399,
+  "duration": 3.201,
+  "text": "time horizons would be exponential,"
+ },
+ {
+  "start": 114.0,
+  "duration": 3.759,
+  "text": "projecting that they'd be"
+ },
+ {
+  "start": 115.6,
+  "duration": 4.96,
+  "text": "hyperexponential. So an exponential of"
+ },
+ {
+  "start": 117.759,
+  "duration": 4.32,
+  "text": "an exponential and it looks and I I"
+ },
+ {
+  "start": 120.56,
+  "duration": 3.28,
+  "text": "write about this every day. It looks"
+ },
+ {
+  "start": 122.079,
+  "duration": 4.32,
+  "text": "like at this point more likely that"
+ },
+ {
+  "start": 123.84,
+  "duration": 5.6,
+  "text": "that's the trend that we're on"
+ },
+ {
+  "start": 126.399,
+  "duration": 7.041,
+  "text": "specifically with cloud code plus opus"
+ },
+ {
+  "start": 129.44,
+  "duration": 6.799,
+  "text": "4.5 clus and GPT 5.2 and two codecs"
+ },
+ {
+  "start": 133.44,
+  "duration": 5.84,
+  "text": "being able to accomplish absurd amounts"
+ },
+ {
+  "start": 136.239,
+  "duration": 5.521,
+  "text": "of autonomy like creating allegedly"
+ },
+ {
+  "start": 139.28,
+  "duration": 6.0,
+  "text": "entire web browsers in Rust with"
+ },
+ {
+  "start": 141.76,
+  "duration": 6.479,
+  "text": "functioning allegedly JavaScript engines"
+ },
+ {
+  "start": 145.28,
+  "duration": 5.12,
+  "text": "from scratch that would have taken years"
+ },
+ {
+  "start": 148.239,
+  "duration": 4.241,
+  "text": "historically. So if if this trend"
+ },
+ {
+  "start": 150.4,
+  "duration": 4.32,
+  "text": "continues I I really do think these"
+ },
+ {
+  "start": 152.48,
+  "duration": 6.32,
+  "text": "these autonomy time horizons pushing"
+ },
+ {
+  "start": 154.72,
+  "duration": 6.239,
+  "text": "from 5 hours to weeks to months to years"
+ },
+ {
+  "start": 158.8,
+  "duration": 4.159,
+  "text": "that that is gamechanging. Yeah, I"
+ },
+ {
+  "start": 160.959,
+  "duration": 4.241,
+  "text": "totally agree. And uh it's actually"
+ },
+ {
+  "start": 162.959,
+  "duration": 3.92,
+  "text": "there's a lot of research uh showing"
+ },
+ {
+  "start": 165.2,
+  "duration": 4.399,
+  "text": "what I'm experiencing, which is writing"
+ },
+ {
+  "start": 166.879,
+  "duration": 6.161,
+  "text": "code is actually harder than ever in"
+ },
+ {
+  "start": 169.599,
+  "duration": 6.881,
+  "text": "terms of taxing your brain because the"
+ },
+ {
+  "start": 173.04,
+  "duration": 4.72,
+  "text": "machine creates code so quickly uh that"
+ },
+ {
+  "start": 176.48,
+  "duration": 2.64,
+  "text": "you can't even keep up with, you know,"
+ },
+ {
+  "start": 177.76,
+  "duration": 2.96,
+  "text": "normally in the old days when I would"
+ },
+ {
+  "start": 179.12,
+  "duration": 3.839,
+  "text": "write code, I'd have all the time in the"
+ },
+ {
+  "start": 180.72,
+  "duration": 4.08,
+  "text": "world to be thinking about what I was"
+ },
+ {
+  "start": 182.959,
+  "duration": 4.401,
+  "text": "architecting because it would take so"
+ },
+ {
+  "start": 184.8,
+  "duration": 5.04,
+  "text": "long to bang out the code itself. Now"
+ },
+ {
+  "start": 187.36,
+  "duration": 4.4,
+  "text": "you you launch like five or 10 compar"
+ },
+ {
+  "start": 189.84,
+  "duration": 5.119,
+  "text": "agents, you know, all for me they're all"
+ },
+ {
+  "start": 191.76,
+  "duration": 4.96,
+  "text": "Opus 4.5. Um, and they're all working on"
+ },
+ {
+  "start": 194.959,
+  "duration": 4.081,
+  "text": "different parts of your product or your"
+ },
+ {
+  "start": 196.72,
+  "duration": 5.04,
+  "text": "project concurrently and they get done"
+ },
+ {
+  "start": 199.04,
+  "duration": 4.16,
+  "text": "so quickly and so independently that"
+ },
+ {
+  "start": 201.76,
+  "duration": 2.96,
+  "text": "it's almost hard to track. You know,"
+ },
+ {
+  "start": 203.2,
+  "duration": 3.2,
+  "text": "it's a imagine you have like a 100"
+ },
+ {
+  "start": 204.72,
+  "duration": 3.36,
+  "text": "employees working for you and you gave"
+ },
+ {
+  "start": 206.4,
+  "duration": 3.36,
+  "text": "them all marching orders and you know,"
+ },
+ {
+  "start": 208.08,
+  "duration": 4.719,
+  "text": "mentally tracking what all 100 are doing"
+ },
+ {
+  "start": 209.76,
+  "duration": 4.559,
+  "text": "is very very taxing. And so during this"
+ },
+ {
+  "start": 212.799,
+  "duration": 4.321,
+  "text": "kind of transition phase of the"
+ },
+ {
+  "start": 214.319,
+  "duration": 4.881,
+  "text": "singularity, the brain taxing is higher"
+ },
+ {
+  "start": 217.12,
+  "duration": 4.16,
+  "text": "than ever. And and this survey research"
+ },
+ {
+  "start": 219.2,
+  "duration": 4.72,
+  "text": "is showing up like productivity is going"
+ },
+ {
+  "start": 221.28,
+  "duration": 4.879,
+  "text": "through the roof, but it's very"
+ },
+ {
+  "start": 223.92,
+  "duration": 3.679,
+  "text": "stressful by the end of the week if"
+ },
+ {
+  "start": 226.159,
+  "duration": 3.761,
+  "text": "you're an AI master, you know, and"
+ },
+ {
+  "start": 227.599,
+  "duration": 4.481,
+  "text": "you're running a a monster repo of these"
+ },
+ {
+  "start": 229.92,
+  "duration": 4.08,
+  "text": "things. So my bill, you know, my claude"
+ },
+ {
+  "start": 232.08,
+  "duration": 3.84,
+  "text": "bill is running between $100 and,000 a"
+ },
+ {
+  "start": 234.0,
+  "duration": 3.36,
+  "text": "day now. Uh, you know, tipping on the"
+ },
+ {
+  "start": 235.92,
+  "duration": 3.039,
+  "text": "high side. And the amount of code I've"
+ },
+ {
+  "start": 237.36,
+  "duration": 4.159,
+  "text": "created in the last couple months is"
+ },
+ {
+  "start": 238.959,
+  "duration": 4.0,
+  "text": "bigger than my entire life combined up"
+ },
+ {
+  "start": 241.519,
+  "duration": 3.44,
+  "text": "until till now."
+ },
+ {
+  "start": 242.959,
+  "duration": 4.881,
+  "text": ">> And here's the next slide here. What's"
+ },
+ {
+  "start": 244.959,
+  "duration": 5.2,
+  "text": "it going to do to the software industry"
+ },
+ {
+  "start": 247.84,
+  "duration": 4.72,
+  "text": "and the AI industry? Uh a friend May"
+ },
+ {
+  "start": 250.159,
+  "duration": 5.201,
+  "text": "sent me both of these these tombstones"
+ },
+ {
+  "start": 252.56,
+  "duration": 4.959,
+  "text": "here. And one is you know rest in peace"
+ },
+ {
+  "start": 255.36,
+  "duration": 4.559,
+  "text": "all of the SAS companies and then rest"
+ },
+ {
+  "start": 257.519,
+  "duration": 5.761,
+  "text": "in peace all of the uh you know vibe"
+ },
+ {
+  "start": 259.919,
+  "duration": 5.041,
+  "text": "coding companies. And I am curious uh"
+ },
+ {
+  "start": 263.28,
+  "duration": 4.4,
+  "text": "all of a sudden if you can rebuild"
+ },
+ {
+  "start": 264.96,
+  "duration": 4.88,
+  "text": "Salesforce, SAP, Stripe by giving it,"
+ },
+ {
+  "start": 267.68,
+  "duration": 5.28,
+  "text": "you know, the proper prompts and if"
+ },
+ {
+  "start": 269.84,
+  "duration": 5.6,
+  "text": "Claude code is enabling us, you know, an"
+ },
+ {
+  "start": 272.96,
+  "duration": 3.92,
+  "text": "individual to code as fast as any of the"
+ },
+ {
+  "start": 275.44,
+  "duration": 3.12,
+  "text": "other specialty companies, what do you"
+ },
+ {
+  "start": 276.88,
+  "duration": 3.039,
+  "text": "guys imagine is going to happen? Are we"
+ },
+ {
+  "start": 278.56,
+  "duration": 3.12,
+  "text": "going to have a uh are they going to be"
+ },
+ {
+  "start": 279.919,
+  "duration": 4.161,
+  "text": "able to compete? Will they stay"
+ },
+ {
+  "start": 281.68,
+  "duration": 4.239,
+  "text": "relevant?"
+ },
+ {
+  "start": 284.08,
+  "duration": 4.88,
+  "text": ">> Well, there's a lot of truth on this a"
+ },
+ {
+  "start": 285.919,
+  "duration": 4.961,
+  "text": "lot of truth on this slide. Um, but I"
+ },
+ {
+  "start": 288.96,
+  "duration": 3.84,
+  "text": "think the meta topic is look forever"
+ },
+ {
+  "start": 290.88,
+  "duration": 4.0,
+  "text": "hereafter you have to pivot constantly"
+ },
+ {
+  "start": 292.8,
+  "duration": 3.839,
+  "text": "as a tech company. The the days when you"
+ },
+ {
+  "start": 294.88,
+  "duration": 3.12,
+  "text": "could rest on your your recurring cash"
+ },
+ {
+  "start": 296.639,
+  "duration": 3.361,
+  "text": "flow laurels and not improve your"
+ },
+ {
+  "start": 298.0,
+  "duration": 4.72,
+  "text": "product for 20 years like Microsoft"
+ },
+ {
+  "start": 300.0,
+  "duration": 4.16,
+  "text": "anything those are gone. Uh, and you"
+ },
+ {
+  "start": 302.72,
+  "duration": 2.56,
+  "text": "look at the majority now of of the"
+ },
+ {
+  "start": 304.16,
+  "duration": 2.8,
+  "text": "revenue from these companies like"
+ },
+ {
+  "start": 305.28,
+  "duration": 3.28,
+  "text": "Microsoft and Oracle is from their cloud"
+ },
+ {
+  "start": 306.96,
+  "duration": 3.04,
+  "text": "business. So they're not, you know,"
+ },
+ {
+  "start": 308.56,
+  "duration": 2.96,
+  "text": "they're not dead. They they've moved to"
+ },
+ {
+  "start": 310.0,
+  "duration": 2.88,
+  "text": "cloud very quickly. But if they haven't"
+ },
+ {
+  "start": 311.52,
+  "duration": 4.239,
+  "text": "moved, you know, any anyone who's"
+ },
+ {
+  "start": 312.88,
+  "duration": 5.039,
+  "text": "sitting there not pivoting and not"
+ },
+ {
+  "start": 315.759,
+  "duration": 4.401,
+  "text": "attracting great new talent to help with"
+ },
+ {
+  "start": 317.919,
+  "duration": 3.441,
+  "text": "the pivot, yeah, you're doomed. But"
+ },
+ {
+  "start": 320.16,
+  "duration": 3.68,
+  "text": "that's been true. You know, if you look"
+ },
+ {
+  "start": 321.36,
+  "duration": 4.0,
+  "text": "at the Magnificent Seven, uh I think we"
+ },
+ {
+  "start": 323.84,
+  "duration": 3.04,
+  "text": "counted six out of the seven are doing"
+ },
+ {
+  "start": 325.36,
+  "duration": 3.679,
+  "text": "something fundamentally different from"
+ },
+ {
+  "start": 326.88,
+  "duration": 4.08,
+  "text": "what made them big in the first place."
+ },
+ {
+  "start": 329.039,
+  "duration": 3.921,
+  "text": "And so the future of the world belongs"
+ },
+ {
+  "start": 330.96,
+  "duration": 4.4,
+  "text": "to flexible companies, you know, Selen"
+ },
+ {
+  "start": 332.96,
+  "duration": 3.6,
+  "text": "style exponential organizations that can"
+ },
+ {
+  "start": 335.36,
+  "duration": 4.16,
+  "text": "pivot and improve constantly."
+ },
+ {
+  "start": 336.56,
+  "duration": 5.28,
+  "text": ">> Only the paranoid survive. AI coding"
+ },
+ {
+  "start": 339.52,
+  "duration": 4.32,
+  "text": "agents are compressing years of software"
+ },
+ {
+  "start": 341.84,
+  "duration": 4.799,
+  "text": "development into weeks and that"
+ },
+ {
+  "start": 343.84,
+  "duration": 5.12,
+  "text": "compression rate keeps accelerating. So"
+ },
+ {
+  "start": 346.639,
+  "duration": 4.161,
+  "text": "the comparison to the Guttenberg press"
+ },
+ {
+  "start": 348.96,
+  "duration": 3.519,
+  "text": "is actually pretty apt when you think"
+ },
+ {
+  "start": 350.8,
+  "duration": 4.56,
+  "text": "about it. Before the printing press,"
+ },
+ {
+  "start": 352.479,
+  "duration": 5.041,
+  "text": "creating a book was a artisan craft. A"
+ },
+ {
+  "start": 355.36,
+  "duration": 4.64,
+  "text": "single monk might spend years copying"
+ },
+ {
+  "start": 357.52,
+  "duration": 4.48,
+  "text": "one manuscript. After you could produce"
+ },
+ {
+  "start": 360.0,
+  "duration": 3.759,
+  "text": "thousands in the time it used to make"
+ },
+ {
+  "start": 362.0,
+  "duration": 4.16,
+  "text": "one and that's what's happening with"
+ },
+ {
+  "start": 363.759,
+  "duration": 4.321,
+  "text": "software right now. David mentions his"
+ },
+ {
+  "start": 366.16,
+  "duration": 3.759,
+  "text": "claw bill is running up to a thousand"
+ },
+ {
+  "start": 368.08,
+  "duration": 3.76,
+  "text": "bucks per day, but he's produced more"
+ },
+ {
+  "start": 369.919,
+  "duration": 4.241,
+  "text": "code in the last two months than his"
+ },
+ {
+  "start": 371.84,
+  "duration": 4.24,
+  "text": "entire career combined. And that math is"
+ },
+ {
+  "start": 374.16,
+  "duration": 3.599,
+  "text": "insane when you actually sit down and"
+ },
+ {
+  "start": 376.08,
+  "duration": 3.52,
+  "text": "think about it for a few moments. And"
+ },
+ {
+  "start": 377.759,
+  "duration": 4.481,
+  "text": "the autonomy time horizons they're"
+ },
+ {
+  "start": 379.6,
+  "duration": 5.039,
+  "text": "discussing are one of or is one of the"
+ },
+ {
+  "start": 382.24,
+  "duration": 4.239,
+  "text": "key metrics here. A year ago, these AI"
+ },
+ {
+  "start": 384.639,
+  "duration": 4.721,
+  "text": "coding agents could handle tasks that"
+ },
+ {
+  "start": 386.479,
+  "duration": 5.121,
+  "text": "took maybe 15 minutes of human work, but"
+ },
+ {
+  "start": 389.36,
+  "duration": 4.399,
+  "text": "now they're doing multiplehour projects."
+ },
+ {
+  "start": 391.6,
+  "duration": 4.719,
+  "text": "The trajectory they're tracking suggests"
+ },
+ {
+  "start": 393.759,
+  "duration": 4.401,
+  "text": "weeks and months are coming fast. If"
+ },
+ {
+  "start": 396.319,
+  "duration": 3.841,
+  "text": "you've used claw code or replet"
+ },
+ {
+  "start": 398.16,
+  "duration": 4.24,
+  "text": "recently, you know that this isn't just"
+ },
+ {
+  "start": 400.16,
+  "duration": 4.479,
+  "text": "hype. You can describe an app you want"
+ },
+ {
+  "start": 402.4,
+  "duration": 3.76,
+  "text": "and it just builds it for you. It's"
+ },
+ {
+  "start": 404.639,
+  "duration": 4.081,
+  "text": "pretty mind-blowing stuff when you give"
+ },
+ {
+  "start": 406.16,
+  "duration": 4.64,
+  "text": "it a try yourself. The gap between ideas"
+ },
+ {
+  "start": 408.72,
+  "duration": 4.88,
+  "text": "and working prototypes has collapsed"
+ },
+ {
+  "start": 410.8,
+  "duration": 4.32,
+  "text": "from months to days. The SAS tombstone"
+ },
+ {
+  "start": 413.6,
+  "duration": 3.439,
+  "text": "slide I thought was pretty funny, but"
+ },
+ {
+  "start": 415.12,
+  "duration": 4.56,
+  "text": "there is real truth in it. If an"
+ },
+ {
+  "start": 417.039,
+  "duration": 4.56,
+  "text": "individual can spin up a functioning CRM"
+ },
+ {
+  "start": 419.68,
+  "duration": 4.16,
+  "text": "or project management tool in an"
+ },
+ {
+  "start": 421.599,
+  "duration": 3.921,
+  "text": "afternoon using claw code, why would a"
+ },
+ {
+  "start": 423.84,
+  "duration": 3.68,
+  "text": "company pay Salesforce hundreds of"
+ },
+ {
+  "start": 425.52,
+  "duration": 3.76,
+  "text": "thousands of dollars a year? The answer"
+ },
+ {
+  "start": 427.52,
+  "duration": 3.92,
+  "text": "used to be because building custom"
+ },
+ {
+  "start": 429.28,
+  "duration": 4.16,
+  "text": "software is expensive and hard. That's"
+ },
+ {
+  "start": 431.44,
+  "duration": 4.08,
+  "text": "becoming less true every month. The only"
+ },
+ {
+  "start": 433.44,
+  "duration": 4.0,
+  "text": "survivors are going to be companies that"
+ },
+ {
+  "start": 435.52,
+  "duration": 4.0,
+  "text": "pivot constantly. They said six out of"
+ },
+ {
+  "start": 437.44,
+  "duration": 4.08,
+  "text": "the seven mag seven companies are doing"
+ },
+ {
+  "start": 439.52,
+  "duration": 3.76,
+  "text": "something fundamentally different from"
+ },
+ {
+  "start": 441.52,
+  "duration": 4.079,
+  "text": "what made them big. That's the pattern"
+ },
+ {
+  "start": 443.28,
+  "duration": 4.479,
+  "text": "right now. You either adapt or you get"
+ },
+ {
+  "start": 445.599,
+  "duration": 3.761,
+  "text": "rebuilt by someone's weekend project."
+ },
+ {
+  "start": 447.759,
+  "duration": 3.121,
+  "text": "The brain taxing point is actually"
+ },
+ {
+  "start": 449.36,
+  "duration": 3.52,
+  "text": "underappreciated too. When you're"
+ },
+ {
+  "start": 450.88,
+  "duration": 3.599,
+  "text": "running 10 parallel agents building"
+ },
+ {
+  "start": 452.88,
+  "duration": 3.439,
+  "text": "different parts of your product, you"
+ },
+ {
+  "start": 454.479,
+  "duration": 4.401,
+  "text": "become the bottleneck. It's like"
+ },
+ {
+  "start": 456.319,
+  "duration": 4.801,
+  "text": "managing 100 employees who work at 10"
+ },
+ {
+  "start": 458.88,
+  "duration": 4.08,
+  "text": "times normal speed. People who figure"
+ },
+ {
+  "start": 461.12,
+  "duration": 4.24,
+  "text": "out how to operate effectively in that"
+ },
+ {
+  "start": 462.96,
+  "duration": 4.88,
+  "text": "environment are going to have enormous"
+ },
+ {
+  "start": 465.36,
+  "duration": 4.8,
+  "text": "advantages over those who can't. And"
+ },
+ {
+  "start": 467.84,
+  "duration": 4.32,
+  "text": "right now, most companies haven't even"
+ },
+ {
+  "start": 470.16,
+  "duration": 4.56,
+  "text": "started that learning curve. If you want"
+ },
+ {
+  "start": 472.16,
+  "duration": 4.64,
+  "text": "some help on the AI learning curve, I"
+ },
+ {
+  "start": 474.72,
+  "duration": 4.24,
+  "text": "built a step-by-step guide to help"
+ },
+ {
+  "start": 476.8,
+  "duration": 4.16,
+  "text": "beginners get an understanding of the AI"
+ },
+ {
+  "start": 478.96,
+  "duration": 3.679,
+  "text": "landscape. It's basically the course I"
+ },
+ {
+  "start": 480.96,
+  "duration": 3.679,
+  "text": "wish I had access to when I first"
+ },
+ {
+  "start": 482.639,
+  "duration": 4.881,
+  "text": "started diving into AI. If you join"
+ },
+ {
+  "start": 484.639,
+  "duration": 5.12,
+  "text": "today, you'll get lifetime access to all"
+ },
+ {
+  "start": 487.52,
+  "duration": 4.079,
+  "text": "current modules and any future modules."
+ },
+ {
+  "start": 489.759,
+  "duration": 3.521,
+  "text": "The price will be increasing every time"
+ },
+ {
+  "start": 491.599,
+  "duration": 3.201,
+  "text": "we add a new module, and we'll be"
+ },
+ {
+  "start": 493.28,
+  "duration": 3.44,
+  "text": "thinking about adding a new one soon."
+ },
+ {
+  "start": 494.8,
+  "duration": 3.92,
+  "text": "So, that's the software side of AI"
+ },
+ {
+  "start": 496.72,
+  "duration": 4.72,
+  "text": "eating the world. The same underlying"
+ },
+ {
+  "start": 498.72,
+  "duration": 4.879,
+  "text": "technology, neuronets, massive compute,"
+ },
+ {
+  "start": 501.44,
+  "duration": 4.0,
+  "text": "continuous learning is also reshaping"
+ },
+ {
+  "start": 503.599,
+  "duration": 3.761,
+  "text": "physical industries. Now, we're looking"
+ },
+ {
+  "start": 505.44,
+  "duration": 3.439,
+  "text": "at Tesla's autonomous vehicles in"
+ },
+ {
+  "start": 507.36,
+  "duration": 3.519,
+  "text": "Austin. And what makes this moment"
+ },
+ {
+  "start": 508.879,
+  "duration": 4.72,
+  "text": "different from Whimo operating in San"
+ },
+ {
+  "start": 510.879,
+  "duration": 4.561,
+  "text": "Francisco or Phoenix is the hardware or"
+ },
+ {
+  "start": 513.599,
+  "duration": 4.24,
+  "text": "more accurately the lack of it."
+ },
+ {
+  "start": 515.44,
+  "duration": 4.8,
+  "text": ">> Is this a big feat to"
+ },
+ {
+  "start": 517.839,
+  "duration": 4.64,
+  "text": ">> This is a definitely a significant"
+ },
+ {
+  "start": 520.24,
+  "duration": 4.48,
+  "text": "development. Um, it's another major"
+ },
+ {
+  "start": 522.479,
+  "duration": 4.081,
+  "text": "player in the autonomous vehicle space."
+ },
+ {
+  "start": 524.72,
+  "duration": 3.2,
+  "text": "Um, and it shows more confidence in the"
+ },
+ {
+  "start": 526.56,
+  "duration": 5.04,
+  "text": "technology, but it's still pretty"
+ },
+ {
+  "start": 527.92,
+  "duration": 4.56,
+  "text": "limited and um, uh, it's definitely an"
+ },
+ {
+  "start": 531.6,
+  "duration": 1.6,
+  "text": "experiment."
+ },
+ {
+  "start": 532.48,
+  "duration": 3.12,
+  "text": ">> It's an experiment."
+ },
+ {
+  "start": 533.2,
+  "duration": 5.04,
+  "text": ">> Regina, I'm just going to jump in."
+ },
+ {
+  "start": 535.6,
+  "duration": 4.88,
+  "text": "People on the Tesla side of the camp say"
+ },
+ {
+  "start": 538.24,
+  "duration": 5.2,
+  "text": "this is a notable moment because it's a"
+ },
+ {
+  "start": 540.48,
+  "duration": 4.88,
+  "text": "first for a visiononly based platform to"
+ },
+ {
+  "start": 543.44,
+  "duration": 4.24,
+  "text": "be on public roads, not just with no one"
+ },
+ {
+  "start": 545.36,
+  "duration": 4.72,
+  "text": "in the driver's seat, but no supervising"
+ },
+ {
+  "start": 547.68,
+  "duration": 3.76,
+  "text": "attendant in the passenger seat either."
+ },
+ {
+  "start": 550.08,
+  "duration": 3.28,
+  "text": "People would also note that there were"
+ },
+ {
+  "start": 551.44,
+  "duration": 4.56,
+  "text": "other restrictions on social media, for"
+ },
+ {
+  "start": 553.36,
+  "duration": 5.039,
+  "text": "example. There were support vehicles"
+ },
+ {
+  "start": 556.0,
+  "duration": 4.56,
+  "text": "from Tesla, it is alleged and claimed."
+ },
+ {
+  "start": 558.399,
+  "duration": 3.841,
+  "text": "That said, the vision only part, the"
+ },
+ {
+  "start": 560.56,
+  "duration": 4.24,
+  "text": "distinction that Tesla's system relies"
+ },
+ {
+  "start": 562.24,
+  "duration": 4.719,
+  "text": "only on cameras whereas Whimo has a"
+ },
+ {
+  "start": 564.8,
+  "duration": 4.88,
+  "text": "multi-ensor suite. Your interpretation"
+ },
+ {
+  "start": 566.959,
+  "duration": 4.0,
+  "text": "of why that's significant?"
+ },
+ {
+  "start": 569.68,
+  "duration": 3.839,
+  "text": ">> Well, I think there are a couple of"
+ },
+ {
+  "start": 570.959,
+  "duration": 5.201,
+  "text": "companies including Zuks and Tesla that"
+ },
+ {
+  "start": 573.519,
+  "duration": 6.0,
+  "text": "are really designing vehicles that are"
+ },
+ {
+  "start": 576.16,
+  "duration": 5.44,
+  "text": "intended to be uh purpose-built for"
+ },
+ {
+  "start": 579.519,
+  "duration": 4.161,
+  "text": "autonomous driving and for autonomous"
+ },
+ {
+  "start": 581.6,
+  "duration": 4.56,
+  "text": "ride hailing. So it is a significant"
+ },
+ {
+  "start": 583.68,
+  "duration": 4.32,
+  "text": "development. Um and I think at the end"
+ },
+ {
+  "start": 586.16,
+  "duration": 3.6,
+  "text": "of the day what's great is that there"
+ },
+ {
+  "start": 588.0,
+  "duration": 4.0,
+  "text": "are multiple players that are entering"
+ },
+ {
+  "start": 589.76,
+  "duration": 3.92,
+  "text": "the market. Um which ultimately for"
+ },
+ {
+  "start": 592.0,
+  "duration": 3.76,
+  "text": "cities is a good thing because it makes"
+ },
+ {
+  "start": 593.68,
+  "duration": 3.68,
+  "text": "the regulatory landscape easier for them"
+ },
+ {
+  "start": 595.76,
+  "duration": 4.48,
+  "text": "to manage."
+ },
+ {
+  "start": 597.36,
+  "duration": 4.96,
+  "text": ">> Regulatory landscape has not held back"
+ },
+ {
+  "start": 600.24,
+  "duration": 5.2,
+  "text": "other competitors to this point. And"
+ },
+ {
+  "start": 602.32,
+  "duration": 4.88,
+  "text": "when you think about a few a handful of"
+ },
+ {
+  "start": 605.44,
+  "duration": 3.519,
+  "text": "Teslas on the road and you compare that"
+ },
+ {
+  "start": 607.2,
+  "duration": 4.16,
+  "text": "to a million rides that we're all having"
+ },
+ {
+  "start": 608.959,
+  "duration": 3.921,
+  "text": "per month already using Whimo and"
+ },
+ {
+  "start": 611.36,
+  "duration": 4.24,
+  "text": "they're aiming at for a million per"
+ },
+ {
+  "start": 612.88,
+  "duration": 6.24,
+  "text": "week. How much are we able to really say"
+ },
+ {
+  "start": 615.6,
+  "duration": 5.84,
+  "text": "that Tesla's winning here or not?"
+ },
+ {
+  "start": 619.12,
+  "duration": 5.12,
+  "text": ">> Um I think it's still very early days."
+ },
+ {
+  "start": 621.44,
+  "duration": 4.8,
+  "text": "Um but the landscape is moving much more"
+ },
+ {
+  "start": 624.24,
+  "duration": 3.68,
+  "text": "quickly especially over the last 3 years"
+ },
+ {
+  "start": 626.24,
+  "duration": 3.52,
+  "text": "and you see these new players entering"
+ },
+ {
+  "start": 627.92,
+  "duration": 4.72,
+  "text": "the market with commercial bride hailing"
+ },
+ {
+  "start": 629.76,
+  "duration": 5.28,
+  "text": "services. Um but I don't think that you"
+ },
+ {
+  "start": 632.64,
+  "duration": 4.639,
+  "text": "know it's clear that there's any one"
+ },
+ {
+  "start": 635.04,
+  "duration": 4.239,
+  "text": "winner at this point in time. Um"
+ },
+ {
+  "start": 637.279,
+  "duration": 3.601,
+  "text": "although Whimo is significantly ahead at"
+ },
+ {
+  "start": 639.279,
+  "duration": 3.521,
+  "text": "the moment in terms of commercial right"
+ },
+ {
+  "start": 640.88,
+  "duration": 4.48,
+  "text": "hailing as you mentioned they're"
+ },
+ {
+  "start": 642.8,
+  "duration": 4.719,
+  "text": "estimating it to reach a million rights"
+ },
+ {
+  "start": 645.36,
+  "duration": 4.8,
+  "text": "per week by the end of the year. Um but"
+ },
+ {
+  "start": 647.519,
+  "duration": 4.161,
+  "text": "it's still anyone's market um to win um"
+ },
+ {
+  "start": 650.16,
+  "duration": 2.72,
+  "text": "and it's exciting to see more players"
+ },
+ {
+  "start": 651.68,
+  "duration": 2.56,
+  "text": "enter it."
+ },
+ {
+  "start": 652.88,
+  "duration": 3.68,
+  "text": ">> Yeah. Yeah, in simple terms, people"
+ },
+ {
+  "start": 654.24,
+  "duration": 4.48,
+  "text": "define Whimo being ahead by the number"
+ },
+ {
+  "start": 656.56,
+  "duration": 4.24,
+  "text": "of cities it's deployed in without any"
+ },
+ {
+  "start": 658.72,
+  "duration": 4.16,
+  "text": "human supervision in the car, hand"
+ },
+ {
+  "start": 660.8,
+  "duration": 3.36,
+  "text": "charging a fair to passengers. I'd love"
+ },
+ {
+  "start": 662.88,
+  "duration": 2.72,
+  "text": "to talk about the human side of this"
+ },
+ {
+  "start": 664.16,
+  "duration": 3.28,
+  "text": "though, right? In your research at a"
+ },
+ {
+  "start": 665.6,
+  "duration": 3.919,
+  "text": "number of academic institutions over the"
+ },
+ {
+  "start": 667.44,
+  "duration": 5.12,
+  "text": "years, do we have the evidence yet that"
+ },
+ {
+  "start": 669.519,
+  "duration": 5.281,
+  "text": "the general population feels ready to"
+ },
+ {
+  "start": 672.56,
+  "duration": 5.04,
+  "text": "jump in a robo taxi as their sort of"
+ },
+ {
+  "start": 674.8,
+  "duration": 5.76,
+  "text": "chosen method of transport?"
+ },
+ {
+  "start": 677.6,
+  "duration": 6.16,
+  "text": "I think that um in San Francisco there's"
+ },
+ {
+  "start": 680.56,
+  "duration": 6.24,
+  "text": "a lot of data to suggest that consumers"
+ },
+ {
+  "start": 683.76,
+  "duration": 5.44,
+  "text": "uh do uh really feel comfortable"
+ },
+ {
+  "start": 686.8,
+  "duration": 4.159,
+  "text": "utilizing Whimo and certain segments of"
+ },
+ {
+  "start": 689.2,
+  "duration": 4.4,
+  "text": "customers preferring Whimo and even"
+ },
+ {
+  "start": 690.959,
+  "duration": 5.361,
+  "text": "being willing to pay more um for that"
+ },
+ {
+  "start": 693.6,
+  "duration": 6.08,
+  "text": "vehicle over let's say an Uber or Lyft."
+ },
+ {
+  "start": 696.32,
+  "duration": 5.84,
+  "text": "Um so I think that people are becoming"
+ },
+ {
+  "start": 699.68,
+  "duration": 4.08,
+  "text": "very comfortable very quickly um with"
+ },
+ {
+  "start": 702.16,
+  "duration": 4.4,
+  "text": "these vehicles and we'll just continue"
+ },
+ {
+  "start": 703.76,
+  "duration": 5.12,
+  "text": "to see that happen. Tesla proved that a"
+ },
+ {
+  "start": 706.56,
+  "duration": 4.64,
+  "text": "mass-produced car using only cameras can"
+ },
+ {
+  "start": 708.88,
+  "duration": 4.72,
+  "text": "drive itself without any human backup"
+ },
+ {
+  "start": 711.2,
+  "duration": 4.16,
+  "text": "and that changes the entire economics of"
+ },
+ {
+  "start": 713.6,
+  "duration": 3.679,
+  "text": "autonomous transportation. The analyst"
+ },
+ {
+  "start": 715.36,
+  "duration": 4.159,
+  "text": "we just saw in the clip calls it"
+ },
+ {
+  "start": 717.279,
+  "duration": 3.921,
+  "text": "significant but still an experiment. I"
+ },
+ {
+  "start": 719.519,
+  "duration": 3.521,
+  "text": "think that undersells what just"
+ },
+ {
+  "start": 721.2,
+  "duration": 4.16,
+  "text": "happened. This is a Model Y driving"
+ },
+ {
+  "start": 723.04,
+  "duration": 4.799,
+  "text": "around public roads with nobody inside."
+ },
+ {
+  "start": 725.36,
+  "duration": 4.8,
+  "text": "No liar, no radar, no safety driver,"
+ },
+ {
+  "start": 727.839,
+  "duration": 4.56,
+  "text": "just some cameras and a computer and"
+ },
+ {
+  "start": 730.16,
+  "duration": 4.479,
+  "text": "software. Tesla builds nearly 2 million"
+ },
+ {
+  "start": 732.399,
+  "duration": 3.921,
+  "text": "of these per year. The hardware is"
+ },
+ {
+  "start": 734.639,
+  "duration": 3.841,
+  "text": "already everywhere for when they want to"
+ },
+ {
+  "start": 736.32,
+  "duration": 3.68,
+  "text": "scale. Whimo's approach works. They're"
+ },
+ {
+  "start": 738.48,
+  "duration": 3.359,
+  "text": "doing a million rides a month, and"
+ },
+ {
+  "start": 740.0,
+  "duration": 3.68,
+  "text": "nobody's arguing the technology isn't"
+ },
+ {
+  "start": 741.839,
+  "duration": 3.921,
+  "text": "impressive. But every Whimo vehicle"
+ },
+ {
+  "start": 743.68,
+  "duration": 3.76,
+  "text": "needs a custom sensor suite that costs"
+ },
+ {
+  "start": 745.76,
+  "duration": 3.04,
+  "text": "tens of thousands of dollars. They don't"
+ },
+ {
+  "start": 747.44,
+  "duration": 2.72,
+  "text": "build their own cars, so they're"
+ },
+ {
+  "start": 748.8,
+  "duration": 3.2,
+  "text": "dependent on partnerships. And"
+ },
+ {
+  "start": 750.16,
+  "duration": 3.76,
+  "text": "crucially, that sensor complexity"
+ },
+ {
+  "start": 752.0,
+  "duration": 4.079,
+  "text": "doesn't scale the way Tesla's approach"
+ },
+ {
+  "start": 753.92,
+  "duration": 4.56,
+  "text": "does. If Vision only works, then every"
+ },
+ {
+  "start": 756.079,
+  "duration": 4.801,
+  "text": "Tesla with hardware 4 already has the"
+ },
+ {
+  "start": 758.48,
+  "duration": 4.72,
+  "text": "capability. That's millions of vehicles"
+ },
+ {
+  "start": 760.88,
+  "duration": 4.079,
+  "text": "versus Whimo's hundreds or thousands."
+ },
+ {
+  "start": 763.2,
+  "duration": 4.4,
+  "text": "The technical debate about cameras"
+ },
+ {
+  "start": 764.959,
+  "duration": 5.12,
+  "text": "versus liar also misses a bigger point."
+ },
+ {
+  "start": 767.6,
+  "duration": 3.919,
+  "text": "The real question is who has the brain?"
+ },
+ {
+  "start": 770.079,
+  "duration": 3.841,
+  "text": "The massive neural nets, the training"
+ },
+ {
+  "start": 771.519,
+  "duration": 4.481,
+  "text": "infrastructure, the billions of miles of"
+ },
+ {
+  "start": 773.92,
+  "duration": 4.24,
+  "text": "real world data. Tesla's predicted to"
+ },
+ {
+  "start": 776.0,
+  "duration": 4.56,
+  "text": "get to 10 billion miles worth of"
+ },
+ {
+  "start": 778.16,
+  "duration": 5.04,
+  "text": "autonomous data by June this year."
+ },
+ {
+  "start": 780.56,
+  "duration": 5.36,
+  "text": "Tesla's FSC development is essentially a"
+ },
+ {
+  "start": 783.2,
+  "duration": 4.639,
+  "text": "software program going through data for"
+ },
+ {
+  "start": 785.92,
+  "duration": 3.52,
+  "text": "training, finding edge cases, and then"
+ },
+ {
+  "start": 787.839,
+  "duration": 3.841,
+  "text": "running simulations. And as the clip"
+ },
+ {
+  "start": 789.44,
+  "duration": 4.16,
+  "text": "from earlier shows, AI is making all of"
+ },
+ {
+  "start": 791.68,
+  "duration": 3.92,
+  "text": "that development faster. Better coding"
+ },
+ {
+  "start": 793.6,
+  "duration": 4.0,
+  "text": "agents means faster FSD improvement."
+ },
+ {
+  "start": 795.6,
+  "duration": 4.32,
+  "text": "These systems feed each other. The"
+ },
+ {
+  "start": 797.6,
+  "duration": 4.32,
+  "text": "analyst says it's anyone's market to"
+ },
+ {
+  "start": 799.92,
+  "duration": 3.919,
+  "text": "win. And I understand why she's hedging"
+ },
+ {
+  "start": 801.92,
+  "duration": 3.52,
+  "text": "that way. But the cost structure tells a"
+ },
+ {
+  "start": 803.839,
+  "duration": 4.0,
+  "text": "different story. If Tesla can roll out"
+ },
+ {
+  "start": 805.44,
+  "duration": 4.079,
+  "text": "unsupervised driving to its existing"
+ },
+ {
+  "start": 807.839,
+  "duration": 3.761,
+  "text": "fleet through a software update, the"
+ },
+ {
+  "start": 809.519,
+  "duration": 4.641,
+  "text": "unit economics are completely different"
+ },
+ {
+  "start": 811.6,
+  "duration": 4.479,
+  "text": "from building and deploying custom robo"
+ },
+ {
+  "start": 814.16,
+  "duration": 4.16,
+  "text": "taxi vehicles. The Model Y already"
+ },
+ {
+  "start": 816.079,
+  "duration": 3.681,
+  "text": "exists. The factories already run. the"
+ },
+ {
+  "start": 818.32,
+  "duration": 3.6,
+  "text": "customers already bought the car. The"
+ },
+ {
+  "start": 819.76,
+  "duration": 4.8,
+  "text": "marginal cost of turning a Tesla into an"
+ },
+ {
+  "start": 821.92,
+  "duration": 5.12,
+  "text": "autonomous vehicle is very low, maybe"
+ },
+ {
+  "start": 824.56,
+  "duration": 4.399,
+  "text": "even zero. It's just software. That's an"
+ },
+ {
+  "start": 827.04,
+  "duration": 3.599,
+  "text": "advantage that compounds over time in"
+ },
+ {
+  "start": 828.959,
+  "duration": 3.041,
+  "text": "ways that are hard for competitors to"
+ },
+ {
+  "start": 830.639,
+  "duration": 3.281,
+  "text": "match. Now, let's take a look at what"
+ },
+ {
+  "start": 832.0,
+  "duration": 4.24,
+  "text": "Jensen Wang said about what's coming for"
+ },
+ {
+  "start": 833.92,
+  "duration": 4.0,
+  "text": "AI in the near future. Pay attention"
+ },
+ {
+  "start": 836.24,
+  "duration": 3.12,
+  "text": "because this is huge."
+ },
+ {
+  "start": 837.92,
+  "duration": 3.039,
+  "text": ">> It's for sure now we're going to have a"
+ },
+ {
+  "start": 839.36,
+  "duration": 4.0,
+  "text": "very large 2026."
+ },
+ {
+  "start": 840.959,
+  "duration": 4.641,
+  "text": ">> You said that you had what a backlog, a"
+ },
+ {
+  "start": 843.36,
+  "duration": 3.599,
+  "text": "big backlog, $500 billion in backlog."
+ },
+ {
+  "start": 845.6,
+  "duration": 4.4,
+  "text": "Tell us about that. Where are you on"
+ },
+ {
+  "start": 846.959,
+  "duration": 4.721,
+  "text": "that? Well, since I said that a few"
+ },
+ {
+  "start": 850.0,
+  "duration": 3.76,
+  "text": "months ago, that backlog has gotten"
+ },
+ {
+  "start": 851.68,
+  "duration": 4.399,
+  "text": "bigger than that. And so, I think we're"
+ },
+ {
+  "start": 853.76,
+  "duration": 5.04,
+  "text": "see we're just seeing um you know, AI"
+ },
+ {
+  "start": 856.079,
+  "duration": 5.361,
+  "text": "has gone from uh these language models"
+ },
+ {
+  "start": 858.8,
+  "duration": 4.8,
+  "text": "to now going into health care, into drug"
+ },
+ {
+  "start": 861.44,
+  "duration": 3.759,
+  "text": "discovery, into manufacturing. This last"
+ },
+ {
+  "start": 863.6,
+  "duration": 4.16,
+  "text": "year, we made huge breakthroughs in this"
+ },
+ {
+  "start": 865.199,
+  "duration": 5.281,
+  "text": "area called physical AI where AI"
+ },
+ {
+  "start": 867.76,
+  "duration": 5.68,
+  "text": "understands the world. It understands"
+ },
+ {
+  "start": 870.48,
+  "duration": 5.2,
+  "text": "causality and the laws of physics and"
+ },
+ {
+  "start": 873.44,
+  "duration": 3.92,
+  "text": "you know you can use it for self-driving"
+ },
+ {
+  "start": 875.68,
+  "duration": 3.36,
+  "text": "cars and of course we're going to see"
+ },
+ {
+  "start": 877.36,
+  "duration": 3.52,
+  "text": "huge breakthroughs in self-driving cars."
+ },
+ {
+  "start": 879.04,
+  "duration": 3.44,
+  "text": "It's going to be all over robotic"
+ },
+ {
+  "start": 880.88,
+  "duration": 3.36,
+  "text": "systems of all kinds."
+ },
+ {
+  "start": 882.48,
+  "duration": 3.12,
+  "text": ">> Okay. So the rubling what is the most"
+ },
+ {
+  "start": 884.24,
+  "duration": 4.399,
+  "text": "advanced trip?"
+ },
+ {
+  "start": 885.6,
+  "duration": 6.4,
+  "text": ">> It's 10 times more energy efficient than"
+ },
+ {
+  "start": 888.639,
+  "duration": 5.521,
+  "text": "Blackwell. It's 10 times lower cost for"
+ },
+ {
+  "start": 892.0,
+  "duration": 4.32,
+  "text": "generating tokens than Blackwell. 10"
+ },
+ {
+  "start": 894.16,
+  "duration": 4.96,
+  "text": "times. And Blackwell was 10 times that"
+ },
+ {
+  "start": 896.32,
+  "duration": 5.199,
+  "text": "of Hopper. So every single year we're"
+ },
+ {
+  "start": 899.12,
+  "duration": 4.959,
+  "text": "driving up energy efficiency and we're"
+ },
+ {
+  "start": 901.519,
+  "duration": 5.521,
+  "text": "driving down the token costs. This way"
+ },
+ {
+  "start": 904.079,
+  "duration": 5.281,
+  "text": "AI can continue to be affordable, more"
+ },
+ {
+  "start": 907.04,
+  "duration": 3.68,
+  "text": "clever, more smart while being more"
+ },
+ {
+  "start": 909.36,
+  "duration": 3.36,
+  "text": "affordable for everybody to use."
+ },
+ {
+  "start": 910.72,
+  "duration": 4.08,
+  "text": ">> There's a debate on whether or not China"
+ },
+ {
+  "start": 912.72,
+  "duration": 3.76,
+  "text": "should actually be getting our chips."
+ },
+ {
+  "start": 914.8,
+  "duration": 4.479,
+  "text": "What's your take? You want to obviously"
+ },
+ {
+  "start": 916.48,
+  "duration": 4.4,
+  "text": "sell to that market, but are there risks"
+ },
+ {
+  "start": 919.279,
+  "duration": 4.56,
+  "text": "with regard to national security? First"
+ },
+ {
+  "start": 920.88,
+  "duration": 5.199,
+  "text": "of all, H200 now used by their military"
+ },
+ {
+  "start": 923.839,
+  "duration": 3.921,
+  "text": "because their military like our military"
+ },
+ {
+  "start": 926.079,
+  "duration": 4.241,
+  "text": "builds on our own chips and they build"
+ },
+ {
+  "start": 927.76,
+  "duration": 4.56,
+  "text": "plenty of great chips. Huawei and many"
+ },
+ {
+  "start": 930.32,
+  "duration": 3.92,
+  "text": "new startups, they've all gone public"
+ },
+ {
+  "start": 932.32,
+  "duration": 4.079,
+  "text": "this year. Hundreds of billions of"
+ },
+ {
+  "start": 934.24,
+  "duration": 3.92,
+  "text": "dollars of market value now in building"
+ },
+ {
+  "start": 936.399,
+  "duration": 4.161,
+  "text": "AI chips. So, they have lots of AI chips"
+ },
+ {
+  "start": 938.16,
+  "duration": 4.0,
+  "text": "for themselves. Um, with respect to"
+ },
+ {
+  "start": 940.56,
+  "duration": 4.56,
+  "text": "H200,"
+ },
+ {
+  "start": 942.16,
+  "duration": 5.359,
+  "text": "uh, we remember the AI stack is five"
+ },
+ {
+  "start": 945.12,
+  "duration": 4.48,
+  "text": "layers deep and we want to win the AI"
+ },
+ {
+  "start": 947.519,
+  "duration": 4.0,
+  "text": "race and we we need to win the AI race"
+ },
+ {
+  "start": 949.6,
+  "duration": 3.76,
+  "text": "at every single layer. We want to win"
+ },
+ {
+  "start": 951.519,
+  "duration": 3.841,
+  "text": "the energy layer. We want to win the"
+ },
+ {
+  "start": 953.36,
+  "duration": 3.68,
+  "text": "chip layer, the infrastructure layer,"
+ },
+ {
+  "start": 955.36,
+  "duration": 3.76,
+  "text": "the AI model layer and also the"
+ },
+ {
+  "start": 957.04,
+  "duration": 4.56,
+  "text": "application layer. President Trump wants"
+ },
+ {
+  "start": 959.12,
+  "duration": 5.36,
+  "text": "us to go win the marketplace, compete"
+ },
+ {
+  "start": 961.6,
+  "duration": 4.799,
+  "text": "around the world, bring home jobs,"
+ },
+ {
+  "start": 964.48,
+  "duration": 4.479,
+  "text": "create revenue for the United States,"
+ },
+ {
+  "start": 966.399,
+  "duration": 5.12,
+  "text": "and continue to lead the technology"
+ },
+ {
+  "start": 968.959,
+  "duration": 5.361,
+  "text": "around the world. We can't concede any"
+ },
+ {
+  "start": 971.519,
+  "duration": 5.281,
+  "text": "market. And so having the ability to"
+ },
+ {
+  "start": 974.32,
+  "duration": 5.439,
+  "text": "keep United States at the forefront with"
+ },
+ {
+  "start": 976.8,
+  "duration": 5.44,
+  "text": "Blackwell today and very soon Reuben,"
+ },
+ {
+  "start": 979.759,
+  "duration": 4.561,
+  "text": "but allowing allowing American chip"
+ },
+ {
+  "start": 982.24,
+  "duration": 3.839,
+  "text": "companies to compete around the world,"
+ },
+ {
+  "start": 984.32,
+  "duration": 3.519,
+  "text": "we have the benefit of having a"
+ },
+ {
+  "start": 986.079,
+  "duration": 3.041,
+  "text": "thoughtful and balanced strategy."
+ },
+ {
+  "start": 987.839,
+  "duration": 3.281,
+  "text": ">> I want to ask you about the question"
+ },
+ {
+  "start": 989.12,
+  "duration": 4.0,
+  "text": "that you hear all the time and that is"
+ },
+ {
+  "start": 991.12,
+  "duration": 5.92,
+  "text": "with all of this money being spent on"
+ },
+ {
+  "start": 993.12,
+  "duration": 4.56,
+  "text": "AI, are we inching toward bubble"
+ },
+ {
+  "start": 997.04,
+  "duration": 2.4,
+  "text": "territory?"
+ },
+ {
+  "start": 997.68,
+  "duration": 3.519,
+  "text": ">> Future R&D budget is going to drive"
+ },
+ {
+  "start": 999.44,
+  "duration": 3.36,
+  "text": "enormous amount of infrastructure. We're"
+ },
+ {
+  "start": 1001.199,
+  "duration": 3.921,
+  "text": "going to be, you know, it's very likely"
+ },
+ {
+  "start": 1002.8,
+  "duration": 4.479,
+  "text": "this is the largest infrastructure"
+ },
+ {
+  "start": 1005.12,
+  "duration": 4.639,
+  "text": "buildout in human history and over the"
+ },
+ {
+  "start": 1007.279,
+  "duration": 5.521,
+  "text": "course of the next 15 years. A lot of"
+ },
+ {
+  "start": 1009.759,
+  "duration": 5.121,
+  "text": "estimates come in at, you know, $85"
+ },
+ {
+  "start": 1012.8,
+  "duration": 3.2,
+  "text": "trillion. And so we're going to build a"
+ },
+ {
+  "start": 1014.88,
+  "duration": 3.36,
+  "text": "lot of infrastructure."
+ },
+ {
+  "start": 1016.0,
+  "duration": 4.72,
+  "text": ">> Ads are expensive and people don't trust"
+ },
+ {
+  "start": 1018.24,
+  "duration": 4.64,
+  "text": "them anymore, but they do trust YouTube."
+ },
+ {
+  "start": 1020.72,
+  "duration": 5.599,
+  "text": "That's why three of our clients now make"
+ },
+ {
+  "start": 1022.88,
+  "duration": 6.0,
+  "text": "$100,000 a month for their business from"
+ },
+ {
+  "start": 1026.319,
+  "duration": 4.401,
+  "text": "growing a YouTube channel. If you run a"
+ },
+ {
+  "start": 1028.88,
+  "duration": 4.559,
+  "text": "business, book a call with me and I'll"
+ },
+ {
+  "start": 1030.72,
+  "duration": 2.719,
+  "text": "help you map this"
+ }
+]

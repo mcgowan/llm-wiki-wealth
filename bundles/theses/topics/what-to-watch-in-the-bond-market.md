@@ -2,8 +2,9 @@
 type: Topic
 title: What to watch in the bond market
 description: Why "the bond market is calm" is the load-bearing signal in the
-  mid-2026 framework — what credit spreads, LQD, and CDS actually measure, the
-  specific dashboard to check, and why calm is not the same as safe.
+  2026 framework — what credit spreads, LQD, CDS, and the MOVE index actually
+  measure, the specific dashboard to check, the one time it fired (March 2026),
+  and why calm is not the same as safe.
 tags:
 - bond-market
 - credit-spreads
@@ -13,24 +14,28 @@ tags:
 status: stable
 generated:
   by: llm-wiki-skill/claude
-  at: '2026-08-15T02:40:00Z'
+  at: '2026-08-15T16:50:51Z'
 verified:
   by: llm-wiki-skill/claude
-  at: '2026-08-15T02:40:00Z'
+  at: '2026-08-15T16:50:51Z'
 sources:
 - id: fx-evolution-topics
   resource: ../fx-evolution/index.md
-  title: fx-evolution bundle (26 curated episodes, 2026-07-06 to 2026-08-13)
+  title: fx-evolution bundle (139 curated episodes, 2026-01-02 to 2026-08-13)
 ---
 
 # Overview
 
 "The bond market is calm" means the prices of corporate debt show no fear
-that companies will fail to pay their debts back. In the mid-2026 framework
-synthesized from FX Evolution's episodes, this single observation is the
-permission slip for staying invested: record margin debt, delinquencies, and
-AI-capex debt are treated as untradeable background noise until credit
-prices them.[^fx-evolution-topics]
+that companies will fail to pay their debts back. In the framework
+synthesized from FX Evolution's 2026 episodes, this single observation is
+the permission slip for staying invested: record margin debt, delinquencies,
+and AI-capex debt are treated as untradeable background noise until credit
+prices them. Across the full year the dashboard fired exactly once — March —
+and that was precisely the year's worst stretch. Every other scare (the
+silver crash, the KOSPI leverage flushes, the July semiconductor purge) came
+and went with credit asleep, and the indices ended each one at new
+highs.[^fx-evolution-topics]
 
 # Why bond investors are the tell
 
@@ -53,46 +58,103 @@ the most reliable early warnings of recessions and crashes.
 
 # The dashboard
 
-The specific checks that recur across the episodes:[^fx-evolution-topics]
+The specific checks that recur across the episodes, with their full-year
+behavior:[^fx-evolution-topics]
 
-- **High-yield ("junk") spreads** — flat through mid-August 2026; the
-  primary all-clear.
-- **LQD** (the large investment-grade corporate bond ETF) — only mildly
-  weak, though notably sold harder than junk in July, implying the "best"
-  corporates were being repriced riskier.
+- **High-yield ("junk") spreads** — the primary gate. IG spreads held under
+  100bp and junk never broke its "80 zone" from January until March; broke
+  down in March (first time in 6+ months, BofA HY spreads at new highs);
+  calm again from April through mid-August.
+- **LQD** (the large investment-grade corporate bond ETF) — firm most of the
+  year, but sold harder than junk in July–August. The channel reads that
+  inversion as the bond market downgrading specifically the "best"
+  AI-capex borrowers — Google's 100-year bond at 90 cents on the dollar,
+  its first negative free cash flow since 2004 — while leaving the broad
+  market alone.
 - **CDS** (credit default swaps — the cost of insuring a specific company's
-  debt) on Oracle and Nvidia — rising, flagged repeatedly, but read as
-  name-specific rather than systemic.
-- **JP Morgan's stock** as a proxy for the credit-creation machine — still
-  making higher highs and higher lows.
+  debt) on Oracle, Nvidia, and Meta — rising all year, flagged repeatedly,
+  but read as name-specific rather than systemic. Broadening beyond the AI
+  spenders is the stated contagion trigger.
+- **The MOVE index** (bond-market volatility) — a two-way instrument in the
+  framework: acceleration (above ~115 in late March) marks danger, and a
+  "crush" back down marks the bottom — the MOVE crush dated the March low
+  to about the 31st.
+- **JP Morgan's stock** as a proxy for the credit-creation machine — flagged
+  as "barely holding" in late February before financials became the worst
+  sector; recovered to rally on earnings through the July semi crash.
 
 The stated rule: none of the macro debt statistics become tradeable until
 this dashboard flashes, because widening spreads are when forced selling and
 funding stress actually begin.[^fx-evolution-topics]
 
+# The live test: March 2026
+
+The dashboard's one full activation came in March, and by the channel's
+account it worked in both directions. Junk bonds broke down for the first
+time in over six months, BofA high-yield spreads hit new highs, financials
+collapsed from a -7% sector to the worst in the market — ending the month
+with 0% of S&P financials above their 50-day average, XLF and XLK both under
+their 200-day for the first time since 2007 — and the MOVE index accelerated
+above 115 instead of being crushed. That flinch coincided exactly with the
+year's worst stretch: five straight down weeks, a negative-gamma cascade
+through the S&P's 6,800 and 6,500 levels, and over $3 trillion wiped off the
+Mag 7. Then the exit signal fired too: the MOVE crush at the end of March
+dated the bottom, ahead of the ceasefire V-recovery to new all-time
+highs.[^fx-evolution-topics]
+
+# The slow-motion warning: the Oracle CDS arc
+
+The year's clearest single credit story was Oracle's CDS, tracked from
+January onward as the AI-debt canary. Early widening was flagged in the
+first weeks of the year; by mid-February the CDS were near 160 as tech bond
+spreads traded wider than US high-grade for the first time ever; by March
+they had passed their 2009 GFC levels, with the stock ultimately down 59%;
+by late July they exceeded 210bp — a post-GFC high — with the stock -68%
+from its peak. Throughout, the channel treated it as confirmation that the
+bond market does care about AI-capex debt in particular — "the AI-debt
+canary if OpenAI can't pay" — while broad spreads stayed
+calm.[^fx-evolution-topics]
+
+# The rates backdrop
+
+The credit calm played out against a persistently hostile rates regime. The
+30-year Treasury yield went from flirting with a breakout in the spring to
+sustained closes above 5% (highs of 5.17–5.19%, the longest stretch above
+5% since 2007), with Treasury prices at 2004 lows. Under new Fed chair Warsh
+the dot plot was scrapped, three FOMC members dissented in favor of hikes,
+and futures at times priced hikes as the base case — the channel's framing:
+the bond market calling the new chair's bluff. Abroad, Japanese long yields
+broke above 4%, threatening the estimated $7 trillion carry trade, and
+USD/JPY ran to 160–164 before a joint BoJ–Bank of Korea intervention of
+roughly $59B knocked it back. The framework keeps rates and credit
+separate: high yields are a headwind the market has absorbed all year;
+widening spreads are the tripwire it hasn't.[^fx-evolution-topics]
+
 # The catch: calm is not safe
 
 Credit spreads were historically tight in early 2007 while subprime was
 already rotting; the bond market stayed serene until late, then repriced
-violently — a parallel the channel itself keeps drawing. And the mid-2026
-calm is not uniform: Oracle CDS at 2007–08 levels and Google's 100-year bond
-trading at 90 cents *are* the bond market caring, just about specific
-AI-debt names rather than the system. The framework's load-bearing
-assumption is that the specific stays specific until broad spreads confirm —
-and that the broad warning arrives early enough to act
-on.[^fx-evolution-topics]
+violently — a parallel the channel itself keeps drawing. And the 2026 calm
+was never uniform: Oracle CDS at post-GFC highs, LQD underperforming junk,
+and Google's century bond at 90 cents *are* the bond market caring, just
+about specific AI-debt names rather than the system. "Name-specific, not
+systemic" held all year — but that is also the framework's load-bearing
+assumption: that the specific stays specific until broad spreads confirm,
+and that the broad warning arrives early enough to act on. March showed the
+warning can arrive on time; it was also only one
+observation.[^fx-evolution-topics]
 
-[^fx-evolution-topics]: Synthesized from the 26 curated topics in the
-[fx-evolution bundle](../../fx-evolution/index.md), episodes dated 2026-07-06
+[^fx-evolution-topics]: Synthesized from the 139 curated topics in the
+[fx-evolution bundle](../../fx-evolution/index.md), episodes dated 2026-01-02
 through 2026-08-13.
 
 # Related topics
 
 - [The Debt-Fueled Bull (mid-2026)](/topics/debt-fueled-bull-mid-2026.md) — parent thesis — this topic unpacks the bond-market tripwire that framework leans on
+- [FX Evolution Scorecard 2026](/topics/fx-evolution-scorecard-2026.md) — sibling thesis — how reliable the dashboard's calls proved in practice
+- [This May Change 2026...](../../fx-evolution/topics/this-may-change-2026-luqHYB4QmiQ.md) — source episode — the January origin of the Oracle CDS story and the junk-spread complacency framing
+- [Wall Street Sets The Trap…](../../fx-evolution/topics/wall-street-sets-the-trap-ZpHf0XTeS74.md) — source episode — March's high-yield spread spike to new highs on the year's worst session
+- [Is The Worst Still To Come?](../../fx-evolution/topics/is-the-worst-still-to-come-6Q8yDs_tS8M.md) — source episode — the full March flinch: financials at 0% above their 50-day, MOVE accelerating instead of crushing
 - [Wall Street Wakes Up?](../../fx-evolution/topics/wall-street-wakes-up-S54ET3cg-kk.md) — source episode — names LQD as the key tell while the AI-spend trade reprices
 - [Wall Street Is Quietly Doing This...](../../fx-evolution/topics/wall-street-is-quietly-doing-this-o-o14RP-xYk.md) — source episode — the Oracle CDS and Google century-bond evidence of name-specific credit stress
-- [We Have Not Seen This Since 2004...](../../fx-evolution/topics/we-have-not-seen-this-since-2004-vT9zfL2mpMs.md) — source episode — Treasuries at 2004 lows as the rates backdrop to the credit calm
-- [Are THE WORLDS DEBT Markets Breaking?](../../fx-evolution/topics/are-the-worlds-debt-markets-breaking-SrYITC5quRY.md) — shared-mechanism — AI-stocks-vs-junk-bond divergence is the thesis dashboard signal
-- [The Worlds Biggest Debt Markets Are Breaking…](../../fx-evolution/topics/the-worlds-biggest-debt-markets-are-breaking-H1oEUsYpzvU.md) — shared-mechanism — credit spreads and junk bonds as the systemic tripwire
-- [This Is Getting Out Of Control…](../../fx-evolution/topics/this-is-getting-out-of-control-Mxo0_ozEbVc.md) — shared-mechanism — the bond market as the framework's load-bearing signal
-- [Wall Street Sets The Trap…](../../fx-evolution/topics/wall-street-sets-the-trap-ZpHf0XTeS74.md) — shared-mechanism — high-yield spread spikes as the framework's load-bearing risk signal
+- [We Have Not Seen This Since 2004...](../../fx-evolution/topics/we-have-not-seen-this-since-2004-vT9zfL2mpMs.md) — source episode — Treasuries at 2004 lows and the BoJ–Korea intervention as the rates backdrop to the credit calm

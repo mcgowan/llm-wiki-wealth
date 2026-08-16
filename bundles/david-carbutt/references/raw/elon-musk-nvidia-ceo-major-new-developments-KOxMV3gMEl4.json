@@ -1,0 +1,2227 @@
+[
+ {
+  "start": 0.0,
+  "duration": 5.28,
+  "text": "We'll be launching with SpaceX orbital"
+ },
+ {
+  "start": 2.56,
+  "duration": 3.72,
+  "text": "data centers at the 100 to 200 gigawatt"
+ },
+ {
+  "start": 5.28,
+  "duration": 2.36,
+  "text": "per year level."
+ },
+ {
+  "start": 6.28,
+  "duration": 2.84,
+  "text": ">> If we were to launch these [music] data"
+ },
+ {
+  "start": 7.64,
+  "duration": 2.84,
+  "text": "centers into space, we would be able to"
+ },
+ {
+  "start": 9.12,
+  "duration": 4.4,
+  "text": "use these solar panels."
+ },
+ {
+  "start": 10.48,
+  "duration": 5.72,
+  "text": ">> The cost-effectiveness of AI in space"
+ },
+ {
+  "start": 13.52,
+  "duration": 4.36,
+  "text": "will be overwhelmingly better than AI on"
+ },
+ {
+  "start": 16.2,
+  "duration": 3.84,
+  "text": "the ground. I'd say not more than 5"
+ },
+ {
+  "start": 17.88,
+  "duration": 4.92,
+  "text": "years from now."
+ },
+ {
+  "start": 20.04,
+  "duration": 5.28,
+  "text": "The AI race has a problem, and it's not"
+ },
+ {
+  "start": 22.8,
+  "duration": 4.4,
+  "text": "about who writes the best model, it's"
+ },
+ {
+  "start": 25.32,
+  "duration": 4.44,
+  "text": "about whether there's enough power to"
+ },
+ {
+  "start": 27.2,
+  "duration": 4.84,
+  "text": "run them. US data centers are going to"
+ },
+ {
+  "start": 29.76,
+  "duration": 5.04,
+  "text": "need something like four to five times"
+ },
+ {
+  "start": 32.04,
+  "duration": 5.48,
+  "text": "more electricity within a decade, and"
+ },
+ {
+  "start": 34.8,
+  "duration": 4.48,
+  "text": "the grid can't keep up. I want to walk"
+ },
+ {
+  "start": 37.52,
+  "duration": 4.16,
+  "text": "you through who actually controls the"
+ },
+ {
+  "start": 39.28,
+  "duration": 5.16,
+  "text": "answer to that problem, starting with"
+ },
+ {
+  "start": 41.68,
+  "duration": 5.52,
+  "text": "the physics of why it exists, moving"
+ },
+ {
+  "start": 44.44,
+  "duration": 5.4,
+  "text": "through what Jensen Huang and Elon Musk"
+ },
+ {
+  "start": 47.2,
+  "duration": 5.04,
+  "text": "are each building, and ending with what"
+ },
+ {
+  "start": 49.84,
+  "duration": 5.92,
+  "text": "it means for who actually wins the AI"
+ },
+ {
+  "start": 52.24,
+  "duration": 6.16,
+  "text": "era. The IEA, the International Energy"
+ },
+ {
+  "start": 55.76,
+  "duration": 6.48,
+  "text": "Agency, projects global data center"
+ },
+ {
+  "start": 58.4,
+  "duration": 7.84,
+  "text": "electricity consumption at roughly 945"
+ },
+ {
+  "start": 62.24,
+  "duration": 6.08,
+  "text": "terawatt hours by 2030, which is up from"
+ },
+ {
+  "start": 66.24,
+  "duration": 4.88,
+  "text": "about 415"
+ },
+ {
+  "start": 68.32,
+  "duration": 6.52,
+  "text": "in 2024. That's more than a doubling in"
+ },
+ {
+  "start": 71.12,
+  "duration": 6.52,
+  "text": "6 years, driven heavily by AI, and that"
+ },
+ {
+  "start": 74.84,
+  "duration": 5.36,
+  "text": "curve is steepening. If you were Nvidia"
+ },
+ {
+  "start": 77.64,
+  "duration": 4.96,
+  "text": "CEO Jensen Huang, and you knew that your"
+ },
+ {
+  "start": 80.2,
+  "duration": 4.48,
+  "text": "chips, the exact chips that every AI"
+ },
+ {
+  "start": 82.6,
+  "duration": 3.8,
+  "text": "company on Earth is depending on,"
+ },
+ {
+  "start": 84.68,
+  "duration": 4.96,
+  "text": "require a power infrastructure that"
+ },
+ {
+  "start": 86.4,
+  "duration": 5.2,
+  "text": "doesn't exist yet at the required scale,"
+ },
+ {
+  "start": 89.64,
+  "duration": 4.52,
+  "text": "what would you do? And if you were Elon"
+ },
+ {
+  "start": 91.6,
+  "duration": 4.08,
+  "text": "Musk, and you saw the same trajectory,"
+ },
+ {
+  "start": 94.16,
+  "duration": 3.72,
+  "text": "and you happen to own one of the most"
+ },
+ {
+  "start": 95.68,
+  "duration": 4.08,
+  "text": "advanced grid-scale battery and solar"
+ },
+ {
+  "start": 97.88,
+  "duration": 3.68,
+  "text": "businesses in the world, and you happen"
+ },
+ {
+  "start": 99.76,
+  "duration": 4.04,
+  "text": "to own the rocket company best"
+ },
+ {
+  "start": 101.56,
+  "duration": 4.44,
+  "text": "positioned for massive orbital"
+ },
+ {
+  "start": 103.8,
+  "duration": 4.48,
+  "text": "infrastructure at scale, what would you"
+ },
+ {
+  "start": 106.0,
+  "duration": 5.0,
+  "text": "do? Both of them are doing the same"
+ },
+ {
+  "start": 108.28,
+  "duration": 4.92,
+  "text": "thing. The conventional read on Nvidia"
+ },
+ {
+  "start": 111.0,
+  "duration": 4.68,
+  "text": "is that Jensen Huang is playing a chip"
+ },
+ {
+  "start": 113.2,
+  "duration": 5.64,
+  "text": "monopoly. Nvidia commands roughly 80 to"
+ },
+ {
+  "start": 115.68,
+  "duration": 4.84,
+  "text": "90% of the AI accelerator market overall"
+ },
+ {
+  "start": 118.84,
+  "duration": 4.72,
+  "text": "with its share in pure training"
+ },
+ {
+  "start": 120.52,
+  "duration": 5.88,
+  "text": "workloads estimated to be above 90% by"
+ },
+ {
+  "start": 123.56,
+  "duration": 4.76,
+  "text": "most analysts. The H100s and their"
+ },
+ {
+  "start": 126.4,
+  "duration": 4.32,
+  "text": "Blackwells are the dominant compute"
+ },
+ {
+  "start": 128.32,
+  "duration": 4.92,
+  "text": "substrate for every major AI model being"
+ },
+ {
+  "start": 130.72,
+  "duration": 6.04,
+  "text": "built. Meta's Llama, Google's Gemini,"
+ },
+ {
+  "start": 133.24,
+  "duration": 6.2,
+  "text": "XAI's Grok, every serious AI lab runs on"
+ },
+ {
+  "start": 136.76,
+  "duration": 5.64,
+  "text": "Nvidia silicon. So basically, Jensen"
+ },
+ {
+  "start": 139.44,
+  "duration": 5.8,
+  "text": "wins because Nvidia makes chips and AI"
+ },
+ {
+  "start": 142.4,
+  "duration": 5.24,
+  "text": "companies need chips. So Nvidia collects"
+ },
+ {
+  "start": 145.24,
+  "duration": 4.48,
+  "text": "the dollars forever. That story is"
+ },
+ {
+  "start": 147.64,
+  "duration": 4.28,
+  "text": "partly right. Chips matter, they're very"
+ },
+ {
+  "start": 149.72,
+  "duration": 4.0,
+  "text": "important, but Jensen is not a"
+ },
+ {
+  "start": 151.92,
+  "duration": 4.96,
+  "text": "one-dimensional thinker. He's been"
+ },
+ {
+  "start": 153.72,
+  "duration": 5.68,
+  "text": "watching compute curves since the 1990s."
+ },
+ {
+  "start": 156.88,
+  "duration": 4.56,
+  "text": "He knows that no one single input"
+ },
+ {
+  "start": 159.4,
+  "duration": 5.24,
+  "text": "constraint dominates forever. The"
+ },
+ {
+  "start": 161.44,
+  "duration": 4.76,
+  "text": "constraints shift and right now it's"
+ },
+ {
+  "start": 164.64,
+  "duration": 4.48,
+  "text": "shifting. The number that changes how"
+ },
+ {
+  "start": 166.2,
+  "duration": 5.6,
+  "text": "you think about everything else is US"
+ },
+ {
+  "start": 169.12,
+  "duration": 6.12,
+  "text": "data centers have around 25 gigawatts of"
+ },
+ {
+  "start": 171.8,
+  "duration": 6.72,
+  "text": "operating capacity in 2024. By 2030 to"
+ },
+ {
+  "start": 175.24,
+  "duration": 6.16,
+  "text": "2035, projections range that they'll be"
+ },
+ {
+  "start": 178.52,
+  "duration": 6.12,
+  "text": "at somewhere between 65 gigawatts to"
+ },
+ {
+  "start": 181.4,
+  "duration": 6.28,
+  "text": "over 100 gigawatts in additional demand"
+ },
+ {
+  "start": 184.64,
+  "duration": 6.68,
+  "text": "with aggressive forecasts reaching 100"
+ },
+ {
+  "start": 187.68,
+  "duration": 6.88,
+  "text": "to 123 plus gigawatts in total. That's"
+ },
+ {
+  "start": 191.32,
+  "duration": 5.04,
+  "text": "roughly a fivefold increase in a decade"
+ },
+ {
+  "start": 194.56,
+  "duration": 4.2,
+  "text": "in an industry where building new"
+ },
+ {
+  "start": 196.36,
+  "duration": 5.44,
+  "text": "generation capacity typically takes five"
+ },
+ {
+  "start": 198.76,
+  "duration": 6.28,
+  "text": "to 10 years per project. So, what does"
+ },
+ {
+  "start": 201.8,
+  "duration": 5.36,
+  "text": "100 gigawatts mean? A standard nuclear"
+ },
+ {
+  "start": 205.04,
+  "duration": 4.6,
+  "text": "reactor produces something like 1"
+ },
+ {
+  "start": 207.16,
+  "duration": 4.44,
+  "text": "gigawatt. So getting to 100 gigawatts of"
+ },
+ {
+  "start": 209.64,
+  "duration": 5.2,
+  "text": "new data center capacity would require"
+ },
+ {
+  "start": 211.6,
+  "duration": 6.2,
+  "text": "building in net terms something like 75"
+ },
+ {
+  "start": 214.84,
+  "duration": 5.48,
+  "text": "to 100 new gigawatts of dedicated power"
+ },
+ {
+  "start": 217.8,
+  "duration": 6.36,
+  "text": "generation, more than the entire current"
+ },
+ {
+  "start": 220.32,
+  "duration": 6.36,
+  "text": "output of the US nuclear fleet. The grid"
+ },
+ {
+  "start": 224.16,
+  "duration": 5.0,
+  "text": "cannot respond that fast. More chips"
+ },
+ {
+  "start": 226.68,
+  "duration": 4.48,
+  "text": "don't help if there's no power to run"
+ },
+ {
+  "start": 229.16,
+  "duration": 4.16,
+  "text": "them. So the interesting bit is what"
+ },
+ {
+  "start": 231.16,
+  "duration": 5.04,
+  "text": "happens when you look at who's actually"
+ },
+ {
+  "start": 233.32,
+  "duration": 5.0,
+  "text": "positioned to bridge that gap and why"
+ },
+ {
+  "start": 236.2,
+  "duration": 4.0,
+  "text": "one of the most underappreciated"
+ },
+ {
+  "start": 238.32,
+  "duration": 5.04,
+  "text": "businesses in tech might be sitting"
+ },
+ {
+  "start": 240.2,
+  "duration": 5.16,
+  "text": "right at the center of it. But first,"
+ },
+ {
+  "start": 243.36,
+  "duration": 4.12,
+  "text": "the same dynamic that's playing out in"
+ },
+ {
+  "start": 245.36,
+  "duration": 3.72,
+  "text": "the AI infrastructure race, where the"
+ },
+ {
+  "start": 247.48,
+  "duration": 4.4,
+  "text": "companies that control the physical"
+ },
+ {
+  "start": 249.08,
+  "duration": 5.0,
+  "text": "layer end up capturing more value than"
+ },
+ {
+  "start": 251.88,
+  "duration": 4.56,
+  "text": "the ones just using it, plays out in"
+ },
+ {
+  "start": 254.08,
+  "duration": 4.56,
+  "text": "business, too. YouTube is one of those"
+ },
+ {
+  "start": 256.44,
+  "duration": 4.24,
+  "text": "underused channels. Most businesses"
+ },
+ {
+  "start": 258.64,
+  "duration": 4.12,
+  "text": "aren't on it, and the ones that are"
+ },
+ {
+  "start": 260.68,
+  "duration": 4.44,
+  "text": "often treated like a blog nobody's"
+ },
+ {
+  "start": 262.76,
+  "duration": 4.08,
+  "text": "reading. My team at DC social media"
+ },
+ {
+  "start": 265.12,
+  "duration": 4.2,
+  "text": "builds and runs YouTube channels for"
+ },
+ {
+  "start": 266.84,
+  "duration": 4.44,
+  "text": "businesses end to end, the strategy, the"
+ },
+ {
+  "start": 269.32,
+  "duration": 3.76,
+  "text": "content, the whole operation, so you're"
+ },
+ {
+  "start": 271.28,
+  "duration": 3.76,
+  "text": "actually building an audience that earns"
+ },
+ {
+  "start": 273.08,
+  "duration": 3.68,
+  "text": "your business money over time. If that's"
+ },
+ {
+  "start": 275.04,
+  "duration": 3.64,
+  "text": "something worth looking into for your"
+ },
+ {
+  "start": 276.76,
+  "duration": 3.96,
+  "text": "business, the link's in the description"
+ },
+ {
+  "start": 278.68,
+  "duration": 4.32,
+  "text": "below for you to check it out. Right,"
+ },
+ {
+  "start": 280.72,
+  "duration": 4.56,
+  "text": "back to the power gap and the first"
+ },
+ {
+  "start": 283.0,
+  "duration": 4.72,
+  "text": "serious answer to it. The conventional"
+ },
+ {
+  "start": 285.28,
+  "duration": 4.48,
+  "text": "energy answer is renewables. Build more"
+ },
+ {
+  "start": 287.72,
+  "duration": 4.76,
+  "text": "solar, build more wind, connect it all"
+ },
+ {
+  "start": 289.76,
+  "duration": 4.6,
+  "text": "to the grid. That's wrong, but solar and"
+ },
+ {
+  "start": 292.48,
+  "duration": 4.56,
+  "text": "wind are intermittent. The sun doesn't"
+ },
+ {
+  "start": 294.36,
+  "duration": 5.0,
+  "text": "shine at peak data center demand. The"
+ },
+ {
+  "start": 297.04,
+  "duration": 4.16,
+  "text": "wind doesn't blow on schedule. AI"
+ },
+ {
+  "start": 299.36,
+  "duration": 3.88,
+  "text": "inference, the process of running a"
+ },
+ {
+  "start": 301.2,
+  "duration": 4.88,
+  "text": "model to answer a question, doesn't"
+ },
+ {
+  "start": 303.24,
+  "duration": 5.679,
+  "text": "pause during cloudy days. Data centers"
+ },
+ {
+  "start": 306.08,
+  "duration": 5.48,
+  "text": "need what's called base load power,"
+ },
+ {
+  "start": 308.919,
+  "duration": 5.041,
+  "text": "which is reliable, continuous, on-demand"
+ },
+ {
+  "start": 311.56,
+  "duration": 4.8,
+  "text": "electricity 24 hours a day. The"
+ },
+ {
+  "start": 313.96,
+  "duration": 4.88,
+  "text": "traditional solution to intermittency is"
+ },
+ {
+  "start": 316.36,
+  "duration": 4.6,
+  "text": "natural gas peakers, gas turbines that"
+ },
+ {
+  "start": 318.84,
+  "duration": 4.88,
+  "text": "spin up when renewables dip. They're"
+ },
+ {
+  "start": 320.96,
+  "duration": 4.84,
+  "text": "slow, expensive, carbon emitting, and"
+ },
+ {
+  "start": 323.72,
+  "duration": 4.6,
+  "text": "dependent on gas supply chains with"
+ },
+ {
+  "start": 325.8,
+  "duration": 4.6,
+  "text": "their own geopolitical volatility, so"
+ },
+ {
+  "start": 328.32,
+  "duration": 4.32,
+  "text": "not a clean answer, and not one that"
+ },
+ {
+  "start": 330.4,
+  "duration": 4.96,
+  "text": "scales at the speed the demand curve"
+ },
+ {
+  "start": 332.64,
+  "duration": 4.44,
+  "text": "requires. Nuclear is the other option,"
+ },
+ {
+  "start": 335.36,
+  "duration": 4.52,
+  "text": "and there's genuine movement there."
+ },
+ {
+  "start": 337.08,
+  "duration": 4.8,
+  "text": "Constellation Energy, Nuscale, and"
+ },
+ {
+  "start": 339.88,
+  "duration": 3.96,
+  "text": "others are pursuing small modular"
+ },
+ {
+  "start": 341.88,
+  "duration": 4.4,
+  "text": "reactors specifically for data center"
+ },
+ {
+  "start": 343.84,
+  "duration": 5.2,
+  "text": "colocation. Microsoft signed a deal to"
+ },
+ {
+  "start": 346.28,
+  "duration": 5.16,
+  "text": "restart Three Mile Island to feed its AI"
+ },
+ {
+  "start": 349.04,
+  "duration": 5.12,
+  "text": "data center power appetite, but nuclear"
+ },
+ {
+  "start": 351.44,
+  "duration": 5.52,
+  "text": "timelines are long. Permitting a loan it"
+ },
+ {
+  "start": 354.16,
+  "duration": 5.4,
+  "text": "takes years. The AI compute demand curve"
+ },
+ {
+  "start": 356.96,
+  "duration": 4.88,
+  "text": "is not waiting that long. So, basically,"
+ },
+ {
+  "start": 359.56,
+  "duration": 4.72,
+  "text": "there's a gap. The demand is here, the"
+ },
+ {
+  "start": 361.84,
+  "duration": 5.36,
+  "text": "supply can't catch up. Whichever company"
+ },
+ {
+  "start": 364.28,
+  "duration": 5.4,
+  "text": "bridges that gap at scale, reliably,"
+ },
+ {
+  "start": 367.2,
+  "duration": 5.12,
+  "text": "fast deployable, software controlled"
+ },
+ {
+  "start": 369.68,
+  "duration": 5.52,
+  "text": "power to data centers, steps into a role"
+ },
+ {
+  "start": 372.32,
+  "duration": 4.52,
+  "text": "no utility company in history has ever"
+ },
+ {
+  "start": 375.2,
+  "duration": 3.719,
+  "text": "played. This is the part where Tesla"
+ },
+ {
+  "start": 376.84,
+  "duration": 3.68,
+  "text": "Energy enters the conversation. When"
+ },
+ {
+  "start": 378.919,
+  "duration": 4.321,
+  "text": "most people think about Tesla, they"
+ },
+ {
+  "start": 380.52,
+  "duration": 5.32,
+  "text": "think about cars. Even savvy investors"
+ },
+ {
+  "start": 383.24,
+  "duration": 5.0,
+  "text": "tend to discount the energy side. Tesla"
+ },
+ {
+  "start": 385.84,
+  "duration": 4.48,
+  "text": "makes the Megapack, a grid-scale battery"
+ },
+ {
+  "start": 388.24,
+  "duration": 4.88,
+  "text": "storage system, with its latest"
+ },
+ {
+  "start": 390.32,
+  "duration": 6.12,
+  "text": "generation, the Megapack 3, storing"
+ },
+ {
+  "start": 393.12,
+  "duration": 6.16,
+  "text": "approximately 5 MWh of energy per unit."
+ },
+ {
+  "start": 396.44,
+  "duration": 4.96,
+  "text": "They are 18-wheeler sized modules"
+ },
+ {
+  "start": 399.28,
+  "duration": 4.32,
+  "text": "deployed at power substations and data"
+ },
+ {
+  "start": 401.4,
+  "duration": 4.96,
+  "text": "centers to smooth out supply-demand"
+ },
+ {
+  "start": 403.6,
+  "duration": 5.16,
+  "text": "imbalances. A single large installation"
+ },
+ {
+  "start": 406.36,
+  "duration": 4.24,
+  "text": "might be hundreds of Megapacks, storing"
+ },
+ {
+  "start": 408.76,
+  "duration": 4.159,
+  "text": "enough energy to buffer a data center"
+ },
+ {
+  "start": 410.6,
+  "duration": 4.16,
+  "text": "through hours of grid instability,"
+ },
+ {
+  "start": 412.919,
+  "duration": 4.321,
+  "text": "allowing operators to charge during"
+ },
+ {
+  "start": 414.76,
+  "duration": 5.44,
+  "text": "off-peak hours, and discharge during"
+ },
+ {
+  "start": 417.24,
+  "duration": 5.08,
+  "text": "peak demand. That flattens the curve and"
+ },
+ {
+  "start": 420.2,
+  "duration": 4.8,
+  "text": "prevents brownouts. The product, though,"
+ },
+ {
+  "start": 422.32,
+  "duration": 4.76,
+  "text": "isn't just hardware, it's real-time"
+ },
+ {
+  "start": 425.0,
+  "duration": 4.36,
+  "text": "energy management software. Tesla's"
+ },
+ {
+  "start": 427.08,
+  "duration": 4.839,
+  "text": "energy stack can predict grid demand,"
+ },
+ {
+  "start": 429.36,
+  "duration": 4.559,
+  "text": "position battery capacity in advance,"
+ },
+ {
+  "start": 431.919,
+  "duration": 4.441,
+  "text": "and dynamically respond to grid stress"
+ },
+ {
+  "start": 433.919,
+  "duration": 4.761,
+  "text": "events, even without human interaction."
+ },
+ {
+  "start": 436.36,
+  "duration": 5.08,
+  "text": "It's active grid management. For a data"
+ },
+ {
+  "start": 438.68,
+  "duration": 5.4,
+  "text": "center operator trying to sustain 24/7"
+ },
+ {
+  "start": 441.44,
+  "duration": 5.36,
+  "text": "AI inference, that matters more than the"
+ },
+ {
+  "start": 444.08,
+  "duration": 4.8,
+  "text": "hardware spec. You can't afford even 30"
+ },
+ {
+  "start": 446.8,
+  "duration": 3.92,
+  "text": "seconds of downtime when a model is"
+ },
+ {
+  "start": 448.88,
+  "duration": 3.92,
+  "text": "processing queries for millions of"
+ },
+ {
+  "start": 450.72,
+  "duration": 4.6,
+  "text": "users. You can't afford a brownout that"
+ },
+ {
+  "start": 452.8,
+  "duration": 4.32,
+  "text": "corrupts a training run. Tesla's system"
+ },
+ {
+  "start": 455.32,
+  "duration": 4.32,
+  "text": "guarantees delivery windows,"
+ },
+ {
+  "start": 457.12,
+  "duration": 4.76,
+  "text": "pre-positions capacity, and integrates"
+ },
+ {
+  "start": 459.64,
+  "duration": 4.36,
+  "text": "with the broader grid as a buffer layer"
+ },
+ {
+  "start": 461.88,
+  "duration": 5.0,
+  "text": "that absorbs shock before they reach the"
+ },
+ {
+  "start": 464.0,
+  "duration": 5.64,
+  "text": "data center. This is visible in Nvidia's"
+ },
+ {
+  "start": 466.88,
+  "duration": 5.4,
+  "text": "October 2025 announcement, which listed"
+ },
+ {
+  "start": 469.64,
+  "duration": 5.08,
+  "text": "Tesla among roughly 10 energy, power,"
+ },
+ {
+  "start": 472.28,
+  "duration": 4.72,
+  "text": "and cooling partners contributing to its"
+ },
+ {
+  "start": 474.72,
+  "duration": 5.12,
+  "text": "gigawatt-scale AI factory buildout. The"
+ },
+ {
+  "start": 477.0,
+  "duration": 4.76,
+  "text": "angle was power, cooling, and energy"
+ },
+ {
+  "start": 479.84,
+  "duration": 4.32,
+  "text": "equipment, but what they were describing"
+ },
+ {
+  "start": 481.76,
+  "duration": 4.4,
+  "text": "is Tesla becoming a co-operator of the"
+ },
+ {
+  "start": 484.16,
+  "duration": 5.0,
+  "text": "grid that their data centers sit on."
+ },
+ {
+  "start": 486.16,
+  "duration": 4.96,
+  "text": "Gigawatt-scale AI factories, as Nvidia"
+ },
+ {
+  "start": 489.16,
+  "duration": 4.44,
+  "text": "described them, that dynamically"
+ },
+ {
+  "start": 491.12,
+  "duration": 4.28,
+  "text": "interact with utility networks. Tesla's"
+ },
+ {
+  "start": 493.6,
+  "duration": 4.56,
+  "text": "software layer becomes the nervous"
+ },
+ {
+  "start": 495.4,
+  "duration": 5.04,
+  "text": "system of AI power supply. Nvidia is"
+ },
+ {
+  "start": 498.16,
+  "duration": 4.52,
+  "text": "also working with Constellation Energy,"
+ },
+ {
+  "start": 500.44,
+  "duration": 5.28,
+  "text": "NextEra, AES, and multiple other"
+ },
+ {
+  "start": 502.68,
+  "duration": 5.36,
+  "text": "players. Tesla is not operating in a"
+ },
+ {
+  "start": 505.72,
+  "duration": 4.4,
+  "text": "vacuum. Traditional utilities aren't"
+ },
+ {
+  "start": 508.04,
+  "duration": 4.559,
+  "text": "standing still. They're racing to sign"
+ },
+ {
+  "start": 510.12,
+  "duration": 4.56,
+  "text": "long-term power purchase agreements with"
+ },
+ {
+  "start": 512.599,
+  "duration": 3.56,
+  "text": "hyperscalers. You could argue Tesla"
+ },
+ {
+  "start": 514.68,
+  "duration": 3.56,
+  "text": "Energy is just one of many"
+ },
+ {
+  "start": 516.159,
+  "duration": 4.241,
+  "text": "infrastructure suppliers, and the power"
+ },
+ {
+  "start": 518.24,
+  "duration": 4.679,
+  "text": "bottleneck gets solved by a coalition of"
+ },
+ {
+  "start": 520.4,
+  "duration": 4.72,
+  "text": "utilities, nuclear developers, and"
+ },
+ {
+  "start": 522.919,
+  "duration": 4.641,
+  "text": "renewable players, none of them who need"
+ },
+ {
+  "start": 525.12,
+  "duration": 4.2,
+  "text": "Tesla specifically. Nvidia's loyalty is"
+ },
+ {
+  "start": 527.56,
+  "duration": 4.48,
+  "text": "to whoever has the cheapest reliable"
+ },
+ {
+  "start": 529.32,
+  "duration": 4.96,
+  "text": "kilowatt-hour, and that might be NextEra"
+ },
+ {
+  "start": 532.04,
+  "duration": 4.48,
+  "text": "or a nuclear plant in Pennsylvania just"
+ },
+ {
+  "start": 534.28,
+  "duration": 5.84,
+  "text": "as easily as Megapacks. That's a fair"
+ },
+ {
+  "start": 536.52,
+  "duration": 5.72,
+  "text": "argument. Scale and speed change, but"
+ },
+ {
+  "start": 540.12,
+  "duration": 4.4,
+  "text": "Tesla can deploy Megapack installations"
+ },
+ {
+  "start": 542.24,
+  "duration": 4.8,
+  "text": "in months. Every other solution,"
+ },
+ {
+  "start": 544.52,
+  "duration": 5.72,
+  "text": "nuclear, gas turbines, new transmission"
+ },
+ {
+  "start": 547.04,
+  "duration": 5.24,
+  "text": "lines, operate on timelines of five and"
+ },
+ {
+  "start": 550.24,
+  "duration": 4.08,
+  "text": "sometimes up to 10 years or more. When"
+ },
+ {
+  "start": 552.28,
+  "duration": 4.88,
+  "text": "demand is already here and growing"
+ },
+ {
+  "start": 554.32,
+  "duration": 4.76,
+  "text": "roughly 16% annually, the only viable"
+ },
+ {
+  "start": 557.16,
+  "duration": 4.2,
+  "text": "near-term answer is modular,"
+ },
+ {
+  "start": 559.08,
+  "duration": 4.44,
+  "text": "fast-deployable battery storage plus"
+ },
+ {
+  "start": 561.36,
+  "duration": 4.56,
+  "text": "software. Tesla has significant"
+ },
+ {
+  "start": 563.52,
+  "duration": 4.76,
+  "text": "manufacturing depth and deployment speed"
+ },
+ {
+  "start": 565.92,
+  "duration": 4.6,
+  "text": "for modular battery storage paired with"
+ },
+ {
+  "start": 568.28,
+  "duration": 4.88,
+  "text": "advanced software. The race isn't about"
+ },
+ {
+  "start": 570.52,
+  "duration": 5.319,
+  "text": "who has the best long-run solution. It's"
+ },
+ {
+  "start": 573.16,
+  "duration": 5.96,
+  "text": "about who keeps the lights on in 2026,"
+ },
+ {
+  "start": 575.839,
+  "duration": 5.401,
+  "text": "2027, and 2028 while the longer run"
+ },
+ {
+  "start": 579.12,
+  "duration": 4.0,
+  "text": "solutions get built. In a moment, I want"
+ },
+ {
+  "start": 581.24,
+  "duration": 4.2,
+  "text": "to get into the second leg of this, the"
+ },
+ {
+  "start": 583.12,
+  "duration": 3.76,
+  "text": "more speculative part, which is frankly"
+ },
+ {
+  "start": 585.44,
+  "duration": 3.8,
+  "text": "the more interesting part, and it's"
+ },
+ {
+  "start": 586.88,
+  "duration": 4.84,
+  "text": "about what Elon is building in space."
+ },
+ {
+  "start": 589.24,
+  "duration": 4.8,
+  "text": "But first, if any of this is clicking"
+ },
+ {
+  "start": 591.72,
+  "duration": 5.04,
+  "text": "for you, the hardware layers, the supply"
+ },
+ {
+  "start": 594.04,
+  "duration": 5.04,
+  "text": "chain logic, who the key players are,"
+ },
+ {
+  "start": 596.76,
+  "duration": 3.92,
+  "text": "and why, that's basically what my course"
+ },
+ {
+  "start": 599.08,
+  "duration": 3.92,
+  "text": "is designed to give you the full picture"
+ },
+ {
+  "start": 600.68,
+  "duration": 4.56,
+  "text": "on. It's called the AI landscape, a"
+ },
+ {
+  "start": 603.0,
+  "duration": 4.6,
+  "text": "clear guide to key players, and I built"
+ },
+ {
+  "start": 605.24,
+  "duration": 4.84,
+  "text": "it to take someone feels totally lost in"
+ },
+ {
+  "start": 607.6,
+  "duration": 4.4,
+  "text": "AI news and give them an actual mental"
+ },
+ {
+  "start": 610.08,
+  "duration": 4.04,
+  "text": "model for how this whole thing fits"
+ },
+ {
+  "start": 612.0,
+  "duration": 4.28,
+  "text": "together. We go through everything,"
+ },
+ {
+  "start": 614.12,
+  "duration": 3.96,
+  "text": "chips and semiconductors, data centers"
+ },
+ {
+  "start": 616.28,
+  "duration": 4.04,
+  "text": "and cloud infrastructure, the frontier"
+ },
+ {
+  "start": 618.08,
+  "duration": 4.48,
+  "text": "labs, the software platforms, and the"
+ },
+ {
+  "start": 620.32,
+  "duration": 3.56,
+  "text": "applications being built on top. If you"
+ },
+ {
+  "start": 622.56,
+  "duration": 4.2,
+  "text": "want to actually understand where a"
+ },
+ {
+  "start": 623.88,
+  "duration": 4.68,
+  "text": "company like Tesla Energy sits in all of"
+ },
+ {
+  "start": 626.76,
+  "duration": 5.12,
+  "text": "this, or where Nvidia sits, or"
+ },
+ {
+  "start": 628.56,
+  "duration": 4.64,
+  "text": "Anthropic, or TSMC, it's all in there."
+ },
+ {
+  "start": 631.88,
+  "duration": 2.92,
+  "text": "Link for the course is in the"
+ },
+ {
+  "start": 633.2,
+  "duration": 4.84,
+  "text": "description below. Right, the"
+ },
+ {
+  "start": 634.8,
+  "duration": 6.48,
+  "text": "terrestrial picture is what it is. The"
+ },
+ {
+  "start": 638.04,
+  "duration": 6.12,
+  "text": "next layer is where this gets genuinely"
+ },
+ {
+  "start": 641.28,
+  "duration": 5.44,
+  "text": "fascinating. SpaceX filed with the FCC"
+ },
+ {
+  "start": 644.16,
+  "duration": 5.72,
+  "text": "for up to 1 million orbital data center"
+ },
+ {
+  "start": 646.72,
+  "duration": 5.68,
+  "text": "satellites. The explicit goal is 100"
+ },
+ {
+  "start": 649.88,
+  "duration": 5.24,
+  "text": "gigawatts of AI computing capacity"
+ },
+ {
+  "start": 652.4,
+  "duration": 4.96,
+  "text": "powered by space-based solar. Orbital"
+ },
+ {
+  "start": 655.12,
+  "duration": 4.4,
+  "text": "compute is a genuinely different"
+ },
+ {
+  "start": 657.36,
+  "duration": 4.2,
+  "text": "solution. Solar panels in low Earth"
+ },
+ {
+  "start": 659.52,
+  "duration": 4.88,
+  "text": "orbit can generate significantly more"
+ },
+ {
+  "start": 661.56,
+  "duration": 5.24,
+  "text": "usable power than equivalent panels on"
+ },
+ {
+  "start": 664.4,
+  "duration": 4.439,
+  "text": "Earth's surface. Earth's atmosphere"
+ },
+ {
+  "start": 666.8,
+  "duration": 4.2,
+  "text": "absorbs most incoming solar radiation"
+ },
+ {
+  "start": 668.839,
+  "duration": 4.881,
+  "text": "before it reaches ground-level panels."
+ },
+ {
+  "start": 671.0,
+  "duration": 5.64,
+  "text": "In orbit, you can get direct,"
+ },
+ {
+  "start": 673.72,
+  "duration": 4.68,
+  "text": "continuous, unfiltered solar exposure."
+ },
+ {
+  "start": 676.64,
+  "duration": 5.04,
+  "text": "One of the hardest engineering problems"
+ },
+ {
+  "start": 678.4,
+  "duration": 5.76,
+  "text": "in dense data centers is heat. GPUs"
+ },
+ {
+  "start": 681.68,
+  "duration": 4.76,
+  "text": "generate tremendous amounts of it. On"
+ },
+ {
+  "start": 684.16,
+  "duration": 4.12,
+  "text": "Earth, you need massive cooling systems,"
+ },
+ {
+  "start": 686.44,
+  "duration": 4.399,
+  "text": "which themselves consume significant"
+ },
+ {
+  "start": 688.28,
+  "duration": 4.84,
+  "text": "power. In orbit, you radiate heat"
+ },
+ {
+  "start": 690.839,
+  "duration": 4.081,
+  "text": "directly into the void of space via"
+ },
+ {
+  "start": 693.12,
+  "duration": 4.12,
+  "text": "infrared radiation. You don't need"
+ },
+ {
+  "start": 694.92,
+  "duration": 3.8,
+  "text": "cooling towers, you don't need water."
+ },
+ {
+  "start": 697.24,
+  "duration": 3.36,
+  "text": "The thermal management problem"
+ },
+ {
+  "start": 698.72,
+  "duration": 3.6,
+  "text": "essentially solves itself. There's still"
+ },
+ {
+  "start": 700.6,
+  "duration": 3.84,
+  "text": "some engineering required to fully solve"
+ },
+ {
+  "start": 702.32,
+  "duration": 5.04,
+  "text": "this, but from a first principles point"
+ },
+ {
+  "start": 704.44,
+  "duration": 4.64,
+  "text": "of view, this works. The result is a"
+ },
+ {
+  "start": 707.36,
+  "duration": 4.04,
+  "text": "computing environment that is both more"
+ },
+ {
+  "start": 709.08,
+  "duration": 4.32,
+  "text": "power abundant and more thermally"
+ },
+ {
+  "start": 711.4,
+  "duration": 3.84,
+  "text": "efficient than anything achievable on"
+ },
+ {
+  "start": 713.4,
+  "duration": 4.04,
+  "text": "Earth. The constraint that is about to"
+ },
+ {
+  "start": 715.24,
+  "duration": 5.28,
+  "text": "throttle AI compute on the ground,"
+ },
+ {
+  "start": 717.44,
+  "duration": 5.36,
+  "text": "kilowatts per square foot, doesn't exist"
+ },
+ {
+  "start": 720.52,
+  "duration": 3.88,
+  "text": "in orbit. And this is where things start"
+ },
+ {
+  "start": 722.8,
+  "duration": 5.0,
+  "text": "getting interesting because there's"
+ },
+ {
+  "start": 724.4,
+  "duration": 5.96,
+  "text": "already a test satellite with a H100 GPU"
+ },
+ {
+  "start": 727.8,
+  "duration": 5.16,
+  "text": "in orbit right now. Current satellites"
+ },
+ {
+  "start": 730.36,
+  "duration": 6.4,
+  "text": "generate less than a kilowatt. A single"
+ },
+ {
+  "start": 732.96,
+  "duration": 6.28,
+  "text": "Nvidia GPU draws 700 to 1,000 watts."
+ },
+ {
+  "start": 736.76,
+  "duration": 5.52,
+  "text": "Scaling orbital data centers to 100"
+ },
+ {
+  "start": 739.24,
+  "duration": 5.24,
+  "text": "gigawatts would require massive in-orbit"
+ },
+ {
+  "start": 742.28,
+  "duration": 5.08,
+  "text": "assembly. They'll be kilometer-long"
+ },
+ {
+  "start": 744.48,
+  "duration": 5.8,
+  "text": "solar arrays, modular compute platforms,"
+ },
+ {
+  "start": 747.36,
+  "duration": 4.88,
+  "text": "probably built using SpaceX's Starship"
+ },
+ {
+  "start": 750.28,
+  "duration": 3.52,
+  "text": "as the launch vehicle. This isn't"
+ },
+ {
+  "start": 752.24,
+  "duration": 4.44,
+  "text": "happening this year. It probably won't"
+ },
+ {
+  "start": 753.8,
+  "duration": 5.08,
+  "text": "be happening next year, but SpaceX's FCC"
+ },
+ {
+  "start": 756.68,
+  "duration": 4.8,
+  "text": "filing is something they're very serious"
+ },
+ {
+  "start": 758.88,
+  "duration": 4.84,
+  "text": "about. Musk doesn't just file regulatory"
+ },
+ {
+  "start": 761.48,
+  "duration": 4.32,
+  "text": "documents for fun. When he filed for"
+ },
+ {
+  "start": 763.72,
+  "duration": 3.92,
+  "text": "Starlink, people were skeptical."
+ },
+ {
+  "start": 765.8,
+  "duration": 4.2,
+  "text": "Starlink now has over 10 million"
+ },
+ {
+  "start": 767.64,
+  "duration": 4.8,
+  "text": "subscribers and is profitable. There's"
+ },
+ {
+  "start": 770.0,
+  "duration": 3.92,
+  "text": "also a startup called Star Cloud and"
+ },
+ {
+  "start": 772.44,
+  "duration": 4.92,
+  "text": "that has already launched a test"
+ },
+ {
+  "start": 773.92,
+  "duration": 5.72,
+  "text": "satellite carrying an Nvidia H100 GPU,"
+ },
+ {
+  "start": 777.36,
+  "duration": 5.2,
+  "text": "the same chip that runs most of today's"
+ },
+ {
+  "start": 779.64,
+  "duration": 5.84,
+  "text": "AI training. Their plan is 5 gigawatts"
+ },
+ {
+  "start": 782.56,
+  "duration": 5.4,
+  "text": "of orbital compute by 2035. Still"
+ },
+ {
+  "start": 785.48,
+  "duration": 4.92,
+  "text": "modest, but proof of concept that this"
+ },
+ {
+  "start": 787.96,
+  "duration": 4.76,
+  "text": "isn't purely theoretical. Tesla energy"
+ },
+ {
+  "start": 790.4,
+  "duration": 5.0,
+  "text": "fills the power gap on Earth while the"
+ },
+ {
+  "start": 792.72,
+  "duration": 4.56,
+  "text": "longer run answer gets built. SpaceX"
+ },
+ {
+  "start": 795.4,
+  "duration": 4.84,
+  "text": "eventually puts the compute off Earth"
+ },
+ {
+  "start": 797.28,
+  "duration": 5.04,
+  "text": "entirely and if both legs work, Musk"
+ },
+ {
+  "start": 800.24,
+  "duration": 3.76,
+  "text": "companies could control critical pieces"
+ },
+ {
+  "start": 802.32,
+  "duration": 3.56,
+  "text": "of the physical layer for AI"
+ },
+ {
+  "start": 804.0,
+  "duration": 3.84,
+  "text": "infrastructure. The uncomfortable"
+ },
+ {
+  "start": 805.88,
+  "duration": 4.2,
+  "text": "conclusion here is what this would"
+ },
+ {
+  "start": 807.84,
+  "duration": 4.96,
+  "text": "actually mean for who holds leverage"
+ },
+ {
+  "start": 810.08,
+  "duration": 4.76,
+  "text": "over the AI era. Quickly, most people"
+ },
+ {
+  "start": 812.8,
+  "duration": 4.24,
+  "text": "watching this right now unsubscribed,"
+ },
+ {
+  "start": 814.84,
+  "duration": 4.4,
+  "text": "which means when the next video goes up,"
+ },
+ {
+  "start": 817.04,
+  "duration": 3.92,
+  "text": "YouTube probably won't show it to them."
+ },
+ {
+  "start": 819.24,
+  "duration": 3.96,
+  "text": "If you're finding this kind of analysis"
+ },
+ {
+  "start": 820.96,
+  "duration": 4.44,
+  "text": "useful, subscribing is the easiest way"
+ },
+ {
+  "start": 823.2,
+  "duration": 4.12,
+  "text": "to make sure you see the next video and"
+ },
+ {
+  "start": 825.4,
+  "duration": 4.04,
+  "text": "support the channel along the way. As"
+ },
+ {
+  "start": 827.32,
+  "duration": 4.36,
+  "text": "you've seen, I've been increasing the"
+ },
+ {
+  "start": 829.44,
+  "duration": 4.24,
+  "text": "quality of these videos, which isn't"
+ },
+ {
+  "start": 831.68,
+  "duration": 3.68,
+  "text": "cheap. If you'd like to further support"
+ },
+ {
+  "start": 833.68,
+  "duration": 4.08,
+  "text": "the channel, you can also choose to"
+ },
+ {
+  "start": 835.36,
+  "duration": 6.04,
+  "text": "become a member. Thanks all for your"
+ },
+ {
+  "start": 837.76,
+  "duration": 6.48,
+  "text": "support. Right, back to the video. The"
+ },
+ {
+  "start": 841.4,
+  "duration": 4.92,
+  "text": "story everyone has been telling about AI"
+ },
+ {
+  "start": 844.24,
+  "duration": 4.04,
+  "text": "is the software story. Better models,"
+ },
+ {
+  "start": 846.32,
+  "duration": 5.0,
+  "text": "smarter algorithms, bigger parameter"
+ },
+ {
+  "start": 848.28,
+  "duration": 5.48,
+  "text": "counts. OpenAI competes with Anthropic,"
+ },
+ {
+  "start": 851.32,
+  "duration": 4.68,
+  "text": "Google competes with Meta. The winners"
+ },
+ {
+  "start": 853.76,
+  "duration": 4.16,
+  "text": "are whoever writes the best code."
+ },
+ {
+  "start": 856.0,
+  "duration": 3.96,
+  "text": "Perhaps, but physical infrastructure"
+ },
+ {
+  "start": 857.92,
+  "duration": 4.64,
+  "text": "doesn't work like software. You can"
+ },
+ {
+  "start": 859.96,
+  "duration": 5.2,
+  "text": "clone a model, you can fork a codebase,"
+ },
+ {
+  "start": 862.56,
+  "duration": 5.16,
+  "text": "you cannot clone a grid, you cannot fork"
+ },
+ {
+  "start": 865.16,
+  "duration": 4.6,
+  "text": "a megapack deployment. The gap between a"
+ },
+ {
+  "start": 867.72,
+  "duration": 4.24,
+  "text": "software advantage and a physical"
+ },
+ {
+  "start": 869.76,
+  "duration": 4.68,
+  "text": "infrastructure advantage is the gap"
+ },
+ {
+  "start": 871.96,
+  "duration": 4.72,
+  "text": "between a competitive moat and a"
+ },
+ {
+  "start": 874.44,
+  "duration": 4.92,
+  "text": "structural one. When Nvidia publicly"
+ },
+ {
+  "start": 876.68,
+  "duration": 4.88,
+  "text": "names Tesla as a power partner, and when"
+ },
+ {
+  "start": 879.36,
+  "duration": 3.72,
+  "text": "Musk files regulatory documents for"
+ },
+ {
+  "start": 881.56,
+  "duration": 4.16,
+  "text": "orbital compute, what they're"
+ },
+ {
+  "start": 883.08,
+  "duration": 4.96,
+  "text": "describing, without saying it directly,"
+ },
+ {
+  "start": 885.72,
+  "duration": 5.08,
+  "text": "is a codependency that doesn't have an"
+ },
+ {
+  "start": 888.04,
+  "duration": 5.04,
+  "text": "obvious substitute. Jensen needs power,"
+ },
+ {
+  "start": 890.8,
+  "duration": 4.6,
+  "text": "Musk has the fastest deployable power"
+ },
+ {
+  "start": 893.08,
+  "duration": 4.44,
+  "text": "solution. Jensen's chips go into the"
+ },
+ {
+  "start": 895.4,
+  "duration": 3.92,
+  "text": "data centers that Musk energy layer"
+ },
+ {
+  "start": 897.52,
+  "duration": 4.2,
+  "text": "keeps running. When those data centers"
+ },
+ {
+  "start": 899.32,
+  "duration": 4.08,
+  "text": "max out the terrestrial grid, Musk's"
+ },
+ {
+  "start": 901.72,
+  "duration": 4.08,
+  "text": "rocket will put them in orbit. Neither"
+ },
+ {
+  "start": 903.4,
+  "duration": 4.96,
+  "text": "of them is publicly saying it this way."
+ },
+ {
+  "start": 905.8,
+  "duration": 4.52,
+  "text": "Jensen talks about AI architecture, Musk"
+ },
+ {
+  "start": 908.36,
+  "duration": 4.08,
+  "text": "talks about clean energy and making"
+ },
+ {
+  "start": 910.32,
+  "duration": 4.2,
+  "text": "human multi-planetary, but the logic"
+ },
+ {
+  "start": 912.44,
+  "duration": 4.32,
+  "text": "underneath those narratives leads to the"
+ },
+ {
+  "start": 914.52,
+  "duration": 4.44,
+  "text": "same place. If Musk becomes the"
+ },
+ {
+  "start": 916.76,
+  "duration": 4.04,
+  "text": "effective utility provider for AI"
+ },
+ {
+  "start": 918.96,
+  "duration": 4.12,
+  "text": "compute infrastructure, controlling"
+ },
+ {
+  "start": 920.8,
+  "duration": 4.48,
+  "text": "battery storage, grid management, and"
+ },
+ {
+  "start": 923.08,
+  "duration": 4.6,
+  "text": "eventually orbital compute, he's not"
+ },
+ {
+  "start": 925.28,
+  "duration": 4.8,
+  "text": "just a car company CEO or a rocket"
+ },
+ {
+  "start": 927.68,
+  "duration": 5.12,
+  "text": "company CEO, he's the operator of the"
+ },
+ {
+  "start": 930.08,
+  "duration": 4.88,
+  "text": "physical layer that AGI, artificial"
+ },
+ {
+  "start": 932.8,
+  "duration": 4.92,
+  "text": "general intelligence, runs on. That's a"
+ },
+ {
+  "start": 934.96,
+  "duration": 4.72,
+  "text": "position with no obvious historical"
+ },
+ {
+  "start": 937.72,
+  "duration": 4.6,
+  "text": "parallel. Traditional monopolies"
+ },
+ {
+  "start": 939.68,
+  "duration": 5.92,
+  "text": "extracted rent from a single industry."
+ },
+ {
+  "start": 942.32,
+  "duration": 5.96,
+  "text": "Standard Oil had petroleum, AT&T had"
+ },
+ {
+  "start": 945.6,
+  "duration": 5.04,
+  "text": "telephone lines. What Musk is building"
+ },
+ {
+  "start": 948.28,
+  "duration": 5.12,
+  "text": "is a vertical stack across energy,"
+ },
+ {
+  "start": 950.64,
+  "duration": 4.76,
+  "text": "transportation, AI compute, and space"
+ },
+ {
+  "start": 953.4,
+  "duration": 4.36,
+  "text": "infrastructure. The dependency runs"
+ },
+ {
+  "start": 955.4,
+  "duration": 4.96,
+  "text": "vertically across energy, compute,"
+ },
+ {
+  "start": 957.76,
+  "duration": 4.36,
+  "text": "transport, and space, not horizontally"
+ },
+ {
+  "start": 960.36,
+  "duration": 3.8,
+  "text": "within one industry. Whether that's"
+ },
+ {
+  "start": 962.12,
+  "duration": 4.0,
+  "text": "terrifying or exciting probably depends"
+ },
+ {
+  "start": 964.16,
+  "duration": 4.68,
+  "text": "on how much you trust the person at the"
+ },
+ {
+  "start": 966.12,
+  "duration": 5.28,
+  "text": "top of that stack. But, Jensen Huang is"
+ },
+ {
+  "start": 968.84,
+  "duration": 4.92,
+  "text": "not naive. Nvidia has publicly named"
+ },
+ {
+  "start": 971.4,
+  "duration": 4.8,
+  "text": "Tesla Energy as one of several power and"
+ },
+ {
+  "start": 973.76,
+  "duration": 4.36,
+  "text": "energy partners in its AI infrastructure"
+ },
+ {
+  "start": 976.2,
+  "duration": 3.84,
+  "text": "buildout. Whether Tesla becomes a"
+ },
+ {
+  "start": 978.12,
+  "duration": 4.6,
+  "text": "dominant energy layer or one supply"
+ },
+ {
+  "start": 980.04,
+  "duration": 5.24,
+  "text": "among many remains an open question. So,"
+ },
+ {
+  "start": 982.72,
+  "duration": 5.08,
+  "text": "while the tech world debates GPT-5"
+ },
+ {
+  "start": 985.28,
+  "duration": 4.64,
+  "text": "versus Gemini Ultra, the control point"
+ },
+ {
+  "start": 987.8,
+  "duration": 4.44,
+  "text": "has moved. The energy constraint is"
+ },
+ {
+  "start": 989.92,
+  "duration": 4.16,
+  "text": "already visible in the numbers. US data"
+ },
+ {
+  "start": 992.24,
+  "duration": 4.84,
+  "text": "center capacity is heading towards"
+ },
+ {
+  "start": 994.08,
+  "duration": 5.92,
+  "text": "100-plus gigawatts within a decade from"
+ },
+ {
+  "start": 997.08,
+  "duration": 4.759,
+  "text": "25 gigawatts today. No utility in"
+ },
+ {
+  "start": 1000.0,
+  "duration": 3.76,
+  "text": "America has ever scaled at anything"
+ },
+ {
+  "start": 1001.839,
+  "duration": 3.561,
+  "text": "approaching that rate. The companies"
+ },
+ {
+  "start": 1003.76,
+  "duration": 4.28,
+  "text": "that solve the supply side of that"
+ },
+ {
+  "start": 1005.4,
+  "duration": 4.92,
+  "text": "equation, whether Tesla Energy, nuclear"
+ },
+ {
+  "start": 1008.04,
+  "duration": 4.56,
+  "text": "developers, or something not priced in"
+ },
+ {
+  "start": 1010.32,
+  "duration": 4.32,
+  "text": "yet, will capture value that doesn't"
+ },
+ {
+  "start": 1012.6,
+  "duration": 4.2,
+  "text": "currently show up in AI company"
+ },
+ {
+  "start": 1014.64,
+  "duration": 4.28,
+  "text": "valuations, in my opinion. Tesla's"
+ },
+ {
+  "start": 1016.8,
+  "duration": 4.56,
+  "text": "energy business is still mostly treated"
+ },
+ {
+  "start": 1018.92,
+  "duration": 4.8,
+  "text": "by Wall Street as an afterthought. For"
+ },
+ {
+  "start": 1021.36,
+  "duration": 4.68,
+  "text": "the orbital piece, timelines deserve"
+ },
+ {
+  "start": 1023.72,
+  "duration": 4.719,
+  "text": "skepticism. Musk's ambitions are well"
+ },
+ {
+  "start": 1026.04,
+  "duration": 4.52,
+  "text": "documented. His regulatory filings are"
+ },
+ {
+  "start": 1028.439,
+  "duration": 4.841,
+  "text": "documented. His startling track record"
+ },
+ {
+  "start": 1030.56,
+  "duration": 5.92,
+  "text": "is documented. But, it being possible by"
+ },
+ {
+  "start": 1033.28,
+  "duration": 5.919,
+  "text": "2035 is not the same as probable. The"
+ },
+ {
+  "start": 1036.48,
+  "duration": 5.28,
+  "text": "gap between a proof of concept H100 in"
+ },
+ {
+  "start": 1039.199,
+  "duration": 4.24,
+  "text": "orbit and a 100 gigawatt orbital compute"
+ },
+ {
+  "start": 1041.76,
+  "duration": 3.72,
+  "text": "platform involves a decade of"
+ },
+ {
+  "start": 1043.439,
+  "duration": 4.161,
+  "text": "engineering that hasn't happened yet."
+ },
+ {
+  "start": 1045.48,
+  "duration": 4.64,
+  "text": "Chips are necessary, power is the"
+ },
+ {
+  "start": 1047.6,
+  "duration": 4.84,
+  "text": "constraint, who keeps the GPU running,"
+ },
+ {
+  "start": 1050.12,
+  "duration": 4.04,
+  "text": "and who gets to decide when it doesn't."
+ },
+ {
+  "start": 1052.44,
+  "duration": 4.96,
+  "text": "That's the competition nobody is"
+ },
+ {
+  "start": 1054.16,
+  "duration": 3.24,
+  "text": "considering yet."
+ }
+]

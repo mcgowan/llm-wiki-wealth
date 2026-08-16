@@ -63,3 +63,4 @@ The channel expects big volatility into the coming week and says relief rallies 
 - [YouTube video oHWaZKcuFXc](/topics/oHWaZKcuFXc.md) — outcome — Nvidia's critical 170 strike finally breaks in late March
 - [We Have Not Seen This Happen Since 2007...](/topics/we-have-not-seen-this-happen-since-2007-q1CNvi34dSw.md) — outcome — financials' 200-day break ends with 0% above their 50-day
 - [It’s Been 11 Years Since We last Saw This…](/topics/its-been-11-years-since-we-last-saw-this-WNzMMsZsVcI.md) — outcome — frozen funds spread into accelerating private-equity redemption stress
+- [What to watch in the bond market](../../theses/topics/what-to-watch-in-the-bond-market.md) — synthesis — this episode is a source for the thesis

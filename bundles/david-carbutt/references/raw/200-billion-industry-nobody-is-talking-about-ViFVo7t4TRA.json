@@ -1,0 +1,2347 @@
+[
+ {
+  "start": 0.24,
+  "duration": 4.88,
+  "text": "So, in the first clip today, we're going"
+ },
+ {
+  "start": 2.32,
+  "duration": 6.0,
+  "text": "to see why humanoid robots are about to"
+ },
+ {
+  "start": 5.12,
+  "duration": 5.439,
+  "text": "become a $200 billion market, and it"
+ },
+ {
+  "start": 8.32,
+  "duration": 3.76,
+  "text": "comes down to something most people"
+ },
+ {
+  "start": 10.559,
+  "duration": 3.921,
+  "text": "don't think about, which is"
+ },
+ {
+  "start": 12.08,
+  "duration": 5.52,
+  "text": "demographics. Then in clip two, we have"
+ },
+ {
+  "start": 14.48,
+  "duration": 5.52,
+  "text": "an example from CNBC when one of the"
+ },
+ {
+  "start": 17.6,
+  "duration": 5.12,
+  "text": "analysts builds an AI powered financial"
+ },
+ {
+  "start": 20.0,
+  "duration": 4.88,
+  "text": "dashboard in minutes with zero coding"
+ },
+ {
+  "start": 22.72,
+  "duration": 4.559,
+  "text": "experience. And we'll talk about what"
+ },
+ {
+  "start": 24.88,
+  "duration": 4.479,
+  "text": "that means for anyone who wants to build"
+ },
+ {
+  "start": 27.279,
+  "duration": 4.24,
+  "text": "something but never had a technical"
+ },
+ {
+  "start": 29.359,
+  "duration": 3.601,
+  "text": "skill to do it, which is vibe coding,"
+ },
+ {
+  "start": 31.519,
+  "duration": 3.521,
+  "text": "which is something I've been doing a lot"
+ },
+ {
+  "start": 32.96,
+  "duration": 4.32,
+  "text": "of recently, too. And last up, we got a"
+ },
+ {
+  "start": 35.04,
+  "duration": 4.4,
+  "text": "bonus clip from Jensen Huang, and that"
+ },
+ {
+  "start": 37.28,
+  "duration": 4.08,
+  "text": "one is my favorite clip of the three."
+ },
+ {
+  "start": 39.44,
+  "duration": 4.799,
+  "text": ">> There's the $200 billion market"
+ },
+ {
+  "start": 41.36,
+  "duration": 5.6,
+  "text": "forecast, but you identified two or"
+ },
+ {
+  "start": 44.239,
+  "duration": 5.121,
+  "text": "three key factors about why you now see"
+ },
+ {
+  "start": 46.96,
+  "duration": 4.24,
+  "text": "the commercial viability. What are those"
+ },
+ {
+  "start": 49.36,
+  "duration": 3.44,
+  "text": "factors?"
+ },
+ {
+  "start": 51.2,
+  "duration": 3.679,
+  "text": "Hello and good morning and thanks for"
+ },
+ {
+  "start": 52.8,
+  "duration": 3.759,
+  "text": "having me on the show. AI is indeed"
+ },
+ {
+  "start": 54.879,
+  "duration": 4.0,
+  "text": "getting very physical and I think"
+ },
+ {
+  "start": 56.559,
+  "duration": 5.041,
+  "text": "humanoid robots are at the forefront of"
+ },
+ {
+  "start": 58.879,
+  "duration": 4.961,
+  "text": "this trend. But I think the reason why"
+ },
+ {
+  "start": 61.6,
+  "duration": 3.68,
+  "text": "um the proposition is changing and why"
+ },
+ {
+  "start": 63.84,
+  "duration": 4.639,
+  "text": "there's going to be demand for these"
+ },
+ {
+  "start": 65.28,
+  "duration": 5.44,
+  "text": "robots is because the demographics of uh"
+ },
+ {
+  "start": 68.479,
+  "duration": 5.361,
+  "text": "the world population is changing. The"
+ },
+ {
+  "start": 70.72,
+  "duration": 7.12,
+  "text": "reality is that um humans are getting"
+ },
+ {
+  "start": 73.84,
+  "duration": 6.959,
+  "text": "older. I think by 2050 uh the share of"
+ },
+ {
+  "start": 77.84,
+  "duration": 5.2,
+  "text": "people aged above 65 is going to double."
+ },
+ {
+  "start": 80.799,
+  "duration": 4.0,
+  "text": "Also, humans don't really want to live"
+ },
+ {
+  "start": 83.04,
+  "duration": 4.079,
+  "text": "in rural areas anymore. They want to be"
+ },
+ {
+  "start": 84.799,
+  "duration": 3.921,
+  "text": "based in cities, but the factories and"
+ },
+ {
+  "start": 87.119,
+  "duration": 3.201,
+  "text": "the manufacturing facilities are"
+ },
+ {
+  "start": 88.72,
+  "duration": 3.359,
+  "text": "actually located outside of these"
+ },
+ {
+  "start": 90.32,
+  "duration": 4.159,
+  "text": "cities, which creates a bit of a"
+ },
+ {
+  "start": 92.079,
+  "duration": 5.841,
+  "text": "structural issue. And then let's not"
+ },
+ {
+  "start": 94.479,
+  "duration": 5.441,
+  "text": "forget that um"
+ },
+ {
+  "start": 97.92,
+  "duration": 4.4,
+  "text": "workers preferences are changing. So"
+ },
+ {
+  "start": 99.92,
+  "duration": 5.44,
+  "text": "which means that there will be certain"
+ },
+ {
+  "start": 102.32,
+  "duration": 5.119,
+  "text": "essential jobs yet undesirable where"
+ },
+ {
+  "start": 105.36,
+  "duration": 4.719,
+  "text": "which might not be filled and I think"
+ },
+ {
+  "start": 107.439,
+  "duration": 4.0,
+  "text": "this is precisely where humanoids enter"
+ },
+ {
+  "start": 110.079,
+  "duration": 4.4,
+  "text": "the picture. I think they could be"
+ },
+ {
+  "start": 111.439,
+  "duration": 5.68,
+  "text": "taking on these repetitive jobs this"
+ },
+ {
+  "start": 114.479,
+  "duration": 5.6,
+  "text": "dull dirty potentially dangerous jobs"
+ },
+ {
+  "start": 117.119,
+  "duration": 5.201,
+  "text": "augmenting productivity and um producing"
+ },
+ {
+  "start": 120.079,
+  "duration": 3.36,
+  "text": "efficiency gains for the industry as a"
+ },
+ {
+  "start": 122.32,
+  "duration": 3.759,
+  "text": "whole."
+ },
+ {
+  "start": 123.439,
+  "duration": 4.481,
+  "text": "the the main players in this field talk"
+ },
+ {
+  "start": 126.079,
+  "duration": 3.68,
+  "text": "a lot about the labor shortage in"
+ },
+ {
+  "start": 127.92,
+  "duration": 3.84,
+  "text": "particular in manufacturing and heavy"
+ },
+ {
+  "start": 129.759,
+  "duration": 5.521,
+  "text": "industry. You're saying it's going to be"
+ },
+ {
+  "start": 131.76,
+  "duration": 4.96,
+  "text": "a $200 billion uh market by 2035. Do in"
+ },
+ {
+  "start": 135.28,
+  "duration": 3.92,
+  "text": "your research do you have any sense of"
+ },
+ {
+  "start": 136.72,
+  "duration": 5.12,
+  "text": "how real the market is today? How many"
+ },
+ {
+  "start": 139.2,
+  "duration": 5.28,
+  "text": "humanoids are actually out there in uh"
+ },
+ {
+  "start": 141.84,
+  "duration": 5.52,
+  "text": "manufacturing contexts around the world"
+ },
+ {
+  "start": 144.48,
+  "duration": 4.72,
+  "text": "in present day?"
+ },
+ {
+  "start": 147.36,
+  "duration": 4.56,
+  "text": "The the reality is that I think that"
+ },
+ {
+  "start": 149.2,
+  "duration": 4.56,
+  "text": "humanoid robots are no longer confined"
+ },
+ {
+  "start": 151.92,
+  "duration": 3.44,
+  "text": "to research labs. They're stepping out"
+ },
+ {
+  "start": 153.76,
+  "duration": 4.88,
+  "text": "of the lab and they're getting into the"
+ },
+ {
+  "start": 155.36,
+  "duration": 6.32,
+  "text": "real economy into the real world. Um"
+ },
+ {
+  "start": 158.64,
+  "duration": 5.12,
+  "text": "they are um a couple thousand humanoid"
+ },
+ {
+  "start": 161.68,
+  "duration": 4.8,
+  "text": "robots already deployed on factory"
+ },
+ {
+  "start": 163.76,
+  "duration": 4.8,
+  "text": "floors uh doing actual work in"
+ },
+ {
+  "start": 166.48,
+  "duration": 4.32,
+  "text": "manufacturing which I think is a natural"
+ },
+ {
+  "start": 168.56,
+  "duration": 4.959,
+  "text": "starting place because these are jobs"
+ },
+ {
+  "start": 170.8,
+  "duration": 5.36,
+  "text": "that are more structured more easily"
+ },
+ {
+  "start": 173.519,
+  "duration": 5.041,
+  "text": "defined. So it is the place to start for"
+ },
+ {
+  "start": 176.16,
+  "duration": 4.24,
+  "text": "humanoids. Uh but I think this is going"
+ },
+ {
+  "start": 178.56,
+  "duration": 4.08,
+  "text": "to change in the next five to 10 years"
+ },
+ {
+  "start": 180.4,
+  "duration": 4.0,
+  "text": "as the technology matures and as this"
+ },
+ {
+  "start": 182.64,
+  "duration": 4.64,
+  "text": "market picks up space. So I think I"
+ },
+ {
+  "start": 184.4,
+  "duration": 5.36,
+  "text": "wouldn't be surprised that by 2045 when"
+ },
+ {
+  "start": 187.28,
+  "duration": 4.56,
+  "text": "we actually project that the humanoids"
+ },
+ {
+  "start": 189.76,
+  "duration": 4.64,
+  "text": "market is going to be as big as 200"
+ },
+ {
+  "start": 191.84,
+  "duration": 4.88,
+  "text": "billion dollars um that we will see tens"
+ },
+ {
+  "start": 194.4,
+  "duration": 4.96,
+  "text": "of thousands potentially even millions"
+ },
+ {
+  "start": 196.72,
+  "duration": 4.4,
+  "text": "of humanoid robots. It's January again"
+ },
+ {
+  "start": 199.36,
+  "duration": 4.08,
+  "text": "and by now you've started making"
+ },
+ {
+  "start": 201.12,
+  "duration": 4.56,
+  "text": "resolutions to make the new year better"
+ },
+ {
+  "start": 203.44,
+  "duration": 4.32,
+  "text": "for you. But the smartest people are"
+ },
+ {
+  "start": 205.68,
+  "duration": 5.68,
+  "text": "already on the road to master that one"
+ },
+ {
+  "start": 207.76,
+  "duration": 6.559,
+  "text": "skill that matters most in 2026."
+ },
+ {
+  "start": 211.36,
+  "duration": 5.76,
+  "text": "AI. From just a simple text model in"
+ },
+ {
+  "start": 214.319,
+  "duration": 5.601,
+  "text": "2019, AI has evolved to detecting"
+ },
+ {
+  "start": 217.12,
+  "duration": 5.44,
+  "text": "diseases, automating work, and even"
+ },
+ {
+  "start": 219.92,
+  "duration": 4.959,
+  "text": "running tasks in your sleep. And that's"
+ },
+ {
+  "start": 222.56,
+  "duration": 4.959,
+  "text": "why I want to introduce to you the"
+ },
+ {
+  "start": 224.879,
+  "duration": 5.28,
+  "text": "sponsor of this video, Outskill. They"
+ },
+ {
+  "start": 227.519,
+  "duration": 5.36,
+  "text": "are hosting a 2-day AI mastermind"
+ },
+ {
+  "start": 230.159,
+  "duration": 5.761,
+  "text": "training session live this Saturday and"
+ },
+ {
+  "start": 232.879,
+  "duration": 5.44,
+  "text": "Sunday, 10:00 a.m. to 7:00 p.m. Eastern"
+ },
+ {
+  "start": 235.92,
+  "duration": 4.319,
+  "text": "on both days. And right now is the"
+ },
+ {
+  "start": 238.319,
+  "duration": 5.041,
+  "text": "perfect moment to join because you can"
+ },
+ {
+  "start": 240.239,
+  "duration": 6.161,
+  "text": "get in absolutely free as part of the"
+ },
+ {
+  "start": 243.36,
+  "duration": 6.079,
+  "text": "new year upskilling fest. This 16 hours"
+ },
+ {
+  "start": 246.4,
+  "duration": 6.16,
+  "text": "AI training has already built 10 million"
+ },
+ {
+  "start": 249.439,
+  "duration": 6.481,
+  "text": "plus AI first professionals worldwide"
+ },
+ {
+  "start": 252.56,
+  "duration": 5.679,
+  "text": "and is rated 4.9 out of five on"
+ },
+ {
+  "start": 255.92,
+  "duration": 5.12,
+  "text": "Trustpilot. This is where you learn how"
+ },
+ {
+  "start": 258.239,
+  "duration": 5.281,
+  "text": "to build AI agents that plan, write,"
+ },
+ {
+  "start": 261.04,
+  "duration": 5.439,
+  "text": "execute, and report for you. Automate"
+ },
+ {
+  "start": 263.52,
+  "duration": 5.679,
+  "text": "workflows that even run while you sleep."
+ },
+ {
+  "start": 266.479,
+  "duration": 4.881,
+  "text": "Use AI to save hours every week, and get"
+ },
+ {
+  "start": 269.199,
+  "duration": 4.241,
+  "text": "an unfair advantage at work. Not just"
+ },
+ {
+  "start": 271.36,
+  "duration": 4.8,
+  "text": "that, you'll also learn how to profit"
+ },
+ {
+  "start": 273.44,
+  "duration": 5.12,
+  "text": "from these skills. Seats are limited."
+ },
+ {
+  "start": 276.16,
+  "duration": 4.8,
+  "text": "Use the link in the description to join."
+ },
+ {
+  "start": 278.56,
+  "duration": 4.96,
+  "text": "Humanoid robots solve a workforce"
+ },
+ {
+  "start": 280.96,
+  "duration": 4.72,
+  "text": "problem that no amount of hiring or"
+ },
+ {
+  "start": 283.52,
+  "duration": 4.08,
+  "text": "immigration can fix. the world is"
+ },
+ {
+  "start": 285.68,
+  "duration": 3.84,
+  "text": "running out of people willing to do"
+ },
+ {
+  "start": 287.6,
+  "duration": 3.44,
+  "text": "essential jobs. So the demographics"
+ },
+ {
+  "start": 289.52,
+  "duration": 3.44,
+  "text": "piece is actually one of the most"
+ },
+ {
+  "start": 291.04,
+  "duration": 3.68,
+  "text": "important pieces of this entire"
+ },
+ {
+  "start": 292.96,
+  "duration": 3.519,
+  "text": "conversation and it is actually"
+ },
+ {
+  "start": 294.72,
+  "duration": 4.32,
+  "text": "something which gets overlooked when"
+ },
+ {
+  "start": 296.479,
+  "duration": 5.44,
+  "text": "people debate whether robots are good or"
+ },
+ {
+  "start": 299.04,
+  "duration": 6.4,
+  "text": "bad for jobs. By 2050 the share of"
+ },
+ {
+  "start": 301.919,
+  "duration": 5.601,
+  "text": "people over 65 is going to double. Japan"
+ },
+ {
+  "start": 305.44,
+  "duration": 4.0,
+  "text": "is already at 30%. And it's not just"
+ },
+ {
+  "start": 307.52,
+  "duration": 3.519,
+  "text": "that people are getting older, it's that"
+ },
+ {
+  "start": 309.44,
+  "duration": 3.599,
+  "text": "younger people don't want to work in"
+ },
+ {
+  "start": 311.039,
+  "duration": 4.16,
+  "text": "factories anymore. They want to live in"
+ },
+ {
+  "start": 313.039,
+  "duration": 4.0,
+  "text": "cities. They want knowledge work. They"
+ },
+ {
+  "start": 315.199,
+  "duration": 4.0,
+  "text": "want to sit at a desk and do something"
+ },
+ {
+  "start": 317.039,
+  "duration": 4.16,
+  "text": "on a computer. The manufacturing jobs,"
+ },
+ {
+  "start": 319.199,
+  "duration": 4.241,
+  "text": "the warehouse jobs, the dangerous and"
+ },
+ {
+  "start": 321.199,
+  "duration": 4.881,
+  "text": "repetitive stuff. Those positions are"
+ },
+ {
+  "start": 323.44,
+  "duration": 4.479,
+  "text": "going unfilled right now. Tesla's been"
+ },
+ {
+  "start": 326.08,
+  "duration": 4.08,
+  "text": "proving out this in real time with"
+ },
+ {
+  "start": 327.919,
+  "duration": 4.401,
+  "text": "Optimus. They've got humanoids working"
+ },
+ {
+  "start": 330.16,
+  "duration": 4.879,
+  "text": "on their own factory floors, doing pick"
+ },
+ {
+  "start": 332.32,
+  "duration": 4.879,
+  "text": "and place tasks, taking parts from one"
+ },
+ {
+  "start": 335.039,
+  "duration": 4.641,
+  "text": "spot and moving them to another. Sounds"
+ },
+ {
+  "start": 337.199,
+  "duration": 4.881,
+  "text": "simple, but here's the thing. These are"
+ },
+ {
+  "start": 339.68,
+  "duration": 4.72,
+  "text": "jobs that humans at Giga Shanghai"
+ },
+ {
+  "start": 342.08,
+  "duration": 4.88,
+  "text": "decided they couldn't automate with a"
+ },
+ {
+  "start": 344.4,
+  "duration": 4.239,
+  "text": "fixed robot arms. Task requires too much"
+ },
+ {
+  "start": 346.96,
+  "duration": 3.76,
+  "text": "flexibility. You need something that can"
+ },
+ {
+  "start": 348.639,
+  "duration": 4.961,
+  "text": "adapt to slight variations, reach"
+ },
+ {
+  "start": 350.72,
+  "duration": 5.199,
+  "text": "awkward angles, handle unexpected"
+ },
+ {
+  "start": 353.6,
+  "duration": 4.48,
+  "text": "situations. That's exactly what humanoid"
+ },
+ {
+  "start": 355.919,
+  "duration": 3.84,
+  "text": "form factors are built for. And Tesla"
+ },
+ {
+  "start": 358.08,
+  "duration": 3.76,
+  "text": "can test thousands of Optimus units"
+ },
+ {
+  "start": 359.759,
+  "duration": 3.841,
+  "text": "internally for ever selling one to"
+ },
+ {
+  "start": 361.84,
+  "duration": 3.6,
+  "text": "another company. They are their own"
+ },
+ {
+  "start": 363.6,
+  "duration": 3.76,
+  "text": "first customer with millions of"
+ },
+ {
+  "start": 365.44,
+  "duration": 4.24,
+  "text": "potential deployment positions. And the"
+ },
+ {
+  "start": 367.36,
+  "duration": 4.48,
+  "text": "China dynamic here is fascinating, too."
+ },
+ {
+  "start": 369.68,
+  "duration": 3.84,
+  "text": "China's building out a massive humanoid"
+ },
+ {
+  "start": 371.84,
+  "duration": 3.84,
+  "text": "supply chain right now. Dozens of"
+ },
+ {
+  "start": 373.52,
+  "duration": 3.679,
+  "text": "companies, tens of billions of dollars"
+ },
+ {
+  "start": 375.68,
+  "duration": 3.6,
+  "text": "pouring in. But there's a crucial"
+ },
+ {
+  "start": 377.199,
+  "duration": 3.521,
+  "text": "difference between building hardware and"
+ },
+ {
+  "start": 379.28,
+  "duration": 3.44,
+  "text": "building intelligence. You can"
+ },
+ {
+  "start": 380.72,
+  "duration": 3.919,
+  "text": "manufacture a humanoid body, but can you"
+ },
+ {
+  "start": 382.72,
+  "duration": 3.84,
+  "text": "train it to actually be useful in"
+ },
+ {
+  "start": 384.639,
+  "duration": 3.521,
+  "text": "unpredictable environments? Tesla's"
+ },
+ {
+  "start": 386.56,
+  "duration": 4.639,
+  "text": "advantage is they've been building"
+ },
+ {
+  "start": 388.16,
+  "duration": 4.96,
+  "text": "physical AI for years with FSD. the same"
+ },
+ {
+  "start": 391.199,
+  "duration": 3.761,
+  "text": "neural net architecture, the same"
+ },
+ {
+  "start": 393.12,
+  "duration": 4.24,
+  "text": "training infrastructure, the same"
+ },
+ {
+  "start": 394.96,
+  "duration": 3.92,
+  "text": "approach to realworld data collection."
+ },
+ {
+  "start": 397.36,
+  "duration": 2.959,
+  "text": "They're not starting from scratch on the"
+ },
+ {
+  "start": 398.88,
+  "duration": 3.439,
+  "text": "intelligence piece. They've already"
+ },
+ {
+  "start": 400.319,
+  "duration": 3.921,
+  "text": "solved the hard part in a different"
+ },
+ {
+  "start": 402.319,
+  "duration": 3.921,
+  "text": "domain. And the economic math is pretty"
+ },
+ {
+  "start": 404.24,
+  "duration": 4.079,
+  "text": "straightforward once you think it"
+ },
+ {
+  "start": 406.24,
+  "duration": 4.72,
+  "text": "through. Minimum wage in the US hovers"
+ },
+ {
+  "start": 408.319,
+  "duration": 5.841,
+  "text": "around 10 to 15 bucks per hour depending"
+ },
+ {
+  "start": 410.96,
+  "duration": 5.6,
+  "text": "on the state. That's 20 to $30,000 per"
+ },
+ {
+  "start": 414.16,
+  "duration": 4.8,
+  "text": "worker, not counting benefits, turnover"
+ },
+ {
+  "start": 416.56,
+  "duration": 4.479,
+  "text": "costs, training, and any potential"
+ },
+ {
+  "start": 418.96,
+  "duration": 4.48,
+  "text": "workplace injuries. If a humanoid robot"
+ },
+ {
+  "start": 421.039,
+  "duration": 5.041,
+  "text": "can operate for a few years at a total"
+ },
+ {
+  "start": 423.44,
+  "duration": 4.4,
+  "text": "cost well below that and it works 24"
+ },
+ {
+  "start": 426.08,
+  "duration": 3.92,
+  "text": "hours a day without breaks, the adoption"
+ },
+ {
+  "start": 427.84,
+  "duration": 4.32,
+  "text": "curve is going to look vertical. We've"
+ },
+ {
+  "start": 430.0,
+  "duration": 4.88,
+  "text": "seen this pattern before with every"
+ },
+ {
+  "start": 432.16,
+  "duration": 5.68,
+  "text": "major technology disruption. The 1900s"
+ },
+ {
+  "start": 434.88,
+  "duration": 6.24,
+  "text": "versus the 1913 photos of Fifth Avenue"
+ },
+ {
+  "start": 437.84,
+  "duration": 5.199,
+  "text": "in New York are the perfect example. 13"
+ },
+ {
+  "start": 441.12,
+  "duration": 4.079,
+  "text": "years, that's all it took to go from"
+ },
+ {
+  "start": 443.039,
+  "duration": 3.681,
+  "text": "horses everywhere to automobiles"
+ },
+ {
+  "start": 445.199,
+  "duration": 3.521,
+  "text": "everywhere. the humanoid transition"
+ },
+ {
+  "start": 446.72,
+  "duration": 4.4,
+  "text": "could happen even faster because the"
+ },
+ {
+  "start": 448.72,
+  "duration": 5.28,
+  "text": "economic incentive is that strong. So"
+ },
+ {
+  "start": 451.12,
+  "duration": 4.96,
+  "text": "that's the physical side of AI, robots"
+ },
+ {
+  "start": 454.0,
+  "duration": 3.84,
+  "text": "doing work with their hands. But there's"
+ },
+ {
+  "start": 456.08,
+  "duration": 4.0,
+  "text": "another transformation happening right"
+ },
+ {
+  "start": 457.84,
+  "duration": 5.04,
+  "text": "now that most people haven't experienced"
+ },
+ {
+  "start": 460.08,
+  "duration": 5.36,
+  "text": "yet. In this next clip, a CNBC reporter"
+ },
+ {
+  "start": 462.88,
+  "duration": 5.039,
+  "text": "with zero technical background builds a"
+ },
+ {
+  "start": 465.44,
+  "duration": 5.12,
+  "text": "working financial analyst dashboard in"
+ },
+ {
+  "start": 467.919,
+  "duration": 4.72,
+  "text": "about 30 minutes. And what she creates,"
+ },
+ {
+  "start": 470.56,
+  "duration": 4.88,
+  "text": "an AI that reads earning calls and tells"
+ },
+ {
+  "start": 472.639,
+  "duration": 5.12,
+  "text": "you how evasive the CEO is being. That's"
+ },
+ {
+  "start": 475.44,
+  "duration": 4.24,
+  "text": "genuinely useful. This is what happens"
+ },
+ {
+  "start": 477.759,
+  "duration": 3.28,
+  "text": "when the cost of building software drops"
+ },
+ {
+  "start": 479.68,
+  "duration": 3.199,
+  "text": "to basically zero."
+ },
+ {
+  "start": 481.039,
+  "duration": 3.121,
+  "text": ">> For today's tech check, dear Jerosa has"
+ },
+ {
+  "start": 482.879,
+  "duration": 3.121,
+  "text": "been experimenting with the tools"
+ },
+ {
+  "start": 484.16,
+  "duration": 4.479,
+  "text": "herself. Uh, and she's got plenty to"
+ },
+ {
+  "start": 486.0,
+  "duration": 4.72,
+  "text": "show for it. Hey D."
+ },
+ {
+  "start": 488.639,
+  "duration": 4.4,
+  "text": ">> Hey Mike. So 30 minutes on Cloud Code."
+ },
+ {
+  "start": 490.72,
+  "duration": 5.12,
+  "text": "It immediately put the software selloff"
+ },
+ {
+  "start": 493.039,
+  "duration": 4.88,
+  "text": "in context. This is truly a chat GBT"
+ },
+ {
+  "start": 495.84,
+  "duration": 4.479,
+  "text": "like inflection moment for AI and the"
+ },
+ {
+  "start": 497.919,
+  "duration": 4.161,
+  "text": "market is starting to hedge for it. So"
+ },
+ {
+  "start": 500.319,
+  "duration": 3.761,
+  "text": "with just a few prompts, I was able to"
+ },
+ {
+  "start": 502.08,
+  "duration": 3.6,
+  "text": "create something that I've always wanted"
+ },
+ {
+  "start": 504.08,
+  "duration": 3.519,
+  "text": "reporting on the markets. So I started"
+ },
+ {
+  "start": 505.68,
+  "duration": 4.4,
+  "text": "simply with this make a prototype that"
+ },
+ {
+  "start": 507.599,
+  "duration": 4.721,
+  "text": "demonstrates something called an evade"
+ },
+ {
+  "start": 510.08,
+  "duration": 4.319,
+  "text": "omter. It's an analysis tool designed to"
+ },
+ {
+  "start": 512.32,
+  "duration": 4.399,
+  "text": "automate a gut check. So it ingests raw"
+ },
+ {
+  "start": 514.399,
+  "duration": 4.801,
+  "text": "earnings call transcripts to quantify"
+ },
+ {
+  "start": 516.719,
+  "duration": 5.44,
+  "text": "how direct or evasive an executive is"
+ },
+ {
+  "start": 519.2,
+  "duration": 5.68,
+  "text": "being. This is what I got. an actual"
+ },
+ {
+  "start": 522.159,
+  "duration": 4.8,
+  "text": "interactive dashboard ranking the last"
+ },
+ {
+  "start": 524.88,
+  "duration": 4.639,
+  "text": "mag 7 earnings calls on evasiveness"
+ },
+ {
+  "start": 526.959,
+  "duration": 4.721,
+  "text": "based on hedgewords deflections and"
+ },
+ {
+  "start": 529.519,
+  "duration": 4.721,
+  "text": "other quantifiers. Now Meta Zuckerberg"
+ },
+ {
+  "start": 531.68,
+  "duration": 4.88,
+  "text": "that got the highest score meaning the"
+ },
+ {
+  "start": 534.24,
+  "duration": 4.4,
+  "text": "most evasive Microsoft the lowest"
+ },
+ {
+  "start": 536.56,
+  "duration": 3.839,
+  "text": "meaning the least evasive. So this was"
+ },
+ {
+  "start": 538.64,
+  "duration": 5.199,
+  "text": "truly a wow moment for me and"
+ },
+ {
+  "start": 540.399,
+  "duration": 5.921,
+  "text": "potentially just as or more useful than"
+ },
+ {
+  "start": 543.839,
+  "duration": 4.321,
+  "text": "a professional market terminal. Now"
+ },
+ {
+  "start": 546.32,
+  "duration": 3.6,
+  "text": "Claude Co-work is only available with a"
+ },
+ {
+  "start": 548.16,
+  "duration": 4.16,
+  "text": "Cloud Max subscription. That's a hundred"
+ },
+ {
+  "start": 549.92,
+  "duration": 4.32,
+  "text": "bucks a month. But there's other"
+ },
+ {
+  "start": 552.32,
+  "duration": 3.84,
+  "text": "platforms like Replet that offer"
+ },
+ {
+  "start": 554.24,
+  "duration": 3.92,
+  "text": "something similar for free. And now it"
+ },
+ {
+  "start": 556.16,
+  "duration": 3.84,
+  "text": "has the ability to push apps straight to"
+ },
+ {
+  "start": 558.16,
+  "duration": 3.359,
+  "text": "the app store. A source tells me that"
+ },
+ {
+  "start": 560.0,
+  "duration": 3.76,
+  "text": "it's nearing a new funding round that"
+ },
+ {
+  "start": 561.519,
+  "duration": 4.721,
+  "text": "would triple its valuation to $9"
+ },
+ {
+  "start": 563.76,
+  "duration": 3.92,
+  "text": "billion. Now, in a nutshell, guys, that"
+ },
+ {
+  "start": 566.24,
+  "duration": 4.24,
+  "text": "is what is scaring the software trade."
+ },
+ {
+  "start": 567.68,
+  "duration": 4.32,
+  "text": "The cost of building custom software, it"
+ },
+ {
+  "start": 570.48,
+  "duration": 3.76,
+  "text": "just collapsed. The question for"
+ },
+ {
+  "start": 572.0,
+  "duration": 4.24,
+  "text": "investors now is which companies are"
+ },
+ {
+  "start": 574.24,
+  "duration": 4.0,
+  "text": "systems of record that stay sticky and"
+ },
+ {
+  "start": 576.24,
+  "duration": 4.159,
+  "text": "which ones were charging for a"
+ },
+ {
+  "start": 578.24,
+  "duration": 4.48,
+  "text": "convenience that is now being disrupted"
+ },
+ {
+  "start": 580.399,
+  "duration": 4.0,
+  "text": "by these tools. One more example for you"
+ },
+ {
+  "start": 582.72,
+  "duration": 4.48,
+  "text": "guys, something that I spun up this"
+ },
+ {
+  "start": 584.399,
+  "duration": 5.841,
+  "text": "morning on Replet. This is the market"
+ },
+ {
+  "start": 587.2,
+  "duration": 6.16,
+  "text": "jukebox right here. It is a real time"
+ },
+ {
+  "start": 590.24,
+  "duration": 5.12,
+  "text": "dashboard that turns the S&P 500 into a"
+ },
+ {
+  "start": 593.36,
+  "duration": 4.08,
+  "text": "dynamic playlist. I know Carl would"
+ },
+ {
+  "start": 595.36,
+  "duration": 3.919,
+  "text": "appreciate this too. It was literally"
+ },
+ {
+  "start": 597.44,
+  "duration": 3.76,
+  "text": "one prompt. So, as the markets they"
+ },
+ {
+  "start": 599.279,
+  "duration": 4.321,
+  "text": "trade sideways this morning, the vibe is"
+ },
+ {
+  "start": 601.2,
+  "duration": 4.4,
+  "text": "chill and so it's playing yacht rock."
+ },
+ {
+  "start": 603.6,
+  "duration": 4.4,
+  "text": "Sarah, I was going to make it Taylor"
+ },
+ {
+  "start": 605.6,
+  "duration": 4.64,
+  "text": "Swift coded for you, but I ran out of"
+ },
+ {
+  "start": 608.0,
+  "duration": 3.68,
+  "text": "credits, so I owe you that. But it"
+ },
+ {
+  "start": 610.24,
+  "duration": 3.92,
+  "text": "brings up another key point. This"
+ },
+ {
+  "start": 611.68,
+  "duration": 4.399,
+  "text": "requires just an enormous amount of"
+ },
+ {
+  "start": 614.16,
+  "duration": 3.679,
+  "text": "compute, which may be the bullcase for"
+ },
+ {
+  "start": 616.079,
+  "duration": 3.76,
+  "text": "the AI infrastructure buildout."
+ },
+ {
+  "start": 617.839,
+  "duration": 4.24,
+  "text": ">> This is what the software companies do,"
+ },
+ {
+  "start": 619.839,
+  "duration": 3.921,
+  "text": "and this is what Ben and others have"
+ },
+ {
+  "start": 622.079,
+  "duration": 5.041,
+  "text": "been saying why they've been selling off"
+ },
+ {
+  "start": 623.76,
+  "duration": 5.36,
+  "text": "because it takes the cost down."
+ },
+ {
+  "start": 627.12,
+  "duration": 3.44,
+  "text": "Absolutely. It basically collapses the"
+ },
+ {
+  "start": 629.12,
+  "duration": 3.04,
+  "text": "cost. So there's something among the"
+ },
+ {
+  "start": 630.56,
+  "duration": 3.68,
+  "text": "folks that I talked to that is really"
+ },
+ {
+  "start": 632.16,
+  "duration": 3.679,
+  "text": "key and that is like which software"
+ },
+ {
+  "start": 634.24,
+  "duration": 2.88,
+  "text": "companies seen and I've heard workday"
+ },
+ {
+  "start": 635.839,
+  "duration": 3.201,
+  "text": "and Salesforce the ones that have sort"
+ },
+ {
+  "start": 637.12,
+  "duration": 3.6,
+  "text": "of been targeted in this they do have"
+ },
+ {
+  "start": 639.04,
+  "duration": 4.32,
+  "text": "important systems of record so they"
+ },
+ {
+  "start": 640.72,
+  "duration": 4.32,
+  "text": "can't be as easily displaced but uh"
+ },
+ {
+  "start": 643.36,
+  "duration": 3.919,
+  "text": "someone recently told me you know a"
+ },
+ {
+  "start": 645.04,
+  "duration": 4.96,
+  "text": "zenesk maybe that's just a nice to have"
+ },
+ {
+  "start": 647.279,
+  "duration": 5.12,
+  "text": "and that is more you know capable of"
+ },
+ {
+  "start": 650.0,
+  "duration": 4.399,
+  "text": "being disrupted. Um, but it just shows"
+ },
+ {
+  "start": 652.399,
+  "duration": 3.601,
+  "text": "you I mean what I've been doing now is"
+ },
+ {
+  "start": 654.399,
+  "duration": 3.281,
+  "text": "sort of like that's what I'm doing. I"
+ },
+ {
+  "start": 656.0,
+  "duration": 3.36,
+  "text": "have zero coding or technical experience"
+ },
+ {
+  "start": 657.68,
+  "duration": 3.599,
+  "text": "and I was able to whip up a number of"
+ },
+ {
+  "start": 659.36,
+  "duration": 4.24,
+  "text": "apps in the past few weeks. So did you"
+ },
+ {
+  "start": 661.279,
+  "duration": 5.521,
+  "text": "know our tech check producer Jasmine."
+ },
+ {
+  "start": 663.6,
+  "duration": 5.52,
+  "text": "Someone who can actually code can do far"
+ },
+ {
+  "start": 666.8,
+  "duration": 3.92,
+  "text": "more and even I'll be able to do more a"
+ },
+ {
+  "start": 669.12,
+  "duration": 3.36,
+  "text": "week from now because these tools are"
+ },
+ {
+  "start": 670.72,
+  "duration": 2.88,
+  "text": "only going to get better. This is the"
+ },
+ {
+  "start": 672.48,
+  "duration": 3.2,
+  "text": "worst that they're going to be right"
+ },
+ {
+  "start": 673.6,
+  "duration": 4.72,
+  "text": "now. So you can imagine five years from"
+ },
+ {
+  "start": 675.68,
+  "duration": 3.92,
+  "text": "now are you going to be able to v code"
+ },
+ {
+  "start": 678.32,
+  "duration": 3.28,
+  "text": "even more important software"
+ },
+ {
+  "start": 679.6,
+  "duration": 3.28,
+  "text": "applications? I mean the obvious answer"
+ },
+ {
+  "start": 681.6,
+  "duration": 2.479,
+  "text": "seems yes and I think that's what's"
+ },
+ {
+  "start": 682.88,
+  "duration": 2.959,
+  "text": "pressuring software stocks."
+ },
+ {
+  "start": 684.079,
+  "duration": 4.241,
+  "text": ">> Vibe coding collapses the barrier"
+ },
+ {
+  "start": 685.839,
+  "duration": 4.881,
+  "text": "between having an idea and building the"
+ },
+ {
+  "start": 688.32,
+  "duration": 4.4,
+  "text": "thing and that unlocks creativity from"
+ },
+ {
+  "start": 690.72,
+  "duration": 4.4,
+  "text": "billions of people who were never part"
+ },
+ {
+  "start": 692.72,
+  "duration": 4.32,
+  "text": "of the software economy before. So I've"
+ },
+ {
+  "start": 695.12,
+  "duration": 3.6,
+  "text": "been using tools like Replet for a few"
+ },
+ {
+  "start": 697.04,
+  "duration": 3.68,
+  "text": "months now and the experience is"
+ },
+ {
+  "start": 698.72,
+  "duration": 3.76,
+  "text": "genuinely mind-blowing if you haven't"
+ },
+ {
+  "start": 700.72,
+  "duration": 3.52,
+  "text": "tried it. I can describe what I want in"
+ },
+ {
+  "start": 702.48,
+  "duration": 4.0,
+  "text": "plain English. Build me a dashboard that"
+ },
+ {
+  "start": 704.24,
+  "duration": 4.4,
+  "text": "tracks these metrics and these displays"
+ },
+ {
+  "start": 706.48,
+  "duration": 3.76,
+  "text": "or I have a business where I help people"
+ },
+ {
+  "start": 708.64,
+  "duration": 3.759,
+  "text": "with their YouTube channels. Maybe I"
+ },
+ {
+  "start": 710.24,
+  "duration": 4.24,
+  "text": "want to run a spell check on the video"
+ },
+ {
+  "start": 712.399,
+  "duration": 3.601,
+  "text": "edits that my editors have made. The"
+ },
+ {
+  "start": 714.48,
+  "duration": 4.24,
+  "text": "thing that would have cost me thousands"
+ },
+ {
+  "start": 716.0,
+  "duration": 4.72,
+  "text": "of dollars and taken a developer weeks"
+ },
+ {
+  "start": 718.72,
+  "duration": 3.28,
+  "text": "or months, I can prototype in an"
+ },
+ {
+  "start": 720.72,
+  "duration": 3.119,
+  "text": "afternoon. And if I don't like"
+ },
+ {
+  "start": 722.0,
+  "duration": 3.76,
+  "text": "something, I just tell it to change it."
+ },
+ {
+  "start": 723.839,
+  "duration": 3.521,
+  "text": "No back and forth and trying to explain"
+ },
+ {
+  "start": 725.76,
+  "duration": 3.6,
+  "text": "my vision to someone who interprets"
+ },
+ {
+  "start": 727.36,
+  "duration": 4.159,
+  "text": "everything differently. The AI actually"
+ },
+ {
+  "start": 729.36,
+  "duration": 3.919,
+  "text": "understands what I mean. This is what's"
+ },
+ {
+  "start": 731.519,
+  "duration": 4.0,
+  "text": "scaring the software industry right now."
+ },
+ {
+  "start": 733.279,
+  "duration": 4.24,
+  "text": "The cost of building custom software"
+ },
+ {
+  "start": 735.519,
+  "duration": 3.281,
+  "text": "just completely collapsed. Think about"
+ },
+ {
+  "start": 737.519,
+  "duration": 3.841,
+  "text": "what that means for companies like"
+ },
+ {
+  "start": 738.8,
+  "duration": 4.4,
+  "text": "Zenesk or Salesforce or any SAS tool"
+ },
+ {
+  "start": 741.36,
+  "duration": 4.08,
+  "text": "that charges monthly fees for something"
+ },
+ {
+  "start": 743.2,
+  "duration": 4.0,
+  "text": "that could now be built inhouse. Some of"
+ },
+ {
+  "start": 745.44,
+  "duration": 3.839,
+  "text": "these companies are systems of record."
+ },
+ {
+  "start": 747.2,
+  "duration": 3.759,
+  "text": "They've got your data, your workflow,"
+ },
+ {
+  "start": 749.279,
+  "duration": 4.081,
+  "text": "years of history. They're probably"
+ },
+ {
+  "start": 750.959,
+  "duration": 4.641,
+  "text": "sticky, but anything that's just a nice"
+ },
+ {
+  "start": 753.36,
+  "duration": 4.88,
+  "text": "to have a convenience layer that's"
+ },
+ {
+  "start": 755.6,
+  "duration": 4.96,
+  "text": "vulnerable. Why pay 50 bucks per seat"
+ },
+ {
+  "start": 758.24,
+  "duration": 5.36,
+  "text": "per month for a tool when you can vibe"
+ },
+ {
+  "start": 760.56,
+  "duration": 4.8,
+  "text": "code your own version for a very low"
+ },
+ {
+  "start": 763.6,
+  "duration": 2.799,
+  "text": "price? The flip side of this, and I"
+ },
+ {
+  "start": 765.36,
+  "duration": 3.12,
+  "text": "think this is the more interesting"
+ },
+ {
+  "start": 766.399,
+  "duration": 4.24,
+  "text": "story, is what happens when you give"
+ },
+ {
+  "start": 768.48,
+  "duration": 4.479,
+  "text": "creative power to people who never had"
+ },
+ {
+  "start": 770.639,
+  "duration": 4.0,
+  "text": "it before. Three billion people use the"
+ },
+ {
+  "start": 772.959,
+  "duration": 3.361,
+  "text": "internet who don't speak English as"
+ },
+ {
+  "start": 774.639,
+  "duration": 3.521,
+  "text": "their first language. They've never been"
+ },
+ {
+  "start": 776.32,
+  "duration": 3.199,
+  "text": "able to participate in software"
+ },
+ {
+  "start": 778.16,
+  "duration": 3.28,
+  "text": "development because all the"
+ },
+ {
+  "start": 779.519,
+  "duration": 3.841,
+  "text": "documentation, all the tools, all the"
+ },
+ {
+  "start": 781.44,
+  "duration": 4.959,
+  "text": "communities were built for English"
+ },
+ {
+  "start": 783.36,
+  "duration": 4.64,
+  "text": "speakers with technical backgrounds. Now"
+ },
+ {
+  "start": 786.399,
+  "duration": 3.841,
+  "text": "they can describe what they want in"
+ },
+ {
+  "start": 788.0,
+  "duration": 4.079,
+  "text": "their own words and AI will build it."
+ },
+ {
+  "start": 790.24,
+  "duration": 4.56,
+  "text": "that's bringing billions of people into"
+ },
+ {
+  "start": 792.079,
+  "duration": 4.721,
+  "text": "the global economy as creators instead"
+ },
+ {
+  "start": 794.8,
+  "duration": 3.76,
+  "text": "of just consumers. And the compute angle"
+ },
+ {
+  "start": 796.8,
+  "duration": 3.279,
+  "text": "that was mentioned at the end is worth"
+ },
+ {
+  "start": 798.56,
+  "duration": 3.6,
+  "text": "paying attention to as well. Every"
+ },
+ {
+  "start": 800.079,
+  "duration": 4.801,
+  "text": "prompt, every code, every generation,"
+ },
+ {
+  "start": 802.16,
+  "duration": 4.56,
+  "text": "every iteration, that's GPU cycles. The"
+ },
+ {
+  "start": 804.88,
+  "duration": 3.28,
+  "text": "infrastructure buildout for AI isn't"
+ },
+ {
+  "start": 806.72,
+  "duration": 3.2,
+  "text": "slowing down because these tools are"
+ },
+ {
+  "start": 808.16,
+  "duration": 4.0,
+  "text": "only getting more popular and they're"
+ },
+ {
+  "start": 809.92,
+  "duration": 4.32,
+  "text": "going to get better. G built a tool in"
+ },
+ {
+  "start": 812.16,
+  "duration": 4.16,
+  "text": "30 minutes today and someone in the"
+ },
+ {
+  "start": 814.24,
+  "duration": 3.52,
+  "text": "future will build that in 5 minutes. The"
+ },
+ {
+  "start": 816.32,
+  "duration": 3.44,
+  "text": "models are improving exponentially,"
+ },
+ {
+  "start": 817.76,
+  "duration": 4.079,
+  "text": "which means the gap between I have an"
+ },
+ {
+  "start": 819.76,
+  "duration": 3.759,
+  "text": "idea and I have a working product keeps"
+ },
+ {
+  "start": 821.839,
+  "duration": 3.44,
+  "text": "shrinking. If you're not experimenting"
+ },
+ {
+  "start": 823.519,
+  "duration": 4.241,
+  "text": "with these tools right now, you're"
+ },
+ {
+  "start": 825.279,
+  "duration": 4.401,
+  "text": "falling behind people who are. And the"
+ },
+ {
+  "start": 827.76,
+  "duration": 3.84,
+  "text": "barrier of trying them is literally just"
+ },
+ {
+  "start": 829.68,
+  "duration": 4.08,
+  "text": "downloading an app and typing what you"
+ },
+ {
+  "start": 831.6,
+  "duration": 4.56,
+  "text": "want to build. Now, let's take a look on"
+ },
+ {
+  "start": 833.76,
+  "duration": 4.0,
+  "text": "what Jensen Hang said very recently"
+ },
+ {
+  "start": 836.16,
+  "duration": 3.2,
+  "text": "about this topic."
+ },
+ {
+  "start": 837.76,
+  "duration": 3.28,
+  "text": ">> One of my favorite things is just vibe"
+ },
+ {
+  "start": 839.36,
+  "duration": 4.24,
+  "text": "coding. Anybody could be a software"
+ },
+ {
+  "start": 841.04,
+  "duration": 4.88,
+  "text": "programmer now. and and vibe coding is"
+ },
+ {
+  "start": 843.6,
+  "duration": 3.44,
+  "text": "creating software that you know is"
+ },
+ {
+  "start": 845.92,
+  "duration": 3.919,
+  "text": "better than a lot of software"
+ },
+ {
+  "start": 847.04,
+  "duration": 5.44,
+  "text": "programmers. And so I love the work that"
+ },
+ {
+  "start": 849.839,
+  "duration": 4.401,
+  "text": "cursor does. I love you I met the CEO of"
+ },
+ {
+  "start": 852.48,
+  "duration": 4.96,
+  "text": "Loveable the other day and he's terrific"
+ },
+ {
+  "start": 854.24,
+  "duration": 5.68,
+  "text": "guy and and a startup in Sweden and and"
+ },
+ {
+  "start": 857.44,
+  "duration": 4.639,
+  "text": "I'm really happy to see that. And so, so"
+ },
+ {
+  "start": 859.92,
+  "duration": 4.4,
+  "text": "I think that that AI is going to close"
+ },
+ {
+  "start": 862.079,
+  "duration": 5.601,
+  "text": "the technology divide and everybody who"
+ },
+ {
+  "start": 864.32,
+  "duration": 5.28,
+  "text": "who are really gifted at their craft,"
+ },
+ {
+  "start": 867.68,
+  "duration": 4.56,
+  "text": "but maybe they don't know how to scale"
+ },
+ {
+  "start": 869.6,
+  "duration": 4.56,
+  "text": "themselves with technology, they now"
+ },
+ {
+  "start": 872.24,
+  "duration": 4.64,
+  "text": "have AI to help scale them."
+ },
+ {
+  "start": 874.16,
+  "duration": 5.039,
+  "text": ">> And so one of the stories that that the"
+ },
+ {
+  "start": 876.88,
+  "duration": 4.0,
+  "text": "Loveable CEO was telling me is all these"
+ },
+ {
+  "start": 879.199,
+  "duration": 4.401,
+  "text": "companies, all these people are creating"
+ },
+ {
+  "start": 880.88,
+  "duration": 5.199,
+  "text": "basically small businesses and from the"
+ },
+ {
+  "start": 883.6,
+  "duration": 4.16,
+  "text": "software that was written by lovable,"
+ },
+ {
+  "start": 886.079,
+  "duration": 3.361,
+  "text": "they're making two three million dollars"
+ },
+ {
+  "start": 887.76,
+  "duration": 2.56,
+  "text": "a year now."
+ },
+ {
+  "start": 889.44,
+  "duration": 1.759,
+  "text": "That's incredible."
+ },
+ {
+  "start": 890.32,
+  "duration": 3.44,
+  "text": ">> It is."
+ },
+ {
+  "start": 891.199,
+  "duration": 6.32,
+  "text": ">> And so they're welcomed into, you know,"
+ },
+ {
+  "start": 893.76,
+  "duration": 5.68,
+  "text": "the world's economy. Um, not burdened by"
+ },
+ {
+  "start": 897.519,
+  "duration": 4.241,
+  "text": "technology anymore because AI made that"
+ },
+ {
+  "start": 899.44,
+  "duration": 5.28,
+  "text": "possible. And so, so I I have a feeling"
+ },
+ {
+  "start": 901.76,
+  "duration": 5.6,
+  "text": "that that the five years from now, it is"
+ },
+ {
+  "start": 904.72,
+  "duration": 5.6,
+  "text": "likely that we're all going to be more"
+ },
+ {
+  "start": 907.36,
+  "duration": 5.599,
+  "text": "gainfully employed, that the economy is"
+ },
+ {
+  "start": 910.32,
+  "duration": 5.68,
+  "text": "going to be more productive. uh"
+ },
+ {
+  "start": 912.959,
+  "duration": 5.201,
+  "text": "hopefully the GDP actually grows"
+ },
+ {
+  "start": 916.0,
+  "duration": 3.839,
+  "text": "uh because of the short you know"
+ },
+ {
+  "start": 918.16,
+  "duration": 5.039,
+  "text": "overcoming the shortage the labor"
+ },
+ {
+  "start": 919.839,
+  "duration": 5.841,
+  "text": "shortage that we have um and uh"
+ },
+ {
+  "start": 923.199,
+  "duration": 4.401,
+  "text": "inflation will go down um you know a lot"
+ },
+ {
+  "start": 925.68,
+  "duration": 4.08,
+  "text": "more fields of sciences are are being"
+ },
+ {
+  "start": 927.6,
+  "duration": 3.599,
+  "text": "tackled and of course you know our"
+ },
+ {
+  "start": 929.76,
+  "duration": 3.519,
+  "text": "technology would change a lot then but"
+ },
+ {
+  "start": 931.199,
+  "duration": 5.921,
+  "text": "that that's the part that that's less"
+ },
+ {
+  "start": 933.279,
+  "duration": 6.56,
+  "text": "interesting in five years time to us"
+ },
+ {
+  "start": 937.12,
+  "duration": 4.88,
+  "text": "the computer is still a computer the"
+ },
+ {
+  "start": 939.839,
+  "duration": 4.56,
+  "text": "applications are just smarter"
+ },
+ {
+  "start": 942.0,
+  "duration": 5.36,
+  "text": "but they look like applications"
+ },
+ {
+  "start": 944.399,
+  "duration": 5.12,
+  "text": "and they're still software."
+ },
+ {
+  "start": 947.36,
+  "duration": 3.919,
+  "text": "We're doing e-commerce."
+ },
+ {
+  "start": 949.519,
+  "duration": 4.0,
+  "text": "Um maybe we don't go to websites"
+ },
+ {
+  "start": 951.279,
+  "duration": 4.24,
+  "text": "anymore, but our agents do the shopping"
+ },
+ {
+  "start": 953.519,
+  "duration": 3.281,
+  "text": "for us, but they're still buying it from"
+ },
+ {
+  "start": 955.519,
+  "duration": 1.68,
+  "text": "Amazon and others. Right."
+ },
+ {
+  "start": 956.8,
+  "duration": 2.24,
+  "text": ">> Right."
+ },
+ {
+  "start": 957.199,
+  "duration": 3.921,
+  "text": ">> And so I think a lot of things will"
+ },
+ {
+  "start": 959.04,
+  "duration": 5.44,
+  "text": "probably stay the same. And then maybe"
+ },
+ {
+  "start": 961.12,
+  "duration": 6.0,
+  "text": "maybe just one wish list is you know I"
+ },
+ {
+  "start": 964.48,
+  "duration": 4.96,
+  "text": "wish that that um and I hope that not"
+ },
+ {
+  "start": 967.12,
+  "duration": 4.56,
+  "text": "wish but I hope that the work that we're"
+ },
+ {
+  "start": 969.44,
+  "duration": 4.24,
+  "text": "doing with with robotics and and"
+ },
+ {
+  "start": 971.68,
+  "duration": 3.04,
+  "text": "humanoid robotics you know turn into"
+ },
+ {
+  "start": 973.68,
+  "duration": 3.76,
+  "text": "something"
+ },
+ {
+  "start": 974.72,
+  "duration": 5.2,
+  "text": ">> and and uh you know we we all have our"
+ },
+ {
+  "start": 977.44,
+  "duration": 3.44,
+  "text": "own version of R2-D2 and C3POS's running"
+ },
+ {
+  "start": 979.92,
+  "duration": 2.159,
+  "text": "around and"
+ },
+ {
+  "start": 980.88,
+  "duration": 3.199,
+  "text": ">> you know they're they're cute and"
+ },
+ {
+  "start": 982.079,
+  "duration": 4.32,
+  "text": "adorable and so I I I hope that that"
+ },
+ {
+  "start": 984.079,
+  "duration": 5.2,
+  "text": "that happens because there are a lot of"
+ },
+ {
+  "start": 986.399,
+  "duration": 4.481,
+  "text": "lonely people"
+ },
+ {
+  "start": 989.279,
+  "duration": 5.68,
+  "text": "and and I actually have been approached"
+ },
+ {
+  "start": 990.88,
+  "duration": 6.24,
+  "text": "by several that that that hopes to have"
+ },
+ {
+  "start": 994.959,
+  "duration": 2.721,
+  "text": "um robots that they can interact with at"
+ },
+ {
+  "start": 997.12,
+  "duration": 2.24,
+  "text": "home"
+ },
+ {
+  "start": 997.68,
+  "duration": 4.64,
+  "text": ">> because they're living by themselves and"
+ },
+ {
+  "start": 999.36,
+  "duration": 4.08,
+  "text": "they're getting older and uh you know"
+ },
+ {
+  "start": 1002.32,
+  "duration": 2.879,
+  "text": "and so there there are a lot of"
+ },
+ {
+  "start": 1003.44,
+  "duration": 3.92,
+  "text": "different reasons why these robots could"
+ },
+ {
+  "start": 1005.199,
+  "duration": 3.921,
+  "text": "be quite quite helpful and not not to"
+ },
+ {
+  "start": 1007.36,
+  "duration": 3.36,
+  "text": "mention they're just adorable and so"
+ },
+ {
+  "start": 1009.12,
+  "duration": 3.12,
+  "text": "that's that's an extra bonus of all the"
+ },
+ {
+  "start": 1010.72,
+  "duration": 4.08,
+  "text": "things that we're doing. One of our"
+ },
+ {
+  "start": 1012.24,
+  "duration": 5.519,
+  "text": "clients started with zero audience. Now"
+ },
+ {
+  "start": 1014.8,
+  "duration": 5.039,
+  "text": "they're doing $100,000 months thanks to"
+ },
+ {
+  "start": 1017.759,
+  "duration": 4.161,
+  "text": "YouTube. And they're not alone. We've"
+ },
+ {
+  "start": 1019.839,
+  "duration": 3.841,
+  "text": "helped three businesses hit that level"
+ },
+ {
+  "start": 1021.92,
+  "duration": 3.36,
+  "text": "just by growing them a YouTube channel."
+ },
+ {
+  "start": 1023.68,
+  "duration": 5.44,
+  "text": "Want to see how this could work for your"
+ },
+ {
+  "start": 1025.28,
+  "duration": 3.84,
+  "text": "business? Book a call with me below."
+ }
+]

@@ -1,0 +1,3812 @@
+[
+ {
+  "start": 0.0,
+  "duration": 5.48,
+  "text": "Everyone's been treating the AI layoff"
+ },
+ {
+  "start": 2.84,
+  "duration": 5.12,
+  "text": "headlines as proof that the job"
+ },
+ {
+  "start": 5.48,
+  "duration": 4.6,
+  "text": "apocalypse has started, but the actual"
+ },
+ {
+  "start": 7.96,
+  "duration": 5.36,
+  "text": "data is saying something completely"
+ },
+ {
+  "start": 10.08,
+  "duration": 6.24,
+  "text": "different. And now, even Anthropic CEO"
+ },
+ {
+  "start": 13.32,
+  "duration": 5.8,
+  "text": "and founder Dario Amodei is backtracking"
+ },
+ {
+  "start": 16.32,
+  "duration": 4.84,
+  "text": "on the AI doom argument he's been"
+ },
+ {
+  "start": 19.12,
+  "duration": 4.8,
+  "text": "making. I want to take you through three"
+ },
+ {
+  "start": 21.16,
+  "duration": 5.24,
+  "text": "conversations that tell a more coherent"
+ },
+ {
+  "start": 23.92,
+  "duration": 5.12,
+  "text": "story with the labor market data really"
+ },
+ {
+  "start": 26.4,
+  "duration": 5.84,
+  "text": "shows what Jensen Huang thinks is"
+ },
+ {
+  "start": 29.04,
+  "duration": 5.68,
+  "text": "driving computer demand to new highs and"
+ },
+ {
+  "start": 32.24,
+  "duration": 5.0,
+  "text": "what Tom Lee is seeing in the market"
+ },
+ {
+  "start": 34.72,
+  "duration": 6.16,
+  "text": "that makes him think the next 2 years"
+ },
+ {
+  "start": 37.24,
+  "duration": 4.56,
+  "text": "could be unlike anything we have seen"
+ },
+ {
+  "start": 40.88,
+  "duration": 1.96,
+  "text": "before."
+ },
+ {
+  "start": 41.8,
+  "duration": 3.72,
+  "text": ">> We're going to transition to the next"
+ },
+ {
+  "start": 42.84,
+  "duration": 6.12,
+  "text": "topic. There is some evidence that Dario"
+ },
+ {
+  "start": 45.52,
+  "duration": 3.64,
+  "text": "is mitigating his doomer rhetoric. Yes,"
+ },
+ {
+  "start": 48.96,
+  "duration": 1.88,
+  "text": "I know that."
+ },
+ {
+  "start": 49.16,
+  "duration": 3.32,
+  "text": ">> Let me get to it. Yeah, yeah. I got to"
+ },
+ {
+  "start": 50.84,
+  "duration": 4.48,
+  "text": "it here. All right, we we got to have to"
+ },
+ {
+  "start": 52.48,
+  "duration": 5.04,
+  "text": "talk for the 16th time in the last 18"
+ },
+ {
+  "start": 55.32,
+  "duration": 5.36,
+  "text": "months about AI's impact on labor"
+ },
+ {
+  "start": 57.52,
+  "duration": 4.76,
+  "text": "because, again, this chaotic,"
+ },
+ {
+  "start": 60.68,
+  "duration": 3.68,
+  "text": "schizophrenic"
+ },
+ {
+  "start": 62.28,
+  "duration": 3.64,
+  "text": "interpretation of the data continues."
+ },
+ {
+  "start": 64.36,
+  "duration": 4.12,
+  "text": "Cloudflare, as we talked about last"
+ },
+ {
+  "start": 65.92,
+  "duration": 5.12,
+  "text": "week, shout out Matt Prince,"
+ },
+ {
+  "start": 68.48,
+  "duration": 4.04,
+  "text": "eleven Chamath's favorite CEO,"
+ },
+ {
+  "start": 71.04,
+  "duration": 2.4,
+  "text": ">> Letter of the year."
+ },
+ {
+  "start": 72.52,
+  "duration": 1.8,
+  "text": ">> Letter of the year."
+ },
+ {
+  "start": 73.44,
+  "duration": 2.28,
+  "text": ">> Letter of the year."
+ },
+ {
+  "start": 74.32,
+  "duration": 2.36,
+  "text": ">> He cut 20%"
+ },
+ {
+  "start": 75.72,
+  "duration": 3.04,
+  "text": ">> for the letter of the year."
+ },
+ {
+  "start": 76.68,
+  "duration": 4.04,
+  "text": ">> 1,100 [laughter] making friends every"
+ },
+ {
+  "start": 78.76,
+  "duration": 3.08,
+  "text": "week, Chamath, here on the program."
+ },
+ {
+  "start": 80.72,
+  "duration": 3.92,
+  "text": ">> So,"
+ },
+ {
+  "start": 81.84,
+  "duration": 6.56,
+  "text": ">> they both blamed AI explicitly and"
+ },
+ {
+  "start": 84.64,
+  "duration": 5.92,
+  "text": "specifically, and Zuck then paired his"
+ },
+ {
+  "start": 88.4,
+  "duration": 4.56,
+  "text": "8,000"
+ },
+ {
+  "start": 90.56,
+  "duration": 6.44,
+  "text": "cuts at Meta with the fact that he has"
+ },
+ {
+  "start": 92.96,
+  "duration": 5.84,
+  "text": "put uh spyware on everybody's laptop to"
+ },
+ {
+  "start": 97.0,
+  "duration": 4.28,
+  "text": "study every employee to make their"
+ },
+ {
+  "start": 98.8,
+  "duration": 4.16,
+  "text": "training data better. That got leaked,"
+ },
+ {
+  "start": 101.28,
+  "duration": 3.32,
+  "text": "and people thought, \"Hey, that's a Black"
+ },
+ {
+  "start": 102.96,
+  "duration": 4.04,
+  "text": "Mirror episode. We're we're working at"
+ },
+ {
+  "start": 104.6,
+  "duration": 5.2,
+  "text": "Meta in order to, you know, get our"
+ },
+ {
+  "start": 107.0,
+  "duration": 5.56,
+  "text": "2-year severance package.\" But, on the"
+ },
+ {
+  "start": 109.8,
+  "duration": 6.6,
+  "text": "other side of the table, Goldman Sachs's"
+ },
+ {
+  "start": 112.56,
+  "duration": 6.0,
+  "text": "uh CEO, David Solomon, wrote an op-ed in"
+ },
+ {
+  "start": 116.4,
+  "duration": 5.04,
+  "text": "the New York Times. I'm the CEO of"
+ },
+ {
+  "start": 118.56,
+  "duration": 5.08,
+  "text": "Goldman Sachs, period. The AI job"
+ },
+ {
+  "start": 121.44,
+  "duration": 4.44,
+  "text": "apocalypse is overblown, period."
+ },
+ {
+  "start": 123.64,
+  "duration": 4.52,
+  "text": "Obviously, he might be fighting for that"
+ },
+ {
+  "start": 125.88,
+  "duration": 4.599,
+  "text": "Anthropic or OpenAI"
+ },
+ {
+  "start": 128.16,
+  "duration": 4.44,
+  "text": "IPO in the coming months, or maybe he's"
+ },
+ {
+  "start": 130.479,
+  "duration": 4.841,
+  "text": "doing it right now. He made three"
+ },
+ {
+  "start": 132.6,
+  "duration": 5.0,
+  "text": "points. AI won't eliminate 25% of jobs,"
+ },
+ {
+  "start": 135.32,
+  "duration": 4.36,
+  "text": "it's going to automate 25% of work"
+ },
+ {
+  "start": 137.6,
+  "duration": 3.88,
+  "text": "hours, and workers will fill that time"
+ },
+ {
+  "start": 139.68,
+  "duration": 2.88,
+  "text": "with higher-level tasks. Obviously, that"
+ },
+ {
+  "start": 141.48,
+  "duration": 2.64,
+  "text": "didn't happen in the case of"
+ },
+ {
+  "start": 142.56,
+  "duration": 3.16,
+  "text": "Zuckerberg's layoffs."
+ },
+ {
+  "start": 144.12,
+  "duration": 3.2,
+  "text": "Just because a job can be replaced"
+ },
+ {
+  "start": 145.72,
+  "duration": 4.76,
+  "text": "doesn't mean it will be. Bank tellers"
+ },
+ {
+  "start": 147.32,
+  "duration": 5.639,
+  "text": "increased after ATMs, live entertainment"
+ },
+ {
+  "start": 150.48,
+  "duration": 4.96,
+  "text": "became more popular after TV, and the US"
+ },
+ {
+  "start": 152.959,
+  "duration": 5.121,
+  "text": "labor market creates and destroys 25 to"
+ },
+ {
+  "start": 155.44,
+  "duration": 5.4,
+  "text": "35 million jobs annually, and the gross"
+ },
+ {
+  "start": 158.08,
+  "duration": 4.32,
+  "text": "churn dwarfs net losses."
+ },
+ {
+  "start": 160.84,
+  "duration": 3.92,
+  "text": "New categories like agentic AI"
+ },
+ {
+  "start": 162.4,
+  "duration": 3.48,
+  "text": "management are already hiring, yada yada"
+ },
+ {
+  "start": 164.76,
+  "duration": 2.56,
+  "text": "yada."
+ },
+ {
+  "start": 165.88,
+  "duration": 3.44,
+  "text": "Uh a publication called Fortune is"
+ },
+ {
+  "start": 167.32,
+  "duration": 4.16,
+  "text": "apparently still publishing AI slop, and"
+ },
+ {
+  "start": 169.32,
+  "duration": 5.52,
+  "text": "they say both Sam Altman and Dario have"
+ },
+ {
+  "start": 171.48,
+  "duration": 6.6,
+  "text": "walked back their AI job apocalypse"
+ },
+ {
+  "start": 174.84,
+  "duration": 5.76,
+  "text": "predictions as they gear up for an IPO."
+ },
+ {
+  "start": 178.08,
+  "duration": 3.6,
+  "text": "Sacks, have at it. You know, you've been"
+ },
+ {
+  "start": 180.6,
+  "duration": 3.56,
+  "text": "saying"
+ },
+ {
+  "start": 181.68,
+  "duration": 3.839,
+  "text": "uh and your prediction was you took the"
+ },
+ {
+  "start": 184.16,
+  "duration": 4.24,
+  "text": "other side, hey, we're going to create"
+ },
+ {
+  "start": 185.519,
+  "duration": 4.921,
+  "text": "more jobs. There was uh"
+ },
+ {
+  "start": 188.4,
+  "duration": 3.559,
+  "text": "a recent one of the job boards put out"
+ },
+ {
+  "start": 190.44,
+  "duration": 3.44,
+  "text": "some stats that the number of software"
+ },
+ {
+  "start": 191.959,
+  "duration": 4.241,
+  "text": "jobs is going up, the number of listings"
+ },
+ {
+  "start": 193.88,
+  "duration": 3.76,
+  "text": "of other jobs going down. So, I guess"
+ },
+ {
+  "start": 196.2,
+  "duration": 3.64,
+  "text": "you were probably in the camp of"
+ },
+ {
+  "start": 197.64,
+  "duration": 4.16,
+  "text": "creative destruction and churn"
+ },
+ {
+  "start": 199.84,
+  "duration": 3.0,
+  "text": "at this point, Sacks."
+ },
+ {
+  "start": 201.8,
+  "duration": 3.88,
+  "text": ">> Well, I mean, I think you should be"
+ },
+ {
+  "start": 202.84,
+  "duration": 5.64,
+  "text": "giving me more credit than that. Cuz my"
+ },
+ {
+  "start": 205.68,
+  "duration": 5.48,
+  "text": "most contrarian take back in January on"
+ },
+ {
+  "start": 208.48,
+  "duration": 5.8,
+  "text": "our prediction show is that AI would"
+ },
+ {
+  "start": 211.16,
+  "duration": 5.52,
+  "text": "lead to job gains, not job loss. And"
+ },
+ {
+  "start": 214.28,
+  "duration": 4.56,
+  "text": "over the past week, you've now seen the"
+ },
+ {
+  "start": 216.68,
+  "duration": 4.36,
+  "text": "narrative shift, I'd say almost"
+ },
+ {
+  "start": 218.84,
+  "duration": 3.64,
+  "text": "completely towards that position. So,"
+ },
+ {
+  "start": 221.04,
+  "duration": 3.8,
+  "text": "you have the CEO of Goldman Sachs"
+ },
+ {
+  "start": 222.48,
+  "duration": 3.72,
+  "text": "writing this in the New York Times. You"
+ },
+ {
+  "start": 224.84,
+  "duration": 2.8,
+  "text": "know, I don't think he'd be doing that"
+ },
+ {
+  "start": 226.2,
+  "duration": 3.52,
+  "text": "if he felt like he was completely"
+ },
+ {
+  "start": 227.64,
+  "duration": 5.36,
+  "text": "stepping out on a limb. Maybe even more"
+ },
+ {
+  "start": 229.72,
+  "duration": 6.84,
+  "text": "importantly, you had Sam and even Dario"
+ },
+ {
+  "start": 233.0,
+  "duration": 6.68,
+  "text": "now walking back their claims of massive"
+ },
+ {
+  "start": 236.56,
+  "duration": 5.24,
+  "text": "job loss and they explained why. Dario"
+ },
+ {
+  "start": 239.68,
+  "duration": 4.6,
+  "text": "said it's kind of like the 25% of work"
+ },
+ {
+  "start": 241.8,
+  "duration": 5.08,
+  "text": "hours thing. He said that AI might"
+ },
+ {
+  "start": 244.28,
+  "duration": 5.6,
+  "text": "automate away 90% of someone's task, but"
+ },
+ {
+  "start": 246.88,
+  "duration": 4.96,
+  "text": "the other 10% will expand"
+ },
+ {
+  "start": 249.88,
+  "duration": 5.12,
+  "text": "to do a whole bunch of new new tasks and"
+ },
+ {
+  "start": 251.84,
+  "duration": 5.64,
+  "text": "new things, which is very similar to the"
+ },
+ {
+  "start": 255.0,
+  "duration": 4.04,
+  "text": "the types of of arguments that people"
+ },
+ {
+  "start": 257.48,
+  "duration": 3.56,
+  "text": "like me have been saying and actually"
+ },
+ {
+  "start": 259.04,
+  "duration": 4.36,
+  "text": "that Jensen has been saying that just"
+ },
+ {
+  "start": 261.04,
+  "duration": 4.04,
+  "text": "because you automate away some task"
+ },
+ {
+  "start": 263.4,
+  "duration": 3.48,
+  "text": "doesn't mean that you automate away the"
+ },
+ {
+  "start": 265.08,
+  "duration": 4.48,
+  "text": "purpose of a job and now the worker is"
+ },
+ {
+  "start": 266.88,
+  "duration": 5.12,
+  "text": "freed up to do new things, to do the"
+ },
+ {
+  "start": 269.56,
+  "duration": 3.8,
+  "text": "higher complexity tasks that"
+ },
+ {
+  "start": 272.0,
+  "duration": 4.64,
+  "text": "David Solomon, the Goldman CEO, is"
+ },
+ {
+  "start": 273.36,
+  "duration": 5.84,
+  "text": "talking about. So, the fact that Dario"
+ },
+ {
+  "start": 276.64,
+  "duration": 5.52,
+  "text": "is now walking this back and coming"
+ },
+ {
+  "start": 279.2,
+  "duration": 5.56,
+  "text": "around to my position,"
+ },
+ {
+  "start": 282.16,
+  "duration": 5.08,
+  "text": "I think that that's kind of amazing."
+ },
+ {
+  "start": 284.76,
+  "duration": 2.8,
+  "text": "And uh where do I go to get my apology,"
+ },
+ {
+  "start": 287.24,
+  "duration": 1.618,
+  "text": "you know?"
+ },
+ {
+  "start": 287.56,
+  "duration": 1.64,
+  "text": ">> Well, well, well, we're going to have an"
+ },
+ {
+  "start": 288.858,
+  "duration": 2.102,
+  "text": ">> [laughter]"
+ },
+ {
+  "start": 289.2,
+  "duration": 3.6,
+  "text": ">> We're going to have an official apology"
+ },
+ {
+  "start": 290.96,
+  "duration": 4.6,
+  "text": "form that you can fill out. It's got"
+ },
+ {
+  "start": 292.8,
+  "duration": 4.28,
+  "text": "check boxes. I was wrong. And"
+ },
+ {
+  "start": 295.56,
+  "duration": 3.52,
+  "text": ">> I mean, some mornings I woke up"
+ },
+ {
+  "start": 297.08,
+  "duration": 4.32,
+  "text": "thinking, \"Why am I going out defending"
+ },
+ {
+  "start": 299.08,
+  "duration": 4.88,
+  "text": "these guys? You know, these idiots.\" I"
+ },
+ {
+  "start": 301.4,
+  "duration": 3.6,
+  "text": "mean, they're scaring the public with"
+ },
+ {
+  "start": 303.96,
+  "duration": 3.08,
+  "text": "all these"
+ },
+ {
+  "start": 305.0,
+  "duration": 4.32,
+  "text": "dire predictions about an apocalyptic"
+ },
+ {
+  "start": 307.04,
+  "duration": 3.8,
+  "text": "future. There was no data to support"
+ },
+ {
+  "start": 309.32,
+  "duration": 2.52,
+  "text": "that. I mean, we can all debate what's"
+ },
+ {
+  "start": 310.84,
+  "duration": 3.0,
+  "text": "going to happen in the future and we"
+ },
+ {
+  "start": 311.84,
+  "duration": 3.28,
+  "text": "probably should be humble about what is"
+ },
+ {
+  "start": 313.84,
+  "duration": 3.44,
+  "text": "going to happen in the future because we"
+ },
+ {
+  "start": 315.12,
+  "duration": 4.6,
+  "text": "don't completely know and this industry"
+ },
+ {
+  "start": 317.28,
+  "duration": 3.92,
+  "text": "is very dynamic, but you have to look at"
+ },
+ {
+  "start": 319.72,
+  "duration": 4.32,
+  "text": "what is the data that we have so far in"
+ },
+ {
+  "start": 321.2,
+  "duration": 5.16,
+  "text": "the current situation. And we do not see"
+ },
+ {
+  "start": 324.04,
+  "duration": 4.48,
+  "text": "data that supports massive job loss. You"
+ },
+ {
+  "start": 326.36,
+  "duration": 4.24,
+  "text": "can cite this layoff or that layoff, J."
+ },
+ {
+  "start": 328.52,
+  "duration": 4.2,
+  "text": "Cole. Those are anecdotes and the plural"
+ },
+ {
+  "start": 330.6,
+  "duration": 3.84,
+  "text": "of anecdotes is not data. If you look at"
+ },
+ {
+  "start": 332.72,
+  "duration": 4.36,
+  "text": "the actual data like Yale Budget Lab"
+ },
+ {
+  "start": 334.44,
+  "duration": 5.56,
+  "text": "did, they said no discernible disruption"
+ },
+ {
+  "start": 337.08,
+  "duration": 4.76,
+  "text": "in the labor market in the last 3 years"
+ },
+ {
+  "start": 340.0,
+  "duration": 4.2,
+  "text": "due to AI. They've done a comprehensive"
+ },
+ {
+  "start": 341.84,
+  "duration": 5.16,
+  "text": "study. You look at job postings for"
+ },
+ {
+  "start": 344.2,
+  "duration": 5.12,
+  "text": "software engineers, it's up 15% year"
+ },
+ {
+  "start": 347.0,
+  "duration": 5.92,
+  "text": "over year. The job postings for software"
+ },
+ {
+  "start": 349.32,
+  "duration": 6.48,
+  "text": "developers have hit a new 3-year high"
+ },
+ {
+  "start": 352.92,
+  "duration": 4.72,
+  "text": "despite the fact that coding is the"
+ },
+ {
+  "start": 355.8,
+  "duration": 2.88,
+  "text": "single breakout use case of AI this"
+ },
+ {
+  "start": 357.64,
+  "duration": 4.52,
+  "text": "year."
+ },
+ {
+  "start": 358.68,
+  "duration": 5.44,
+  "text": "So, if AI has not caused job elimination"
+ },
+ {
+  "start": 362.16,
+  "duration": 3.88,
+  "text": "for software developers, what category"
+ },
+ {
+  "start": 364.12,
+  "duration": 4.6,
+  "text": "has it caused? I mean"
+ },
+ {
+  "start": 366.04,
+  "duration": 4.96,
+  "text": "code is now the number one use case, I"
+ },
+ {
+  "start": 368.72,
+  "duration": 2.52,
+  "text": "think, of AI in the enterprise."
+ },
+ {
+  "start": 371.0,
+  "duration": 1.68,
+  "text": ">> Okay."
+ },
+ {
+  "start": 371.24,
+  "duration": 2.88,
+  "text": ">> Let's be honest. Over the last five or"
+ },
+ {
+  "start": 372.68,
+  "duration": 3.92,
+  "text": "10 years"
+ },
+ {
+  "start": 374.12,
+  "duration": 4.0,
+  "text": "a lot of companies over-hired."
+ },
+ {
+  "start": 376.6,
+  "duration": 3.4,
+  "text": "They miss-hired."
+ },
+ {
+  "start": 378.12,
+  "duration": 2.76,
+  "text": "The CEOs did not have a good handle on"
+ },
+ {
+  "start": 380.0,
+  "duration": 2.84,
+  "text": "it."
+ },
+ {
+  "start": 380.88,
+  "duration": 5.2,
+  "text": "Their OPEX budgets completely got"
+ },
+ {
+  "start": 382.84,
+  "duration": 5.72,
+  "text": "bloated, inflated,"
+ },
+ {
+  "start": 386.08,
+  "duration": 4.4,
+  "text": "and they need to sort of get back to"
+ },
+ {
+  "start": 388.56,
+  "duration": 2.96,
+  "text": "where they were, get back to a fighting"
+ },
+ {
+  "start": 390.48,
+  "duration": 3.64,
+  "text": "weight."
+ },
+ {
+  "start": 391.52,
+  "duration": 3.8,
+  "text": "And what's this old adage of never"
+ },
+ {
+  "start": 394.12,
+  "duration": 3.08,
+  "text": ">> Never waste a crisis."
+ },
+ {
+  "start": 395.32,
+  "duration": 3.24,
+  "text": ">> Never let a good crisis go to waste."
+ },
+ {
+  "start": 397.2,
+  "duration": 3.96,
+  "text": ">> Exactly. And so, they point to this"
+ },
+ {
+  "start": 398.56,
+  "duration": 3.88,
+  "text": "thing, it's very simple to say, it's AI,"
+ },
+ {
+  "start": 401.16,
+  "duration": 3.68,
+  "text": "it's two letters, and say, \"We're going"
+ },
+ {
+  "start": 402.44,
+  "duration": 4.479,
+  "text": "to fire people.\" But, underneath that,"
+ },
+ {
+  "start": 404.84,
+  "duration": 4.36,
+  "text": "it's not AI, cuz we know this, it hasn't"
+ },
+ {
+  "start": 406.919,
+  "duration": 4.281,
+  "text": "done anything measurable yet at the end"
+ },
+ {
+  "start": 409.2,
+  "duration": 4.12,
+  "text": "consumption of these tokens."
+ },
+ {
+  "start": 411.2,
+  "duration": 4.52,
+  "text": "Nobody is standing there and saying,"
+ },
+ {
+  "start": 413.32,
+  "duration": 4.8,
+  "text": "\"Look at my filing."
+ },
+ {
+  "start": 415.72,
+  "duration": 4.44,
+  "text": "Here is the lift that I've got.\" Nobody"
+ },
+ {
+  "start": 418.12,
+  "duration": 3.96,
+  "text": "has said that yet. That's very important"
+ },
+ {
+  "start": 420.16,
+  "duration": 3.64,
+  "text": "to observe. And so, instead, what people"
+ },
+ {
+  "start": 422.08,
+  "duration": 3.76,
+  "text": "are doing is realizing, \"Okay, I have"
+ },
+ {
+  "start": 423.8,
+  "duration": 4.32,
+  "text": "this cover now to go and clean up what"
+ },
+ {
+  "start": 425.84,
+  "duration": 4.28,
+  "text": "was very poor management and"
+ },
+ {
+  "start": 428.12,
+  "duration": 3.92,
+  "text": "mismanagement over the last five and 10"
+ },
+ {
+  "start": 430.12,
+  "duration": 3.64,
+  "text": "years, where I over-hired and I"
+ },
+ {
+  "start": 432.04,
+  "duration": 2.4,
+  "text": "miss-hired.\" That's what's happening"
+ },
+ {
+  "start": 433.76,
+  "duration": 3.12,
+  "text": "today."
+ },
+ {
+  "start": 434.44,
+  "duration": 5.0,
+  "text": ">> The actual labor market data shows no"
+ },
+ {
+  "start": 436.88,
+  "duration": 4.76,
+  "text": "measurable disruption from AI, and the"
+ },
+ {
+  "start": 439.44,
+  "duration": 5.68,
+  "text": "companies blaming AI for layoffs are"
+ },
+ {
+  "start": 441.64,
+  "duration": 5.64,
+  "text": "mostly cleaning up years of over-hiring."
+ },
+ {
+  "start": 445.12,
+  "duration": 3.96,
+  "text": "So, there are two things happening at"
+ },
+ {
+  "start": 447.28,
+  "duration": 3.88,
+  "text": "once, and people keep smashing them"
+ },
+ {
+  "start": 449.08,
+  "duration": 3.839,
+  "text": "together. One is that companies like"
+ },
+ {
+  "start": 451.16,
+  "duration": 5.0,
+  "text": "Meta and Cloudflare are cutting"
+ },
+ {
+  "start": 452.919,
+  "duration": 4.841,
+  "text": "headcount and explicitly blaming AI. The"
+ },
+ {
+  "start": 456.16,
+  "duration": 4.84,
+  "text": "other is that if you look at what the"
+ },
+ {
+  "start": 457.76,
+  "duration": 5.72,
+  "text": "data actually says, Yale Budget Lab, job"
+ },
+ {
+  "start": 461.0,
+  "duration": 5.92,
+  "text": "postings, unemployment figures, there's"
+ },
+ {
+  "start": 463.48,
+  "duration": 6.28,
+  "text": "no systemic AI-driven job destruction. I"
+ },
+ {
+  "start": 466.92,
+  "duration": 5.76,
+  "text": "think David Sacks nails this. Anecdotes"
+ },
+ {
+  "start": 469.76,
+  "duration": 5.32,
+  "text": "alone aren't good data points. A few"
+ },
+ {
+  "start": 472.68,
+  "duration": 4.32,
+  "text": "high-profile layoffs don't equal an"
+ },
+ {
+  "start": 475.08,
+  "duration": 4.04,
+  "text": "apocalypse, especially when in my"
+ },
+ {
+  "start": 477.0,
+  "duration": 4.28,
+  "text": "opinion the over-hiring has been"
+ },
+ {
+  "start": 479.12,
+  "duration": 5.08,
+  "text": "substantial. Between around 2020 and"
+ },
+ {
+  "start": 481.28,
+  "duration": 5.64,
+  "text": "2023, tech companies went on a hiring"
+ },
+ {
+  "start": 484.2,
+  "duration": 5.84,
+  "text": "binge. Interest rates were zero, growth"
+ },
+ {
+  "start": 486.92,
+  "duration": 5.4,
+  "text": "projections were insane, and nobody had"
+ },
+ {
+  "start": 490.04,
+  "duration": 4.28,
+  "text": "any discipline. Now, we're in an"
+ },
+ {
+  "start": 492.32,
+  "duration": 4.92,
+  "text": "environment where rates are higher,"
+ },
+ {
+  "start": 494.32,
+  "duration": 5.48,
+  "text": "investors want efficiency, and CEOs need"
+ },
+ {
+  "start": 497.24,
+  "duration": 5.72,
+  "text": "a reason to cut that sounds like they're"
+ },
+ {
+  "start": 499.8,
+  "duration": 6.08,
+  "text": "being forward-thinking, such as AI's"
+ },
+ {
+  "start": 502.96,
+  "duration": 4.959,
+  "text": "made us leaner, which lands a lot better"
+ },
+ {
+  "start": 505.88,
+  "duration": 3.68,
+  "text": "and takes the blame away from them"
+ },
+ {
+  "start": 507.919,
+  "duration": 4.281,
+  "text": "instead of saying we hired too many"
+ },
+ {
+  "start": 509.56,
+  "duration": 4.599,
+  "text": "people during the boom and now we're"
+ },
+ {
+  "start": 512.2,
+  "duration": 3.959,
+  "text": "fixing it. I believe that's what's"
+ },
+ {
+  "start": 514.159,
+  "duration": 3.921,
+  "text": "actually happening at most of these"
+ },
+ {
+  "start": 516.159,
+  "duration": 4.081,
+  "text": "companies. And perhaps a more"
+ },
+ {
+  "start": 518.08,
+  "duration": 4.16,
+  "text": "interesting signal is the software"
+ },
+ {
+  "start": 520.24,
+  "duration": 4.64,
+  "text": "engineering data. Job postings for"
+ },
+ {
+  "start": 522.24,
+  "duration": 5.92,
+  "text": "software engineers are up 15% year over"
+ },
+ {
+  "start": 524.88,
+  "duration": 5.56,
+  "text": "year and have hit a three-year high,"
+ },
+ {
+  "start": 528.16,
+  "duration": 5.8,
+  "text": "while coding is simultaneously the"
+ },
+ {
+  "start": 530.44,
+  "duration": 6.52,
+  "text": "single biggest breakout use of AI right"
+ },
+ {
+  "start": 533.96,
+  "duration": 5.44,
+  "text": "now. If AI was destroying software jobs,"
+ },
+ {
+  "start": 536.96,
+  "duration": 4.36,
+  "text": "you'd see it there first, which you"
+ },
+ {
+  "start": 539.4,
+  "duration": 3.96,
+  "text": "don't, which I think tells you"
+ },
+ {
+  "start": 541.32,
+  "duration": 4.92,
+  "text": "something. The productivity gains from"
+ },
+ {
+  "start": 543.36,
+  "duration": 5.8,
+  "text": "AI are making engineers more valuable,"
+ },
+ {
+  "start": 546.24,
+  "duration": 4.84,
+  "text": "not less, not more replaceable, because"
+ },
+ {
+  "start": 549.16,
+  "duration": 4.76,
+  "text": "the output they can produce has"
+ },
+ {
+  "start": 551.08,
+  "duration": 5.16,
+  "text": "multiplied. So, Dario, walking back the"
+ },
+ {
+  "start": 553.92,
+  "duration": 4.76,
+  "text": "job apocalypse argument is very"
+ },
+ {
+  "start": 556.24,
+  "duration": 4.92,
+  "text": "important. When the CEO and founder of"
+ },
+ {
+  "start": 558.68,
+  "duration": 5.32,
+  "text": "Anthropic, one of the leading frontier"
+ },
+ {
+  "start": 561.16,
+  "duration": 6.36,
+  "text": "labs, shifts from AI will eliminate jobs"
+ },
+ {
+  "start": 564.0,
+  "duration": 6.04,
+  "text": "to AI automates tasks and workers expand"
+ },
+ {
+  "start": 567.52,
+  "duration": 4.6,
+  "text": "into new roles, that's a meaningful"
+ },
+ {
+  "start": 570.04,
+  "duration": 4.4,
+  "text": "signal about where the evidence is"
+ },
+ {
+  "start": 572.12,
+  "duration": 4.08,
+  "text": "actually pointing. And also, it lines up"
+ },
+ {
+  "start": 574.44,
+  "duration": 4.48,
+  "text": "with what we've seen before. It happened"
+ },
+ {
+  "start": 576.2,
+  "duration": 5.4,
+  "text": "with ATMs, it happened with industrial"
+ },
+ {
+  "start": 578.92,
+  "duration": 5.0,
+  "text": "automation, and after every major"
+ },
+ {
+  "start": 581.6,
+  "duration": 4.72,
+  "text": "productivity wave, the work basically"
+ },
+ {
+  "start": 583.92,
+  "duration": 4.2,
+  "text": "changes, the number of jobs doesn't"
+ },
+ {
+  "start": 586.32,
+  "duration": 4.6,
+  "text": "collapse. And the people who adapt"
+ },
+ {
+  "start": 588.12,
+  "duration": 5.32,
+  "text": "fastest end up doing better than before."
+ },
+ {
+  "start": 590.92,
+  "duration": 4.2,
+  "text": "So, that's the labor picture, but to"
+ },
+ {
+  "start": 593.44,
+  "duration": 3.24,
+  "text": "really understand why engineers are"
+ },
+ {
+  "start": 595.12,
+  "duration": 3.72,
+  "text": "getting more valuable, you need to"
+ },
+ {
+  "start": 596.68,
+  "duration": 4.24,
+  "text": "understand what Jensen thinks is"
+ },
+ {
+  "start": 598.84,
+  "duration": 4.16,
+  "text": "actually happening to computing. In a"
+ },
+ {
+  "start": 600.92,
+  "duration": 4.12,
+  "text": "moment, I want to get into Jensen's"
+ },
+ {
+  "start": 603.0,
+  "duration": 4.8,
+  "text": "framework for why this productivity"
+ },
+ {
+  "start": 605.04,
+  "duration": 5.08,
+  "text": "shift is driving token demand to levels"
+ },
+ {
+  "start": 607.8,
+  "duration": 4.28,
+  "text": "the industry hasn't seen before, and why"
+ },
+ {
+  "start": 610.12,
+  "duration": 4.36,
+  "text": "that changes the picture for everyone"
+ },
+ {
+  "start": 612.08,
+  "duration": 4.92,
+  "text": "building or investing in AI"
+ },
+ {
+  "start": 614.48,
+  "duration": 4.72,
+  "text": "infrastructure. But first, a quick word"
+ },
+ {
+  "start": 617.0,
+  "duration": 3.96,
+  "text": "on something before I get there. One"
+ },
+ {
+  "start": 619.2,
+  "duration": 3.92,
+  "text": "thing this conversation keeps circling"
+ },
+ {
+  "start": 620.96,
+  "duration": 4.32,
+  "text": "back to you is visibility. Which"
+ },
+ {
+  "start": 623.12,
+  "duration": 4.88,
+  "text": "businesses and professionals are going"
+ },
+ {
+  "start": 625.28,
+  "duration": 4.48,
+  "text": "to benefit from AI, and which ones are"
+ },
+ {
+  "start": 628.0,
+  "duration": 4.28,
+  "text": "going to get commoditized? And the"
+ },
+ {
+  "start": 629.76,
+  "duration": 5.44,
+  "text": "honest answer is a lot of that comes"
+ },
+ {
+  "start": 632.28,
+  "duration": 5.2,
+  "text": "down to who has distribution. Who has an"
+ },
+ {
+  "start": 635.2,
+  "duration": 4.0,
+  "text": "audience who already trust them? Who's"
+ },
+ {
+  "start": 637.48,
+  "duration": 4.2,
+  "text": "building a brand that compounds over"
+ },
+ {
+  "start": 639.2,
+  "duration": 5.16,
+  "text": "time? And that's actually what my team"
+ },
+ {
+  "start": 641.68,
+  "duration": 4.36,
+  "text": "at DC Social Media does. We run YouTube"
+ },
+ {
+  "start": 644.36,
+  "duration": 4.12,
+  "text": "as a lead generation channel for"
+ },
+ {
+  "start": 646.04,
+  "duration": 4.56,
+  "text": "businesses end-to-end. We cover"
+ },
+ {
+  "start": 648.48,
+  "duration": 4.88,
+  "text": "everything from strategy to scripting to"
+ },
+ {
+  "start": 650.6,
+  "duration": 4.88,
+  "text": "production, the lot. And it works"
+ },
+ {
+  "start": 653.36,
+  "duration": 4.0,
+  "text": "particularly well for specific types of"
+ },
+ {
+  "start": 655.48,
+  "duration": 4.56,
+  "text": "businesses. For example, if you're a"
+ },
+ {
+  "start": 657.36,
+  "duration": 5.08,
+  "text": "financial advisor or wealth manager,"
+ },
+ {
+  "start": 660.04,
+  "duration": 4.16,
+  "text": "YouTube changes the dynamic completely."
+ },
+ {
+  "start": 662.44,
+  "duration": 4.24,
+  "text": "The people reaching out after watching"
+ },
+ {
+  "start": 664.2,
+  "duration": 4.16,
+  "text": "your videos have already spent time with"
+ },
+ {
+  "start": 666.68,
+  "duration": 4.04,
+  "text": "you, so they know your thinking before"
+ },
+ {
+  "start": 668.36,
+  "duration": 4.04,
+  "text": "the first call happens. The same idea is"
+ },
+ {
+  "start": 670.72,
+  "duration": 4.04,
+  "text": "happening if you're also spending"
+ },
+ {
+  "start": 672.4,
+  "duration": 5.08,
+  "text": "heavily on Meta or Google Ads every"
+ },
+ {
+  "start": 674.76,
+  "duration": 4.8,
+  "text": "month. YouTube is basically the missing"
+ },
+ {
+  "start": 677.48,
+  "duration": 4.2,
+  "text": "layer. You're building an audience that"
+ },
+ {
+  "start": 679.56,
+  "duration": 4.36,
+  "text": "buys from you rather than renting"
+ },
+ {
+  "start": 681.68,
+  "duration": 4.56,
+  "text": "attention you don't own. If you think"
+ },
+ {
+  "start": 683.92,
+  "duration": 3.96,
+  "text": "that's worth taking a look, link's in"
+ },
+ {
+  "start": 686.24,
+  "duration": 3.2,
+  "text": "the description below."
+ },
+ {
+  "start": 687.88,
+  "duration": 4.6,
+  "text": ">> People talk about"
+ },
+ {
+  "start": 689.44,
+  "duration": 5.8,
+  "text": "AI reducing jobs, complete nonsense."
+ },
+ {
+  "start": 692.48,
+  "duration": 4.24,
+  "text": "It's causing more software engineers to"
+ },
+ {
+  "start": 695.24,
+  "duration": 3.0,
+  "text": "be hired and the reason for that is very"
+ },
+ {
+  "start": 696.72,
+  "duration": 3.64,
+  "text": "simple."
+ },
+ {
+  "start": 698.24,
+  "duration": 4.0,
+  "text": "If you can hire a software engineer"
+ },
+ {
+  "start": 700.36,
+  "duration": 4.52,
+  "text": "and you could generate"
+ },
+ {
+  "start": 702.24,
+  "duration": 4.28,
+  "text": "9 trillion dollars worth of"
+ },
+ {
+  "start": 704.88,
+  "duration": 4.76,
+  "text": "productive work, why wouldn't you want"
+ },
+ {
+  "start": 706.52,
+  "duration": 6.04,
+  "text": "to hire more software engineers?"
+ },
+ {
+  "start": 709.64,
+  "duration": 5.24,
+  "text": "If that line was flat,"
+ },
+ {
+  "start": 712.56,
+  "duration": 4.16,
+  "text": "then obviously people will hire fewer"
+ },
+ {
+  "start": 714.88,
+  "duration": 4.12,
+  "text": "software engineers. But because the"
+ },
+ {
+  "start": 716.72,
+  "duration": 3.88,
+  "text": "output is so incredible, people want to"
+ },
+ {
+  "start": 719.0,
+  "duration": 3.84,
+  "text": "hire more software engineers. This is"
+ },
+ {
+  "start": 720.6,
+  "duration": 3.24,
+  "text": "going to show up in our economy somehow"
+ },
+ {
+  "start": 722.84,
+  "duration": 3.56,
+  "text": "soon."
+ },
+ {
+  "start": 723.84,
+  "duration": 4.24,
+  "text": "And so, the first thing is useful AI has"
+ },
+ {
+  "start": 726.4,
+  "duration": 3.64,
+  "text": "arrived. Now, what does that mean from"
+ },
+ {
+  "start": 728.08,
+  "duration": 3.4,
+  "text": "the industry's perspective?"
+ },
+ {
+  "start": 730.04,
+  "duration": 4.64,
+  "text": "From the industry's perspective, that"
+ },
+ {
+  "start": 731.48,
+  "duration": 5.6,
+  "text": "means that tokens are now in"
+ },
+ {
+  "start": 734.68,
+  "duration": 3.56,
+  "text": "extraordinary demand. Because if you"
+ },
+ {
+  "start": 737.08,
+  "duration": 3.04,
+  "text": "could do this, you're going to want to"
+ },
+ {
+  "start": 738.24,
+  "duration": 4.88,
+  "text": "produce more of it. And because tokens"
+ },
+ {
+  "start": 740.12,
+  "duration": 6.64,
+  "text": "are now profitable units,"
+ },
+ {
+  "start": 743.12,
+  "duration": 4.92,
+  "text": "tokens are now prof- profitable units of"
+ },
+ {
+  "start": 746.76,
+  "duration": 3.44,
+  "text": "revenues."
+ },
+ {
+  "start": 748.04,
+  "duration": 4.32,
+  "text": "Because it is now profitable,"
+ },
+ {
+  "start": 750.2,
+  "duration": 4.639,
+  "text": "the AI companies want to build a lot"
+ },
+ {
+  "start": 752.36,
+  "duration": 4.36,
+  "text": "more tokens, generate a lot more tokens,"
+ },
+ {
+  "start": 754.839,
+  "duration": 5.561,
+  "text": "build more AI factories, which is the"
+ },
+ {
+  "start": 756.72,
+  "duration": 5.68,
+  "text": "reason why compute demand here in Taiwan"
+ },
+ {
+  "start": 760.4,
+  "duration": 4.96,
+  "text": "has skyrocketed."
+ },
+ {
+  "start": 762.4,
+  "duration": 5.0,
+  "text": "It is precisely the reason why all of"
+ },
+ {
+  "start": 765.36,
+  "duration": 3.4,
+  "text": "you are so busy and your businesses are"
+ },
+ {
+  "start": 767.4,
+  "duration": 3.24,
+  "text": "doing so well."
+ },
+ {
+  "start": 768.76,
+  "duration": 4.68,
+  "text": "In fact, that looks like some of your"
+ },
+ {
+  "start": 770.64,
+  "duration": 2.8,
+  "text": "stock price."
+ },
+ {
+  "start": 776.838,
+  "duration": 2.02,
+  "text": ">> [applause]"
+ },
+ {
+  "start": 780.04,
+  "duration": 4.96,
+  "text": ">> The compute pattern has changed."
+ },
+ {
+  "start": 782.6,
+  "duration": 5.12,
+  "text": "Everything has changed. So,"
+ },
+ {
+  "start": 785.0,
+  "duration": 6.16,
+  "text": "the first idea is that useful AI has"
+ },
+ {
+  "start": 787.72,
+  "duration": 8.08,
+  "text": "arrived. AI is now a profit generator."
+ },
+ {
+  "start": 791.16,
+  "duration": 6.08,
+  "text": "AI is now a GDP generator. And behind it"
+ },
+ {
+  "start": 795.8,
+  "duration": 2.44,
+  "text": "is a whole new kind of computing"
+ },
+ {
+  "start": 797.24,
+  "duration": 3.0,
+  "text": "pattern."
+ },
+ {
+  "start": 798.24,
+  "duration": 4.36,
+  "text": "Not just a large language model, but an"
+ },
+ {
+  "start": 800.24,
+  "duration": 3.599,
+  "text": "agent. Today,"
+ },
+ {
+  "start": 802.6,
+  "duration": 4.12,
+  "text": "almost everything we're going to talk"
+ },
+ {
+  "start": 803.839,
+  "duration": 5.121,
+  "text": "about is going to to based on this. So,"
+ },
+ {
+  "start": 806.72,
+  "duration": 5.24,
+  "text": "let me take a quick moment and show you"
+ },
+ {
+  "start": 808.96,
+  "duration": 5.84,
+  "text": "what I'm talking about. Inside"
+ },
+ {
+  "start": 811.96,
+  "duration": 5.56,
+  "text": "and this is a This is an agent. It's an"
+ },
+ {
+  "start": 814.8,
+  "duration": 4.6,
+  "text": "agent application."
+ },
+ {
+  "start": 817.52,
+  "duration": 4.44,
+  "text": "In the old days, this would be"
+ },
+ {
+  "start": 819.4,
+  "duration": 4.84,
+  "text": "application."
+ },
+ {
+  "start": 821.96,
+  "duration": 6.2,
+  "text": "This would be code."
+ },
+ {
+  "start": 824.24,
+  "duration": 5.44,
+  "text": "And this would be operating system."
+ },
+ {
+  "start": 828.16,
+  "duration": 4.08,
+  "text": "Application"
+ },
+ {
+  "start": 829.68,
+  "duration": 4.8,
+  "text": "code running inside an application"
+ },
+ {
+  "start": 832.24,
+  "duration": 5.52,
+  "text": "inside an operating system. Today, it is"
+ },
+ {
+  "start": 834.48,
+  "duration": 5.76,
+  "text": "agent which consists of a large language"
+ },
+ {
+  "start": 837.76,
+  "duration": 5.44,
+  "text": "model or many"
+ },
+ {
+  "start": 840.24,
+  "duration": 6.68,
+  "text": "sitting inside a harness. And that"
+ },
+ {
+  "start": 843.2,
+  "duration": 5.36,
+  "text": "harness helps it orchestrates it to do"
+ },
+ {
+  "start": 846.92,
+  "duration": 4.04,
+  "text": "productive work."
+ },
+ {
+  "start": 848.56,
+  "duration": 3.64,
+  "text": "This is the input. When that input"
+ },
+ {
+  "start": 850.96,
+  "duration": 4.48,
+  "text": "comes,"
+ },
+ {
+  "start": 852.2,
+  "duration": 5.92,
+  "text": "it has to understand, observe, reason,"
+ },
+ {
+  "start": 855.44,
+  "duration": 5.12,
+  "text": "act, use tools,"
+ },
+ {
+  "start": 858.12,
+  "duration": 4.76,
+  "text": "use tools. That tool could be a"
+ },
+ {
+  "start": 860.56,
+  "duration": 4.64,
+  "text": "spreadsheet, web browser, a data"
+ },
+ {
+  "start": 862.88,
+  "duration": 4.0,
+  "text": "processing engine, database engine, for"
+ },
+ {
+  "start": 865.2,
+  "duration": 4.8,
+  "text": "example."
+ },
+ {
+  "start": 866.88,
+  "duration": 5.32,
+  "text": "This is orchestrated. This harness"
+ },
+ {
+  "start": 870.0,
+  "duration": 5.04,
+  "text": "orchestrate this"
+ },
+ {
+  "start": 872.2,
+  "duration": 4.72,
+  "text": "routing of information every single time"
+ },
+ {
+  "start": 875.04,
+  "duration": 3.56,
+  "text": "it touches either processing the"
+ },
+ {
+  "start": 876.92,
+  "duration": 4.12,
+  "text": "context,"
+ },
+ {
+  "start": 878.6,
+  "duration": 4.72,
+  "text": "understanding what is happening,"
+ },
+ {
+  "start": 881.04,
+  "duration": 4.92,
+  "text": "reasoning about what to do,"
+ },
+ {
+  "start": 883.32,
+  "duration": 6.2,
+  "text": "coming up with a plan that you can act"
+ },
+ {
+  "start": 885.96,
+  "duration": 6.44,
+  "text": "that it acts on. That orchestration path"
+ },
+ {
+  "start": 889.52,
+  "duration": 6.6,
+  "text": "is orchestrated by some software."
+ },
+ {
+  "start": 892.4,
+  "duration": 6.52,
+  "text": "And so, this is fundamentally a agent."
+ },
+ {
+  "start": 896.12,
+  "duration": 5.52,
+  "text": "It deals with short-term memory called"
+ },
+ {
+  "start": 898.92,
+  "duration": 4.48,
+  "text": "working memory, long-term memory, just"
+ },
+ {
+  "start": 901.64,
+  "duration": 3.56,
+  "text": "like we do. We have long-term memory."
+ },
+ {
+  "start": 903.4,
+  "duration": 5.2,
+  "text": "And so, the memory management system is"
+ },
+ {
+  "start": 905.2,
+  "duration": 6.6,
+  "text": "incredibly important. This entire system"
+ },
+ {
+  "start": 908.6,
+  "duration": 4.44,
+  "text": "is called an agent. The large language"
+ },
+ {
+  "start": 911.8,
+  "duration": 3.8,
+  "text": "model"
+ },
+ {
+  "start": 913.04,
+  "duration": 5.56,
+  "text": "is used to do the thinking."
+ },
+ {
+  "start": 915.6,
+  "duration": 5.36,
+  "text": "And the harness"
+ },
+ {
+  "start": 918.6,
+  "duration": 3.76,
+  "text": "connects everything together. Just like"
+ },
+ {
+  "start": 920.96,
+  "duration": 4.12,
+  "text": "an operating system."
+ },
+ {
+  "start": 922.36,
+  "duration": 5.12,
+  "text": "Okay? And so, this is the new computing"
+ },
+ {
+  "start": 925.08,
+  "duration": 4.44,
+  "text": "model, and this is what an agent"
+ },
+ {
+  "start": 927.48,
+  "duration": 3.84,
+  "text": "it could do incredible things. This is"
+ },
+ {
+  "start": 929.52,
+  "duration": 4.6,
+  "text": "the big breakthrough."
+ },
+ {
+  "start": 931.32,
+  "duration": 4.84,
+  "text": "The simultaneous convert the convergence"
+ },
+ {
+  "start": 934.12,
+  "duration": 3.4,
+  "text": "of large language models that are now"
+ },
+ {
+  "start": 936.16,
+  "duration": 3.04,
+  "text": "able to"
+ },
+ {
+  "start": 937.52,
+  "duration": 4.76,
+  "text": "do a really good job thinking,"
+ },
+ {
+  "start": 939.2,
+  "duration": 4.24,
+  "text": "reasoning, planning, using tools, and"
+ },
+ {
+  "start": 942.28,
+  "duration": 4.12,
+  "text": "the fact that we have now these"
+ },
+ {
+  "start": 943.44,
+  "duration": 4.48,
+  "text": "harnesses that manages memory, the"
+ },
+ {
+  "start": 946.4,
+  "duration": 3.84,
+  "text": "orchestration,"
+ },
+ {
+  "start": 947.92,
+  "duration": 2.96,
+  "text": "uses tools, we can now do amazing"
+ },
+ {
+  "start": 950.24,
+  "duration": 3.04,
+  "text": "things."
+ },
+ {
+  "start": 950.88,
+  "duration": 4.76,
+  "text": ">> Jensen's agent framework turns every"
+ },
+ {
+  "start": 953.28,
+  "duration": 5.04,
+  "text": "enterprise workflow into a continuous"
+ },
+ {
+  "start": 955.64,
+  "duration": 4.76,
+  "text": "token consumption engine, and that's"
+ },
+ {
+  "start": 958.32,
+  "duration": 5.28,
+  "text": "what's driving compute demands to levels"
+ },
+ {
+  "start": 960.4,
+  "duration": 5.6,
+  "text": "the industry hasn't seen before. So, the"
+ },
+ {
+  "start": 963.6,
+  "duration": 5.16,
+  "text": "distinction Jensen's drawing is between"
+ },
+ {
+  "start": 966.0,
+  "duration": 5.48,
+  "text": "a language model, which takes input and"
+ },
+ {
+  "start": 968.76,
+  "duration": 5.52,
+  "text": "produces output, and an agent, which"
+ },
+ {
+  "start": 971.48,
+  "duration": 5.76,
+  "text": "takes input, reasons about it, plans,"
+ },
+ {
+  "start": 974.28,
+  "duration": 5.44,
+  "text": "uses tools, manages memory, and acts."
+ },
+ {
+  "start": 977.24,
+  "duration": 5.28,
+  "text": "The agent loop runs continuously. It's"
+ },
+ {
+  "start": 979.72,
+  "duration": 4.36,
+  "text": "not one query and done. It's the system"
+ },
+ {
+  "start": 982.52,
+  "duration": 3.76,
+  "text": "working through a problem the way a"
+ },
+ {
+  "start": 984.08,
+  "duration": 4.36,
+  "text": "person would, checking its own work,"
+ },
+ {
+  "start": 986.28,
+  "duration": 4.559,
+  "text": "pulling from memory, and calling"
+ },
+ {
+  "start": 988.44,
+  "duration": 5.96,
+  "text": "external tools. Every step in the loop"
+ },
+ {
+  "start": 990.839,
+  "duration": 5.841,
+  "text": "consumes tokens, which is a key shift."
+ },
+ {
+  "start": 994.4,
+  "duration": 5.12,
+  "text": "In the old model we're moving away from"
+ },
+ {
+  "start": 996.68,
+  "duration": 5.96,
+  "text": "you ran software, you clicked a button,"
+ },
+ {
+  "start": 999.52,
+  "duration": 4.96,
+  "text": "code executed, and you got a result. In"
+ },
+ {
+  "start": 1002.64,
+  "duration": 4.32,
+  "text": "the agent model, you're running an"
+ },
+ {
+  "start": 1004.48,
+  "duration": 6.32,
+  "text": "orchestrated loop of language model"
+ },
+ {
+  "start": 1006.96,
+  "duration": 6.36,
+  "text": "calls, memory reads, and uses of tools,"
+ },
+ {
+  "start": 1010.8,
+  "duration": 4.44,
+  "text": "all of which are token heavy, all of"
+ },
+ {
+  "start": 1013.32,
+  "duration": 3.92,
+  "text": "which are happening continuously. A"
+ },
+ {
+  "start": 1015.24,
+  "duration": 4.24,
+  "text": "single agentive workflow running on"
+ },
+ {
+  "start": 1017.24,
+  "duration": 4.56,
+  "text": "enterprise data can consume more compute"
+ },
+ {
+  "start": 1019.48,
+  "duration": 4.959,
+  "text": "in an hour than a traditional software"
+ },
+ {
+  "start": 1021.8,
+  "duration": 4.88,
+  "text": "stack consumed in an entire month. And"
+ },
+ {
+  "start": 1024.439,
+  "duration": 4.921,
+  "text": "that's why Jensen said token demand has"
+ },
+ {
+  "start": 1026.68,
+  "duration": 5.8,
+  "text": "skyrocketed. It's a shift in how much"
+ },
+ {
+  "start": 1029.36,
+  "duration": 6.04,
+  "text": "compute gets consumed per unit of work."
+ },
+ {
+  "start": 1032.48,
+  "duration": 5.479,
+  "text": "And this is why the job data makes sense"
+ },
+ {
+  "start": 1035.4,
+  "duration": 4.679,
+  "text": "alongside the productivity story. You're"
+ },
+ {
+  "start": 1037.959,
+  "duration": 4.801,
+  "text": "giving the engineer an agent that can"
+ },
+ {
+  "start": 1040.079,
+  "duration": 5.841,
+  "text": "execute code, run tasks, search"
+ },
+ {
+  "start": 1042.76,
+  "duration": 5.96,
+  "text": "documentation, and manage across a long"
+ },
+ {
+  "start": 1045.92,
+  "duration": 5.0,
+  "text": "task. The engineer's output multiplies,"
+ },
+ {
+  "start": 1048.72,
+  "duration": 5.04,
+  "text": "but the compute underneath that agent"
+ },
+ {
+  "start": 1050.92,
+  "duration": 4.36,
+  "text": "has come It has to come from somewhere."
+ },
+ {
+  "start": 1053.76,
+  "duration": 4.76,
+  "text": "Nvidia is the one building the"
+ },
+ {
+  "start": 1055.28,
+  "duration": 5.36,
+  "text": "infrastructure for it. AWS and Azure are"
+ },
+ {
+  "start": 1058.52,
+  "duration": 5.04,
+  "text": "buying these chips as fast as they can"
+ },
+ {
+  "start": 1060.64,
+  "duration": 5.88,
+  "text": "be made. That is the supply chain Jensen"
+ },
+ {
+  "start": 1063.56,
+  "duration": 5.4,
+  "text": "was presenting to. The Taiwanese"
+ },
+ {
+  "start": 1066.52,
+  "duration": 4.6,
+  "text": "manufacturers who benefit from exactly"
+ },
+ {
+  "start": 1068.96,
+  "duration": 4.32,
+  "text": "this demand curve. And then we have the"
+ },
+ {
+  "start": 1071.12,
+  "duration": 3.68,
+  "text": "working memory and long-term memory"
+ },
+ {
+  "start": 1073.28,
+  "duration": 3.88,
+  "text": "piece, which is an interesting part of"
+ },
+ {
+  "start": 1074.8,
+  "duration": 4.64,
+  "text": "this puzzle. One of the hardest problems"
+ },
+ {
+  "start": 1077.16,
+  "duration": 5.16,
+  "text": "in agentic systems is maintaining"
+ },
+ {
+  "start": 1079.44,
+  "duration": 4.96,
+  "text": "context over a long task. Humans, we"
+ },
+ {
+  "start": 1082.32,
+  "duration": 4.72,
+  "text": "actually do this naturally. We remember"
+ },
+ {
+  "start": 1084.4,
+  "duration": 4.8,
+  "text": "what we decided an hour ago and adjust"
+ },
+ {
+  "start": 1087.04,
+  "duration": 4.68,
+  "text": "our current actions. Getting an AI"
+ },
+ {
+  "start": 1089.2,
+  "duration": 4.44,
+  "text": "system to do that reliably is a hard"
+ },
+ {
+  "start": 1091.72,
+  "duration": 5.4,
+  "text": "engineering problem, and it's one of the"
+ },
+ {
+  "start": 1093.64,
+  "duration": 5.28,
+  "text": "things the agent harness handles. Jensen"
+ },
+ {
+  "start": 1097.12,
+  "duration": 4.16,
+  "text": "describing it this way, like an"
+ },
+ {
+  "start": 1098.92,
+  "duration": 6.36,
+  "text": "operating system for reasoning, is a"
+ },
+ {
+  "start": 1101.28,
+  "duration": 6.56,
+  "text": "useful concept. The LLM is the CPU, the"
+ },
+ {
+  "start": 1105.28,
+  "duration": 4.4,
+  "text": "harness is the OS, and the applications"
+ },
+ {
+  "start": 1107.84,
+  "duration": 4.24,
+  "text": "we're about to build on top of this are"
+ },
+ {
+  "start": 1109.68,
+  "duration": 5.08,
+  "text": "things we probably can't fully imagine"
+ },
+ {
+  "start": 1112.08,
+  "duration": 5.16,
+  "text": "yet. And if Jensen's argument of AI"
+ },
+ {
+  "start": 1114.76,
+  "duration": 4.12,
+  "text": "agents as a new computing model clicked"
+ },
+ {
+  "start": 1117.24,
+  "duration": 3.24,
+  "text": "for you, that's actually the kind of"
+ },
+ {
+  "start": 1118.88,
+  "duration": 4.08,
+  "text": "picture I tried to build across the"
+ },
+ {
+  "start": 1120.48,
+  "duration": 4.96,
+  "text": "whole AI landscape in a course I put"
+ },
+ {
+  "start": 1122.96,
+  "duration": 5.28,
+  "text": "together called the AI landscape, a"
+ },
+ {
+  "start": 1125.44,
+  "duration": 5.0,
+  "text": "clear guide to key players. The idea is"
+ },
+ {
+  "start": 1128.24,
+  "duration": 4.44,
+  "text": "to take someone from I follow the"
+ },
+ {
+  "start": 1130.44,
+  "duration": 4.44,
+  "text": "headlines, but I'm not really sure how"
+ },
+ {
+  "start": 1132.68,
+  "duration": 5.24,
+  "text": "the pieces actually fit, to having a"
+ },
+ {
+  "start": 1134.88,
+  "duration": 4.8,
+  "text": "clear mental map of the whole ecosystem"
+ },
+ {
+  "start": 1137.92,
+  "duration": 4.04,
+  "text": "from the chip manufacturers and data"
+ },
+ {
+  "start": 1139.68,
+  "duration": 4.24,
+  "text": "center infrastructure all the way up to"
+ },
+ {
+  "start": 1141.96,
+  "duration": 4.08,
+  "text": "the frontier models and the applications"
+ },
+ {
+  "start": 1143.92,
+  "duration": 4.36,
+  "text": "being built on top. There's a full"
+ },
+ {
+  "start": 1146.04,
+  "duration": 6.4,
+  "text": "section on the hardware and compute"
+ },
+ {
+  "start": 1148.28,
+  "duration": 6.28,
+  "text": "layer, which covers Nvidia, TSMC, ASML,"
+ },
+ {
+  "start": 1152.44,
+  "duration": 4.52,
+  "text": "and how the semiconductor supply chain"
+ },
+ {
+  "start": 1154.56,
+  "duration": 4.08,
+  "text": "connects to what Jensen was just"
+ },
+ {
+  "start": 1156.96,
+  "duration": 3.28,
+  "text": "describing. If you've ever watched one"
+ },
+ {
+  "start": 1158.64,
+  "duration": 3.08,
+  "text": "of these clips and felt like you were"
+ },
+ {
+  "start": 1160.24,
+  "duration": 3.64,
+  "text": "missing context on how the"
+ },
+ {
+  "start": 1161.72,
+  "duration": 4.4,
+  "text": "infrastructure layer actually works,"
+ },
+ {
+  "start": 1163.88,
+  "duration": 4.68,
+  "text": "that's what the course is built to fill"
+ },
+ {
+  "start": 1166.12,
+  "duration": 4.84,
+  "text": "in. Links in the description if you"
+ },
+ {
+  "start": 1168.56,
+  "duration": 4.4,
+  "text": "think it's worth taking a look. So, if"
+ },
+ {
+  "start": 1170.96,
+  "duration": 4.24,
+  "text": "Jensen's right and the compute demand"
+ },
+ {
+  "start": 1172.96,
+  "duration": 4.48,
+  "text": "curve keeps climbing as agents go"
+ },
+ {
+  "start": 1175.2,
+  "duration": 5.12,
+  "text": "mainstream, what does that do to the"
+ },
+ {
+  "start": 1177.44,
+  "duration": 4.88,
+  "text": "broader market? Tom Lee has a view on"
+ },
+ {
+  "start": 1180.32,
+  "duration": 5.52,
+  "text": "that. Of course he does, and he's coming"
+ },
+ {
+  "start": 1182.32,
+  "duration": 5.96,
+  "text": "off one of his better calls. Tom Lee has"
+ },
+ {
+  "start": 1185.84,
+  "duration": 4.88,
+  "text": "a view of that, which I think is worth"
+ },
+ {
+  "start": 1188.28,
+  "duration": 5.6,
+  "text": "listening to. The latest clip is Tom Lee"
+ },
+ {
+  "start": 1190.72,
+  "duration": 5.6,
+  "text": "on CNBC. He called the April recovery"
+ },
+ {
+  "start": 1193.88,
+  "duration": 4.64,
+  "text": "almost exactly and said in the middle of"
+ },
+ {
+  "start": 1196.32,
+  "duration": 5.48,
+  "text": "the sell-off that we'd be significantly"
+ },
+ {
+  "start": 1198.52,
+  "duration": 5.96,
+  "text": "higher by the end of the month, and he"
+ },
+ {
+  "start": 1201.8,
+  "duration": 5.72,
+  "text": "was right. Now, Tom's laying out a"
+ },
+ {
+  "start": 1204.48,
+  "duration": 5.2,
+  "text": "multi-year market thesis, and part of it"
+ },
+ {
+  "start": 1207.52,
+  "duration": 6.4,
+  "text": "is built on exactly what we've been"
+ },
+ {
+  "start": 1209.68,
+  "duration": 5.12,
+  "text": "talking about. AI as a tailwind for US"
+ },
+ {
+  "start": 1213.92,
+  "duration": 2.64,
+  "text": "earnings."
+ },
+ {
+  "start": 1214.8,
+  "duration": 3.92,
+  "text": ">> Uh Tom, welcome. I don't know if if you"
+ },
+ {
+  "start": 1216.56,
+  "duration": 4.08,
+  "text": "heard me talking. I don't need notes"
+ },
+ {
+  "start": 1218.72,
+  "duration": 5.0,
+  "text": "uh to talk about you cuz I you're on a"
+ },
+ {
+  "start": 1220.64,
+  "duration": 4.24,
+  "text": "lot and I remember what you say, and"
+ },
+ {
+  "start": 1223.72,
+  "duration": 2.96,
+  "text": "just to"
+ },
+ {
+  "start": 1224.88,
+  "duration": 3.84,
+  "text": "to sort of set the stage for for what"
+ },
+ {
+  "start": 1226.68,
+  "duration": 5.48,
+  "text": "we're going to talk about. In the past"
+ },
+ {
+  "start": 1228.72,
+  "duration": 5.0,
+  "text": "you've made some some calls that"
+ },
+ {
+  "start": 1232.16,
+  "duration": 3.24,
+  "text": "that people should never make. Like it's"
+ },
+ {
+  "start": 1233.72,
+  "duration": 4.44,
+  "text": "going to be a good inflation number on"
+ },
+ {
+  "start": 1235.4,
+  "duration": 5.08,
+  "text": "Friday. I'm S&P is going to be up, you"
+ },
+ {
+  "start": 1238.16,
+  "duration": 4.76,
+  "text": "know, 8% this week. And a lot of times"
+ },
+ {
+  "start": 1240.48,
+  "duration": 4.28,
+  "text": "it was born out, and you've got a"
+ },
+ {
+  "start": 1242.92,
+  "duration": 4.44,
+  "text": "reputation for being fearless that way."
+ },
+ {
+  "start": 1244.76,
+  "duration": 4.48,
+  "text": "The the most recent thing that you did"
+ },
+ {
+  "start": 1247.36,
+  "duration": 4.44,
+  "text": "uh which came through, and it doesn't"
+ },
+ {
+  "start": 1249.24,
+  "duration": 5.04,
+  "text": "really show it that great on that chart"
+ },
+ {
+  "start": 1251.8,
+  "duration": 3.72,
+  "text": "right there, but for the year you were"
+ },
+ {
+  "start": 1254.28,
+  "duration": 3.8,
+  "text": "bullish,"
+ },
+ {
+  "start": 1255.52,
+  "duration": 5.64,
+  "text": "and we were going along quite nicely"
+ },
+ {
+  "start": 1258.08,
+  "duration": 5.32,
+  "text": "till the war, and and I remember it was"
+ },
+ {
+  "start": 1261.16,
+  "duration": 4.68,
+  "text": "almost a mini liberation day sell-off."
+ },
+ {
+  "start": 1263.4,
+  "duration": 5.48,
+  "text": "Not quite as bad, but pretty steep, and"
+ },
+ {
+  "start": 1265.84,
+  "duration": 5.68,
+  "text": "you said it's already done"
+ },
+ {
+  "start": 1268.88,
+  "duration": 4.28,
+  "text": "uh and by the end of this month, we're"
+ },
+ {
+  "start": 1271.52,
+  "duration": 3.52,
+  "text": "going to be significantly higher. And it"
+ },
+ {
+  "start": 1273.16,
+  "duration": 4.56,
+  "text": "was right in the midst"
+ },
+ {
+  "start": 1275.04,
+  "duration": 4.4,
+  "text": "of of things hitting the fan. Not only"
+ },
+ {
+  "start": 1277.72,
+  "duration": 3.6,
+  "text": "did that happen, we we took off in"
+ },
+ {
+  "start": 1279.44,
+  "duration": 4.0,
+  "text": "April, just like you said, and we've"
+ },
+ {
+  "start": 1281.32,
+  "duration": 3.88,
+  "text": "continued in May. So, I mean, you you"
+ },
+ {
+  "start": 1283.44,
+  "duration": 3.2,
+  "text": "could take a complete victory lap, and"
+ },
+ {
+  "start": 1285.2,
+  "duration": 4.0,
+  "text": "we've got so many people that come on"
+ },
+ {
+  "start": 1286.64,
+  "duration": 5.32,
+  "text": "here that have no idea what the market's"
+ },
+ {
+  "start": 1289.2,
+  "duration": 5.2,
+  "text": "going to do near term or long term, and"
+ },
+ {
+  "start": 1291.96,
+  "duration": 4.08,
+  "text": "it's just contrasting, you know, what"
+ },
+ {
+  "start": 1294.4,
+  "duration": 3.04,
+  "text": "you do so well from time to time. You"
+ },
+ {
+  "start": 1296.04,
+  "duration": 2.84,
+  "text": "can't do it forever, though, Tom. You're"
+ },
+ {
+  "start": 1297.44,
+  "duration": 3.96,
+  "text": "going to be wrong one of these days, but"
+ },
+ {
+  "start": 1298.88,
+  "duration": 4.92,
+  "text": "you were right again this time."
+ },
+ {
+  "start": 1301.4,
+  "duration": 4.44,
+  "text": ">> Yeah. Well, yeah, thank you, Joe."
+ },
+ {
+  "start": 1303.8,
+  "duration": 3.92,
+  "text": "Uh I I know it's been a tough market for"
+ },
+ {
+  "start": 1305.84,
+  "duration": 3.92,
+  "text": "folks. I mean, I I'm not surprised, you"
+ },
+ {
+  "start": 1307.72,
+  "duration": 3.52,
+  "text": "know, we were kind of expecting 2026 to"
+ },
+ {
+  "start": 1309.76,
+  "duration": 3.24,
+  "text": "be a year where"
+ },
+ {
+  "start": 1311.24,
+  "duration": 3.72,
+  "text": "uh turbulence could happen, and people"
+ },
+ {
+  "start": 1313.0,
+  "duration": 4.0,
+  "text": "would see head fakes."
+ },
+ {
+  "start": 1314.96,
+  "duration": 4.16,
+  "text": "Um but there's still some really"
+ },
+ {
+  "start": 1317.0,
+  "duration": 4.88,
+  "text": "powerful tailwinds for America. You"
+ },
+ {
+  "start": 1319.12,
+  "duration": 4.84,
+  "text": "know, one is, of course, the AI story."
+ },
+ {
+  "start": 1321.88,
+  "duration": 4.92,
+  "text": "Um and now we're learning about the"
+ },
+ {
+  "start": 1323.96,
+  "duration": 5.0,
+  "text": "energy independence, right? America can"
+ },
+ {
+  "start": 1326.8,
+  "duration": 3.96,
+  "text": "deal with high oil because we're not"
+ },
+ {
+  "start": 1328.96,
+  "duration": 3.96,
+  "text": "going to have a shortage of it."
+ },
+ {
+  "start": 1330.76,
+  "duration": 4.36,
+  "text": "Um and then there's further tailwinds"
+ },
+ {
+  "start": 1332.92,
+  "duration": 4.24,
+  "text": "coming, cuz as AI moves downstream, it's"
+ },
+ {
+  "start": 1335.12,
+  "duration": 5.12,
+  "text": "really benefiting American businesses. I"
+ },
+ {
+  "start": 1337.16,
+  "duration": 4.72,
+  "text": "think that's why S&P earnings came in"
+ },
+ {
+  "start": 1340.24,
+  "duration": 2.84,
+  "text": "for the just the first quarter $10"
+ },
+ {
+  "start": 1341.88,
+  "duration": 3.84,
+  "text": "higher."
+ },
+ {
+  "start": 1343.08,
+  "duration": 4.6,
+  "text": "Uh that's $40 for the year, and if you"
+ },
+ {
+  "start": 1345.72,
+  "duration": 4.08,
+  "text": "just put a 20 multiple, that adds 800"
+ },
+ {
+  "start": 1347.68,
+  "duration": 4.56,
+  "text": "points to the S&P. So, I I think there's"
+ },
+ {
+  "start": 1349.8,
+  "duration": 4.48,
+  "text": "a lot of grounding for why stocks are"
+ },
+ {
+  "start": 1352.24,
+  "duration": 3.12,
+  "text": "able to recover."
+ },
+ {
+  "start": 1354.28,
+  "duration": 2.84,
+  "text": "Um"
+ },
+ {
+  "start": 1355.36,
+  "duration": 3.56,
+  "text": "So, yeah, so it's"
+ },
+ {
+  "start": 1357.12,
+  "duration": 4.28,
+  "text": "But, you know, again, I I think we still"
+ },
+ {
+  "start": 1358.92,
+  "duration": 4.2,
+  "text": "might have challenges between now and"
+ },
+ {
+  "start": 1361.4,
+  "duration": 3.28,
+  "text": "December. So, I I think everyone still"
+ },
+ {
+  "start": 1363.12,
+  "duration": 3.44,
+  "text": "needs to be vigilant, but generally"
+ },
+ {
+  "start": 1364.68,
+  "duration": 5.08,
+  "text": "bullish."
+ },
+ {
+  "start": 1366.56,
+  "duration": 4.68,
+  "text": ">> What did you say about the next two or"
+ },
+ {
+  "start": 1369.76,
+  "duration": 4.44,
+  "text": "two and a half years being some of the"
+ },
+ {
+  "start": 1371.24,
+  "duration": 4.96,
+  "text": "best market uh activity that we've we've"
+ },
+ {
+  "start": 1374.2,
+  "duration": 3.88,
+  "text": "ever seen? You still feel that way, and"
+ },
+ {
+  "start": 1376.2,
+  "duration": 3.4,
+  "text": "it wasn't That was not on this show. You"
+ },
+ {
+  "start": 1378.08,
+  "duration": 2.72,
+  "text": "said it somewhere else. But, what what"
+ },
+ {
+  "start": 1379.6,
+  "duration": 2.44,
+  "text": "What is your"
+ },
+ {
+  "start": 1380.8,
+  "duration": 2.48,
+  "text": "uh"
+ },
+ {
+  "start": 1382.04,
+  "duration": 2.96,
+  "text": "forecast"
+ },
+ {
+  "start": 1383.28,
+  "duration": 3.08,
+  "text": "for the next 2 years. And what's it"
+ },
+ {
+  "start": 1385.0,
+  "duration": 2.56,
+  "text": "based on?"
+ },
+ {
+  "start": 1386.36,
+  "duration": 2.52,
+  "text": ">> Well,"
+ },
+ {
+  "start": 1387.56,
+  "duration": 3.4,
+  "text": "I think a a couple things are coming"
+ },
+ {
+  "start": 1388.88,
+  "duration": 3.68,
+  "text": "together, Joe, um that are going to"
+ },
+ {
+  "start": 1390.96,
+  "duration": 4.44,
+  "text": "really support"
+ },
+ {
+  "start": 1392.56,
+  "duration": 4.52,
+  "text": "a few things that may only happen like"
+ },
+ {
+  "start": 1395.4,
+  "duration": 3.96,
+  "text": "once in our lifetime. One is I think"
+ },
+ {
+  "start": 1397.08,
+  "duration": 4.48,
+  "text": "this the US economic growth rate is"
+ },
+ {
+  "start": 1399.36,
+  "duration": 3.96,
+  "text": "actually starting to step up."
+ },
+ {
+  "start": 1401.56,
+  "duration": 5.56,
+  "text": "Um you know, in other words, we could"
+ },
+ {
+  "start": 1403.32,
+  "duration": 5.32,
+  "text": "grow at 4% and for a you know, a mature"
+ },
+ {
+  "start": 1407.12,
+  "duration": 3.8,
+  "text": "largest economy in the world to start to"
+ },
+ {
+  "start": 1408.64,
+  "duration": 3.76,
+  "text": "accelerate growth, that that's pretty um"
+ },
+ {
+  "start": 1410.92,
+  "duration": 3.92,
+  "text": "astounding."
+ },
+ {
+  "start": 1412.4,
+  "duration": 4.48,
+  "text": "Um the second is the US is one of the"
+ },
+ {
+  "start": 1414.84,
+  "duration": 3.16,
+  "text": "biggest exporters of the most important"
+ },
+ {
+  "start": 1416.88,
+  "duration": 3.32,
+  "text": "tool"
+ },
+ {
+  "start": 1418.0,
+  "duration": 5.56,
+  "text": "in the next 10 15 years, which is AI"
+ },
+ {
+  "start": 1420.2,
+  "duration": 5.32,
+  "text": "products. And that means we are a net"
+ },
+ {
+  "start": 1423.56,
+  "duration": 3.32,
+  "text": "essentially exporter of a high-value"
+ },
+ {
+  "start": 1425.52,
+  "duration": 3.48,
+  "text": "product."
+ },
+ {
+  "start": 1426.88,
+  "duration": 4.0,
+  "text": "And there's so much capital I think"
+ },
+ {
+  "start": 1429.0,
+  "duration": 3.72,
+  "text": "misallocated today because so much of it"
+ },
+ {
+  "start": 1430.88,
+  "duration": 3.12,
+  "text": "is held in private"
+ },
+ {
+  "start": 1432.72,
+  "duration": 3.0,
+  "text": "alternatives, but it's going to move"
+ },
+ {
+  "start": 1434.0,
+  "duration": 2.96,
+  "text": "into the public market. So, I do think"
+ },
+ {
+  "start": 1435.72,
+  "duration": 2.72,
+  "text": "that"
+ },
+ {
+  "start": 1436.96,
+  "duration": 3.48,
+  "text": "plus the demographic tailwind of"
+ },
+ {
+  "start": 1438.44,
+  "duration": 3.76,
+  "text": "millennials and Gen Z"
+ },
+ {
+  "start": 1440.44,
+  "duration": 4.04,
+  "text": "uh adding to the workforce, but then"
+ },
+ {
+  "start": 1442.2,
+  "duration": 4.36,
+  "text": "also beginning to inherit"
+ },
+ {
+  "start": 1444.48,
+  "duration": 3.88,
+  "text": "generational wealth. I think that is"
+ },
+ {
+  "start": 1446.56,
+  "duration": 4.28,
+  "text": "going to set up for"
+ },
+ {
+  "start": 1448.36,
+  "duration": 4.4,
+  "text": "after 2026, perhaps"
+ },
+ {
+  "start": 1450.84,
+  "duration": 3.64,
+  "text": "you know, like you know, over the next 2"
+ },
+ {
+  "start": 1452.76,
+  "duration": 4.36,
+  "text": "years, some of the biggest gains of the"
+ },
+ {
+  "start": 1454.48,
+  "duration": 4.84,
+  "text": "stock market in our lifetime."
+ },
+ {
+  "start": 1457.12,
+  "duration": 4.52,
+  "text": ">> We just had a a board. So, you think"
+ },
+ {
+  "start": 1459.32,
+  "duration": 6.16,
+  "text": "well, we hit 7,700 near term and then"
+ },
+ {
+  "start": 1461.64,
+  "duration": 7.0,
+  "text": "there's a a a pullback and then after"
+ },
+ {
+  "start": 1465.48,
+  "duration": 5.6,
+  "text": "the midterms, we we are in"
+ },
+ {
+  "start": 1468.64,
+  "duration": 4.12,
+  "text": "Is it coincident with the midterms, the"
+ },
+ {
+  "start": 1471.08,
+  "duration": 4.0,
+  "text": "pullback, and then we had higher"
+ },
+ {
+  "start": 1472.76,
+  "duration": 3.36,
+  "text": "afterwards? Is that"
+ },
+ {
+  "start": 1475.08,
+  "duration": 4.4,
+  "text": "Is that correct? Is that what"
+ },
+ {
+  "start": 1476.12,
+  "duration": 5.16,
+  "text": ">> that's Yeah, I mean, this is um our best"
+ },
+ {
+  "start": 1479.48,
+  "duration": 4.12,
+  "text": "guess. You know, I think June markets"
+ },
+ {
+  "start": 1481.28,
+  "duration": 4.28,
+  "text": "can still build on the gains, just not"
+ },
+ {
+  "start": 1483.6,
+  "duration": 2.88,
+  "text": "at the rate that May did. And I think it"
+ },
+ {
+  "start": 1485.56,
+  "duration": 2.64,
+  "text": "is"
+ },
+ {
+  "start": 1486.48,
+  "duration": 3.8,
+  "text": "money moving downstream, so there's"
+ },
+ {
+  "start": 1488.2,
+  "duration": 3.88,
+  "text": "going to be software rallying in"
+ },
+ {
+  "start": 1490.28,
+  "duration": 4.24,
+  "text": "beneficiaries of AI."
+ },
+ {
+  "start": 1492.08,
+  "duration": 3.72,
+  "text": "But between, let's say, June and"
+ },
+ {
+  "start": 1494.52,
+  "duration": 3.08,
+  "text": "October,"
+ },
+ {
+  "start": 1495.8,
+  "duration": 4.96,
+  "text": "we do have to digest"
+ },
+ {
+  "start": 1497.6,
+  "duration": 5.4,
+  "text": "potentially three major IPOs coming"
+ },
+ {
+  "start": 1500.76,
+  "duration": 4.0,
+  "text": "and the market will try to understand"
+ },
+ {
+  "start": 1503.0,
+  "duration": 3.36,
+  "text": "Kevin Warsh's new sort of model for"
+ },
+ {
+  "start": 1504.76,
+  "duration": 3.44,
+  "text": "inflation, but I think the market always"
+ },
+ {
+  "start": 1506.36,
+  "duration": 3.96,
+  "text": "tests the new Fed."
+ },
+ {
+  "start": 1508.2,
+  "duration": 4.24,
+  "text": "And then we have that normal seasonality"
+ },
+ {
+  "start": 1510.32,
+  "duration": 4.2,
+  "text": "around midterms. And so I I think we"
+ },
+ {
+  "start": 1512.44,
+  "duration": 5.0,
+  "text": "could have a drawdown that'll feel like"
+ },
+ {
+  "start": 1514.52,
+  "duration": 6.08,
+  "text": "a bear market. And as you know that"
+ },
+ {
+  "start": 1517.44,
+  "duration": 4.92,
+  "text": "February to April wasn't was just a 9%"
+ },
+ {
+  "start": 1520.6,
+  "duration": 3.72,
+  "text": "decline, but it felt like a crash. And"
+ },
+ {
+  "start": 1522.36,
+  "duration": 4.24,
+  "text": "so I think markets are s-"
+ },
+ {
+  "start": 1524.32,
+  "duration": 4.36,
+  "text": "going to really struggle if we start to"
+ },
+ {
+  "start": 1526.6,
+  "duration": 4.44,
+  "text": "have a drawdown. And then of course from"
+ },
+ {
+  "start": 1528.68,
+  "duration": 3.84,
+  "text": "October, I think that's when a strong a"
+ },
+ {
+  "start": 1531.04,
+  "duration": 4.16,
+  "text": "very strong rally starts."
+ },
+ {
+  "start": 1532.52,
+  "duration": 5.96,
+  "text": ">> Tom Lee's bull case for the next 2 years"
+ },
+ {
+  "start": 1535.2,
+  "duration": 6.0,
+  "text": "rests on AI lifting US earnings, a"
+ },
+ {
+  "start": 1538.48,
+  "duration": 5.92,
+  "text": "capital rotation out of private markets,"
+ },
+ {
+  "start": 1541.2,
+  "duration": 5.68,
+  "text": "and a demographic wealth transfer. So"
+ },
+ {
+  "start": 1544.4,
+  "duration": 5.2,
+  "text": "three tailwinds all hitting at the same"
+ },
+ {
+  "start": 1546.88,
+  "duration": 5.12,
+  "text": "time. So Tom's not just saying market"
+ },
+ {
+  "start": 1549.6,
+  "duration": 5.72,
+  "text": "goes up because of some good vibes. It's"
+ },
+ {
+  "start": 1552.0,
+  "duration": 5.24,
+  "text": "coming down to the AI story boosting S&P"
+ },
+ {
+  "start": 1555.32,
+  "duration": 4.48,
+  "text": "earnings. Tom mentioned the first"
+ },
+ {
+  "start": 1557.24,
+  "duration": 5.44,
+  "text": "quarter this year, earnings came in at"
+ },
+ {
+  "start": 1559.8,
+  "duration": 6.24,
+  "text": "$10 higher than expected, which on a"
+ },
+ {
+  "start": 1562.68,
+  "duration": 6.76,
+  "text": "full year basis is 40 bucks, which at a"
+ },
+ {
+  "start": 1566.04,
+  "duration": 6.04,
+  "text": "20 times multiple adds 800 points to the"
+ },
+ {
+  "start": 1569.44,
+  "duration": 5.16,
+  "text": "S&P. And if Jensen is right about"
+ },
+ {
+  "start": 1572.08,
+  "duration": 4.96,
+  "text": "agent-driven compute demand continuing"
+ },
+ {
+  "start": 1574.6,
+  "duration": 4.84,
+  "text": "to scale, those earnings tailwinds don't"
+ },
+ {
+  "start": 1577.04,
+  "duration": 5.0,
+  "text": "stop in Q1. Every quarter that"
+ },
+ {
+  "start": 1579.44,
+  "duration": 4.4,
+  "text": "enterprise AI adoption deepens, more of"
+ },
+ {
+  "start": 1582.04,
+  "duration": 4.48,
+  "text": "it flows into the earnings of the"
+ },
+ {
+  "start": 1583.84,
+  "duration": 4.36,
+  "text": "companies building and deploying it. And"
+ },
+ {
+  "start": 1586.52,
+  "duration": 4.24,
+  "text": "I also think his capital rotation"
+ },
+ {
+  "start": 1588.2,
+  "duration": 4.48,
+  "text": "argument is under appreciated. There's a"
+ },
+ {
+  "start": 1590.76,
+  "duration": 4.12,
+  "text": "massive amount of money sitting in the"
+ },
+ {
+  "start": 1592.68,
+  "duration": 5.04,
+  "text": "private markets at the moment, private"
+ },
+ {
+  "start": 1594.88,
+  "duration": 4.84,
+  "text": "equity, private credit, and venture that"
+ },
+ {
+  "start": 1597.72,
+  "duration": 4.68,
+  "text": "hasn't been redeployed into public"
+ },
+ {
+  "start": 1599.72,
+  "duration": 5.6,
+  "text": "markets. Some of that was by design"
+ },
+ {
+  "start": 1602.4,
+  "duration": 4.84,
+  "text": "during the rate cut cycle, but as rates"
+ },
+ {
+  "start": 1605.32,
+  "duration": 4.48,
+  "text": "stabilize and some of those private"
+ },
+ {
+  "start": 1607.24,
+  "duration": 4.72,
+  "text": "positions mature, that capital has to"
+ },
+ {
+  "start": 1609.8,
+  "duration": 4.2,
+  "text": "move somewhere. If it flows into public"
+ },
+ {
+  "start": 1611.96,
+  "duration": 4.64,
+  "text": "equities, that's a meaningful demand"
+ },
+ {
+  "start": 1614.0,
+  "duration": 5.56,
+  "text": "signal for stocks independent of"
+ },
+ {
+  "start": 1616.6,
+  "duration": 5.28,
+  "text": "fundamentals. Tom's basically saying the"
+ },
+ {
+  "start": 1619.56,
+  "duration": 4.88,
+  "text": "supply-demand picture for equities looks"
+ },
+ {
+  "start": 1621.88,
+  "duration": 4.64,
+  "text": "better than we might think. And then"
+ },
+ {
+  "start": 1624.44,
+  "duration": 4.12,
+  "text": "there's also a demographic piece as"
+ },
+ {
+  "start": 1626.52,
+  "duration": 4.0,
+  "text": "well. Millennials and Gen Z's are"
+ },
+ {
+  "start": 1628.56,
+  "duration": 4.24,
+  "text": "entering peak earnings years and"
+ },
+ {
+  "start": 1630.52,
+  "duration": 4.2,
+  "text": "starting to inherit generational wealth"
+ },
+ {
+  "start": 1632.8,
+  "duration": 3.68,
+  "text": "from boomers. That's a wave of new"
+ },
+ {
+  "start": 1634.72,
+  "duration": 4.08,
+  "text": "capital entering the market from a"
+ },
+ {
+  "start": 1636.48,
+  "duration": 4.8,
+  "text": "cohort that grew up comfortable with"
+ },
+ {
+  "start": 1638.8,
+  "duration": 4.8,
+  "text": "equities and ETFs. Yes, that's a"
+ },
+ {
+  "start": 1641.28,
+  "duration": 4.96,
+  "text": "decade-long shift in where household"
+ },
+ {
+  "start": 1643.6,
+  "duration": 5.56,
+  "text": "savings flow. Combined with AI lifting"
+ },
+ {
+  "start": 1646.24,
+  "duration": 5.24,
+  "text": "US productivity and the US being a net"
+ },
+ {
+  "start": 1649.16,
+  "duration": 4.24,
+  "text": "exporter of AI products, you've got a"
+ },
+ {
+  "start": 1651.48,
+  "duration": 4.72,
+  "text": "growth story that's different from"
+ },
+ {
+  "start": 1653.4,
+  "duration": 6.08,
+  "text": "anything we've seen in a mature economy"
+ },
+ {
+  "start": 1656.2,
+  "duration": 5.2,
+  "text": "in a while. Tom's near-term caution is"
+ },
+ {
+  "start": 1659.48,
+  "duration": 4.2,
+  "text": "worth paying attention to. He's not"
+ },
+ {
+  "start": 1661.4,
+  "duration": 5.4,
+  "text": "calling a straight line up. He thinks"
+ },
+ {
+  "start": 1663.68,
+  "duration": 5.0,
+  "text": "June still builds on May's gains, then"
+ },
+ {
+  "start": 1666.8,
+  "duration": 4.8,
+  "text": "we get a potential drawdown somewhere"
+ },
+ {
+  "start": 1668.68,
+  "duration": 6.28,
+  "text": "between June and October with IPOs to"
+ },
+ {
+  "start": 1671.6,
+  "duration": 5.28,
+  "text": "digest, a new Fed to test, and midterm"
+ },
+ {
+  "start": 1674.96,
+  "duration": 4.68,
+  "text": "seasonality. That feels like a"
+ },
+ {
+  "start": 1676.88,
+  "duration": 5.56,
+  "text": "reasonable base case. The bull setup is"
+ },
+ {
+  "start": 1679.64,
+  "duration": 4.6,
+  "text": "the recovery from that drawdown, not the"
+ },
+ {
+  "start": 1682.44,
+  "duration": 4.04,
+  "text": "current run. So, if you're looking at"
+ },
+ {
+  "start": 1684.24,
+  "duration": 4.36,
+  "text": "this and thinking you've missed it, in"
+ },
+ {
+  "start": 1686.48,
+  "duration": 4.2,
+  "text": "his view, you probably haven't missed"
+ },
+ {
+  "start": 1688.6,
+  "duration": 3.76,
+  "text": "the bigger move yet. If you made it this"
+ },
+ {
+  "start": 1690.68,
+  "duration": 4.48,
+  "text": "far into the video, please consider"
+ },
+ {
+  "start": 1692.36,
+  "duration": 5.2,
+  "text": "subscribing. It's free, takes 2 seconds,"
+ },
+ {
+  "start": 1695.16,
+  "duration": 4.36,
+  "text": "and most of you watching haven't done"
+ },
+ {
+  "start": 1697.56,
+  "duration": 4.36,
+  "text": "that yet. That's genuinely the easiest"
+ },
+ {
+  "start": 1699.52,
+  "duration": 3.96,
+  "text": "way to help the channel to keep growing."
+ },
+ {
+  "start": 1701.92,
+  "duration": 3.6,
+  "text": "And if you've noticed the editing"
+ },
+ {
+  "start": 1703.48,
+  "duration": 4.36,
+  "text": "quality stepping up, the research going"
+ },
+ {
+  "start": 1705.52,
+  "duration": 4.56,
+  "text": "deeper, and the edits getting cleaner,"
+ },
+ {
+  "start": 1707.84,
+  "duration": 3.72,
+  "text": "it's not accidental. There's a group of"
+ },
+ {
+  "start": 1710.08,
+  "duration": 3.44,
+  "text": "channel members who are making that"
+ },
+ {
+  "start": 1711.56,
+  "duration": 4.32,
+  "text": "possible by financially supporting the"
+ },
+ {
+  "start": 1713.52,
+  "duration": 5.52,
+  "text": "channel. If you want to be one of those"
+ },
+ {
+  "start": 1715.88,
+  "duration": 4.88,
+  "text": "people, the join button is right below."
+ },
+ {
+  "start": 1719.04,
+  "duration": 4.76,
+  "text": "All the money from those members goes"
+ },
+ {
+  "start": 1720.76,
+  "duration": 5.08,
+  "text": "directly into making these videos better"
+ },
+ {
+  "start": 1723.8,
+  "duration": 4.52,
+  "text": "next time. Thanks for your support."
+ },
+ {
+  "start": 1725.84,
+  "duration": 2.48,
+  "text": "Cheers."
+ }
+]

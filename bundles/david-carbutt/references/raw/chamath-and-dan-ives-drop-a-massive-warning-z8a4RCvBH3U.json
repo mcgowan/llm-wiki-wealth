@@ -1,0 +1,2172 @@
+[
+ {
+  "start": 0.0,
+  "duration": 4.52,
+  "text": "Hello, ladies and gentlemen. Today, I've"
+ },
+ {
+  "start": 2.4,
+  "duration": 4.72,
+  "text": "got two clips that I think paint a"
+ },
+ {
+  "start": 4.52,
+  "duration": 5.88,
+  "text": "really complete picture of where AI is"
+ },
+ {
+  "start": 7.12,
+  "duration": 5.08,
+  "text": "headed right now. In clip one, Dan Ives"
+ },
+ {
+  "start": 10.4,
+  "duration": 4.68,
+  "text": "breaks down why the companies building"
+ },
+ {
+  "start": 12.2,
+  "duration": 5.56,
+  "text": "around Nvidia, cybersecurity, memory,"
+ },
+ {
+  "start": 15.08,
+  "duration": 4.6,
+  "text": "energy are about to have their moment."
+ },
+ {
+  "start": 17.76,
+  "duration": 4.2,
+  "text": "And then, in clip two, Chamath drops"
+ },
+ {
+  "start": 19.68,
+  "duration": 5.24,
+  "text": "something that I think changes how we"
+ },
+ {
+  "start": 21.96,
+  "duration": 5.36,
+  "text": "think about the entire cloud industry."
+ },
+ {
+  "start": 24.92,
+  "duration": 4.8,
+  "text": "He's arguing that AI can actually force"
+ },
+ {
+  "start": 27.32,
+  "duration": 5.48,
+  "text": "enterprises to abandon the cloud and go"
+ },
+ {
+  "start": 29.72,
+  "duration": 5.48,
+  "text": "back to running everything on prem. Two"
+ },
+ {
+  "start": 32.8,
+  "duration": 4.2,
+  "text": "massive ideas, let's get into it. We're"
+ },
+ {
+  "start": 35.2,
+  "duration": 4.36,
+  "text": "building our new economy."
+ },
+ {
+  "start": 37.0,
+  "duration": 5.24,
+  "text": "You're in Vegas in 1950s, it's sand,"
+ },
+ {
+  "start": 39.56,
+  "duration": 5.84,
+  "text": "there's nothing there. You're Dubai in"
+ },
+ {
+  "start": 42.24,
+  "duration": 5.08,
+  "text": "30 years ago. That's where we are. Like,"
+ },
+ {
+  "start": 45.4,
+  "duration": 3.84,
+  "text": "we're talking about like we are just"
+ },
+ {
+  "start": 47.32,
+  "duration": 4.4,
+  "text": "happen to be living"
+ },
+ {
+  "start": 49.24,
+  "duration": 4.8,
+  "text": "in a fourth industrial revolution."
+ },
+ {
+  "start": 51.72,
+  "duration": 5.04,
+  "text": "And I think investors, it's very easy,"
+ },
+ {
+  "start": 54.04,
+  "duration": 4.4,
+  "text": "like you said, like to become very"
+ },
+ {
+  "start": 56.76,
+  "duration": 3.52,
+  "text": "short-sided. Well, you could trade out"
+ },
+ {
+  "start": 58.44,
+  "duration": 4.68,
+  "text": "positions or whatever, but that just"
+ },
+ {
+  "start": 60.28,
+  "duration": 5.12,
+  "text": "continues to be my view. And it's very"
+ },
+ {
+  "start": 63.12,
+  "duration": 4.32,
+  "text": "easy to just tell investors like, \"Ooh,"
+ },
+ {
+  "start": 65.4,
+  "duration": 3.64,
+  "text": "I won't own it.\" Then all of a sudden"
+ },
+ {
+  "start": 67.44,
+  "duration": 3.24,
+  "text": "like, \"It's going up.\" You're like, \"Oh,"
+ },
+ {
+  "start": 69.04,
+  "duration": 3.64,
+  "text": "I'd love it.\""
+ },
+ {
+  "start": 70.68,
+  "duration": 4.68,
+  "text": "Like, the reaction I always say like,"
+ },
+ {
+  "start": 72.68,
+  "duration": 4.36,
+  "text": "\"My shih tzu and terrier could do this"
+ },
+ {
+  "start": 75.36,
+  "duration": 5.12,
+  "text": "job when stocks are going up and to the"
+ },
+ {
+  "start": 77.04,
+  "duration": 5.28,
+  "text": "right.\" Right. Where people need us,"
+ },
+ {
+  "start": 80.48,
+  "duration": 2.8,
+  "text": "institutionally, retail, whatever it may"
+ },
+ {
+  "start": 82.32,
+  "duration": 2.2,
+  "text": "be,"
+ },
+ {
+  "start": 83.28,
+  "duration": 1.84,
+  "text": "it's when you have the white-knuckle"
+ },
+ {
+  "start": 84.52,
+  "duration": 1.72,
+  "text": "moments."
+ },
+ {
+  "start": 85.12,
+  "duration": 4.2,
+  "text": ">> Yeah."
+ },
+ {
+  "start": 86.24,
+  "duration": 4.68,
+  "text": "That's where our value has always been."
+ },
+ {
+  "start": 89.32,
+  "duration": 2.32,
+  "text": "I think that's a fair point. And I think"
+ },
+ {
+  "start": 90.92,
+  "duration": 2.68,
+  "text": "uh"
+ },
+ {
+  "start": 91.64,
+  "duration": 3.8,
+  "text": "the other really interesting thing about"
+ },
+ {
+  "start": 93.6,
+  "duration": 4.04,
+  "text": "Nvidia right here is that"
+ },
+ {
+  "start": 95.44,
+  "duration": 4.68,
+  "text": "if they didn't have the type of"
+ },
+ {
+  "start": 97.64,
+  "duration": 3.76,
+  "text": "explosive growth that they're showing,"
+ },
+ {
+  "start": 100.12,
+  "duration": 2.8,
+  "text": "these derivative companies wouldn't be"
+ },
+ {
+  "start": 101.4,
+  "duration": 4.36,
+  "text": "benefit like Micron doesn't have HBM"
+ },
+ {
+  "start": 102.92,
+  "duration": 4.12,
+  "text": "demand if it's not SanDisk? Yeah. Memory"
+ },
+ {
+  "start": 105.76,
+  "duration": 1.88,
+  "text": "supercycle? Yeah."
+ },
+ {
+  "start": 107.04,
+  "duration": 2.12,
+  "text": ">> But"
+ },
+ {
+  "start": 107.64,
+  "duration": 5.24,
+  "text": "But that's why it's like I just think"
+ },
+ {
+  "start": 109.16,
+  "duration": 5.2,
+  "text": "like you cannot get caught up in some of"
+ },
+ {
+  "start": 112.88,
+  "duration": 3.8,
+  "text": "the like in earning season like some of"
+ },
+ {
+  "start": 114.36,
+  "duration": 4.36,
+  "text": "the the initial reactions. Like, what"
+ },
+ {
+  "start": 116.68,
+  "duration": 4.64,
+  "text": "story is that building? Is it for"
+ },
+ {
+  "start": 118.72,
+  "duration": 4.44,
+  "text": "Nvidia, for the memory supercycle,"
+ },
+ {
+  "start": 121.32,
+  "duration": 4.08,
+  "text": "for some of the neo clouds, the"
+ },
+ {
+  "start": 123.16,
+  "duration": 4.52,
+  "text": "CoreWeave's and Nebia's, the others, you"
+ },
+ {
+  "start": 125.4,
+  "duration": 5.079,
+  "text": "know, for the energy plays? I mean, to"
+ },
+ {
+  "start": 127.68,
+  "duration": 6.92,
+  "text": "me, that is like the bigger trick. Cuz I"
+ },
+ {
+  "start": 130.479,
+  "duration": 6.401,
+  "text": "could argue that over the coming years,"
+ },
+ {
+  "start": 134.6,
+  "duration": 4.16,
+  "text": "whether it's like healthcare,"
+ },
+ {
+  "start": 136.88,
+  "duration": 3.48,
+  "text": "financials, and you obviously do a lot"
+ },
+ {
+  "start": 138.76,
+  "duration": 3.6,
+  "text": "with like Robinhood and others. Yeah."
+ },
+ {
+  "start": 140.36,
+  "duration": 3.52,
+  "text": "But just like the derivative"
+ },
+ {
+  "start": 142.36,
+  "duration": 5.44,
+  "text": "beneficiaries,"
+ },
+ {
+  "start": 143.88,
+  "duration": 6.92,
+  "text": "it it actually spreads beyond tech."
+ },
+ {
+  "start": 147.8,
+  "duration": 5.72,
+  "text": "Yeah. But it's all related"
+ },
+ {
+  "start": 150.8,
+  "duration": 4.44,
+  "text": "to AI revolution. You you talking about"
+ },
+ {
+  "start": 153.52,
+  "duration": 4.6,
+  "text": "the biggest growth trend that we've"
+ },
+ {
+  "start": 155.24,
+  "duration": 4.56,
+  "text": "seen, you know, in 50 years. Well, it's"
+ },
+ {
+  "start": 158.12,
+  "duration": 3.04,
+  "text": "funny because they'll just"
+ },
+ {
+  "start": 159.8,
+  "duration": 2.8,
+  "text": "get something stuck in their head and"
+ },
+ {
+  "start": 161.16,
+  "duration": 3.72,
+  "text": "stay with it instead of doing the"
+ },
+ {
+  "start": 162.6,
+  "duration": 4.04,
+  "text": "research. Look what Taiwan Semiconductor"
+ },
+ {
+  "start": 164.88,
+  "duration": 3.56,
+  "text": "came out and said. Look how much they're"
+ },
+ {
+  "start": 166.64,
+  "duration": 3.96,
+  "text": "expanding their CapEx by. They wouldn't"
+ },
+ {
+  "start": 168.44,
+  "duration": 4.12,
+  "text": "be doing that if there wasn't a large"
+ },
+ {
+  "start": 170.6,
+  "duration": 3.88,
+  "text": "runway. But look, if you went over the"
+ },
+ {
+  "start": 172.56,
+  "duration": 3.399,
+  "text": "history of time, there's people like,"
+ },
+ {
+  "start": 174.48,
+  "duration": 2.92,
+  "text": "you're in a horse and buggy, I'm like,"
+ },
+ {
+  "start": 175.959,
+  "duration": 5.081,
+  "text": "there's a thing called a car. You're"
+ },
+ {
+  "start": 177.4,
+  "duration": 6.119,
+  "text": "like, this guy's insane. Typewriters,"
+ },
+ {
+  "start": 181.04,
+  "duration": 4.96,
+  "text": "computers, insane. Like, I'm just"
+ },
+ {
+  "start": 183.519,
+  "duration": 4.0,
+  "text": "saying, you could go to any sort of like"
+ },
+ {
+  "start": 186.0,
+  "duration": 4.68,
+  "text": "view, like, you're going to go to the"
+ },
+ {
+  "start": 187.519,
+  "duration": 6.241,
+  "text": "moon at one point, 1950s. That's unbu-"
+ },
+ {
+  "start": 190.68,
+  "duration": 4.6,
+  "text": "1969. I'm just saying, like, you have to"
+ },
+ {
+  "start": 193.76,
+  "duration": 2.64,
+  "text": "I think there's two types of people,"
+ },
+ {
+  "start": 195.28,
+  "duration": 4.28,
+  "text": "right? Like, you either have the"
+ },
+ {
+  "start": 196.4,
+  "duration": 5.76,
+  "text": "optimistic and you believe and you do"
+ },
+ {
+  "start": 199.56,
+  "duration": 4.959,
+  "text": "the work. And then there's other people,"
+ },
+ {
+  "start": 202.16,
+  "duration": 4.359,
+  "text": "they just they look at things like glass"
+ },
+ {
+  "start": 204.519,
+  "duration": 4.121,
+  "text": "half empty. But look, that at the end of"
+ },
+ {
+  "start": 206.519,
+  "duration": 4.601,
+  "text": "the day, like, that's what makes a mark"
+ },
+ {
+  "start": 208.64,
+  "duration": 5.36,
+  "text": "and that's the best part about it. So,"
+ },
+ {
+  "start": 211.12,
+  "duration": 5.24,
+  "text": "cybersecurity is huge. Uh we've seen a"
+ },
+ {
+  "start": 214.0,
+  "duration": 4.12,
+  "text": "ton of cybercrime on the rise. It's"
+ },
+ {
+  "start": 216.36,
+  "duration": 4.76,
+  "text": "probably only going to get more advanced"
+ },
+ {
+  "start": 218.12,
+  "duration": 5.839,
+  "text": "with the utilization of AI. Companies"
+ },
+ {
+  "start": 221.12,
+  "duration": 4.6,
+  "text": "like CrowdStrike, Palo Alto, Fortinet,"
+ },
+ {
+  "start": 223.959,
+  "duration": 3.56,
+  "text": "somebody even put Cisco in there. I"
+ },
+ {
+  "start": 225.72,
+  "duration": 5.36,
+  "text": "mean, these companies are growing for a"
+ },
+ {
+  "start": 227.519,
+  "duration": 6.041,
+  "text": "reason. And to me, it's one of the"
+ },
+ {
+  "start": 231.08,
+  "duration": 4.48,
+  "text": "underrated areas to look at that not"
+ },
+ {
+  "start": 233.56,
+  "duration": 4.12,
+  "text": "enough people are paying attention to."
+ },
+ {
+  "start": 235.56,
+  "duration": 4.68,
+  "text": "You're preaching to the choir. I mean,"
+ },
+ {
+  "start": 237.68,
+  "duration": 5.12,
+  "text": "first of all, like it's a second, third"
+ },
+ {
+  "start": 240.24,
+  "duration": 4.36,
+  "text": "derivative beneficiary of AI."
+ },
+ {
+  "start": 242.8,
+  "duration": 3.44,
+  "text": "How are you going to protect work? How"
+ },
+ {
+  "start": 244.6,
+  "duration": 3.84,
+  "text": "are you going to know to which is fast"
+ },
+ {
+  "start": 246.24,
+  "duration": 4.44,
+  "text": "forward? Palantir does it, you know,"
+ },
+ {
+  "start": 248.44,
+  "duration": 4.6,
+  "text": "someone in once Palantir they had they"
+ },
+ {
+  "start": 250.68,
+  "duration": 5.44,
+  "text": "build out the AI use cases. How do you"
+ },
+ {
+  "start": 253.04,
+  "duration": 5.4,
+  "text": "know with partners who's accessing what?"
+ },
+ {
+  "start": 256.12,
+  "duration": 5.92,
+  "text": "Mhm. Internally, who's accessing what?"
+ },
+ {
+  "start": 258.44,
+  "duration": 6.04,
+  "text": "That's why CrowdStrike, Palo Alto,"
+ },
+ {
+  "start": 262.04,
+  "duration": 3.96,
+  "text": "Zscaler, I think are like three ones"
+ },
+ {
+  "start": 264.48,
+  "duration": 3.04,
+  "text": "that stick out. I think what"
+ },
+ {
+  "start": 266.0,
+  "duration": 3.08,
+  "text": "CrowdStrike's doing, we've talked about"
+ },
+ {
+  "start": 267.52,
+  "duration": 5.0,
+  "text": "it. I mean, I think that is like the"
+ },
+ {
+  "start": 269.08,
+  "duration": 6.04,
+  "text": "Rodney Dangerfield of software. Just not"
+ },
+ {
+  "start": 272.52,
+  "duration": 4.48,
+  "text": "getting the respect of everything that"
+ },
+ {
+  "start": 275.12,
+  "duration": 3.72,
+  "text": "they've built out. As well as also like"
+ },
+ {
+  "start": 277.0,
+  "duration": 3.919,
+  "text": "what George's done."
+ },
+ {
+  "start": 278.84,
+  "duration": 3.8,
+  "text": "And I [snorts] think you could lump all"
+ },
+ {
+  "start": 280.919,
+  "duration": 3.961,
+  "text": "software together. And right now"
+ },
+ {
+  "start": 282.64,
+  "duration": 5.52,
+  "text": "software is a, you know, Everest-like"
+ },
+ {
+  "start": 284.88,
+  "duration": 5.4,
+  "text": "uphill climb. Don't throw cybersecurity"
+ },
+ {
+  "start": 288.16,
+  "duration": 4.72,
+  "text": "in there, and I think that will be a sub"
+ },
+ {
+  "start": 290.28,
+  "duration": 5.16,
+  "text": "sector in those names that stick out."
+ },
+ {
+  "start": 292.88,
+  "duration": 4.76,
+  "text": "The the phishing attempts"
+ },
+ {
+  "start": 295.44,
+  "duration": 4.4,
+  "text": "exponentially go higher in a world of AI"
+ },
+ {
+  "start": 297.64,
+  "duration": 6.0,
+  "text": "as well. And it's Think about the"
+ },
+ {
+  "start": 299.84,
+  "duration": 4.84,
+  "text": "exposure. It it's multiplied relative to"
+ },
+ {
+  "start": 303.64,
+  "duration": 3.279,
+  "text": "everything that you're doing in the"
+ },
+ {
+  "start": 304.68,
+  "duration": 2.88,
+  "text": "cloud, all the hyperscale build-outs."
+ },
+ {
+  "start": 306.919,
+  "duration": 3.121,
+  "text": ">> Yeah."
+ },
+ {
+  "start": 307.56,
+  "duration": 3.76,
+  "text": "So, you need to have these cybersecurity"
+ },
+ {
+  "start": 310.04,
+  "duration": 3.28,
+  "text": "companies that come in. That's why I"
+ },
+ {
+  "start": 311.32,
+  "duration": 3.84,
+  "text": "often assume the M&A in cybersecurity"
+ },
+ {
+  "start": 313.32,
+  "duration": 3.56,
+  "text": "we've talked about. Yeah. And look,"
+ },
+ {
+  "start": 315.16,
+  "duration": 3.64,
+  "text": "business is much different today than it"
+ },
+ {
+  "start": 316.88,
+  "duration": 3.84,
+  "text": "was 10 years ago. The amount of"
+ },
+ {
+  "start": 318.8,
+  "duration": 3.76,
+  "text": "companies that have so much information,"
+ },
+ {
+  "start": 320.72,
+  "duration": 4.28,
+  "text": "especially in healthcare, they are"
+ },
+ {
+  "start": 322.56,
+  "duration": 4.72,
+  "text": "target-rich environments for attacks."
+ },
+ {
+  "start": 325.0,
+  "duration": 4.44,
+  "text": "And people are not paying attention"
+ },
+ {
+  "start": 327.28,
+  "duration": 3.88,
+  "text": "enough to what the cybersecurity"
+ },
+ {
+  "start": 329.44,
+  "duration": 4.84,
+  "text": "companies are doing. Cybersecurity"
+ },
+ {
+  "start": 331.16,
+  "duration": 5.48,
+  "text": "companies like CrowdStrike and Palo Alto"
+ },
+ {
+  "start": 334.28,
+  "duration": 4.96,
+  "text": "are becoming the essential second layer"
+ },
+ {
+  "start": 336.64,
+  "duration": 5.2,
+  "text": "of the AI build-out because every new AI"
+ },
+ {
+  "start": 339.24,
+  "duration": 5.4,
+  "text": "deployment creates exponentially more"
+ },
+ {
+  "start": 341.84,
+  "duration": 4.92,
+  "text": "attack surface. So, Dan says we're at"
+ },
+ {
+  "start": 344.64,
+  "duration": 4.36,
+  "text": "the point where the infrastructure is"
+ },
+ {
+  "start": 346.76,
+  "duration": 3.96,
+  "text": "going in, the foundations are being"
+ },
+ {
+  "start": 349.0,
+  "duration": 4.44,
+  "text": "poured, and most people are still"
+ },
+ {
+  "start": 350.72,
+  "duration": 4.64,
+  "text": "focused on who's selling the concrete."
+ },
+ {
+  "start": 353.44,
+  "duration": 4.12,
+  "text": "Nvidia gets all the attention because"
+ },
+ {
+  "start": 355.36,
+  "duration": 4.44,
+  "text": "they're the obvious winner. Every time a"
+ },
+ {
+  "start": 357.56,
+  "duration": 4.48,
+  "text": "company spins up a new AI workload,"
+ },
+ {
+  "start": 359.8,
+  "duration": 4.52,
+  "text": "every time they deploy agents, every"
+ },
+ {
+  "start": 362.04,
+  "duration": 4.92,
+  "text": "time they connect models to internal"
+ },
+ {
+  "start": 364.32,
+  "duration": 4.8,
+  "text": "data, they're creating new data entry"
+ },
+ {
+  "start": 366.96,
+  "duration": 4.36,
+  "text": "points, new vulnerability, and the"
+ },
+ {
+  "start": 369.12,
+  "duration": 3.96,
+  "text": "companies that protect these entry"
+ },
+ {
+  "start": 371.32,
+  "duration": 3.36,
+  "text": "points are about to see demand go"
+ },
+ {
+  "start": 373.08,
+  "duration": 3.64,
+  "text": "through the roof. And I mean, think"
+ },
+ {
+  "start": 374.68,
+  "duration": 4.36,
+  "text": "about company like Palantir. They handle"
+ },
+ {
+  "start": 376.72,
+  "duration": 4.32,
+  "text": "their own internal access controls."
+ },
+ {
+  "start": 379.04,
+  "duration": 4.64,
+  "text": "That's built into their platform. But"
+ },
+ {
+  "start": 381.04,
+  "duration": 4.8,
+  "text": "Palantir still runs on endpoints, on"
+ },
+ {
+  "start": 383.68,
+  "duration": 4.4,
+  "text": "cloud infrastructure, on networks."
+ },
+ {
+  "start": 385.84,
+  "duration": 4.36,
+  "text": "CrowdStrike is protecting the laptops"
+ },
+ {
+  "start": 388.08,
+  "duration": 4.72,
+  "text": "and servers where the software actually"
+ },
+ {
+  "start": 390.2,
+  "duration": 4.84,
+  "text": "runs. Palo Alto is securing the cloud"
+ },
+ {
+  "start": 392.8,
+  "duration": 4.92,
+  "text": "environments and the data pipelines"
+ },
+ {
+  "start": 395.04,
+  "duration": 5.4,
+  "text": "feeding into it. Every AI platform, no"
+ },
+ {
+  "start": 397.72,
+  "duration": 4.32,
+  "text": "matter how secure by design, still sits"
+ },
+ {
+  "start": 400.44,
+  "duration": 3.36,
+  "text": "on top of infrastructure that needs"
+ },
+ {
+  "start": 402.04,
+  "duration": 4.24,
+  "text": "protecting. And that's not to mention"
+ },
+ {
+  "start": 403.8,
+  "duration": 4.56,
+  "text": "the fishing angle. AI makes fishing"
+ },
+ {
+  "start": 406.28,
+  "duration": 4.76,
+  "text": "attempts way more sophisticated. You're"
+ },
+ {
+  "start": 408.36,
+  "duration": 4.4,
+  "text": "not getting broken English emails from"
+ },
+ {
+  "start": 411.04,
+  "duration": 4.0,
+  "text": "overseas scammers anymore. You're"
+ },
+ {
+  "start": 412.76,
+  "duration": 4.44,
+  "text": "getting perfectly written, contextually"
+ },
+ {
+  "start": 415.04,
+  "duration": 4.44,
+  "text": "relevant messages that reference your"
+ },
+ {
+  "start": 417.2,
+  "duration": 5.0,
+  "text": "actual projects and colleagues. The"
+ },
+ {
+  "start": 419.48,
+  "duration": 5.0,
+  "text": "attack surface multiplied, and the tools"
+ },
+ {
+  "start": 422.2,
+  "duration": 4.0,
+  "text": "to attack got better at the same time."
+ },
+ {
+  "start": 424.48,
+  "duration": 4.24,
+  "text": "That's a problem that only gets solved"
+ },
+ {
+  "start": 426.2,
+  "duration": 4.76,
+  "text": "by spending more on cybersecurity, and"
+ },
+ {
+  "start": 428.72,
+  "duration": 4.0,
+  "text": "enterprises know it. Dan also makes the"
+ },
+ {
+  "start": 430.96,
+  "duration": 3.959,
+  "text": "point about healthcare being a"
+ },
+ {
+  "start": 432.72,
+  "duration": 4.0,
+  "text": "target-rich environment. Hospitals,"
+ },
+ {
+  "start": 434.919,
+  "duration": 3.281,
+  "text": "insurance companies, pharma, they're"
+ },
+ {
+  "start": 436.72,
+  "duration": 3.56,
+  "text": "sitting on some of the most sensitive"
+ },
+ {
+  "start": 438.2,
+  "duration": 4.68,
+  "text": "data in the world, and a lot of their"
+ },
+ {
+  "start": 440.28,
+  "duration": 5.32,
+  "text": "systems are outdated. As they adopt AI"
+ },
+ {
+  "start": 442.88,
+  "duration": 5.16,
+  "text": "tools to process patient data and run"
+ },
+ {
+  "start": 445.6,
+  "duration": 4.68,
+  "text": "diagnostics, they become even bigger"
+ },
+ {
+  "start": 448.04,
+  "duration": 4.36,
+  "text": "targets. So the cybersecurity companies"
+ },
+ {
+  "start": 450.28,
+  "duration": 4.48,
+  "text": "are solving a problem that gets worse"
+ },
+ {
+  "start": 452.4,
+  "duration": 4.44,
+  "text": "every single quarter as AI adoption"
+ },
+ {
+  "start": 454.76,
+  "duration": 3.44,
+  "text": "accelerates. So Dan's talking about the"
+ },
+ {
+  "start": 456.84,
+  "duration": 3.48,
+  "text": "companies that protect AI"
+ },
+ {
+  "start": 458.2,
+  "duration": 4.4,
+  "text": "infrastructure. Chamath takes it a step"
+ },
+ {
+  "start": 460.32,
+  "duration": 4.84,
+  "text": "further and asks, \"What if the"
+ },
+ {
+  "start": 462.6,
+  "duration": 5.08,
+  "text": "infrastructure itself is the problem? In"
+ },
+ {
+  "start": 465.16,
+  "duration": 5.24,
+  "text": "this next clip, Chamath Palihapitiya"
+ },
+ {
+  "start": 467.68,
+  "duration": 5.44,
+  "text": "argues that AI might actually reverse 15"
+ },
+ {
+  "start": 470.4,
+  "duration": 4.56,
+  "text": "years of cloud migration. He thinks"
+ },
+ {
+  "start": 473.12,
+  "duration": 4.12,
+  "text": "enterprises are going to realize they're"
+ },
+ {
+  "start": 474.96,
+  "duration": 5.12,
+  "text": "leaking proprietary data every time an"
+ },
+ {
+  "start": 477.24,
+  "duration": 6.12,
+  "text": "employee uses ChatGPT or Claude, and the"
+ },
+ {
+  "start": 480.08,
+  "duration": 5.52,
+  "text": "only fix is going to run back on prem."
+ },
+ {
+  "start": 483.36,
+  "duration": 5.36,
+  "text": "If he's right, this reshapes how we"
+ },
+ {
+  "start": 485.6,
+  "duration": 6.6,
+  "text": "think about AWS, Azure, and every major"
+ },
+ {
+  "start": 488.72,
+  "duration": 5.8,
+  "text": "cloud provider. Which is weird to think"
+ },
+ {
+  "start": 492.2,
+  "duration": 5.56,
+  "text": "that that could even be possible, but"
+ },
+ {
+  "start": 494.52,
+  "duration": 4.92,
+  "text": "we've spent since 2008"
+ },
+ {
+  "start": 497.76,
+  "duration": 4.28,
+  "text": "migrating everything to cloud because"
+ },
+ {
+  "start": 499.44,
+  "duration": 7.0,
+  "text": "there were these economies of scale, and"
+ },
+ {
+  "start": 502.04,
+  "duration": 5.84,
+  "text": "it created better margin and lower opex"
+ },
+ {
+  "start": 506.44,
+  "duration": 3.04,
+  "text": "and lower capex because you could"
+ },
+ {
+  "start": 507.88,
+  "duration": 3.88,
+  "text": "essentially share infrastructure with"
+ },
+ {
+  "start": 509.48,
+  "duration": 5.28,
+  "text": "other companies, and that's how"
+ },
+ {
+  "start": 511.76,
+  "duration": 4.8,
+  "text": "AWS and GCP have built such gargantuan"
+ },
+ {
+  "start": 514.76,
+  "duration": 3.48,
+  "text": "businesses."
+ },
+ {
+  "start": 516.56,
+  "duration": 3.84,
+  "text": "The counterpoint to that though is that"
+ },
+ {
+  "start": 518.24,
+  "duration": 3.479,
+  "text": "in the AI revolution, companies I"
+ },
+ {
+  "start": 520.4,
+  "duration": 2.84,
+  "text": "suspect will be fighting for their"
+ },
+ {
+  "start": 521.719,
+  "duration": 3.761,
+  "text": "lives."
+ },
+ {
+  "start": 523.24,
+  "duration": 4.599,
+  "text": "And I think it's very much unclear"
+ },
+ {
+  "start": 525.48,
+  "duration": 5.64,
+  "text": "whether it makes sense for a company"
+ },
+ {
+  "start": 527.839,
+  "duration": 5.481,
+  "text": "to allow the natural leakage"
+ },
+ {
+  "start": 531.12,
+  "duration": 4.04,
+  "text": "of their edge and their confidential and"
+ },
+ {
+  "start": 533.32,
+  "duration": 3.2,
+  "text": "proprietary information out into the"
+ },
+ {
+  "start": 535.16,
+  "duration": 3.2,
+  "text": "wild"
+ },
+ {
+  "start": 536.52,
+  "duration": 3.36,
+  "text": "versus the control that they would get"
+ },
+ {
+  "start": 538.36,
+  "duration": 2.92,
+  "text": "if they ran on prem. That's a really"
+ },
+ {
+  "start": 539.88,
+  "duration": 2.48,
+  "text": "important question. What do I mean by"
+ },
+ {
+  "start": 541.28,
+  "duration": 3.12,
+  "text": "all that?"
+ },
+ {
+  "start": 542.36,
+  "duration": 3.72,
+  "text": "Once you use these tools, it is very"
+ },
+ {
+  "start": 544.4,
+  "duration": 3.56,
+  "text": "difficult for"
+ },
+ {
+  "start": 546.08,
+  "duration": 3.2,
+  "text": "a company to be able to control how"
+ },
+ {
+  "start": 547.96,
+  "duration": 4.16,
+  "text": "their data"
+ },
+ {
+  "start": 549.28,
+  "duration": 5.48,
+  "text": "is used subsequently thereafter, meaning"
+ },
+ {
+  "start": 552.12,
+  "duration": 4.96,
+  "text": "if I gave you Jason a PDF of some really"
+ },
+ {
+  "start": 554.76,
+  "duration": 4.4,
+  "text": "important strategy document or a"
+ },
+ {
+  "start": 557.08,
+  "duration": 3.16,
+  "text": "PowerPoint deck or a really critical"
+ },
+ {
+  "start": 559.16,
+  "duration": 3.0,
+  "text": "model,"
+ },
+ {
+  "start": 560.24,
+  "duration": 3.8,
+  "text": "and you're interrogating it with one of"
+ },
+ {
+  "start": 562.16,
+  "duration": 3.72,
+  "text": "these models,"
+ },
+ {
+  "start": 564.04,
+  "duration": 5.0,
+  "text": "if you're just using"
+ },
+ {
+  "start": 565.88,
+  "duration": 4.68,
+  "text": "ChatGPT, the main line instance of it,"
+ },
+ {
+  "start": 569.04,
+  "duration": 4.64,
+  "text": "you're leaking all of that prompt and"
+ },
+ {
+  "start": 570.56,
+  "duration": 5.48,
+  "text": "response metadata back to ChatGPT."
+ },
+ {
+  "start": 573.68,
+  "duration": 3.88,
+  "text": "Back to Gemini. Back to Claude."
+ },
+ {
+  "start": 576.04,
+  "duration": 3.24,
+  "text": "And there's nothing a"
+ },
+ {
+  "start": 577.56,
+  "duration": 3.4,
+  "text": "can do about that."
+ },
+ {
+  "start": 579.28,
+  "duration": 3.32,
+  "text": "If you're using a set of agents to act"
+ },
+ {
+  "start": 580.96,
+  "duration": 2.76,
+  "text": "on all that information, all those agent"
+ },
+ {
+  "start": 582.6,
+  "duration": 3.68,
+  "text": "traces"
+ },
+ {
+  "start": 583.72,
+  "duration": 4.2,
+  "text": "are going back to these model builders."
+ },
+ {
+  "start": 586.28,
+  "duration": 4.08,
+  "text": "That may or may not be a problem for"
+ },
+ {
+  "start": 587.92,
+  "duration": 3.88,
+  "text": "some, but I suspect it is a deep problem"
+ },
+ {
+  "start": 590.36,
+  "duration": 4.6,
+  "text": "for others and they just haven't"
+ },
+ {
+  "start": 591.8,
+  "duration": 5.16,
+  "text": "uncovered it yet. When they realize that"
+ },
+ {
+  "start": 594.96,
+  "duration": 4.2,
+  "text": "that is a problem,"
+ },
+ {
+  "start": 596.96,
+  "duration": 4.08,
+  "text": "the enterprise will have to decide, do I"
+ },
+ {
+  "start": 599.16,
+  "duration": 3.48,
+  "text": "just give up"
+ },
+ {
+  "start": 601.04,
+  "duration": 3.32,
+  "text": "and keep running all of this stuff in"
+ },
+ {
+  "start": 602.64,
+  "duration": 4.36,
+  "text": "the cloud in the shared experience, or"
+ },
+ {
+  "start": 604.36,
+  "duration": 4.52,
+  "text": "do I bear the incremental cost"
+ },
+ {
+  "start": 607.0,
+  "duration": 4.16,
+  "text": "of running this stuff"
+ },
+ {
+  "start": 608.88,
+  "duration": 4.8,
+  "text": "in a more coordinated manner that I"
+ },
+ {
+  "start": 611.16,
+  "duration": 4.64,
+  "text": "control on prem? And that would be a"
+ },
+ {
+  "start": 613.68,
+  "duration": 4.68,
+  "text": "crazy shift just to completely go back"
+ },
+ {
+  "start": 615.8,
+  "duration": 4.56,
+  "text": "to where we were 20 and 30 years ago."
+ },
+ {
+  "start": 618.36,
+  "duration": 4.16,
+  "text": "That's a non-so-obvious thing that may"
+ },
+ {
+  "start": 620.36,
+  "duration": 3.6,
+  "text": "happen. So, that's number one."
+ },
+ {
+  "start": 622.52,
+  "duration": 2.8,
+  "text": "And then number two,"
+ },
+ {
+  "start": 623.96,
+  "duration": 3.96,
+  "text": "I also tweeted this. There was this"
+ },
+ {
+  "start": 625.32,
+  "duration": 5.2,
+  "text": "really interesting ruling"
+ },
+ {
+  "start": 627.92,
+  "duration": 4.64,
+  "text": "around what happens inside these cloud"
+ },
+ {
+  "start": 630.52,
+  "duration": 3.32,
+  "text": "environments, which was"
+ },
+ {
+  "start": 632.56,
+  "duration": 4.0,
+  "text": "a judge saying there is no"
+ },
+ {
+  "start": 633.84,
+  "duration": 5.28,
+  "text": "attorney-client privilege and confirming"
+ },
+ {
+  "start": 636.56,
+  "duration": 5.08,
+  "text": "that once you start to use those tools,"
+ },
+ {
+  "start": 639.12,
+  "duration": 4.28,
+  "text": "all of that stuff is complete public"
+ },
+ {
+  "start": 641.64,
+  "duration": 3.56,
+  "text": "domain material. If you put these two"
+ },
+ {
+  "start": 643.4,
+  "duration": 3.16,
+  "text": "things together, it creates a very"
+ },
+ {
+  "start": 645.2,
+  "duration": 3.6,
+  "text": "interesting set of questions for"
+ },
+ {
+  "start": 646.56,
+  "duration": 3.56,
+  "text": "enterprises. You will need AI to"
+ },
+ {
+  "start": 648.8,
+  "duration": 3.64,
+  "text": "survive."
+ },
+ {
+  "start": 650.12,
+  "duration": 4.719,
+  "text": "But if you use the tools as they exist"
+ },
+ {
+  "start": 652.44,
+  "duration": 5.32,
+  "text": "today at a public endpoint,"
+ },
+ {
+  "start": 654.839,
+  "duration": 5.201,
+  "text": "you will give up all control,"
+ },
+ {
+  "start": 657.76,
+  "duration": 3.68,
+  "text": "all security, all confidentiality that"
+ },
+ {
+  "start": 660.04,
+  "duration": 2.76,
+  "text": "you today have,"
+ },
+ {
+  "start": 661.44,
+  "duration": 3.24,
+  "text": "and the ability to follow through and"
+ },
+ {
+  "start": 662.8,
+  "duration": 3.64,
+  "text": "control what your employees do with it."
+ },
+ {
+  "start": 664.68,
+  "duration": 3.76,
+  "text": "The only solution is to have the"
+ },
+ {
+  "start": 666.44,
+  "duration": 4.52,
+  "text": "pendulum swing all the way back and have"
+ },
+ {
+  "start": 668.44,
+  "duration": 4.32,
+  "text": "private provision networks, which"
+ },
+ {
+  "start": 670.96,
+  "duration": 3.72,
+  "text": "increases cost, but then if you save a"
+ },
+ {
+  "start": 672.76,
+  "duration": 3.76,
+  "text": "bunch of money because of AI,"
+ },
+ {
+  "start": 674.68,
+  "duration": 3.12,
+  "text": "maybe it all balances out. That is the"
+ },
+ {
+  "start": 676.52,
+  "duration": 3.68,
+  "text": "big question that I'm wrestling with"
+ },
+ {
+  "start": 677.8,
+  "duration": 3.88,
+  "text": "right now. Good insights there. And I"
+ },
+ {
+  "start": 680.2,
+  "duration": 2.84,
+  "text": "have some thoughts on the"
+ },
+ {
+  "start": 681.68,
+  "duration": 3.72,
+  "text": "on prem because I'm actually doing it"
+ },
+ {
+  "start": 683.04,
+  "duration": 5.36,
+  "text": "right now. Freeburg, your thoughts on"
+ },
+ {
+  "start": 685.4,
+  "duration": 5.88,
+  "text": "this moment in time when we have people"
+ },
+ {
+  "start": 688.4,
+  "duration": 5.16,
+  "text": "saying it's happening faster and it's"
+ },
+ {
+  "start": 691.28,
+  "duration": 3.84,
+  "text": "become recursive. Recursive, obviously"
+ },
+ {
+  "start": 693.56,
+  "duration": 3.36,
+  "text": "fancy word for those in the audience who"
+ },
+ {
+  "start": 695.12,
+  "duration": 4.2,
+  "text": "haven't heard it before, just these"
+ },
+ {
+  "start": 696.92,
+  "duration": 4.16,
+  "text": "models and these agents can go out and"
+ },
+ {
+  "start": 699.32,
+  "duration": 3.6,
+  "text": "improve their own work. So, after they"
+ },
+ {
+  "start": 701.08,
+  "duration": 3.12,
+  "text": "do some work or a job for you, you can"
+ },
+ {
+  "start": 702.92,
+  "duration": 3.08,
+  "text": "have another agent say, \"Hey, here's how"
+ },
+ {
+  "start": 704.2,
+  "duration": 4.36,
+  "text": "to do it better.\" Or go learn these new"
+ },
+ {
+  "start": 706.0,
+  "duration": 3.92,
+  "text": "skills, go use this skill last 30 days"
+ },
+ {
+  "start": 708.56,
+  "duration": 3.08,
+  "text": "to go find"
+ },
+ {
+  "start": 709.92,
+  "duration": 3.56,
+  "text": "the last 7 days or 30 days of best"
+ },
+ {
+  "start": 711.64,
+  "duration": 3.96,
+  "text": "practices with this tool and make"
+ },
+ {
+  "start": 713.48,
+  "duration": 3.8,
+  "text": "yourself better and do that every night"
+ },
+ {
+  "start": 715.6,
+  "duration": 4.16,
+  "text": "at 1:00 a.m. What are your thoughts,"
+ },
+ {
+  "start": 717.28,
+  "duration": 5.24,
+  "text": "Friedberg, on the moment in time we are"
+ },
+ {
+  "start": 719.76,
+  "duration": 4.96,
+  "text": "in right now? Well, I think the"
+ },
+ {
+  "start": 722.52,
+  "duration": 3.76,
+  "text": "thinking historically was that it was"
+ },
+ {
+  "start": 724.72,
+  "duration": 3.76,
+  "text": "going to be about recursive model"
+ },
+ {
+  "start": 726.28,
+  "duration": 6.2,
+  "text": "development where we were going to"
+ },
+ {
+  "start": 728.48,
+  "duration": 6.2,
+  "text": "continuously improve the actual model."
+ },
+ {
+  "start": 732.48,
+  "duration": 4.04,
+  "text": "And we were waiting for a context window"
+ },
+ {
+  "start": 734.68,
+  "duration": 3.52,
+  "text": "where you could feed the model"
+ },
+ {
+  "start": 736.52,
+  "duration": 4.0,
+  "text": "back to itself. You're effectively"
+ },
+ {
+  "start": 738.2,
+  "duration": 4.96,
+  "text": "retraining the model continuously."
+ },
+ {
+  "start": 740.52,
+  "duration": 6.6,
+  "text": "And it may be the case that the output"
+ },
+ {
+  "start": 743.16,
+  "duration": 5.6,
+  "text": "is what's recursive. And that turns out"
+ },
+ {
+  "start": 747.12,
+  "duration": 3.64,
+  "text": "is having the effect that everyone was"
+ },
+ {
+  "start": 748.76,
+  "duration": 4.24,
+  "text": "waiting for. So, it's kind of a"
+ },
+ {
+  "start": 750.76,
+  "duration": 3.76,
+  "text": "surprise. I saw a lot of computer"
+ },
+ {
+  "start": 753.0,
+  "duration": 2.88,
+  "text": "scientists that have worked in AI for"
+ },
+ {
+  "start": 754.52,
+  "duration": 2.84,
+  "text": "some time,"
+ },
+ {
+  "start": 755.88,
+  "duration": 2.6,
+  "text": "I think be a little bit surprised about"
+ },
+ {
+  "start": 757.36,
+  "duration": 3.08,
+  "text": "this moment that we're in, that we're"
+ },
+ {
+  "start": 758.48,
+  "duration": 4.8,
+  "text": "seeing such incredible strides in model"
+ },
+ {
+  "start": 760.44,
+  "duration": 4.44,
+  "text": "performance just by making the output"
+ },
+ {
+  "start": 763.28,
+  "duration": 3.16,
+  "text": "recursive. So, let's see how far it"
+ },
+ {
+  "start": 764.88,
+  "duration": 3.28,
+  "text": "goes. Are you still obsessed with Open"
+ },
+ {
+  "start": 766.44,
+  "duration": 2.96,
+  "text": "Claw,"
+ },
+ {
+  "start": 768.16,
+  "duration": 3.56,
+  "text": "I am."
+ },
+ {
+  "start": 769.4,
+  "duration": 4.08,
+  "text": "We have now seen that every week 5 to"
+ },
+ {
+  "start": 771.72,
+  "duration": 3.92,
+  "text": "10% of the work we're doing inside of"
+ },
+ {
+  "start": 773.48,
+  "duration": 4.28,
+  "text": "our venture firm is being moved over to"
+ },
+ {
+  "start": 775.64,
+  "duration": 4.48,
+  "text": "Open Claw. We call them replicants. You"
+ },
+ {
+  "start": 777.76,
+  "duration": 4.6,
+  "text": "can think of them as personas. So, we"
+ },
+ {
+  "start": 780.12,
+  "duration": 3.92,
+  "text": "now have three or four of these. Uh we"
+ },
+ {
+  "start": 782.36,
+  "duration": 2.92,
+  "text": "give them a Notion account, a Slack"
+ },
+ {
+  "start": 784.04,
+  "duration": 3.0,
+  "text": "account,"
+ },
+ {
+  "start": 785.28,
+  "duration": 4.16,
+  "text": "and we give them a Google Docs account."
+ },
+ {
+  "start": 787.04,
+  "duration": 4.799,
+  "text": "They have their own email and"
+ },
+ {
+  "start": 789.44,
+  "duration": 4.8,
+  "text": "I think all of this technology was here"
+ },
+ {
+  "start": 791.839,
+  "duration": 4.321,
+  "text": "all along. It was really or maybe for"
+ },
+ {
+  "start": 794.24,
+  "duration": 3.8,
+  "text": "the last 6 months, let's say. Really"
+ },
+ {
+  "start": 796.16,
+  "duration": 4.64,
+  "text": "good models out there. Every enterprise"
+ },
+ {
+  "start": 798.04,
+  "duration": 5.36,
+  "text": "using public AI endpoints is a leaking"
+ },
+ {
+  "start": 800.8,
+  "duration": 4.28,
+  "text": "proprietary data back to model providers"
+ },
+ {
+  "start": 803.4,
+  "duration": 4.52,
+  "text": "and the companies that figure this out"
+ },
+ {
+  "start": 805.08,
+  "duration": 4.68,
+  "text": "first will spend billions moving back to"
+ },
+ {
+  "start": 807.92,
+  "duration": 4.52,
+  "text": "on-prem infrastructure. You've got"
+ },
+ {
+  "start": 809.76,
+  "duration": 4.92,
+  "text": "employees using ChatGPT, using Claude,"
+ },
+ {
+  "start": 812.44,
+  "duration": 4.6,
+  "text": "using Gemini. They're uploading strategy"
+ },
+ {
+  "start": 814.68,
+  "duration": 5.2,
+  "text": "documents, financial models, PowerPoint"
+ },
+ {
+  "start": 817.04,
+  "duration": 5.36,
+  "text": "decks, and internal data. And every"
+ },
+ {
+  "start": 819.88,
+  "duration": 4.84,
+  "text": "single prompt, every response, all that"
+ },
+ {
+  "start": 822.4,
+  "duration": 5.12,
+  "text": "metadata is flowing back to the model"
+ },
+ {
+  "start": 824.72,
+  "duration": 5.6,
+  "text": "providers. The company has zero control"
+ },
+ {
+  "start": 827.52,
+  "duration": 5.48,
+  "text": "over it. It's happening right now today"
+ },
+ {
+  "start": 830.32,
+  "duration": 4.84,
+  "text": "at basically every Fortune 500 company."
+ },
+ {
+  "start": 833.0,
+  "duration": 4.2,
+  "text": "And then Chamath brings up this cool"
+ },
+ {
+  "start": 835.16,
+  "duration": 4.52,
+  "text": "ruling. If you're a lawyer using AI"
+ },
+ {
+  "start": 837.2,
+  "duration": 4.96,
+  "text": "tools through a public endpoint, that's"
+ },
+ {
+  "start": 839.68,
+  "duration": 4.72,
+  "text": "communication you thought was protected."
+ },
+ {
+  "start": 842.16,
+  "duration": 4.24,
+  "text": "It's potentially discoverable. That's a"
+ },
+ {
+  "start": 844.4,
+  "duration": 3.92,
+  "text": "massive deal for legal departments, for"
+ },
+ {
+  "start": 846.4,
+  "duration": 3.8,
+  "text": "healthcare companies, or for financial"
+ },
+ {
+  "start": 848.32,
+  "duration": 4.04,
+  "text": "institutions with compliance"
+ },
+ {
+  "start": 850.2,
+  "duration": 4.32,
+  "text": "requirements. Chamath's point is that"
+ },
+ {
+  "start": 852.36,
+  "duration": 4.12,
+  "text": "once enterprises realize the scope of"
+ },
+ {
+  "start": 854.52,
+  "duration": 4.4,
+  "text": "this exposure, they're going to have to"
+ },
+ {
+  "start": 856.48,
+  "duration": 5.72,
+  "text": "make a choice. Keep using public cloud"
+ },
+ {
+  "start": 858.92,
+  "duration": 5.52,
+  "text": "AI and accept the risk, or bear the cost"
+ },
+ {
+  "start": 862.2,
+  "duration": 3.72,
+  "text": "of bringing everything back in-house. If"
+ },
+ {
+  "start": 864.44,
+  "duration": 3.64,
+  "text": "AI saves you enough money through"
+ },
+ {
+  "start": 865.92,
+  "duration": 4.44,
+  "text": "productivity gains, maybe you can afford"
+ },
+ {
+  "start": 868.08,
+  "duration": 4.16,
+  "text": "the higher cost of running on-prem. It"
+ },
+ {
+  "start": 870.36,
+  "duration": 4.28,
+  "text": "balances out. So, you're not paying"
+ },
+ {
+  "start": 872.24,
+  "duration": 4.28,
+  "text": "Amazon or Microsoft to host your AI"
+ },
+ {
+  "start": 874.64,
+  "duration": 3.92,
+  "text": "workloads anymore, but you're also not"
+ },
+ {
+  "start": 876.52,
+  "duration": 4.08,
+  "text": "bleeding proprietary data to OpenAI and"
+ },
+ {
+  "start": 878.56,
+  "duration": 4.32,
+  "text": "Google. For a pharmaceutical company"
+ },
+ {
+  "start": 880.6,
+  "duration": 4.72,
+  "text": "running drug discovery simulations, or a"
+ },
+ {
+  "start": 882.88,
+  "duration": 4.0,
+  "text": "hedge fund running trading models, that"
+ },
+ {
+  "start": 885.32,
+  "duration": 3.84,
+  "text": "trade-off probably makes sense pretty"
+ },
+ {
+  "start": 886.88,
+  "duration": 4.4,
+  "text": "quickly. The value of keeping your data"
+ },
+ {
+  "start": 889.16,
+  "duration": 5.16,
+  "text": "private far exceeds the infrastructure"
+ },
+ {
+  "start": 891.28,
+  "duration": 5.2,
+  "text": "savings from cloud. If Chamath's right,"
+ },
+ {
+  "start": 894.32,
+  "duration": 4.56,
+  "text": "if even 20 to 30% of enterprise AI"
+ },
+ {
+  "start": 896.48,
+  "duration": 4.68,
+  "text": "workloads shift back to on-prem over the"
+ },
+ {
+  "start": 898.88,
+  "duration": 3.44,
+  "text": "next 5 years, that's a massive tailwind"
+ },
+ {
+  "start": 901.16,
+  "duration": 3.88,
+  "text": "for companies selling private"
+ },
+ {
+  "start": 902.32,
+  "duration": 5.28,
+  "text": "infrastructure. Think about Dell, HPE,"
+ },
+ {
+  "start": 905.04,
+  "duration": 4.92,
+  "text": "and Nvidia's enterprise GPU business."
+ },
+ {
+  "start": 907.6,
+  "duration": 4.92,
+  "text": "Not saying AWS is in trouble, but the"
+ },
+ {
+  "start": 909.96,
+  "duration": 4.879,
+  "text": "narrative that cloud only goes in one"
+ },
+ {
+  "start": 912.52,
+  "duration": 4.56,
+  "text": "direction, Chamath's making a pretty"
+ },
+ {
+  "start": 914.839,
+  "duration": 4.441,
+  "text": "compelling case that AI breaks that"
+ },
+ {
+  "start": 917.08,
+  "duration": 3.52,
+  "text": "assumption. If you'd enjoyed this video,"
+ },
+ {
+  "start": 919.28,
+  "duration": 2.96,
+  "text": "please consider by"
+ },
+ {
+  "start": 920.6,
+  "duration": 4.08,
+  "text": "for more, and I'll catch you in the next"
+ },
+ {
+  "start": 922.24,
+  "duration": 4.76,
+  "text": "one. Cheers. One of our clients started"
+ },
+ {
+  "start": 924.68,
+  "duration": 5.52,
+  "text": "with zero audience. Now they're doing"
+ },
+ {
+  "start": 927.0,
+  "duration": 5.12,
+  "text": "$100,000 a month thanks to YouTube and"
+ },
+ {
+  "start": 930.2,
+  "duration": 3.88,
+  "text": "they're not alone. We've helped three"
+ },
+ {
+  "start": 932.12,
+  "duration": 3.44,
+  "text": "businesses hit that level just by"
+ },
+ {
+  "start": 934.08,
+  "duration": 2.72,
+  "text": "growing them a YouTube channel. Want to"
+ },
+ {
+  "start": 935.56,
+  "duration": 5.48,
+  "text": "see how this could work for your"
+ },
+ {
+  "start": 936.8,
+  "duration": 4.24,
+  "text": "business? Book a call with me below."
+ }
+]

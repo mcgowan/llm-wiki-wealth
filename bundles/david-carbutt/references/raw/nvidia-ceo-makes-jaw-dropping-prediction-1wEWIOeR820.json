@@ -1,0 +1,1162 @@
+[
+ {
+  "start": 0.0,
+  "duration": 5.2,
+  "text": "Today, I'm reacting to Jensen Huang, the"
+ },
+ {
+  "start": 2.6,
+  "duration": 5.44,
+  "text": "CEO of Nvidia, who's talking about two"
+ },
+ {
+  "start": 5.2,
+  "duration": 6.8,
+  "text": "things he thinks are changing the entire"
+ },
+ {
+  "start": 8.04,
+  "duration": 5.84,
+  "text": "economics of AI. First, Open Claw, which"
+ },
+ {
+  "start": 12.0,
+  "duration": 4.2,
+  "text": "just became the most downloaded"
+ },
+ {
+  "start": 13.88,
+  "duration": 5.08,
+  "text": "open-source software in history, and"
+ },
+ {
+  "start": 16.2,
+  "duration": 5.96,
+  "text": "second, this idea that AI has shifted"
+ },
+ {
+  "start": 18.96,
+  "duration": 5.12,
+  "text": "from answering questions to doing tasks,"
+ },
+ {
+  "start": 22.16,
+  "duration": 4.76,
+  "text": "and what that means for how much compute"
+ },
+ {
+  "start": 24.08,
+  "duration": 4.72,
+  "text": "every company in the world now needs."
+ },
+ {
+  "start": 26.92,
+  "duration": 4.8,
+  "text": "Jensen said something in this clip that"
+ },
+ {
+  "start": 28.8,
+  "duration": 5.2,
+  "text": "I've never heard a tech CEO say out loud"
+ },
+ {
+  "start": 31.72,
+  "duration": 4.64,
+  "text": "before like this. The connection he"
+ },
+ {
+  "start": 34.0,
+  "duration": 4.76,
+  "text": "draws between tokens and revenue is the"
+ },
+ {
+  "start": 36.36,
+  "duration": 5.04,
+  "text": "kind of framing that once you hear it,"
+ },
+ {
+  "start": 38.76,
+  "duration": 3.88,
+  "text": "you can't unhear it. If you appreciate"
+ },
+ {
+  "start": 41.4,
+  "duration": 2.96,
+  "text": "me finding these clips for you and"
+ },
+ {
+  "start": 42.64,
+  "duration": 4.48,
+  "text": "breaking them down, please consider"
+ },
+ {
+  "start": 44.36,
+  "duration": 5.44,
+  "text": "hitting subscribe. Cheers. Open Claw is"
+ },
+ {
+  "start": 47.12,
+  "duration": 5.6,
+  "text": "probably the single most important"
+ },
+ {
+  "start": 49.8,
+  "duration": 5.2,
+  "text": "release of software probably ever."
+ },
+ {
+  "start": 52.72,
+  "duration": 5.44,
+  "text": "And if you look at Open Claw and the"
+ },
+ {
+  "start": 55.0,
+  "duration": 6.2,
+  "text": "adoption of it, Linux took, right, some"
+ },
+ {
+  "start": 58.16,
+  "duration": 5.24,
+  "text": "30 years to reach this level. Open Claw"
+ },
+ {
+  "start": 61.2,
+  "duration": 4.4,
+  "text": "in what is it, 3 weeks, has now"
+ },
+ {
+  "start": 63.4,
+  "duration": 5.6,
+  "text": "surpassed Linux."
+ },
+ {
+  "start": 65.6,
+  "duration": 6.12,
+  "text": "It is now the single most downloaded"
+ },
+ {
+  "start": 69.0,
+  "duration": 4.92,
+  "text": "open-source software in history. And it"
+ },
+ {
+  "start": 71.72,
+  "duration": 4.04,
+  "text": "took 3 weeks."
+ },
+ {
+  "start": 73.92,
+  "duration": 3.68,
+  "text": "I've never seen anything like it."
+ },
+ {
+  "start": 75.76,
+  "duration": 4.72,
+  "text": "And so And so, what's happening now?"
+ },
+ {
+  "start": 77.6,
+  "duration": 5.36,
+  "text": "That you could give a problem statement,"
+ },
+ {
+  "start": 80.48,
+  "duration": 4.64,
+  "text": "create Start with the prompt goes"
+ },
+ {
+  "start": 82.96,
+  "duration": 3.96,
+  "text": "create. The last prompt the the way you"
+ },
+ {
+  "start": 85.12,
+  "duration": 4.84,
+  "text": "think about it, the last prompt was what"
+ },
+ {
+  "start": 86.92,
+  "duration": 4.72,
+  "text": "is, when is, who is, right? That's the"
+ },
+ {
+  "start": 89.96,
+  "duration": 4.72,
+  "text": "last prompt."
+ },
+ {
+  "start": 91.64,
+  "duration": 4.72,
+  "text": "This now prompt goes create,"
+ },
+ {
+  "start": 94.68,
+  "duration": 3.8,
+  "text": "do,"
+ },
+ {
+  "start": 96.36,
+  "duration": 3.64,
+  "text": "build."
+ },
+ {
+  "start": 98.48,
+  "duration": 4.68,
+  "text": "Does that make sense? So, what's"
+ },
+ {
+  "start": 100.0,
+  "duration": 5.76,
+  "text": "happened? The last prompt was queries."
+ },
+ {
+  "start": 103.16,
+  "duration": 4.4,
+  "text": "This prompt are actions. They're tasks."
+ },
+ {
+  "start": 105.76,
+  "duration": 4.96,
+  "text": "Do something for me."
+ },
+ {
+  "start": 107.56,
+  "duration": 6.24,
+  "text": "And you describe it as expressively as"
+ },
+ {
+  "start": 110.72,
+  "duration": 6.08,
+  "text": "you like, as with a lot of intention,"
+ },
+ {
+  "start": 113.8,
+  "duration": 4.8,
+  "text": "and let it infer, or very specific, and"
+ },
+ {
+  "start": 116.8,
+  "duration": 4.32,
+  "text": "it goes off, and it just churns."
+ },
+ {
+  "start": 118.6,
+  "duration": 5.32,
+  "text": ">> So, the Open Claw number is genuinely"
+ },
+ {
+  "start": 121.12,
+  "duration": 5.68,
+  "text": "staggering. Linux took 30 years to reach"
+ },
+ {
+  "start": 123.92,
+  "duration": 4.8,
+  "text": "the adoption level that Open Claw hit in"
+ },
+ {
+  "start": 126.8,
+  "duration": 3.72,
+  "text": "3 weeks. And to understand why that"
+ },
+ {
+  "start": 128.72,
+  "duration": 3.84,
+  "text": "matters, you have to understand what"
+ },
+ {
+  "start": 130.52,
+  "duration": 3.4,
+  "text": "Open Claw actually is. It's the"
+ },
+ {
+  "start": 132.56,
+  "duration": 3.96,
+  "text": "open-source framework that lets"
+ },
+ {
+  "start": 133.92,
+  "duration": 5.64,
+  "text": "developers build AI agents that take"
+ },
+ {
+  "start": 136.52,
+  "duration": 5.28,
+  "text": "actions on your computer, run code,"
+ },
+ {
+  "start": 139.56,
+  "duration": 4.44,
+  "text": "browse the web, use tools, complete"
+ },
+ {
+  "start": 141.8,
+  "duration": 4.28,
+  "text": "tasks end to end. The reason the"
+ },
+ {
+  "start": 144.0,
+  "duration": 4.04,
+  "text": "adoption is so fast is that because it"
+ },
+ {
+  "start": 146.08,
+  "duration": 4.64,
+  "text": "moves the hardest part of building"
+ },
+ {
+  "start": 148.04,
+  "duration": 4.24,
+  "text": "agentic AI. You don't have to figure out"
+ },
+ {
+  "start": 150.72,
+  "duration": 3.88,
+  "text": "the architecture yourself, you just"
+ },
+ {
+  "start": 152.28,
+  "duration": 4.68,
+  "text": "download it and start building."
+ },
+ {
+  "start": 154.6,
+  "duration": 5.08,
+  "text": "Search-based AI gives you information,"
+ },
+ {
+  "start": 156.96,
+  "duration": 5.32,
+  "text": "agentic AI does the work, and the token"
+ },
+ {
+  "start": 159.68,
+  "duration": 4.6,
+  "text": "count difference is enormous. A single"
+ },
+ {
+  "start": 162.28,
+  "duration": 4.6,
+  "text": "search query might burn a few hundred"
+ },
+ {
+  "start": 164.28,
+  "duration": 4.96,
+  "text": "tokens. An agent completing a task,"
+ },
+ {
+  "start": 166.88,
+  "duration": 4.76,
+  "text": "researching, reading documentation,"
+ },
+ {
+  "start": 169.24,
+  "duration": 5.28,
+  "text": "using tools, checking its work, could"
+ },
+ {
+  "start": 171.64,
+  "duration": 5.16,
+  "text": "burn a million tokens or more on one"
+ },
+ {
+  "start": 174.52,
+  "duration": 5.2,
+  "text": "job. So, we're talking about orders of"
+ },
+ {
+  "start": 176.8,
+  "duration": 5.28,
+  "text": "magnitude more compute per interaction."
+ },
+ {
+  "start": 179.72,
+  "duration": 5.28,
+  "text": "And that is a total category change in"
+ },
+ {
+  "start": 182.08,
+  "duration": 5.88,
+  "text": "how much infrastructure the entire AI"
+ },
+ {
+  "start": 185.0,
+  "duration": 4.64,
+  "text": "industry needs. It just thinks."
+ },
+ {
+  "start": 187.96,
+  "duration": 4.0,
+  "text": "It goes off and it does research, and it"
+ },
+ {
+  "start": 189.64,
+  "duration": 4.04,
+  "text": "reads it reads a manual. If it has to"
+ },
+ {
+  "start": 191.96,
+  "duration": 4.92,
+  "text": "use a tool it's never used it before, it"
+ },
+ {
+  "start": 193.68,
+  "duration": 3.2,
+  "text": "reads the manual to tool."
+ },
+ {
+  "start": 197.0,
+  "duration": 4.44,
+  "text": "It goes off and studies what's on the"
+ },
+ {
+  "start": 198.68,
+  "duration": 5.6,
+  "text": "web, and and it applies the tools, and"
+ },
+ {
+  "start": 201.44,
+  "duration": 5.24,
+  "text": "performs the task. Now,"
+ },
+ {
+  "start": 204.28,
+  "duration": 4.88,
+  "text": "I just said that we went from"
+ },
+ {
+  "start": 206.68,
+  "duration": 5.72,
+  "text": "one one generative prompt,"
+ },
+ {
+  "start": 209.16,
+  "duration": 6.24,
+  "text": "one generative response, to now one that"
+ },
+ {
+  "start": 212.4,
+  "duration": 5.12,
+  "text": "is a thousand times more tokens,"
+ },
+ {
+  "start": 215.4,
+  "duration": 5.8,
+  "text": "and agents, you know, we call them at"
+ },
+ {
+  "start": 217.52,
+  "duration": 5.4,
+  "text": "the company claws. These claws are now"
+ },
+ {
+  "start": 221.2,
+  "duration": 3.24,
+  "text": "consuming what, a million times more"
+ },
+ {
+  "start": 222.92,
+  "duration": 2.72,
+  "text": "tokens?"
+ },
+ {
+  "start": 224.44,
+  "duration": 2.8,
+  "text": "They're running continuously in the"
+ },
+ {
+  "start": 225.64,
+  "duration": 3.12,
+  "text": "background. We have a whole bunch of"
+ },
+ {
+  "start": 227.24,
+  "duration": 2.92,
+  "text": "claws in the company."
+ },
+ {
+  "start": 228.76,
+  "duration": 3.32,
+  "text": "And so, they're all continuously"
+ },
+ {
+  "start": 230.16,
+  "duration": 3.84,
+  "text": "running, doing things for us, writing,"
+ },
+ {
+  "start": 232.08,
+  "duration": 4.72,
+  "text": "developing tools, developing software."
+ },
+ {
+  "start": 234.0,
+  "duration": 5.16,
+  "text": "That claws thing that Nvidia is running"
+ },
+ {
+  "start": 236.8,
+  "duration": 5.16,
+  "text": "on their own AI agents internally,"
+ },
+ {
+  "start": 239.16,
+  "duration": 4.76,
+  "text": "continuously in the background, writing"
+ },
+ {
+  "start": 241.96,
+  "duration": 4.2,
+  "text": "software, developing tool, and doing"
+ },
+ {
+  "start": 243.92,
+  "duration": 5.08,
+  "text": "research. And Jensen says they consume a"
+ },
+ {
+  "start": 246.16,
+  "duration": 5.32,
+  "text": "million times more tokens than the old"
+ },
+ {
+  "start": 249.0,
+  "duration": 5.24,
+  "text": "query-based model. A million times. So,"
+ },
+ {
+  "start": 251.48,
+  "duration": 5.8,
+  "text": "if one chat session used to cost X"
+ },
+ {
+  "start": 254.24,
+  "duration": 5.36,
+  "text": "compute, one agent running all day costs"
+ },
+ {
+  "start": 257.28,
+  "duration": 4.12,
+  "text": "a million X. That math really starts to"
+ },
+ {
+  "start": 259.6,
+  "duration": 4.16,
+  "text": "hit differently when you think about"
+ },
+ {
+  "start": 261.4,
+  "duration": 4.8,
+  "text": "every company deploying this"
+ },
+ {
+  "start": 263.76,
+  "duration": 4.48,
+  "text": "simultaneously. Nvidia has the absolute"
+ },
+ {
+  "start": 266.2,
+  "duration": 3.92,
+  "text": "best access to compute on the planet."
+ },
+ {
+  "start": 268.24,
+  "duration": 3.96,
+  "text": "They make the chips, they can provision"
+ },
+ {
+  "start": 270.12,
+  "duration": 4.28,
+  "text": "whatever they need, and even they are"
+ },
+ {
+  "start": 272.2,
+  "duration": 4.44,
+  "text": "saying their own internal compute needs"
+ },
+ {
+  "start": 274.4,
+  "duration": 4.32,
+  "text": "have skyrocketed. If the company with"
+ },
+ {
+  "start": 276.64,
+  "duration": 4.08,
+  "text": "unlimited access to GPUs is struggling"
+ },
+ {
+  "start": 278.72,
+  "duration": 3.92,
+  "text": "to keep up with internal demand from"
+ },
+ {
+  "start": 280.72,
+  "duration": 4.12,
+  "text": "their own agents, think about what that"
+ },
+ {
+  "start": 282.64,
+  "duration": 4.44,
+  "text": "means for every other company trying to"
+ },
+ {
+  "start": 284.84,
+  "duration": 4.36,
+  "text": "do the same thing. This is Jensen"
+ },
+ {
+  "start": 287.08,
+  "duration": 5.12,
+  "text": "telling you in plain language that the"
+ },
+ {
+  "start": 289.2,
+  "duration": 5.52,
+  "text": "compute demand from agentic AI is bigger"
+ },
+ {
+  "start": 292.2,
+  "duration": 5.0,
+  "text": "than anything he's seen before, and he's"
+ },
+ {
+  "start": 294.72,
+  "duration": 3.52,
+  "text": "been watching this industry for 30"
+ },
+ {
+  "start": 297.2,
+  "duration": 2.2,
+  "text": "years."
+ },
+ {
+  "start": 298.24,
+  "duration": 2.88,
+  "text": "And so, now the question is the"
+ },
+ {
+  "start": 299.4,
+  "duration": 4.0,
+  "text": "implication. The amount of compute in"
+ },
+ {
+  "start": 301.12,
+  "duration": 4.24,
+  "text": "our company that we need has just got"
+ },
+ {
+  "start": 303.4,
+  "duration": 4.52,
+  "text": "skyrocketed. The amount of compute every"
+ },
+ {
+  "start": 305.36,
+  "duration": 4.28,
+  "text": "company's needs is skyrocketing. So, in"
+ },
+ {
+  "start": 307.92,
+  "duration": 3.8,
+  "text": "that context, I think over the last few"
+ },
+ {
+  "start": 309.64,
+  "duration": 4.64,
+  "text": "days, it's come out certainly at Morgan"
+ },
+ {
+  "start": 311.72,
+  "duration": 5.8,
+  "text": "Stanley as a user, maximum bullish on"
+ },
+ {
+  "start": 314.28,
+  "duration": 6.16,
+  "text": "tokens, maximum bullish on doing and"
+ },
+ {
+  "start": 317.52,
+  "duration": 5.36,
+  "text": "creating. It does require the compute"
+ },
+ {
+  "start": 320.44,
+  "duration": 5.16,
+  "text": "you just mentioned, and the question is"
+ },
+ {
+  "start": 322.88,
+  "duration": 5.4,
+  "text": "around financing and the CapEx around"
+ },
+ {
+  "start": 325.6,
+  "duration": 4.24,
+  "text": "that to a support that extraordinarily"
+ },
+ {
+  "start": 328.28,
+  "duration": 3.36,
+  "text": "large compute. How does it all get"
+ },
+ {
+  "start": 329.84,
+  "duration": 4.6,
+  "text": "financed as you see it from a sort of"
+ },
+ {
+  "start": 331.64,
+  "duration": 5.8,
+  "text": "top of the ecosystem, and how do the"
+ },
+ {
+  "start": 334.44,
+  "duration": 4.72,
+  "text": "factory AI factory economics play out"
+ },
+ {
+  "start": 337.44,
+  "duration": 2.96,
+  "text": "and evolve going forward? And so,"
+ },
+ {
+  "start": 339.16,
+  "duration": 3.16,
+  "text": "there's a couple of thoughts that that's"
+ },
+ {
+  "start": 340.4,
+  "duration": 3.96,
+  "text": "really important. Remember, I I"
+ },
+ {
+  "start": 342.32,
+  "duration": 3.72,
+  "text": "appreciate you using the word factory."
+ },
+ {
+  "start": 344.36,
+  "duration": 4.2,
+  "text": "Several years ago,"
+ },
+ {
+  "start": 346.04,
+  "duration": 4.4,
+  "text": "I described that these new these data"
+ },
+ {
+  "start": 348.56,
+  "duration": 4.32,
+  "text": "centers, what people call data centers,"
+ },
+ {
+  "start": 350.44,
+  "duration": 6.76,
+  "text": "is not for storing data as in a data"
+ },
+ {
+  "start": 352.88,
+  "duration": 7.08,
+  "text": "center, they are producing tokens. And a"
+ },
+ {
+  "start": 357.2,
+  "duration": 3.84,
+  "text": "facility, a plant"
+ },
+ {
+  "start": 359.96,
+  "duration": 3.64,
+  "text": "with the fundamental purpose of"
+ },
+ {
+  "start": 361.04,
+  "duration": 4.16,
+  "text": "producing tokens is a factory. It's an"
+ },
+ {
+  "start": 363.6,
+  "duration": 2.32,
+  "text": "AI factory. And at the time, people"
+ },
+ {
+  "start": 365.2,
+  "duration": 2.68,
+  "text": "said, \"Ah,"
+ },
+ {
+  "start": 365.92,
+  "duration": 4.68,
+  "text": "Jensen, that sounds so grungy.\" So, it's"
+ },
+ {
+  "start": 367.88,
+  "duration": 4.76,
+  "text": "clean. And but it produces tokens."
+ },
+ {
+  "start": 370.6,
+  "duration": 3.88,
+  "text": "Nobody likes to build data centers"
+ },
+ {
+  "start": 372.64,
+  "duration": 2.96,
+  "text": "because that's Who knows what kind of"
+ },
+ {
+  "start": 374.48,
+  "duration": 2.96,
+  "text": "return you're going to get on a data"
+ },
+ {
+  "start": 375.6,
+  "duration": 3.48,
+  "text": "center, but everybody loves building"
+ },
+ {
+  "start": 377.44,
+  "duration": 3.88,
+  "text": "factories. And the reason for that is"
+ },
+ {
+  "start": 379.08,
+  "duration": 4.56,
+  "text": "because factories make money."
+ },
+ {
+  "start": 381.32,
+  "duration": 5.64,
+  "text": "We now know for certain that these"
+ },
+ {
+  "start": 383.64,
+  "duration": 6.44,
+  "text": "factories directly generate tokens, and"
+ },
+ {
+  "start": 386.96,
+  "duration": 5.28,
+  "text": "these tokens are monetizable."
+ },
+ {
+  "start": 390.08,
+  "duration": 3.68,
+  "text": "And the more compute you have, the more"
+ },
+ {
+  "start": 392.24,
+  "duration": 3.36,
+  "text": "tokens you could produce, the more"
+ },
+ {
+  "start": 393.76,
+  "duration": 4.56,
+  "text": "tokens you produce, the greater your top"
+ },
+ {
+  "start": 395.6,
+  "duration": 5.04,
+  "text": "line. We now know for certain that"
+ },
+ {
+  "start": 398.32,
+  "duration": 3.08,
+  "text": "companies' revenues are directly"
+ },
+ {
+  "start": 400.64,
+  "duration": 3.12,
+  "text": "correlated [snorts]"
+ },
+ {
+  "start": 401.4,
+  "duration": 3.8,
+  "text": "to compute. And we know that for a fact."
+ },
+ {
+  "start": 403.76,
+  "duration": 3.08,
+  "text": "It's no different than Mercedes being"
+ },
+ {
+  "start": 405.2,
+  "duration": 3.96,
+  "text": "factory limited or any company being"
+ },
+ {
+  "start": 406.84,
+  "duration": 4.36,
+  "text": "factory limited. And so, if they had"
+ },
+ {
+  "start": 409.16,
+  "duration": 3.96,
+  "text": "more compute in their factories, they"
+ },
+ {
+  "start": 411.2,
+  "duration": 3.92,
+  "text": "will have higher revenues. If Open AI"
+ },
+ {
+  "start": 413.12,
+  "duration": 3.8,
+  "text": "had right now had more compute, they"
+ },
+ {
+  "start": 415.12,
+  "duration": 4.16,
+  "text": "will have higher revenues. The AI"
+ },
+ {
+  "start": 416.92,
+  "duration": 4.76,
+  "text": "factory is one of the most important"
+ },
+ {
+  "start": 419.28,
+  "duration": 4.92,
+  "text": "mental model that Jensen has pushed on"
+ },
+ {
+  "start": 421.68,
+  "duration": 5.08,
+  "text": "the industry, and I think he's right"
+ },
+ {
+  "start": 424.2,
+  "duration": 4.68,
+  "text": "about it. A traditional data center is a"
+ },
+ {
+  "start": 426.76,
+  "duration": 3.96,
+  "text": "cost center. You pay for storage and"
+ },
+ {
+  "start": 428.88,
+  "duration": 4.52,
+  "text": "infrastructure, and hope it generates"
+ },
+ {
+  "start": 430.72,
+  "duration": 5.48,
+  "text": "returns somewhere down the line. A"
+ },
+ {
+  "start": 433.4,
+  "duration": 4.48,
+  "text": "factory produces something with direct"
+ },
+ {
+  "start": 436.2,
+  "duration": 4.52,
+  "text": "revenue attached. Tokens are the"
+ },
+ {
+  "start": 437.88,
+  "duration": 5.4,
+  "text": "product. More compute means more tokens."
+ },
+ {
+  "start": 440.72,
+  "duration": 4.0,
+  "text": "More tokens means more top line revenue,"
+ },
+ {
+  "start": 443.28,
+  "duration": 4.28,
+  "text": "and that's a completely different"
+ },
+ {
+  "start": 444.72,
+  "duration": 5.64,
+  "text": "business case for building these things."
+ },
+ {
+  "start": 447.56,
+  "duration": 4.36,
+  "text": "The Open AI quote, \"If Open AI had more"
+ },
+ {
+  "start": 450.36,
+  "duration": 4.28,
+  "text": "compute right now, they would have"
+ },
+ {
+  "start": 451.92,
+  "duration": 5.08,
+  "text": "higher revenues.\" That's Jensen watching"
+ },
+ {
+  "start": 454.64,
+  "duration": 5.12,
+  "text": "usage data in real time across the whole"
+ },
+ {
+  "start": 457.0,
+  "duration": 5.36,
+  "text": "industry. Open AI is capacity"
+ },
+ {
+  "start": 459.76,
+  "duration": 5.12,
+  "text": "constrained. Every additional GPU they"
+ },
+ {
+  "start": 462.36,
+  "duration": 5.32,
+  "text": "get translates directly to more API"
+ },
+ {
+  "start": 464.88,
+  "duration": 4.92,
+  "text": "calls, more subscriptions, more revenue,"
+ },
+ {
+  "start": 467.68,
+  "duration": 4.24,
+  "text": "and that goes the same for Anthropic,"
+ },
+ {
+  "start": 469.8,
+  "duration": 5.24,
+  "text": "the same for Google. The demand is"
+ },
+ {
+  "start": 471.92,
+  "duration": 5.32,
+  "text": "already there. The bottleneck is supply."
+ },
+ {
+  "start": 475.04,
+  "duration": 4.68,
+  "text": "So, when Jensen says revenues are"
+ },
+ {
+  "start": 477.24,
+  "duration": 4.44,
+  "text": "directly correlated to compute, he's"
+ },
+ {
+  "start": 479.72,
+  "duration": 4.64,
+  "text": "essentially saying Nvidia's customers"
+ },
+ {
+  "start": 481.68,
+  "duration": 5.32,
+  "text": "are factory limited in the same way that"
+ },
+ {
+  "start": 484.36,
+  "duration": 4.68,
+  "text": "Mercedes is factory limited in the"
+ },
+ {
+  "start": 487.0,
+  "duration": 3.88,
+  "text": "amount of cars they can produce. So,"
+ },
+ {
+  "start": 489.04,
+  "duration": 4.24,
+  "text": "Mercedes, for example, can't just build"
+ },
+ {
+  "start": 490.88,
+  "duration": 4.96,
+  "text": "more cars because they don't have enough"
+ },
+ {
+  "start": 493.28,
+  "duration": 4.56,
+  "text": "production capacity. These AI companies"
+ },
+ {
+  "start": 495.84,
+  "duration": 3.8,
+  "text": "can't grow faster because they don't"
+ },
+ {
+  "start": 497.84,
+  "duration": 4.2,
+  "text": "have enough compute, and the only"
+ },
+ {
+  "start": 499.64,
+  "duration": 4.84,
+  "text": "company solving that problem at scale"
+ },
+ {
+  "start": 502.04,
+  "duration": 6.12,
+  "text": "right now is Nvidia. That's the whole"
+ },
+ {
+  "start": 504.48,
+  "duration": 5.52,
+  "text": "thesis laid out in one interview clip."
+ },
+ {
+  "start": 508.16,
+  "duration": 3.999,
+  "text": "Jensen's basically describing a world"
+ },
+ {
+  "start": 510.0,
+  "duration": 4.28,
+  "text": "where compute is the new factory floor."
+ },
+ {
+  "start": 512.159,
+  "duration": 4.041,
+  "text": "Tokens are the new product, and every"
+ },
+ {
+  "start": 514.28,
+  "duration": 4.28,
+  "text": "company that builds with AI is now"
+ },
+ {
+  "start": 516.2,
+  "duration": 4.08,
+  "text": "running a manufacturing operation,"
+ },
+ {
+  "start": 518.56,
+  "duration": 4.08,
+  "text": "whether they think of it like that or"
+ },
+ {
+  "start": 520.28,
+  "duration": 4.88,
+  "text": "not. The companies that figure that out"
+ },
+ {
+  "start": 522.64,
+  "duration": 4.92,
+  "text": "first and invest accordingly are going"
+ },
+ {
+  "start": 525.16,
+  "duration": 4.88,
+  "text": "to have a serious structural advantage"
+ },
+ {
+  "start": 527.56,
+  "duration": 4.36,
+  "text": "over everyone else. Now, if you found"
+ },
+ {
+  "start": 530.04,
+  "duration": 5.0,
+  "text": "this video value, hit that subscribe"
+ },
+ {
+  "start": 531.92,
+  "duration": 3.12,
+  "text": "button. Cheers."
+ }
+]

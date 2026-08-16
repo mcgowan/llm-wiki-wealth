@@ -1,0 +1,2317 @@
+[
+ {
+  "start": 0.24,
+  "duration": 5.039,
+  "text": "This summer on a factory line in"
+ },
+ {
+  "start": 2.639,
+  "duration": 4.881,
+  "text": "Fremont, California, Tesla starts"
+ },
+ {
+  "start": 5.279,
+  "duration": 5.28,
+  "text": "bolting together humanoid robots where"
+ },
+ {
+  "start": 7.52,
+  "duration": 5.28,
+  "text": "it used to build the Model S and X. Elon"
+ },
+ {
+  "start": 10.559,
+  "duration": 5.2,
+  "text": "Musk has said Optimus could one day be"
+ },
+ {
+  "start": 12.8,
+  "duration": 5.2,
+  "text": "worth more than the entire car company."
+ },
+ {
+  "start": 15.759,
+  "duration": 4.161,
+  "text": "And while everyone was watching him,"
+ },
+ {
+  "start": 18.0,
+  "duration": 5.039,
+  "text": "Mark Zuckerberg walked into the same"
+ },
+ {
+  "start": 19.92,
+  "duration": 5.279,
+  "text": "race and committed tens of billions to"
+ },
+ {
+  "start": 23.039,
+  "duration": 4.721,
+  "text": "an AI and robotics push that almost"
+ },
+ {
+  "start": 25.199,
+  "duration": 4.24,
+  "text": "nobody outside the industry had clocked."
+ },
+ {
+  "start": 27.76,
+  "duration": 4.16,
+  "text": "So, this is a fight between the two of"
+ },
+ {
+  "start": 29.439,
+  "duration": 5.12,
+  "text": "them for who owns the robots that might"
+ },
+ {
+  "start": 31.92,
+  "duration": 4.56,
+  "text": "end up doing your job or your dishes."
+ },
+ {
+  "start": 34.559,
+  "duration": 4.0,
+  "text": "And they're coming at it from completely"
+ },
+ {
+  "start": 36.48,
+  "duration": 4.239,
+  "text": "opposite directions. Let me start with"
+ },
+ {
+  "start": 38.559,
+  "duration": 4.32,
+  "text": "Zuckerberg. See, when you think Meta,"
+ },
+ {
+  "start": 40.719,
+  "duration": 4.0,
+  "text": "you think Instagram, WhatsApp, maybe the"
+ },
+ {
+  "start": 42.879,
+  "duration": 4.641,
+  "text": "VR headsets that lost the company a"
+ },
+ {
+  "start": 44.719,
+  "duration": 5.52,
+  "text": "fortune. You don't think robots. But"
+ },
+ {
+  "start": 47.52,
+  "duration": 5.199,
+  "text": "early in 2025, Meta launched a new"
+ },
+ {
+  "start": 50.239,
+  "duration": 5.361,
+  "text": "robotics group inside their reality"
+ },
+ {
+  "start": 52.719,
+  "duration": 5.84,
+  "text": "labs. Their prototype has even got a"
+ },
+ {
+  "start": 55.6,
+  "duration": 5.119,
+  "text": "name, Metabot. And this is the part I"
+ },
+ {
+  "start": 58.559,
+  "duration": 3.84,
+  "text": "find really interesting. Meta isn't"
+ },
+ {
+  "start": 60.719,
+  "duration": 4.48,
+  "text": "really trying to win by building the"
+ },
+ {
+  "start": 62.399,
+  "duration": 4.561,
+  "text": "best robot body. It's trying to win by"
+ },
+ {
+  "start": 65.199,
+  "duration": 4.801,
+  "text": "building the brain that every other"
+ },
+ {
+  "start": 66.96,
+  "duration": 5.12,
+  "text": "robot runs on. Bosworth, Meta CTO, has"
+ },
+ {
+  "start": 70.0,
+  "duration": 4.799,
+  "text": "spelled it out pretty plainly. He said"
+ },
+ {
+  "start": 72.08,
+  "duration": 5.12,
+  "text": "the hardware isn't the hard part. Robots"
+ },
+ {
+  "start": 74.799,
+  "duration": 4.241,
+  "text": "can already run and do bat flips. What"
+ },
+ {
+  "start": 77.2,
+  "duration": 3.68,
+  "text": "they can't do is pick up a glass of"
+ },
+ {
+  "start": 79.04,
+  "duration": 4.24,
+  "text": "water without either crushing it or"
+ },
+ {
+  "start": 80.88,
+  "duration": 4.72,
+  "text": "spilling it. And that's soft. Careful"
+ },
+ {
+  "start": 83.28,
+  "duration": 4.64,
+  "text": "control is the real wall the whole"
+ },
+ {
+  "start": 85.6,
+  "duration": 4.72,
+  "text": "industry keeps hitting. So the CTO"
+ },
+ {
+  "start": 87.92,
+  "duration": 4.96,
+  "text": "thinks the bottleneck is software and"
+ },
+ {
+  "start": 90.32,
+  "duration": 4.72,
+  "text": "that's where Meta is putting its eggs."
+ },
+ {
+  "start": 92.88,
+  "duration": 4.64,
+  "text": "He's also refreshingly blunt about not"
+ },
+ {
+  "start": 95.04,
+  "duration": 4.64,
+  "text": "chasing perfection here. Tesla built a"
+ },
+ {
+  "start": 97.52,
+  "duration": 4.32,
+  "text": "robot hand with 22 separate joints."
+ },
+ {
+  "start": 99.68,
+  "duration": 4.64,
+  "text": "Bosworth thoughts was that it doesn't"
+ },
+ {
+  "start": 101.84,
+  "duration": 4.559,
+  "text": "need 22 joints in the hand. He thinks he"
+ },
+ {
+  "start": 104.32,
+  "duration": 4.0,
+  "text": "only needs two thumbs. And that good"
+ },
+ {
+  "start": 106.399,
+  "duration": 4.4,
+  "text": "enough attitude tells you Meta isn't"
+ },
+ {
+  "start": 108.32,
+  "duration": 4.72,
+  "text": "trying to outenineer Tesla on hardware."
+ },
+ {
+  "start": 110.799,
+  "duration": 4.241,
+  "text": "It's trying to skip that fight entirely."
+ },
+ {
+  "start": 113.04,
+  "duration": 3.84,
+  "text": "Quick pause. We looked through Meta's"
+ },
+ {
+  "start": 115.04,
+  "duration": 4.56,
+  "text": "acquisitions, the earning guidance, and"
+ },
+ {
+  "start": 116.88,
+  "duration": 4.72,
+  "text": "a pile of robotics interviews for this"
+ },
+ {
+  "start": 119.6,
+  "duration": 3.92,
+  "text": "so you guys don't have to. So, that's a"
+ },
+ {
+  "start": 121.6,
+  "duration": 3.6,
+  "text": "good few hours. We're not going to get"
+ },
+ {
+  "start": 123.52,
+  "duration": 3.919,
+  "text": "back. So, if you want to show a little"
+ },
+ {
+  "start": 125.2,
+  "duration": 5.119,
+  "text": "appreciation for me walking through"
+ },
+ {
+  "start": 127.439,
+  "duration": 4.481,
+  "text": "this, please consider hitting subscribe."
+ },
+ {
+  "start": 130.319,
+  "duration": 3.441,
+  "text": "Most of you don't, and it helps the"
+ },
+ {
+  "start": 131.92,
+  "duration": 4.399,
+  "text": "channel more than you might realize."
+ },
+ {
+  "start": 133.76,
+  "duration": 4.88,
+  "text": "Anyway, back to Zuckerberg. So the"
+ },
+ {
+  "start": 136.319,
+  "duration": 4.881,
+  "text": "strategy people keep comparing this to"
+ },
+ {
+  "start": 138.64,
+  "duration": 5.28,
+  "text": "is the Android of robots and explains"
+ },
+ {
+  "start": 141.2,
+  "duration": 4.64,
+  "text": "everything about how Meta is approaching"
+ },
+ {
+  "start": 143.92,
+  "duration": 3.84,
+  "text": "this. Think about how Google won"
+ },
+ {
+  "start": 145.84,
+  "duration": 4.32,
+  "text": "smartphones. It didn't build the best"
+ },
+ {
+  "start": 147.76,
+  "duration": 4.559,
+  "text": "phone. It built Android, gave the"
+ },
+ {
+  "start": 150.16,
+  "duration": 4.0,
+  "text": "software away for free, let Samsung and"
+ },
+ {
+  "start": 152.319,
+  "duration": 3.601,
+  "text": "everyone else make the actual handsets"
+ },
+ {
+  "start": 154.16,
+  "duration": 3.84,
+  "text": "and then made its money from the"
+ },
+ {
+  "start": 155.92,
+  "duration": 4.24,
+  "text": "advertising and services that ran across"
+ },
+ {
+  "start": 158.0,
+  "duration": 4.4,
+  "text": "those devices. And Zuckerberg wants to"
+ },
+ {
+  "start": 160.16,
+  "duration": 4.799,
+  "text": "do exactly the same thing in robotics."
+ },
+ {
+  "start": 162.4,
+  "duration": 4.88,
+  "text": "Meta builds the intelligence layer. So"
+ },
+ {
+  "start": 164.959,
+  "duration": 4.64,
+  "text": "the models, the sensors, the software"
+ },
+ {
+  "start": 167.28,
+  "duration": 4.48,
+  "text": "that lets a machine understand and move"
+ },
+ {
+  "start": 169.599,
+  "duration": 3.841,
+  "text": "through a messy room and then it hands"
+ },
+ {
+  "start": 171.76,
+  "duration": 4.0,
+  "text": "that to manufacturers who build the"
+ },
+ {
+  "start": 173.44,
+  "duration": 4.72,
+  "text": "physical robot. And if it works, Meta"
+ },
+ {
+  "start": 175.76,
+  "duration": 4.4,
+  "text": "wins no matter whose robot ends up on"
+ },
+ {
+  "start": 178.16,
+  "duration": 4.48,
+  "text": "your doorstep because they're all"
+ },
+ {
+  "start": 180.16,
+  "duration": 5.28,
+  "text": "running Meta's brain. Now to get there,"
+ },
+ {
+  "start": 182.64,
+  "duration": 5.84,
+  "text": "Zuckerberg has been buying and hiring"
+ },
+ {
+  "start": 185.44,
+  "duration": 5.28,
+  "text": "hard. On May the 1st, 2026, Meta bought"
+ },
+ {
+  "start": 188.48,
+  "duration": 4.88,
+  "text": "a startup called Assured Robot"
+ },
+ {
+  "start": 190.72,
+  "duration": 5.439,
+  "text": "Intelligence, founded by two serious"
+ },
+ {
+  "start": 193.36,
+  "duration": 4.879,
+  "text": "researchers. One of them came out of NYU"
+ },
+ {
+  "start": 196.159,
+  "duration": 3.921,
+  "text": "and another from Nvidia. Their whole"
+ },
+ {
+  "start": 198.239,
+  "duration": 3.92,
+  "text": "focus was building foundational models"
+ },
+ {
+  "start": 200.08,
+  "duration": 5.36,
+  "text": "that let a humanoid control his entire"
+ },
+ {
+  "start": 202.159,
+  "duration": 6.0,
+  "text": "body in the real world, which is exactly"
+ },
+ {
+  "start": 205.44,
+  "duration": 4.48,
+  "text": "the software wall Meta CTO was talking"
+ },
+ {
+  "start": 208.159,
+  "duration": 4.0,
+  "text": "about. And that team went straight into"
+ },
+ {
+  "start": 209.92,
+  "duration": 4.48,
+  "text": "Meta's Super Intelligence Labs. And this"
+ },
+ {
+  "start": 212.159,
+  "duration": 4.561,
+  "text": "fits the pattern because Meta has been"
+ },
+ {
+  "start": 214.4,
+  "duration": 5.04,
+  "text": "throwing a shedload of money at AI"
+ },
+ {
+  "start": 216.72,
+  "duration": 5.2,
+  "text": "talent, including hiring five founding"
+ },
+ {
+  "start": 219.44,
+  "duration": 5.04,
+  "text": "members of a rival lab with one"
+ },
+ {
+  "start": 221.92,
+  "duration": 4.8,
+  "text": "researchers package reportedly reaching"
+ },
+ {
+  "start": 224.48,
+  "duration": 4.08,
+  "text": "a billion and a half dollars over 6"
+ },
+ {
+  "start": 226.72,
+  "duration": 4.0,
+  "text": "years. So when Zuckerberg decides he"
+ },
+ {
+  "start": 228.56,
+  "duration": 3.52,
+  "text": "wants the best people in a field, he"
+ },
+ {
+  "start": 230.72,
+  "duration": 3.599,
+  "text": "doesn't just start recruiting them one"
+ },
+ {
+  "start": 232.08,
+  "duration": 4.0,
+  "text": "by one. He's basically gone out and"
+ },
+ {
+  "start": 234.319,
+  "duration": 4.081,
+  "text": "bought an entire team. But he doesn't"
+ },
+ {
+  "start": 236.08,
+  "duration": 5.28,
+  "text": "always get to keep what he buys. Late in"
+ },
+ {
+  "start": 238.4,
+  "duration": 5.6,
+  "text": "2025, Meta paid around $2 billion for an"
+ },
+ {
+  "start": 241.36,
+  "duration": 5.04,
+  "text": "agent startup called Manis. Then,"
+ },
+ {
+  "start": 244.0,
+  "duration": 5.36,
+  "text": "China's economic planners stepped in and"
+ },
+ {
+  "start": 246.4,
+  "duration": 5.759,
+  "text": "ordered the deal was unwound on national"
+ },
+ {
+  "start": 249.36,
+  "duration": 5.76,
+  "text": "security grounds, even after Manis had"
+ },
+ {
+  "start": 252.159,
+  "duration": 5.521,
+  "text": "moved to Singapore. Ouch. And by June,"
+ },
+ {
+  "start": 255.12,
+  "duration": 4.72,
+  "text": "Meta cut it off and told staff to shut"
+ },
+ {
+  "start": 257.68,
+  "duration": 5.2,
+  "text": "it down. So, the US company can buy an"
+ },
+ {
+  "start": 259.84,
+  "duration": 4.639,
+  "text": "AI firm, pay out the investors, and fold"
+ },
+ {
+  "start": 262.88,
+  "duration": 3.759,
+  "text": "it and still have a foreign government"
+ },
+ {
+  "start": 264.479,
+  "duration": 4.401,
+  "text": "reach across the world and take it back."
+ },
+ {
+  "start": 266.639,
+  "duration": 4.401,
+  "text": "That was a really hard lesson in who"
+ },
+ {
+  "start": 268.88,
+  "duration": 4.56,
+  "text": "really controls this technology and it"
+ },
+ {
+  "start": 271.04,
+  "duration": 4.56,
+  "text": "landed right as Meta was going all in on"
+ },
+ {
+  "start": 273.44,
+  "duration": 4.4,
+  "text": "robots. Now, the money behind all this"
+ },
+ {
+  "start": 275.6,
+  "duration": 5.36,
+  "text": "is huge and it's where the risk starts"
+ },
+ {
+  "start": 277.84,
+  "duration": 5.2,
+  "text": "to show. On April 2029, Meta raised its"
+ },
+ {
+  "start": 280.96,
+  "duration": 6.959,
+  "text": "spending plan for 2026 to somewhere"
+ },
+ {
+  "start": 283.04,
+  "duration": 7.12,
+  "text": "between 125 and $145 billion, up from"
+ },
+ {
+  "start": 287.919,
+  "duration": 4.56,
+  "text": "about 72 billion the year before,"
+ },
+ {
+  "start": 290.16,
+  "duration": 5.2,
+  "text": "blaming higher component prices and more"
+ },
+ {
+  "start": 292.479,
+  "duration": 4.801,
+  "text": "AI data centers. and investors to say"
+ },
+ {
+  "start": 295.36,
+  "duration": 4.399,
+  "text": "the least didn't love it. The stock"
+ },
+ {
+  "start": 297.28,
+  "duration": 4.32,
+  "text": "dropped more than 9% in the days after"
+ },
+ {
+  "start": 299.759,
+  "duration": 3.681,
+  "text": "and there's history here that could"
+ },
+ {
+  "start": 301.6,
+  "duration": 3.52,
+  "text": "worry some meta shareholders. This is"
+ },
+ {
+  "start": 303.44,
+  "duration": 3.92,
+  "text": "the company that missed the entire shift"
+ },
+ {
+  "start": 305.12,
+  "duration": 4.72,
+  "text": "to mobile then poured more than $50"
+ },
+ {
+  "start": 307.36,
+  "duration": 5.2,
+  "text": "billion into virtual and augmented"
+ },
+ {
+  "start": 309.84,
+  "duration": 4.72,
+  "text": "reality through reality labs and it"
+ },
+ {
+  "start": 312.56,
+  "duration": 4.56,
+  "text": "still to be honest has almost nothing to"
+ },
+ {
+  "start": 314.56,
+  "duration": 4.72,
+  "text": "show for it at least not at the scale of"
+ },
+ {
+  "start": 317.12,
+  "duration": 4.32,
+  "text": "its advertising business. The Ray-B band"
+ },
+ {
+  "start": 319.28,
+  "duration": 4.08,
+  "text": "smart glasses are the closest thing to a"
+ },
+ {
+  "start": 321.44,
+  "duration": 4.0,
+  "text": "hardware hit and those are really just"
+ },
+ {
+  "start": 323.36,
+  "duration": 4.8,
+  "text": "an accessory for his AI assistant. So"
+ },
+ {
+  "start": 325.44,
+  "duration": 5.36,
+  "text": "when Zuckerberg says robots are his next"
+ },
+ {
+  "start": 328.16,
+  "duration": 4.8,
+  "text": "bet the size of AR, some people hear"
+ },
+ {
+  "start": 330.8,
+  "duration": 5.28,
+  "text": "ambition and some people hear the sound"
+ },
+ {
+  "start": 332.96,
+  "duration": 5.6,
+  "text": "of another $50 billion walking out the"
+ },
+ {
+  "start": 336.08,
+  "duration": 4.48,
+  "text": "door. Now quick note here because most"
+ },
+ {
+  "start": 338.56,
+  "duration": 4.24,
+  "text": "reports make this sound way simpler than"
+ },
+ {
+  "start": 340.56,
+  "duration": 4.24,
+  "text": "it actually is. Meta isn't purely a"
+ },
+ {
+  "start": 342.8,
+  "duration": 4.48,
+  "text": "software company here. It's building"
+ },
+ {
+  "start": 344.8,
+  "duration": 4.32,
+  "text": "some humanoid hardware inhouse, too. the"
+ },
+ {
+  "start": 347.28,
+  "duration": 3.68,
+  "text": "sensors and the core systems for"
+ },
+ {
+  "start": 349.12,
+  "duration": 4.0,
+  "text": "example. But the thing it actually wants"
+ },
+ {
+  "start": 350.96,
+  "duration": 4.48,
+  "text": "to own, the thing this whole strategy"
+ },
+ {
+  "start": 353.12,
+  "duration": 5.359,
+  "text": "rests on is the intelligence layer that"
+ },
+ {
+  "start": 355.44,
+  "duration": 5.36,
+  "text": "everyone else licenses. That's the bet."
+ },
+ {
+  "start": 358.479,
+  "duration": 5.041,
+  "text": "Now, let me make the other case because"
+ },
+ {
+  "start": 360.8,
+  "duration": 4.88,
+  "text": "I think Tesla is going to be very, very"
+ },
+ {
+  "start": 363.52,
+  "duration": 4.48,
+  "text": "hard to beat at this and it's got almost"
+ },
+ {
+  "start": 365.68,
+  "duration": 4.239,
+  "text": "nothing to do with the robot itself. It"
+ },
+ {
+  "start": 368.0,
+  "duration": 4.8,
+  "text": "comes down to two things Tesla already"
+ },
+ {
+  "start": 369.919,
+  "duration": 4.641,
+  "text": "has that Meta does not. The first is"
+ },
+ {
+  "start": 372.8,
+  "duration": 3.839,
+  "text": "that Tesla actually knows how to build"
+ },
+ {
+  "start": 374.56,
+  "duration": 4.32,
+  "text": "complicated physical machines at"
+ },
+ {
+  "start": 376.639,
+  "duration": 4.0,
+  "text": "enormous scale. Now, that sounds"
+ },
+ {
+  "start": 378.88,
+  "duration": 4.0,
+  "text": "obvious, but it's the thing that kills"
+ },
+ {
+  "start": 380.639,
+  "duration": 4.641,
+  "text": "most robot companies. Making one robot"
+ },
+ {
+  "start": 382.88,
+  "duration": 5.28,
+  "text": "that works in a demo is actually pretty"
+ },
+ {
+  "start": 385.28,
+  "duration": 6.08,
+  "text": "hard. But making a 100,000 of them"
+ },
+ {
+  "start": 388.16,
+  "duration": 4.56,
+  "text": "reliably at a price anyone will pay is a"
+ },
+ {
+  "start": 391.36,
+  "duration": 3.52,
+  "text": "completely different problem. And it's"
+ },
+ {
+  "start": 392.72,
+  "duration": 4.88,
+  "text": "the exact problem Tesla spent 20 years"
+ },
+ {
+  "start": 394.88,
+  "duration": 4.64,
+  "text": "solving with cars. This summer, Tesla"
+ },
+ {
+  "start": 397.6,
+  "duration": 3.76,
+  "text": "isn't building a prototype. It's"
+ },
+ {
+  "start": 399.52,
+  "duration": 4.32,
+  "text": "converting the Fremont line that used to"
+ },
+ {
+  "start": 401.36,
+  "duration": 5.119,
+  "text": "make the Model S and Model X into a"
+ },
+ {
+  "start": 403.84,
+  "duration": 4.799,
+  "text": "dedicated Optimus factory. Musk called"
+ },
+ {
+  "start": 406.479,
+  "duration": 4.321,
+  "text": "retiring those cars as honorable"
+ },
+ {
+  "start": 408.639,
+  "duration": 5.28,
+  "text": "discharge. The company is targeting the"
+ },
+ {
+  "start": 410.8,
+  "duration": 4.399,
+  "text": "V3 reveal in late July or August"
+ },
+ {
+  "start": 413.919,
+  "duration": 2.641,
+  "text": "apparently. We'll see if that actually"
+ },
+ {
+  "start": 415.199,
+  "duration": 4.72,
+  "text": "happened. And it wants to make somewhere"
+ },
+ {
+  "start": 416.56,
+  "duration": 6.079,
+  "text": "between 50 and 100,000 robots this year"
+ },
+ {
+  "start": 419.919,
+  "duration": 4.801,
+  "text": "to next year again apparently. And it's"
+ },
+ {
+  "start": 422.639,
+  "duration": 5.041,
+  "text": "aiming Fremont at a run rate of a"
+ },
+ {
+  "start": 424.72,
+  "duration": 6.0,
+  "text": "million a year with a Texas plant being"
+ },
+ {
+  "start": 427.68,
+  "duration": 5.359,
+  "text": "built which is targeting 10 million"
+ },
+ {
+  "start": 430.72,
+  "duration": 4.56,
+  "text": "units per year. To be honest, nobody in"
+ },
+ {
+  "start": 433.039,
+  "duration": 3.841,
+  "text": "robotics thinks at this scale because"
+ },
+ {
+  "start": 435.28,
+  "duration": 4.56,
+  "text": "nobody else has ever manufactured a"
+ },
+ {
+  "start": 436.88,
+  "duration": 5.2,
+  "text": "complex machine at that scale. Tesla"
+ },
+ {
+  "start": 439.84,
+  "duration": 4.24,
+  "text": "has. And this is vaporware. Tesla has"
+ },
+ {
+  "start": 442.08,
+  "duration": 4.0,
+  "text": "already got reportedly somewhere between"
+ },
+ {
+  "start": 444.08,
+  "duration": 5.04,
+  "text": "100 and a thousand Optimus working"
+ },
+ {
+  "start": 446.08,
+  "duration": 4.959,
+  "text": "inside its current plants. Be it sorting"
+ },
+ {
+  "start": 449.12,
+  "duration": 4.16,
+  "text": "battery cells, moving parts between"
+ },
+ {
+  "start": 451.039,
+  "duration": 4.16,
+  "text": "stations, and handling quality checks."
+ },
+ {
+  "start": 453.28,
+  "duration": 5.359,
+  "text": "The robot has been working on its own"
+ },
+ {
+  "start": 455.199,
+  "duration": 5.201,
+  "text": "since 2024, and Musk noted in early 2026"
+ },
+ {
+  "start": 458.639,
+  "duration": 3.761,
+  "text": "that the next version was already"
+ },
+ {
+  "start": 460.4,
+  "duration": 4.88,
+  "text": "walking around ahead of its reveal."
+ },
+ {
+  "start": 462.4,
+  "duration": 5.12,
+  "text": "Optimus' hands jumped to 22 joints and"
+ },
+ {
+  "start": 465.28,
+  "duration": 5.039,
+  "text": "degrees of freedom, which is exactly"
+ },
+ {
+  "start": 467.52,
+  "duration": 5.519,
+  "text": "double the previous models 11. It talks"
+ },
+ {
+  "start": 470.319,
+  "duration": 5.841,
+  "text": "using XAI's Grock and Musk wants the"
+ },
+ {
+  "start": 473.039,
+  "duration": 5.28,
+  "text": "price down near to 20 to $30,000 once"
+ },
+ {
+  "start": 476.16,
+  "duration": 4.56,
+  "text": "it's built at volume which is a number"
+ },
+ {
+  "start": 478.319,
+  "duration": 5.521,
+  "text": "that turns a robot from an industrial"
+ },
+ {
+  "start": 480.72,
+  "duration": 6.24,
+  "text": "tool into something a normal business or"
+ },
+ {
+  "start": 483.84,
+  "duration": 5.359,
+  "text": "a normal person might actually buy. Musk"
+ },
+ {
+  "start": 486.96,
+  "duration": 5.12,
+  "text": "even floated something he calls digital"
+ },
+ {
+  "start": 489.199,
+  "duration": 5.28,
+  "text": "optimus codeen named macro hard which is"
+ },
+ {
+  "start": 492.08,
+  "duration": 4.48,
+  "text": "a joint XAI and Tesla software project"
+ },
+ {
+  "start": 494.479,
+  "duration": 4.961,
+  "text": "that pairs Grock with AI agent"
+ },
+ {
+  "start": 496.56,
+  "duration": 5.84,
+  "text": "controlling screens keyboards and mice"
+ },
+ {
+  "start": 499.44,
+  "duration": 5.039,
+  "text": "to take on office work not just factory"
+ },
+ {
+  "start": 502.4,
+  "duration": 4.239,
+  "text": "labor now whether that ever ships is"
+ },
+ {
+  "start": 504.479,
+  "duration": 4.4,
+  "text": "another question but it tells you he"
+ },
+ {
+  "start": 506.639,
+  "duration": 4.801,
+  "text": "doesn't see Optimus as just a warehouse"
+ },
+ {
+  "start": 508.879,
+  "duration": 4.72,
+  "text": "tool he sees it as a workforce now the"
+ },
+ {
+  "start": 511.44,
+  "duration": 4.64,
+  "text": "second advantage and for me this is a"
+ },
+ {
+  "start": 513.599,
+  "duration": 4.641,
+  "text": "big one is the data every Tesla on the"
+ },
+ {
+  "start": 516.08,
+  "duration": 4.8,
+  "text": "road running self-driving is basically"
+ },
+ {
+  "start": 518.24,
+  "duration": 5.2,
+  "text": "teaching a robot how to see and move."
+ },
+ {
+  "start": 520.88,
+  "duration": 5.2,
+  "text": "Optimus uses cameras and neural networks"
+ },
+ {
+  "start": 523.44,
+  "duration": 4.48,
+  "text": "to understand the world. No laser"
+ },
+ {
+  "start": 526.08,
+  "duration": 4.48,
+  "text": "sensors, which is the exact approach"
+ },
+ {
+  "start": 527.92,
+  "duration": 4.64,
+  "text": "Tesla uses in its cars. And Tesla has"
+ },
+ {
+  "start": 530.56,
+  "duration": 3.92,
+  "text": "billions of real world miles of that"
+ },
+ {
+  "start": 532.56,
+  "duration": 3.92,
+  "text": "data. To be honest, it's a complete fire"
+ },
+ {
+  "start": 534.48,
+  "duration": 4.64,
+  "text": "hose of information about the physical"
+ },
+ {
+  "start": 536.48,
+  "duration": 4.479,
+  "text": "world that no lab and no startup can"
+ },
+ {
+  "start": 539.12,
+  "duration": 4.8,
+  "text": "match. And this is why the person now"
+ },
+ {
+  "start": 540.959,
+  "duration": 4.88,
+  "text": "running Optimus is Ashuk Aliswami, the"
+ },
+ {
+  "start": 543.92,
+  "duration": 3.84,
+  "text": "man who leads Tesla's self-driving"
+ },
+ {
+  "start": 545.839,
+  "duration": 3.921,
+  "text": "software. And as one writer put it, the"
+ },
+ {
+  "start": 547.76,
+  "duration": 4.56,
+  "text": "last head of Optimus built the body. And"
+ },
+ {
+  "start": 549.76,
+  "duration": 4.4,
+  "text": "Alwami is building the brain using the"
+ },
+ {
+  "start": 552.32,
+  "duration": 4.079,
+  "text": "same brain that already drives the cars."
+ },
+ {
+  "start": 554.16,
+  "duration": 4.799,
+  "text": "On top of that, Tesla owns the chip."
+ },
+ {
+  "start": 556.399,
+  "duration": 4.721,
+  "text": "It's custom AI5 silicon. It makes the"
+ },
+ {
+  "start": 558.959,
+  "duration": 3.761,
+  "text": "robot hands in house and it trains"
+ },
+ {
+  "start": 561.12,
+  "duration": 4.08,
+  "text": "everything on its own core tech"
+ },
+ {
+  "start": 562.72,
+  "duration": 4.88,
+  "text": "supercomput which is scaling to 500"
+ },
+ {
+  "start": 565.2,
+  "duration": 4.88,
+  "text": "megawatt this year. And then it all"
+ },
+ {
+  "start": 567.6,
+  "duration": 4.799,
+  "text": "starts to compound because Tesla is both"
+ },
+ {
+  "start": 570.08,
+  "duration": 4.48,
+  "text": "the company making the robot and the"
+ },
+ {
+  "start": 572.399,
+  "duration": 4.641,
+  "text": "factory using it. So every Optimus"
+ },
+ {
+  "start": 574.56,
+  "duration": 4.48,
+  "text": "deployed in a Tesla plant, be it"
+ },
+ {
+  "start": 577.04,
+  "duration": 4.08,
+  "text": "sourcing battery sales or handling"
+ },
+ {
+  "start": 579.04,
+  "duration": 4.08,
+  "text": "parts, generates more training data that"
+ },
+ {
+  "start": 581.12,
+  "duration": 4.96,
+  "text": "feeds straight back into the next"
+ },
+ {
+  "start": 583.12,
+  "duration": 5.04,
+  "text": "version. And that loop, that's the moat."
+ },
+ {
+  "start": 586.08,
+  "duration": 4.08,
+  "text": "And it's one you can't just go out and"
+ },
+ {
+  "start": 588.16,
+  "duration": 4.239,
+  "text": "buy. That bit is fascinating because"
+ },
+ {
+  "start": 590.16,
+  "duration": 4.32,
+  "text": "what makes Tesla so hard to catch is a"
+ },
+ {
+  "start": 592.399,
+  "duration": 4.401,
+  "text": "data loop that's been feeding itself for"
+ },
+ {
+  "start": 594.48,
+  "duration": 5.44,
+  "text": "years, getting stronger every single"
+ },
+ {
+  "start": 596.8,
+  "duration": 5.68,
+  "text": "day. And nobody can just buy that. You"
+ },
+ {
+  "start": 599.92,
+  "duration": 4.32,
+  "text": "can only build it slowly. And building a"
+ },
+ {
+  "start": 602.48,
+  "duration": 3.52,
+  "text": "following is exactly the same. The"
+ },
+ {
+  "start": 604.24,
+  "duration": 3.84,
+  "text": "business everyone in your space already"
+ },
+ {
+  "start": 606.0,
+  "duration": 4.08,
+  "text": "knows got there slowly. They kept"
+ },
+ {
+  "start": 608.08,
+  "duration": 3.68,
+  "text": "showing up. They kept talking about the"
+ },
+ {
+  "start": 610.08,
+  "duration": 3.999,
+  "text": "things people actually care about. And"
+ },
+ {
+  "start": 611.76,
+  "duration": 4.16,
+  "text": "it just stacked up month after month"
+ },
+ {
+  "start": 614.079,
+  "duration": 3.681,
+  "text": "until they were the name everyone"
+ },
+ {
+  "start": 615.92,
+  "duration": 3.68,
+  "text": "trusted. Someone with a bigger budget"
+ },
+ {
+  "start": 617.76,
+  "duration": 4.16,
+  "text": "can't just come in and buy their way"
+ },
+ {
+  "start": 619.6,
+  "duration": 4.239,
+  "text": "past that. It took years to build, and"
+ },
+ {
+  "start": 621.92,
+  "duration": 3.52,
+  "text": "that's exactly what makes it so hard to"
+ },
+ {
+  "start": 623.839,
+  "duration": 4.0,
+  "text": "beat. That's exactly what we do for"
+ },
+ {
+  "start": 625.44,
+  "duration": 4.399,
+  "text": "founders and businesses alike. Just like"
+ },
+ {
+  "start": 627.839,
+  "duration": 4.081,
+  "text": "Tesla's robots get smarter every time"
+ },
+ {
+  "start": 629.839,
+  "duration": 4.161,
+  "text": "one of them goes to work, your channel"
+ },
+ {
+  "start": 631.92,
+  "duration": 3.919,
+  "text": "gets stronger with every video you put"
+ },
+ {
+  "start": 634.0,
+  "duration": 3.92,
+  "text": "out. We build it around the big things"
+ },
+ {
+  "start": 635.839,
+  "duration": 4.24,
+  "text": "happening in your world so the right"
+ },
+ {
+  "start": 637.92,
+  "duration": 4.8,
+  "text": "people can find you and they can come"
+ },
+ {
+  "start": 640.079,
+  "duration": 4.721,
+  "text": "directly to you. You stay the expert. We"
+ },
+ {
+  "start": 642.72,
+  "duration": 3.679,
+  "text": "handle all the heavy lifting and you"
+ },
+ {
+  "start": 644.8,
+  "duration": 3.36,
+  "text": "just record. So, if you want that"
+ },
+ {
+  "start": 646.399,
+  "duration": 3.841,
+  "text": "working for you, there's a link below to"
+ },
+ {
+  "start": 648.16,
+  "duration": 4.72,
+  "text": "find out more and you can book a call"
+ },
+ {
+  "start": 650.24,
+  "duration": 5.2,
+  "text": "there as well. So, back to Tesla because"
+ },
+ {
+  "start": 652.88,
+  "duration": 5.44,
+  "text": "that mode sounds pretty much unbeatable."
+ },
+ {
+  "start": 655.44,
+  "duration": 4.8,
+  "text": "So, does that mean Tesla just wins? No."
+ },
+ {
+  "start": 658.32,
+  "duration": 3.92,
+  "text": "And I want to be straight with you here."
+ },
+ {
+  "start": 660.24,
+  "duration": 4.4,
+  "text": "Tesla, to be honest, I don't think has"
+ },
+ {
+  "start": 662.24,
+  "duration": 5.2,
+  "text": "ever hit a robotics timeline on"
+ },
+ {
+  "start": 664.64,
+  "duration": 5.28,
+  "text": "schedule. And as of this summer, Optimus"
+ },
+ {
+  "start": 667.44,
+  "duration": 4.0,
+  "text": "has zero external customers. The robots"
+ },
+ {
+  "start": 669.92,
+  "duration": 3.52,
+  "text": "in its factories are still mostly"
+ },
+ {
+  "start": 671.44,
+  "duration": 4.0,
+  "text": "collecting data and learning. They're"
+ },
+ {
+  "start": 673.44,
+  "duration": 3.68,
+  "text": "not doing economically useful work at"
+ },
+ {
+  "start": 675.44,
+  "duration": 3.76,
+  "text": "scale, at least from what I can tell."
+ },
+ {
+  "start": 677.12,
+  "duration": 3.76,
+  "text": "And Musk himself admitted that back in"
+ },
+ {
+  "start": 679.2,
+  "duration": 3.92,
+  "text": "January when Optimus has been running on"
+ },
+ {
+  "start": 680.88,
+  "duration": 4.32,
+  "text": "Grock for voice, the demos have looked"
+ },
+ {
+  "start": 683.12,
+  "duration": 4.32,
+  "text": "slow and clunky. And some rivals are"
+ },
+ {
+  "start": 685.2,
+  "duration": 5.04,
+  "text": "already further along in the real world"
+ },
+ {
+  "start": 687.44,
+  "duration": 6.24,
+  "text": "than Tesla is. Figure has robots working"
+ },
+ {
+  "start": 690.24,
+  "duration": 6.0,
+  "text": "at BMW and they have raised money with"
+ },
+ {
+  "start": 693.68,
+  "duration": 5.279,
+  "text": "Microsoft, Nvidia, and Jeff Bezos behind"
+ },
+ {
+  "start": 696.24,
+  "duration": 5.039,
+  "text": "it. Agility Robotics has actual Fortune"
+ },
+ {
+  "start": 698.959,
+  "duration": 4.801,
+  "text": "500 customers paying for its digital"
+ },
+ {
+  "start": 701.279,
+  "duration": 4.721,
+  "text": "robot on a monthly subscription. 1X"
+ },
+ {
+  "start": 703.76,
+  "duration": 4.88,
+  "text": "opened a factory in California and sold"
+ },
+ {
+  "start": 706.0,
+  "duration": 5.36,
+  "text": "out its first year of pre-orders in just"
+ },
+ {
+  "start": 708.64,
+  "duration": 5.6,
+  "text": "5 days. So Tesla's ahead on potential"
+ },
+ {
+  "start": 711.36,
+  "duration": 4.56,
+  "text": "scale, but it's behind on actual paying"
+ },
+ {
+  "start": 714.24,
+  "duration": 4.24,
+  "text": "customers. But both of these things can"
+ },
+ {
+  "start": 715.92,
+  "duration": 5.039,
+  "text": "be true at the same time. Now, the thing"
+ },
+ {
+  "start": 718.48,
+  "duration": 4.799,
+  "text": "is this isn't really a two-horse race."
+ },
+ {
+  "start": 720.959,
+  "duration": 5.921,
+  "text": "It's just got the two most famous names"
+ },
+ {
+  "start": 723.279,
+  "duration": 5.761,
+  "text": "in it. Appronic raised $520 million and"
+ },
+ {
+  "start": 726.88,
+  "duration": 4.24,
+  "text": "builds its robots on Google's Gemini"
+ },
+ {
+  "start": 729.04,
+  "duration": 4.56,
+  "text": "models. Amazon bought two robotics"
+ },
+ {
+  "start": 731.12,
+  "duration": 4.959,
+  "text": "companies in a single month. Uni in"
+ },
+ {
+  "start": 733.6,
+  "duration": 5.52,
+  "text": "China is aiming to ship 20,000 humanoids"
+ },
+ {
+  "start": 736.079,
+  "duration": 4.961,
+  "text": "this year at prices that undercut anyone"
+ },
+ {
+  "start": 739.12,
+  "duration": 4.08,
+  "text": "in the West. And Nvidia is trying to"
+ },
+ {
+  "start": 741.04,
+  "duration": 4.64,
+  "text": "sell the chips and the software to all"
+ },
+ {
+  "start": 743.2,
+  "duration": 5.04,
+  "text": "of them at once. So, as far as I can"
+ },
+ {
+  "start": 745.68,
+  "duration": 5.12,
+  "text": "tell, this is a genuine gold rush. And"
+ },
+ {
+  "start": 748.24,
+  "duration": 4.64,
+  "text": "the reason everyone is piling in is the"
+ },
+ {
+  "start": 750.8,
+  "duration": 4.08,
+  "text": "size of the market opportunity here."
+ },
+ {
+  "start": 752.88,
+  "duration": 5.759,
+  "text": "Morgan Sammy reckons humanoid robots"
+ },
+ {
+  "start": 754.88,
+  "duration": 6.16,
+  "text": "turn into a $5 trillion market by 2050."
+ },
+ {
+  "start": 758.639,
+  "duration": 4.88,
+  "text": "And when the number is that big, even"
+ },
+ {
+  "start": 761.04,
+  "duration": 4.16,
+  "text": "finishing second is worth more than most"
+ },
+ {
+  "start": 763.519,
+  "duration": 3.44,
+  "text": "companies will be ever worth. So that"
+ },
+ {
+  "start": 765.2,
+  "duration": 3.84,
+  "text": "brings us to the real question. What"
+ },
+ {
+  "start": 766.959,
+  "duration": 3.521,
+  "text": "would Zuckerberg actually have to do to"
+ },
+ {
+  "start": 769.04,
+  "duration": 3.52,
+  "text": "win this? Because it's not enough for"
+ },
+ {
+  "start": 770.48,
+  "duration": 3.76,
+  "text": "Meta to build a good robot brain. He has"
+ },
+ {
+  "start": 772.56,
+  "duration": 3.36,
+  "text": "to build one so good that the whole"
+ },
+ {
+  "start": 774.24,
+  "duration": 3.839,
+  "text": "industry chooses it. Well, the first"
+ },
+ {
+  "start": 775.92,
+  "duration": 4.32,
+  "text": "thing is he has to accept that he can't"
+ },
+ {
+  "start": 778.079,
+  "duration": 3.921,
+  "text": "beat Tesla at Tesla's game. He's not"
+ },
+ {
+  "start": 780.24,
+  "duration": 3.68,
+  "text": "going to outmanufacture the company that"
+ },
+ {
+  "start": 782.0,
+  "duration": 3.12,
+  "text": "makes millions of cars a year. And he's"
+ },
+ {
+  "start": 783.92,
+  "duration": 3.28,
+  "text": "not going to be able to build a real"
+ },
+ {
+  "start": 785.12,
+  "duration": 3.44,
+  "text": "world data flywheel out of thin air"
+ },
+ {
+  "start": 787.2,
+  "duration": 3.28,
+  "text": "because he doesn't have a fleet of"
+ },
+ {
+  "start": 788.56,
+  "duration": 4.959,
+  "text": "vehicles driving around collecting it."
+ },
+ {
+  "start": 790.48,
+  "duration": 5.039,
+  "text": "So going head-to-head, robot for robot,"
+ },
+ {
+  "start": 793.519,
+  "duration": 4.161,
+  "text": "factory for factory, is probably a"
+ },
+ {
+  "start": 795.519,
+  "duration": 4.241,
+  "text": "losing move. And Meta's CTO clearly"
+ },
+ {
+  "start": 797.68,
+  "duration": 4.24,
+  "text": "knows this, which is why Meta isn't"
+ },
+ {
+  "start": 799.76,
+  "duration": 5.12,
+  "text": "really trying to. Instead, Zuckerberg's"
+ },
+ {
+  "start": 801.92,
+  "duration": 4.96,
+  "text": "path runs through three things. First,"
+ },
+ {
+  "start": 804.88,
+  "duration": 4.32,
+  "text": "the software has to genuinely be the"
+ },
+ {
+  "start": 806.88,
+  "duration": 4.16,
+  "text": "hardest part, and Meta has to actually"
+ },
+ {
+  "start": 809.2,
+  "duration": 4.56,
+  "text": "crack it. If picking up that glass of"
+ },
+ {
+  "start": 811.04,
+  "duration": 4.64,
+  "text": "water reliably is the real wall, and"
+ },
+ {
+  "start": 813.76,
+  "duration": 3.84,
+  "text": "Meta's world models and simulations"
+ },
+ {
+  "start": 815.68,
+  "duration": 4.08,
+  "text": "solve it before Tesla's real world data"
+ },
+ {
+  "start": 817.6,
+  "duration": 5.52,
+  "text": "does, then the balance tips, because"
+ },
+ {
+  "start": 819.76,
+  "duration": 4.96,
+  "text": "Tesla's edge is data, and Meta's bet is"
+ },
+ {
+  "start": 823.12,
+  "duration": 3.839,
+  "text": "that you can generate enough of the"
+ },
+ {
+  "start": 824.72,
+  "duration": 4.72,
+  "text": "right data in simulation close to the"
+ },
+ {
+  "start": 826.959,
+  "duration": 5.041,
+  "text": "gap without ever driving a mile. Now, a"
+ },
+ {
+  "start": 829.44,
+  "duration": 4.639,
+  "text": "world model is software that learns how"
+ },
+ {
+  "start": 832.0,
+  "duration": 4.639,
+  "text": "the physical world behaves. So, a robot"
+ },
+ {
+  "start": 834.079,
+  "duration": 4.801,
+  "text": "can practice millions of times inside a"
+ },
+ {
+  "start": 836.639,
+  "duration": 4.161,
+  "text": "simulation instead of fumbling around in"
+ },
+ {
+  "start": 838.88,
+  "duration": 3.519,
+  "text": "the real one. And Meta's whole thesis is"
+ },
+ {
+  "start": 840.8,
+  "duration": 4.0,
+  "text": "that it can build that simulated"
+ },
+ {
+  "start": 842.399,
+  "duration": 4.56,
+  "text": "experience faster and cheaper than Tesla"
+ },
+ {
+  "start": 844.8,
+  "duration": 4.8,
+  "text": "can gather the real thing. If that"
+ },
+ {
+  "start": 846.959,
+  "duration": 5.521,
+  "text": "works, Meta closes the data gap without"
+ },
+ {
+  "start": 849.6,
+  "duration": 5.039,
+  "text": "owning a single car or factory. If it"
+ },
+ {
+  "start": 852.48,
+  "duration": 4.24,
+  "text": "doesn't, and messy reality keeps"
+ },
+ {
+  "start": 854.639,
+  "duration": 4.161,
+  "text": "surprising the simulation, then Tesla's"
+ },
+ {
+  "start": 856.72,
+  "duration": 4.479,
+  "text": "real world miles stay the more valuable"
+ },
+ {
+  "start": 858.8,
+  "duration": 4.32,
+  "text": "asset. That's the real technical fight."
+ },
+ {
+  "start": 861.199,
+  "duration": 3.681,
+  "text": "Now, there are arguments going both ways"
+ },
+ {
+  "start": 863.12,
+  "duration": 4.48,
+  "text": "on this. I don't think anyone actually"
+ },
+ {
+  "start": 864.88,
+  "duration": 4.56,
+  "text": "genuinely knows the answer yet. My hunch"
+ },
+ {
+  "start": 867.6,
+  "duration": 4.32,
+  "text": "is the real world data will be more"
+ },
+ {
+  "start": 869.44,
+  "duration": 4.48,
+  "text": "valuable. Second, that Z has to win the"
+ },
+ {
+  "start": 871.92,
+  "duration": 3.76,
+  "text": "platform, and he has to win it fast. The"
+ },
+ {
+  "start": 873.92,
+  "duration": 4.0,
+  "text": "Android move only works if it happens"
+ },
+ {
+  "start": 875.68,
+  "duration": 5.519,
+  "text": "before everyone standardizes on someone"
+ },
+ {
+  "start": 877.92,
+  "duration": 5.44,
+  "text": "else. And as we just saw, the field is"
+ },
+ {
+  "start": 881.199,
+  "duration": 4.161,
+  "text": "already crowded with well-funded rivals."
+ },
+ {
+  "start": 883.36,
+  "duration": 3.919,
+  "text": "So if Meta wants to be the brain the"
+ },
+ {
+  "start": 885.36,
+  "duration": 3.839,
+  "text": "industry runs on, it has to get its"
+ },
+ {
+  "start": 887.279,
+  "duration": 4.56,
+  "text": "models inside other people's robots"
+ },
+ {
+  "start": 889.199,
+  "duration": 5.601,
+  "text": "while the market is still deciding and"
+ },
+ {
+  "start": 891.839,
+  "duration": 5.44,
+  "text": "not after. For me, being early and open"
+ },
+ {
+  "start": 894.8,
+  "duration": 4.8,
+  "text": "is the entire play. That's how Android"
+ },
+ {
+  "start": 897.279,
+  "duration": 4.641,
+  "text": "won by being the free option while the"
+ },
+ {
+  "start": 899.6,
+  "duration": 4.32,
+  "text": "market was still forming. Third, he has"
+ },
+ {
+  "start": 901.92,
+  "duration": 4.8,
+  "text": "to use the one edge he clearly has,"
+ },
+ {
+  "start": 903.92,
+  "duration": 5.44,
+  "text": "which is money and talent at a scale"
+ },
+ {
+  "start": 906.72,
+  "duration": 6.0,
+  "text": "almost no one can match. Meta can spend"
+ },
+ {
+  "start": 909.36,
+  "duration": 5.039,
+  "text": "$145 billion in a year and barely blink."
+ },
+ {
+  "start": 912.72,
+  "duration": 3.919,
+  "text": "It can buy whole research teams and"
+ },
+ {
+  "start": 914.399,
+  "duration": 4.961,
+  "text": "outbid anyone for the best people."
+ },
+ {
+  "start": 916.639,
+  "duration": 5.121,
+  "text": "Tesla, for all its strength, is a leaner"
+ },
+ {
+  "start": 919.36,
+  "duration": 4.32,
+  "text": "company that has to fund robots, cars,"
+ },
+ {
+  "start": 921.76,
+  "duration": 3.68,
+  "text": "self-driving robots, and its energy"
+ },
+ {
+  "start": 923.68,
+  "duration": 3.2,
+  "text": "business all at once. So, if robotics"
+ },
+ {
+  "start": 925.44,
+  "duration": 3.44,
+  "text": "really does come down to who can throw"
+ },
+ {
+  "start": 926.88,
+  "duration": 4.319,
+  "text": "the most compute and the most brilliant"
+ },
+ {
+  "start": 928.88,
+  "duration": 4.0,
+  "text": "researchers at the software problem for"
+ },
+ {
+  "start": 931.199,
+  "duration": 3.76,
+  "text": "the longest time, that is a fight"
+ },
+ {
+  "start": 932.88,
+  "duration": 3.84,
+  "text": "Zuckerberg can actually win. As long as"
+ },
+ {
+  "start": 934.959,
+  "duration": 3.761,
+  "text": "he doesn't repeat the VR mistake of"
+ },
+ {
+  "start": 936.72,
+  "duration": 4.16,
+  "text": "pouring the money in and getting the"
+ },
+ {
+  "start": 938.72,
+  "duration": 5.04,
+  "text": "product wrong. And there's a niche worth"
+ },
+ {
+  "start": 940.88,
+  "duration": 4.639,
+  "text": "grabbing while Tesla is busy. Optimus is"
+ },
+ {
+  "start": 943.76,
+  "duration": 3.92,
+  "text": "being built first for factories and"
+ },
+ {
+  "start": 945.519,
+  "duration": 4.481,
+  "text": "Tesla's own factories at that which"
+ },
+ {
+  "start": 947.68,
+  "duration": 4.64,
+  "text": "leaves the home, the hospital, the small"
+ },
+ {
+  "start": 950.0,
+  "duration": 4.48,
+  "text": "business, all the messy human spaces"
+ },
+ {
+  "start": 952.32,
+  "duration": 4.319,
+  "text": "wide open. So if Meta's brain is better"
+ },
+ {
+  "start": 954.48,
+  "duration": 4.479,
+  "text": "at the soft, unpredictable stuff that"
+ },
+ {
+  "start": 956.639,
+  "duration": 5.12,
+  "text": "happens in a house than Tesla is at"
+ },
+ {
+  "start": 958.959,
+  "duration": 5.12,
+  "text": "doing warehouse work, it could own the"
+ },
+ {
+  "start": 961.759,
+  "duration": 4.961,
+  "text": "consumer side of robotics the same way"
+ },
+ {
+  "start": 964.079,
+  "duration": 4.481,
+  "text": "it owns social media and just let Tesla"
+ },
+ {
+  "start": 966.72,
+  "duration": 4.08,
+  "text": "have the factory floor. the market is"
+ },
+ {
+  "start": 968.56,
+  "duration": 4.24,
+  "text": "big enough for that slice alone to be"
+ },
+ {
+  "start": 970.8,
+  "duration": 4.719,
+  "text": "enormous. You don't have to win all of"
+ },
+ {
+  "start": 972.8,
+  "duration": 5.039,
+  "text": "it to win a fortune. So, whose robots"
+ },
+ {
+  "start": 975.519,
+  "duration": 4.32,
+  "text": "win? Well, I think the smarter way to"
+ },
+ {
+  "start": 977.839,
+  "duration": 3.841,
+  "text": "see this is they're not even playing the"
+ },
+ {
+  "start": 979.839,
+  "duration": 3.761,
+  "text": "same game. Musk is betting that the"
+ },
+ {
+  "start": 981.68,
+  "duration": 3.599,
+  "text": "company that owns the whole robot, so"
+ },
+ {
+  "start": 983.6,
+  "duration": 4.239,
+  "text": "the body, the chip, the factory, and the"
+ },
+ {
+  "start": 985.279,
+  "duration": 4.961,
+  "text": "real world data takes it all. And he's"
+ },
+ {
+  "start": 987.839,
+  "duration": 4.721,
+  "text": "further ahead on hardware and data than"
+ },
+ {
+  "start": 990.24,
+  "duration": 3.839,
+  "text": "anyone alive in my opinion. Zuckerberg"
+ },
+ {
+  "start": 992.56,
+  "duration": 3.44,
+  "text": "is betting that the body becomes a"
+ },
+ {
+  "start": 994.079,
+  "duration": 4.641,
+  "text": "commodity and the brain is where the"
+ },
+ {
+  "start": 996.0,
+  "duration": 4.639,
+  "text": "money lives. and that he can be the"
+ },
+ {
+  "start": 998.72,
+  "duration": 3.84,
+  "text": "brain inside everyone else's machine."
+ },
+ {
+  "start": 1000.639,
+  "duration": 3.361,
+  "text": "So, one of them is building a robot, the"
+ },
+ {
+  "start": 1002.56,
+  "duration": 4.16,
+  "text": "other one is trying to build the thing"
+ },
+ {
+  "start": 1004.0,
+  "duration": 4.88,
+  "text": "that makes every robot smart, a platform"
+ },
+ {
+  "start": 1006.72,
+  "duration": 5.119,
+  "text": "if you like, and the market is so young"
+ },
+ {
+  "start": 1008.88,
+  "duration": 5.44,
+  "text": "that both of them can be huge. Or meta"
+ },
+ {
+  "start": 1011.839,
+  "duration": 4.8,
+  "text": "can miss again the way it missed mobile"
+ },
+ {
+  "start": 1014.32,
+  "duration": 3.92,
+  "text": "and stumbled on VR. Now, if I were you,"
+ },
+ {
+  "start": 1016.639,
+  "duration": 4.0,
+  "text": "here's what I would watch over the next"
+ },
+ {
+  "start": 1018.24,
+  "duration": 4.24,
+  "text": "year. Watch whether Optimus starts doing"
+ },
+ {
+  "start": 1020.639,
+  "duration": 4.001,
+  "text": "real paid work instead of just"
+ },
+ {
+  "start": 1022.48,
+  "duration": 4.719,
+  "text": "collecting data. and watch whether a"
+ },
+ {
+  "start": 1024.64,
+  "duration": 4.64,
+  "text": "single outside manufacturer ever ships a"
+ },
+ {
+  "start": 1027.199,
+  "duration": 4.401,
+  "text": "robot running Meta's software. The first"
+ },
+ {
+  "start": 1029.28,
+  "duration": 5.2,
+  "text": "one to prove its thesis in the real"
+ },
+ {
+  "start": 1031.6,
+  "duration": 4.719,
+  "text": "world and not just on a stage is the one"
+ },
+ {
+  "start": 1034.48,
+  "duration": 3.439,
+  "text": "who is actually winning. Now, if you"
+ },
+ {
+  "start": 1036.319,
+  "duration": 4.0,
+  "text": "want to follow the robot race with us"
+ },
+ {
+  "start": 1037.919,
+  "duration": 4.0,
+  "text": "week after week, becoming a member is"
+ },
+ {
+  "start": 1040.319,
+  "duration": 3.841,
+  "text": "the best way to do it. You get early"
+ },
+ {
+  "start": 1041.919,
+  "duration": 4.241,
+  "text": "access to videos, you get members only"
+ },
+ {
+  "start": 1044.16,
+  "duration": 4.159,
+  "text": "videos, and you help fund the research"
+ },
+ {
+  "start": 1046.16,
+  "duration": 3.92,
+  "text": "that goes into these videos. It's"
+ },
+ {
+  "start": 1048.319,
+  "duration": 3.36,
+  "text": "totally optional. Either way, I"
+ },
+ {
+  "start": 1050.08,
+  "duration": 5.36,
+  "text": "appreciate you watching, and I'll catch"
+ },
+ {
+  "start": 1051.679,
+  "duration": 3.761,
+  "text": "you guys in the next one. Chess."
+ }
+]

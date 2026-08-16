@@ -1,0 +1,2497 @@
+[
+ {
+  "start": 0.0,
+  "duration": 4.68,
+  "text": "This is the treasure of our company."
+ },
+ {
+  "start": 2.56,
+  "duration": 3.92,
+  "text": ">> We bring customers to them. All of our"
+ },
+ {
+  "start": 4.68,
+  "duration": 3.4,
+  "text": "developers only know how to program one"
+ },
+ {
+  "start": 6.48,
+  "duration": 4.24,
+  "text": "thing. They only know how to program"
+ },
+ {
+  "start": 8.08,
+  "duration": 4.72,
+  "text": "CUDA. We are one of the best sales"
+ },
+ {
+  "start": 10.72,
+  "duration": 5.52,
+  "text": "forces of the world's CSPs."
+ },
+ {
+  "start": 12.8,
+  "duration": 6.56,
+  "text": ">> Nvidia CEO Jensen Huang told Dorkish"
+ },
+ {
+  "start": 16.24,
+  "duration": 5.28,
+  "text": "Patel something absolutely bonkers. I"
+ },
+ {
+  "start": 19.36,
+  "duration": 4.32,
+  "text": "don't know why this didn't go more"
+ },
+ {
+  "start": 21.52,
+  "duration": 5.2,
+  "text": "viral, and I think it's the most honest"
+ },
+ {
+  "start": 23.68,
+  "duration": 4.76,
+  "text": "thing Jensen said about Nvidia's actual"
+ },
+ {
+  "start": 26.72,
+  "duration": 4.68,
+  "text": "advantage. Not the chip, not the"
+ },
+ {
+  "start": 28.44,
+  "duration": 5.76,
+  "text": "benchmark, something more fundamental"
+ },
+ {
+  "start": 31.4,
+  "duration": 5.08,
+  "text": "and a lot harder to replicate. So,"
+ },
+ {
+  "start": 34.2,
+  "duration": 4.72,
+  "text": "here's what happened. Dorkish is"
+ },
+ {
+  "start": 36.48,
+  "duration": 4.72,
+  "text": "pressing Jensen on whether CUDA is still"
+ },
+ {
+  "start": 38.92,
+  "duration": 4.12,
+  "text": "the thing that keeps Frontier AI running"
+ },
+ {
+  "start": 41.2,
+  "duration": 4.12,
+  "text": "on Nvidia hardware. And if you're not"
+ },
+ {
+  "start": 43.04,
+  "duration": 4.6,
+  "text": "familiar, CUDA is basically Nvidia's"
+ },
+ {
+  "start": 45.32,
+  "duration": 4.12,
+  "text": "programming language for GPUs. It's the"
+ },
+ {
+  "start": 47.64,
+  "duration": 4.24,
+  "text": "software layer that lets developers"
+ },
+ {
+  "start": 49.44,
+  "duration": 4.96,
+  "text": "write code that actually runs on chips."
+ },
+ {
+  "start": 51.88,
+  "duration": 5.0,
+  "text": "It's been around since 2006, and at this"
+ },
+ {
+  "start": 54.4,
+  "duration": 4.36,
+  "text": "point practically every AI framework,"
+ },
+ {
+  "start": 56.88,
+  "duration": 4.36,
+  "text": "every library, every tool that"
+ },
+ {
+  "start": 58.76,
+  "duration": 4.44,
+  "text": "researchers use has been built on top of"
+ },
+ {
+  "start": 61.24,
+  "duration": 5.24,
+  "text": "it. That's the moat people always talk"
+ },
+ {
+  "start": 63.2,
+  "duration": 5.2,
+  "text": "about. But, this is the tension. If 60%"
+ },
+ {
+  "start": 66.48,
+  "duration": 4.32,
+  "text": "of Nvidia's revenue is coming from a"
+ },
+ {
+  "start": 68.4,
+  "duration": 4.92,
+  "text": "handful of hyperscalers, Microsoft,"
+ },
+ {
+  "start": 70.8,
+  "duration": 4.44,
+  "text": "Google, Amazon, Meta, and a few others,"
+ },
+ {
+  "start": 73.32,
+  "duration": 4.16,
+  "text": "and those hyperscalers have literally"
+ },
+ {
+  "start": 75.24,
+  "duration": 3.64,
+  "text": "thousands of engineers who can write"
+ },
+ {
+  "start": 77.48,
+  "duration": 3.36,
+  "text": "their own kernels. And if you don't"
+ },
+ {
+  "start": 78.88,
+  "duration": 4.24,
+  "text": "know, kernels are basically the"
+ },
+ {
+  "start": 80.84,
+  "duration": 4.36,
+  "text": "low-level programs that tell the GPU"
+ },
+ {
+  "start": 83.12,
+  "duration": 4.6,
+  "text": "exactly how to crunch the math, like the"
+ },
+ {
+  "start": 85.2,
+  "duration": 4.92,
+  "text": "actual instructions that make a chip do"
+ },
+ {
+  "start": 87.72,
+  "duration": 4.2,
+  "text": "matrix multiplications instead of just"
+ },
+ {
+  "start": 90.12,
+  "duration": 3.72,
+  "text": "sitting there. And in some cases, these"
+ },
+ {
+  "start": 91.92,
+  "duration": 4.28,
+  "text": "companies are already writing their own"
+ },
+ {
+  "start": 93.84,
+  "duration": 5.04,
+  "text": "kernels. And then if that's the case,"
+ },
+ {
+  "start": 96.2,
+  "duration": 4.8,
+  "text": "how durable is CUDA's lock-in? Is it a"
+ },
+ {
+  "start": 98.88,
+  "duration": 4.6,
+  "text": "lock-in at all, or has Nvidia been"
+ },
+ {
+  "start": 101.0,
+  "duration": 4.56,
+  "text": "selling a story that's quietly becoming"
+ },
+ {
+  "start": 103.48,
+  "duration": 3.88,
+  "text": "less true? Jensen's answer is"
+ },
+ {
+  "start": 105.56,
+  "duration": 3.76,
+  "text": "interesting, not because it's the answer"
+ },
+ {
+  "start": 107.36,
+  "duration": 3.84,
+  "text": "you expect from a CEO protecting a"
+ },
+ {
+  "start": 109.32,
+  "duration": 3.88,
+  "text": "narrative, but because it's more subtle"
+ },
+ {
+  "start": 111.2,
+  "duration": 4.2,
+  "text": "than that. He doesn't just say, \"CUDA is"
+ },
+ {
+  "start": 113.2,
+  "duration": 4.44,
+  "text": "great. Trust me, bro.\" He gives you the"
+ },
+ {
+  "start": 115.4,
+  "duration": 4.24,
+  "text": "actual mechanics. And once he's given"
+ },
+ {
+  "start": 117.64,
+  "duration": 5.0,
+  "text": "those, the picture is both more"
+ },
+ {
+  "start": 119.64,
+  "duration": 5.68,
+  "text": "reassuring and more complicated than the"
+ },
+ {
+  "start": 122.64,
+  "duration": 5.28,
+  "text": "headlines suggest. Let me start with one"
+ },
+ {
+  "start": 125.32,
+  "duration": 4.56,
+  "text": "number because the number is pretty"
+ },
+ {
+  "start": 127.92,
+  "duration": 4.56,
+  "text": "wild. When Jensen first announced"
+ },
+ {
+  "start": 129.88,
+  "duration": 6.28,
+  "text": "Blackwell, Nvidia's current generation"
+ },
+ {
+  "start": 132.48,
+  "duration": 6.04,
+  "text": "GPU architecture, he said it would be 35"
+ },
+ {
+  "start": 136.16,
+  "duration": 5.92,
+  "text": "more times energy efficient than Hopper,"
+ },
+ {
+  "start": 138.52,
+  "duration": 5.84,
+  "text": "which was the previous generation. 35"
+ },
+ {
+  "start": 142.08,
+  "duration": 4.88,
+  "text": "times. And just in case you're new to AI"
+ },
+ {
+  "start": 144.36,
+  "duration": 4.4,
+  "text": "chips, this is not the usual incremental"
+ },
+ {
+  "start": 146.96,
+  "duration": 4.04,
+  "text": "improvement we've been used to over the"
+ },
+ {
+  "start": 148.76,
+  "duration": 3.44,
+  "text": "years. That's not Moore's law. That's"
+ },
+ {
+  "start": 151.0,
+  "duration": 5.76,
+  "text": "not where we just squeezed out another"
+ },
+ {
+  "start": 152.2,
+  "duration": 6.96,
+  "text": "10%. 35 times is a gigantic improvement."
+ },
+ {
+  "start": 156.76,
+  "duration": 4.04,
+  "text": "And nobody, to be honest, believed it."
+ },
+ {
+  "start": 159.16,
+  "duration": 4.8,
+  "text": "And I can kind of get why because when a"
+ },
+ {
+  "start": 160.8,
+  "duration": 4.96,
+  "text": "chip CEO says 35 times better, the"
+ },
+ {
+  "start": 163.96,
+  "duration": 4.44,
+  "text": "rational response from many is to be"
+ },
+ {
+  "start": 165.76,
+  "duration": 4.64,
+  "text": "skeptical. To be fair, these are the"
+ },
+ {
+  "start": 168.4,
+  "duration": 4.12,
+  "text": "marketing numbers you sometimes get, and"
+ },
+ {
+  "start": 170.4,
+  "duration": 4.68,
+  "text": "they are often measured under specific"
+ },
+ {
+  "start": 172.52,
+  "duration": 4.72,
+  "text": "conditions on a specific workload, then"
+ },
+ {
+  "start": 175.08,
+  "duration": 4.32,
+  "text": "presented in the most favorable light."
+ },
+ {
+  "start": 177.24,
+  "duration": 4.84,
+  "text": "So, a bit of skepticism is normal. The"
+ },
+ {
+  "start": 179.4,
+  "duration": 4.28,
+  "text": "industry has been burnt many times by"
+ },
+ {
+  "start": 182.08,
+  "duration": 3.88,
+  "text": "benchmarking games before, so it's"
+ },
+ {
+  "start": 183.68,
+  "duration": 4.48,
+  "text": "perfectly normal for that skepticism to"
+ },
+ {
+  "start": 185.96,
+  "duration": 4.0,
+  "text": "be there. The polite thing to do, if"
+ },
+ {
+  "start": 188.16,
+  "duration": 4.16,
+  "text": "you're a journalist or an analyst, is"
+ },
+ {
+  "start": 189.96,
+  "duration": 3.72,
+  "text": "just nod and then quietly discount it,"
+ },
+ {
+  "start": 192.32,
+  "duration": 3.76,
+  "text": "or maybe consider it as a bit"
+ },
+ {
+  "start": 193.68,
+  "duration": 4.64,
+  "text": "hyperbolic. But then, Dylan, the"
+ },
+ {
+  "start": 196.08,
+  "duration": 4.2,
+  "text": "SemiAnalysis guy, Dylan Patel, who's"
+ },
+ {
+  "start": 198.32,
+  "duration": 3.64,
+  "text": "also coincidentally related to Dorkish"
+ },
+ {
+  "start": 200.28,
+  "duration": 3.68,
+  "text": "Patel, wrote a piece where he said"
+ },
+ {
+  "start": 201.96,
+  "duration": 4.88,
+  "text": "Jensen's actually sandbagging the"
+ },
+ {
+  "start": 203.96,
+  "duration": 6.24,
+  "text": "number. The real figure isn't 35 times"
+ },
+ {
+  "start": 206.84,
+  "duration": 5.92,
+  "text": "at all. It's 50x. 50 times more energy"
+ },
+ {
+  "start": 210.2,
+  "duration": 5.8,
+  "text": "efficient than previous generations for"
+ },
+ {
+  "start": 212.76,
+  "duration": 4.76,
+  "text": "AI inference workloads at scale. Now, I"
+ },
+ {
+  "start": 216.0,
+  "duration": 3.96,
+  "text": "do want to be careful here because those"
+ },
+ {
+  "start": 217.52,
+  "duration": 5.84,
+  "text": "numbers need context. The 50x figure"
+ },
+ {
+  "start": 219.96,
+  "duration": 5.68,
+  "text": "applies to specific AI inference,"
+ },
+ {
+  "start": 223.36,
+  "duration": 4.8,
+  "text": "generating text, running agents, and"
+ },
+ {
+  "start": 225.64,
+  "duration": 4.76,
+  "text": "doing predictions, not for every type of"
+ },
+ {
+  "start": 228.16,
+  "duration": 4.36,
+  "text": "GPU workload. If you're doing scientific"
+ },
+ {
+  "start": 230.4,
+  "duration": 3.96,
+  "text": "computing, Hopper might still have"
+ },
+ {
+  "start": 232.52,
+  "duration": 4.2,
+  "text": "advantages. The big gains are"
+ },
+ {
+  "start": 234.36,
+  "duration": 6.16,
+  "text": "concentrated in low-precision inference"
+ },
+ {
+  "start": 236.72,
+  "duration": 5.52,
+  "text": "on transformer and mixture of experts,"
+ },
+ {
+  "start": 240.52,
+  "duration": 4.0,
+  "text": "which happens to be exactly what"
+ },
+ {
+  "start": 242.24,
+  "duration": 5.44,
+  "text": "everyone is building right now. But,"
+ },
+ {
+  "start": 244.52,
+  "duration": 5.0,
+  "text": "even with all that context, 50x is not a"
+ },
+ {
+  "start": 247.68,
+  "duration": 3.76,
+  "text": "number you get just from making better"
+ },
+ {
+  "start": 249.52,
+  "duration": 4.12,
+  "text": "transistors. That's the point Jensen"
+ },
+ {
+  "start": 251.44,
+  "duration": 4.16,
+  "text": "keeps coming back to. Moore's law, the"
+ },
+ {
+  "start": 253.64,
+  "duration": 4.36,
+  "text": "idea that transistor density roughly"
+ },
+ {
+  "start": 255.6,
+  "duration": 4.0,
+  "text": "doubles every couple of years, has been"
+ },
+ {
+  "start": 258.0,
+  "duration": 3.88,
+  "text": "the bedrock assumption of the"
+ },
+ {
+  "start": 259.6,
+  "duration": 4.72,
+  "text": "semiconductor industry for decades. It's"
+ },
+ {
+  "start": 261.88,
+  "duration": 4.32,
+  "text": "the engine that lets software get faster"
+ },
+ {
+  "start": 264.32,
+  "duration": 4.36,
+  "text": "without the software itself having to"
+ },
+ {
+  "start": 266.2,
+  "duration": 4.96,
+  "text": "change. You just waited, and next year's"
+ },
+ {
+  "start": 268.68,
+  "duration": 5.16,
+  "text": "chip was better. That era isn't exactly"
+ },
+ {
+  "start": 271.16,
+  "duration": 4.6,
+  "text": "over, but it's slowing. Transistors are"
+ },
+ {
+  "start": 273.84,
+  "duration": 4.24,
+  "text": "getting harder to shrink. The old"
+ },
+ {
+  "start": 275.76,
+  "duration": 5.32,
+  "text": "playbook doesn't scale the way it used"
+ },
+ {
+  "start": 278.08,
+  "duration": 4.76,
+  "text": "to. So, how do you get to 50x? You can't"
+ },
+ {
+  "start": 281.08,
+  "duration": 3.76,
+  "text": "just wait for better lithography, the"
+ },
+ {
+  "start": 282.84,
+  "duration": 3.8,
+  "text": "method used to make the chips. You have"
+ },
+ {
+  "start": 284.84,
+  "duration": 4.0,
+  "text": "to do something different. What Jensen"
+ },
+ {
+  "start": 286.64,
+  "duration": 4.88,
+  "text": "describes is essentially a whole stack"
+ },
+ {
+  "start": 288.84,
+  "duration": 4.64,
+  "text": "redesign, not just the GPU itself, but"
+ },
+ {
+  "start": 291.52,
+  "duration": 4.68,
+  "text": "the way computation moves through an"
+ },
+ {
+  "start": 293.48,
+  "duration": 4.96,
+  "text": "entire system across processors, across"
+ },
+ {
+  "start": 296.2,
+  "duration": 4.52,
+  "text": "memory, across the network fabric"
+ },
+ {
+  "start": 298.44,
+  "duration": 4.28,
+  "text": "connecting machines together. Jensen's"
+ },
+ {
+  "start": 300.72,
+  "duration": 4.52,
+  "text": "talking about something called mixture"
+ },
+ {
+  "start": 302.72,
+  "duration": 4.84,
+  "text": "of experts, or MoE, which is a way of"
+ },
+ {
+  "start": 305.24,
+  "duration": 4.76,
+  "text": "designing AI models so that not every"
+ },
+ {
+  "start": 307.56,
+  "duration": 4.84,
+  "text": "part of the network activates for every"
+ },
+ {
+  "start": 310.0,
+  "duration": 4.6,
+  "text": "input. Instead of one giant model doing"
+ },
+ {
+  "start": 312.4,
+  "duration": 4.96,
+  "text": "everything, you have specialized"
+ },
+ {
+  "start": 314.6,
+  "duration": 5.68,
+  "text": "subnetworks, known as experts, and the"
+ },
+ {
+  "start": 317.36,
+  "duration": 5.56,
+  "text": "system routes each input to the relevant"
+ },
+ {
+  "start": 320.28,
+  "duration": 4.4,
+  "text": "expert. That architectural shift alone"
+ },
+ {
+  "start": 322.92,
+  "duration": 4.96,
+  "text": "changes how much compute you actually"
+ },
+ {
+  "start": 324.68,
+  "duration": 5.88,
+  "text": "need to run a given task. But MoE,"
+ },
+ {
+  "start": 327.88,
+  "duration": 5.72,
+  "text": "mixture of experts, only gets you so far"
+ },
+ {
+  "start": 330.56,
+  "duration": 4.76,
+  "text": "on its own. The gain from MoE depends on"
+ },
+ {
+  "start": 333.6,
+  "duration": 3.56,
+  "text": "whether your hardware can efficiently"
+ },
+ {
+  "start": 335.32,
+  "duration": 3.76,
+  "text": "handle the routing, the dynamic"
+ },
+ {
+  "start": 337.16,
+  "duration": 4.24,
+  "text": "dispatching of data to different parts"
+ },
+ {
+  "start": 339.08,
+  "duration": 4.56,
+  "text": "of the model, and that's where things"
+ },
+ {
+  "start": 341.4,
+  "duration": 4.96,
+  "text": "get interesting. Nvidia didn't just"
+ },
+ {
+  "start": 343.64,
+  "duration": 4.4,
+  "text": "design Blackwell to handle MoE better."
+ },
+ {
+  "start": 346.36,
+  "duration": 3.56,
+  "text": "They co-designed the chip, the"
+ },
+ {
+  "start": 348.04,
+  "duration": 4.32,
+  "text": "interconnect, the networking, and the"
+ },
+ {
+  "start": 349.92,
+  "duration": 4.96,
+  "text": "software libraries all at the same time,"
+ },
+ {
+  "start": 352.36,
+  "duration": 4.64,
+  "text": "specifically to exploit that workload"
+ },
+ {
+  "start": 354.88,
+  "duration": 4.32,
+  "text": "pattern. Jensen describes being able to"
+ },
+ {
+  "start": 357.0,
+  "duration": 5.12,
+  "text": "offload computation into the fabric"
+ },
+ {
+  "start": 359.2,
+  "duration": 4.92,
+  "text": "itself, into NVLink and Spectrum-X,"
+ },
+ {
+  "start": 362.12,
+  "duration": 5.0,
+  "text": "which are the high-speed interconnects"
+ },
+ {
+  "start": 364.12,
+  "duration": 4.52,
+  "text": "that tie GPUs together inside a cluster."
+ },
+ {
+  "start": 367.12,
+  "duration": 4.4,
+  "text": "Some of the work that would normally"
+ },
+ {
+  "start": 368.64,
+  "duration": 5.36,
+  "text": "happen on a GPU now happens in the wires"
+ },
+ {
+  "start": 371.52,
+  "duration": 4.56,
+  "text": "connecting the GPUs. The intuition of"
+ },
+ {
+  "start": 374.0,
+  "duration": 4.08,
+  "text": "most people when they think about a GPU"
+ },
+ {
+  "start": 376.08,
+  "duration": 4.32,
+  "text": "cluster is that you have a bunch of"
+ },
+ {
+  "start": 378.08,
+  "duration": 4.68,
+  "text": "chips doing math, and then a network"
+ },
+ {
+  "start": 380.4,
+  "duration": 5.24,
+  "text": "shuffling data between them. The network"
+ },
+ {
+  "start": 382.76,
+  "duration": 4.64,
+  "text": "is passive. It moves things. It doesn't"
+ },
+ {
+  "start": 385.64,
+  "duration": 3.96,
+  "text": "think. What Jensen is describing is a"
+ },
+ {
+  "start": 387.4,
+  "duration": 4.4,
+  "text": "world where that line between compute"
+ },
+ {
+  "start": 389.6,
+  "duration": 4.48,
+  "text": "and network is getting blurry, where the"
+ },
+ {
+  "start": 391.8,
+  "duration": 4.28,
+  "text": "interconnect itself is part of the"
+ },
+ {
+  "start": 394.08,
+  "duration": 3.68,
+  "text": "compute budget. That's not something you"
+ },
+ {
+  "start": 396.08,
+  "duration": 3.68,
+  "text": "can build quickly. That's years of"
+ },
+ {
+  "start": 397.76,
+  "duration": 4.08,
+  "text": "co-design between hardware teams,"
+ },
+ {
+  "start": 399.76,
+  "duration": 4.04,
+  "text": "networking teams, software teams, and"
+ },
+ {
+  "start": 401.84,
+  "duration": 3.8,
+  "text": "the people writing the actual AI"
+ },
+ {
+  "start": 403.8,
+  "duration": 4.2,
+  "text": "libraries. You can't just drop in a"
+ },
+ {
+  "start": 405.64,
+  "duration": 5.2,
+  "text": "better chip and get there. The whole"
+ },
+ {
+  "start": 408.0,
+  "duration": 5.72,
+  "text": "stack has to evolve together, which"
+ },
+ {
+  "start": 410.84,
+  "duration": 4.76,
+  "text": "brings us to CUDA. Okay, so here's the"
+ },
+ {
+  "start": 413.72,
+  "duration": 4.52,
+  "text": "thing about CUDA that I think gets"
+ },
+ {
+  "start": 415.6,
+  "duration": 4.48,
+  "text": "misunderstood in most takes on this."
+ },
+ {
+  "start": 418.24,
+  "duration": 4.36,
+  "text": "People tend to describe it as a"
+ },
+ {
+  "start": 420.08,
+  "duration": 5.64,
+  "text": "programming language. For example, if"
+ },
+ {
+  "start": 422.6,
+  "duration": 5.12,
+  "text": "you write your code in CUDA C++, it runs"
+ },
+ {
+  "start": 425.72,
+  "duration": 4.04,
+  "text": "on Nvidia's GPUs, and that's why people"
+ },
+ {
+  "start": 427.72,
+  "duration": 5.0,
+  "text": "don't want to switch because rewriting"
+ },
+ {
+  "start": 429.76,
+  "duration": 4.96,
+  "text": "code is painful. It's true, but it's a"
+ },
+ {
+  "start": 432.72,
+  "duration": 5.0,
+  "text": "pretty shallow version of the story."
+ },
+ {
+  "start": 434.72,
+  "duration": 5.24,
+  "text": "CUDA is closer to a platform. It's a"
+ },
+ {
+  "start": 437.72,
+  "duration": 4.32,
+  "text": "thing that lets every layer of Nvidia's"
+ },
+ {
+  "start": 439.96,
+  "duration": 4.44,
+  "text": "stack talk to each other layer. When"
+ },
+ {
+  "start": 442.04,
+  "duration": 5.2,
+  "text": "Nvidia makes a change at the hardware"
+ },
+ {
+  "start": 444.4,
+  "duration": 5.12,
+  "text": "level, say a new type of tensor core in"
+ },
+ {
+  "start": 447.24,
+  "duration": 4.56,
+  "text": "Blackwell, they can expose that through"
+ },
+ {
+  "start": 449.52,
+  "duration": 4.12,
+  "text": "CUDA. And because libraries are already"
+ },
+ {
+  "start": 451.8,
+  "duration": 3.68,
+  "text": "built on CUDA, those libraries"
+ },
+ {
+  "start": 453.64,
+  "duration": 3.68,
+  "text": "immediately get access to the new"
+ },
+ {
+  "start": 455.48,
+  "duration": 4.2,
+  "text": "hardware capability. The framework"
+ },
+ {
+  "start": 457.32,
+  "duration": 4.48,
+  "text": "developers, TensorFlow for example,"
+ },
+ {
+  "start": 459.68,
+  "duration": 4.28,
+  "text": "don't have to do anything. Nvidia"
+ },
+ {
+  "start": 461.8,
+  "duration": 4.4,
+  "text": "handles the mapping from, \"Here's a"
+ },
+ {
+  "start": 463.96,
+  "duration": 4.24,
+  "text": "matrix multiplication,\" down to, \"Here's"
+ },
+ {
+  "start": 466.2,
+  "duration": 4.6,
+  "text": "exactly how to run that on this new"
+ },
+ {
+  "start": 468.2,
+  "duration": 5.36,
+  "text": "hardware.\" That chain from model level"
+ },
+ {
+  "start": 470.8,
+  "duration": 5.48,
+  "text": "code all the way down to the silicon is"
+ },
+ {
+  "start": 473.56,
+  "duration": 4.96,
+  "text": "what makes the 50x improvement possible"
+ },
+ {
+  "start": 476.28,
+  "duration": 4.12,
+  "text": "because if you couldn't express a new"
+ },
+ {
+  "start": 478.52,
+  "duration": 3.84,
+  "text": "algorithm across the full stack"
+ },
+ {
+  "start": 480.4,
+  "duration": 3.96,
+  "text": "simultaneously, you couldn't capture the"
+ },
+ {
+  "start": 482.36,
+  "duration": 3.88,
+  "text": "full gain. You'd get the hardware"
+ },
+ {
+  "start": 484.36,
+  "duration": 4.24,
+  "text": "benefit, but leave half the software"
+ },
+ {
+  "start": 486.24,
+  "duration": 4.88,
+  "text": "improvement on the table. Jensen puts it"
+ },
+ {
+  "start": 488.6,
+  "duration": 4.92,
+  "text": "bluntly. Without CUDA, he wouldn't know"
+ },
+ {
+  "start": 491.12,
+  "duration": 4.56,
+  "text": "where to start. What Jensen is really"
+ },
+ {
+  "start": 493.52,
+  "duration": 4.88,
+  "text": "describing here is the payoff of owning"
+ },
+ {
+  "start": 495.68,
+  "duration": 5.08,
+  "text": "the platform where the work lands first."
+ },
+ {
+  "start": 498.4,
+  "duration": 4.68,
+  "text": "Every new researcher, every new tool,"
+ },
+ {
+  "start": 500.76,
+  "duration": 4.64,
+  "text": "every new framework, they build on CUDA"
+ },
+ {
+  "start": 503.08,
+  "duration": 4.28,
+  "text": "because that's where the audience of"
+ },
+ {
+  "start": 505.4,
+  "duration": 4.4,
+  "text": "other builders already is. The same"
+ },
+ {
+  "start": 507.36,
+  "duration": 4.12,
+  "text": "dynamic is quietly happening on YouTube"
+ },
+ {
+  "start": 509.8,
+  "duration": 3.64,
+  "text": "for businesses right now. It's where"
+ },
+ {
+  "start": 511.48,
+  "duration": 4.2,
+  "text": "buyers go to their people before they"
+ },
+ {
+  "start": 513.44,
+  "duration": 3.96,
+  "text": "ever book a call. And the companies that"
+ },
+ {
+  "start": 515.68,
+  "duration": 4.0,
+  "text": "show up there with consistent,"
+ },
+ {
+  "start": 517.4,
+  "duration": 4.72,
+  "text": "informative content are compounding"
+ },
+ {
+  "start": 519.68,
+  "duration": 4.8,
+  "text": "trust while their competitors are still"
+ },
+ {
+  "start": 522.12,
+  "duration": 3.48,
+  "text": "cold emailing. If that's an angle you've"
+ },
+ {
+  "start": 524.48,
+  "duration": 3.4,
+  "text": "been thinking about for your own"
+ },
+ {
+  "start": 525.6,
+  "duration": 4.6,
+  "text": "business, the link in the description is"
+ },
+ {
+  "start": 527.88,
+  "duration": 4.84,
+  "text": "where we want to handle it. My team at"
+ },
+ {
+  "start": 530.2,
+  "duration": 4.72,
+  "text": "DC Social Media builds and runs the"
+ },
+ {
+  "start": 532.72,
+  "duration": 3.76,
+  "text": "entire YouTube channel for founders and"
+ },
+ {
+  "start": 534.92,
+  "duration": 3.56,
+  "text": "operators and people that are running"
+ },
+ {
+  "start": 536.48,
+  "duration": 4.36,
+  "text": "businesses who don't have the time to"
+ },
+ {
+  "start": 538.48,
+  "duration": 4.12,
+  "text": "become a creator on top of the job they"
+ },
+ {
+  "start": 540.84,
+  "duration": 3.24,
+  "text": "already have. It's worth a look if you"
+ },
+ {
+  "start": 542.6,
+  "duration": 3.92,
+  "text": "want to understand what that actually"
+ },
+ {
+  "start": 544.08,
+  "duration": 4.52,
+  "text": "looks like in practice. Now, back to"
+ },
+ {
+  "start": 546.52,
+  "duration": 4.16,
+  "text": "Jensen, Nvidia, and all that jazz."
+ },
+ {
+  "start": 548.6,
+  "duration": 4.92,
+  "text": "Here's where the real tension in this"
+ },
+ {
+  "start": 550.68,
+  "duration": 4.76,
+  "text": "conversation is because Dorkish pushes"
+ },
+ {
+  "start": 553.52,
+  "duration": 4.2,
+  "text": "in a way that I think is generally"
+ },
+ {
+  "start": 555.44,
+  "duration": 4.08,
+  "text": "sharp. The counterargument goes like"
+ },
+ {
+  "start": 557.72,
+  "duration": 4.28,
+  "text": "this. The customers who have the most"
+ },
+ {
+  "start": 559.52,
+  "duration": 4.16,
+  "text": "leverage over Nvidia, the hyperscalers,"
+ },
+ {
+  "start": 562.0,
+  "duration": 4.04,
+  "text": "the Frontier Labs, are exactly the"
+ },
+ {
+  "start": 563.68,
+  "duration": 5.2,
+  "text": "customers who are least dependent on"
+ },
+ {
+  "start": 566.04,
+  "duration": 5.2,
+  "text": "CUDA. Google has TPUs, their own custom"
+ },
+ {
+  "start": 568.88,
+  "duration": 5.08,
+  "text": "AI chips, and not just as a backup"
+ },
+ {
+  "start": 571.24,
+  "duration": 4.48,
+  "text": "option. Anthropic has reportedly used a"
+ },
+ {
+  "start": 573.96,
+  "duration": 3.84,
+  "text": "million of them. Google's internal"
+ },
+ {
+  "start": 575.72,
+  "duration": 4.2,
+  "text": "workloads are increasingly run on their"
+ },
+ {
+  "start": 577.8,
+  "duration": 4.12,
+  "text": "own software stacks, not Nvidia's."
+ },
+ {
+  "start": 579.92,
+  "duration": 3.64,
+  "text": "They're not writing CUDA kernels. They"
+ },
+ {
+  "start": 581.92,
+  "duration": 4.28,
+  "text": "don't need to. They build their own"
+ },
+ {
+  "start": 583.56,
+  "duration": 4.12,
+  "text": "thing from the ground up. Meta is taking"
+ },
+ {
+  "start": 586.2,
+  "duration": 3.84,
+  "text": "a different approach. They're using"
+ },
+ {
+  "start": 587.68,
+  "duration": 5.04,
+  "text": "tools that let them write kernels that"
+ },
+ {
+  "start": 590.04,
+  "duration": 4.72,
+  "text": "aren't locked to Nvidia chips. So, if"
+ },
+ {
+  "start": 592.72,
+  "duration": 5.32,
+  "text": "they ever want to switch hardware, they"
+ },
+ {
+  "start": 594.76,
+  "duration": 6.04,
+  "text": "can. And OpenAI, which is about Nvidia"
+ },
+ {
+  "start": 598.04,
+  "duration": 5.52,
+  "text": "dependent as a frontier lab gets, is"
+ },
+ {
+  "start": 600.8,
+  "duration": 5.04,
+  "text": "still investing in Triton, a tool that"
+ },
+ {
+  "start": 603.56,
+  "duration": 4.6,
+  "text": "gives you that low-level control over"
+ },
+ {
+  "start": 605.84,
+  "duration": 4.28,
+  "text": "how the chip does the maths without"
+ },
+ {
+  "start": 608.16,
+  "duration": 3.96,
+  "text": "forcing you to write it in Nvidia's"
+ },
+ {
+  "start": 610.12,
+  "duration": 3.64,
+  "text": "language. So, you have the situation"
+ },
+ {
+  "start": 612.12,
+  "duration": 3.52,
+  "text": "where the biggest spenders on Nvidia's"
+ },
+ {
+  "start": 613.76,
+  "duration": 3.6,
+  "text": "hardware are also the people who have"
+ },
+ {
+  "start": 615.64,
+  "duration": 4.04,
+  "text": "done the most work to reduce their"
+ },
+ {
+  "start": 617.36,
+  "duration": 4.68,
+  "text": "dependency on Nvidia's software"
+ },
+ {
+  "start": 619.68,
+  "duration": 4.2,
+  "text": "ecosystem. I'll give that argument real"
+ },
+ {
+  "start": 622.04,
+  "duration": 4.64,
+  "text": "credit because I think it's largely"
+ },
+ {
+  "start": 623.88,
+  "duration": 4.04,
+  "text": "accurate. Hyperscalers are not stuck."
+ },
+ {
+  "start": 626.68,
+  "duration": 3.16,
+  "text": "They're not going to wake up one day and"
+ },
+ {
+  "start": 627.92,
+  "duration": 3.92,
+  "text": "realize they can't move off Nvidia"
+ },
+ {
+  "start": 629.84,
+  "duration": 3.88,
+  "text": "because they forgot to invest in"
+ },
+ {
+  "start": 631.84,
+  "duration": 3.72,
+  "text": "portability. They've been investing in"
+ },
+ {
+  "start": 633.72,
+  "duration": 3.76,
+  "text": "portability for years. The switching"
+ },
+ {
+  "start": 635.56,
+  "duration": 3.56,
+  "text": "cost for them is not we'd have to"
+ },
+ {
+  "start": 637.48,
+  "duration": 3.36,
+  "text": "rewrite everything from scratch. It's"
+ },
+ {
+  "start": 639.12,
+  "duration": 3.76,
+  "text": "more like we'd have to absorb a"
+ },
+ {
+  "start": 640.84,
+  "duration": 4.2,
+  "text": "significant engineering cost and"
+ },
+ {
+  "start": 642.88,
+  "duration": 4.32,
+  "text": "performance hit over some number of"
+ },
+ {
+  "start": 645.04,
+  "duration": 4.32,
+  "text": "quarters. That's a real cost, but it's"
+ },
+ {
+  "start": 647.2,
+  "duration": 4.6,
+  "text": "not a permanent lock-in the way CUDA"
+ },
+ {
+  "start": 649.36,
+  "duration": 5.68,
+  "text": "looks when you're a research lab running"
+ },
+ {
+  "start": 651.8,
+  "duration": 6.16,
+  "text": "on academic compute budgets. So, does"
+ },
+ {
+  "start": 655.04,
+  "duration": 4.44,
+  "text": "that mean CUDA doesn't matter? No. I"
+ },
+ {
+  "start": 657.96,
+  "duration": 2.84,
+  "text": "think Jensen's answer points to"
+ },
+ {
+  "start": 659.48,
+  "duration": 4.04,
+  "text": "something that's actually more"
+ },
+ {
+  "start": 660.8,
+  "duration": 4.76,
+  "text": "defensible than the standard CUDA moat"
+ },
+ {
+  "start": 663.52,
+  "duration": 4.6,
+  "text": "story. His argument isn't really that"
+ },
+ {
+  "start": 665.56,
+  "duration": 4.279,
+  "text": "hyperscalers can't replicate CUDA. He's"
+ },
+ {
+  "start": 668.12,
+  "duration": 4.16,
+  "text": "more subtle than that. He's saying,"
+ },
+ {
+  "start": 669.839,
+  "duration": 4.321,
+  "text": "\"Look, even the tools people think are"
+ },
+ {
+  "start": 672.28,
+  "duration": 4.12,
+  "text": "alternatives, they're still built on top"
+ },
+ {
+  "start": 674.16,
+  "duration": 4.36,
+  "text": "of Nvidia's stuff underneath. The entire"
+ },
+ {
+  "start": 676.4,
+  "duration": 3.96,
+  "text": "ecosystem for training AI models, all"
+ },
+ {
+  "start": 678.52,
+  "duration": 4.16,
+  "text": "the new tools for fine-tuning, the"
+ },
+ {
+  "start": 680.36,
+  "duration": 4.28,
+  "text": "teaching models to reason better, for"
+ },
+ {
+  "start": 682.68,
+  "duration": 4.64,
+  "text": "reinforcing good outputs, the whole"
+ },
+ {
+  "start": 684.64,
+  "duration": 5.4,
+  "text": "world is exploding right now, and it's"
+ },
+ {
+  "start": 687.32,
+  "duration": 4.96,
+  "text": "exploding on CUDA. Every new framework,"
+ },
+ {
+  "start": 690.04,
+  "duration": 4.12,
+  "text": "every experiment, every research paper"
+ },
+ {
+  "start": 692.28,
+  "duration": 4.559,
+  "text": "that gets turned into a tool other"
+ },
+ {
+  "start": 694.16,
+  "duration": 4.04,
+  "text": "people can use, it lands on CUDA first."
+ },
+ {
+  "start": 696.839,
+  "duration": 3.641,
+  "text": "So, the question isn't whether"
+ },
+ {
+  "start": 698.2,
+  "duration": 4.2,
+  "text": "hyperscalers can rebuild all of that"
+ },
+ {
+  "start": 700.48,
+  "duration": 4.44,
+  "text": "from scratch. They probably can, given"
+ },
+ {
+  "start": 702.4,
+  "duration": 4.64,
+  "text": "enough time for specific use cases. The"
+ },
+ {
+  "start": 704.92,
+  "duration": 3.44,
+  "text": "real question is whether it's smart to"
+ },
+ {
+  "start": 707.04,
+  "duration": 3.32,
+  "text": "because when you're building on top of a"
+ },
+ {
+  "start": 708.36,
+  "duration": 4.4,
+  "text": "massive software stack and something"
+ },
+ {
+  "start": 710.36,
+  "duration": 4.88,
+  "text": "breaks, you want to know the problem is"
+ },
+ {
+  "start": 712.76,
+  "duration": 4.68,
+  "text": "in your code, not buried somewhere in"
+ },
+ {
+  "start": 715.24,
+  "duration": 3.8,
+  "text": "thousands of layers underneath you that"
+ },
+ {
+  "start": 717.44,
+  "duration": 3.12,
+  "text": "you barely understand because you just"
+ },
+ {
+  "start": 719.04,
+  "duration": 3.88,
+  "text": "rebuild them from [snorts] scratch."
+ },
+ {
+  "start": 720.56,
+  "duration": 5.0,
+  "text": "That's a very specific argument. It's an"
+ },
+ {
+  "start": 722.92,
+  "duration": 5.24,
+  "text": "argument about debugging, about trust,"
+ },
+ {
+  "start": 725.56,
+  "duration": 4.0,
+  "text": "about the cost of uncertainty at scale."
+ },
+ {
+  "start": 728.16,
+  "duration": 3.679,
+  "text": "When you're running a billion-dollar"
+ },
+ {
+  "start": 729.56,
+  "duration": 4.64,
+  "text": "compute budget and you hit a performance"
+ },
+ {
+  "start": 731.839,
+  "duration": 4.521,
+  "text": "aggression or a mysterious numerical"
+ },
+ {
+  "start": 734.2,
+  "duration": 4.92,
+  "text": "number, you want the stack under you to"
+ },
+ {
+  "start": 736.36,
+  "duration": 5.16,
+  "text": "be one that 10,000 engineers have"
+ },
+ {
+  "start": 739.12,
+  "duration": 4.92,
+  "text": "already debugged. CUDA has that. The"
+ },
+ {
+  "start": 741.52,
+  "duration": 4.44,
+  "text": "alternatives, even the good ones, don't"
+ },
+ {
+  "start": 744.04,
+  "duration": 4.24,
+  "text": "yet. Google is building their own"
+ },
+ {
+  "start": 745.96,
+  "duration": 4.76,
+  "text": "alternatives. They've got tools that let"
+ },
+ {
+  "start": 748.28,
+  "duration": 4.4,
+  "text": "engineers write custom programs for"
+ },
+ {
+  "start": 750.72,
+  "duration": 3.92,
+  "text": "their TPU chips, and they're working on"
+ },
+ {
+  "start": 752.68,
+  "duration": 5.04,
+  "text": "making it easier for the wider AI"
+ },
+ {
+  "start": 754.64,
+  "duration": 5.68,
+  "text": "community to use TPUs, too. These are"
+ },
+ {
+  "start": 757.72,
+  "duration": 4.32,
+  "text": "serious efforts by serious engineers."
+ },
+ {
+  "start": 760.32,
+  "duration": 3.76,
+  "text": "I'm not dismissing them at all, but"
+ },
+ {
+  "start": 762.04,
+  "duration": 4.56,
+  "text": "maturity takes time, and in a field that"
+ },
+ {
+  "start": 764.08,
+  "duration": 4.96,
+  "text": "moves as fast as AI is moving now, what"
+ },
+ {
+  "start": 766.6,
+  "duration": 4.56,
+  "text": "catches up in two years is not the same"
+ },
+ {
+  "start": 769.04,
+  "duration": 4.4,
+  "text": "as where they're right now. And that"
+ },
+ {
+  "start": 771.16,
+  "duration": 4.28,
+  "text": "gap, even if it's closing, matters a lot"
+ },
+ {
+  "start": 773.44,
+  "duration": 3.88,
+  "text": "right now because all the new training"
+ },
+ {
+  "start": 775.44,
+  "duration": 3.76,
+  "text": "tools Jensen's talking about, the ones"
+ },
+ {
+  "start": 777.32,
+  "duration": 4.64,
+  "text": "being built for teaching AI models to"
+ },
+ {
+  "start": 779.2,
+  "duration": 5.16,
+  "text": "reason and think step by step, those are"
+ },
+ {
+  "start": 781.96,
+  "duration": 4.4,
+  "text": "being developed as we speak. The teams"
+ },
+ {
+  "start": 784.36,
+  "duration": 4.6,
+  "text": "building them are making decisions right"
+ },
+ {
+  "start": 786.36,
+  "duration": 4.6,
+  "text": "now about what chips to build for, what"
+ },
+ {
+  "start": 788.96,
+  "duration": 3.4,
+  "text": "software to depend on, what to optimize"
+ },
+ {
+  "start": 790.96,
+  "duration": 3.64,
+  "text": "around, and they're making those"
+ },
+ {
+  "start": 792.36,
+  "duration": 4.8,
+  "text": "decisions in a world where CUDA is the"
+ },
+ {
+  "start": 794.6,
+  "duration": 4.96,
+  "text": "default and everything else means extra"
+ },
+ {
+  "start": 797.16,
+  "duration": 4.64,
+  "text": "work. So, the actual moat isn't nobody"
+ },
+ {
+  "start": 799.56,
+  "duration": 4.6,
+  "text": "can leave. The moat is nobody smart"
+ },
+ {
+  "start": 801.8,
+  "duration": 4.72,
+  "text": "would build on anything else first given"
+ },
+ {
+  "start": 804.16,
+  "duration": 5.32,
+  "text": "the current ecosystem. And in a world"
+ },
+ {
+  "start": 806.52,
+  "duration": 5.64,
+  "text": "where the frontier is moving this fast,"
+ },
+ {
+  "start": 809.48,
+  "duration": 5.08,
+  "text": "first really matters. Jensen answers the"
+ },
+ {
+  "start": 812.16,
+  "duration": 4.4,
+  "text": "CUDA question pretty cleanly. He defends"
+ },
+ {
+  "start": 814.56,
+  "duration": 4.16,
+  "text": "the ecosystem, talks about trust and"
+ },
+ {
+  "start": 816.56,
+  "duration": 3.84,
+  "text": "maturity, lists the frameworks. It's a"
+ },
+ {
+  "start": 818.72,
+  "duration": 4.36,
+  "text": "good answer. It's a solid answer. But"
+ },
+ {
+  "start": 820.4,
+  "duration": 4.56,
+  "text": "the 50x efficiency number kind of slips"
+ },
+ {
+  "start": 823.08,
+  "duration": 4.6,
+  "text": "past in the conversation without getting"
+ },
+ {
+  "start": 824.96,
+  "duration": 4.92,
+  "text": "the examination it deserves because that"
+ },
+ {
+  "start": 827.68,
+  "duration": 4.0,
+  "text": "number isn't just impressive. It's the"
+ },
+ {
+  "start": 829.88,
+  "duration": 4.12,
+  "text": "kind of number that, if it holds up"
+ },
+ {
+  "start": 831.68,
+  "duration": 4.6,
+  "text": "across real-world deployments, changes"
+ },
+ {
+  "start": 834.0,
+  "duration": 4.0,
+  "text": "the economics of the whole industry."
+ },
+ {
+  "start": 836.28,
+  "duration": 3.52,
+  "text": "Right now, the cost of running AI"
+ },
+ {
+  "start": 838.0,
+  "duration": 3.839,
+  "text": "inference is one of the central"
+ },
+ {
+  "start": 839.8,
+  "duration": 4.72,
+  "text": "constraints of how AI products get"
+ },
+ {
+  "start": 841.839,
+  "duration": 4.721,
+  "text": "built. Every decision about model size,"
+ },
+ {
+  "start": 844.52,
+  "duration": 4.16,
+  "text": "about how often to call a model, about"
+ },
+ {
+  "start": 846.56,
+  "duration": 3.88,
+  "text": "whether to run something on device or in"
+ },
+ {
+  "start": 848.68,
+  "duration": 4.04,
+  "text": "the cloud, those decisions are"
+ },
+ {
+  "start": 850.44,
+  "duration": 5.0,
+  "text": "downstream of inference cost. If you"
+ },
+ {
+  "start": 852.72,
+  "duration": 5.84,
+  "text": "make inference 50 times cheaper per watt"
+ },
+ {
+  "start": 855.44,
+  "duration": 4.96,
+  "text": "at scale, you change those decisions."
+ },
+ {
+  "start": 858.56,
+  "duration": 3.84,
+  "text": "Now, most of you watching aren't"
+ },
+ {
+  "start": 860.4,
+  "duration": 4.16,
+  "text": "subscribed, which is fine, but if you"
+ },
+ {
+  "start": 862.4,
+  "duration": 4.12,
+  "text": "want more breakdowns like this one where"
+ },
+ {
+  "start": 864.56,
+  "duration": 4.2,
+  "text": "we actually sit with the numbers instead"
+ },
+ {
+  "start": 866.52,
+  "duration": 3.88,
+  "text": "of skimming the headline, subscribing is"
+ },
+ {
+  "start": 868.76,
+  "duration": 4.52,
+  "text": "the easiest way to make sure the next"
+ },
+ {
+  "start": 870.4,
+  "duration": 5.16,
+  "text": "one shows up. It genuinely helps me keep"
+ },
+ {
+  "start": 873.28,
+  "duration": 4.44,
+  "text": "making these shows. Now, these"
+ },
+ {
+  "start": 875.56,
+  "duration": 4.08,
+  "text": "efficiency gains are biggest when you're"
+ },
+ {
+  "start": 877.72,
+  "duration": 4.2,
+  "text": "running the largest models on Nvidia's"
+ },
+ {
+  "start": 879.64,
+  "duration": 3.88,
+  "text": "most powerful systems. We're talking the"
+ },
+ {
+  "start": 881.92,
+  "duration": 3.4,
+  "text": "full rack that costs millions of"
+ },
+ {
+  "start": 883.52,
+  "duration": 3.84,
+  "text": "dollars. If you're a startup renting a"
+ },
+ {
+  "start": 885.32,
+  "duration": 4.0,
+  "text": "few GPUs from the cloud, you're not"
+ },
+ {
+  "start": 887.36,
+  "duration": 3.88,
+  "text": "going to feel this the same way. But for"
+ },
+ {
+  "start": 889.32,
+  "duration": 3.92,
+  "text": "the big guys, the Googles, the Metas,"
+ },
+ {
+  "start": 891.24,
+  "duration": 3.56,
+  "text": "the companies training and serving the"
+ },
+ {
+  "start": 893.24,
+  "duration": 4.48,
+  "text": "models that hundreds of millions of"
+ },
+ {
+  "start": 894.8,
+  "duration": 5.24,
+  "text": "people use every day, this is a massive"
+ },
+ {
+  "start": 897.72,
+  "duration": 4.08,
+  "text": "deal. If inference gets 50 times"
+ },
+ {
+  "start": 900.04,
+  "duration": 4.36,
+  "text": "cheaper, the thing that gets expensive"
+ },
+ {
+  "start": 901.8,
+  "duration": 4.72,
+  "text": "next is something else. Maybe it's the"
+ },
+ {
+  "start": 904.4,
+  "duration": 4.2,
+  "text": "cost of data. Maybe it's the cost of"
+ },
+ {
+  "start": 906.52,
+  "duration": 4.2,
+  "text": "human feedback for post-training. Maybe"
+ },
+ {
+  "start": 908.6,
+  "duration": 4.2,
+  "text": "it's the cost of inference on reasoning"
+ },
+ {
+  "start": 910.72,
+  "duration": 4.44,
+  "text": "models, which use much more compute per"
+ },
+ {
+  "start": 912.8,
+  "duration": 4.88,
+  "text": "query than standard models. Whatever the"
+ },
+ {
+  "start": 915.16,
+  "duration": 4.64,
+  "text": "next bottleneck is, Nvidia is already"
+ },
+ {
+  "start": 917.68,
+  "duration": 3.8,
+  "text": "thinking about how their stack can"
+ },
+ {
+  "start": 919.8,
+  "duration": 3.6,
+  "text": "address it because they've been"
+ },
+ {
+  "start": 921.48,
+  "duration": 3.64,
+  "text": "co-designing hardware and software"
+ },
+ {
+  "start": 923.4,
+  "duration": 4.28,
+  "text": "together long enough that they have a"
+ },
+ {
+  "start": 925.12,
+  "duration": 4.64,
+  "text": "head start on whatever comes next."
+ },
+ {
+  "start": 927.68,
+  "duration": 5.279,
+  "text": "That's what Jensen means when he calls"
+ },
+ {
+  "start": 929.76,
+  "duration": 4.6,
+  "text": "Nvidia an ecosystem co-design company."
+ },
+ {
+  "start": 932.959,
+  "duration": 3.561,
+  "text": "He's not just talking about the"
+ },
+ {
+  "start": 934.36,
+  "duration": 4.599,
+  "text": "generation of chips. He's describing an"
+ },
+ {
+  "start": 936.52,
+  "duration": 4.4,
+  "text": "organization capability, the ability to"
+ },
+ {
+  "start": 938.959,
+  "duration": 3.641,
+  "text": "change the processes, the systems, the"
+ },
+ {
+  "start": 940.92,
+  "duration": 4.44,
+  "text": "fabric, the libraries, and the"
+ },
+ {
+  "start": 942.6,
+  "duration": 5.4,
+  "text": "algorithms all at the same time in a"
+ },
+ {
+  "start": 945.36,
+  "duration": 5.2,
+  "text": "coordinated way. That's hard to copy."
+ },
+ {
+  "start": 948.0,
+  "duration": 4.44,
+  "text": "The history of technology is full of"
+ },
+ {
+  "start": 950.56,
+  "duration": 4.92,
+  "text": "entrenched platforms that looked"
+ },
+ {
+  "start": 952.44,
+  "duration": 5.399,
+  "text": "unassailable and then got displaced. IBM"
+ },
+ {
+  "start": 955.48,
+  "duration": 4.2,
+  "text": "mainframes and BlackBerry, for example."
+ },
+ {
+  "start": 957.839,
+  "duration": 4.561,
+  "text": "The cases where network effects and"
+ },
+ {
+  "start": 959.68,
+  "duration": 5.0,
+  "text": "ecosystem depth ended up being permanent"
+ },
+ {
+  "start": 962.4,
+  "duration": 3.88,
+  "text": "moats versus the cases where they just"
+ },
+ {
+  "start": 964.68,
+  "duration": 4.0,
+  "text": "delayed the inevitable. Those are"
+ },
+ {
+  "start": 966.28,
+  "duration": 4.52,
+  "text": "actually hard to distinguish in advance."
+ },
+ {
+  "start": 968.68,
+  "duration": 3.8,
+  "text": "The argument for Nvidia being replaced"
+ },
+ {
+  "start": 970.8,
+  "duration": 3.8,
+  "text": "goes something like this. Google's"
+ },
+ {
+  "start": 972.48,
+  "duration": 4.0,
+  "text": "custom chips are getting better fast."
+ },
+ {
+  "start": 974.6,
+  "duration": 3.64,
+  "text": "The tools for programming them are"
+ },
+ {
+  "start": 976.48,
+  "duration": 4.4,
+  "text": "maturing. Meta's building their own"
+ },
+ {
+  "start": 978.24,
+  "duration": 5.16,
+  "text": "silicon. Amazon AI chips aren't a joke"
+ },
+ {
+  "start": 980.88,
+  "duration": 4.32,
+  "text": "anymore. And as AI models settle into"
+ },
+ {
+  "start": 983.4,
+  "duration": 4.52,
+  "text": "more predictable patterns, the need for"
+ },
+ {
+  "start": 985.2,
+  "duration": 5.48,
+  "text": "CUDA's flexibility goes down while the"
+ },
+ {
+  "start": 987.92,
+  "duration": 4.76,
+  "text": "savings from using non-Nvidia hardware"
+ },
+ {
+  "start": 990.68,
+  "duration": 3.92,
+  "text": "goes up. That's a real scenario, and I"
+ },
+ {
+  "start": 992.68,
+  "duration": 3.32,
+  "text": "don't think it's an entirely impossible"
+ },
+ {
+  "start": 994.6,
+  "duration": 3.76,
+  "text": "one, but I think the more likely"
+ },
+ {
+  "start": 996.0,
+  "duration": 4.12,
+  "text": "scenario looks like this. The frontier"
+ },
+ {
+  "start": 998.36,
+  "duration": 3.719,
+  "text": "keeps moving fast enough that Nvidia's"
+ },
+ {
+  "start": 1000.12,
+  "duration": 4.16,
+  "text": "ability to instantly support new"
+ },
+ {
+  "start": 1002.079,
+  "duration": 4.561,
+  "text": "capabilities keeps mattering. The"
+ },
+ {
+  "start": 1004.28,
+  "duration": 4.4,
+  "text": "explosion in new training techniques"
+ },
+ {
+  "start": 1006.64,
+  "duration": 4.64,
+  "text": "Jensen's talking about keeps creating"
+ },
+ {
+  "start": 1008.68,
+  "duration": 4.92,
+  "text": "new kinds of work that benefits from"
+ },
+ {
+  "start": 1011.28,
+  "duration": 4.6,
+  "text": "CUDA's flexibility. And the broader"
+ },
+ {
+  "start": 1013.6,
+  "duration": 4.52,
+  "text": "ecosystem, the researchers, the tools,"
+ },
+ {
+  "start": 1015.88,
+  "duration": 4.04,
+  "text": "the papers, the startups, stays"
+ },
+ {
+  "start": 1018.12,
+  "duration": 3.839,
+  "text": "CUDA-first long enough that everything"
+ },
+ {
+  "start": 1019.92,
+  "duration": 4.159,
+  "text": "else remains a second choice for the"
+ },
+ {
+  "start": 1021.959,
+  "duration": 4.321,
+  "text": "work that matters most at the cutting"
+ },
+ {
+  "start": 1024.079,
+  "duration": 4.321,
+  "text": "edge. And that's not a prediction about"
+ },
+ {
+  "start": 1026.28,
+  "duration": 4.0,
+  "text": "whether CUDA is technically better. It's"
+ },
+ {
+  "start": 1028.4,
+  "duration": 4.52,
+  "text": "a prediction about momentum. In a"
+ },
+ {
+  "start": 1030.28,
+  "duration": 4.6,
+  "text": "slower-moving field, the alternatives"
+ },
+ {
+  "start": 1032.92,
+  "duration": 4.039,
+  "text": "would win because they're cheaper. But"
+ },
+ {
+  "start": 1034.88,
+  "duration": 4.199,
+  "text": "in a field moving as fast as AI is right"
+ },
+ {
+  "start": 1036.959,
+  "duration": 3.961,
+  "text": "now, the platform that has the most"
+ },
+ {
+  "start": 1039.079,
+  "duration": 4.801,
+  "text": "tools, the most trust, and the most"
+ },
+ {
+  "start": 1040.92,
+  "duration": 5.12,
+  "text": "people building on it tends to win even"
+ },
+ {
+  "start": 1043.88,
+  "duration": 4.12,
+  "text": "if it's not the perfect choice on paper."
+ },
+ {
+  "start": 1046.04,
+  "duration": 3.92,
+  "text": "So, the question isn't can these big"
+ },
+ {
+  "start": 1048.0,
+  "duration": 4.52,
+  "text": "companies move away from Nvidia? They"
+ },
+ {
+  "start": 1049.96,
+  "duration": 4.2,
+  "text": "clearly can, at least partly. Question"
+ },
+ {
+  "start": 1052.52,
+  "duration": 3.28,
+  "text": "is whether doing that actually makes"
+ },
+ {
+  "start": 1054.16,
+  "duration": 3.76,
+  "text": "them better at building the next"
+ },
+ {
+  "start": 1055.8,
+  "duration": 3.92,
+  "text": "breakthrough or just saves them money on"
+ },
+ {
+  "start": 1057.92,
+  "duration": 4.52,
+  "text": "the stuff they've already figured out."
+ },
+ {
+  "start": 1059.72,
+  "duration": 5.2,
+  "text": "Jensen thinks the answer is obvious. I"
+ },
+ {
+  "start": 1062.44,
+  "duration": 4.64,
+  "text": "think it's more open than he lets on,"
+ },
+ {
+  "start": 1064.92,
+  "duration": 4.32,
+  "text": "but the distance between obvious and"
+ },
+ {
+  "start": 1067.08,
+  "duration": 4.24,
+  "text": "more open isn't as big as Nvidia's"
+ },
+ {
+  "start": 1069.24,
+  "duration": 4.0,
+  "text": "biggest critics like to think because"
+ },
+ {
+  "start": 1071.32,
+  "duration": 3.92,
+  "text": "here's the thing. Nvidia isn't sitting"
+ },
+ {
+  "start": 1073.24,
+  "duration": 4.32,
+  "text": "still while everyone else tries to catch"
+ },
+ {
+  "start": 1075.24,
+  "duration": 4.08,
+  "text": "up. They're a moving target. Every new"
+ },
+ {
+  "start": 1077.56,
+  "duration": 3.76,
+  "text": "generation of chips, they're making the"
+ },
+ {
+  "start": 1079.32,
+  "duration": 3.92,
+  "text": "case for staying on Nvidia's hardware"
+ },
+ {
+  "start": 1081.32,
+  "duration": 4.0,
+  "text": "harder and harder to argue with. Not by"
+ },
+ {
+  "start": 1083.24,
+  "duration": 4.24,
+  "text": "making it impossible to leave, but by"
+ },
+ {
+  "start": 1085.32,
+  "duration": 4.6,
+  "text": "making the reasons to stay better and"
+ },
+ {
+  "start": 1087.48,
+  "duration": 5.32,
+  "text": "better. That's a harder advantage to"
+ },
+ {
+  "start": 1089.92,
+  "duration": 5.16,
+  "text": "attack than lock-in. Lock-in can be"
+ },
+ {
+  "start": 1092.8,
+  "duration": 3.96,
+  "text": "broken if you throw enough engineers and"
+ },
+ {
+  "start": 1095.08,
+  "duration": 3.96,
+  "text": "enough money at it, but when someone"
+ },
+ {
+  "start": 1096.76,
+  "duration": 4.68,
+  "text": "keeps getting more efficient and that"
+ },
+ {
+  "start": 1099.04,
+  "duration": 4.0,
+  "text": "efficiency keeps compounding generation"
+ },
+ {
+  "start": 1101.44,
+  "duration": 4.4,
+  "text": "after generation, that's a different"
+ },
+ {
+  "start": 1103.04,
+  "duration": 4.639,
+  "text": "kind of problem entirely. A lot of"
+ },
+ {
+  "start": 1105.84,
+  "duration": 3.48,
+  "text": "effort goes into these videos. If you"
+ },
+ {
+  "start": 1107.679,
+  "duration": 5.0,
+  "text": "enjoyed it, please consider hitting"
+ },
+ {
+  "start": 1109.32,
+  "duration": 3.359,
+  "text": "subscribe. Cheers."
+ }
+]

@@ -1,0 +1,3227 @@
+[
+ {
+  "start": 0.0,
+  "duration": 5.0,
+  "text": "100% tariff on all chips and"
+ },
+ {
+  "start": 3.12,
+  "duration": 2.44,
+  "text": "semiconductors coming into the United"
+ },
+ {
+  "start": 5.0,
+  "duration": 2.76,
+  "text": "States."
+ },
+ {
+  "start": 5.56,
+  "duration": 3.68,
+  "text": ">> Intel has announced a project with Elon"
+ },
+ {
+  "start": 7.76,
+  "duration": 3.96,
+  "text": "Musk."
+ },
+ {
+  "start": 9.24,
+  "duration": 3.88,
+  "text": ">> The rate of AI chip production increase"
+ },
+ {
+  "start": 11.72,
+  "duration": 3.0,
+  "text": "exponentially, [music] uh we'll be"
+ },
+ {
+  "start": 13.12,
+  "duration": 2.04,
+  "text": "producing more chips than we can turn"
+ },
+ {
+  "start": 14.72,
+  "duration": 2.04,
+  "text": "out."
+ },
+ {
+  "start": 15.16,
+  "duration": 2.72,
+  "text": ">> This is the most advanced GPU in the"
+ },
+ {
+  "start": 16.76,
+  "duration": 4.16,
+  "text": "world in production today. [music]"
+ },
+ {
+  "start": 17.88,
+  "duration": 3.72,
+  "text": ">> MI255 is the most advanced chip we've"
+ },
+ {
+  "start": 20.92,
+  "duration": 3.76,
+  "text": "ever built."
+ },
+ {
+  "start": 21.6,
+  "duration": 6.6,
+  "text": ">> Most people think the AI race is about"
+ },
+ {
+  "start": 24.68,
+  "duration": 6.4,
+  "text": "chips. Who has the fastest GPU? Who has"
+ },
+ {
+  "start": 28.2,
+  "duration": 4.88,
+  "text": "the best AI accelerator? Who has the"
+ },
+ {
+  "start": 31.08,
+  "duration": 3.84,
+  "text": "biggest data center? Who has the"
+ },
+ {
+  "start": 33.08,
+  "duration": 3.8,
+  "text": "smartest models? And all of that"
+ },
+ {
+  "start": 34.92,
+  "duration": 4.56,
+  "text": "matters, but there is another part of"
+ },
+ {
+  "start": 36.88,
+  "duration": 6.04,
+  "text": "the AI race that is less glamorous and"
+ },
+ {
+  "start": 39.48,
+  "duration": 5.84,
+  "text": "maybe just as important, memory. Not"
+ },
+ {
+  "start": 42.92,
+  "duration": 5.16,
+  "text": "memory as in I forgot where I put my"
+ },
+ {
+  "start": 45.32,
+  "duration": 5.28,
+  "text": "keys, memory as in the physical hardware"
+ },
+ {
+  "start": 48.08,
+  "duration": 6.12,
+  "text": "that stores, moves, and delivers the"
+ },
+ {
+  "start": 50.6,
+  "duration": 6.12,
+  "text": "data AI systems need to think. AI does"
+ },
+ {
+  "start": 54.2,
+  "duration": 5.48,
+  "text": "not just calculate, AI remembers,"
+ },
+ {
+  "start": 56.72,
+  "duration": 5.24,
+  "text": "retrieves, compares, moves, and reuses"
+ },
+ {
+  "start": 59.68,
+  "duration": 4.92,
+  "text": "enormous amounts of information at"
+ },
+ {
+  "start": 61.96,
+  "duration": 5.0,
+  "text": "incredible speed. That makes memory one"
+ },
+ {
+  "start": 64.6,
+  "duration": 5.76,
+  "text": "of the most important bottlenecks in the"
+ },
+ {
+  "start": 66.96,
+  "duration": 6.0,
+  "text": "entire AI economy. So, why is AI so"
+ },
+ {
+  "start": 70.36,
+  "duration": 5.44,
+  "text": "hungry for memory? Imagine you ask an AI"
+ },
+ {
+  "start": 72.96,
+  "duration": 5.4,
+  "text": "model to do deep research on a topic. To"
+ },
+ {
+  "start": 75.8,
+  "duration": 5.0,
+  "text": "answer, the model does not think the way"
+ },
+ {
+  "start": 78.36,
+  "duration": 4.92,
+  "text": "a person does. It runs a huge number of"
+ },
+ {
+  "start": 80.8,
+  "duration": 4.88,
+  "text": "mathematical operations across billions"
+ },
+ {
+  "start": 83.28,
+  "duration": 4.44,
+  "text": "or even trillions of stored values."
+ },
+ {
+  "start": 85.68,
+  "duration": 4.32,
+  "text": "Those values are called weights. The"
+ },
+ {
+  "start": 87.72,
+  "duration": 4.76,
+  "text": "weights are the learned structure of the"
+ },
+ {
+  "start": 90.0,
+  "duration": 4.6,
+  "text": "model. They are what the model knows"
+ },
+ {
+  "start": 92.48,
+  "duration": 4.28,
+  "text": "after training. When you ask a question,"
+ },
+ {
+  "start": 94.6,
+  "duration": 4.52,
+  "text": "the AI system has to access those"
+ },
+ {
+  "start": 96.76,
+  "duration": 4.28,
+  "text": "weights over and over again to generate"
+ },
+ {
+  "start": 99.12,
+  "duration": 4.12,
+  "text": "an answer. The larger the model, the"
+ },
+ {
+  "start": 101.04,
+  "duration": 4.44,
+  "text": "more weights it has, and the more memory"
+ },
+ {
+  "start": 103.24,
+  "duration": 4.6,
+  "text": "it needs to store and access them. But,"
+ },
+ {
+  "start": 105.48,
+  "duration": 4.48,
+  "text": "the memory problem does not stop there."
+ },
+ {
+  "start": 107.84,
+  "duration": 4.28,
+  "text": "The model also has to keep track of your"
+ },
+ {
+  "start": 109.96,
+  "duration": 4.36,
+  "text": "prompt. It has to remember the words it"
+ },
+ {
+  "start": 112.12,
+  "duration": 4.68,
+  "text": "has already generated. It may need to"
+ },
+ {
+  "start": 114.32,
+  "duration": 5.12,
+  "text": "process a a document, analyze code,"
+ },
+ {
+  "start": 116.8,
+  "duration": 5.36,
+  "text": "summarize a PDF, or compare several"
+ },
+ {
+  "start": 119.44,
+  "duration": 5.039,
+  "text": "files, or maintain context over a long"
+ },
+ {
+  "start": 122.16,
+  "duration": 4.08,
+  "text": "conversation. All of that temporary"
+ },
+ {
+  "start": 124.479,
+  "duration": 4.241,
+  "text": "working information has to live"
+ },
+ {
+  "start": 126.24,
+  "duration": 4.6,
+  "text": "somewhere. The AI system needs places to"
+ },
+ {
+  "start": 128.72,
+  "duration": 4.56,
+  "text": "store the information it is currently"
+ },
+ {
+  "start": 130.84,
+  "duration": 5.04,
+  "text": "using while it generates an answer. A"
+ },
+ {
+  "start": 133.28,
+  "duration": 5.2,
+  "text": "bigger model needs more memory. A longer"
+ },
+ {
+  "start": 135.88,
+  "duration": 5.28,
+  "text": "conversation needs more memory. More"
+ },
+ {
+  "start": 138.48,
+  "duration": 5.12,
+  "text": "users at the same time need more memory."
+ },
+ {
+  "start": 141.16,
+  "duration": 5.16,
+  "text": "More images, videos, documents, and"
+ },
+ {
+  "start": 143.6,
+  "duration": 6.56,
+  "text": "real-time data need more memory. This is"
+ },
+ {
+  "start": 146.32,
+  "duration": 6.12,
+  "text": "why AI is not just compute hungry, AI is"
+ },
+ {
+  "start": 150.16,
+  "duration": 4.4,
+  "text": "memory hungry. Before I go much further,"
+ },
+ {
+  "start": 152.44,
+  "duration": 3.64,
+  "text": "I want to give credit to CERN Basher,"
+ },
+ {
+  "start": 154.56,
+  "duration": 3.08,
+  "text": "who is actually a client of mine, who"
+ },
+ {
+  "start": 156.08,
+  "duration": 4.84,
+  "text": "wrote this amazing article on the"
+ },
+ {
+  "start": 157.64,
+  "duration": 5.2,
+  "text": "skyrocketing demand AI is generating for"
+ },
+ {
+  "start": 160.92,
+  "duration": 4.48,
+  "text": "memory. So, if you don't already follow"
+ },
+ {
+  "start": 162.84,
+  "duration": 4.72,
+  "text": "CERN on YouTube or X, please go and do"
+ },
+ {
+  "start": 165.4,
+  "duration": 4.16,
+  "text": "so after watching this video. The links"
+ },
+ {
+  "start": 167.56,
+  "duration": 3.64,
+  "text": "will be in the description below. So,"
+ },
+ {
+  "start": 169.56,
+  "duration": 4.64,
+  "text": "what does memory have in common with a"
+ },
+ {
+  "start": 171.2,
+  "duration": 4.52,
+  "text": "supercar that has a tiny fuel line? When"
+ },
+ {
+  "start": 174.2,
+  "duration": 3.44,
+  "text": "chip companies talk about AI"
+ },
+ {
+  "start": 175.72,
+  "duration": 3.96,
+  "text": "performance, they often talk about"
+ },
+ {
+  "start": 177.64,
+  "duration": 4.12,
+  "text": "compute power. That usually means how"
+ },
+ {
+  "start": 179.68,
+  "duration": 4.72,
+  "text": "many mathematical operations the chip"
+ },
+ {
+  "start": 181.76,
+  "duration": 5.28,
+  "text": "can perform per second. But, there is a"
+ },
+ {
+  "start": 184.4,
+  "duration": 4.92,
+  "text": "catch. A chip can only calculate on data"
+ },
+ {
+  "start": 187.04,
+  "duration": 4.12,
+  "text": "it can access. If the data cannot get"
+ },
+ {
+  "start": 189.32,
+  "duration": 4.76,
+  "text": "into the compute engines fast enough,"
+ },
+ {
+  "start": 191.16,
+  "duration": 5.799,
+  "text": "the chip sits idle. This is the painful"
+ },
+ {
+  "start": 194.08,
+  "duration": 5.12,
+  "text": "reality of AI hardware. The theoretical"
+ },
+ {
+  "start": 196.959,
+  "duration": 4.361,
+  "text": "compute power may look amazing on a"
+ },
+ {
+  "start": 199.2,
+  "duration": 4.12,
+  "text": "slide deck, but real-world performance"
+ },
+ {
+  "start": 201.32,
+  "duration": 4.52,
+  "text": "depends on whether the system can move"
+ },
+ {
+  "start": 203.32,
+  "duration": 4.76,
+  "text": "data fast enough. This is a memory"
+ },
+ {
+  "start": 205.84,
+  "duration": 4.88,
+  "text": "bandwidth. Bandwidth is how much data"
+ },
+ {
+  "start": 208.08,
+  "duration": 4.52,
+  "text": "can move per second between memory and"
+ },
+ {
+  "start": 210.72,
+  "duration": 4.72,
+  "text": "the processor. Think of it like the"
+ },
+ {
+  "start": 212.6,
+  "duration": 5.08,
+  "text": "width of a highway. More lanes means"
+ },
+ {
+  "start": 215.44,
+  "duration": 4.4,
+  "text": "more cars can move at the same time."
+ },
+ {
+  "start": 217.68,
+  "duration": 5.08,
+  "text": "More memory bandwidth means more data"
+ },
+ {
+  "start": 219.84,
+  "duration": 5.119,
+  "text": "can reach the AI chip at the same time."
+ },
+ {
+  "start": 222.76,
+  "duration": 4.759,
+  "text": "For example, a small road creates"
+ },
+ {
+  "start": 224.959,
+  "duration": 4.921,
+  "text": "traffic. A narrow pipe limits water"
+ },
+ {
+  "start": 227.519,
+  "duration": 4.761,
+  "text": "flow. A tiny fuel line limits the"
+ },
+ {
+  "start": 229.88,
+  "duration": 5.48,
+  "text": "supercar. Low memory bandwidth limits"
+ },
+ {
+  "start": 232.28,
+  "duration": 5.48,
+  "text": "AI. This is why an AI chip can be fast"
+ },
+ {
+  "start": 235.36,
+  "duration": 4.92,
+  "text": "in theory but disappointing in practice."
+ },
+ {
+  "start": 237.76,
+  "duration": 5.24,
+  "text": "The math engine may be ready, but the"
+ },
+ {
+  "start": 240.28,
+  "duration": 5.68,
+  "text": "data may be stuck in traffic. So, just"
+ },
+ {
+  "start": 243.0,
+  "duration": 5.24,
+  "text": "how much memory does AI actually need? A"
+ },
+ {
+  "start": 245.96,
+  "duration": 4.8,
+  "text": "typical large AI model today has roughly"
+ },
+ {
+  "start": 248.24,
+  "duration": 4.2,
+  "text": "400 billion weights, the thing it"
+ },
+ {
+  "start": 250.76,
+  "duration": 3.88,
+  "text": "learned during training, stored in the"
+ },
+ {
+  "start": 252.44,
+  "duration": 5.079,
+  "text": "most common format. That model alone"
+ },
+ {
+  "start": 254.64,
+  "duration": 5.4,
+  "text": "takes up about 800 GB of memory, which"
+ },
+ {
+  "start": 257.519,
+  "duration": 4.681,
+  "text": "is roughly the size of 200 high def"
+ },
+ {
+  "start": 260.04,
+  "duration": 4.4,
+  "text": "definition movies. But, the model isn't"
+ },
+ {
+  "start": 262.2,
+  "duration": 4.32,
+  "text": "the only thing that needs space. Every"
+ },
+ {
+  "start": 264.44,
+  "duration": 3.96,
+  "text": "time you chat with it, the system also"
+ },
+ {
+  "start": 266.52,
+  "duration": 4.16,
+  "text": "has to hold your conversation history,"
+ },
+ {
+  "start": 268.4,
+  "duration": 4.44,
+  "text": "any documents you uploaded, and a"
+ },
+ {
+  "start": 270.68,
+  "duration": 5.239,
+  "text": "growing list of notes it makes while"
+ },
+ {
+  "start": 272.84,
+  "duration": 5.4,
+  "text": "thinking, called the key value cache. On"
+ },
+ {
+  "start": 275.919,
+  "duration": 5.801,
+  "text": "a busy day, one single conversation can"
+ },
+ {
+  "start": 278.24,
+  "duration": 5.72,
+  "text": "easily need another 50 to 200 GB. Now,"
+ },
+ {
+  "start": 281.72,
+  "duration": 4.72,
+  "text": "multiply that by thousands or millions"
+ },
+ {
+  "start": 283.96,
+  "duration": 4.56,
+  "text": "of users at the same time, suddenly one"
+ },
+ {
+  "start": 286.44,
+  "duration": 5.12,
+  "text": "data center might need tens of thousands"
+ },
+ {
+  "start": 288.52,
+  "duration": 5.28,
+  "text": "of GB. That's tens of terabytes just to"
+ },
+ {
+  "start": 291.56,
+  "duration": 4.64,
+  "text": "keep the conversation flowing smoothly."
+ },
+ {
+  "start": 293.8,
+  "duration": 5.119,
+  "text": "That's why the industry obsesses over"
+ },
+ {
+  "start": 296.2,
+  "duration": 6.44,
+  "text": "HBM. A single modern AI chip can be"
+ },
+ {
+  "start": 298.919,
+  "duration": 5.921,
+  "text": "paired with 100 to 200 GB of this super"
+ },
+ {
+  "start": 302.64,
+  "duration": 4.36,
+  "text": "fast memory. The next generation chips"
+ },
+ {
+  "start": 304.84,
+  "duration": 4.2,
+  "text": "already pushing forward even more."
+ },
+ {
+  "start": 307.0,
+  "duration": 4.44,
+  "text": "Without enough of it, the chip sits"
+ },
+ {
+  "start": 309.04,
+  "duration": 6.08,
+  "text": "there waiting like a Ferrari with an"
+ },
+ {
+  "start": 311.44,
+  "duration": 6.12,
+  "text": "empty gas tank. So, is HBM the answer to"
+ },
+ {
+  "start": 315.12,
+  "duration": 6.08,
+  "text": "our problems? The most important memory"
+ },
+ {
+  "start": 317.56,
+  "duration": 6.44,
+  "text": "in high-end AI today is HBM, or high"
+ },
+ {
+  "start": 321.2,
+  "duration": 5.2,
+  "text": "bandwidth memory. HBM is memory stacked"
+ },
+ {
+  "start": 324.0,
+  "duration": 4.2,
+  "text": "vertically like a tiny skyscraper."
+ },
+ {
+  "start": 326.4,
+  "duration": 4.16,
+  "text": "Instead of spreading memory chips flat"
+ },
+ {
+  "start": 328.2,
+  "duration": 4.52,
+  "text": "across a circuit board, HBM stacks"
+ },
+ {
+  "start": 330.56,
+  "duration": 4.84,
+  "text": "layers of memory on top of each other"
+ },
+ {
+  "start": 332.72,
+  "duration": 4.8,
+  "text": "and places them very close to the GPU or"
+ },
+ {
+  "start": 335.4,
+  "duration": 4.36,
+  "text": "AI accelerator. This matters because"
+ },
+ {
+  "start": 337.52,
+  "duration": 4.12,
+  "text": "distance is the enemy. Moving data from"
+ },
+ {
+  "start": 339.76,
+  "duration": 4.88,
+  "text": "memory sitting right next to the chip is"
+ },
+ {
+  "start": 341.64,
+  "duration": 5.52,
+  "text": "much faster and more efficient. HBM"
+ },
+ {
+  "start": 344.64,
+  "duration": 4.48,
+  "text": "gives AI accelerators a huge, wide"
+ },
+ {
+  "start": 347.16,
+  "duration": 3.68,
+  "text": "connection to memory. Instead of a"
+ },
+ {
+  "start": 349.12,
+  "duration": 5.04,
+  "text": "skinny road, it's like building a"
+ },
+ {
+  "start": 350.84,
+  "duration": 5.8,
+  "text": "32-lane expressway directly into the"
+ },
+ {
+  "start": 354.16,
+  "duration": 4.64,
+  "text": "factory. This is why Nvidia, AMD,"
+ },
+ {
+  "start": 356.64,
+  "duration": 4.88,
+  "text": "Google, Amazon, Meta, Microsoft,"
+ },
+ {
+  "start": 358.8,
+  "duration": 5.56,
+  "text": "Broadcom, and almost every serious AI"
+ },
+ {
+  "start": 361.52,
+  "duration": 5.72,
+  "text": "chip ever, including Terafab, more on"
+ },
+ {
+  "start": 364.36,
+  "duration": 5.0,
+  "text": "that later, cares deeply about HBM. The"
+ },
+ {
+  "start": 367.24,
+  "duration": 4.76,
+  "text": "GPU or accelerator may get the"
+ },
+ {
+  "start": 369.36,
+  "duration": 4.52,
+  "text": "headlines, but the HBM helps determine"
+ },
+ {
+  "start": 372.0,
+  "duration": 4.72,
+  "text": "how much useful work the chip can"
+ },
+ {
+  "start": 373.88,
+  "duration": 4.44,
+  "text": "actually do. HBM is also hard to make."
+ },
+ {
+  "start": 376.72,
+  "duration": 4.0,
+  "text": "It requires advanced memory"
+ },
+ {
+  "start": 378.32,
+  "duration": 5.599,
+  "text": "manufacturing, vertical stacking,"
+ },
+ {
+  "start": 380.72,
+  "duration": 5.8,
+  "text": "extreme precision, advanced packaging,"
+ },
+ {
+  "start": 383.919,
+  "duration": 4.921,
+  "text": "heat management, and close coordination"
+ },
+ {
+  "start": 386.52,
+  "duration": 5.04,
+  "text": "with the processor. This is why Micron,"
+ },
+ {
+  "start": 388.84,
+  "duration": 4.6,
+  "text": "SK Hynix, and Samsung have become so"
+ },
+ {
+  "start": 391.56,
+  "duration": 4.2,
+  "text": "important. They're not just selling"
+ },
+ {
+  "start": 393.44,
+  "duration": 4.6,
+  "text": "commodity memory into PC anymore. They"
+ },
+ {
+  "start": 395.76,
+  "duration": 4.68,
+  "text": "are supplying one of the key ingredients"
+ },
+ {
+  "start": 398.04,
+  "duration": 4.48,
+  "text": "of the AI buildout. In the old world,"
+ },
+ {
+  "start": 400.44,
+  "duration": 4.68,
+  "text": "memory companies were often treated like"
+ },
+ {
+  "start": 402.52,
+  "duration": 5.08,
+  "text": "cyclical commodity businesses. In the AI"
+ },
+ {
+  "start": 405.12,
+  "duration": 4.32,
+  "text": "world, high-end memory companies look"
+ },
+ {
+  "start": 407.6,
+  "duration": 4.96,
+  "text": "more like strategic infrastructure"
+ },
+ {
+  "start": 409.44,
+  "duration": 5.88,
+  "text": "suppliers. So, DRAM, what is this"
+ },
+ {
+  "start": 412.56,
+  "duration": 5.44,
+  "text": "reliable workhorse? DRAM, which stands"
+ },
+ {
+  "start": 415.32,
+  "duration": 4.76,
+  "text": "for dynamic random access memory, is the"
+ },
+ {
+  "start": 418.0,
+  "duration": 4.08,
+  "text": "main memory used in computers and"
+ },
+ {
+  "start": 420.08,
+  "duration": 4.36,
+  "text": "servers. It's the regular working memory"
+ },
+ {
+  "start": 422.08,
+  "duration": 3.92,
+  "text": "most people are familiar with, even if"
+ },
+ {
+  "start": 424.44,
+  "duration": 6.08,
+  "text": "they don't think much about it. When you"
+ },
+ {
+  "start": 426.0,
+  "duration": 7.88,
+  "text": "buy a laptop with 16 GB, 32, or 64 GB of"
+ },
+ {
+  "start": 430.52,
+  "duration": 5.64,
+  "text": "RAM, that is usually DRAM. DRAM is"
+ },
+ {
+  "start": 433.88,
+  "duration": 4.96,
+  "text": "important because it's dense, relatively"
+ },
+ {
+  "start": 436.16,
+  "duration": 5.72,
+  "text": "affordable, and widely used. It sits in"
+ },
+ {
+  "start": 438.84,
+  "duration": 6.2,
+  "text": "servers, PCs, data centers, and many AI"
+ },
+ {
+  "start": 441.88,
+  "duration": 5.8,
+  "text": "systems. It helps CPUs manage data, feed"
+ },
+ {
+  "start": 445.04,
+  "duration": 4.36,
+  "text": "workloads, support applications, and run"
+ },
+ {
+  "start": 447.68,
+  "duration": 4.28,
+  "text": "the broader systems around the AI"
+ },
+ {
+  "start": 449.4,
+  "duration": 4.88,
+  "text": "accelerators. But, DRAM has limits. It's"
+ },
+ {
+  "start": 451.96,
+  "duration": 4.76,
+  "text": "not as fast as on-chip cache. It doesn't"
+ },
+ {
+  "start": 454.28,
+  "duration": 3.96,
+  "text": "have the extreme bandwidth of HBM. And"
+ },
+ {
+  "start": 456.72,
+  "duration": 3.84,
+  "text": "because it usually sits further away"
+ },
+ {
+  "start": 458.24,
+  "duration": 4.48,
+  "text": "from the main AI processor, it It always"
+ },
+ {
+  "start": 460.56,
+  "duration": 4.48,
+  "text": "feed the chip quickly enough for the"
+ },
+ {
+  "start": 462.72,
+  "duration": 4.76,
+  "text": "most demanding workloads. Think of DRAM"
+ },
+ {
+  "start": 465.04,
+  "duration": 4.84,
+  "text": "as the big warehouse behind the factory."
+ },
+ {
+  "start": 467.48,
+  "duration": 4.48,
+  "text": "It stores a lot and is essential, but"
+ },
+ {
+  "start": 469.88,
+  "duration": 4.0,
+  "text": "it's not as fast as having the exact"
+ },
+ {
+  "start": 471.96,
+  "duration": 4.84,
+  "text": "part sitting next to you the worker's"
+ },
+ {
+  "start": 473.88,
+  "duration": 5.04,
+  "text": "hand. AI needs both. It needs large"
+ },
+ {
+  "start": 476.8,
+  "duration": 5.0,
+  "text": "memory pools and it needs incredibly"
+ },
+ {
+  "start": 478.92,
+  "duration": 5.68,
+  "text": "fast memory close to compute. So then we"
+ },
+ {
+  "start": 481.8,
+  "duration": 6.24,
+  "text": "have SRAM and cache, the memory sitting"
+ },
+ {
+  "start": 484.6,
+  "duration": 5.56,
+  "text": "on the workbench. SRAM stands for static"
+ },
+ {
+  "start": 488.04,
+  "duration": 4.72,
+  "text": "random access memory and it's much"
+ },
+ {
+  "start": 490.16,
+  "duration": 5.04,
+  "text": "faster than DRAM. It's used inside chips"
+ },
+ {
+  "start": 492.76,
+  "duration": 4.92,
+  "text": "as cache memory. Cache is like the small"
+ },
+ {
+  "start": 495.2,
+  "duration": 4.12,
+  "text": "pile of tools and parts sitting right on"
+ },
+ {
+  "start": 497.68,
+  "duration": 3.92,
+  "text": "the workbench. You do not have to walk"
+ },
+ {
+  "start": 499.32,
+  "duration": 4.04,
+  "text": "across the building to get to them. They"
+ },
+ {
+  "start": 501.6,
+  "duration": 4.08,
+  "text": "are already next to you. That makes"
+ },
+ {
+  "start": 503.36,
+  "duration": 5.16,
+  "text": "cache extremely valuable. When an AI"
+ },
+ {
+  "start": 505.68,
+  "duration": 5.12,
+  "text": "chip can keep important data in on-chip"
+ },
+ {
+  "start": 508.52,
+  "duration": 5.0,
+  "text": "cache, it saves time and energy. The"
+ },
+ {
+  "start": 510.8,
+  "duration": 5.48,
+  "text": "chip does not have to go out to HBM or"
+ },
+ {
+  "start": 513.52,
+  "duration": 5.0,
+  "text": "DRAM as often. That improves performance"
+ },
+ {
+  "start": 516.28,
+  "duration": 4.52,
+  "text": "and efficiency. But there is a problem."
+ },
+ {
+  "start": 518.52,
+  "duration": 4.519,
+  "text": "SRAM takes up a lot of space on the"
+ },
+ {
+  "start": 520.8,
+  "duration": 4.039,
+  "text": "chip. It is expensive in terms of"
+ },
+ {
+  "start": 523.039,
+  "duration": 4.8,
+  "text": "silicon area. You cannot simply put"
+ },
+ {
+  "start": 524.839,
+  "duration": 5.0,
+  "text": "hundreds of gigabytes of SRAM on a chip."
+ },
+ {
+  "start": 527.839,
+  "duration": 4.521,
+  "text": "The chip would become enormous and"
+ },
+ {
+  "start": 529.839,
+  "duration": 5.0,
+  "text": "wildly expensive. So chip designers face"
+ },
+ {
+  "start": 532.36,
+  "duration": 4.12,
+  "text": "a trade-off. How much area should go to"
+ },
+ {
+  "start": 534.839,
+  "duration": 3.041,
+  "text": "compute? How much area should go to"
+ },
+ {
+  "start": 536.48,
+  "duration": 3.68,
+  "text": "cache? How much should go to"
+ },
+ {
+  "start": 537.88,
+  "duration": 4.12,
+  "text": "interconnect, control logic, and other"
+ },
+ {
+  "start": 540.16,
+  "duration": 4.0,
+  "text": "features? This is one of the most"
+ },
+ {
+  "start": 542.0,
+  "duration": 4.76,
+  "text": "interesting parts of AI chip design."
+ },
+ {
+  "start": 544.16,
+  "duration": 5.0,
+  "text": "Architecture is not just engineering, it"
+ },
+ {
+  "start": 546.76,
+  "duration": 4.32,
+  "text": "is capital allocation at microscopic"
+ },
+ {
+  "start": 549.16,
+  "duration": 4.36,
+  "text": "scale. Every square millimeter of"
+ },
+ {
+  "start": 551.08,
+  "duration": 4.36,
+  "text": "silicon has a job. Next up, we have"
+ },
+ {
+  "start": 553.52,
+  "duration": 5.08,
+  "text": "GDDR,"
+ },
+ {
+  "start": 555.44,
+  "duration": 7.04,
+  "text": "the memory of gaming. GPUs and local AI"
+ },
+ {
+  "start": 558.6,
+  "duration": 6.16,
+  "text": "GDDR, graphics double data rate, is the"
+ },
+ {
+  "start": 562.48,
+  "duration": 4.4,
+  "text": "memory used in graphic cards. If you"
+ },
+ {
+  "start": 564.76,
+  "duration": 5.72,
+  "text": "have a gaming computer or workstation"
+ },
+ {
+  "start": 566.88,
+  "duration": 5.52,
+  "text": "GPU, there's a good chance it uses GDDR."
+ },
+ {
+  "start": 570.48,
+  "duration": 3.76,
+  "text": "Try saying that too many times quickly."
+ },
+ {
+  "start": 572.4,
+  "duration": 4.48,
+  "text": "It's important because it offers high"
+ },
+ {
+  "start": 574.24,
+  "duration": 5.0,
+  "text": "bandwidth at a lower cost than HBM. It's"
+ },
+ {
+  "start": 576.88,
+  "duration": 5.12,
+  "text": "not as powerful or as efficient as HBM"
+ },
+ {
+  "start": 579.24,
+  "duration": 4.64,
+  "text": "for the most extreme AI workloads, but"
+ },
+ {
+  "start": 582.0,
+  "duration": 4.16,
+  "text": "it is incredibly useful. This is the"
+ },
+ {
+  "start": 583.88,
+  "duration": 4.72,
+  "text": "memory that lets people run AI models at"
+ },
+ {
+  "start": 586.16,
+  "duration": 5.52,
+  "text": "home. It supports gaming GPUs, creator"
+ },
+ {
+  "start": 588.6,
+  "duration": 5.96,
+  "text": "workstations, small AI servers, hobbyist"
+ },
+ {
+  "start": 591.68,
+  "duration": 4.72,
+  "text": "setups, and local model experimentation."
+ },
+ {
+  "start": 594.56,
+  "duration": 4.76,
+  "text": "Someone running an image generation"
+ },
+ {
+  "start": 596.4,
+  "duration": 5.8,
+  "text": "model on a consumer Nvidia GPU is"
+ },
+ {
+  "start": 599.32,
+  "duration": 5.04,
+  "text": "probably relying on GDDR. A developer"
+ },
+ {
+  "start": 602.2,
+  "duration": 5.24,
+  "text": "testing a small language model locally"
+ },
+ {
+  "start": 604.36,
+  "duration": 4.64,
+  "text": "may be using GDDR. Startup prototyping"
+ },
+ {
+  "start": 607.44,
+  "duration": 3.8,
+  "text": "AI applications before moving to"
+ },
+ {
+  "start": 609.0,
+  "duration": 4.68,
+  "text": "expensive cloud infrastructure may too"
+ },
+ {
+  "start": 611.24,
+  "duration": 4.64,
+  "text": "be using GDDR."
+ },
+ {
+  "start": 613.68,
+  "duration": 4.4,
+  "text": "That matters because not every model"
+ },
+ {
+  "start": 615.88,
+  "duration": 4.68,
+  "text": "needs to run inside a giant hyperscale"
+ },
+ {
+  "start": 618.08,
+  "duration": 4.88,
+  "text": "data center. Some models can run locally"
+ },
+ {
+  "start": 620.56,
+  "duration": 5.72,
+  "text": "on workstations, gaming rigs, and small"
+ },
+ {
+  "start": 622.96,
+  "duration": 6.08,
+  "text": "servers. So, next up, we have LPDDR, the"
+ },
+ {
+  "start": 626.28,
+  "duration": 6.2,
+  "text": "memory that brings AI to your pocket."
+ },
+ {
+  "start": 629.04,
+  "duration": 5.96,
+  "text": "LPDDR stands for low-power double data"
+ },
+ {
+  "start": 632.48,
+  "duration": 4.96,
+  "text": "rate, and it's low power memory used in"
+ },
+ {
+  "start": 635.0,
+  "duration": 4.4,
+  "text": "smartphones, tablets, laptops, and many"
+ },
+ {
+  "start": 637.44,
+  "duration": 4.36,
+  "text": "mobile devices. This is the memory that"
+ },
+ {
+  "start": 639.4,
+  "duration": 4.68,
+  "text": "matters when AI moves from the cloud"
+ },
+ {
+  "start": 641.8,
+  "duration": 5.32,
+  "text": "into your hand, your car, your glasses,"
+ },
+ {
+  "start": 644.08,
+  "duration": 4.84,
+  "text": "your watch, or your robot. LPDDR is"
+ },
+ {
+  "start": 647.12,
+  "duration": 4.08,
+  "text": "designed to use less power. That's"
+ },
+ {
+  "start": 648.92,
+  "duration": 3.96,
+  "text": "critical because a phone cannot behave"
+ },
+ {
+  "start": 651.2,
+  "duration": 4.08,
+  "text": "like a data center. It cannot draw"
+ },
+ {
+  "start": 652.88,
+  "duration": 4.76,
+  "text": "megawatts of electricity. It cannot rely"
+ },
+ {
+  "start": 655.28,
+  "duration": 4.64,
+  "text": "on liquid cooling, and it cannot sound"
+ },
+ {
+  "start": 657.64,
+  "duration": 4.56,
+  "text": "like a jet engine. If AI is going to run"
+ },
+ {
+  "start": 659.92,
+  "duration": 5.32,
+  "text": "locally on devices, memory has to be"
+ },
+ {
+  "start": 662.2,
+  "duration": 6.12,
+  "text": "fast, compact, power efficient, and"
+ },
+ {
+  "start": 665.24,
+  "duration": 5.76,
+  "text": "affordable. This is why LPDDR matters so"
+ },
+ {
+  "start": 668.32,
+  "duration": 4.96,
+  "text": "much for edge AI. A smartphone running a"
+ },
+ {
+  "start": 671.0,
+  "duration": 4.32,
+  "text": "local language model needs enough memory"
+ },
+ {
+  "start": 673.28,
+  "duration": 4.36,
+  "text": "to store the model and process your"
+ },
+ {
+  "start": 675.32,
+  "duration": 4.24,
+  "text": "request. A laptop running AI tools"
+ },
+ {
+  "start": 677.64,
+  "duration": 4.48,
+  "text": "locally needs memory that's fast enough"
+ },
+ {
+  "start": 679.56,
+  "duration": 4.84,
+  "text": "to be useful, but efficient enough not"
+ },
+ {
+  "start": 682.12,
+  "duration": 4.24,
+  "text": "to destroy battery life. A car running"
+ },
+ {
+  "start": 684.4,
+  "duration": 4.36,
+  "text": "autonomous driving software needs memory"
+ },
+ {
+  "start": 686.36,
+  "duration": 4.8,
+  "text": "that can handle real-time sensor data"
+ },
+ {
+  "start": 688.76,
+  "duration": 5.0,
+  "text": "while operating safely in heat, cold,"
+ },
+ {
+  "start": 691.16,
+  "duration": 4.36,
+  "text": "vibration, and harsh conditions. A"
+ },
+ {
+  "start": 693.76,
+  "duration": 4.2,
+  "text": "humanoid robot needs to have local"
+ },
+ {
+  "start": 695.52,
+  "duration": 4.76,
+  "text": "memory, too. It has to process vision,"
+ },
+ {
+  "start": 697.96,
+  "duration": 4.2,
+  "text": "language, movement, balance, touch, and"
+ },
+ {
+  "start": 700.28,
+  "duration": 3.88,
+  "text": "environmental context. Some of that"
+ },
+ {
+  "start": 702.16,
+  "duration": 3.6,
+  "text": "intelligence may connect to the cloud,"
+ },
+ {
+  "start": 704.16,
+  "duration": 3.4,
+  "text": "but the robot cannot wait for a distant"
+ },
+ {
+  "start": 705.76,
+  "duration": 4.32,
+  "text": "server every time it needs to take a"
+ },
+ {
+  "start": 707.56,
+  "duration": 5.76,
+  "text": "step or avoid knocking over a lamp."
+ },
+ {
+  "start": 710.08,
+  "duration": 5.68,
+  "text": "LPDDR may not get the attention that HBM"
+ },
+ {
+  "start": 713.32,
+  "duration": 5.2,
+  "text": "gets, but it is crucial if AI is going"
+ },
+ {
+  "start": 715.76,
+  "duration": 6.04,
+  "text": "to become local, personal, mobile, and"
+ },
+ {
+  "start": 718.52,
+  "duration": 5.88,
+  "text": "embodied. Next up, we have NAND flash,"
+ },
+ {
+  "start": 721.8,
+  "duration": 5.24,
+  "text": "which is basically the AI library. It's"
+ },
+ {
+  "start": 724.4,
+  "duration": 5.4,
+  "text": "in SSDs, phones, laptops, data centers,"
+ },
+ {
+  "start": 727.04,
+  "duration": 5.6,
+  "text": "cameras, vehicles, and many embedded"
+ },
+ {
+  "start": 729.8,
+  "duration": 5.4,
+  "text": "systems. NAND keeps data even when the"
+ },
+ {
+  "start": 732.64,
+  "duration": 6.12,
+  "text": "power is off. NAND is slower than DRAM"
+ },
+ {
+  "start": 735.2,
+  "duration": 5.64,
+  "text": "or HBM, but it's also much cheaper and"
+ },
+ {
+  "start": 738.76,
+  "duration": 3.92,
+  "text": "denser for storage. It's where data"
+ },
+ {
+  "start": 740.84,
+  "duration": 4.88,
+  "text": "lives when it's not actively being"
+ },
+ {
+  "start": 742.68,
+  "duration": 5.68,
+  "text": "processed. In AI, NAND stores training"
+ },
+ {
+  "start": 745.72,
+  "duration": 5.0,
+  "text": "data, model files, checkpoints, logs,"
+ },
+ {
+  "start": 748.36,
+  "duration": 5.52,
+  "text": "videos, image documents, embeddings,"
+ },
+ {
+  "start": 750.72,
+  "duration": 5.84,
+  "text": "maps, and user data. Think of NAND as"
+ },
+ {
+  "start": 753.88,
+  "duration": 5.72,
+  "text": "the library or warehouse. HBM is the"
+ },
+ {
+  "start": 756.56,
+  "duration": 6.2,
+  "text": "fast assembly line. SRAM cache is the"
+ },
+ {
+  "start": 759.6,
+  "duration": 5.0,
+  "text": "tool sitting in your hand. DRAM is the"
+ },
+ {
+  "start": 762.76,
+  "duration": 4.36,
+  "text": "active workspace. For autonomous"
+ },
+ {
+  "start": 764.6,
+  "duration": 4.72,
+  "text": "vehicles, NAND may store maps, driving"
+ },
+ {
+  "start": 767.12,
+  "duration": 4.6,
+  "text": "logs, perception data, and software"
+ },
+ {
+  "start": 769.32,
+  "duration": 4.6,
+  "text": "updates. For robots, it may store"
+ },
+ {
+  "start": 771.72,
+  "duration": 4.48,
+  "text": "operating history, local models,"
+ },
+ {
+  "start": 773.92,
+  "duration": 4.48,
+  "text": "maintenance logs, and environmental"
+ },
+ {
+  "start": 776.2,
+  "duration": 4.08,
+  "text": "data. For data centers, it stores"
+ },
+ {
+  "start": 778.4,
+  "duration": 4.6,
+  "text": "enormous data sets and model"
+ },
+ {
+  "start": 780.28,
+  "duration": 4.76,
+  "text": "checkpoints. If storage is too slow,"
+ },
+ {
+  "start": 783.0,
+  "duration": 4.28,
+  "text": "expensive AI accelerators can end up"
+ },
+ {
+  "start": 785.04,
+  "duration": 4.48,
+  "text": "waiting. That's like paying a team of"
+ },
+ {
+  "start": 787.28,
+  "duration": 4.36,
+  "text": "surgeons millions of dollars and then"
+ },
+ {
+  "start": 789.52,
+  "duration": 4.2,
+  "text": "making them wait because nobody brought"
+ },
+ {
+  "start": 791.64,
+  "duration": 4.56,
+  "text": "the instruments into the room for them"
+ },
+ {
+  "start": 793.72,
+  "duration": 4.52,
+  "text": "to operate with. Even slow memory"
+ },
+ {
+  "start": 796.2,
+  "duration": 4.6,
+  "text": "matters when the entire AI system"
+ },
+ {
+  "start": 798.24,
+  "duration": 5.0,
+  "text": "depends on feeding data through a huge"
+ },
+ {
+  "start": 800.8,
+  "duration": 5.08,
+  "text": "pipeline. AI data centers are giant"
+ },
+ {
+  "start": 803.24,
+  "duration": 5.0,
+  "text": "memory machines. A modern AI A center is"
+ },
+ {
+  "start": 805.88,
+  "duration": 4.08,
+  "text": "usually described as a giant compute"
+ },
+ {
+  "start": 808.24,
+  "duration": 4.0,
+  "text": "machine. That's true, but it's"
+ },
+ {
+  "start": 809.96,
+  "duration": 4.12,
+  "text": "incomplete. It is also a giant memory"
+ },
+ {
+  "start": 812.24,
+  "duration": 4.92,
+  "text": "machine. The data center has to move"
+ },
+ {
+  "start": 814.08,
+  "duration": 7.24,
+  "text": "data from storage to CPUs, from CPUs to"
+ },
+ {
+  "start": 817.16,
+  "duration": 6.64,
+  "text": "GPUs, from GPUs to HBM, and from one GPU"
+ },
+ {
+  "start": 821.32,
+  "duration": 4.68,
+  "text": "to another GPU, and from one server to"
+ },
+ {
+  "start": 823.8,
+  "duration": 4.28,
+  "text": "another server, and often from one"
+ },
+ {
+  "start": 826.0,
+  "duration": 4.84,
+  "text": "cluster to another cluster. Every"
+ },
+ {
+  "start": 828.08,
+  "duration": 5.0,
+  "text": "movement costs time, energy, and money."
+ },
+ {
+  "start": 830.84,
+  "duration": 5.28,
+  "text": "This affects everything from server"
+ },
+ {
+  "start": 833.08,
+  "duration": 4.88,
+  "text": "architecture, rack design, networking,"
+ },
+ {
+  "start": 836.12,
+  "duration": 4.44,
+  "text": "cooling, power consumption, and total"
+ },
+ {
+  "start": 837.96,
+  "duration": 4.56,
+  "text": "cost of ownership. If the memory system"
+ },
+ {
+  "start": 840.56,
+  "duration": 4.84,
+  "text": "is poorly designed, the data center"
+ },
+ {
+  "start": 842.52,
+  "duration": 5.48,
+  "text": "wastes expensive GPUs. If the GPUs"
+ },
+ {
+  "start": 845.4,
+  "duration": 5.16,
+  "text": "cannot access enough memory fast enough,"
+ },
+ {
+  "start": 848.0,
+  "duration": 5.4,
+  "text": "they underperform. If memory consumes"
+ },
+ {
+  "start": 850.56,
+  "duration": 4.88,
+  "text": "too much power, cooling costs rise. If"
+ },
+ {
+  "start": 853.4,
+  "duration": 4.2,
+  "text": "memory capacity is too limited, the"
+ },
+ {
+  "start": 855.44,
+  "duration": 4.36,
+  "text": "system may need more accelerators to run"
+ },
+ {
+  "start": 857.6,
+  "duration": 4.4,
+  "text": "the same workload. This is why AI"
+ },
+ {
+  "start": 859.8,
+  "duration": 3.72,
+  "text": "infrastructure is so capital-intensive."
+ },
+ {
+  "start": 862.0,
+  "duration": 3.64,
+  "text": "You're not just buying chips, you're"
+ },
+ {
+  "start": 863.52,
+  "duration": 6.8,
+  "text": "buying a complete industrial system."
+ },
+ {
+  "start": 865.64,
+  "duration": 7.24,
+  "text": "GPUs, HBM, CPUs, DRAM, NAND, networking,"
+ },
+ {
+  "start": 870.32,
+  "duration": 4.44,
+  "text": "power delivery, packaging, software, and"
+ },
+ {
+  "start": 872.88,
+  "duration": 4.72,
+  "text": "buildings. So, packaging, which is the"
+ },
+ {
+  "start": 874.76,
+  "duration": 5.079,
+  "text": "part nobody talks about until it breaks."
+ },
+ {
+  "start": 877.6,
+  "duration": 4.16,
+  "text": "HBM is not useful just because it"
+ },
+ {
+  "start": 879.839,
+  "duration": 4.081,
+  "text": "exists. It has to be physically"
+ },
+ {
+  "start": 881.76,
+  "duration": 4.24,
+  "text": "connected to the AI accelerator. That is"
+ },
+ {
+  "start": 883.92,
+  "duration": 3.919,
+  "text": "where advanced packaging comes in."
+ },
+ {
+  "start": 886.0,
+  "duration": 4.28,
+  "text": "Modern AI chips are not just single"
+ },
+ {
+  "start": 887.839,
+  "duration": 4.561,
+  "text": "pieces of silicon sitting alone. They're"
+ },
+ {
+  "start": 890.28,
+  "duration": 4.8,
+  "text": "complex packages that bring together"
+ },
+ {
+  "start": 892.4,
+  "duration": 5.08,
+  "text": "logic chips, memory stacks, substrates,"
+ },
+ {
+  "start": 895.08,
+  "duration": 4.92,
+  "text": "and high-speed connectors. One important"
+ },
+ {
+  "start": 897.48,
+  "duration": 4.6,
+  "text": "packaging approach is called 2.5D"
+ },
+ {
+  "start": 900.0,
+  "duration": 5.08,
+  "text": "packaging. The basic idea is that the"
+ },
+ {
+  "start": 902.08,
+  "duration": 5.4,
+  "text": "GPU or accelerator and the HBM stacks"
+ },
+ {
+  "start": 905.08,
+  "duration": 4.759,
+  "text": "sit side-by-side on a special base layer"
+ },
+ {
+  "start": 907.48,
+  "duration": 3.88,
+  "text": "that allows extremely fast communication"
+ },
+ {
+  "start": 909.839,
+  "duration": 3.281,
+  "text": "between them. This is how the memory"
+ },
+ {
+  "start": 911.36,
+  "duration": 4.96,
+  "text": "gets close enough and connected enough"
+ },
+ {
+  "start": 913.12,
+  "duration": 5.08,
+  "text": "to feed the chip. TSMC's CoWoS packaging"
+ },
+ {
+  "start": 916.32,
+  "duration": 3.84,
+  "text": "technology has become especially"
+ },
+ {
+  "start": 918.2,
+  "duration": 4.16,
+  "text": "important because it helps connect"
+ },
+ {
+  "start": 920.16,
+  "duration": 4.56,
+  "text": "advanced processors with HBM. This"
+ },
+ {
+  "start": 922.36,
+  "duration": 4.6,
+  "text": "packaging capacity has become a major"
+ },
+ {
+  "start": 924.72,
+  "duration": 4.84,
+  "text": "bottleneck in the AI supply chain. This"
+ },
+ {
+  "start": 926.96,
+  "duration": 4.28,
+  "text": "is a strange but important point. You"
+ },
+ {
+  "start": 929.56,
+  "duration": 3.84,
+  "text": "can design the best AI chip in the"
+ },
+ {
+  "start": 931.24,
+  "duration": 4.04,
+  "text": "world, you can manufacture the logic,"
+ },
+ {
+  "start": 933.4,
+  "duration": 4.28,
+  "text": "you can produce the HBM, but if you"
+ },
+ {
+  "start": 935.28,
+  "duration": 4.52,
+  "text": "cannot package them together at scale,"
+ },
+ {
+  "start": 937.68,
+  "duration": 4.08,
+  "text": "you cannot ship the finished product."
+ },
+ {
+  "start": 939.8,
+  "duration": 4.32,
+  "text": "So, the economics of memory are"
+ },
+ {
+  "start": 941.76,
+  "duration": 4.84,
+  "text": "changing. For decades, memory was often"
+ },
+ {
+  "start": 944.12,
+  "duration": 5.0,
+  "text": "viewed as a cyclical commodity business."
+ },
+ {
+  "start": 946.6,
+  "duration": 5.0,
+  "text": "Prices went up, companies added supply,"
+ },
+ {
+  "start": 949.12,
+  "duration": 6.08,
+  "text": "prices went down, and the cycle"
+ },
+ {
+  "start": 951.6,
+  "duration": 5.92,
+  "text": "repeated. AI has changed that story. HBM"
+ },
+ {
+  "start": 955.2,
+  "duration": 4.24,
+  "text": "is not ordinary commodity memory. It is"
+ },
+ {
+  "start": 957.52,
+  "duration": 4.04,
+  "text": "specialized, scarce, hard to"
+ },
+ {
+  "start": 959.44,
+  "duration": 4.32,
+  "text": "manufacture, and essential for the most"
+ },
+ {
+  "start": 961.56,
+  "duration": 3.8,
+  "text": "valuable AI systems in the world. That"
+ },
+ {
+  "start": 963.76,
+  "duration": 3.8,
+  "text": "gives memory manufacturers more"
+ },
+ {
+  "start": 965.36,
+  "duration": 5.36,
+  "text": "strategic importance and a lot more"
+ },
+ {
+  "start": 967.56,
+  "duration": 5.68,
+  "text": "pricing power. If Nvidia, AMD, or custom"
+ },
+ {
+  "start": 970.72,
+  "duration": 4.44,
+  "text": "AI chip company cannot get HBM, they"
+ },
+ {
+  "start": 973.24,
+  "duration": 3.68,
+  "text": "cannot ship enough accelerators. If"
+ },
+ {
+  "start": 975.16,
+  "duration": 4.16,
+  "text": "cloud providers cannot get enough"
+ },
+ {
+  "start": 976.92,
+  "duration": 4.44,
+  "text": "accelerators, they cannot deploy enough"
+ },
+ {
+  "start": 979.32,
+  "duration": 4.04,
+  "text": "AI capacity. If AI capacity is"
+ },
+ {
+  "start": 981.36,
+  "duration": 4.0,
+  "text": "constrained, inference stays more"
+ },
+ {
+  "start": 983.36,
+  "duration": 4.479,
+  "text": "expensive and applications scale way"
+ },
+ {
+  "start": 985.36,
+  "duration": 4.96,
+  "text": "more slowly. Memory becomes a governor"
+ },
+ {
+  "start": 987.839,
+  "duration": 6.0,
+  "text": "on AI growth. This is why companies like"
+ },
+ {
+  "start": 990.32,
+  "duration": 5.28,
+  "text": "SK Hynix, Samsung, and Micron matter so"
+ },
+ {
+  "start": 993.839,
+  "duration": 3.881,
+  "text": "much. They're not just riding the AI"
+ },
+ {
+  "start": 995.6,
+  "duration": 4.96,
+  "text": "wave, they are helping to define how"
+ },
+ {
+  "start": 997.72,
+  "duration": 6.2,
+  "text": "large the AI wave can get. So, agentic"
+ },
+ {
+  "start": 1000.56,
+  "duration": 5.32,
+  "text": "AI, the memory multiplier. Agentic AI"
+ },
+ {
+  "start": 1003.92,
+  "duration": 4.68,
+  "text": "might become one of the biggest drivers"
+ },
+ {
+  "start": 1005.88,
+  "duration": 4.88,
+  "text": "of future memory demand because agents"
+ },
+ {
+  "start": 1008.6,
+  "duration": 4.6,
+  "text": "do not behave like normal chatbot"
+ },
+ {
+  "start": 1010.76,
+  "duration": 5.36,
+  "text": "sessions. A chatbot answers a question"
+ },
+ {
+  "start": 1013.2,
+  "duration": 4.52,
+  "text": "and stops. An AI agent keeps working. It"
+ },
+ {
+  "start": 1016.12,
+  "duration": 4.4,
+  "text": "remembers the objective, tracks the"
+ },
+ {
+  "start": 1017.72,
+  "duration": 5.48,
+  "text": "conversation, calls tools, opens files,"
+ },
+ {
+  "start": 1020.52,
+  "duration": 4.48,
+  "text": "checks results, branches into subtasks,"
+ },
+ {
+  "start": 1023.2,
+  "duration": 3.48,
+  "text": "compares options, and often runs"
+ },
+ {
+  "start": 1025.0,
+  "duration": 4.04,
+  "text": "multiple reasoning loops before"
+ },
+ {
+  "start": 1026.68,
+  "duration": 5.159,
+  "text": "producing an answer. That changes the"
+ },
+ {
+  "start": 1029.04,
+  "duration": 5.24,
+  "text": "memory equation. A simple AI query might"
+ },
+ {
+  "start": 1031.839,
+  "duration": 5.081,
+  "text": "require memory for the model, the user"
+ },
+ {
+  "start": 1034.28,
+  "duration": 4.919,
+  "text": "prompt, the the window, and the output."
+ },
+ {
+  "start": 1036.92,
+  "duration": 4.24,
+  "text": "An agentic workflow needs much more. It"
+ },
+ {
+  "start": 1039.199,
+  "duration": 4.201,
+  "text": "may need memory for the original"
+ },
+ {
+  "start": 1041.16,
+  "duration": 4.52,
+  "text": "instruction, prior steps, intermediate"
+ },
+ {
+  "start": 1043.4,
+  "duration": 4.559,
+  "text": "results, tool outputs, long-running"
+ },
+ {
+  "start": 1045.68,
+  "duration": 4.64,
+  "text": "context, parallel sub-agents, and"
+ },
+ {
+  "start": 1047.959,
+  "duration": 4.641,
+  "text": "persistent state. So, in plain English,"
+ },
+ {
+  "start": 1050.32,
+  "duration": 4.64,
+  "text": "a chatbot needs short-term memory, an"
+ },
+ {
+  "start": 1052.6,
+  "duration": 4.96,
+  "text": "agent needs working memory, project"
+ },
+ {
+  "start": 1054.96,
+  "duration": 4.76,
+  "text": "memory, and a desk covered with open"
+ },
+ {
+  "start": 1057.56,
+  "duration": 5.0,
+  "text": "files. This is why agentic AI could"
+ },
+ {
+  "start": 1059.72,
+  "duration": 5.32,
+  "text": "create a step change in DRAM demand. The"
+ },
+ {
+  "start": 1062.56,
+  "duration": 4.76,
+  "text": "Micron narrative map estimates that each"
+ },
+ {
+  "start": 1065.04,
+  "duration": 4.48,
+  "text": "active agent could require five to 10x"
+ },
+ {
+  "start": 1067.32,
+  "duration": 4.36,
+  "text": "more memory than a typical chatbot"
+ },
+ {
+  "start": 1069.52,
+  "duration": 4.0,
+  "text": "interaction because agents maintain"
+ },
+ {
+  "start": 1071.68,
+  "duration": 4.4,
+  "text": "longer context, tool histories,"
+ },
+ {
+  "start": 1073.52,
+  "duration": 4.24,
+  "text": "sub-agent branches, and external"
+ },
+ {
+  "start": 1076.08,
+  "duration": 4.04,
+  "text": "knowledge integration. The important"
+ },
+ {
+  "start": 1077.76,
+  "duration": 3.92,
+  "text": "point is that agentic AI does not just"
+ },
+ {
+  "start": 1080.12,
+  "duration": 4.4,
+  "text": "increase the number of queries, it"
+ },
+ {
+  "start": 1081.68,
+  "duration": 5.0,
+  "text": "increases the memory intensity per user."
+ },
+ {
+  "start": 1084.52,
+  "duration": 4.68,
+  "text": "One human using a chatbot might generate"
+ },
+ {
+  "start": 1086.68,
+  "duration": 4.6,
+  "text": "one prompt and one response. One human"
+ },
+ {
+  "start": 1089.2,
+  "duration": 3.64,
+  "text": "using an agent might trigger dozens or"
+ },
+ {
+  "start": 1091.28,
+  "duration": 4.04,
+  "text": "hundreds of behind-the-scenes"
+ },
+ {
+  "start": 1092.84,
+  "duration": 4.24,
+  "text": "operations. Search this, summarize that,"
+ },
+ {
+  "start": 1095.32,
+  "duration": 4.12,
+  "text": "check the spreadsheet, run a scenario,"
+ },
+ {
+  "start": 1097.08,
+  "duration": 4.6,
+  "text": "compare the output, revise the plan, and"
+ },
+ {
+  "start": 1099.44,
+  "duration": 5.04,
+  "text": "monitor over time. That means memory"
+ },
+ {
+  "start": 1101.68,
+  "duration": 6.28,
+  "text": "demand compounds across several layers."
+ },
+ {
+  "start": 1104.48,
+  "duration": 6.92,
+  "text": "More users times more agents per user"
+ },
+ {
+  "start": 1107.96,
+  "duration": 5.88,
+  "text": "times more tasks per agent times more"
+ },
+ {
+  "start": 1111.4,
+  "duration": 4.56,
+  "text": "memory per task times longer"
+ },
+ {
+  "start": 1113.84,
+  "duration": 4.08,
+  "text": "persistence. This is a very different"
+ },
+ {
+  "start": 1115.96,
+  "duration": 4.48,
+  "text": "demand curve from traditional software."
+ },
+ {
+  "start": 1117.92,
+  "duration": 4.72,
+  "text": "In old software, a user opened an app,"
+ },
+ {
+  "start": 1120.44,
+  "duration": 5.04,
+  "text": "did something, and closed it. In agentic"
+ },
+ {
+  "start": 1122.64,
+  "duration": 5.32,
+  "text": "AI, the software may keep working after"
+ },
+ {
+  "start": 1125.48,
+  "duration": 4.88,
+  "text": "the user leaves. It may monitor inboxes,"
+ },
+ {
+  "start": 1127.96,
+  "duration": 4.16,
+  "text": "calendars, code bases, financial models,"
+ },
+ {
+  "start": 1130.36,
+  "duration": 4.24,
+  "text": "legal documents, customer service"
+ },
+ {
+  "start": 1132.12,
+  "duration": 4.48,
+  "text": "tickets, or factory systems. Each"
+ },
+ {
+  "start": 1134.6,
+  "duration": 4.52,
+  "text": "persistent agent becomes a small,"
+ },
+ {
+  "start": 1136.6,
+  "duration": 4.24,
+  "text": "ongoing consumer of compute and memory."
+ },
+ {
+  "start": 1139.12,
+  "duration": 4.2,
+  "text": "This matters for Micron because memory"
+ },
+ {
+  "start": 1140.84,
+  "duration": 5.36,
+  "text": "becomes one of the limiting resources of"
+ },
+ {
+  "start": 1143.32,
+  "duration": 5.8,
+  "text": "agentic AI. The AI agent era requires"
+ },
+ {
+  "start": 1146.2,
+  "duration": 5.92,
+  "text": "not only GPUs, but fast memory around"
+ },
+ {
+  "start": 1149.12,
+  "duration": 4.4,
+  "text": "those GPUs, high-end server DRAM, larger"
+ },
+ {
+  "start": 1152.12,
+  "duration": 4.92,
+  "text": "memory pools, and eventually"
+ },
+ {
+  "start": 1153.52,
+  "duration": 5.6,
+  "text": "technologies like CXL to expand memory"
+ },
+ {
+  "start": 1157.04,
+  "duration": 4.36,
+  "text": "capacity beyond traditional limits. The"
+ },
+ {
+  "start": 1159.12,
+  "duration": 5.08,
+  "text": "uploaded Micron report specifically"
+ },
+ {
+  "start": 1161.4,
+  "duration": 5.2,
+  "text": "identifies AI agents as a next-stage"
+ },
+ {
+  "start": 1164.2,
+  "duration": 4.84,
+  "text": "demand vector because agents maintain"
+ },
+ {
+  "start": 1166.6,
+  "duration": 4.64,
+  "text": "long-running context and core external"
+ },
+ {
+  "start": 1169.04,
+  "duration": 4.56,
+  "text": "tools, multiplying memory demand per"
+ },
+ {
+  "start": 1171.24,
+  "duration": 4.36,
+  "text": "active user compared with traditional"
+ },
+ {
+  "start": 1173.6,
+  "duration": 4.8,
+  "text": "chatbot interactions. The easiest"
+ },
+ {
+  "start": 1175.6,
+  "duration": 5.88,
+  "text": "analogy is this: ChatGPT is like asking"
+ },
+ {
+  "start": 1178.4,
+  "duration": 5.24,
+  "text": "a smart employee a question. Agentic AI"
+ },
+ {
+  "start": 1181.48,
+  "duration": 4.72,
+  "text": "is like hiring that employee to work on"
+ },
+ {
+  "start": 1183.64,
+  "duration": 4.6,
+  "text": "a project all day. The first requires a"
+ },
+ {
+  "start": 1186.2,
+  "duration": 4.88,
+  "text": "brief burst of attention. The second"
+ },
+ {
+  "start": 1188.24,
+  "duration": 5.44,
+  "text": "requires memory, files, context, tools,"
+ },
+ {
+  "start": 1191.08,
+  "duration": 4.4,
+  "text": "and continuity. This is why agentic AI"
+ },
+ {
+  "start": 1193.68,
+  "duration": 3.84,
+  "text": "could be so important for Micron. It"
+ },
+ {
+  "start": 1195.48,
+  "duration": 4.6,
+  "text": "turns memory from a background component"
+ },
+ {
+  "start": 1197.52,
+  "duration": 4.4,
+  "text": "into a core scaling constraint. If AI"
+ },
+ {
+  "start": 1200.08,
+  "duration": 4.0,
+  "text": "agents become the new interface for"
+ },
+ {
+  "start": 1201.92,
+  "duration": 4.16,
+  "text": "enterprise software, customer service,"
+ },
+ {
+  "start": 1204.08,
+  "duration": 4.28,
+  "text": "coding, research, finance, healthcare,"
+ },
+ {
+  "start": 1206.08,
+  "duration": 3.88,
+  "text": "logistics, and personal productivity,"
+ },
+ {
+  "start": 1208.36,
+  "duration": 4.24,
+  "text": "then memory demand may not grow"
+ },
+ {
+  "start": 1209.96,
+  "duration": 5.04,
+  "text": "linearly. It may grow discontinuously."
+ },
+ {
+  "start": 1212.6,
+  "duration": 5.12,
+  "text": "In that world, the key question is no"
+ },
+ {
+  "start": 1215.0,
+  "duration": 4.76,
+  "text": "longer simply how many GPUs will be"
+ },
+ {
+  "start": 1217.72,
+  "duration": 4.32,
+  "text": "built, but the better question becomes"
+ },
+ {
+  "start": 1219.76,
+  "duration": 4.56,
+  "text": "how many persistent AI workers will the"
+ },
+ {
+  "start": 1222.04,
+  "duration": 5.24,
+  "text": "world run, and how much memory will each"
+ },
+ {
+  "start": 1224.32,
+  "duration": 5.2,
+  "text": "one need to think, remember, reason, and"
+ },
+ {
+  "start": 1227.28,
+  "duration": 4.28,
+  "text": "act. And then we have edge AI and"
+ },
+ {
+  "start": 1229.52,
+  "duration": 4.44,
+  "text": "robotics as the memory leaves the data"
+ },
+ {
+  "start": 1231.56,
+  "duration": 4.92,
+  "text": "center. The next stage of AI is not just"
+ },
+ {
+  "start": 1233.96,
+  "duration": 4.92,
+  "text": "bigger models in bigger data centers. AI"
+ },
+ {
+  "start": 1236.48,
+  "duration": 4.92,
+  "text": "is also moving into the physical world"
+ },
+ {
+  "start": 1238.88,
+  "duration": 4.64,
+  "text": "from phones to laptops, to cars, robots,"
+ },
+ {
+  "start": 1241.4,
+  "duration": 3.88,
+  "text": "drones, medical devices, industrial"
+ },
+ {
+  "start": 1243.52,
+  "duration": 4.6,
+  "text": "machines, security cameras, smart"
+ },
+ {
+  "start": 1245.28,
+  "duration": 4.64,
+  "text": "glasses, and all sorts of home devices."
+ },
+ {
+  "start": 1248.12,
+  "duration": 3.32,
+  "text": "All of these systems need memory, but"
+ },
+ {
+  "start": 1249.92,
+  "duration": 3.84,
+  "text": "they need a different kind of memory"
+ },
+ {
+  "start": 1251.44,
+  "duration": 4.24,
+  "text": "balance. A data center can use huge"
+ },
+ {
+  "start": 1253.76,
+  "duration": 4.68,
+  "text": "amounts of electricity and advanced"
+ },
+ {
+  "start": 1255.68,
+  "duration": 5.4,
+  "text": "cooling. A robot cannot. A phone cannot."
+ },
+ {
+  "start": 1258.44,
+  "duration": 5.32,
+  "text": "A drone definitely cannot. Edge AI needs"
+ },
+ {
+  "start": 1261.08,
+  "duration": 5.24,
+  "text": "memory that is fast, power efficient,"
+ },
+ {
+  "start": 1263.76,
+  "duration": 4.8,
+  "text": "compact, reliable, and affordable."
+ },
+ {
+  "start": 1266.32,
+  "duration": 4.04,
+  "text": "Consider a humanoid robot working in a"
+ },
+ {
+  "start": 1268.56,
+  "duration": 3.92,
+  "text": "factory. It has cameras, sensors,"
+ },
+ {
+  "start": 1270.36,
+  "duration": 4.52,
+  "text": "motors, balance systems, language"
+ },
+ {
+  "start": 1272.48,
+  "duration": 4.12,
+  "text": "interfaces, and task planning software."
+ },
+ {
+  "start": 1274.88,
+  "duration": 3.96,
+  "text": "It needs to understand its environment,"
+ },
+ {
+  "start": 1276.6,
+  "duration": 4.88,
+  "text": "remember what it is doing, respond to"
+ },
+ {
+  "start": 1278.84,
+  "duration": 5.76,
+  "text": "humans, avoid obstacles, and control its"
+ },
+ {
+  "start": 1281.48,
+  "duration": 5.64,
+  "text": "body in real time. That requires memory,"
+ },
+ {
+  "start": 1284.6,
+  "duration": 4.96,
+  "text": "not just storage, not just a database,"
+ },
+ {
+  "start": 1287.12,
+  "duration": 4.16,
+  "text": "real working memory. Or consider an"
+ },
+ {
+  "start": 1289.56,
+  "duration": 4.12,
+  "text": "autonomous vehicle. It may have eight"
+ },
+ {
+  "start": 1291.28,
+  "duration": 4.52,
+  "text": "cameras, radar, ultrasonic sensors,"
+ },
+ {
+  "start": 1293.68,
+  "duration": 4.2,
+  "text": "maps, planning software, and neural"
+ },
+ {
+  "start": 1295.8,
+  "duration": 4.44,
+  "text": "networks running constantly. It has to"
+ },
+ {
+  "start": 1297.88,
+  "duration": 4.32,
+  "text": "process the world in real time. It"
+ },
+ {
+  "start": 1300.24,
+  "duration": 4.76,
+  "text": "cannot say, \"Hold on, the memory bus is"
+ },
+ {
+  "start": 1302.2,
+  "duration": 5.24,
+  "text": "congested.\" Physical AI makes memory a"
+ },
+ {
+  "start": 1305.0,
+  "duration": 5.12,
+  "text": "safety issue. When AI moves from"
+ },
+ {
+  "start": 1307.44,
+  "duration": 5.24,
+  "text": "chatbots to cars and robots, latency"
+ },
+ {
+  "start": 1310.12,
+  "duration": 4.72,
+  "text": "matters, power matters, heat matters,"
+ },
+ {
+  "start": 1312.68,
+  "duration": 4.32,
+  "text": "reliability matters, local memory"
+ },
+ {
+  "start": 1314.84,
+  "duration": 4.72,
+  "text": "matters. This is why memory is central"
+ },
+ {
+  "start": 1317.0,
+  "duration": 4.96,
+  "text": "to Tesla, robotics, autonomous driving,"
+ },
+ {
+  "start": 1319.56,
+  "duration": 4.4,
+  "text": "smartphones, laptops, medical devices,"
+ },
+ {
+  "start": 1321.96,
+  "duration": 4.16,
+  "text": "and industrial automation. The robot's"
+ },
+ {
+  "start": 1323.96,
+  "duration": 4.04,
+  "text": "intelligence is only useful if it can"
+ },
+ {
+  "start": 1326.12,
+  "duration": 3.76,
+  "text": "access the right information at the"
+ },
+ {
+  "start": 1328.0,
+  "duration": 4.24,
+  "text": "right time. So, next up, we have future"
+ },
+ {
+  "start": 1329.88,
+  "duration": 3.56,
+  "text": "memory and promising new technologies."
+ },
+ {
+  "start": 1332.24,
+  "duration": 3.2,
+  "text": "There are several future memory"
+ },
+ {
+  "start": 1333.44,
+  "duration": 5.0,
+  "text": "technologies that could become"
+ },
+ {
+  "start": 1335.44,
+  "duration": 5.56,
+  "text": "important. MRAM stores data using"
+ },
+ {
+  "start": 1338.44,
+  "duration": 4.68,
+  "text": "magnetic states. It is non-volatile,"
+ },
+ {
+  "start": 1341.0,
+  "duration": 4.24,
+  "text": "durable, and potentially useful in"
+ },
+ {
+  "start": 1343.12,
+  "duration": 5.4,
+  "text": "embedded systems, autonomous chips,"
+ },
+ {
+  "start": 1345.24,
+  "duration": 5.96,
+  "text": "industrial devices, and edge AI. ReRAM"
+ },
+ {
+  "start": 1348.52,
+  "duration": 4.36,
+  "text": "stores data using changes in electrical"
+ },
+ {
+  "start": 1351.2,
+  "duration": 3.64,
+  "text": "resistance. It may be useful for"
+ },
+ {
+  "start": 1352.88,
+  "duration": 3.84,
+  "text": "low-power devices and possibly"
+ },
+ {
+  "start": 1354.84,
+  "duration": 3.76,
+  "text": "compute-in-memory"
+ },
+ {
+  "start": 1356.72,
+  "duration": 4.12,
+  "text": "systems. Phase-change memory stores data"
+ },
+ {
+  "start": 1358.6,
+  "duration": 4.32,
+  "text": "by changing materials between different"
+ },
+ {
+  "start": 1360.84,
+  "duration": 5.28,
+  "text": "physical states. It's being explored as"
+ },
+ {
+  "start": 1362.92,
+  "duration": 6.16,
+  "text": "a bridge between DRAM and storage. 3D"
+ },
+ {
+  "start": 1366.12,
+  "duration": 5.4,
+  "text": "DRAM could help extend memory density by"
+ },
+ {
+  "start": 1369.08,
+  "duration": 4.52,
+  "text": "building upwards, just as NAND flash"
+ },
+ {
+  "start": 1371.52,
+  "duration": 3.52,
+  "text": "moved into 3D structures years ago."
+ },
+ {
+  "start": 1373.6,
+  "duration": 3.0,
+  "text": "Processing-in-memory and"
+ },
+ {
+  "start": 1375.04,
+  "duration": 3.56,
+  "text": "compute-in-memory are especially"
+ },
+ {
+  "start": 1376.6,
+  "duration": 3.92,
+  "text": "interesting because they attack the core"
+ },
+ {
+  "start": 1378.6,
+  "duration": 4.44,
+  "text": "problem directly. Instead of moving data"
+ },
+ {
+  "start": 1380.52,
+  "duration": 4.72,
+  "text": "back and forth from memory and compute,"
+ },
+ {
+  "start": 1383.04,
+  "duration": 4.16,
+  "text": "they try to perform some operations"
+ },
+ {
+  "start": 1385.24,
+  "duration": 3.68,
+  "text": "closer to where the data already lives."
+ },
+ {
+  "start": 1387.2,
+  "duration": 3.88,
+  "text": "This sounds obvious. Why carry all the"
+ },
+ {
+  "start": 1388.92,
+  "duration": 4.24,
+  "text": "groceries across town if you can cook"
+ },
+ {
+  "start": 1391.08,
+  "duration": 4.32,
+  "text": "dinner where the groceries already are?"
+ },
+ {
+  "start": 1393.16,
+  "duration": 4.72,
+  "text": "But implementation is hard. Memory"
+ },
+ {
+  "start": 1395.4,
+  "duration": 4.08,
+  "text": "manufacturing and logic manufacturing"
+ },
+ {
+  "start": 1397.88,
+  "duration": 3.4,
+  "text": "are different. While future memory"
+ },
+ {
+  "start": 1399.48,
+  "duration": 4.24,
+  "text": "technologies are promising, the AI"
+ },
+ {
+  "start": 1401.28,
+  "duration": 4.24,
+  "text": "memory problem will likely be solved"
+ },
+ {
+  "start": 1403.72,
+  "duration": 4.8,
+  "text": "through many improvements across the"
+ },
+ {
+  "start": 1405.52,
+  "duration": 6.12,
+  "text": "whole stack, not one miracle technology."
+ },
+ {
+  "start": 1408.52,
+  "duration": 5.48,
+  "text": "AI in space, the next memory frontier."
+ },
+ {
+  "start": 1411.64,
+  "duration": 4.8,
+  "text": "Space-based AI sounds futuristic, but"
+ },
+ {
+  "start": 1414.0,
+  "duration": 4.56,
+  "text": "the logic is straightforward. AI needs"
+ },
+ {
+  "start": 1416.44,
+  "duration": 4.88,
+  "text": "energy, compute, cooling,"
+ },
+ {
+  "start": 1418.56,
+  "duration": 4.68,
+  "text": "communications, and memory. Space may"
+ },
+ {
+  "start": 1421.32,
+  "duration": 4.44,
+  "text": "eventually offer advantages in several"
+ },
+ {
+  "start": 1423.24,
+  "duration": 5.12,
+  "text": "of those areas. Solar energy is abundant"
+ },
+ {
+  "start": 1425.76,
+  "duration": 4.96,
+  "text": "and uninterrupted in orbit. Heat can be"
+ },
+ {
+  "start": 1428.36,
+  "duration": 4.4,
+  "text": "radiated into space. Satellites can"
+ },
+ {
+  "start": 1430.72,
+  "duration": 4.56,
+  "text": "connect directly to global communication"
+ },
+ {
+  "start": 1432.76,
+  "duration": 4.28,
+  "text": "networks. And SpaceX is rapidly lowering"
+ },
+ {
+  "start": 1435.28,
+  "duration": 4.0,
+  "text": "the cost of putting satellites into"
+ },
+ {
+  "start": 1437.04,
+  "duration": 4.8,
+  "text": "orbit. Memory may become even more"
+ },
+ {
+  "start": 1439.28,
+  "duration": 4.96,
+  "text": "important. A space-based AI system would"
+ },
+ {
+  "start": 1441.84,
+  "duration": 4.72,
+  "text": "not simply be a dumb satellite relaying"
+ },
+ {
+  "start": 1444.24,
+  "duration": 3.56,
+  "text": "signals. It could process data locally,"
+ },
+ {
+  "start": 1446.56,
+  "duration": 3.28,
+  "text": "run inference, coordinate"
+ },
+ {
+  "start": 1447.8,
+  "duration": 4.32,
+  "text": "communications, analyze Earth"
+ },
+ {
+  "start": 1449.84,
+  "duration": 4.96,
+  "text": "observational data, support autonomous"
+ },
+ {
+  "start": 1452.12,
+  "duration": 5.24,
+  "text": "robotics, and manage orbital traffic,"
+ },
+ {
+  "start": 1454.8,
+  "duration": 4.48,
+  "text": "and serve as part of a global AI compute"
+ },
+ {
+  "start": 1457.36,
+  "duration": 4.4,
+  "text": "layer. That requires high-performance"
+ },
+ {
+  "start": 1459.28,
+  "duration": 4.36,
+  "text": "memory close to the processor. For"
+ },
+ {
+  "start": 1461.76,
+  "duration": 4.44,
+  "text": "memory companies, this could create a"
+ },
+ {
+  "start": 1463.64,
+  "duration": 4.6,
+  "text": "new demand layer. Orbital AI systems"
+ },
+ {
+  "start": 1466.2,
+  "duration": 4.44,
+  "text": "would need radiation-hardened memory,"
+ },
+ {
+  "start": 1468.24,
+  "duration": 4.68,
+  "text": "low-power memory, high-bandwidth memory,"
+ },
+ {
+  "start": 1470.64,
+  "duration": 3.6,
+  "text": "non-volatile storage, and perhaps"
+ },
+ {
+  "start": 1472.92,
+  "duration": 3.12,
+  "text": "specialized memory architectures"
+ },
+ {
+  "start": 1474.24,
+  "duration": 3.64,
+  "text": "designed for harsh environments. The"
+ },
+ {
+  "start": 1476.04,
+  "duration": 4.2,
+  "text": "constraints are different from"
+ },
+ {
+  "start": 1477.88,
+  "duration": 4.36,
+  "text": "terrestrial data centers. Weight, power,"
+ },
+ {
+  "start": 1480.24,
+  "duration": 4.28,
+  "text": "thermal design, reliability, and"
+ },
+ {
+  "start": 1482.24,
+  "duration": 4.72,
+  "text": "radiation resistance all matter. And"
+ },
+ {
+  "start": 1484.52,
+  "duration": 4.96,
+  "text": "then, of course, we have Terrafab. Elon"
+ },
+ {
+  "start": 1486.96,
+  "duration": 4.92,
+  "text": "described the project as bringing logic,"
+ },
+ {
+  "start": 1489.48,
+  "duration": 5.0,
+  "text": "memory, packaging, testing, and related"
+ },
+ {
+  "start": 1491.88,
+  "duration": 4.32,
+  "text": "semiconductor processes under one roof."
+ },
+ {
+  "start": 1494.48,
+  "duration": 4.32,
+  "text": "Terrafab may eventually become a"
+ },
+ {
+  "start": 1496.2,
+  "duration": 5.08,
+  "text": "long-term competitive threat to external"
+ },
+ {
+  "start": 1498.8,
+  "duration": 5.0,
+  "text": "memory suppliers if Elon can internalize"
+ },
+ {
+  "start": 1501.28,
+  "duration": 5.04,
+  "text": "some portion of HBM or advanced memory"
+ },
+ {
+  "start": 1503.8,
+  "duration": 4.68,
+  "text": "production. Elon is not building Terafab"
+ },
+ {
+  "start": 1506.32,
+  "duration": 3.96,
+  "text": "because memory is unimportant. He's"
+ },
+ {
+  "start": 1508.48,
+  "duration": 4.4,
+  "text": "building Terafab because memory may be"
+ },
+ {
+  "start": 1510.28,
+  "duration": 4.72,
+  "text": "one of the gating constraints on AI,"
+ },
+ {
+  "start": 1512.88,
+  "duration": 4.0,
+  "text": "robotics, autonomous vehicles, and"
+ },
+ {
+  "start": 1515.0,
+  "duration": 4.56,
+  "text": "space-based data centers. Thank you,"
+ },
+ {
+  "start": 1516.88,
+  "duration": 6.48,
+  "text": "Sean, for writing this piece. Go check"
+ },
+ {
+  "start": 1519.56,
+  "duration": 3.8,
+  "text": "him out in the description below."
+ }
+]

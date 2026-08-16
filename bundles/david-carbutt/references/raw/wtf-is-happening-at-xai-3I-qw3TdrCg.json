@@ -1,0 +1,2277 @@
+[
+ {
+  "start": 0.0,
+  "duration": 4.16,
+  "text": "How much do you see XAI as a competitor?"
+ },
+ {
+  "start": 3.24,
+  "duration": 1.76,
+  "text": ">> Yeah, I assume they'll be a really"
+ },
+ {
+  "start": 4.16,
+  "duration": 2.96,
+  "text": "serious competitor."
+ },
+ {
+  "start": 5.0,
+  "duration": 3.16,
+  "text": ">> The only regret I have about XAI is I"
+ },
+ {
+  "start": 7.12,
+  "duration": 3.32,
+  "text": "didn't give him more money."
+ },
+ {
+  "start": 8.16,
+  "duration": 3.72,
+  "text": ">> Do you think there's a chance that XAI"
+ },
+ {
+  "start": 10.44,
+  "duration": 3.04,
+  "text": "are the one that builds AGI?"
+ },
+ {
+  "start": 11.88,
+  "duration": 3.72,
+  "text": ">> Um, it's possible."
+ },
+ {
+  "start": 13.48,
+  "duration": 4.0,
+  "text": ">> We're at the very, very early stage of"
+ },
+ {
+  "start": 15.6,
+  "duration": 5.64,
+  "text": "the intelligence big bang. If it doesn't"
+ },
+ {
+  "start": 17.48,
+  "duration": 3.76,
+  "text": "happen this year, next year for sure."
+ },
+ {
+  "start": 22.08,
+  "duration": 8.8,
+  "text": ">> XAI built a 100,000 GPU cluster in 122"
+ },
+ {
+  "start": 28.16,
+  "duration": 5.48,
+  "text": "days. Industry veterans said it would"
+ },
+ {
+  "start": 30.88,
+  "duration": 5.24,
+  "text": "take 4 years, and the speed, to be"
+ },
+ {
+  "start": 33.64,
+  "duration": 5.16,
+  "text": "honest, isn't the interesting part. The"
+ },
+ {
+  "start": 36.12,
+  "duration": 5.16,
+  "text": "question is what justified moving that"
+ },
+ {
+  "start": 38.8,
+  "duration": 4.72,
+  "text": "fast in the first place. I want to walk"
+ },
+ {
+  "start": 41.28,
+  "duration": 5.48,
+  "text": "you through the empirical observation"
+ },
+ {
+  "start": 43.52,
+  "duration": 5.92,
+  "text": "Dario Amodei, the CEO of Anthropic, has"
+ },
+ {
+  "start": 46.76,
+  "duration": 5.36,
+  "text": "been making since 2017, what it implies"
+ },
+ {
+  "start": 49.44,
+  "duration": 5.24,
+  "text": "for competition at the frontier, and"
+ },
+ {
+  "start": 52.12,
+  "duration": 5.56,
+  "text": "why, if you take the math seriously,"
+ },
+ {
+  "start": 54.68,
+  "duration": 5.48,
+  "text": "Musk's Memphis build is basically proof"
+ },
+ {
+  "start": 57.68,
+  "duration": 5.48,
+  "text": "he understands what's going on better"
+ },
+ {
+  "start": 60.16,
+  "duration": 4.679,
+  "text": "than anyone else. Elon Musk building"
+ },
+ {
+  "start": 63.16,
+  "duration": 4.6,
+  "text": "550,000"
+ },
+ {
+  "start": 64.839,
+  "duration": 5.801,
+  "text": "GPUs in Memphis at a pace that left the"
+ },
+ {
+  "start": 67.76,
+  "duration": 5.56,
+  "text": "entire industry jaw-dropped, if"
+ },
+ {
+  "start": 70.64,
+  "duration": 5.04,
+  "text": "Anthropic's thesis holds, is the only"
+ },
+ {
+  "start": 73.32,
+  "duration": 5.84,
+  "text": "mathematical defensible move in this"
+ },
+ {
+  "start": 75.68,
+  "duration": 5.92,
+  "text": "race. Back in 2017, Amodei and a small"
+ },
+ {
+  "start": 79.16,
+  "duration": 5.72,
+  "text": "team at OpenAI explored the idea that"
+ },
+ {
+  "start": 81.6,
+  "duration": 5.84,
+  "text": "increasing compute, data, and training"
+ },
+ {
+  "start": 84.88,
+  "duration": 5.2,
+  "text": "leads to predictable improvements. The"
+ },
+ {
+  "start": 87.44,
+  "duration": 5.24,
+  "text": "idea was straightforward enough, give a"
+ },
+ {
+  "start": 90.08,
+  "duration": 4.88,
+  "text": "neural network more compute, more data,"
+ },
+ {
+  "start": 92.68,
+  "duration": 5.16,
+  "text": "and more training time, and it gets"
+ },
+ {
+  "start": 94.96,
+  "duration": 5.6,
+  "text": "better, predictably better, like you can"
+ },
+ {
+  "start": 97.84,
+  "duration": 5.04,
+  "text": "plot how much better before you train"
+ },
+ {
+  "start": 100.56,
+  "duration": 5.0,
+  "text": "it. They ran those experiments,"
+ },
+ {
+  "start": 102.88,
+  "duration": 4.84,
+  "text": "capability gains came in roughly on"
+ },
+ {
+  "start": 105.56,
+  "duration": 4.8,
+  "text": "schedule, roughly in line with the"
+ },
+ {
+  "start": 107.72,
+  "duration": 4.4,
+  "text": "prediction. They ran them again, same"
+ },
+ {
+  "start": 110.36,
+  "duration": 4.56,
+  "text": "results, different models, different"
+ },
+ {
+  "start": 112.12,
+  "duration": 5.64,
+  "text": "tasks, different team configurations,"
+ },
+ {
+  "start": 114.92,
+  "duration": 6.16,
+  "text": "and the relationship still held. Kaplan"
+ },
+ {
+  "start": 117.76,
+  "duration": 6.28,
+  "text": "et al. 2020, the scaling laws paper that"
+ },
+ {
+  "start": 121.08,
+  "duration": 5.32,
+  "text": "Amodei co-authored, provided evidence to"
+ },
+ {
+  "start": 124.04,
+  "duration": 5.079,
+  "text": "what they'd been observing. Performance"
+ },
+ {
+  "start": 126.4,
+  "duration": 5.32,
+  "text": "improves as power law function of"
+ },
+ {
+  "start": 129.119,
+  "duration": 4.921,
+  "text": "compute. Double your training budget and"
+ },
+ {
+  "start": 131.72,
+  "duration": 4.52,
+  "text": "your loss drops in a predictable way."
+ },
+ {
+  "start": 134.04,
+  "duration": 4.52,
+  "text": "The log-linear relationship was stable"
+ },
+ {
+  "start": 136.24,
+  "duration": 4.32,
+  "text": "across model sizes spanning orders of"
+ },
+ {
+  "start": 138.56,
+  "duration": 4.28,
+  "text": "magnitude. But keep in mind that later"
+ },
+ {
+  "start": 140.56,
+  "duration": 4.08,
+  "text": "work, including DeepMind's Chinchilla"
+ },
+ {
+  "start": 142.84,
+  "duration": 4.4,
+  "text": "results, showed that the optimal"
+ },
+ {
+  "start": 144.64,
+  "duration": 5.28,
+  "text": "performance depends on balancing compute"
+ },
+ {
+  "start": 147.24,
+  "duration": 5.2,
+  "text": "and data, not just scaling compute"
+ },
+ {
+  "start": 149.92,
+  "duration": 5.44,
+  "text": "alone. The skeptics had a reasonable"
+ },
+ {
+  "start": 152.44,
+  "duration": 5.96,
+  "text": "response to this, which was, \"Sure, it"
+ },
+ {
+  "start": 155.36,
+  "duration": 5.24,
+  "text": "holds until it doesn't.\" Extrapolation"
+ },
+ {
+  "start": 158.4,
+  "duration": 4.24,
+  "text": "from a trend isn't the same as a"
+ },
+ {
+  "start": 160.6,
+  "duration": 4.16,
+  "text": "physical law. You could be one"
+ },
+ {
+  "start": 162.64,
+  "duration": 4.4,
+  "text": "architectural breakaway from the whole"
+ },
+ {
+  "start": 164.76,
+  "duration": 4.32,
+  "text": "thing plateauing. Amodei acknowledges"
+ },
+ {
+  "start": 167.04,
+  "duration": 4.44,
+  "text": "this. He doesn't pretend the pattern"
+ },
+ {
+  "start": 169.08,
+  "duration": 4.64,
+  "text": "must continue forever, only that it has"
+ },
+ {
+  "start": 171.48,
+  "duration": 4.8,
+  "text": "continued consistently enough to take it"
+ },
+ {
+  "start": 173.72,
+  "duration": 5.84,
+  "text": "very seriously. Amodei has described"
+ },
+ {
+  "start": 176.28,
+  "duration": 5.4,
+  "text": "scaling trends as empirically consistent"
+ },
+ {
+  "start": 179.56,
+  "duration": 4.32,
+  "text": "while acknowledging uncertain about how"
+ },
+ {
+  "start": 181.68,
+  "duration": 4.6,
+  "text": "long they will continue. So, not"
+ },
+ {
+  "start": 183.88,
+  "duration": 4.88,
+  "text": "guaranteed, but consistent for close to"
+ },
+ {
+  "start": 186.28,
+  "duration": 4.28,
+  "text": "a decade of concentrated effort. The"
+ },
+ {
+  "start": 188.76,
+  "duration": 4.36,
+  "text": "pattern survived the transition from"
+ },
+ {
+  "start": 190.56,
+  "duration": 5.08,
+  "text": "pure pre-training to reinforcement"
+ },
+ {
+  "start": 193.12,
+  "duration": 4.8,
+  "text": "learning from human feedback. It"
+ },
+ {
+  "start": 195.64,
+  "duration": 4.52,
+  "text": "survived architecture changes, hardware"
+ },
+ {
+  "start": 197.92,
+  "duration": 4.68,
+  "text": "generations, and the introduction of"
+ },
+ {
+  "start": 200.16,
+  "duration": 5.24,
+  "text": "entirely new training approaches. Every"
+ },
+ {
+  "start": 202.6,
+  "duration": 5.88,
+  "text": "time someone said, \"We've hit the wall,\""
+ },
+ {
+  "start": 205.4,
+  "duration": 5.72,
+  "text": "the wall moved. Dario Amodei told Dorsa"
+ },
+ {
+  "start": 208.48,
+  "duration": 6.759,
+  "text": "Patel in February 2026 that the"
+ },
+ {
+  "start": 211.12,
+  "duration": 6.28,
+  "text": "hypothesis is unchanged since 2017. The"
+ },
+ {
+  "start": 215.239,
+  "duration": 3.921,
+  "text": "same log-linear relationship,"
+ },
+ {
+  "start": 217.4,
+  "duration": 4.92,
+  "text": "performance scales with training"
+ },
+ {
+  "start": 219.16,
+  "duration": 5.96,
+  "text": "compute. It's visible in reinforcement"
+ },
+ {
+  "start": 222.32,
+  "duration": 5.199,
+  "text": "learning-based training now, the same"
+ },
+ {
+  "start": 225.12,
+  "duration": 5.2,
+  "text": "way it was in pre-training then. So,"
+ },
+ {
+  "start": 227.519,
+  "duration": 5.081,
+  "text": "that's Amodei's picture, a decade-long"
+ },
+ {
+  "start": 230.32,
+  "duration": 4.6,
+  "text": "empirical observation carefully"
+ },
+ {
+  "start": 232.6,
+  "duration": 6.04,
+  "text": "documented, that more compute produces"
+ },
+ {
+  "start": 234.92,
+  "duration": 6.12,
+  "text": "more capable AI in a predictable way. A"
+ },
+ {
+  "start": 238.64,
+  "duration": 4.56,
+  "text": "pattern that kept showing up. What that"
+ },
+ {
+  "start": 241.04,
+  "duration": 4.64,
+  "text": "pattern implies for competition is where"
+ },
+ {
+  "start": 243.2,
+  "duration": 5.2,
+  "text": "the math gets uncomfortable for some,"
+ },
+ {
+  "start": 245.68,
+  "duration": 4.16,
+  "text": "and it's what makes Musk's strategy"
+ },
+ {
+  "start": 248.4,
+  "duration": 3.52,
+  "text": "logical. Before we get into the"
+ },
+ {
+  "start": 249.84,
+  "duration": 4.28,
+  "text": "implications, a quick word. The"
+ },
+ {
+  "start": 251.92,
+  "duration": 5.599,
+  "text": "companies you're watching in this race,"
+ },
+ {
+  "start": 254.12,
+  "duration": 6.04,
+  "text": "xAI, Anthropic, OpenAI, are all building"
+ },
+ {
+  "start": 257.519,
+  "duration": 5.161,
+  "text": "audiences at a time when most businesses"
+ },
+ {
+  "start": 260.16,
+  "duration": 4.24,
+  "text": "still treat YouTube as an afterthought."
+ },
+ {
+  "start": 262.68,
+  "duration": 4.04,
+  "text": "If you've run a business and you're not"
+ },
+ {
+  "start": 264.4,
+  "duration": 4.44,
+  "text": "using YouTube to bring in clients,"
+ },
+ {
+  "start": 266.72,
+  "duration": 4.32,
+  "text": "you're leaving one of the most underused"
+ },
+ {
+  "start": 268.84,
+  "duration": 5.0,
+  "text": "channels in any industry completely"
+ },
+ {
+  "start": 271.04,
+  "duration": 4.68,
+  "text": "untapped. My team at DC Social Media"
+ },
+ {
+  "start": 273.84,
+  "duration": 4.36,
+  "text": "builds and runs YouTube channels for"
+ },
+ {
+  "start": 275.72,
+  "duration": 4.84,
+  "text": "businesses end to end, the strategy, the"
+ },
+ {
+  "start": 278.2,
+  "duration": 5.08,
+  "text": "content, the whole operation. If that's"
+ },
+ {
+  "start": 280.56,
+  "duration": 4.88,
+  "text": "something worth exploring, the link's in"
+ },
+ {
+  "start": 283.28,
+  "duration": 4.72,
+  "text": "the description below to find out more."
+ },
+ {
+  "start": 285.44,
+  "duration": 4.84,
+  "text": "Now, back to the math because what"
+ },
+ {
+  "start": 288.0,
+  "duration": 4.68,
+  "text": "scaling laws imply for competition is"
+ },
+ {
+  "start": 290.28,
+  "duration": 4.92,
+  "text": "the thing that makes Musk's build-out"
+ },
+ {
+  "start": 292.68,
+  "duration": 4.72,
+  "text": "makes sense. Okay, so what does a"
+ },
+ {
+  "start": 295.2,
+  "duration": 4.52,
+  "text": "log-linear function imply? The"
+ },
+ {
+  "start": 297.4,
+  "duration": 4.8,
+  "text": "relationship is technically a power law"
+ },
+ {
+  "start": 299.72,
+  "duration": 4.88,
+  "text": "or log-linear, meaning that on a chart"
+ },
+ {
+  "start": 302.2,
+  "duration": 4.8,
+  "text": "where both access are logarithmic,"
+ },
+ {
+  "start": 304.6,
+  "duration": 4.36,
+  "text": "capability and compute form a straight"
+ },
+ {
+  "start": 307.0,
+  "duration": 4.96,
+  "text": "line. So, in practical terms, what that"
+ },
+ {
+  "start": 308.96,
+  "duration": 5.88,
+  "text": "really means is each doubling of compute"
+ },
+ {
+  "start": 311.96,
+  "duration": 5.24,
+  "text": "produces roughly constant improvement in"
+ },
+ {
+  "start": 314.84,
+  "duration": 5.12,
+  "text": "performance. Consider what that means"
+ },
+ {
+  "start": 317.2,
+  "duration": 4.12,
+  "text": "for competition. If you're running a 10x"
+ },
+ {
+  "start": 319.96,
+  "duration": 3.6,
+  "text": "larger compute cluster than your"
+ },
+ {
+  "start": 321.32,
+  "duration": 4.56,
+  "text": "competitor, call it a full order of"
+ },
+ {
+  "start": 323.56,
+  "duration": 5.44,
+  "text": "magnitude, you don't get 10x more"
+ },
+ {
+  "start": 325.88,
+  "duration": 5.6,
+  "text": "capability. You get one doubling's worth"
+ },
+ {
+  "start": 329.0,
+  "duration": 4.84,
+  "text": "more. That sounds like a narrowing of"
+ },
+ {
+  "start": 331.48,
+  "duration": 5.04,
+  "text": "the advantage. But, flip that around, if"
+ },
+ {
+  "start": 333.84,
+  "duration": 4.84,
+  "text": "you are behind by 10x in compute, you"
+ },
+ {
+  "start": 336.52,
+  "duration": 4.76,
+  "text": "need a tenfold increase in resources"
+ },
+ {
+  "start": 338.68,
+  "duration": 5.12,
+  "text": "just to close one capability doubling."
+ },
+ {
+  "start": 341.28,
+  "duration": 5.56,
+  "text": "At scale, compute gaps compound"
+ },
+ {
+  "start": 343.8,
+  "duration": 5.76,
+  "text": "asymmetrically. Catching up gets harder"
+ },
+ {
+  "start": 346.84,
+  "duration": 5.2,
+  "text": "the longer you fall behind. Now, add"
+ },
+ {
+  "start": 349.56,
+  "duration": 4.56,
+  "text": "execution speed into the equation. A"
+ },
+ {
+  "start": 352.04,
+  "duration": 4.96,
+  "text": "Moody thesis doesn't just say more"
+ },
+ {
+  "start": 354.12,
+  "duration": 5.48,
+  "text": "compute equals more capability. It says"
+ },
+ {
+  "start": 357.0,
+  "duration": 5.08,
+  "text": "the relationship is predictable, which"
+ },
+ {
+  "start": 359.6,
+  "duration": 4.36,
+  "text": "means whoever can iterate faster, train"
+ },
+ {
+  "start": 362.08,
+  "duration": 4.68,
+  "text": "more runs, more experiments, more"
+ },
+ {
+  "start": 363.96,
+  "duration": 5.76,
+  "text": "evaluation cycles, also builds the most"
+ },
+ {
+  "start": 366.76,
+  "duration": 5.8,
+  "text": "capability per unit time. Speed of"
+ },
+ {
+  "start": 369.72,
+  "duration": 5.32,
+  "text": "iteration compounds on top of scale."
+ },
+ {
+  "start": 372.56,
+  "duration": 5.16,
+  "text": "What Elon is doing, if you follow his"
+ },
+ {
+  "start": 375.04,
+  "duration": 4.8,
+  "text": "logic, is maximizing the rate at which"
+ },
+ {
+  "start": 377.72,
+  "duration": 4.84,
+  "text": "the scaling curve can be climbed."
+ },
+ {
+  "start": 379.84,
+  "duration": 5.48,
+  "text": "Compute per quarter, training runs per"
+ },
+ {
+  "start": 382.56,
+  "duration": 5.72,
+  "text": "month, model generations per year. The"
+ },
+ {
+  "start": 385.32,
+  "duration": 6.08,
+  "text": "122-day build is evidence of something"
+ },
+ {
+  "start": 388.28,
+  "duration": 6.4,
+  "text": "specific about how xAI is positioned to"
+ },
+ {
+  "start": 391.4,
+  "duration": 6.92,
+  "text": "move through this AI race. xAI built the"
+ },
+ {
+  "start": 394.68,
+  "duration": 5.44,
+  "text": "first phase of Colossus in 122 days."
+ },
+ {
+  "start": 398.32,
+  "duration": 4.16,
+  "text": "122."
+ },
+ {
+  "start": 400.12,
+  "duration": 4.52,
+  "text": "xAI had been told the build would take"
+ },
+ {
+  "start": 402.48,
+  "duration": 4.52,
+  "text": "24 months. Industry veterans like"
+ },
+ {
+  "start": 404.64,
+  "duration": 4.32,
+  "text": "Nvidia's Jensen Huang even put the"
+ },
+ {
+  "start": 407.0,
+  "duration": 4.28,
+  "text": "timeline for a cluster of that scale"
+ },
+ {
+  "start": 408.96,
+  "duration": 6.12,
+  "text": "closer to four years. Against that"
+ },
+ {
+  "start": 411.28,
+  "duration": 6.92,
+  "text": "benchmark from Jensen, the 122 build was"
+ },
+ {
+  "start": 415.08,
+  "duration": 5.28,
+  "text": "closer to 12 times faster than what he"
+ },
+ {
+  "start": 418.2,
+  "duration": 6.88,
+  "text": "expected. The second phase added another"
+ },
+ {
+  "start": 420.36,
+  "duration": 7.16,
+  "text": "100,000 GPUs in 92 days. By early 2026,"
+ },
+ {
+  "start": 425.08,
+  "duration": 5.64,
+  "text": "xAI had announced plans and purchased"
+ },
+ {
+  "start": 427.52,
+  "duration": 6.56,
+  "text": "hardware for a 555,000"
+ },
+ {
+  "start": 430.72,
+  "duration": 5.56,
+  "text": "GPU complex targeting 2 gigawatts of"
+ },
+ {
+  "start": 434.08,
+  "duration": 4.52,
+  "text": "total capacity. Though, as of that"
+ },
+ {
+  "start": 436.28,
+  "duration": 4.68,
+  "text": "announcement, active operational power"
+ },
+ {
+  "start": 438.6,
+  "duration": 4.16,
+  "text": "was significantly lower with the 2"
+ },
+ {
+  "start": 440.96,
+  "duration": 4.76,
+  "text": "gigawatt figure representing the"
+ },
+ {
+  "start": 442.76,
+  "duration": 4.88,
+  "text": "buildout rather than the current draw."
+ },
+ {
+  "start": 445.72,
+  "duration": 3.72,
+  "text": "To put it into perspective, that last"
+ },
+ {
+  "start": 447.64,
+  "duration": 4.0,
+  "text": "number, 2 gigawatts, is roughly the"
+ },
+ {
+  "start": 449.44,
+  "duration": 4.92,
+  "text": "output of a small nuclear power plant"
+ },
+ {
+  "start": 451.64,
+  "duration": 5.76,
+  "text": "running continuously entirely to train"
+ },
+ {
+  "start": 454.36,
+  "duration": 5.52,
+  "text": "AI. What makes this possible? Vertical"
+ },
+ {
+  "start": 457.4,
+  "duration": 4.36,
+  "text": "integration. xAI didn't go through the"
+ },
+ {
+  "start": 459.88,
+  "duration": 4.0,
+  "text": "normal procurement and construction"
+ },
+ {
+  "start": 461.76,
+  "duration": 4.52,
+  "text": "channels. They build their own power"
+ },
+ {
+  "start": 463.88,
+  "duration": 5.04,
+  "text": "infrastructure on site, gas turbines,"
+ },
+ {
+  "start": 466.28,
+  "duration": 5.28,
+  "text": "Tesla megapacks, on-site cooling. They"
+ },
+ {
+  "start": 468.92,
+  "duration": 4.96,
+  "text": "partnered directly with Nvidia, Dell,"
+ },
+ {
+  "start": 471.56,
+  "duration": 4.92,
+  "text": "and Supermicro, and manage the supply"
+ },
+ {
+  "start": 473.88,
+  "duration": 5.32,
+  "text": "chain themselves. No landlords, no"
+ },
+ {
+  "start": 476.48,
+  "duration": 5.88,
+  "text": "utility negotiations, no institutional"
+ },
+ {
+  "start": 479.2,
+  "duration": 6.04,
+  "text": "procurement committees, just pure"
+ },
+ {
+  "start": 482.36,
+  "duration": 5.28,
+  "text": "execution. The road map Musk has stated"
+ },
+ {
+  "start": 485.24,
+  "duration": 4.12,
+  "text": "publicly is a million GPUs at one"
+ },
+ {
+  "start": 487.64,
+  "duration": 4.84,
+  "text": "location. It's also something which"
+ },
+ {
+  "start": 489.36,
+  "duration": 4.32,
+  "text": "sounds very bold and Elon Musk-like,"
+ },
+ {
+  "start": 492.48,
+  "duration": 2.72,
+  "text": "which is they're going to have more"
+ },
+ {
+  "start": 493.68,
+  "duration": 4.92,
+  "text": "compute than the rest of the world"
+ },
+ {
+  "start": 495.2,
+  "duration": 5.64,
+  "text": "combined at a single site. So, let's run"
+ },
+ {
+  "start": 498.6,
+  "duration": 4.84,
+  "text": "that through Amodei's framework. If"
+ },
+ {
+  "start": 500.84,
+  "duration": 5.0,
+  "text": "capability scales log-linearly with"
+ },
+ {
+  "start": 503.44,
+  "duration": 4.479,
+  "text": "compute, and you have more compute than"
+ },
+ {
+  "start": 505.84,
+  "duration": 4.76,
+  "text": "everyone else combined, then you have a"
+ },
+ {
+  "start": 507.919,
+  "duration": 5.481,
+  "text": "capability lead that takes everyone else"
+ },
+ {
+  "start": 510.6,
+  "duration": 5.4,
+  "text": "multiple doublings just to reach, let"
+ },
+ {
+  "start": 513.4,
+  "duration": 4.6,
+  "text": "alone overtake. While they're doubling,"
+ },
+ {
+  "start": 516.0,
+  "duration": 4.28,
+  "text": "you can be doubling, too. The lead"
+ },
+ {
+  "start": 518.0,
+  "duration": 4.039,
+  "text": "doesn't shrink, it then compounds over"
+ },
+ {
+  "start": 520.28,
+  "duration": 4.64,
+  "text": "time. Now, there is a counter argument"
+ },
+ {
+  "start": 522.039,
+  "duration": 5.401,
+  "text": "to say here it is, compute isn't the"
+ },
+ {
+  "start": 524.92,
+  "duration": 4.72,
+  "text": "only thing that scales, data quality"
+ },
+ {
+  "start": 527.44,
+  "duration": 4.56,
+  "text": "matters. There's a well-documented"
+ },
+ {
+  "start": 529.64,
+  "duration": 5.04,
+  "text": "concern that high-quality training data"
+ },
+ {
+  "start": 532.0,
+  "duration": 4.36,
+  "text": "is running out. The internet has a"
+ },
+ {
+  "start": 534.68,
+  "duration": 4.52,
+  "text": "finite amount of high-quality"
+ },
+ {
+  "start": 536.36,
+  "duration": 5.72,
+  "text": "human-generated text. Models trained on"
+ },
+ {
+  "start": 539.2,
+  "duration": 6.2,
+  "text": "synthetic data, AI writing about AI"
+ },
+ {
+  "start": 542.08,
+  "duration": 6.16,
+  "text": "writing about AI, risks compounding"
+ },
+ {
+  "start": 545.4,
+  "duration": 5.4,
+  "text": "errors over time. If the data bottleneck"
+ },
+ {
+  "start": 548.24,
+  "duration": 4.4,
+  "text": "is a problem, building a cluster doesn't"
+ },
+ {
+  "start": 550.8,
+  "duration": 4.08,
+  "text": "solve it. You end up with a more"
+ },
+ {
+  "start": 552.64,
+  "duration": 4.64,
+  "text": "powerful engine running on increasingly"
+ },
+ {
+  "start": 554.88,
+  "duration": 5.32,
+  "text": "thin fuel. Colossus becomes a very"
+ },
+ {
+  "start": 557.28,
+  "duration": 4.96,
+  "text": "expensive library with not enough books."
+ },
+ {
+  "start": 560.2,
+  "duration": 3.4,
+  "text": "Dario Amodei doesn't dismiss this. He"
+ },
+ {
+  "start": 562.24,
+  "duration": 3.8,
+  "text": "acknowledges the shift in where"
+ },
+ {
+  "start": 563.6,
+  "duration": 4.16,
+  "text": "capability gains are coming from, noting"
+ },
+ {
+  "start": 566.04,
+  "duration": 3.68,
+  "text": "that the field has moved towards"
+ },
+ {
+  "start": 567.76,
+  "duration": 4.24,
+  "text": "reinforcement learning and synthetic"
+ },
+ {
+  "start": 569.72,
+  "duration": 5.2,
+  "text": "data to extend the scaling curve past"
+ },
+ {
+  "start": 572.0,
+  "duration": 4.88,
+  "text": "the point where internet text runs thin."
+ },
+ {
+  "start": 574.92,
+  "duration": 4.88,
+  "text": "But, this actually strengthens the case"
+ },
+ {
+  "start": 576.88,
+  "duration": 5.04,
+  "text": "for Musk's strategy because RL,"
+ },
+ {
+  "start": 579.8,
+  "duration": 3.8,
+  "text": "reinforcement learning based training,"
+ },
+ {
+  "start": 581.92,
+  "duration": 4.04,
+  "text": "the technique that generates its own"
+ },
+ {
+  "start": 583.6,
+  "duration": 5.04,
+  "text": "training signal through interaction and"
+ },
+ {
+  "start": 585.96,
+  "duration": 5.0,
+  "text": "reward, is compute intensive in a way"
+ },
+ {
+  "start": 588.64,
+  "duration": 4.52,
+  "text": "that pre-training never was. Inference"
+ },
+ {
+  "start": 590.96,
+  "duration": 3.96,
+  "text": "time compute scaling, where the model"
+ },
+ {
+  "start": 593.16,
+  "duration": 4.12,
+  "text": "thinks longer and harder about a problem"
+ },
+ {
+  "start": 594.92,
+  "duration": 4.48,
+  "text": "before answering, is also compute"
+ },
+ {
+  "start": 597.28,
+  "duration": 3.96,
+  "text": "intensive. The data bottleneck pushes"
+ },
+ {
+  "start": 599.4,
+  "duration": 4.96,
+  "text": "the frontier towards compute heavy"
+ },
+ {
+  "start": 601.24,
+  "duration": 5.0,
+  "text": "techniques. Musk isn't building for the"
+ },
+ {
+  "start": 604.36,
+  "duration": 3.72,
+  "text": "last training approach, he's building"
+ },
+ {
+  "start": 606.24,
+  "duration": 3.92,
+  "text": "for the next one. There's also an"
+ },
+ {
+  "start": 608.08,
+  "duration": 4.44,
+  "text": "argument about single site versus"
+ },
+ {
+  "start": 610.16,
+  "duration": 5.04,
+  "text": "distributed compute and how it matters"
+ },
+ {
+  "start": 612.52,
+  "duration": 4.56,
+  "text": "more than the raw GPU count. Before we"
+ },
+ {
+  "start": 615.2,
+  "duration": 4.04,
+  "text": "get into that, if you're watching this"
+ },
+ {
+  "start": 617.08,
+  "duration": 4.4,
+  "text": "and finding the AI landscape genuinely"
+ },
+ {
+  "start": 619.24,
+  "duration": 3.6,
+  "text": "hard to track who the players are, how"
+ },
+ {
+  "start": 621.48,
+  "duration": 3.44,
+  "text": "the infrastructure relates to the"
+ },
+ {
+  "start": 622.84,
+  "duration": 4.08,
+  "text": "models, why hardware decisions made"
+ },
+ {
+  "start": 624.92,
+  "duration": 4.04,
+  "text": "today shape what gets built in two"
+ },
+ {
+  "start": 626.92,
+  "duration": 4.92,
+  "text": "years, I put together a course"
+ },
+ {
+  "start": 628.96,
+  "duration": 5.32,
+  "text": "specifically for that. It's called The"
+ },
+ {
+  "start": 631.84,
+  "duration": 4.28,
+  "text": "AI Landscape, a clear guide to key"
+ },
+ {
+  "start": 634.28,
+  "duration": 4.04,
+  "text": "players. It takes you through the full"
+ },
+ {
+  "start": 636.12,
+  "duration": 4.84,
+  "text": "stack from data and chips to cloud"
+ },
+ {
+  "start": 638.32,
+  "duration": 4.68,
+  "text": "providers, frontier models, and how all"
+ },
+ {
+  "start": 640.96,
+  "duration": 3.4,
+  "text": "of it connects. The hardware section"
+ },
+ {
+  "start": 643.0,
+  "duration": 3.16,
+  "text": "covers exactly the kind of"
+ },
+ {
+  "start": 644.36,
+  "duration": 3.8,
+  "text": "infrastructure decisions we're"
+ },
+ {
+  "start": 646.16,
+  "duration": 4.12,
+  "text": "discussing here. What compute scale"
+ },
+ {
+  "start": 648.16,
+  "duration": 5.04,
+  "text": "actually means for capability and where"
+ },
+ {
+  "start": 650.28,
+  "duration": 5.08,
+  "text": "companies like Nvidia, TSMC, and the"
+ },
+ {
+  "start": 653.2,
+  "duration": 4.32,
+  "text": "hyperscalers fit in. Links in the"
+ },
+ {
+  "start": 655.36,
+  "duration": 4.88,
+  "text": "description if you want to work through"
+ },
+ {
+  "start": 657.52,
+  "duration": 4.72,
+  "text": "it. Now, back to the distributed versus"
+ },
+ {
+  "start": 660.24,
+  "duration": 5.08,
+  "text": "single site question because this is"
+ },
+ {
+  "start": 662.24,
+  "duration": 5.92,
+  "text": "where Musk's bet gets specific in a way"
+ },
+ {
+  "start": 665.32,
+  "duration": 6.28,
+  "text": "that pure GPU counts don't capture."
+ },
+ {
+  "start": 668.16,
+  "duration": 5.64,
+  "text": "OpenAI's Stargate project is, on paper,"
+ },
+ {
+  "start": 671.6,
+  "duration": 3.92,
+  "text": "larger than Colossus. They've announced"
+ },
+ {
+  "start": 673.8,
+  "duration": 4.16,
+  "text": "a half trillion dollar building"
+ },
+ {
+  "start": 675.52,
+  "duration": 5.44,
+  "text": "infrastructure investment and, as of"
+ },
+ {
+  "start": 677.96,
+  "duration": 5.24,
+  "text": "early 2026, claim to have secured 10"
+ },
+ {
+  "start": 680.96,
+  "duration": 3.24,
+  "text": "gigawatts of commitment capacity."
+ },
+ {
+  "start": 683.2,
+  "duration": 3.4,
+  "text": "Although there's a little bit of"
+ },
+ {
+  "start": 684.2,
+  "duration": 5.44,
+  "text": "skepticism from analysis who you are"
+ },
+ {
+  "start": 686.6,
+  "duration": 5.92,
+  "text": "saying secured covers a wide range from"
+ },
+ {
+  "start": 689.64,
+  "duration": 4.96,
+  "text": "fully operational sites to contracted"
+ },
+ {
+  "start": 692.52,
+  "duration": 3.76,
+  "text": "future build-outs. Distributed compute"
+ },
+ {
+  "start": 694.6,
+  "duration": 3.52,
+  "text": "clusters are harder to coordinate for a"
+ },
+ {
+  "start": 696.28,
+  "duration": 4.2,
+  "text": "single training run. When you train a"
+ },
+ {
+  "start": 698.12,
+  "duration": 5.08,
+  "text": "model, you want your GPUs as close"
+ },
+ {
+  "start": 700.48,
+  "duration": 4.52,
+  "text": "together as possible with the fastest"
+ },
+ {
+  "start": 703.2,
+  "duration": 4.04,
+  "text": "possible interconnect because the"
+ },
+ {
+  "start": 705.0,
+  "duration": 5.56,
+  "text": "bottleneck in large-scale training is"
+ },
+ {
+  "start": 707.24,
+  "duration": 5.84,
+  "text": "often communication between GPUs, not"
+ },
+ {
+  "start": 710.56,
+  "duration": 4.44,
+  "text": "computation within them. A cluster"
+ },
+ {
+  "start": 713.08,
+  "duration": 3.96,
+  "text": "spread across multiple sites and"
+ },
+ {
+  "start": 715.0,
+  "duration": 4.84,
+  "text": "multiple hardware vendors is harder to"
+ },
+ {
+  "start": 717.04,
+  "duration": 5.36,
+  "text": "squeeze efficiency out of than a single"
+ },
+ {
+  "start": 719.84,
+  "duration": 4.72,
+  "text": "optimized supercluster. Elon's bet is"
+ },
+ {
+  "start": 722.4,
+  "duration": 5.12,
+  "text": "specifically on the single-site model."
+ },
+ {
+  "start": 724.56,
+  "duration": 5.64,
+  "text": "The claim isn't just more GPUs, it's"
+ },
+ {
+  "start": 727.52,
+  "duration": 4.48,
+  "text": "more GPUs in one place with the fastest"
+ },
+ {
+  "start": 730.2,
+  "duration": 4.24,
+  "text": "interconnect running the biggest"
+ },
+ {
+  "start": 732.0,
+  "duration": 5.12,
+  "text": "training run possible without network"
+ },
+ {
+  "start": 734.44,
+  "duration": 4.68,
+  "text": "latency eating your gains. If that"
+ },
+ {
+  "start": 737.12,
+  "duration": 4.56,
+  "text": "single-site advantage matters and the"
+ },
+ {
+  "start": 739.12,
+  "duration": 4.96,
+  "text": "evidence from HPC, high-performance"
+ },
+ {
+  "start": 741.68,
+  "duration": 6.08,
+  "text": "computing, suggests it does, then the"
+ },
+ {
+  "start": 744.08,
+  "duration": 6.04,
+  "text": "efficiency per GPU at Colossus is higher"
+ },
+ {
+  "start": 747.76,
+  "duration": 3.12,
+  "text": "than the efficiency per GPU across"
+ },
+ {
+  "start": 750.12,
+  "duration": 3.08,
+  "text": "Cerebras'"
+ },
+ {
+  "start": 750.88,
+  "duration": 4.0,
+  "text": "distributed footprint. This, though, is"
+ },
+ {
+  "start": 753.2,
+  "duration": 3.76,
+  "text": "where the implications of all this start"
+ },
+ {
+  "start": 754.88,
+  "duration": 4.08,
+  "text": "getting real because Cerebras' own"
+ },
+ {
+  "start": 756.96,
+  "duration": 4.84,
+  "text": "timeline for what the scaling curve"
+ },
+ {
+  "start": 758.96,
+  "duration": 5.48,
+  "text": "produces, if it continues, is very"
+ },
+ {
+  "start": 761.8,
+  "duration": 5.68,
+  "text": "specific. Cerebras' thesis, stripped"
+ },
+ {
+  "start": 764.44,
+  "duration": 5.32,
+  "text": "down, capability scales predictably with"
+ },
+ {
+  "start": 767.48,
+  "duration": 4.2,
+  "text": "compute. And this pattern has held"
+ },
+ {
+  "start": 769.76,
+  "duration": 4.0,
+  "text": "across every major training approach for"
+ },
+ {
+  "start": 771.68,
+  "duration": 4.56,
+  "text": "nearly a decade. It continued when the"
+ },
+ {
+  "start": 773.76,
+  "duration": 4.079,
+  "text": "training objective changed. It continued"
+ },
+ {
+  "start": 776.24,
+  "duration": 4.56,
+  "text": "when the hardware changed. The"
+ },
+ {
+  "start": 777.839,
+  "duration": 4.561,
+  "text": "hypothesis that it will keep holding has"
+ },
+ {
+  "start": 780.8,
+  "duration": 4.12,
+  "text": "a better track record than any"
+ },
+ {
+  "start": 782.4,
+  "duration": 5.0,
+  "text": "alternative hypothesis. If that"
+ },
+ {
+  "start": 784.92,
+  "duration": 5.0,
+  "text": "hypothesis is correct, then the entity"
+ },
+ {
+  "start": 787.4,
+  "duration": 4.96,
+  "text": "with the most compute at the fastest"
+ },
+ {
+  "start": 789.92,
+  "duration": 5.04,
+  "text": "iteration speed will produce the most"
+ },
+ {
+  "start": 792.36,
+  "duration": 4.88,
+  "text": "capable AI. Historically, efficiency"
+ },
+ {
+  "start": 794.96,
+  "duration": 4.84,
+  "text": "improvements have shown up as a constant"
+ },
+ {
+  "start": 797.24,
+  "duration": 5.24,
+  "text": "factor, reducing the compute required to"
+ },
+ {
+  "start": 799.8,
+  "duration": 4.68,
+  "text": "hit a given capability level, but not"
+ },
+ {
+  "start": 802.48,
+  "duration": 3.92,
+  "text": "eliminating the advantage of having more"
+ },
+ {
+  "start": 804.48,
+  "duration": 4.48,
+  "text": "compute to begin with. Whether that"
+ },
+ {
+  "start": 806.4,
+  "duration": 5.08,
+  "text": "pattern holds as algorithmic progress"
+ },
+ {
+  "start": 808.96,
+  "duration": 4.84,
+  "text": "accelerates is one of the genuinely open"
+ },
+ {
+  "start": 811.48,
+  "duration": 5.24,
+  "text": "questions in this race. Follow that"
+ },
+ {
+  "start": 813.8,
+  "duration": 6.68,
+  "text": "logic and Musk's strategy is correct."
+ },
+ {
+  "start": 816.72,
+  "duration": 7.24,
+  "text": "The speed, 122 days for 100,000 GPU"
+ },
+ {
+  "start": 820.48,
+  "duration": 6.0,
+  "text": "cluster, 92 days for another 100,000, is"
+ },
+ {
+  "start": 823.96,
+  "duration": 5.12,
+  "text": "compression of the iteration cycle. The"
+ },
+ {
+  "start": 826.48,
+  "duration": 6.0,
+  "text": "size, 550,000"
+ },
+ {
+  "start": 829.08,
+  "duration": 5.8,
+  "text": "GPUs today and a roadmap of getting to 1"
+ },
+ {
+  "start": 832.48,
+  "duration": 4.68,
+  "text": "million, is an attempt to claim the"
+ },
+ {
+  "start": 834.88,
+  "duration": 3.96,
+  "text": "largest chunk of the scaling curve"
+ },
+ {
+  "start": 837.16,
+  "duration": 4.36,
+  "text": "before anyone else can. The"
+ },
+ {
+  "start": 838.84,
+  "duration": 4.96,
+  "text": "uncomfortable part isn't the math. The"
+ },
+ {
+  "start": 841.52,
+  "duration": 4.12,
+  "text": "math is looking pretty clean. The"
+ },
+ {
+  "start": 843.8,
+  "duration": 4.72,
+  "text": "uncomfortable part is what that math"
+ },
+ {
+  "start": 845.64,
+  "duration": 5.6,
+  "text": "implies about the structure of this"
+ },
+ {
+  "start": 848.52,
+  "duration": 5.2,
+  "text": "race. If Amodi is right, this may be a"
+ },
+ {
+  "start": 851.24,
+  "duration": 5.48,
+  "text": "race where scale becomes the decision"
+ },
+ {
+  "start": 853.72,
+  "duration": 5.96,
+  "text": "variable, narrowing the field of viable"
+ },
+ {
+  "start": 856.72,
+  "duration": 5.64,
+  "text": "strategies as the compute gap widens. A"
+ },
+ {
+  "start": 859.68,
+  "duration": 4.76,
+  "text": "smaller team with a better algorithm can"
+ },
+ {
+  "start": 862.36,
+  "duration": 4.36,
+  "text": "compete and some have done so"
+ },
+ {
+  "start": 864.44,
+  "duration": 4.32,
+  "text": "meaningfully, but Amodi's argument is"
+ },
+ {
+  "start": 866.72,
+  "duration": 4.36,
+  "text": "that at some point, if the scaling"
+ },
+ {
+  "start": 868.76,
+  "duration": 4.6,
+  "text": "relationship holds, the compute gap"
+ },
+ {
+  "start": 871.08,
+  "duration": 4.56,
+  "text": "becomes wide enough that no algorithmic"
+ },
+ {
+  "start": 873.36,
+  "duration": 4.24,
+  "text": "advantage can bridge it. Amodi"
+ },
+ {
+  "start": 875.64,
+  "duration": 3.64,
+  "text": "acknowledges this feedback loop and his"
+ },
+ {
+  "start": 877.6,
+  "duration": 4.04,
+  "text": "description of what it actually looks"
+ },
+ {
+  "start": 879.28,
+  "duration": 4.16,
+  "text": "like in practice is the part of the"
+ },
+ {
+  "start": 881.64,
+  "duration": 4.08,
+  "text": "thesis that a lot of people writing"
+ },
+ {
+  "start": 883.44,
+  "duration": 4.8,
+  "text": "about scaling laws don't quite"
+ },
+ {
+  "start": 885.72,
+  "duration": 4.56,
+  "text": "understand fully. A quick note, by the"
+ },
+ {
+  "start": 888.24,
+  "duration": 3.68,
+  "text": "way, most of you guys watching this"
+ },
+ {
+  "start": 890.28,
+  "duration": 3.88,
+  "text": "aren't subscribed. If you want to keep"
+ },
+ {
+  "start": 891.92,
+  "duration": 4.04,
+  "text": "following how the AI race develops, the"
+ },
+ {
+  "start": 894.16,
+  "duration": 3.84,
+  "text": "infrastructure decisions, the capability"
+ },
+ {
+  "start": 895.96,
+  "duration": 3.56,
+  "text": "milestones, what's actually happening"
+ },
+ {
+  "start": 898.0,
+  "duration": 3.6,
+  "text": "underneath the announcements,"
+ },
+ {
+  "start": 899.52,
+  "duration": 4.16,
+  "text": "subscribing is the easiest way to stay"
+ },
+ {
+  "start": 901.6,
+  "duration": 4.4,
+  "text": "in the loop and help support the"
+ },
+ {
+  "start": 903.68,
+  "duration": 4.52,
+  "text": "channel. So, the feedback loop and what"
+ },
+ {
+  "start": 906.0,
+  "duration": 5.08,
+  "text": "Amodi actually says capability looks"
+ },
+ {
+  "start": 908.2,
+  "duration": 5.56,
+  "text": "like if the curve continues. Amodi calls"
+ },
+ {
+  "start": 911.08,
+  "duration": 5.64,
+  "text": "this the feedback loop, a country of"
+ },
+ {
+  "start": 913.76,
+  "duration": 6.44,
+  "text": "geniuses in a data center. 50 million"
+ },
+ {
+  "start": 916.72,
+  "duration": 7.0,
+  "text": "Nobel Prize-level winning AIs running at"
+ },
+ {
+  "start": 920.2,
+  "duration": 6.16,
+  "text": "10 to 100 times human speed, he says is"
+ },
+ {
+  "start": 923.72,
+  "duration": 4.56,
+  "text": "plausible in 1 to 2 years from now. It"
+ },
+ {
+  "start": 926.36,
+  "duration": 4.24,
+  "text": "would require a lot of things to hold"
+ },
+ {
+  "start": 928.28,
+  "duration": 4.84,
+  "text": "that haven't been tested at scale, but"
+ },
+ {
+  "start": 930.6,
+  "duration": 4.84,
+  "text": "the key point of the argument, more"
+ },
+ {
+  "start": 933.12,
+  "duration": 4.44,
+  "text": "compute, predictable capability gains,"
+ },
+ {
+  "start": 935.44,
+  "duration": 4.32,
+  "text": "compounding advantage, is the same"
+ },
+ {
+  "start": 937.56,
+  "duration": 6.16,
+  "text": "structure Amodei has been making since"
+ },
+ {
+  "start": 939.76,
+  "duration": 5.72,
+  "text": "2017 and it has held up. Which means if"
+ },
+ {
+  "start": 943.72,
+  "duration": 4.08,
+  "text": "you're trying to figure out why Musk is"
+ },
+ {
+  "start": 945.48,
+  "duration": 4.56,
+  "text": "doing what he's doing, why he built a"
+ },
+ {
+  "start": 947.8,
+  "duration": 3.76,
+  "text": "gigawatt AI cluster in Memphis faster"
+ },
+ {
+  "start": 950.04,
+  "duration": 3.6,
+  "text": "than anyone thought was physically"
+ },
+ {
+  "start": 951.56,
+  "duration": 5.32,
+  "text": "possible, why he's talking about a"
+ },
+ {
+  "start": 953.64,
+  "duration": 5.48,
+  "text": "million GPUs at one site, why the stated"
+ },
+ {
+  "start": 956.88,
+  "duration": 4.12,
+  "text": "ambition is to have more compute than"
+ },
+ {
+  "start": 959.12,
+  "duration": 4.48,
+  "text": "the rest of the world combined, the"
+ },
+ {
+  "start": 961.0,
+  "duration": 4.72,
+  "text": "answer isn't hard to find. He read the"
+ },
+ {
+  "start": 963.6,
+  "duration": 4.84,
+  "text": "paper, he believes the math, he's"
+ },
+ {
+  "start": 965.72,
+  "duration": 4.76,
+  "text": "playing the only move that follows from"
+ },
+ {
+  "start": 968.44,
+  "duration": 4.76,
+  "text": "it. So, what does Amodei say about the"
+ },
+ {
+  "start": 970.48,
+  "duration": 5.32,
+  "text": "timeline? The benchmark Amodei uses is a"
+ },
+ {
+  "start": 973.2,
+  "duration": 4.24,
+  "text": "performance on a test. He asks, at what"
+ },
+ {
+  "start": 975.8,
+  "duration": 4.24,
+  "text": "point does the AI become better than a"
+ },
+ {
+  "start": 977.44,
+  "duration": 4.64,
+  "text": "human expert at the full range of"
+ },
+ {
+  "start": 980.04,
+  "duration": 4.68,
+  "text": "cognitive tasks that constitute"
+ },
+ {
+  "start": 982.08,
+  "duration": 4.88,
+  "text": "scientific research, not solving a math"
+ },
+ {
+  "start": 984.72,
+  "duration": 4.44,
+  "text": "problem at competition level, not"
+ },
+ {
+  "start": 986.96,
+  "duration": 5.68,
+  "text": "generating plausible text, doing the"
+ },
+ {
+  "start": 989.16,
+  "duration": 6.12,
+  "text": "messy, iterated hypothesis generating,"
+ },
+ {
+  "start": 992.64,
+  "duration": 5.64,
+  "text": "literature synthesizing work that"
+ },
+ {
+  "start": 995.28,
+  "duration": 5.68,
+  "text": "produces new knowledge. His answer is"
+ },
+ {
+  "start": 998.28,
+  "duration": 4.6,
+  "text": "uncomfortable if you take it seriously."
+ },
+ {
+  "start": 1000.96,
+  "duration": 5.24,
+  "text": "It's probably soon. Amodei wrote"
+ },
+ {
+  "start": 1002.88,
+  "duration": 4.88,
+  "text": "Machines of Loving Grace in late 2024,"
+ },
+ {
+  "start": 1006.2,
+  "duration": 4.0,
+  "text": "describing AI systems that could"
+ },
+ {
+  "start": 1007.76,
+  "duration": 5.48,
+  "text": "compress decades of scientific progress"
+ },
+ {
+  "start": 1010.2,
+  "duration": 6.12,
+  "text": "into a few years. Biology, medicine,"
+ },
+ {
+  "start": 1013.24,
+  "duration": 5.52,
+  "text": "mental health, energy, he was projecting"
+ },
+ {
+  "start": 1016.32,
+  "duration": 5.0,
+  "text": "the scaling curve forward at its"
+ },
+ {
+  "start": 1018.76,
+  "duration": 4.84,
+  "text": "historical rate. If that projection is"
+ },
+ {
+  "start": 1021.32,
+  "duration": 4.84,
+  "text": "even directionally right, then whoever"
+ },
+ {
+  "start": 1023.6,
+  "duration": 5.16,
+  "text": "controls the most capable model in 2027"
+ },
+ {
+  "start": 1026.16,
+  "duration": 5.48,
+  "text": "or 2028 controls the system that is"
+ },
+ {
+  "start": 1028.76,
+  "duration": 4.64,
+  "text": "designing its own successor. The entity"
+ },
+ {
+  "start": 1031.64,
+  "duration": 4.199,
+  "text": "with the largest training cluster in"
+ },
+ {
+  "start": 1033.4,
+  "duration": 5.16,
+  "text": "that window, the one that can run the"
+ },
+ {
+  "start": 1035.839,
+  "duration": 4.801,
+  "text": "most RL experiments, the most alignment"
+ },
+ {
+  "start": 1038.56,
+  "duration": 4.48,
+  "text": "evaluations, the most capability"
+ },
+ {
+  "start": 1040.64,
+  "duration": 4.48,
+  "text": "assessments per month is in a different"
+ },
+ {
+  "start": 1043.04,
+  "duration": 4.96,
+  "text": "position than anyone running a smaller"
+ },
+ {
+  "start": 1045.12,
+  "duration": 5.32,
+  "text": "cluster. Execution speed matters beyond"
+ },
+ {
+  "start": 1048.0,
+  "duration": 4.88,
+  "text": "just being impressive. Musk is racing to"
+ },
+ {
+  "start": 1050.44,
+  "duration": 4.6,
+  "text": "have the largest, most capable training"
+ },
+ {
+  "start": 1052.88,
+  "duration": 4.72,
+  "text": "infrastructure at the moment when AI"
+ },
+ {
+  "start": 1055.04,
+  "duration": 4.64,
+  "text": "systems start meaningfully accelerating"
+ },
+ {
+  "start": 1057.6,
+  "duration": 4.68,
+  "text": "their own development. That's a"
+ },
+ {
+  "start": 1059.68,
+  "duration": 4.88,
+  "text": "different bet than just build more GPUs."
+ },
+ {
+  "start": 1062.28,
+  "duration": 4.84,
+  "text": "It's a bet that the next transition from"
+ },
+ {
+  "start": 1064.56,
+  "duration": 5.48,
+  "text": "AI that helps humans to AI that is"
+ },
+ {
+  "start": 1067.12,
+  "duration": 5.12,
+  "text": "designing AI happens in a specific,"
+ },
+ {
+  "start": 1070.04,
+  "duration": 4.88,
+  "text": "narrow window, and the only way to be"
+ },
+ {
+  "start": 1072.24,
+  "duration": 5.4,
+  "text": "positioned for it is to be already at"
+ },
+ {
+  "start": 1074.92,
+  "duration": 4.88,
+  "text": "scale. If Amodei is right and Musk"
+ },
+ {
+  "start": 1077.64,
+  "duration": 4.08,
+  "text": "doesn't build Colossus, the loss is"
+ },
+ {
+  "start": 1079.8,
+  "duration": 4.52,
+  "text": "enormous. Someone else controls the"
+ },
+ {
+  "start": 1081.72,
+  "duration": 4.88,
+  "text": "system that designs the next system. If"
+ },
+ {
+  "start": 1084.32,
+  "duration": 4.32,
+  "text": "Musk builds Colossus and Amodei turns"
+ },
+ {
+  "start": 1086.6,
+  "duration": 4.44,
+  "text": "out to be wrong, if the scaling curve"
+ },
+ {
+  "start": 1088.64,
+  "duration": 4.68,
+  "text": "plateaus, if data runs out, if"
+ },
+ {
+  "start": 1091.04,
+  "duration": 5.08,
+  "text": "algorithmic alternatives emerge that"
+ },
+ {
+  "start": 1093.32,
+  "duration": 4.52,
+  "text": "make raw compute less decisive, then the"
+ },
+ {
+  "start": 1096.12,
+  "duration": 4.16,
+  "text": "loss is a very expensive cluster that"
+ },
+ {
+  "start": 1097.84,
+  "duration": 4.84,
+  "text": "can still run inference and train, but"
+ },
+ {
+  "start": 1100.28,
+  "duration": 4.6,
+  "text": "not transcend models. The downside is a"
+ },
+ {
+  "start": 1102.68,
+  "duration": 5.68,
+  "text": "few hundred billion dollars and a slower"
+ },
+ {
+  "start": 1104.88,
+  "duration": 3.48,
+  "text": "than expected business."
+ }
+]

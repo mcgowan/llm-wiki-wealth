@@ -61,3 +61,4 @@ The channel expects the 6,800-6,850 zone to host the next battle: after a one-se
 - [Investors Go All In…](/topics/investors-go-all-in-O42KphQFG3A.md) — continuation — software dark-pool accumulation grows into the biggest print ever
 - [Nothing Good Happens Here…](/topics/nothing-good-happens-here-wTcv_8bMhRA.md) — outcome — 200-day storyline flips as ceasefire gaps price back above
 - [This Has Only Happened 3 Times…](/topics/this-has-only-happened-3-times-GmUSi8MYEVg.md) — outcome — software revival persists into May's record Microsoft print
+- [FX Evolution Scorecard 2026](../../theses/topics/fx-evolution-scorecard-2026.md) — synthesis — this episode is a source for the thesis

@@ -61,3 +61,5 @@ For the holiday-shortened week the channel expects a choppy, sector-driven marke
 - [2026 Is Getting Crazy...](/topics/2026-is-getting-crazy-9JVgJU3WzAM.md) — counterpoint — Bitcoin breakout call meets seven straight down days
 - [YouTube video oHWaZKcuFXc](/topics/oHWaZKcuFXc.md) — shared-mechanism — record pre-catalyst dark-pool prints in Netflix
 - [Wall Street Starts To Ask Questions?](/topics/wall-street-starts-to-ask-questions-7XlmaFJQuqI.md) — counterpoint — the 104-106K Bitcoin target dies in the bear winter
+- [FX Evolution Scorecard 2026](../../theses/topics/fx-evolution-scorecard-2026.md) — synthesis — this episode is a source for the thesis
+- [The Great Rotation of 2026](../../theses/topics/the-great-rotation-2026.md) — synthesis — this episode is a source for the thesis

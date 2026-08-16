@@ -1,0 +1,3147 @@
+[
+ {
+  "start": 0.0,
+  "duration": 3.24,
+  "text": "A lot of people have written off Open"
+ },
+ {
+  "start": 1.76,
+  "duration": 3.44,
+  "text": "AI, but they might finally be turning"
+ },
+ {
+  "start": 3.24,
+  "duration": 5.04,
+  "text": "things back around. They just raised"
+ },
+ {
+  "start": 5.2,
+  "duration": 5.48,
+  "text": "$122 billion, the largest ever private"
+ },
+ {
+  "start": 8.28,
+  "duration": 4.88,
+  "text": "funding round. They purchased TVPN for"
+ },
+ {
+  "start": 10.68,
+  "duration": 4.48,
+  "text": "$200 billion plus dollars. They cut out"
+ },
+ {
+  "start": 13.16,
+  "duration": 4.8,
+  "text": "Sora. They're re-consolidating every"
+ },
+ {
+  "start": 15.16,
+  "duration": 4.48,
+  "text": "single resource into one singular super"
+ },
+ {
+  "start": 17.96,
+  "duration": 3.88,
+  "text": "app. But there's tension amongst the"
+ },
+ {
+  "start": 19.64,
+  "duration": 3.88,
+  "text": "rankings. Their CFO, Sarah Friar, is"
+ },
+ {
+  "start": 21.84,
+  "duration": 4.2,
+  "text": "reportedly being frozen out ahead of a"
+ },
+ {
+  "start": 23.52,
+  "duration": 4.04,
+  "text": "large IPO. Their CMO just stepped down."
+ },
+ {
+  "start": 26.04,
+  "duration": 3.96,
+  "text": "And there's a lot of tension around"
+ },
+ {
+  "start": 27.56,
+  "duration": 3.84,
+  "text": "whether Open AI will regain the throne"
+ },
+ {
+  "start": 30.0,
+  "duration": 3.08,
+  "text": "from Anthropic. And that's what we're"
+ },
+ {
+  "start": 31.4,
+  "duration": 3.72,
+  "text": "going to be digging into today's"
+ },
+ {
+  "start": 33.08,
+  "duration": 3.96,
+  "text": "episode. We think that Open AI is"
+ },
+ {
+  "start": 35.12,
+  "duration": 3.84,
+  "text": "undergoing a pivot that a lot of people"
+ },
+ {
+  "start": 37.04,
+  "duration": 3.88,
+  "text": "are currently missing. This is the"
+ },
+ {
+  "start": 38.96,
+  "duration": 3.2,
+  "text": "comeback story. And I think it's told in"
+ },
+ {
+  "start": 40.92,
+  "duration": 3.0,
+  "text": "three parts, right? It's like we start"
+ },
+ {
+  "start": 42.16,
+  "duration": 3.04,
+  "text": "with we have this graveyard of things"
+ },
+ {
+  "start": 43.92,
+  "duration": 3.08,
+  "text": "that have gone wrong that led people to"
+ },
+ {
+  "start": 45.2,
+  "duration": 3.32,
+  "text": "believe that Open AI is just kind of"
+ },
+ {
+  "start": 47.0,
+  "duration": 3.08,
+  "text": "getting left behind by Anthropic. And"
+ },
+ {
+  "start": 48.52,
+  "duration": 3.0,
+  "text": "market shares reflected this. But then"
+ },
+ {
+  "start": 50.08,
+  "duration": 3.48,
+  "text": "we have all the things that are actually"
+ },
+ {
+  "start": 51.52,
+  "duration": 4.0,
+  "text": "going on behind the scenes, followed by"
+ },
+ {
+  "start": 53.56,
+  "duration": 3.88,
+  "text": "this conclusion, their magnum opus,"
+ },
+ {
+  "start": 55.52,
+  "duration": 2.92,
+  "text": "which is leading into the IPO, and all"
+ },
+ {
+  "start": 57.44,
+  "duration": 3.0,
+  "text": "of the things they're doing behind the"
+ },
+ {
+  "start": 58.44,
+  "duration": 4.12,
+  "text": "scenes that maybe you're not privy to or"
+ },
+ {
+  "start": 60.44,
+  "duration": 3.56,
+  "text": "recognizing. And starting with Stargate,"
+ },
+ {
+  "start": 62.56,
+  "duration": 3.48,
+  "text": "which may be the biggest failure. I"
+ },
+ {
+  "start": 64.0,
+  "duration": 2.96,
+  "text": "mean, if the headline number was $500"
+ },
+ {
+  "start": 66.04,
+  "duration": 2.24,
+  "text": "billion"
+ },
+ {
+  "start": 66.96,
+  "duration": 2.84,
+  "text": "uh for a data center. And if you"
+ },
+ {
+  "start": 68.28,
+  "duration": 4.24,
+  "text": "remember, Sam Altman was at the White"
+ },
+ {
+  "start": 69.8,
+  "duration": 4.76,
+  "text": "House with um Masayoshi from SoftBank"
+ },
+ {
+  "start": 72.52,
+  "duration": 4.4,
+  "text": "and a few other people announcing half a"
+ },
+ {
+  "start": 74.56,
+  "duration": 5.76,
+  "text": "trillion dollars for these data centers"
+ },
+ {
+  "start": 76.92,
+  "duration": 6.28,
+  "text": "to exist. Open AI has since scrapped the"
+ },
+ {
+  "start": 80.32,
+  "duration": 4.28,
+  "text": "600 MW Abilene extension because it"
+ },
+ {
+  "start": 83.2,
+  "duration": 2.8,
+  "text": "actually would have installed GPUs at a"
+ },
+ {
+  "start": 84.6,
+  "duration": 3.0,
+  "text": "site where the power grid wouldn't be"
+ },
+ {
+  "start": 86.0,
+  "duration": 3.08,
+  "text": "ready until the next gen chips are"
+ },
+ {
+  "start": 87.6,
+  "duration": 3.28,
+  "text": "available. So they've been having a lot"
+ },
+ {
+  "start": 89.08,
+  "duration": 3.72,
+  "text": "of logistical issues. Uh there was"
+ },
+ {
+  "start": 90.88,
+  "duration": 3.48,
+  "text": "another problem that they had where the"
+ },
+ {
+  "start": 92.8,
+  "duration": 3.04,
+  "text": "winter weather in Abilene, where they're"
+ },
+ {
+  "start": 94.36,
+  "duration": 2.8,
+  "text": "building these data centers, literally"
+ },
+ {
+  "start": 95.84,
+  "duration": 2.96,
+  "text": "knocked the liquid cooling offline for"
+ },
+ {
+  "start": 97.16,
+  "duration": 2.8,
+  "text": "multiple days, straining the"
+ },
+ {
+  "start": 98.8,
+  "duration": 3.44,
+  "text": "relationship. They've been having a"
+ },
+ {
+  "start": 99.96,
+  "duration": 5.16,
+  "text": "bunch of issues. And the competitors are"
+ },
+ {
+  "start": 102.24,
+  "duration": 4.44,
+  "text": "kind of coming in to sweep up the mess."
+ },
+ {
+  "start": 105.12,
+  "duration": 3.08,
+  "text": "And it appears as if Open AI is kind of"
+ },
+ {
+  "start": 106.68,
+  "duration": 3.16,
+  "text": "shifting the strategy from building"
+ },
+ {
+  "start": 108.2,
+  "duration": 3.52,
+  "text": "these gigantic data centers to actually"
+ },
+ {
+  "start": 109.84,
+  "duration": 3.92,
+  "text": "just deferring a lot of the money that"
+ },
+ {
+  "start": 111.72,
+  "duration": 3.32,
+  "text": "they raised into cloud infrastructure"
+ },
+ {
+  "start": 113.76,
+  "duration": 3.24,
+  "text": "and just borrowing the compute from"
+ },
+ {
+  "start": 115.04,
+  "duration": 3.96,
+  "text": "other people. So this is the first sign"
+ },
+ {
+  "start": 117.0,
+  "duration": 3.84,
+  "text": "of things that weren't going so well."
+ },
+ {
+  "start": 119.0,
+  "duration": 3.6,
+  "text": "Grand ambitions, signed at the White"
+ },
+ {
+  "start": 120.84,
+  "duration": 3.16,
+  "text": "House, didn't really convert into"
+ },
+ {
+  "start": 122.6,
+  "duration": 4.48,
+  "text": "everything that they hoped and wanted"
+ },
+ {
+  "start": 124.0,
+  "duration": 5.36,
+  "text": "for. You could also argue that OpenAI"
+ },
+ {
+  "start": 127.08,
+  "duration": 4.36,
+  "text": "were the singular prop for the entire"
+ },
+ {
+  "start": 129.36,
+  "duration": 3.96,
+  "text": "GPU economy, right? They started this"
+ },
+ {
+  "start": 131.44,
+  "duration": 3.72,
+  "text": "whole circular economy by signing all"
+ },
+ {
+  "start": 133.32,
+  "duration": 4.36,
+  "text": "these partnerships and deals, but it"
+ },
+ {
+  "start": 135.16,
+  "duration": 4.44,
+  "text": "wasn't just GPUs. It was also the memory"
+ },
+ {
+  "start": 137.68,
+  "duration": 4.44,
+  "text": "supply, which is required to build the"
+ },
+ {
+  "start": 139.6,
+  "duration": 4.32,
+  "text": "GPU. So, every single layer of the picks"
+ },
+ {
+  "start": 142.12,
+  "duration": 3.76,
+  "text": "and shovels, OpenAI was involved. They"
+ },
+ {
+  "start": 143.92,
+  "duration": 3.96,
+  "text": "committed to a purchase I think around"
+ },
+ {
+  "start": 145.88,
+  "duration": 3.88,
+  "text": "40% of the global memory supply, and"
+ },
+ {
+  "start": 147.88,
+  "duration": 3.48,
+  "text": "they defaulted on that in the last 2"
+ },
+ {
+  "start": 149.76,
+  "duration": 3.4,
+  "text": "weeks. So, a lot of this stuff is"
+ },
+ {
+  "start": 151.36,
+  "duration": 3.52,
+  "text": "starting to implode, and people are"
+ },
+ {
+  "start": 153.16,
+  "duration": 2.96,
+  "text": "fearful of OpenAI's success based off of"
+ },
+ {
+  "start": 154.88,
+  "duration": 3.4,
+  "text": "that. But, it's not just the"
+ },
+ {
+  "start": 156.12,
+  "duration": 4.36,
+  "text": "infrastructure side of things. We have"
+ },
+ {
+  "start": 158.28,
+  "duration": 3.64,
+  "text": "to talk about the competition between um"
+ },
+ {
+  "start": 160.48,
+  "duration": 3.16,
+  "text": "the other major competitor for them,"
+ },
+ {
+  "start": 161.92,
+  "duration": 3.52,
+  "text": "which is Anthropic. And Anthropic and"
+ },
+ {
+  "start": 163.64,
+  "duration": 3.76,
+  "text": "they've been cooking in multiple ways,"
+ },
+ {
+  "start": 165.44,
+  "duration": 4.12,
+  "text": "the primary one being enterprise. Now,"
+ },
+ {
+  "start": 167.4,
+  "duration": 3.64,
+  "text": "if you looked at this chart uh about a"
+ },
+ {
+  "start": 169.56,
+  "duration": 4.0,
+  "text": "year and a half ago, it would be the"
+ },
+ {
+  "start": 171.04,
+  "duration": 4.52,
+  "text": "inverse. OpenAI had the dominance in the"
+ },
+ {
+  "start": 173.56,
+  "duration": 3.8,
+  "text": "enterprise market share. Everyone in"
+ },
+ {
+  "start": 175.56,
+  "duration": 3.32,
+  "text": "Fortune 500 was using ChatGPT, and at"
+ },
+ {
+  "start": 177.36,
+  "duration": 3.56,
+  "text": "some point in the last year and a half,"
+ },
+ {
+  "start": 178.88,
+  "duration": 3.8,
+  "text": "that flipped pretty aggressively. People"
+ },
+ {
+  "start": 180.92,
+  "duration": 3.319,
+  "text": "became really fond of coding AI. It"
+ },
+ {
+  "start": 182.68,
+  "duration": 4.16,
+  "text": "started becoming productive within their"
+ },
+ {
+  "start": 184.239,
+  "duration": 4.881,
+  "text": "own business. And um Anthropic took the"
+ },
+ {
+  "start": 186.84,
+  "duration": 4.6,
+  "text": "lead. They now have a 73%"
+ },
+ {
+  "start": 189.12,
+  "duration": 4.28,
+  "text": "um market dominance on first-time"
+ },
+ {
+  "start": 191.44,
+  "duration": 3.92,
+  "text": "enterprise usage. And it's not just"
+ },
+ {
+  "start": 193.4,
+  "duration": 5.0,
+  "text": "enterprise usage, Anthropic has also"
+ },
+ {
+  "start": 195.36,
+  "duration": 4.32,
+  "text": "flipped uh their own trend on retail. Uh"
+ },
+ {
+  "start": 198.4,
+  "duration": 3.839,
+  "text": "recently, they were adding around a"
+ },
+ {
+  "start": 199.68,
+  "duration": 4.6,
+  "text": "million users, a million sign-ups per"
+ },
+ {
+  "start": 202.239,
+  "duration": 3.241,
+  "text": "day. And this came after the Pentagon"
+ },
+ {
+  "start": 204.28,
+  "duration": 3.239,
+  "text": "fallout where Anthropic stood their"
+ },
+ {
+  "start": 205.48,
+  "duration": 3.84,
+  "text": "ground, and a lot of retail users really"
+ },
+ {
+  "start": 207.519,
+  "duration": 3.921,
+  "text": "admired that. So, um"
+ },
+ {
+  "start": 209.32,
+  "duration": 3.84,
+  "text": "there is this shuffle or mix that has"
+ },
+ {
+  "start": 211.44,
+  "duration": 4.64,
+  "text": "happened over the last year and a half"
+ },
+ {
+  "start": 213.16,
+  "duration": 4.56,
+  "text": "where OpenAI kind of lost that gleam,"
+ },
+ {
+  "start": 216.08,
+  "duration": 3.84,
+  "text": "that number one throne which Sam had"
+ },
+ {
+  "start": 217.72,
+  "duration": 4.28,
+  "text": "held onto for the first couple of years"
+ },
+ {
+  "start": 219.92,
+  "duration": 3.52,
+  "text": "of OpenAI, and there's real competition"
+ },
+ {
+  "start": 222.0,
+  "duration": 3.2,
+  "text": "in the play now. Well, for a while,"
+ },
+ {
+  "start": 223.44,
+  "duration": 3.48,
+  "text": "ChatGPT was synonymous with AI for a lot"
+ },
+ {
+  "start": 225.2,
+  "duration": 4.24,
+  "text": "of people. It's like people thought that"
+ },
+ {
+  "start": 226.92,
+  "duration": 4.48,
+  "text": "ChatGPT was AI. It was the entirety of"
+ },
+ {
+  "start": 229.44,
+  "duration": 3.76,
+  "text": "AI. And what Anthropic has done has kind"
+ },
+ {
+  "start": 231.4,
+  "duration": 3.56,
+  "text": "of punctured a hole in that"
+ },
+ {
+  "start": 233.2,
+  "duration": 3.44,
+  "text": "um perception and saying that, \"Hey,"
+ },
+ {
+  "start": 234.96,
+  "duration": 3.32,
+  "text": "actually AI is multiple companies. In"
+ },
+ {
+  "start": 236.64,
+  "duration": 3.32,
+  "text": "fact, Anthropic is another player.\" And"
+ },
+ {
+  "start": 238.28,
+  "duration": 3.2,
+  "text": "a lot of people have switched over. Now,"
+ },
+ {
+  "start": 239.96,
+  "duration": 2.96,
+  "text": "this very much feels like what is it?"
+ },
+ {
+  "start": 241.48,
+  "duration": 3.08,
+  "text": "Maybe the second inning? The first"
+ },
+ {
+  "start": 242.92,
+  "duration": 3.0,
+  "text": "inning was dominated by ChatGPT. The"
+ },
+ {
+  "start": 244.56,
+  "duration": 3.8,
+  "text": "second one now is showing some"
+ },
+ {
+  "start": 245.92,
+  "duration": 3.72,
+  "text": "competition. Uh there are some more"
+ },
+ {
+  "start": 248.36,
+  "duration": 2.32,
+  "text": "elements in this graveyard that we need"
+ },
+ {
+  "start": 249.64,
+  "duration": 3.12,
+  "text": "to get through before we can get to the"
+ },
+ {
+  "start": 250.68,
+  "duration": 4.44,
+  "text": "good stuff. Sora being the next biggest"
+ },
+ {
+  "start": 252.76,
+  "duration": 4.599,
+  "text": "one. I mean, Sora was costing allegedly"
+ },
+ {
+  "start": 255.12,
+  "duration": 5.0,
+  "text": "$15 million to run per day with no"
+ },
+ {
+  "start": 257.359,
+  "duration": 4.681,
+  "text": "revenue. And they signed a huge deal"
+ },
+ {
+  "start": 260.12,
+  "duration": 3.4,
+  "text": "with Disney. Now, Disney didn't know"
+ },
+ {
+  "start": 262.04,
+  "duration": 3.2,
+  "text": "that their deal was getting cut until"
+ },
+ {
+  "start": 263.52,
+  "duration": 2.92,
+  "text": "the rest of the world did when Sora came"
+ },
+ {
+  "start": 265.24,
+  "duration": 3.36,
+  "text": "out and announced that they were"
+ },
+ {
+  "start": 266.44,
+  "duration": 4.12,
+  "text": "actually cutting the app. Now, this"
+ },
+ {
+  "start": 268.6,
+  "duration": 4.24,
+  "text": "concerns some people. For me, it was"
+ },
+ {
+  "start": 270.56,
+  "duration": 3.64,
+  "text": "this very exciting thing because Sora I"
+ },
+ {
+  "start": 272.84,
+  "duration": 3.12,
+  "text": "mean, it was the there was the AI slop"
+ },
+ {
+  "start": 274.2,
+  "duration": 3.92,
+  "text": "app, right? Like it's it's like TikTok"
+ },
+ {
+  "start": 275.96,
+  "duration": 4.32,
+  "text": "except for AI only. Um it was a totally"
+ },
+ {
+  "start": 278.12,
+  "duration": 3.44,
+  "text": "different market than what it seems like"
+ },
+ {
+  "start": 280.28,
+  "duration": 2.92,
+  "text": "they're moving towards now. Like we just"
+ },
+ {
+  "start": 281.56,
+  "duration": 4.12,
+  "text": "mentioned, the enterprise market is a"
+ },
+ {
+  "start": 283.2,
+  "duration": 3.719,
+  "text": "huge market that they're going for. And"
+ },
+ {
+  "start": 285.68,
+  "duration": 2.96,
+  "text": "Sora has absolutely nothing to do with"
+ },
+ {
+  "start": 286.919,
+  "duration": 4.121,
+  "text": "that. So, although Sora getting closed"
+ },
+ {
+  "start": 288.64,
+  "duration": 4.0,
+  "text": "down could be perceived as a positive or"
+ },
+ {
+  "start": 291.04,
+  "duration": 3.28,
+  "text": "a negative, there is one last thing in"
+ },
+ {
+  "start": 292.64,
+  "duration": 3.0,
+  "text": "the graveyard that is kind of just"
+ },
+ {
+  "start": 294.32,
+  "duration": 2.48,
+  "text": "purely a negative and it has to do with"
+ },
+ {
+  "start": 295.64,
+  "duration": 2.36,
+  "text": "the leadership shake-up that they're"
+ },
+ {
+  "start": 296.8,
+  "duration": 3.52,
+  "text": "having right now."
+ },
+ {
+  "start": 298.0,
+  "duration": 4.0,
+  "text": "Yeah, so uh if we look at OpenAI's"
+ },
+ {
+  "start": 300.32,
+  "duration": 3.96,
+  "text": "products in general, they've been losing"
+ },
+ {
+  "start": 302.0,
+  "duration": 3.56,
+  "text": "favor, but the team is what binds the"
+ },
+ {
+  "start": 304.28,
+  "duration": 2.56,
+  "text": "company together. That's what they're"
+ },
+ {
+  "start": 305.56,
+  "duration": 2.96,
+  "text": "the people who are building products"
+ },
+ {
+  "start": 306.84,
+  "duration": 3.56,
+  "text": "together. Even they have been suffering"
+ },
+ {
+  "start": 308.52,
+  "duration": 3.6,
+  "text": "a bunch of reshuffling and tension"
+ },
+ {
+  "start": 310.4,
+  "duration": 3.4,
+  "text": "amongst the ranks. So, a few things"
+ },
+ {
+  "start": 312.12,
+  "duration": 5.92,
+  "text": "happened over the last 2 weeks. Number"
+ },
+ {
+  "start": 313.8,
+  "duration": 5.8,
+  "text": "one, um OpenAI's CEO of applications,"
+ },
+ {
+  "start": 318.04,
+  "duration": 4.56,
+  "text": "Fiji Simo, so not to be confused with"
+ },
+ {
+  "start": 319.6,
+  "duration": 4.6,
+  "text": "Sam Altman himself, um she has taken a"
+ },
+ {
+  "start": 322.6,
+  "duration": 3.24,
+  "text": "leave of medical absence for the next"
+ },
+ {
+  "start": 324.2,
+  "duration": 3.36,
+  "text": "couple of weeks. Um there have been"
+ },
+ {
+  "start": 325.84,
+  "duration": 3.84,
+  "text": "rumors for a while now that Fiji has"
+ },
+ {
+  "start": 327.56,
+  "duration": 3.92,
+  "text": "been working remotely from California."
+ },
+ {
+  "start": 329.68,
+  "duration": 3.16,
+  "text": "Um and so, like the fact that she's not"
+ },
+ {
+  "start": 331.48,
+  "duration": 3.2,
+  "text": "going to be able to have focus on this"
+ },
+ {
+  "start": 332.84,
+  "duration": 3.48,
+  "text": "next stage of OpenAI, um kind of"
+ },
+ {
+  "start": 334.68,
+  "duration": 2.48,
+  "text": "suggests that maybe Sam needs to step in"
+ },
+ {
+  "start": 336.32,
+  "duration": 2.52,
+  "text": "or they're under pressure from"
+ },
+ {
+  "start": 337.16,
+  "duration": 3.8,
+  "text": "constrained resources to be able to pull"
+ },
+ {
+  "start": 338.84,
+  "duration": 4.2,
+  "text": "off and execute their vision of securing"
+ },
+ {
+  "start": 340.96,
+  "duration": 4.2,
+  "text": "AGI by the end of this year. Um there's"
+ },
+ {
+  "start": 343.04,
+  "duration": 4.16,
+  "text": "also Sarah Friar, um the CFO, who is"
+ },
+ {
+  "start": 345.16,
+  "duration": 4.04,
+  "text": "reportedly being frozen out from IPO"
+ },
+ {
+  "start": 347.2,
+  "duration": 3.8,
+  "text": "talks. Um, apparently she disagrees with"
+ },
+ {
+  "start": 349.2,
+  "duration": 3.64,
+  "text": "Sam's valuation. Apparently she thinks"
+ },
+ {
+  "start": 351.0,
+  "duration": 3.64,
+  "text": "it's too extreme and Sam doesn't really"
+ },
+ {
+  "start": 352.84,
+  "duration": 3.48,
+  "text": "like that. Then you have the CMO, Kate"
+ },
+ {
+  "start": 354.64,
+  "duration": 3.8,
+  "text": "Rausch, also stepping down from her"
+ },
+ {
+  "start": 356.32,
+  "duration": 4.48,
+  "text": "position. So, I understand that there's"
+ },
+ {
+  "start": 358.44,
+  "duration": 3.84,
+  "text": "a period of consolidation of power under"
+ },
+ {
+  "start": 360.8,
+  "duration": 4.64,
+  "text": "OpenAI. I know that they called a code"
+ },
+ {
+  "start": 362.28,
+  "duration": 5.16,
+  "text": "red about 4 months ago. So, it's to be"
+ },
+ {
+  "start": 365.44,
+  "duration": 3.2,
+  "text": "seen whether this is playing off. And I"
+ },
+ {
+  "start": 367.44,
+  "duration": 3.24,
+  "text": "think the argument that we want to make"
+ },
+ {
+  "start": 368.64,
+  "duration": 3.68,
+  "text": "here, Josh, on this episode is that I"
+ },
+ {
+  "start": 370.68,
+  "duration": 3.04,
+  "text": "think the pivot is working and a lot of"
+ },
+ {
+  "start": 372.32,
+  "duration": 3.2,
+  "text": "people are missing that."
+ },
+ {
+  "start": 373.72,
+  "duration": 2.96,
+  "text": "The CFO news is really exciting. And if"
+ },
+ {
+  "start": 375.52,
+  "duration": 4.72,
+  "text": "you stick around, we'll get into the the"
+ },
+ {
+  "start": 376.68,
+  "duration": 4.8,
+  "text": "CFO OpenAI IPO confrontation that's"
+ },
+ {
+  "start": 380.24,
+  "duration": 2.76,
+  "text": "currently happening, cuz I think that's"
+ },
+ {
+  "start": 381.48,
+  "duration": 3.8,
+  "text": "probably the biggest part of the story."
+ },
+ {
+  "start": 383.0,
+  "duration": 3.96,
+  "text": "But, this is where we go behind the"
+ },
+ {
+  "start": 385.28,
+  "duration": 3.2,
+  "text": "scenes and kind of figure out what has"
+ },
+ {
+  "start": 386.96,
+  "duration": 3.08,
+  "text": "been working. And"
+ },
+ {
+  "start": 388.48,
+  "duration": 2.92,
+  "text": "I think a lot of people don't really"
+ },
+ {
+  "start": 390.04,
+  "duration": 3.16,
+  "text": "they see the headlines that Sora got"
+ },
+ {
+  "start": 391.4,
+  "duration": 3.92,
+  "text": "killed, but they're not exactly sure why"
+ },
+ {
+  "start": 393.2,
+  "duration": 4.92,
+  "text": "and the reasoning of it being actually"
+ },
+ {
+  "start": 395.32,
+  "duration": 5.12,
+  "text": "something positive. Now, Sora compute"
+ },
+ {
+  "start": 398.12,
+  "duration": 4.36,
+  "text": "was a lot. And as we know, because their"
+ },
+ {
+  "start": 400.44,
+  "duration": 3.88,
+  "text": "data centers haven't been going online"
+ },
+ {
+  "start": 402.48,
+  "duration": 3.52,
+  "text": "as fast as they needed to, OpenAI is"
+ },
+ {
+  "start": 404.32,
+  "duration": 3.68,
+  "text": "kind of constrained for compute right"
+ },
+ {
+  "start": 406.0,
+  "duration": 3.24,
+  "text": "now. They have a very limited amount and"
+ },
+ {
+  "start": 408.0,
+  "duration": 3.12,
+  "text": "a lot of that compute has to go to"
+ },
+ {
+  "start": 409.24,
+  "duration": 3.72,
+  "text": "serving users like us, but a lot of it"
+ },
+ {
+  "start": 411.12,
+  "duration": 3.92,
+  "text": "also has to go to researchers for doing"
+ },
+ {
+  "start": 412.96,
+  "duration": 4.4,
+  "text": "research and also training in order to"
+ },
+ {
+  "start": 415.04,
+  "duration": 4.8,
+  "text": "train these new models. Now, by killing"
+ },
+ {
+  "start": 417.36,
+  "duration": 4.28,
+  "text": "Sora, it frees up quite a bit of GPUs"
+ },
+ {
+  "start": 419.84,
+  "duration": 4.92,
+  "text": "because generating video consumes a lot"
+ },
+ {
+  "start": 421.64,
+  "duration": 4.96,
+  "text": "of compute to possibly help them train"
+ },
+ {
+  "start": 424.76,
+  "duration": 4.159,
+  "text": "for this new model. Now, this new model"
+ },
+ {
+  "start": 426.6,
+  "duration": 5.12,
+  "text": "is code named Spud, which is possibly"
+ },
+ {
+  "start": 428.919,
+  "duration": 4.321,
+  "text": "GPT 5.5 or GPT 6. And Sam Altman"
+ },
+ {
+  "start": 431.72,
+  "duration": 4.56,
+  "text": "confirmed that pre-training actually"
+ },
+ {
+  "start": 433.24,
+  "duration": 4.44,
+  "text": "completed on March 24th. And Greg"
+ },
+ {
+  "start": 436.28,
+  "duration": 3.72,
+  "text": "Brockman said this is the result of 2"
+ },
+ {
+  "start": 437.68,
+  "duration": 4.48,
+  "text": "years of research and it seems like this"
+ },
+ {
+  "start": 440.0,
+  "duration": 4.2,
+  "text": "is their perhaps not AGI moment, but"
+ },
+ {
+  "start": 442.16,
+  "duration": 3.6,
+  "text": "this is the really big model they've"
+ },
+ {
+  "start": 444.2,
+  "duration": 3.32,
+  "text": "been training for for a long time. And"
+ },
+ {
+  "start": 445.76,
+  "duration": 3.4,
+  "text": "we've started to see the leaks coming"
+ },
+ {
+  "start": 447.52,
+  "duration": 3.56,
+  "text": "out of what the outputs of this model"
+ },
+ {
+  "start": 449.16,
+  "duration": 3.6,
+  "text": "can actually do. Yeah, so a lot of"
+ },
+ {
+  "start": 451.08,
+  "duration": 2.8,
+  "text": "things have been leaked out of OpenAI"
+ },
+ {
+  "start": 452.76,
+  "duration": 3.32,
+  "text": "over the last week. And we're not"
+ },
+ {
+  "start": 453.88,
+  "duration": 4.76,
+  "text": "entirely sure if what you're seeing on"
+ },
+ {
+  "start": 456.08,
+  "duration": 5.44,
+  "text": "the screen now, their new ChatGPT image"
+ },
+ {
+  "start": 458.64,
+  "duration": 4.64,
+  "text": "to model, is from the new Spud model"
+ },
+ {
+  "start": 461.52,
+  "duration": 4.48,
+  "text": "that you just referenced here, Josh, but"
+ },
+ {
+  "start": 463.28,
+  "duration": 3.72,
+  "text": "it's pretty damn good. And so good."
+ },
+ {
+  "start": 466.0,
+  "duration": 2.52,
+  "text": "Yeah, like look at some of these"
+ },
+ {
+  "start": 467.0,
+  "duration": 2.92,
+  "text": "examples. Like what you're seeing on the"
+ },
+ {
+  "start": 468.52,
+  "duration": 3.2,
+  "text": "screen here is four different examples"
+ },
+ {
+  "start": 469.92,
+  "duration": 4.24,
+  "text": "of four different types of medium that"
+ },
+ {
+  "start": 471.72,
+  "duration": 4.24,
+  "text": "you can generate as um an image. So in"
+ },
+ {
+  "start": 474.16,
+  "duration": 4.96,
+  "text": "this example, you've got the human"
+ },
+ {
+  "start": 475.96,
+  "duration": 4.52,
+  "text": "anatomy in in like incredible detail"
+ },
+ {
+  "start": 479.12,
+  "duration": 3.44,
+  "text": "here and it's all accurate. Like you can"
+ },
+ {
+  "start": 480.48,
+  "duration": 3.52,
+  "text": "kind of zoom in. This is such a basic"
+ },
+ {
+  "start": 482.56,
+  "duration": 3.76,
+  "text": "thing, but a year ago it couldn't do"
+ },
+ {
+  "start": 484.0,
+  "duration": 4.64,
+  "text": "this. It uh couldn't spell English words"
+ },
+ {
+  "start": 486.32,
+  "duration": 3.68,
+  "text": "correctly, let alone Latin words, and it"
+ },
+ {
+  "start": 488.64,
+  "duration": 3.24,
+  "text": "is absolutely nailing it in this"
+ },
+ {
+  "start": 490.0,
+  "duration": 4.6,
+  "text": "example. And then the one over here,"
+ },
+ {
+  "start": 491.88,
+  "duration": 5.16,
+  "text": "it's nailed like the entire global map."
+ },
+ {
+  "start": 494.6,
+  "duration": 5.12,
+  "text": "Um and then we have an example of like a"
+ },
+ {
+  "start": 497.04,
+  "duration": 4.32,
+  "text": "real maybe photo of uh what is this?"
+ },
+ {
+  "start": 499.72,
+  "duration": 2.68,
+  "text": "Bath and Body Works? Where it says,"
+ },
+ {
+  "start": 501.36,
+  "duration": 3.16,
+  "text": "\"Sorry, we're closed for the evening."
+ },
+ {
+  "start": 502.4,
+  "duration": 3.76,
+  "text": "See you tomorrow.\" Um now, a lot of"
+ },
+ {
+  "start": 504.52,
+  "duration": 3.08,
+  "text": "these seem probably quite basic. We've"
+ },
+ {
+  "start": 506.16,
+  "duration": 4.08,
+  "text": "got like a YouTube thumbnail graphic"
+ },
+ {
+  "start": 507.6,
+  "duration": 5.24,
+  "text": "here as well. But in order to get the"
+ },
+ {
+  "start": 510.24,
+  "duration": 3.76,
+  "text": "accuracy, spelling, like look, this is"
+ },
+ {
+  "start": 512.84,
+  "duration": 2.96,
+  "text": "not Mr. Beast that you're seeing on your"
+ },
+ {
+  "start": 514.0,
+  "duration": 3.88,
+  "text": "screen right here. Um these aren't real"
+ },
+ {
+  "start": 515.8,
+  "duration": 4.2,
+  "text": "videos that exist at all. Has been"
+ },
+ {
+  "start": 517.88,
+  "duration": 3.52,
+  "text": "incredibly hard, but now if you were to"
+ },
+ {
+  "start": 520.0,
+  "duration": 3.56,
+  "text": "scroll on X or any other social media"
+ },
+ {
+  "start": 521.4,
+  "duration": 4.36,
+  "text": "platform and see these images, you might"
+ },
+ {
+  "start": 523.56,
+  "duration": 4.52,
+  "text": "be convinced immediately that that is"
+ },
+ {
+  "start": 525.76,
+  "duration": 3.64,
+  "text": "real when really it's not. Yeah,"
+ },
+ {
+  "start": 528.08,
+  "duration": 2.8,
+  "text": "whatever they're doing with this model,"
+ },
+ {
+  "start": 529.4,
+  "duration": 3.52,
+  "text": "it seems like this is the moment in time"
+ },
+ {
+  "start": 530.88,
+  "duration": 3.8,
+  "text": "in which we will no longer be able to"
+ },
+ {
+  "start": 532.92,
+  "duration": 3.36,
+  "text": "tell what's AI generated and what's not."
+ },
+ {
+  "start": 534.68,
+  "duration": 3.24,
+  "text": "Because if I saw any of these photos"
+ },
+ {
+  "start": 536.28,
+  "duration": 3.64,
+  "text": "independently, I would have absolutely"
+ },
+ {
+  "start": 537.92,
+  "duration": 3.36,
+  "text": "no clue that they were generated by AI."
+ },
+ {
+  "start": 539.92,
+  "duration": 3.0,
+  "text": "Down to the handwritten note that we're"
+ },
+ {
+  "start": 541.28,
+  "duration": 4.4,
+  "text": "seeing on screen here, where it actually"
+ },
+ {
+  "start": 542.92,
+  "duration": 4.48,
+  "text": "looks really handwritten, very much like"
+ },
+ {
+  "start": 545.68,
+  "duration": 2.96,
+  "text": "a human wrote it. And that hasn't been"
+ },
+ {
+  "start": 547.4,
+  "duration": 4.4,
+  "text": "the case with a lot of previous AI"
+ },
+ {
+  "start": 548.64,
+  "duration": 5.28,
+  "text": "models. So whatever they have done to"
+ },
+ {
+  "start": 551.8,
+  "duration": 3.88,
+  "text": "to kind of cook this ImageGen model in"
+ },
+ {
+  "start": 553.92,
+  "duration": 3.4,
+  "text": "the background has worked in a way"
+ },
+ {
+  "start": 555.68,
+  "duration": 3.2,
+  "text": "that's very impressive and really"
+ },
+ {
+  "start": 557.32,
+  "duration": 3.6,
+  "text": "powerful. And it's also important to"
+ },
+ {
+  "start": 558.88,
+  "duration": 4.2,
+  "text": "note that Anthropic has no ImageGen"
+ },
+ {
+  "start": 560.92,
+  "duration": 4.16,
+  "text": "capabilities at all. When it comes to"
+ },
+ {
+  "start": 563.08,
+  "duration": 3.92,
+  "text": "anything outside of text, Anthropic just"
+ },
+ {
+  "start": 565.08,
+  "duration": 4.44,
+  "text": "doesn't exist. They're not really a"
+ },
+ {
+  "start": 567.0,
+  "duration": 4.24,
+  "text": "multimodal model at all. And it seems as"
+ },
+ {
+  "start": 569.52,
+  "duration": 3.319,
+  "text": "if ChatGPT now is kind of making a move"
+ },
+ {
+  "start": 571.24,
+  "duration": 3.24,
+  "text": "towards even the Google side of things"
+ },
+ {
+  "start": 572.839,
+  "duration": 3.801,
+  "text": "when competing directly with Nano Banana"
+ },
+ {
+  "start": 574.48,
+  "duration": 3.76,
+  "text": "Pro or Nano Banana Mini, um both of"
+ },
+ {
+  "start": 576.64,
+  "duration": 3.36,
+  "text": "which are unbelievable models. So, this"
+ },
+ {
+  "start": 578.24,
+  "duration": 3.76,
+  "text": "is really exciting to see and I think"
+ },
+ {
+  "start": 580.0,
+  "duration": 3.2,
+  "text": "it's a early step into their new"
+ },
+ {
+  "start": 582.0,
+  "duration": 2.92,
+  "text": "strategy that they're leaning towards,"
+ },
+ {
+  "start": 583.2,
+  "duration": 3.28,
+  "text": "which is the super app. Mhm. And the"
+ },
+ {
+  "start": 584.92,
+  "duration": 2.76,
+  "text": "super app, I think it's probably the"
+ },
+ {
+  "start": 586.48,
+  "duration": 3.0,
+  "text": "reason why a lot of people are switching"
+ },
+ {
+  "start": 587.68,
+  "duration": 3.4,
+  "text": "over to Claude because they have this"
+ },
+ {
+  "start": 589.48,
+  "duration": 3.04,
+  "text": "unbelievable desktop and mobile app that"
+ },
+ {
+  "start": 591.08,
+  "duration": 3.36,
+  "text": "has everything that you want under one"
+ },
+ {
+  "start": 592.52,
+  "duration": 4.48,
+  "text": "roof. If you use Claude, you get access"
+ },
+ {
+  "start": 594.44,
+  "duration": 5.08,
+  "text": "to like the Anthropic models just to"
+ },
+ {
+  "start": 597.0,
+  "duration": 4.2,
+  "text": "chat with. You get access to co-work and"
+ },
+ {
+  "start": 599.52,
+  "duration": 3.04,
+  "text": "you get access to coding along with all"
+ },
+ {
+  "start": 601.2,
+  "duration": 2.72,
+  "text": "of the open Claude functionality that"
+ },
+ {
+  "start": 602.56,
+  "duration": 3.4,
+  "text": "they've recently built in like dispatch"
+ },
+ {
+  "start": 603.92,
+  "duration": 4.4,
+  "text": "that we covered in episode last week."
+ },
+ {
+  "start": 605.96,
+  "duration": 3.96,
+  "text": "And I think that super app is a very"
+ },
+ {
+  "start": 608.32,
+  "duration": 4.0,
+  "text": "powerful thing because the current chat"
+ },
+ {
+  "start": 609.92,
+  "duration": 4.2,
+  "text": "GPT open AI ecosystem is very spread"
+ },
+ {
+  "start": 612.32,
+  "duration": 3.44,
+  "text": "out. If you want to use Sora, you need"
+ },
+ {
+  "start": 614.12,
+  "duration": 3.68,
+  "text": "to download an app, log into your"
+ },
+ {
+  "start": 615.76,
+  "duration": 3.8,
+  "text": "account. If you want to use Codex and"
+ },
+ {
+  "start": 617.8,
+  "duration": 3.04,
+  "text": "write code, you have to create a whole"
+ },
+ {
+  "start": 619.56,
+  "duration": 3.2,
+  "text": "separate entity, you have to download a"
+ },
+ {
+  "start": 620.84,
+  "duration": 3.68,
+  "text": "separate app. It doesn't all happen on"
+ },
+ {
+  "start": 622.76,
+  "duration": 4.76,
+  "text": "the same application and it appears as"
+ },
+ {
+  "start": 624.52,
+  "duration": 4.2,
+  "text": "if OpenAI is officially doing the super"
+ },
+ {
+  "start": 627.52,
+  "duration": 2.96,
+  "text": "app. And this is a really important"
+ },
+ {
+  "start": 628.72,
+  "duration": 4.48,
+  "text": "pivot for the company. Yeah, and the"
+ },
+ {
+  "start": 630.48,
+  "duration": 5.16,
+  "text": "part I like most about this super app is"
+ },
+ {
+  "start": 633.2,
+  "duration": 4.88,
+  "text": "their insane turnaround for coding AI."
+ },
+ {
+  "start": 635.64,
+  "duration": 3.88,
+  "text": "Now, I have to stress at the end of last"
+ },
+ {
+  "start": 638.08,
+  "duration": 3.8,
+  "text": "year it was very clear what the number"
+ },
+ {
+  "start": 639.52,
+  "duration": 5.8,
+  "text": "one coding AI model was. It was Claude"
+ },
+ {
+  "start": 641.88,
+  "duration": 5.8,
+  "text": "Opus 4.6 from Anthropic and it was"
+ },
+ {
+  "start": 645.32,
+  "duration": 4.56,
+  "text": "number one by a country mile. Now,"
+ },
+ {
+  "start": 647.68,
+  "duration": 3.72,
+  "text": "OpenAI since then called a code red and"
+ },
+ {
+  "start": 649.88,
+  "duration": 3.64,
+  "text": "they consolidated all their computer"
+ },
+ {
+  "start": 651.4,
+  "duration": 3.88,
+  "text": "resources, all their research talent to"
+ },
+ {
+  "start": 653.52,
+  "duration": 4.84,
+  "text": "focus on two specific things, building"
+ },
+ {
+  "start": 655.28,
+  "duration": 5.12,
+  "text": "the best generalized LLM and to upgrade"
+ },
+ {
+  "start": 658.36,
+  "duration": 4.32,
+  "text": "their coding model. Why? Because the"
+ },
+ {
+  "start": 660.4,
+  "duration": 4.48,
+  "text": "argument was if you have the best coding"
+ },
+ {
+  "start": 662.68,
+  "duration": 3.28,
+  "text": "AI model, you will basically win the AI"
+ },
+ {
+  "start": 664.88,
+  "duration": 2.959,
+  "text": "race because you could use that coding"
+ },
+ {
+  "start": 665.96,
+  "duration": 3.92,
+  "text": "model to build every other single app"
+ },
+ {
+  "start": 667.839,
+  "duration": 3.481,
+  "text": "that you want to including the next AI"
+ },
+ {
+  "start": 669.88,
+  "duration": 3.12,
+  "text": "models that you release. And a lot of"
+ },
+ {
+  "start": 671.32,
+  "duration": 2.96,
+  "text": "these companies, OpenAI and Anthropic,"
+ },
+ {
+  "start": 673.0,
+  "duration": 3.08,
+  "text": "are currently using their models to"
+ },
+ {
+  "start": 674.28,
+  "duration": 5.559,
+  "text": "build the next model. So, coding, very"
+ },
+ {
+  "start": 676.08,
+  "duration": 6.2,
+  "text": "important. Codex right now is amazing."
+ },
+ {
+  "start": 679.839,
+  "duration": 4.601,
+  "text": "Now, it's not seen that way amongst the"
+ },
+ {
+  "start": 682.28,
+  "duration": 4.44,
+  "text": "average user who are who is vibe coding."
+ },
+ {
+  "start": 684.44,
+  "duration": 4.96,
+  "text": "They still very much prefer Claude code"
+ },
+ {
+  "start": 686.72,
+  "duration": 4.6,
+  "text": "and Opus 4.6 because the personality"
+ },
+ {
+  "start": 689.4,
+  "duration": 4.32,
+  "text": "feels right. It sounds intuitive. It's"
+ },
+ {
+  "start": 691.32,
+  "duration": 3.64,
+  "text": "easy to understand. But, for those of"
+ },
+ {
+  "start": 693.72,
+  "duration": 3.08,
+  "text": "you who are serious about software"
+ },
+ {
+  "start": 694.96,
+  "duration": 4.08,
+  "text": "engineering, a lot of the feedback has"
+ },
+ {
+  "start": 696.8,
+  "duration": 4.52,
+  "text": "since been that Codex is a much better"
+ },
+ {
+  "start": 699.04,
+  "duration": 4.44,
+  "text": "coding agent. Now, that's not entirely"
+ },
+ {
+  "start": 701.32,
+  "duration": 4.16,
+  "text": "true when it comes to spinning up"
+ },
+ {
+  "start": 703.48,
+  "duration": 4.8,
+  "text": "multiple coding agents. A lot of"
+ },
+ {
+  "start": 705.48,
+  "duration": 4.52,
+  "text": "engineers have said Codex kind of loses"
+ },
+ {
+  "start": 708.28,
+  "duration": 2.96,
+  "text": "its ability to coordinate amongst"
+ },
+ {
+  "start": 710.0,
+  "duration": 3.56,
+  "text": "themselves, and therefore they need to"
+ },
+ {
+  "start": 711.24,
+  "duration": 3.92,
+  "text": "use Claude Opus 4.6. But, the turnaround"
+ },
+ {
+  "start": 713.56,
+  "duration": 3.12,
+  "text": "that OpenAI has managed to achieve has"
+ },
+ {
+  "start": 715.16,
+  "duration": 4.2,
+  "text": "been nothing short of amazing, and I"
+ },
+ {
+  "start": 716.68,
+  "duration": 4.76,
+  "text": "think Codex has around 2 million weekly"
+ },
+ {
+  "start": 719.36,
+  "duration": 4.28,
+  "text": "active users, which was up from like"
+ },
+ {
+  "start": 721.44,
+  "duration": 3.8,
+  "text": "100,000 at the start of year. So, very"
+ },
+ {
+  "start": 723.64,
+  "duration": 3.24,
+  "text": "impressive turnaround. It's growing very"
+ },
+ {
+  "start": 725.24,
+  "duration": 2.96,
+  "text": "quickly, and it's a great product. I was"
+ },
+ {
+  "start": 726.88,
+  "duration": 4.0,
+  "text": "building a little website just to test"
+ },
+ {
+  "start": 728.2,
+  "duration": 5.96,
+  "text": "things out comparing Codex directly with"
+ },
+ {
+  "start": 730.88,
+  "duration": 5.68,
+  "text": "Opus 4.6, and Codex Codex was faster, it"
+ },
+ {
+  "start": 734.16,
+  "duration": 4.16,
+  "text": "was more effective, but Claude was"
+ },
+ {
+  "start": 736.56,
+  "duration": 3.52,
+  "text": "easier to use, it was much warmer, much"
+ },
+ {
+  "start": 738.32,
+  "duration": 2.96,
+  "text": "more friendly, and the design I found"
+ },
+ {
+  "start": 740.08,
+  "duration": 3.48,
+  "text": "was just much better in general, the"
+ },
+ {
+  "start": 741.28,
+  "duration": 4.16,
+  "text": "design sense. So, they're both spicy in"
+ },
+ {
+  "start": 743.56,
+  "duration": 3.08,
+  "text": "their own ways, but Codex is an amazing"
+ },
+ {
+  "start": 745.44,
+  "duration": 2.72,
+  "text": "product for people who are hardcore"
+ },
+ {
+  "start": 746.64,
+  "duration": 3.8,
+  "text": "coders and just want the absolute best"
+ },
+ {
+  "start": 748.16,
+  "duration": 4.76,
+  "text": "tokens generated. Yeah. Um now, all of"
+ },
+ {
+  "start": 750.44,
+  "duration": 4.56,
+  "text": "this to say that OpenAI is in a pretty"
+ },
+ {
+  "start": 752.92,
+  "duration": 3.8,
+  "text": "good place, and they have there's been"
+ },
+ {
+  "start": 755.0,
+  "duration": 3.92,
+  "text": "laying the foundation, perhaps a little"
+ },
+ {
+  "start": 756.72,
+  "duration": 3.64,
+  "text": "more quietly than they should have, on"
+ },
+ {
+  "start": 758.92,
+  "duration": 3.0,
+  "text": "the next step forward. And that next"
+ },
+ {
+  "start": 760.36,
+  "duration": 3.92,
+  "text": "step forward really is driven by this"
+ },
+ {
+  "start": 761.92,
+  "duration": 4.68,
+  "text": "IPO. And now, the IPO has been a major"
+ },
+ {
+  "start": 764.28,
+  "duration": 3.88,
+  "text": "point of contention because there is"
+ },
+ {
+  "start": 766.6,
+  "duration": 3.8,
+  "text": "some conflict in the company. But,"
+ },
+ {
+  "start": 768.16,
+  "duration": 4.48,
+  "text": "before we get into the conflict, the new"
+ },
+ {
+  "start": 770.4,
+  "duration": 3.68,
+  "text": "fundraising round is telling. It is this"
+ },
+ {
+  "start": 772.64,
+  "duration": 3.08,
+  "text": "is probably the final fundraising round"
+ },
+ {
+  "start": 774.08,
+  "duration": 3.32,
+  "text": "they're going to have that's private. I"
+ },
+ {
+  "start": 775.72,
+  "duration": 3.4,
+  "text": "mean, the next one is going to be the"
+ },
+ {
+  "start": 777.4,
+  "duration": 4.439,
+  "text": "full public offering. And it's the"
+ },
+ {
+  "start": 779.12,
+  "duration": 4.92,
+  "text": "largest ever private round. Uh I want to"
+ },
+ {
+  "start": 781.839,
+  "duration": 6.681,
+  "text": "show you this graphic, Josh, just to put"
+ },
+ {
+  "start": 784.04,
+  "duration": 6.04,
+  "text": "into context the scale of this race. So,"
+ },
+ {
+  "start": 788.52,
+  "duration": 3.76,
+  "text": "prior to this, the company that had the"
+ },
+ {
+  "start": 790.08,
+  "duration": 5.36,
+  "text": "single largest private round was also"
+ },
+ {
+  "start": 792.28,
+  "duration": 7.12,
+  "text": "OpenAI in 2025 where they raised around"
+ },
+ {
+  "start": 795.44,
+  "duration": 5.84,
+  "text": "40 billion dollars. This is almost 3x"
+ },
+ {
+  "start": 799.4,
+  "duration": 4.68,
+  "text": "that at that point. It is just a"
+ },
+ {
+  "start": 801.28,
+  "duration": 5.16,
+  "text": "gargantuan round, and puts things into"
+ },
+ {
+  "start": 804.08,
+  "duration": 4.08,
+  "text": "perspective as to, you know, people"
+ },
+ {
+  "start": 806.44,
+  "duration": 3.36,
+  "text": "really believe that the scaling laws are"
+ },
+ {
+  "start": 808.16,
+  "duration": 3.4,
+  "text": "intact. What they mean by that is a lot"
+ },
+ {
+  "start": 809.8,
+  "duration": 4.92,
+  "text": "of this round is going to be used to"
+ },
+ {
+  "start": 811.56,
+  "duration": 5.16,
+  "text": "acquire GPUs, compute, setting up energy"
+ },
+ {
+  "start": 814.72,
+  "duration": 4.72,
+  "text": "infrastructure grids to be able to train"
+ },
+ {
+  "start": 816.72,
+  "duration": 4.36,
+  "text": "the next model. Um and Greg Brockman on"
+ },
+ {
+  "start": 819.44,
+  "duration": 3.08,
+  "text": "a recent interview uh last week, I"
+ },
+ {
+  "start": 821.08,
+  "duration": 2.72,
+  "text": "believe, said the same thing. He said,"
+ },
+ {
+  "start": 822.52,
+  "duration": 3.44,
+  "text": "\"If I could get my hands on all of the"
+ },
+ {
+  "start": 823.8,
+  "duration": 4.44,
+  "text": "compute in the world, I would because it"
+ },
+ {
+  "start": 825.96,
+  "duration": 3.6,
+  "text": "is a direct translation into revenue for"
+ },
+ {
+  "start": 828.24,
+  "duration": 2.76,
+  "text": "OpenAI.\" And they've proven that time"
+ },
+ {
+  "start": 829.56,
+  "duration": 3.72,
+  "text": "and time again. I think Anthropic has"
+ },
+ {
+  "start": 831.0,
+  "duration": 3.84,
+  "text": "done the same thing. But a part of me"
+ },
+ {
+  "start": 833.28,
+  "duration": 3.44,
+  "text": "just feel a little uncomfortable about"
+ },
+ {
+  "start": 834.84,
+  "duration": 4.36,
+  "text": "this, Josh, because they've raised all"
+ },
+ {
+  "start": 836.72,
+  "duration": 4.24,
+  "text": "this money, right? Um they've given all"
+ },
+ {
+  "start": 839.2,
+  "duration": 4.08,
+  "text": "their investors I think I saw Ashton"
+ },
+ {
+  "start": 840.96,
+  "duration": 4.24,
+  "text": "Kutcher in like a leaked cap table had"
+ },
+ {
+  "start": 843.28,
+  "duration": 3.12,
+  "text": "made a 43X on his fund from his initial"
+ },
+ {
+  "start": 845.2,
+  "duration": 3.16,
+  "text": "investment from OpenAI. So, they're"
+ },
+ {
+  "start": 846.4,
+  "duration": 3.12,
+  "text": "already up massively. And now they're"
+ },
+ {
+  "start": 848.36,
+  "duration": 3.96,
+  "text": "going to do this"
+ },
+ {
+  "start": 849.52,
+  "duration": 5.28,
+  "text": "huge IPO which has rumored to be around"
+ },
+ {
+  "start": 852.32,
+  "duration": 4.96,
+  "text": "1.2 trillion dollars and above on open"
+ },
+ {
+  "start": 854.8,
+  "duration": 3.96,
+  "text": "market. I I feel like things might be"
+ },
+ {
+  "start": 857.28,
+  "duration": 2.72,
+  "text": "getting a little bit frothy. I I don't"
+ },
+ {
+  "start": 858.76,
+  "duration": 2.88,
+  "text": "know if you have the same take here, but"
+ },
+ {
+  "start": 860.0,
+  "duration": 3.8,
+  "text": "like I know that they need the funds for"
+ },
+ {
+  "start": 861.64,
+  "duration": 3.2,
+  "text": "scaling the AI, but I don't know if a"
+ },
+ {
+  "start": 863.8,
+  "duration": 3.56,
+  "text": "lot of this I don't know how much of"
+ },
+ {
+  "start": 864.84,
+  "duration": 3.92,
+  "text": "this is just kind of uh PR to to get the"
+ },
+ {
+  "start": 867.36,
+  "duration": 2.96,
+  "text": "biggest IPO ever."
+ },
+ {
+  "start": 868.76,
+  "duration": 3.6,
+  "text": "Well, there has been PR and it hasn't"
+ },
+ {
+  "start": 870.32,
+  "duration": 3.48,
+  "text": "been very positive because it appears as"
+ },
+ {
+  "start": 872.36,
+  "duration": 4.04,
+  "text": "if Sam Altman has been fighting with the"
+ },
+ {
+  "start": 873.8,
+  "duration": 4.4,
+  "text": "CFO of the company Sarah Friar as it"
+ },
+ {
+  "start": 876.4,
+  "duration": 2.96,
+  "text": "relates to the IPO timing and how"
+ },
+ {
+  "start": 878.2,
+  "duration": 2.8,
+  "text": "they're actually going to initiate it."
+ },
+ {
+  "start": 879.36,
+  "duration": 3.36,
+  "text": "So, from my understanding, and this is"
+ },
+ {
+  "start": 881.0,
+  "duration": 3.52,
+  "text": "kind of what intuitively makes sense, is"
+ },
+ {
+  "start": 882.72,
+  "duration": 3.92,
+  "text": "Sam Altman wants to get out as soon as"
+ },
+ {
+  "start": 884.52,
+  "duration": 4.319,
+  "text": "possible. We know SpaceX recently just"
+ },
+ {
+  "start": 886.64,
+  "duration": 3.64,
+  "text": "filed for their IPO. It was privately,"
+ },
+ {
+  "start": 888.839,
+  "duration": 2.681,
+  "text": "but it's going to happen sometime around"
+ },
+ {
+  "start": 890.28,
+  "duration": 2.96,
+  "text": "June. They're going to come out of the"
+ },
+ {
+  "start": 891.52,
+  "duration": 4.04,
+  "text": "gates first. They're going to raise 75"
+ },
+ {
+  "start": 893.24,
+  "duration": 3.88,
+  "text": "billion dollars at a 1.7 trillion dollar"
+ },
+ {
+  "start": 895.56,
+  "duration": 3.24,
+  "text": "valuation. That's going to absorb a lot"
+ },
+ {
+  "start": 897.12,
+  "duration": 4.0,
+  "text": "of money from the market. There's still"
+ },
+ {
+  "start": 898.8,
+  "duration": 4.6,
+  "text": "a lot of enthusiasm for AI companies."
+ },
+ {
+  "start": 901.12,
+  "duration": 3.52,
+  "text": "OpenAI surely wants to get there first."
+ },
+ {
+  "start": 903.4,
+  "duration": 3.32,
+  "text": "I can't imagine a world in which you"
+ },
+ {
+  "start": 904.64,
+  "duration": 3.64,
+  "text": "wouldn't want to be ahead of Anthropic"
+ },
+ {
+  "start": 906.72,
+  "duration": 4.68,
+  "text": "when the resource that matters the most"
+ },
+ {
+  "start": 908.28,
+  "duration": 4.68,
+  "text": "to scaling is capital. Now, Sarah Friar"
+ },
+ {
+  "start": 911.4,
+  "duration": 3.0,
+  "text": "is kind of each of these to your point"
+ },
+ {
+  "start": 912.96,
+  "duration": 3.28,
+  "text": "that you were mentioning earlier, she's"
+ },
+ {
+  "start": 914.4,
+  "duration": 4.52,
+  "text": "a little bit more up cautiously"
+ },
+ {
+  "start": 916.24,
+  "duration": 4.44,
+  "text": "optimistic where she's like, \"Hey, guys,"
+ },
+ {
+  "start": 918.92,
+  "duration": 3.64,
+  "text": "we have a lot of money. We just raised a"
+ },
+ {
+  "start": 920.68,
+  "duration": 2.96,
+  "text": "ton of money. Our problem isn't actually"
+ },
+ {
+  "start": 922.56,
+  "duration": 3.04,
+  "text": "raising money, it's deploying it"
+ },
+ {
+  "start": 923.64,
+  "duration": 2.96,
+  "text": "effectively. And we haven't proven that"
+ },
+ {
+  "start": 925.6,
+  "duration": 2.92,
+  "text": "we could deploy this capital"
+ },
+ {
+  "start": 926.6,
+  "duration": 4.04,
+  "text": "effectively. So why are we going to rush"
+ },
+ {
+  "start": 928.52,
+  "duration": 4.36,
+  "text": "to raise so much more? And I think"
+ },
+ {
+  "start": 930.64,
+  "duration": 3.6,
+  "text": "that's a totally valid argument and I"
+ },
+ {
+  "start": 932.88,
+  "duration": 3.72,
+  "text": "understand the case for both. One is"
+ },
+ {
+  "start": 934.24,
+  "duration": 4.96,
+  "text": "very pragmatic, one is very CEO"
+ },
+ {
+  "start": 936.6,
+  "duration": 4.16,
+  "text": "optimistic. We are going to raise a ton"
+ },
+ {
+  "start": 939.2,
+  "duration": 3.76,
+  "text": "of money and we are going to deploy it"
+ },
+ {
+  "start": 940.76,
+  "duration": 4.96,
+  "text": "effectively and bring 10 gigawatts of"
+ },
+ {
+  "start": 942.96,
+  "duration": 4.84,
+  "text": "compute on by the end of the year. And I"
+ },
+ {
+  "start": 945.72,
+  "duration": 3.96,
+  "text": "don't know which one"
+ },
+ {
+  "start": 947.8,
+  "duration": 4.2,
+  "text": "is right, but it appears as if Sam is"
+ },
+ {
+  "start": 949.68,
+  "duration": 4.0,
+  "text": "going to win. And having more capital on"
+ },
+ {
+  "start": 952.0,
+  "duration": 3.12,
+  "text": "the balance sheet, maybe it's not a bad"
+ },
+ {
+  "start": 953.68,
+  "duration": 2.92,
+  "text": "thing. In the case that things are"
+ },
+ {
+  "start": 955.12,
+  "duration": 4.28,
+  "text": "frothy, in the case that capital does"
+ },
+ {
+  "start": 956.6,
+  "duration": 4.08,
+  "text": "start to disappear, they want to have at"
+ },
+ {
+  "start": 959.4,
+  "duration": 2.72,
+  "text": "least some amount of runway to continue"
+ },
+ {
+  "start": 960.68,
+  "duration": 3.2,
+  "text": "to scale these data centers. And that's"
+ },
+ {
+  "start": 962.12,
+  "duration": 4.08,
+  "text": "what this IPO would afford them. So"
+ },
+ {
+  "start": 963.88,
+  "duration": 5.04,
+  "text": "we'll see, but all of this is kind of"
+ },
+ {
+  "start": 966.2,
+  "duration": 4.88,
+  "text": "guiding towards a gigantic IPO at some"
+ },
+ {
+  "start": 968.92,
+  "duration": 4.84,
+  "text": "point this year for OpenAI possibly"
+ },
+ {
+  "start": 971.08,
+  "duration": 5.36,
+  "text": "ahead of Anthropic. So what do we have"
+ },
+ {
+  "start": 973.76,
+  "duration": 3.96,
+  "text": "as major IPOs this year? We have"
+ },
+ {
+  "start": 976.44,
+  "duration": 4.28,
+  "text": "Anthropic that you mentioned. I think"
+ },
+ {
+  "start": 977.72,
+  "duration": 4.4,
+  "text": "they're rumored to go IPO at around 800"
+ },
+ {
+  "start": 980.72,
+  "duration": 2.8,
+  "text": "billion dollars. So they don't quite hit"
+ },
+ {
+  "start": 982.12,
+  "duration": 3.88,
+  "text": "the trillion dollar mark. And then you"
+ },
+ {
+  "start": 983.52,
+  "duration": 4.2,
+  "text": "have SpaceX, which last week Bloomberg"
+ },
+ {
+  "start": 986.0,
+  "duration": 3.76,
+  "text": "reported that they're apparently valuing"
+ },
+ {
+  "start": 987.72,
+  "duration": 3.8,
+  "text": "it at a two trillion dollar IPO. So"
+ },
+ {
+  "start": 989.76,
+  "duration": 3.44,
+  "text": "OpenAI I think wants to"
+ },
+ {
+  "start": 991.52,
+  "duration": 2.92,
+  "text": "I think I think it's You think it's too"
+ },
+ {
+  "start": 993.2,
+  "duration": 2.8,
+  "text": "high? SpaceX?"
+ },
+ {
+  "start": 994.44,
+  "duration": 3.36,
+  "text": ">> 1.75 1.75"
+ },
+ {
+  "start": 996.0,
+  "duration": 3.32,
+  "text": "Okay, okay. So you're fine with 250"
+ },
+ {
+  "start": 997.8,
+  "duration": 3.92,
+  "text": "billion dollar discount. Got it. Yes,"
+ },
+ {
+  "start": 999.32,
+  "duration": 5.36,
+  "text": "yes. Okay, okay. But the point is I"
+ },
+ {
+  "start": 1001.72,
+  "duration": 4.92,
+  "text": "think Sam wants to kind of"
+ },
+ {
+  "start": 1004.68,
+  "duration": 3.72,
+  "text": "mark the ground, plant the flag that"
+ },
+ {
+  "start": 1006.64,
+  "duration": 3.4,
+  "text": "OpenAI is a serious company and that"
+ },
+ {
+  "start": 1008.4,
+  "duration": 4.56,
+  "text": "they are capable of raising huge amounts"
+ },
+ {
+  "start": 1010.04,
+  "duration": 4.799,
+  "text": "of capital for a very technology. Now"
+ },
+ {
+  "start": 1012.96,
+  "duration": 3.32,
+  "text": "there's the optimistic take where if"
+ },
+ {
+  "start": 1014.839,
+  "duration": 3.361,
+  "text": "things are going well, you kind of want"
+ },
+ {
+  "start": 1016.28,
+  "duration": 3.76,
+  "text": "to add fuel to the fire. But also if"
+ },
+ {
+  "start": 1018.2,
+  "duration": 3.639,
+  "text": "things go horribly wrong, it's kind of"
+ },
+ {
+  "start": 1020.04,
+  "duration": 3.4,
+  "text": "nice to have 122 billion dollars in the"
+ },
+ {
+  "start": 1021.839,
+  "duration": 3.321,
+  "text": "back I guess to kind of bail yourself"
+ },
+ {
+  "start": 1023.44,
+  "duration": 4.36,
+  "text": "out. So I see the angle that they're"
+ },
+ {
+  "start": 1025.16,
+  "duration": 3.2,
+  "text": "going for. Um again to my earlier point,"
+ },
+ {
+  "start": 1027.8,
+  "duration": 2.279,
+  "text": "um"
+ },
+ {
+  "start": 1028.36,
+  "duration": 3.719,
+  "text": "apparently this is their leaked cap"
+ },
+ {
+  "start": 1030.079,
+  "duration": 4.681,
+  "text": "table that I'm showing you on screen"
+ },
+ {
+  "start": 1032.079,
+  "duration": 5.201,
+  "text": "which shows how much original investors"
+ },
+ {
+  "start": 1034.76,
+  "duration": 4.28,
+  "text": "in OpenAI are up including recent ones"
+ },
+ {
+  "start": 1037.28,
+  "duration": 4.76,
+  "text": "by the way, such as SoftBank, who wrote"
+ },
+ {
+  "start": 1039.04,
+  "duration": 5.2,
+  "text": "a 64 or 65 billion-dollar check and is"
+ },
+ {
+  "start": 1042.04,
+  "duration": 3.32,
+  "text": "already up one and a half times. The"
+ },
+ {
+  "start": 1044.24,
+  "duration": 2.8,
+  "text": "only one that's actually down,"
+ },
+ {
+  "start": 1045.36,
+  "duration": 3.36,
+  "text": "ironically, is Nvidia, the richest"
+ },
+ {
+  "start": 1047.04,
+  "duration": 3.48,
+  "text": "company in the world, who is underwater"
+ },
+ {
+  "start": 1048.72,
+  "duration": 5.0,
+  "text": "by $500 million because they recently"
+ },
+ {
+  "start": 1050.52,
+  "duration": 4.88,
+  "text": "invested $30 million into the $122"
+ },
+ {
+  "start": 1053.72,
+  "duration": 3.24,
+  "text": "million round. So, a lot of people are"
+ },
+ {
+  "start": 1055.4,
+  "duration": 4.2,
+  "text": "up. Ashton Kutcher, again, greatest"
+ },
+ {
+  "start": 1056.96,
+  "duration": 4.04,
+  "text": "investor of all time is up around 43X."
+ },
+ {
+  "start": 1059.6,
+  "duration": 4.08,
+  "text": "The point is there's a lot of money"
+ },
+ {
+  "start": 1061.0,
+  "duration": 5.52,
+  "text": "here. Valuations are hugely inflated."
+ },
+ {
+  "start": 1063.68,
+  "duration": 4.2,
+  "text": "OpenAI cannot afford not to deliver at"
+ },
+ {
+  "start": 1066.52,
+  "duration": 3.2,
+  "text": "this point because if they do, I feel it"
+ },
+ {
+  "start": 1067.88,
+  "duration": 4.64,
+  "text": "would lead to the implosion of a lot of"
+ },
+ {
+  "start": 1069.72,
+  "duration": 4.76,
+  "text": "capital markets, not just AI. Yeah, but"
+ },
+ {
+  "start": 1072.52,
+  "duration": 4.12,
+  "text": "if they do, if this new model named"
+ },
+ {
+  "start": 1074.48,
+  "duration": 4.16,
+  "text": "codenamed Spud does land sometime in"
+ },
+ {
+  "start": 1076.64,
+  "duration": 4.64,
+  "text": "April or May, and it performs as"
+ },
+ {
+  "start": 1078.64,
+  "duration": 4.8,
+  "text": "advertised, as this pseudo artificial"
+ },
+ {
+  "start": 1081.28,
+  "duration": 4.44,
+  "text": "general intelligence, then every single"
+ },
+ {
+  "start": 1083.44,
+  "duration": 2.88,
+  "text": "OpenAI's dead narrative kind of reverses"
+ },
+ {
+  "start": 1085.72,
+  "duration": 0.92,
+  "text": "overnight."
+ },
+ {
+  "start": 1086.32,
+  "duration": 1.96,
+  "text": ">> Yes."
+ },
+ {
+  "start": 1086.64,
+  "duration": 4.24,
+  "text": ">> And then the GPT exodus becomes a thing"
+ },
+ {
+  "start": 1088.28,
+  "duration": 5.68,
+  "text": "of the past, and the bet that Sam is"
+ },
+ {
+  "start": 1090.88,
+  "duration": 4.44,
+  "text": "making is that he's going to be able to"
+ },
+ {
+  "start": 1093.96,
+  "duration": 3.68,
+  "text": "create the most consequential product,"
+ },
+ {
+  "start": 1095.32,
+  "duration": 3.52,
+  "text": "probably since GPT-4.0. And if they"
+ },
+ {
+  "start": 1097.64,
+  "duration": 3.36,
+  "text": "could do that, if they could pull that"
+ },
+ {
+  "start": 1098.84,
+  "duration": 4.72,
+  "text": "off, and if they could do so leading up"
+ },
+ {
+  "start": 1101.0,
+  "duration": 4.28,
+  "text": "to their IPO, then that's a very strong"
+ },
+ {
+  "start": 1103.56,
+  "duration": 2.96,
+  "text": "headwind that they can they can have"
+ },
+ {
+  "start": 1105.28,
+  "duration": 3.24,
+  "text": "leading into this giant fundraising"
+ },
+ {
+  "start": 1106.52,
+  "duration": 3.68,
+  "text": "round, hopefully giving them a ton of"
+ },
+ {
+  "start": 1108.52,
+  "duration": 3.68,
+  "text": "money on the cap table, but also raising"
+ },
+ {
+  "start": 1110.2,
+  "duration": 3.16,
+  "text": "quite a large valuation. So, there's a"
+ },
+ {
+  "start": 1112.2,
+  "duration": 3.68,
+  "text": "lot of things at play here. There's a"
+ },
+ {
+  "start": 1113.36,
+  "duration": 4.28,
+  "text": "lot of strategy being deployed and great"
+ },
+ {
+  "start": 1115.88,
+  "duration": 3.0,
+  "text": "products being built, and I think over"
+ },
+ {
+  "start": 1117.64,
+  "duration": 3.84,
+  "text": "the next coming weeks and months, we're"
+ },
+ {
+  "start": 1118.88,
+  "duration": 5.04,
+  "text": "going to see the fruits of their labor"
+ },
+ {
+  "start": 1121.48,
+  "duration": 5.52,
+  "text": "kind of come to life, and I'm hopeful"
+ },
+ {
+  "start": 1123.92,
+  "duration": 4.8,
+  "text": "that they are a grand slam, home run,"
+ },
+ {
+  "start": 1127.0,
+  "duration": 3.84,
+  "text": "incredible products, and I'm I'm pretty"
+ },
+ {
+  "start": 1128.72,
+  "duration": 4.56,
+  "text": "stoked for the future of OpenAI. Well,"
+ },
+ {
+  "start": 1130.84,
+  "duration": 5.6,
+  "text": "what if I told you Sam had written a"
+ },
+ {
+  "start": 1133.28,
+  "duration": 5.96,
+  "text": "industrial policy on post-AGI economics,"
+ },
+ {
+  "start": 1136.44,
+  "duration": 4.4,
+  "text": "aka universal high income, where he he"
+ },
+ {
+  "start": 1139.24,
+  "duration": 4.28,
+  "text": "dropped this this morning, and he"
+ },
+ {
+  "start": 1140.84,
+  "duration": 5.12,
+  "text": "basically describes a world where AGI"
+ },
+ {
+  "start": 1143.52,
+  "duration": 4.0,
+  "text": "basically does and automates all human"
+ },
+ {
+  "start": 1145.96,
+  "duration": 3.56,
+  "text": "labor, and so we need to figure out a"
+ },
+ {
+  "start": 1147.52,
+  "duration": 3.8,
+  "text": "way to give dividends to humanity. So,"
+ },
+ {
+  "start": 1149.52,
+  "duration": 4.52,
+  "text": "he talks about restructuring the entire"
+ },
+ {
+  "start": 1151.32,
+  "duration": 4.56,
+  "text": "tax system, giving people a salary every"
+ },
+ {
+  "start": 1154.04,
+  "duration": 3.4,
+  "text": "couple of weeks or every month, and"
+ },
+ {
+  "start": 1155.88,
+  "duration": 3.12,
+  "text": "humans just get a four-day work week,"
+ },
+ {
+  "start": 1157.44,
+  "duration": 3.16,
+  "text": "which sounds amazing probably to a lot"
+ },
+ {
+  "start": 1159.0,
+  "duration": 2.6,
+  "text": "of listeners. So, I'm just saying, uh he"
+ },
+ {
+  "start": 1160.6,
+  "duration": 3.16,
+  "text": "wouldn't probably be running this"
+ },
+ {
+  "start": 1161.6,
+  "duration": 4.32,
+  "text": "manifesto if part of what he's claiming"
+ },
+ {
+  "start": 1163.76,
+  "duration": 5.08,
+  "text": "to deliver on is real."
+ },
+ {
+  "start": 1165.92,
+  "duration": 4.28,
+  "text": "Mhm. Yeah. So, bullish on OpenAI as a"
+ },
+ {
+  "start": 1168.84,
+  "duration": 3.0,
+  "text": "company, bullish on the road map,"
+ },
+ {
+  "start": 1170.2,
+  "duration": 3.0,
+  "text": "bullish on the kind of foundational work"
+ },
+ {
+  "start": 1171.84,
+  "duration": 2.56,
+  "text": "they've been doing the last few months,"
+ },
+ {
+  "start": 1173.2,
+  "duration": 2.64,
+  "text": "and just very excited to see where they"
+ },
+ {
+  "start": 1174.4,
+  "duration": 2.64,
+  "text": "end up. I think a lot of people who are"
+ },
+ {
+  "start": 1175.84,
+  "duration": 3.2,
+  "text": "doubting them, who are canceling their"
+ },
+ {
+  "start": 1177.04,
+  "duration": 3.36,
+  "text": "premium subscriptions, are going to find"
+ },
+ {
+  "start": 1179.04,
+  "duration": 2.88,
+  "text": "themselves sadly mistaken over the next"
+ },
+ {
+  "start": 1180.4,
+  "duration": 2.72,
+  "text": "coming weeks and months. Particularly"
+ },
+ {
+  "start": 1181.92,
+  "duration": 3.36,
+  "text": "starting with this new image model,"
+ },
+ {
+  "start": 1183.12,
+  "duration": 3.72,
+  "text": "which seems pretty incredible, and I"
+ },
+ {
+  "start": 1185.28,
+  "duration": 3.24,
+  "text": "imagine once it's fully released and"
+ },
+ {
+  "start": 1186.84,
+  "duration": 2.68,
+  "text": "it's not just in its leaked form, we're"
+ },
+ {
+  "start": 1188.52,
+  "duration": 2.84,
+  "text": "going to be getting some really amazing"
+ },
+ {
+  "start": 1189.52,
+  "duration": 3.96,
+  "text": "demos. We'll be offering them up here on"
+ },
+ {
+  "start": 1191.36,
+  "duration": 3.2,
+  "text": "the show, as always, and as always,"
+ },
+ {
+  "start": 1193.48,
+  "duration": 2.6,
+  "text": "thank you guys so much for joining us"
+ },
+ {
+  "start": 1194.56,
+  "duration": 3.6,
+  "text": "and for watching this episode. We're"
+ },
+ {
+  "start": 1196.08,
+  "duration": 3.6,
+  "text": "kicking off another strong week in the"
+ },
+ {
+  "start": 1198.16,
+  "duration": 2.92,
+  "text": "world of AI. If you enjoyed this, please"
+ },
+ {
+  "start": 1199.68,
+  "duration": 2.96,
+  "text": "don't forget to share with your friends,"
+ },
+ {
+  "start": 1201.08,
+  "duration": 3.36,
+  "text": "your family, anyone who you think would"
+ },
+ {
+  "start": 1202.64,
+  "duration": 2.84,
+  "text": "be interested in this type of content."
+ },
+ {
+  "start": 1204.44,
+  "duration": 3.32,
+  "text": "And E, do you have any final words"
+ },
+ {
+  "start": 1205.48,
+  "duration": 3.52,
+  "text": "before we take off for the day? Nope."
+ },
+ {
+  "start": 1207.76,
+  "duration": 4.68,
+  "text": "Thank you guys so much for listening,"
+ },
+ {
+  "start": 1209.0,
+  "duration": 3.44,
+  "text": "and we'll see you on the next one."
+ }
+]

@@ -1,0 +1,2397 @@
+[
+ {
+  "start": 0.0,
+  "duration": 5.0,
+  "text": "Well, BYD's on track to overtake Tesla"
+ },
+ {
+  "start": 3.48,
+  "duration": 2.92,
+  "text": "as the world's [music] biggest seller of"
+ },
+ {
+  "start": 5.0,
+  "duration": 2.76,
+  "text": "electric vehicles."
+ },
+ {
+  "start": 6.4,
+  "duration": 3.08,
+  "text": ">> I don't ever give up."
+ },
+ {
+  "start": 7.76,
+  "duration": 3.72,
+  "text": ">> Many other self-driving companies knew"
+ },
+ {
+  "start": 9.48,
+  "duration": 3.52,
+  "text": "the technology gap was there. Elon would"
+ },
+ {
+  "start": 11.48,
+  "duration": 3.52,
+  "text": "succeed in whatever he does."
+ },
+ {
+  "start": 13.0,
+  "duration": 4.16,
+  "text": ">> The Tesla full self-driving software we"
+ },
+ {
+  "start": 15.0,
+  "duration": 3.6,
+  "text": "we update it sometimes once a week."
+ },
+ {
+  "start": 17.16,
+  "duration": 3.36,
+  "text": "After the insurance companies have said"
+ },
+ {
+  "start": 18.6,
+  "duration": 3.52,
+  "text": "that Tesla full self-driving so safe"
+ },
+ {
+  "start": 20.52,
+  "duration": 3.715,
+  "text": "that they're offering customers [music]"
+ },
+ {
+  "start": 22.12,
+  "duration": 4.28,
+  "text": "half-price insurance. Self-driving"
+ },
+ {
+  "start": 24.235,
+  "duration": 3.525,
+  "text": "[clears throat] car is is"
+ },
+ {
+  "start": 26.4,
+  "duration": 2.04,
+  "text": "essentially a [music] solved problem at"
+ },
+ {
+  "start": 27.76,
+  "duration": 3.04,
+  "text": "this point."
+ },
+ {
+  "start": 28.44,
+  "duration": 5.16,
+  "text": ">> If things go well, we will probably"
+ },
+ {
+  "start": 30.8,
+  "duration": 3.16,
+  "text": "manufacture Cybertruck in in Europe as"
+ },
+ {
+  "start": 33.6,
+  "duration": 3.44,
+  "text": "well."
+ },
+ {
+  "start": 33.96,
+  "duration": 5.76,
+  "text": ">> Dan Ives says Tesla's autonomy business"
+ },
+ {
+  "start": 37.04,
+  "duration": 5.12,
+  "text": "is worth a trillion dollars. Now, most"
+ },
+ {
+  "start": 39.72,
+  "duration": 6.08,
+  "text": "reactions to that number are either"
+ },
+ {
+  "start": 42.16,
+  "duration": 6.08,
+  "text": "yeah, obviously from us Tesla bulls, or"
+ },
+ {
+  "start": 45.8,
+  "duration": 4.4,
+  "text": "that's ridiculous from the bears. But"
+ },
+ {
+  "start": 48.24,
+  "duration": 4.32,
+  "text": "either way, not many people actually"
+ },
+ {
+  "start": 50.2,
+  "duration": 4.52,
+  "text": "show their working out in public. The"
+ },
+ {
+  "start": 52.56,
+  "duration": 4.92,
+  "text": "maths is more interesting than I think"
+ },
+ {
+  "start": 54.72,
+  "duration": 4.96,
+  "text": "both sides are letting on. So, I wanted"
+ },
+ {
+  "start": 57.48,
+  "duration": 5.8,
+  "text": "to walk you through the full model from"
+ },
+ {
+  "start": 59.68,
+  "duration": 6.12,
+  "text": "raw safety data to cost per mile to the"
+ },
+ {
+  "start": 63.28,
+  "duration": 4.6,
+  "text": "earnings multiple and show you where it"
+ },
+ {
+  "start": 65.8,
+  "duration": 4.0,
+  "text": "holds up and where perhaps it doesn't."
+ },
+ {
+  "start": 67.88,
+  "duration": 4.24,
+  "text": "So, let's start with what Tesla has"
+ },
+ {
+  "start": 69.8,
+  "duration": 6.2,
+  "text": "already done, just what's already in the"
+ },
+ {
+  "start": 72.12,
+  "duration": 6.4,
+  "text": "data. As of May 2026, Tesla's FSD full"
+ },
+ {
+  "start": 76.0,
+  "duration": 5.56,
+  "text": "self-driving system has accumulated over"
+ },
+ {
+  "start": 78.52,
+  "duration": 4.64,
+  "text": "10 billion miles. That number keeps"
+ },
+ {
+  "start": 81.56,
+  "duration": 4.0,
+  "text": "growing. Hundreds of millions of"
+ },
+ {
+  "start": 83.16,
+  "duration": 5.64,
+  "text": "additional miles accumulate every month."
+ },
+ {
+  "start": 85.56,
+  "duration": 5.28,
+  "text": "City miles currently sits at around 3.8"
+ },
+ {
+  "start": 88.8,
+  "duration": 5.0,
+  "text": "billion, and that distinction does"
+ },
+ {
+  "start": 90.84,
+  "duration": 5.28,
+  "text": "matter because highway miles are easier."
+ },
+ {
+  "start": 93.8,
+  "duration": 4.88,
+  "text": "City miles, where you have pedestrians,"
+ },
+ {
+  "start": 96.12,
+  "duration": 4.6,
+  "text": "cyclists, unprotected left turns,"
+ },
+ {
+  "start": 98.68,
+  "duration": 4.32,
+  "text": "construction zones, are areas where"
+ },
+ {
+  "start": 100.72,
+  "duration": 5.56,
+  "text": "autonomy really gets tested. Tesla has"
+ },
+ {
+  "start": 103.0,
+  "duration": 5.64,
+  "text": "done 3.8 billion of them. Now, compare"
+ },
+ {
+  "start": 106.28,
+  "duration": 4.84,
+  "text": "that to Waymo. Waymo says its fleet has"
+ },
+ {
+  "start": 108.64,
+  "duration": 6.32,
+  "text": "surpassed roughly 200 million fully"
+ },
+ {
+  "start": 111.12,
+  "duration": 7.44,
+  "text": "autonomous miles as of 2026. Tesla's FSD"
+ },
+ {
+  "start": 114.96,
+  "duration": 6.48,
+  "text": "fleet does that in way time. So, the"
+ },
+ {
+  "start": 118.56,
+  "duration": 5.16,
+  "text": "scale difference is huge. So, why does"
+ },
+ {
+  "start": 121.44,
+  "duration": 4.52,
+  "text": "that matter so much? Because autonomous"
+ },
+ {
+  "start": 123.72,
+  "duration": 4.36,
+  "text": "driving systems learn from exposure."
+ },
+ {
+  "start": 125.96,
+  "duration": 3.96,
+  "text": "Every edge case, the cyclist who blows a"
+ },
+ {
+  "start": 128.08,
+  "duration": 4.0,
+  "text": "red light, the pedestrian who steps off"
+ },
+ {
+  "start": 129.92,
+  "duration": 3.76,
+  "text": "a curb mid-block, the merge that"
+ },
+ {
+  "start": 132.08,
+  "duration": 3.32,
+  "text": "happened faster than it should have,"
+ },
+ {
+  "start": 133.68,
+  "duration": 3.84,
+  "text": "every one of those gets processed,"
+ },
+ {
+  "start": 135.4,
+  "duration": 4.8,
+  "text": "flagged, and eventually turned into the"
+ },
+ {
+  "start": 137.52,
+  "duration": 5.56,
+  "text": "next model version. You simply cannot"
+ },
+ {
+  "start": 140.2,
+  "duration": 5.28,
+  "text": "manufacture that kind of data. You have"
+ },
+ {
+  "start": 143.08,
+  "duration": 5.12,
+  "text": "to drive the miles. So, Tesla has a data"
+ },
+ {
+  "start": 145.48,
+  "duration": 5.0,
+  "text": "lead that is, at this point, very"
+ },
+ {
+  "start": 148.2,
+  "duration": 4.56,
+  "text": "significant. That's an asset, but an"
+ },
+ {
+  "start": 150.48,
+  "duration": 4.4,
+  "text": "asset only becomes a valuation if it"
+ },
+ {
+  "start": 152.76,
+  "duration": 4.44,
+  "text": "translates into a product people will"
+ },
+ {
+  "start": 154.88,
+  "duration": 5.0,
+  "text": "pay for, which brings us to"
+ },
+ {
+  "start": 157.2,
+  "duration": 4.56,
+  "text": "disengagement rates. In a moment, I want"
+ },
+ {
+  "start": 159.88,
+  "duration": 4.64,
+  "text": "to walk through what the disengagement"
+ },
+ {
+  "start": 161.76,
+  "duration": 4.96,
+  "text": "data actually shows, but first, a quick"
+ },
+ {
+  "start": 164.52,
+  "duration": 4.12,
+  "text": "word on something this Tesla story has"
+ },
+ {
+  "start": 166.72,
+  "duration": 4.84,
+  "text": "me thinking about. The whole point of"
+ },
+ {
+  "start": 168.64,
+  "duration": 4.4,
+  "text": "FSD's data lead is that it compounds,"
+ },
+ {
+  "start": 171.56,
+  "duration": 3.96,
+  "text": "and the businesses that win the next"
+ },
+ {
+  "start": 173.04,
+  "duration": 4.24,
+  "text": "decade work the same way. If you're a"
+ },
+ {
+  "start": 175.52,
+  "duration": 4.68,
+  "text": "founder trying to build something people"
+ },
+ {
+  "start": 177.28,
+  "duration": 4.76,
+  "text": "associate with you, a B2B company with a"
+ },
+ {
+  "start": 180.2,
+  "duration": 3.759,
+  "text": "long sales cycle where the buyer has to"
+ },
+ {
+  "start": 182.04,
+  "duration": 4.24,
+  "text": "trust you before they even take the"
+ },
+ {
+  "start": 183.959,
+  "duration": 4.721,
+  "text": "call, or you're a consultant or adviser"
+ },
+ {
+  "start": 186.28,
+  "duration": 4.44,
+  "text": "selling expertise, YouTube is genuinely"
+ },
+ {
+  "start": 188.68,
+  "duration": 4.48,
+  "text": "one of the most under-leveraged ways to"
+ },
+ {
+  "start": 190.72,
+  "duration": 4.64,
+  "text": "build that kind of compounding asset"
+ },
+ {
+  "start": 193.16,
+  "duration": 3.96,
+  "text": "right now for your business. Most of"
+ },
+ {
+  "start": 195.36,
+  "duration": 4.159,
+  "text": "your competitors aren't on YouTube,"
+ },
+ {
+  "start": 197.12,
+  "duration": 4.68,
+  "text": "which means the ones who are basically"
+ },
+ {
+  "start": 199.519,
+  "duration": 4.641,
+  "text": "own the whole market. My team at DC"
+ },
+ {
+  "start": 201.8,
+  "duration": 4.28,
+  "text": "Social Media helps businesses compound"
+ },
+ {
+  "start": 204.16,
+  "duration": 5.4,
+  "text": "using YouTube. Links in the description"
+ },
+ {
+  "start": 206.08,
+  "duration": 6.0,
+  "text": "below. It's worth taking a look. Right,"
+ },
+ {
+  "start": 209.56,
+  "duration": 4.8,
+  "text": "back to the disengagement data because"
+ },
+ {
+  "start": 212.08,
+  "duration": 4.24,
+  "text": "the version-by-version improvement curve"
+ },
+ {
+  "start": 214.36,
+  "duration": 4.68,
+  "text": "here is one of the most important"
+ },
+ {
+  "start": 216.32,
+  "duration": 4.84,
+  "text": "signals in the whole bull case. Tesla"
+ },
+ {
+  "start": 219.04,
+  "duration": 4.4,
+  "text": "doesn't publish official disengagement"
+ },
+ {
+  "start": 221.16,
+  "duration": 4.52,
+  "text": "figures the way California regulators"
+ },
+ {
+  "start": 223.44,
+  "duration": 3.76,
+  "text": "require other autonomous vehicle"
+ },
+ {
+  "start": 225.68,
+  "duration": 3.6,
+  "text": "operators. What we do have though,"
+ },
+ {
+  "start": 227.2,
+  "duration": 5.16,
+  "text": "instead, is a crowd-sourced community"
+ },
+ {
+  "start": 229.28,
+  "duration": 5.2,
+  "text": "data from FSD testers who track and"
+ },
+ {
+  "start": 232.36,
+  "duration": 4.64,
+  "text": "share their own interventions. These"
+ },
+ {
+  "start": 234.48,
+  "duration": 4.88,
+  "text": "numbers are imperfect. They suffer from"
+ },
+ {
+  "start": 237.0,
+  "duration": 4.56,
+  "text": "self-reporting biases and small sample"
+ },
+ {
+  "start": 239.36,
+  "duration": 4.04,
+  "text": "sizes in early rollouts, but they"
+ },
+ {
+  "start": 241.56,
+  "duration": 4.36,
+  "text": "represent the best publicly available"
+ },
+ {
+  "start": 243.4,
+  "duration": 5.12,
+  "text": "indicator of progress. According to"
+ },
+ {
+  "start": 245.92,
+  "duration": 5.96,
+  "text": "these community trackers, FSD version"
+ },
+ {
+  "start": 248.52,
+  "duration": 6.04,
+  "text": "12.3 averaged roughly 190 miles between"
+ },
+ {
+  "start": 251.88,
+  "duration": 5.639,
+  "text": "critical disengagements at wide release."
+ },
+ {
+  "start": 254.56,
+  "duration": 4.56,
+  "text": "Version 12.5 showed limited or mixed"
+ },
+ {
+  "start": 257.519,
+  "duration": 5.001,
+  "text": "improvement with some data sets"
+ },
+ {
+  "start": 259.12,
+  "duration": 6.28,
+  "text": "indicating a regression to roughly 128"
+ },
+ {
+  "start": 262.52,
+  "duration": 5.8,
+  "text": "to 183 miles per critical event. Version"
+ },
+ {
+  "start": 265.4,
+  "duration": 6.96,
+  "text": "13 delivered a more noticeable jump to"
+ },
+ {
+  "start": 268.32,
+  "duration": 5.96,
+  "text": "around 493 miles, while version 14.1"
+ },
+ {
+  "start": 272.36,
+  "duration": 4.32,
+  "text": "showed significant gains with some"
+ },
+ {
+  "start": 274.28,
+  "duration": 4.2,
+  "text": "trackers reporting over 9,000 miles"
+ },
+ {
+  "start": 276.68,
+  "duration": 3.64,
+  "text": "between critical interventions. This"
+ },
+ {
+  "start": 278.48,
+  "duration": 4.68,
+  "text": "version prompted several analysts to"
+ },
+ {
+  "start": 280.32,
+  "duration": 4.76,
+  "text": "comment that unsupervised FSD appeared"
+ },
+ {
+  "start": 283.16,
+  "duration": 4.48,
+  "text": "to be getting meaningfully closer. The"
+ },
+ {
+  "start": 285.08,
+  "duration": 4.56,
+  "text": "improvement pattern has not been linear."
+ },
+ {
+  "start": 287.64,
+  "duration": 4.52,
+  "text": "It has featured long plateaus followed"
+ },
+ {
+  "start": 289.64,
+  "duration": 5.0,
+  "text": "by sharp jumps, a characteristic often"
+ },
+ {
+  "start": 292.16,
+  "duration": 3.92,
+  "text": "seen in large-scale end-to-end neural"
+ },
+ {
+  "start": 294.64,
+  "duration": 3.68,
+  "text": "network training. While these"
+ },
+ {
+  "start": 296.08,
+  "duration": 3.92,
+  "text": "crowdsourced figures are encouraging,"
+ },
+ {
+  "start": 298.32,
+  "duration": 4.16,
+  "text": "they should be viewed cautiously. They"
+ },
+ {
+  "start": 300.0,
+  "duration": 4.16,
+  "text": "are not Tesla official data and coverage"
+ },
+ {
+  "start": 302.48,
+  "duration": 3.64,
+  "text": "varies by software version and"
+ },
+ {
+  "start": 304.16,
+  "duration": 4.24,
+  "text": "geography, and real-world performance"
+ },
+ {
+  "start": 306.12,
+  "duration": 4.799,
+  "text": "can differ across broader deployments"
+ },
+ {
+  "start": 308.4,
+  "duration": 4.32,
+  "text": "and edge cases. For a robotaxi company"
+ },
+ {
+  "start": 310.919,
+  "duration": 4.041,
+  "text": "to drop the safety driver and stay"
+ },
+ {
+  "start": 312.72,
+  "duration": 4.72,
+  "text": "insurable, most experts put the bar at"
+ },
+ {
+  "start": 314.96,
+  "duration": 5.72,
+  "text": "around 10,000 miles between serious"
+ },
+ {
+  "start": 317.44,
+  "duration": 5.16,
+  "text": "mistakes. Tesla's V14.1 might be getting"
+ },
+ {
+  "start": 320.68,
+  "duration": 3.92,
+  "text": "close to that number, but it gets"
+ },
+ {
+  "start": 322.6,
+  "duration": 4.0,
+  "text": "tricky. The closer you get to that bar,"
+ },
+ {
+  "start": 324.6,
+  "duration": 4.8,
+  "text": "the harder it becomes to keep improving."
+ },
+ {
+  "start": 326.6,
+  "duration": 4.56,
+  "text": "Think of it like this. The first 90% of"
+ },
+ {
+  "start": 329.4,
+  "duration": 3.92,
+  "text": "driving is the stuff that happens all"
+ },
+ {
+  "start": 331.16,
+  "duration": 4.88,
+  "text": "the time, merging on highways, four-way"
+ },
+ {
+  "start": 333.32,
+  "duration": 4.32,
+  "text": "stops, parking lots, and AI gets really"
+ },
+ {
+  "start": 336.04,
+  "duration": 3.96,
+  "text": "good at those because it sees them"
+ },
+ {
+  "start": 337.64,
+  "duration": 4.08,
+  "text": "millions of times in training. They have"
+ },
+ {
+  "start": 340.0,
+  "duration": 4.48,
+  "text": "recognized the patterns and solved the"
+ },
+ {
+  "start": 341.72,
+  "duration": 5.199,
+  "text": "problems. The last 10% is the weird"
+ },
+ {
+  "start": 344.48,
+  "duration": 4.2,
+  "text": "stuff, a A falling off a truck, a kid"
+ },
+ {
+  "start": 346.919,
+  "duration": 4.361,
+  "text": "chasing a ball into the street at 11:00"
+ },
+ {
+  "start": 348.68,
+  "duration": 4.68,
+  "text": "p.m., a construction worker flagging"
+ },
+ {
+  "start": 351.28,
+  "duration": 4.2,
+  "text": "traffic in a non-standard way. These"
+ },
+ {
+  "start": 353.36,
+  "duration": 4.12,
+  "text": "things are rare by definition, which"
+ },
+ {
+  "start": 355.48,
+  "duration": 3.92,
+  "text": "means the AI barely sees them during"
+ },
+ {
+  "start": 357.48,
+  "duration": 4.16,
+  "text": "training, and you can't just throw more"
+ },
+ {
+  "start": 359.4,
+  "duration": 4.04,
+  "text": "data at it easily because you'd need"
+ },
+ {
+  "start": 361.64,
+  "duration": 4.16,
+  "text": "billions of miles just to collect a"
+ },
+ {
+  "start": 363.44,
+  "duration": 4.72,
+  "text": "statistically meaningful sample of"
+ },
+ {
+  "start": 365.8,
+  "duration": 4.4,
+  "text": "events that only happen once every"
+ },
+ {
+  "start": 368.16,
+  "duration": 4.36,
+  "text": "million miles. So, the improvement curve"
+ },
+ {
+  "start": 370.2,
+  "duration": 4.4,
+  "text": "doesn't go up in a straight line. It"
+ },
+ {
+  "start": 372.52,
+  "duration": 4.28,
+  "text": "flattens. Each new percentage point of"
+ },
+ {
+  "start": 374.6,
+  "duration": 4.64,
+  "text": "reliability costs exponentially more"
+ },
+ {
+  "start": 376.8,
+  "duration": 5.08,
+  "text": "miles, more time, and more compute to"
+ },
+ {
+  "start": 379.24,
+  "duration": 4.72,
+  "text": "earn. That's the wall every self-driving"
+ },
+ {
+  "start": 381.88,
+  "duration": 4.12,
+  "text": "program eventually hits. Tesla's"
+ },
+ {
+  "start": 383.96,
+  "duration": 3.92,
+  "text": "end-to-end neural net architecture,"
+ },
+ {
+  "start": 386.0,
+  "duration": 4.84,
+  "text": "where the system learns from raw sensor"
+ },
+ {
+  "start": 387.88,
+  "duration": 4.52,
+  "text": "data rather than hard-coded rules, does"
+ },
+ {
+  "start": 390.84,
+  "duration": 4.16,
+  "text": "change the math somewhat, but the"
+ },
+ {
+  "start": 392.4,
+  "duration": 4.76,
+  "text": "diminishing returns on edge cases are a"
+ },
+ {
+  "start": 395.0,
+  "duration": 4.32,
+  "text": "physics problem. At some point, you're"
+ },
+ {
+  "start": 397.16,
+  "duration": 4.24,
+  "text": "waiting for exposure you haven't had"
+ },
+ {
+  "start": 399.32,
+  "duration": 4.48,
+  "text": "yet. Now, the cost side. The cost per"
+ },
+ {
+  "start": 401.4,
+  "duration": 4.28,
+  "text": "mile architecture is where Tesla's model"
+ },
+ {
+  "start": 403.8,
+  "duration": 4.04,
+  "text": "looks most different from every"
+ },
+ {
+  "start": 405.68,
+  "duration": 4.52,
+  "text": "competitor. Analysts' estimates for"
+ },
+ {
+  "start": 407.84,
+  "duration": 4.96,
+  "text": "Waymo's operating costs are often cited"
+ },
+ {
+  "start": 410.2,
+  "duration": 4.92,
+  "text": "around roughly $1 per mile. Some"
+ },
+ {
+  "start": 412.8,
+  "duration": 4.68,
+  "text": "estimates also put it higher. The lidar"
+ },
+ {
+  "start": 415.12,
+  "duration": 4.48,
+  "text": "sensor alone, those spinning sensor"
+ },
+ {
+  "start": 417.48,
+  "duration": 3.96,
+  "text": "arrays on top of Waymo vehicles, cost"
+ },
+ {
+  "start": 419.6,
+  "duration": 4.0,
+  "text": "thousands of dollars per unit and"
+ },
+ {
+  "start": 421.44,
+  "duration": 4.12,
+  "text": "require substantial maintenance. Add in"
+ },
+ {
+  "start": 423.6,
+  "duration": 3.88,
+  "text": "the mapping infrastructure, the remote"
+ },
+ {
+  "start": 425.56,
+  "duration": 3.92,
+  "text": "monitoring operations, the safety"
+ },
+ {
+  "start": 427.48,
+  "duration": 5.64,
+  "text": "protocols, you're somewhere between 80"
+ },
+ {
+  "start": 429.48,
+  "duration": 5.92,
+  "text": "cents to $1.20 per mile all in. Tesla"
+ },
+ {
+  "start": 433.12,
+  "duration": 5.24,
+  "text": "bulls and some analyst models estimate a"
+ },
+ {
+  "start": 435.4,
+  "duration": 5.56,
+  "text": "future supervised FSD robotaxi operation"
+ },
+ {
+  "start": 438.36,
+  "duration": 4.68,
+  "text": "costing this 60 cents per mile, which is"
+ },
+ {
+  "start": 440.96,
+  "duration": 4.12,
+  "text": "already meaningfully cheaper, but the"
+ },
+ {
+  "start": 443.04,
+  "duration": 4.36,
+  "text": "end state is the cyber cab. The cyber"
+ },
+ {
+  "start": 445.08,
+  "duration": 4.52,
+  "text": "cab is a purpose-built autonomous"
+ },
+ {
+  "start": 447.4,
+  "duration": 4.68,
+  "text": "vehicle. It has and has been designed to"
+ },
+ {
+  "start": 449.6,
+  "duration": 3.88,
+  "text": "have no steering wheel and no pedals,"
+ },
+ {
+  "start": 452.08,
+  "duration": 3.44,
+  "text": "although I don't say that in front of my"
+ },
+ {
+  "start": 453.48,
+  "duration": 4.12,
+  "text": "client Fawzard. It's been designed from"
+ },
+ {
+  "start": 455.52,
+  "duration": 4.68,
+  "text": "the ground up for commercial autonomous"
+ },
+ {
+  "start": 457.6,
+  "duration": 5.72,
+  "text": "operations. Elon Musk has said that it's"
+ },
+ {
+  "start": 460.2,
+  "duration": 5.64,
+  "text": "probably true the cyber cab can hit a 20"
+ },
+ {
+  "start": 463.32,
+  "duration": 5.4,
+  "text": "cent per mile in operating cost. Ark"
+ },
+ {
+  "start": 465.84,
+  "duration": 4.68,
+  "text": "Invest analysis aligns with that target."
+ },
+ {
+  "start": 468.72,
+  "duration": 3.72,
+  "text": "That number sounds aggressive, so let's"
+ },
+ {
+  "start": 470.52,
+  "duration": 4.28,
+  "text": "actually build it from the ground up and"
+ },
+ {
+  "start": 472.44,
+  "duration": 4.48,
+  "text": "see if the math holds out. Vehicle"
+ },
+ {
+  "start": 474.8,
+  "duration": 4.68,
+  "text": "depreciation, if a Cybercab costs"
+ },
+ {
+  "start": 476.92,
+  "duration": 5.16,
+  "text": "$30,000 and has a million mile"
+ },
+ {
+  "start": 479.48,
+  "duration": 5.08,
+  "text": "commercial lifespan, which purpose-built"
+ },
+ {
+  "start": 482.08,
+  "duration": 4.76,
+  "text": "vehicles when designed for ultra-high"
+ },
+ {
+  "start": 484.56,
+  "duration": 4.96,
+  "text": "utilization commercial use can achieve,"
+ },
+ {
+  "start": 486.84,
+  "duration": 5.4,
+  "text": "you're at a 3 cent per mile in"
+ },
+ {
+  "start": 489.52,
+  "duration": 5.92,
+  "text": "depreciation. Electricity, that comes in"
+ },
+ {
+  "start": 492.24,
+  "duration": 5.8,
+  "text": "at around 12 cent per kilowatt hour and"
+ },
+ {
+  "start": 495.44,
+  "duration": 5.68,
+  "text": "six or seven miles per kilowatt hour, so"
+ },
+ {
+  "start": 498.04,
+  "duration": 5.6,
+  "text": "you're at about 1.6 cent per mile."
+ },
+ {
+  "start": 501.12,
+  "duration": 4.68,
+  "text": "Maintenance and cleaning comes in at"
+ },
+ {
+  "start": 503.64,
+  "duration": 3.84,
+  "text": "roughly 2 cent per mile and insurance"
+ },
+ {
+  "start": 505.8,
+  "duration": 4.24,
+  "text": "and regulatory comes in at somewhere"
+ },
+ {
+  "start": 507.48,
+  "duration": 5.16,
+  "text": "around 2.5 cent per mile, depending"
+ },
+ {
+  "start": 510.04,
+  "duration": 4.6,
+  "text": "heavily on jurisdiction. Add those up"
+ },
+ {
+  "start": 512.64,
+  "duration": 4.56,
+  "text": "and you're at around 9 cent per mile in"
+ },
+ {
+  "start": 514.64,
+  "duration": 4.68,
+  "text": "hard costs. You get to 20 cents with"
+ },
+ {
+  "start": 517.2,
+  "duration": 4.16,
+  "text": "overhead, fleet operations and some"
+ },
+ {
+  "start": 519.32,
+  "duration": 4.719,
+  "text": "buffer. So that number, 20 cents per"
+ },
+ {
+  "start": 521.36,
+  "duration": 4.64,
+  "text": "mile, is looking pretty tight, but it is"
+ },
+ {
+  "start": 524.039,
+  "duration": 4.361,
+  "text": "potentially buildable. There is no"
+ },
+ {
+  "start": 526.0,
+  "duration": 5.16,
+  "text": "meaningful cloud compute cost per mile."
+ },
+ {
+  "start": 528.4,
+  "duration": 4.68,
+  "text": "Tesla's FSD runs on device. The custom"
+ },
+ {
+  "start": 531.16,
+  "duration": 3.8,
+  "text": "silicon chip in the vehicle handles all"
+ },
+ {
+  "start": 533.08,
+  "duration": 4.0,
+  "text": "the inference locally. You're not paying"
+ },
+ {
+  "start": 534.96,
+  "duration": 4.44,
+  "text": "for a data center process every decision"
+ },
+ {
+  "start": 537.08,
+  "duration": 4.68,
+  "text": "the car makes in real time. The training"
+ },
+ {
+  "start": 539.4,
+  "duration": 4.96,
+  "text": "happens at Tesla's large AI clusters and"
+ },
+ {
+  "start": 541.76,
+  "duration": 5.4,
+  "text": "gets pushed to vehicles via over-the-air"
+ },
+ {
+  "start": 544.36,
+  "duration": 4.479,
+  "text": "updates. Once the model is in the car,"
+ },
+ {
+  "start": 547.16,
+  "duration": 4.56,
+  "text": "the running cost is essentially just"
+ },
+ {
+  "start": 548.839,
+  "duration": 5.081,
+  "text": "electricity for the chip. Amortized over"
+ },
+ {
+  "start": 551.72,
+  "duration": 4.48,
+  "text": "a million miles, the computer hardware"
+ },
+ {
+  "start": 553.92,
+  "duration": 4.28,
+  "text": "is a rounding error. A fundamentally"
+ },
+ {
+  "start": 556.2,
+  "duration": 4.2,
+  "text": "different economical model from systems"
+ },
+ {
+  "start": 558.2,
+  "duration": 4.96,
+  "text": "that rely more heavily on centralized"
+ },
+ {
+  "start": 560.4,
+  "duration": 4.68,
+  "text": "mapping, teleoperation or remote"
+ },
+ {
+  "start": 563.16,
+  "duration": 3.88,
+  "text": "infrastructure. It scales in a way that"
+ },
+ {
+  "start": 565.08,
+  "duration": 4.16,
+  "text": "cloud-dependent systems don't because"
+ },
+ {
+  "start": 567.04,
+  "duration": 3.799,
+  "text": "the per mile cost doesn't rise as the"
+ },
+ {
+  "start": 569.24,
+  "duration": 3.52,
+  "text": "fleet grows. What I want to get into"
+ },
+ {
+  "start": 570.839,
+  "duration": 4.721,
+  "text": "next is how all of this actually"
+ },
+ {
+  "start": 572.76,
+  "duration": 4.8,
+  "text": "translates into a trillion dollar number"
+ },
+ {
+  "start": 575.56,
+  "duration": 3.92,
+  "text": "and the specific exemptions that are"
+ },
+ {
+  "start": 577.56,
+  "duration": 3.72,
+  "text": "doing most of the work in that"
+ },
+ {
+  "start": 579.48,
+  "duration": 4.16,
+  "text": "prediction. But first, if you want a"
+ },
+ {
+  "start": 581.28,
+  "duration": 4.48,
+  "text": "clearer picture of how all this actually"
+ },
+ {
+  "start": 583.64,
+  "duration": 4.28,
+  "text": "fits together, not just Tesla, but the"
+ },
+ {
+  "start": 585.76,
+  "duration": 3.96,
+  "text": "full AI stack from the chips that train"
+ },
+ {
+  "start": 587.92,
+  "duration": 3.56,
+  "text": "these models to the data centers running"
+ },
+ {
+  "start": 589.72,
+  "duration": 3.96,
+  "text": "the training to the autonomous vehicles"
+ },
+ {
+  "start": 591.48,
+  "duration": 4.56,
+  "text": "at the application layer, and then how"
+ },
+ {
+  "start": 593.68,
+  "duration": 4.76,
+  "text": "that all builds out into the full"
+ },
+ {
+  "start": 596.04,
+  "duration": 3.84,
+  "text": "physical AI layer, I built a course on"
+ },
+ {
+  "start": 598.44,
+  "duration": 3.64,
+  "text": "exactly that. It's called the AI"
+ },
+ {
+  "start": 599.88,
+  "duration": 4.16,
+  "text": "landscape, a clear guide to key players,"
+ },
+ {
+  "start": 602.08,
+  "duration": 4.16,
+  "text": "and it walks you through every layer."
+ },
+ {
+  "start": 604.04,
+  "duration": 4.4,
+  "text": "Chip designers like Nvidia, foundries"
+ },
+ {
+  "start": 606.24,
+  "duration": 4.2,
+  "text": "like TSMC, and the cloud providers, the"
+ },
+ {
+  "start": 608.44,
+  "duration": 4.72,
+  "text": "frontier model labs, and where physical"
+ },
+ {
+  "start": 610.44,
+  "duration": 5.2,
+  "text": "AI sits at the top. The idea is to give"
+ },
+ {
+  "start": 613.16,
+  "duration": 4.64,
+  "text": "you the map, so when the next big story"
+ },
+ {
+  "start": 615.64,
+  "duration": 4.4,
+  "text": "breaks, you can actually place it into"
+ },
+ {
+  "start": 617.8,
+  "duration": 4.16,
+  "text": "the right layer of the AI cake. Link for"
+ },
+ {
+  "start": 620.04,
+  "duration": 2.92,
+  "text": "the course is in the description below."
+ },
+ {
+  "start": 621.96,
+  "duration": 3.48,
+  "text": "Right then, let's have a look at the"
+ },
+ {
+  "start": 622.96,
+  "duration": 5.24,
+  "text": "input picture. We've got 10.2 billion"
+ },
+ {
+  "start": 625.44,
+  "duration": 4.92,
+  "text": "miles from Tesla. We've got a 20 cent"
+ },
+ {
+  "start": 628.2,
+  "duration": 4.64,
+  "text": "per mile cost target, on-device"
+ },
+ {
+  "start": 630.36,
+  "duration": 4.68,
+  "text": "inference that cost doesn't scale as the"
+ },
+ {
+  "start": 632.84,
+  "duration": 4.48,
+  "text": "fleet grows. So, how does any of this"
+ },
+ {
+  "start": 635.04,
+  "duration": 4.92,
+  "text": "become a trillion dollars? Dan Ammann"
+ },
+ {
+  "start": 637.32,
+  "duration": 4.92,
+  "text": "doesn't publish the formula he has built"
+ },
+ {
+  "start": 639.96,
+  "duration": 4.04,
+  "text": "line by line. He just says the number."
+ },
+ {
+  "start": 642.24,
+  "duration": 3.92,
+  "text": "Working backwards from the revenue"
+ },
+ {
+  "start": 644.0,
+  "duration": 4.04,
+  "text": "potential, if a robotaxi fleet charges"
+ },
+ {
+  "start": 646.16,
+  "duration": 4.24,
+  "text": "50 cent per mile, dramatically cheaper"
+ },
+ {
+  "start": 648.04,
+  "duration": 4.24,
+  "text": "than Uber or Lyft while still generating"
+ },
+ {
+  "start": 650.4,
+  "duration": 3.76,
+  "text": "profit, and operates at something"
+ },
+ {
+  "start": 652.28,
+  "duration": 3.96,
+  "text": "approaching commercial scale, what does"
+ },
+ {
+  "start": 654.16,
+  "duration": 4.16,
+  "text": "the annual revenue line look like?"
+ },
+ {
+  "start": 656.24,
+  "duration": 4.4,
+  "text": "Tesla's stated goal is to have millions"
+ },
+ {
+  "start": 658.32,
+  "duration": 4.88,
+  "text": "of robotaxi vehicles operating by the"
+ },
+ {
+  "start": 660.64,
+  "duration": 4.76,
+  "text": "end of this decade. If a purpose-built"
+ },
+ {
+  "start": 663.2,
+  "duration": 4.08,
+  "text": "vehicle operates 20 hours a day because"
+ },
+ {
+  "start": 665.4,
+  "duration": 4.08,
+  "text": "it doesn't need to sleep, doesn't need a"
+ },
+ {
+  "start": 667.28,
+  "duration": 4.96,
+  "text": "break, and doesn't need to go home, at"
+ },
+ {
+  "start": 669.48,
+  "duration": 5.0,
+  "text": "an average speed of 25 miles per hour in"
+ },
+ {
+  "start": 672.24,
+  "duration": 5.24,
+  "text": "urban driving, that's 500 miles per day"
+ },
+ {
+  "start": 674.48,
+  "duration": 5.68,
+  "text": "per vehicle. Per year, per vehicle,"
+ },
+ {
+  "start": 677.48,
+  "duration": 6.64,
+  "text": "that's around 180,000 miles. 1 million"
+ },
+ {
+  "start": 680.16,
+  "duration": 7.04,
+  "text": "vehicles * 180,000 miles * 50 cent per"
+ },
+ {
+  "start": 684.12,
+  "duration": 5.04,
+  "text": "mile is 90 billion in annual gross"
+ },
+ {
+  "start": 687.2,
+  "duration": 4.04,
+  "text": "revenue. That's 1 million vehicles."
+ },
+ {
+  "start": 689.16,
+  "duration": 4.92,
+  "text": "Tesla delivered around 1.6 million"
+ },
+ {
+  "start": 691.24,
+  "duration": 4.8,
+  "text": "vehicles in 2025. The fleet doesn't have"
+ },
+ {
+  "start": 694.08,
+  "duration": 4.28,
+  "text": "to be enormous to generate serious"
+ },
+ {
+  "start": 696.04,
+  "duration": 4.76,
+  "text": "revenue. At a 20 cent per mile operating"
+ },
+ {
+  "start": 698.36,
+  "duration": 5.48,
+  "text": "cost, the gross margin on that 90"
+ },
+ {
+  "start": 700.8,
+  "duration": 6.2,
+  "text": "billion in revenue is 30 cent per mile"
+ },
+ {
+  "start": 703.84,
+  "duration": 5.64,
+  "text": "or 60%. That's a 54 billion annual gross"
+ },
+ {
+  "start": 707.0,
+  "duration": 4.68,
+  "text": "profit from a million vehicle fleet."
+ },
+ {
+  "start": 709.48,
+  "duration": 3.88,
+  "text": "Apply a 20 times profit multiple on"
+ },
+ {
+  "start": 711.68,
+  "duration": 3.8,
+  "text": "that, which I think is conservative for"
+ },
+ {
+  "start": 713.36,
+  "duration": 4.28,
+  "text": "what you'd apply to a high margin, high"
+ },
+ {
+  "start": 715.48,
+  "duration": 5.64,
+  "text": "growth software platform business, and"
+ },
+ {
+  "start": 717.64,
+  "duration": 5.72,
+  "text": "you get 1 trillion dollars in valuation"
+ },
+ {
+  "start": 721.12,
+  "duration": 4.72,
+  "text": "attributable to the autonomy business"
+ },
+ {
+  "start": 723.36,
+  "duration": 5.32,
+  "text": "alone. A million vehicles, 60% gross"
+ },
+ {
+  "start": 725.84,
+  "duration": 4.72,
+  "text": "margin, a tech multiple of around 1"
+ },
+ {
+  "start": 728.68,
+  "duration": 4.04,
+  "text": "trillion dollars. So, that math is"
+ },
+ {
+  "start": 730.56,
+  "duration": 4.6,
+  "text": "pretty coherent, but it's also fragile"
+ },
+ {
+  "start": 732.72,
+  "duration": 4.6,
+  "text": "at the same time. The cost structure is"
+ },
+ {
+  "start": 735.16,
+  "duration": 4.36,
+  "text": "achievable given the inputs. The margin"
+ },
+ {
+  "start": 737.32,
+  "duration": 4.44,
+  "text": "is achievable if the cost targets hold."
+ },
+ {
+  "start": 739.52,
+  "duration": 4.8,
+  "text": "The multiple is defensible if the market"
+ },
+ {
+  "start": 741.76,
+  "duration": 4.6,
+  "text": "categorizes this as a software platform"
+ },
+ {
+  "start": 744.32,
+  "duration": 4.76,
+  "text": "rather than an automaker. Each of those"
+ },
+ {
+  "start": 746.36,
+  "duration": 4.64,
+  "text": "conditions is individually plausible."
+ },
+ {
+  "start": 749.08,
+  "duration": 3.96,
+  "text": "The fragility is basically this. There"
+ },
+ {
+  "start": 751.0,
+  "duration": 4.4,
+  "text": "are several assumptions that all have to"
+ },
+ {
+  "start": 753.04,
+  "duration": 4.08,
+  "text": "be approximately right simultaneously."
+ },
+ {
+  "start": 755.4,
+  "duration": 4.12,
+  "text": "Regulatory approval has to happen on the"
+ },
+ {
+  "start": 757.12,
+  "duration": 4.16,
+  "text": "timeline Dan Ives is modeling. There"
+ },
+ {
+  "start": 759.52,
+  "duration": 5.0,
+  "text": "needs to be meaningful deployment"
+ },
+ {
+  "start": 761.28,
+  "duration": 5.12,
+  "text": "through roughly 2026 to 2028. California"
+ },
+ {
+  "start": 764.52,
+  "duration": 3.72,
+  "text": "alone has a history of moving slower"
+ },
+ {
+  "start": 766.4,
+  "duration": 3.92,
+  "text": "than analysts predict, and a federal"
+ },
+ {
+  "start": 768.24,
+  "duration": 3.92,
+  "text": "framework is still being written. So,"
+ },
+ {
+  "start": 770.32,
+  "duration": 4.48,
+  "text": "each year of delay compresses the"
+ },
+ {
+  "start": 772.16,
+  "duration": 5.28,
+  "text": "revenue curve and reduces the DCF value."
+ },
+ {
+  "start": 774.8,
+  "duration": 4.72,
+  "text": "Tesla has to capture something like 80%"
+ },
+ {
+  "start": 777.44,
+  "duration": 4.0,
+  "text": "of the autonomous vehicle market. Dan"
+ },
+ {
+  "start": 779.52,
+  "duration": 4.0,
+  "text": "Ives says that Tesla has to capture"
+ },
+ {
+  "start": 781.44,
+  "duration": 4.36,
+  "text": "something like 80% of the autonomous"
+ },
+ {
+  "start": 783.52,
+  "duration": 4.0,
+  "text": "vehicle market for his assumptions to"
+ },
+ {
+  "start": 785.8,
+  "duration": 3.8,
+  "text": "add up. That's the number that makes the"
+ },
+ {
+  "start": 787.52,
+  "duration": 4.28,
+  "text": "town work in Dan's predictions. But,"
+ },
+ {
+  "start": 789.6,
+  "duration": 4.16,
+  "text": "Waymo has a genuine commercial product"
+ },
+ {
+  "start": 791.8,
+  "duration": 4.08,
+  "text": "in multiple cities right now. Chinese"
+ },
+ {
+  "start": 793.76,
+  "duration": 5.12,
+  "text": "autonomous vehicle companies Baidu,"
+ },
+ {
+  "start": 795.88,
+  "duration": 5.36,
+  "text": "WeRide, and Pony.ai are scaling fast."
+ },
+ {
+  "start": 798.88,
+  "duration": 4.52,
+  "text": "80% market share in a winner-take-most"
+ },
+ {
+  "start": 801.24,
+  "duration": 4.28,
+  "text": "scenario is possible. I think it will"
+ },
+ {
+  "start": 803.4,
+  "duration": 3.96,
+  "text": "happen, but it's not guaranteed."
+ },
+ {
+  "start": 805.52,
+  "duration": 3.84,
+  "text": "Software businesses have high margins"
+ },
+ {
+  "start": 807.36,
+  "duration": 3.92,
+  "text": "because the product doesn't cost more"
+ },
+ {
+  "start": 809.36,
+  "duration": 4.12,
+  "text": "per unit. You write the code once, you"
+ },
+ {
+  "start": 811.28,
+  "duration": 4.6,
+  "text": "sell a billion times, and the billionth"
+ },
+ {
+  "start": 813.48,
+  "duration": 4.68,
+  "text": "copy costs you nothing. Robotaxi fleet"
+ },
+ {
+  "start": 815.88,
+  "duration": 4.8,
+  "text": "is a physical service, not a software"
+ },
+ {
+  "start": 818.16,
+  "duration": 4.48,
+  "text": "platform. Every ride requires a physical"
+ },
+ {
+  "start": 820.68,
+  "duration": 4.04,
+  "text": "vehicle that depreciates, consumes"
+ },
+ {
+  "start": 822.64,
+  "duration": 4.24,
+  "text": "electricity, needs cleaning, sits in"
+ },
+ {
+  "start": 824.72,
+  "duration": 4.72,
+  "text": "traffic, gets damaged in accidents,"
+ },
+ {
+  "start": 826.88,
+  "duration": 4.12,
+  "text": "requires local regulatory compliance."
+ },
+ {
+  "start": 829.44,
+  "duration": 4.72,
+  "text": "The marginal cost of an additional"
+ },
+ {
+  "start": 831.0,
+  "duration": 5.0,
+  "text": "robotaxi ride is not zero. It costs"
+ },
+ {
+  "start": 834.16,
+  "duration": 4.52,
+  "text": "something. What I want to get into next"
+ },
+ {
+  "start": 836.0,
+  "duration": 5.16,
+  "text": "is the hardware cost comparison. Because"
+ },
+ {
+  "start": 838.68,
+  "duration": 4.2,
+  "text": "the lidar versus vision only question"
+ },
+ {
+  "start": 841.16,
+  "duration": 4.0,
+  "text": "has implications for the margin"
+ },
+ {
+  "start": 842.88,
+  "duration": 4.64,
+  "text": "structure that go well beyond the sensor"
+ },
+ {
+  "start": 845.16,
+  "duration": 4.92,
+  "text": "price. If you've made it this far into"
+ },
+ {
+  "start": 847.52,
+  "duration": 4.2,
+  "text": "the math on a Tesla autonomy evaluation,"
+ },
+ {
+  "start": 850.08,
+  "duration": 3.68,
+  "text": "you're pretty clearly the audience for"
+ },
+ {
+  "start": 851.72,
+  "duration": 3.6,
+  "text": "this channel. Subscribing is easiest way"
+ },
+ {
+  "start": 853.76,
+  "duration": 4.24,
+  "text": "to make sure the next video actually"
+ },
+ {
+  "start": 855.32,
+  "duration": 4.68,
+  "text": "shows up in your feed. And additionally,"
+ },
+ {
+  "start": 858.0,
+  "duration": 4.24,
+  "text": "it helps the channel grow. So, why not"
+ },
+ {
+  "start": 860.0,
+  "duration": 4.72,
+  "text": "consider subscribing? So, we're watching"
+ },
+ {
+  "start": 862.24,
+  "duration": 5.28,
+  "text": "the disengagement rates. We're watching"
+ },
+ {
+  "start": 864.72,
+  "duration": 4.72,
+  "text": "the cab cost per mile as it comes off"
+ },
+ {
+  "start": 867.52,
+  "duration": 4.36,
+  "text": "the production line. We're watching the"
+ },
+ {
+  "start": 869.44,
+  "duration": 4.32,
+  "text": "revenue per mile as Tesla commercial"
+ },
+ {
+  "start": 871.88,
+  "duration": 4.16,
+  "text": "Austin deployment scales. And watch"
+ },
+ {
+  "start": 873.76,
+  "duration": 4.16,
+  "text": "whether the analysts are re-rating Tesla"
+ },
+ {
+  "start": 876.04,
+  "duration": 3.52,
+  "text": "as a platform business or keep it in an"
+ },
+ {
+  "start": 877.92,
+  "duration": 3.84,
+  "text": "automotive box. The hardware cost"
+ },
+ {
+  "start": 879.56,
+  "duration": 4.68,
+  "text": "advantage is more consequential than the"
+ },
+ {
+  "start": 881.76,
+  "duration": 4.84,
+  "text": "headlines make it sound. Waymo's early"
+ },
+ {
+  "start": 884.24,
+  "duration": 4.08,
+  "text": "commercial vehicle used lidar sensors"
+ },
+ {
+  "start": 886.6,
+  "duration": 3.68,
+  "text": "that cost tens of thousands of dollars"
+ },
+ {
+  "start": 888.32,
+  "duration": 3.92,
+  "text": "per unit. The price has come down"
+ },
+ {
+  "start": 890.28,
+  "duration": 4.28,
+  "text": "dramatically. You can get solid state"
+ },
+ {
+  "start": 892.24,
+  "duration": 4.88,
+  "text": "lidar now for a few thousand dollars."
+ },
+ {
+  "start": 894.56,
+  "duration": 4.36,
+  "text": "But even a three to five K per sensor,"
+ },
+ {
+  "start": 897.12,
+  "duration": 3.36,
+  "text": "multiple sensors per vehicle, you're"
+ },
+ {
+  "start": 898.92,
+  "duration": 3.52,
+  "text": "looking at a hardware difference in"
+ },
+ {
+  "start": 900.48,
+  "duration": 3.64,
+  "text": "price per vehicle that matters when"
+ },
+ {
+  "start": 902.44,
+  "duration": 4.28,
+  "text": "you're building a fleet size of a"
+ },
+ {
+  "start": 904.12,
+  "duration": 5.12,
+  "text": "million vehicles. At a $4,000 premium"
+ },
+ {
+  "start": 906.72,
+  "duration": 5.32,
+  "text": "per vehicle, a million Waymos would cost"
+ },
+ {
+  "start": 909.24,
+  "duration": 4.76,
+  "text": "$4 billion more to equip than a million"
+ },
+ {
+  "start": 912.04,
+  "duration": 3.96,
+  "text": "cyber cabs. That's before maintenance."
+ },
+ {
+  "start": 914.0,
+  "duration": 4.04,
+  "text": "Lidar sensors are mechanical. They have"
+ },
+ {
+  "start": 916.0,
+  "duration": 4.48,
+  "text": "moving parts. In solid state versions,"
+ },
+ {
+  "start": 918.04,
+  "duration": 4.36,
+  "text": "they have thermal cycling and vibration"
+ },
+ {
+  "start": 920.48,
+  "duration": 3.72,
+  "text": "sensitivity. In a vehicle running"
+ },
+ {
+  "start": 922.4,
+  "duration": 4.12,
+  "text": "hundreds of miles a day in urban"
+ },
+ {
+  "start": 924.2,
+  "duration": 4.52,
+  "text": "conditions, sensor maintenance becomes a"
+ },
+ {
+  "start": 926.52,
+  "duration": 4.52,
+  "text": "serious operational burden. Tesla's"
+ },
+ {
+  "start": 928.72,
+  "duration": 4.24,
+  "text": "cameras are passive, no moving parts,"
+ },
+ {
+  "start": 931.04,
+  "duration": 4.48,
+  "text": "they fail far less, and when they do"
+ },
+ {
+  "start": 932.96,
+  "duration": 4.52,
+  "text": "fail, they cost far less to replace."
+ },
+ {
+  "start": 935.52,
+  "duration": 3.96,
+  "text": "However, the deeper advantage is the"
+ },
+ {
+  "start": 937.48,
+  "duration": 4.12,
+  "text": "compute architecture that the sensor"
+ },
+ {
+  "start": 939.48,
+  "duration": 4.64,
+  "text": "choice enables. LiDAR produces point"
+ },
+ {
+  "start": 941.6,
+  "duration": 4.4,
+  "text": "clouds, 3D spatial maps of everything"
+ },
+ {
+  "start": 944.12,
+  "duration": 4.16,
+  "text": "around the vehicle. Processing those in"
+ },
+ {
+  "start": 946.0,
+  "duration": 4.6,
+  "text": "real time requires substantial compute."
+ },
+ {
+  "start": 948.28,
+  "duration": 4.4,
+  "text": "You need high throughput chips and"
+ },
+ {
+  "start": 950.6,
+  "duration": 4.36,
+  "text": "dedicated processing pipelines. While"
+ },
+ {
+  "start": 952.68,
+  "duration": 4.84,
+  "text": "some systems also rely heavily on HD"
+ },
+ {
+  "start": 954.96,
+  "duration": 4.48,
+  "text": "mapping and remote operational support."
+ },
+ {
+  "start": 957.52,
+  "duration": 4.4,
+  "text": "All of that costs money per trip."
+ },
+ {
+  "start": 959.44,
+  "duration": 4.64,
+  "text": "Vision-only systems, cameras feeding a"
+ },
+ {
+  "start": 961.92,
+  "duration": 4.52,
+  "text": "neural network trained on human driving"
+ },
+ {
+  "start": 964.08,
+  "duration": 5.08,
+  "text": "data, run more efficiently on a single"
+ },
+ {
+  "start": 966.44,
+  "duration": 4.96,
+  "text": "custom chip. Tesla's FSD chip, developed"
+ },
+ {
+  "start": 969.16,
+  "duration": 4.68,
+  "text": "in-house, handles all inference locally."
+ },
+ {
+  "start": 971.4,
+  "duration": 4.84,
+  "text": "The car sees the world, processes it,"
+ },
+ {
+  "start": 973.84,
+  "duration": 5.16,
+  "text": "decides what to do, and executes. No"
+ },
+ {
+  "start": 976.24,
+  "duration": 5.16,
+  "text": "cloud round trip, no LiDAR pipeline. The"
+ },
+ {
+  "start": 979.0,
+  "duration": 4.52,
+  "text": "chip is amortized into the vehicle"
+ },
+ {
+  "start": 981.4,
+  "duration": 4.32,
+  "text": "purchase price. After that, the running"
+ },
+ {
+  "start": 983.52,
+  "duration": 4.96,
+  "text": "cost is just the electricity to power"
+ },
+ {
+  "start": 985.72,
+  "duration": 4.44,
+  "text": "it, a tiny fraction of a cent per mile."
+ },
+ {
+  "start": 988.48,
+  "duration": 4.12,
+  "text": "This matters for the valuation because"
+ },
+ {
+  "start": 990.16,
+  "duration": 4.76,
+  "text": "it means Tesla's marginal structure"
+ },
+ {
+  "start": 992.6,
+  "duration": 4.72,
+  "text": "doesn't erode with scale. A company"
+ },
+ {
+  "start": 994.92,
+  "duration": 4.8,
+  "text": "paying per mile cloud compute cost sees"
+ },
+ {
+  "start": 997.32,
+  "duration": 4.48,
+  "text": "its cost base grow roughly linearly with"
+ },
+ {
+  "start": 999.72,
+  "duration": 4.08,
+  "text": "its fleet. Tesla's cost base is mostly"
+ },
+ {
+  "start": 1001.8,
+  "duration": 4.6,
+  "text": "fixed, hardware in a vehicle, training"
+ },
+ {
+  "start": 1003.8,
+  "duration": 4.68,
+  "text": "infrastructure at HQ, fleet operations"
+ },
+ {
+  "start": 1006.4,
+  "duration": 4.0,
+  "text": "with a per mile variable cost that's"
+ },
+ {
+  "start": 1008.48,
+  "duration": 3.84,
+  "text": "very small. As the fleet scales, the"
+ },
+ {
+  "start": 1010.4,
+  "duration": 3.76,
+  "text": "fixed costs get spread over more and"
+ },
+ {
+  "start": 1012.32,
+  "duration": 3.48,
+  "text": "more revenue, the margin improves."
+ },
+ {
+  "start": 1014.16,
+  "duration": 3.6,
+  "text": "That's what makes the software company"
+ },
+ {
+  "start": 1015.8,
+  "duration": 4.0,
+  "text": "multiple defensible. Waymo's structure"
+ },
+ {
+  "start": 1017.76,
+  "duration": 4.68,
+  "text": "is different. Google has deep pockets,"
+ },
+ {
+  "start": 1019.8,
+  "duration": 4.36,
+  "text": "but Waymo's per trip economics have made"
+ },
+ {
+  "start": 1022.44,
+  "duration": 4.2,
+  "text": "it difficult for analysts to model a"
+ },
+ {
+  "start": 1024.16,
+  "duration": 5.159,
+  "text": "path to the kind of margins Tesla is"
+ },
+ {
+  "start": 1026.64,
+  "duration": 6.88,
+  "text": "projecting. A $1 per mile operating cost"
+ },
+ {
+  "start": 1029.319,
+  "duration": 6.12,
+  "text": "and a $1.50 to $2 per mile revenue in a"
+ },
+ {
+  "start": 1033.52,
+  "duration": 4.439,
+  "text": "premium service, you're looking at a 30"
+ },
+ {
+  "start": 1035.439,
+  "duration": 4.361,
+  "text": "to 40% margins if everything goes right."
+ },
+ {
+  "start": 1037.959,
+  "duration": 4.641,
+  "text": "That's a genuine business. Tesla's"
+ },
+ {
+  "start": 1039.8,
+  "duration": 5.12,
+  "text": "vehicles using FSD supervised experience"
+ },
+ {
+  "start": 1042.6,
+  "duration": 5.0,
+  "text": "one major collision approximately every"
+ },
+ {
+  "start": 1044.92,
+  "duration": 5.28,
+  "text": "5.3 million miles in North America"
+ },
+ {
+  "start": 1047.6,
+  "duration": 5.0,
+  "text": "compared to a roughly one every 2.18"
+ },
+ {
+  "start": 1050.2,
+  "duration": 4.16,
+  "text": "million miles for manually driven Teslas"
+ },
+ {
+  "start": 1052.6,
+  "duration": 4.4,
+  "text": "with active safety features and one"
+ },
+ {
+  "start": 1054.36,
+  "duration": 5.0,
+  "text": "every 600,000 miles for the US average"
+ },
+ {
+  "start": 1057.0,
+  "duration": 5.28,
+  "text": "according to Tesla's latest FSD safety"
+ },
+ {
+  "start": 1059.36,
+  "duration": 4.72,
+  "text": "report. That is a documented auditable"
+ },
+ {
+  "start": 1062.28,
+  "duration": 4.56,
+  "text": "safety advantage. The cost per mile"
+ },
+ {
+  "start": 1064.08,
+  "duration": 4.8,
+  "text": "architecture different from lidar-based"
+ },
+ {
+  "start": 1066.84,
+  "duration": 3.76,
+  "text": "competitors. The margin math under the"
+ },
+ {
+  "start": 1068.88,
+  "duration": 3.64,
+  "text": "right assumptions does produce a"
+ },
+ {
+  "start": 1070.6,
+  "duration": 4.2,
+  "text": "trillion-dollar number. 12 months from"
+ },
+ {
+  "start": 1072.52,
+  "duration": 4.0,
+  "text": "now, the disengagement data will tell us"
+ },
+ {
+  "start": 1074.8,
+  "duration": 4.32,
+  "text": "something we don't currently know. The"
+ },
+ {
+  "start": 1076.52,
+  "duration": 4.36,
+  "text": "regulatory calendar will have moved or"
+ },
+ {
+  "start": 1079.12,
+  "duration": 3.44,
+  "text": "it won't have. The cybercab will be in"
+ },
+ {
+  "start": 1080.88,
+  "duration": 3.92,
+  "text": "commercial deployment or it'll be"
+ },
+ {
+  "start": 1082.56,
+  "duration": 5.52,
+  "text": "delayed. Every one of those outcomes"
+ },
+ {
+  "start": 1084.8,
+  "duration": 3.28,
+  "text": "updates the formula."
+ }
+]

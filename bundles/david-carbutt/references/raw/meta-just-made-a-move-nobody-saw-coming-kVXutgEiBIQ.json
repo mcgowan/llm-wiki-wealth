@@ -1,0 +1,2237 @@
+[
+ {
+  "start": 0.0,
+  "duration": 6.0,
+  "text": "So, Meta just made a massive move."
+ },
+ {
+  "start": 3.24,
+  "duration": 6.12,
+  "text": "They're taking an equity stake in AMD"
+ },
+ {
+  "start": 6.0,
+  "duration": 6.72,
+  "text": "and locking in a 6 gigawatt computing"
+ },
+ {
+  "start": 9.36,
+  "duration": 5.92,
+  "text": "deal. In clip one, Lisa Su explains what"
+ },
+ {
+  "start": 12.72,
+  "duration": 4.84,
+  "text": "that partnership actually means. Then,"
+ },
+ {
+  "start": 15.28,
+  "duration": 5.0,
+  "text": "in clip two coming up, we get into the"
+ },
+ {
+  "start": 17.56,
+  "duration": 5.28,
+  "text": "Goldman Sachs chart that's freaking out"
+ },
+ {
+  "start": 20.28,
+  "duration": 6.0,
+  "text": "software investors right now and why a"
+ },
+ {
+  "start": 22.84,
+  "duration": 6.36,
+  "text": "newspaper's analogy from 2002 might"
+ },
+ {
+  "start": 26.28,
+  "duration": 4.68,
+  "text": "actually tell us what's coming for SAS."
+ },
+ {
+  "start": 29.2,
+  "duration": 4.4,
+  "text": "And finally, we'll see the guys from the"
+ },
+ {
+  "start": 30.96,
+  "duration": 4.96,
+  "text": "Moonshots podcast discuss what actually"
+ },
+ {
+  "start": 33.6,
+  "duration": 5.6,
+  "text": "happens when AI disrupts medicine,"
+ },
+ {
+  "start": 35.92,
+  "duration": 5.2,
+  "text": "physics, and major fields of knowledge."
+ },
+ {
+  "start": 39.2,
+  "duration": 3.08,
+  "text": ">> Dean, uh the chip makers experiencing"
+ },
+ {
+  "start": 41.12,
+  "duration": 3.28,
+  "text": "partnership with Meta, they're"
+ },
+ {
+  "start": 42.28,
+  "duration": 4.48,
+  "text": "long-standing partners, uh announcing a"
+ },
+ {
+  "start": 44.4,
+  "duration": 4.24,
+  "text": "chip deal to deploy 6 gigawatts. Don't"
+ },
+ {
+  "start": 46.76,
+  "duration": 4.96,
+  "text": "worry, we'll get going this of computing"
+ },
+ {
+  "start": 48.64,
+  "duration": 5.2,
+  "text": "power from Meta's AI data centers. And"
+ },
+ {
+  "start": 51.72,
+  "duration": 3.84,
+  "text": "joining us now exclusively AM, I'm so"
+ },
+ {
+  "start": 53.84,
+  "duration": 3.92,
+  "text": "just so thrilled to see you here, AMD"
+ },
+ {
+  "start": 55.56,
+  "duration": 3.84,
+  "text": "chair and CEO Lisa Su, and a guest of"
+ },
+ {
+  "start": 57.76,
+  "duration": 3.04,
+  "text": "the show. Lisa, first I'm just going to"
+ },
+ {
+  "start": 59.4,
+  "duration": 2.8,
+  "text": "offer you congratulations. This is a"
+ },
+ {
+  "start": 60.8,
+  "duration": 2.72,
+  "text": "terrific deal, and I know that these"
+ },
+ {
+  "start": 62.2,
+  "duration": 2.88,
+  "text": "kinds of things could never have"
+ },
+ {
+  "start": 63.52,
+  "duration": 5.04,
+  "text": "happened without your hard work and the"
+ },
+ {
+  "start": 65.08,
+  "duration": 5.2,
+  "text": "turn that you have uh engendered at AMD."
+ },
+ {
+  "start": 68.56,
+  "duration": 4.24,
+  "text": "Well, first of all, Jim, uh great to be"
+ },
+ {
+  "start": 70.28,
+  "duration": 5.12,
+  "text": "here. Thank you. Uh it's a big day for"
+ },
+ {
+  "start": 72.8,
+  "duration": 4.12,
+  "text": "AMD. We are super excited about uh this"
+ },
+ {
+  "start": 75.4,
+  "duration": 4.36,
+  "text": "partnership, the expansion of our"
+ },
+ {
+  "start": 76.92,
+  "duration": 5.0,
+  "text": "partnership with Meta, and it really is,"
+ },
+ {
+  "start": 79.76,
+  "duration": 4.64,
+  "text": "you know, another example of how like"
+ },
+ {
+  "start": 81.92,
+  "duration": 4.36,
+  "text": "the industry is investing big in AI"
+ },
+ {
+  "start": 84.4,
+  "duration": 4.04,
+  "text": "infrastructure right now. And this is"
+ },
+ {
+  "start": 86.28,
+  "duration": 3.56,
+  "text": "all about having the right technologies"
+ },
+ {
+  "start": 88.44,
+  "duration": 3.52,
+  "text": "and the right partners, you know,"
+ },
+ {
+  "start": 89.84,
+  "duration": 3.32,
+  "text": "together building this, you know, AI of"
+ },
+ {
+  "start": 91.96,
+  "duration": 2.68,
+  "text": "the future."
+ },
+ {
+  "start": 93.16,
+  "duration": 3.32,
+  "text": "I know you and Mark Zuckerberg talk a"
+ },
+ {
+  "start": 94.64,
+  "duration": 4.84,
+  "text": "great deal. What do you think the game"
+ },
+ {
+  "start": 96.48,
+  "duration": 4.92,
+  "text": "plan is for your Could be the the super"
+ },
+ {
+  "start": 99.48,
+  "duration": 3.96,
+  "text": "intelligence that we keep hearing? And"
+ },
+ {
+  "start": 101.4,
+  "duration": 3.68,
+  "text": "what does it mean for the consumer? What"
+ },
+ {
+  "start": 103.44,
+  "duration": 2.88,
+  "text": "does it mean for Meta? What does it mean"
+ },
+ {
+  "start": 105.08,
+  "duration": 2.8,
+  "text": "for you?"
+ },
+ {
+  "start": 106.32,
+  "duration": 5.08,
+  "text": "Well, I think this is absolutely First"
+ },
+ {
+  "start": 107.88,
+  "duration": 5.4,
+  "text": "of all, Mark is a a great partner,"
+ },
+ {
+  "start": 111.4,
+  "duration": 4.8,
+  "text": "incredibly ambitious in what he wants to"
+ },
+ {
+  "start": 113.28,
+  "duration": 5.0,
+  "text": "accomplish in the AI world. This is"
+ },
+ {
+  "start": 116.2,
+  "duration": 3.16,
+  "text": "about super intelligence. This is about"
+ },
+ {
+  "start": 118.28,
+  "duration": 3.76,
+  "text": "bringing"
+ },
+ {
+  "start": 119.36,
+  "duration": 4.119,
+  "text": "all of the capabilities of AI to all"
+ },
+ {
+  "start": 122.04,
+  "duration": 3.439,
+  "text": "applications around the world. And"
+ },
+ {
+  "start": 123.479,
+  "duration": 3.761,
+  "text": "frankly, we want to make it it's AI"
+ },
+ {
+  "start": 125.479,
+  "duration": 3.56,
+  "text": "everywhere for everyone. That's our"
+ },
+ {
+  "start": 127.24,
+  "duration": 3.84,
+  "text": "motto. And I think we very much, you"
+ },
+ {
+  "start": 129.039,
+  "duration": 3.881,
+  "text": "know, share that with Meta. And what"
+ },
+ {
+  "start": 131.08,
+  "duration": 3.64,
+  "text": "we're doing here is really helping them"
+ },
+ {
+  "start": 132.92,
+  "duration": 4.16,
+  "text": "build out their infrastructure. We're"
+ },
+ {
+  "start": 134.72,
+  "duration": 4.64,
+  "text": "taking our technology and really"
+ },
+ {
+  "start": 137.08,
+  "duration": 4.08,
+  "text": "optimizing it for Meta's most important"
+ },
+ {
+  "start": 139.36,
+  "duration": 3.36,
+  "text": "AI workloads. And we're doing this over"
+ },
+ {
+  "start": 141.16,
+  "duration": 3.96,
+  "text": "the next 5 years over multiple"
+ },
+ {
+  "start": 142.72,
+  "duration": 4.64,
+  "text": "generations. And so it allows us to you"
+ },
+ {
+  "start": 145.12,
+  "duration": 4.64,
+  "text": "know, keep building upon that flywheel"
+ },
+ {
+  "start": 147.36,
+  "duration": 4.68,
+  "text": "and getting a you know, great products"
+ },
+ {
+  "start": 149.76,
+  "duration": 6.12,
+  "text": "and great set of capabilities out at the"
+ },
+ {
+  "start": 152.04,
+  "duration": 6.0,
+  "text": "end. Okay. So, Nvidia has a deal. They"
+ },
+ {
+  "start": 155.88,
+  "duration": 4.6,
+  "text": "just they report tomorrow. Probably find"
+ },
+ {
+  "start": 158.04,
+  "duration": 4.84,
+  "text": "out more details, but it's a big deal."
+ },
+ {
+  "start": 160.48,
+  "duration": 5.04,
+  "text": "Billions of dollars. We know that not"
+ },
+ {
+  "start": 162.88,
+  "duration": 4.72,
+  "text": "that long ago Corning announced a very"
+ },
+ {
+  "start": 165.52,
+  "duration": 3.68,
+  "text": "big deal. Neither of those deals"
+ },
+ {
+  "start": 167.6,
+  "duration": 5.96,
+  "text": "involved"
+ },
+ {
+  "start": 169.2,
+  "duration": 7.24,
+  "text": "Meta taking a share in them. Why is Meta"
+ },
+ {
+  "start": 173.56,
+  "duration": 4.76,
+  "text": "taking a share in you?"
+ },
+ {
+  "start": 176.44,
+  "duration": 3.96,
+  "text": "Well, here's the thing that's important"
+ },
+ {
+  "start": 178.32,
+  "duration": 4.8,
+  "text": "about AI infrastructure, Jim. We are at"
+ },
+ {
+  "start": 180.4,
+  "duration": 5.32,
+  "text": "a time and a place where the industry is"
+ },
+ {
+  "start": 183.12,
+  "duration": 4.16,
+  "text": "moving so fast. And it's about how do we"
+ },
+ {
+  "start": 185.72,
+  "duration": 4.08,
+  "text": "accelerate the rate and pace of"
+ },
+ {
+  "start": 187.28,
+  "duration": 4.12,
+  "text": "innovation. And that's exactly what our"
+ },
+ {
+  "start": 189.8,
+  "duration": 3.08,
+  "text": "strategic relationship with Meta is all"
+ },
+ {
+  "start": 191.4,
+  "duration": 3.6,
+  "text": "about. You know, we've been working"
+ },
+ {
+  "start": 192.88,
+  "duration": 4.32,
+  "text": "really well together. Our teams are very"
+ },
+ {
+  "start": 195.0,
+  "duration": 4.68,
+  "text": "much you know, working on sort of the"
+ },
+ {
+  "start": 197.2,
+  "duration": 5.48,
+  "text": "future. But we wanted to take a big step"
+ },
+ {
+  "start": 199.68,
+  "duration": 5.32,
+  "text": "function increase in that engagement."
+ },
+ {
+  "start": 202.68,
+  "duration": 3.48,
+  "text": "And you know, that's the beauty of this"
+ },
+ {
+  "start": 205.0,
+  "duration": 3.84,
+  "text": "agreement that we're talking about. It"
+ },
+ {
+  "start": 206.16,
+  "duration": 4.16,
+  "text": "is actually a win for AMD. It's a win"
+ },
+ {
+  "start": 208.84,
+  "duration": 3.84,
+  "text": "for Meta. And it's win for our"
+ },
+ {
+  "start": 210.32,
+  "duration": 4.44,
+  "text": "shareholders in the sense that we're"
+ },
+ {
+  "start": 212.68,
+  "duration": 3.88,
+  "text": "deploying at huge scale. I mean, 6"
+ },
+ {
+  "start": 214.76,
+  "duration": 4.88,
+  "text": "gigawatts is an incredible amount of"
+ },
+ {
+  "start": 216.56,
+  "duration": 4.959,
+  "text": "compute. We are agreeing to optimize"
+ },
+ {
+  "start": 219.64,
+  "duration": 4.2,
+  "text": "hardware, software, and systems"
+ },
+ {
+  "start": 221.519,
+  "duration": 4.521,
+  "text": "together. And we are optimizing"
+ },
+ {
+  "start": 223.84,
+  "duration": 4.679,
+  "text": "specifically for the most important AI"
+ },
+ {
+  "start": 226.04,
+  "duration": 4.88,
+  "text": "workloads going forward. So, I view this"
+ },
+ {
+  "start": 228.519,
+  "duration": 5.081,
+  "text": "as you know, really It's the company"
+ },
+ {
+  "start": 230.92,
+  "duration": 4.96,
+  "text": "strategically. And when you think about,"
+ },
+ {
+  "start": 233.6,
+  "duration": 4.16,
+  "text": "you know, there are very few companies"
+ },
+ {
+  "start": 235.88,
+  "duration": 3.6,
+  "text": "that can actually invest at the scale"
+ },
+ {
+  "start": 237.76,
+  "duration": 3.88,
+  "text": "that we're talking about, um it's a"
+ },
+ {
+  "start": 239.48,
+  "duration": 4.52,
+  "text": "great partnership."
+ },
+ {
+  "start": 241.64,
+  "duration": 4.52,
+  "text": "If YouTube's been sitting on your to-do"
+ },
+ {
+  "start": 244.0,
+  "duration": 4.72,
+  "text": "list for a while, right next to uh"
+ },
+ {
+  "start": 246.16,
+  "duration": 5.16,
+  "text": "cleaning up the CRM and redoing the"
+ },
+ {
+  "start": 248.72,
+  "duration": 4.28,
+  "text": "website, it keeps getting bumped because"
+ },
+ {
+  "start": 251.32,
+  "duration": 3.8,
+  "text": "nobody's shown you what it's actually"
+ },
+ {
+  "start": 253.0,
+  "duration": 5.04,
+  "text": "supposed to do inside your business."
+ },
+ {
+  "start": 255.12,
+  "duration": 6.16,
+  "text": "This is key to it. YouTube isn't a"
+ },
+ {
+  "start": 258.04,
+  "duration": 5.0,
+  "text": "branding play, it's critical business"
+ },
+ {
+  "start": 261.28,
+  "duration": 3.88,
+  "text": "infrastructure. When someone watches you"
+ },
+ {
+  "start": 263.04,
+  "duration": 3.84,
+  "text": "break down their problem for 10 minutes"
+ },
+ {
+  "start": 265.16,
+  "duration": 4.04,
+  "text": "before they ever reach out, you're not"
+ },
+ {
+  "start": 266.88,
+  "duration": 5.36,
+  "text": "getting a cold lead, you end up getting"
+ },
+ {
+  "start": 269.2,
+  "duration": 5.04,
+  "text": "a warm buyer. a free training that shows"
+ },
+ {
+  "start": 272.24,
+  "duration": 4.2,
+  "text": "you exactly how this works with"
+ },
+ {
+  "start": 274.24,
+  "duration": 5.0,
+  "text": "businesses and the mistakes most"
+ },
+ {
+  "start": 276.44,
+  "duration": 5.44,
+  "text": "businesses make that quietly drives away"
+ },
+ {
+  "start": 279.24,
+  "duration": 4.08,
+  "text": "the clients they actually want. Links"
+ },
+ {
+  "start": 281.88,
+  "duration": 3.56,
+  "text": "below for free training if you're"
+ },
+ {
+  "start": 283.32,
+  "duration": 5.96,
+  "text": "interested. Back to the video. Meta"
+ },
+ {
+  "start": 285.44,
+  "duration": 6.36,
+  "text": "taking equity in AMD turns AMD into an"
+ },
+ {
+  "start": 289.28,
+  "duration": 6.24,
+  "text": "infrastructure backbone for one of the"
+ },
+ {
+  "start": 291.8,
+  "duration": 5.96,
+  "text": "largest AI platforms. So, 6 GW sounds"
+ },
+ {
+  "start": 295.52,
+  "duration": 5.399,
+  "text": "like an abstract number, but let me put"
+ },
+ {
+  "start": 297.76,
+  "duration": 6.36,
+  "text": "it into context. The entire US data"
+ },
+ {
+  "start": 300.919,
+  "duration": 7.121,
+  "text": "center industry consumed roughly 17 GW"
+ },
+ {
+  "start": 304.12,
+  "duration": 7.76,
+  "text": "in 2022. Meta is committing to one"
+ },
+ {
+  "start": 308.04,
+  "duration": 6.56,
+  "text": "partner for 6 GW over 5 years, which is"
+ },
+ {
+  "start": 311.88,
+  "duration": 5.039,
+  "text": "a bet on a single supplier's road map."
+ },
+ {
+  "start": 314.6,
+  "duration": 4.76,
+  "text": "And then there's the equity price."
+ },
+ {
+  "start": 316.919,
+  "duration": 4.481,
+  "text": "Nvidia's doing billions with Meta too."
+ },
+ {
+  "start": 319.36,
+  "duration": 4.68,
+  "text": "Corning, another infrastructure company,"
+ },
+ {
+  "start": 321.4,
+  "duration": 5.16,
+  "text": "just announced a huge deal as well, and"
+ },
+ {
+  "start": 324.04,
+  "duration": 4.92,
+  "text": "these other two involved Meta buying a"
+ },
+ {
+  "start": 326.56,
+  "duration": 5.04,
+  "text": "stake in the company. When Meta takes"
+ },
+ {
+  "start": 328.96,
+  "duration": 4.92,
+  "text": "equity in AMD, they're getting influence"
+ },
+ {
+  "start": 331.6,
+  "duration": 4.72,
+  "text": "over AMD's engineering priorities for"
+ },
+ {
+  "start": 333.88,
+  "duration": 5.28,
+  "text": "the next decade. AMD's hardware,"
+ },
+ {
+  "start": 336.32,
+  "duration": 4.88,
+  "text": "software, and systems road map now has"
+ },
+ {
+  "start": 339.16,
+  "duration": 4.2,
+  "text": "to serve Meta's most important AI"
+ },
+ {
+  "start": 341.2,
+  "duration": 4.48,
+  "text": "workloads. That's a completely different"
+ },
+ {
+  "start": 343.36,
+  "duration": 4.16,
+  "text": "kind of partnership. Think about what"
+ },
+ {
+  "start": 345.68,
+  "duration": 4.16,
+  "text": "Meta actually needs here. They've got"
+ },
+ {
+  "start": 347.52,
+  "duration": 5.2,
+  "text": "billions of users generating data across"
+ },
+ {
+  "start": 349.84,
+  "duration": 5.32,
+  "text": "Instagram, WhatsApp, Facebook, the ad"
+ },
+ {
+  "start": 352.72,
+  "duration": 4.8,
+  "text": "targeting, the recommendation engines,"
+ },
+ {
+  "start": 355.16,
+  "duration": 4.44,
+  "text": "the AI assistants they're building. All"
+ },
+ {
+  "start": 357.52,
+  "duration": 4.56,
+  "text": "of it runs on compute, and Mark"
+ },
+ {
+  "start": 359.6,
+  "duration": 4.48,
+  "text": "Zuckerberg has said publicly they keep"
+ },
+ {
+  "start": 362.08,
+  "duration": 3.48,
+  "text": "underestimating how much compute they"
+ },
+ {
+  "start": 364.08,
+  "duration": 4.2,
+  "text": "need. Every time they think they've"
+ },
+ {
+  "start": 365.56,
+  "duration": 4.36,
+  "text": "overbuilt, they find new demand for it."
+ },
+ {
+  "start": 368.28,
+  "duration": 4.0,
+  "text": "So, locking in 6 gigawatts with a"
+ },
+ {
+  "start": 369.92,
+  "duration": 5.4,
+  "text": "partner who's now financially aligned"
+ },
+ {
+  "start": 372.28,
+  "duration": 5.32,
+  "text": "with your success makes a lot of sense."
+ },
+ {
+  "start": 375.32,
+  "duration": 4.8,
+  "text": "The strategic read here is that Nvidia"
+ },
+ {
+  "start": 377.6,
+  "duration": 5.24,
+  "text": "still dominates AI training. That's not"
+ },
+ {
+  "start": 380.12,
+  "duration": 5.16,
+  "text": "changing, but AMD has been gaining"
+ },
+ {
+  "start": 382.84,
+  "duration": 4.04,
+  "text": "serious ground on inference workloads,"
+ },
+ {
+  "start": 385.28,
+  "duration": 4.84,
+  "text": "which is where a lot of Meta's"
+ },
+ {
+  "start": 386.88,
+  "duration": 5.24,
+  "text": "day-to-day AI runs. By taking equity and"
+ },
+ {
+  "start": 390.12,
+  "duration": 4.72,
+  "text": "committing at this scale, Meta"
+ },
+ {
+  "start": 392.12,
+  "duration": 4.96,
+  "text": "accelerates AMD's ability to compete in"
+ },
+ {
+  "start": 394.84,
+  "duration": 4.84,
+  "text": "exactly this segment Meta cares about"
+ },
+ {
+  "start": 397.08,
+  "duration": 5.08,
+  "text": "most. It pressures Nvidia on pricing,"
+ },
+ {
+  "start": 399.68,
+  "duration": 4.72,
+  "text": "gives Meta more negotiating leverage,"
+ },
+ {
+  "start": 402.16,
+  "duration": 4.92,
+  "text": "and creates a second credible supplier"
+ },
+ {
+  "start": 404.4,
+  "duration": 5.56,
+  "text": "for AI computing. That's worth paying a"
+ },
+ {
+  "start": 407.08,
+  "duration": 4.96,
+  "text": "premium for. The AMD-Meta deal is about"
+ },
+ {
+  "start": 409.96,
+  "duration": 4.16,
+  "text": "who controls AI infrastructure going"
+ },
+ {
+  "start": 412.04,
+  "duration": 3.64,
+  "text": "forward. The next clip is about what"
+ },
+ {
+  "start": 414.12,
+  "duration": 4.0,
+  "text": "happens to the companies that built"
+ },
+ {
+  "start": 415.68,
+  "duration": 4.84,
+  "text": "software for the old world, and whether"
+ },
+ {
+  "start": 418.12,
+  "duration": 5.08,
+  "text": "the market is already pricing in their"
+ },
+ {
+  "start": 420.52,
+  "duration": 4.64,
+  "text": "decline. There's a Goldman Sachs chart"
+ },
+ {
+  "start": 423.2,
+  "duration": 4.84,
+  "text": "circulating right now that should make"
+ },
+ {
+  "start": 425.16,
+  "duration": 5.2,
+  "text": "every SaaS investor uncomfortable. It"
+ },
+ {
+  "start": 428.04,
+  "duration": 5.04,
+  "text": "compares today's software stocks to"
+ },
+ {
+  "start": 430.36,
+  "duration": 5.84,
+  "text": "newspaper stocks in 2002, and the"
+ },
+ {
+  "start": 433.08,
+  "duration": 5.76,
+  "text": "pattern is unsettling. Earnings held up"
+ },
+ {
+  "start": 436.2,
+  "duration": 4.92,
+  "text": "fine, stocks were already collapsing."
+ },
+ {
+  "start": 438.84,
+  "duration": 4.72,
+  "text": "Let's get into it. Deirdre Bosa brings"
+ },
+ {
+  "start": 441.12,
+  "duration": 3.64,
+  "text": "us more in today's Tech Check. Deirdre,"
+ },
+ {
+  "start": 443.56,
+  "duration": 3.12,
+  "text": "welcome."
+ },
+ {
+  "start": 444.76,
+  "duration": 4.04,
+  "text": "Hi, it's the discourse, right? It feels"
+ },
+ {
+  "start": 446.68,
+  "duration": 3.84,
+  "text": "like we're getting these pieces at a"
+ },
+ {
+  "start": 448.8,
+  "duration": 3.92,
+  "text": "very quick pace, but that one over the"
+ },
+ {
+  "start": 450.52,
+  "duration": 4.04,
+  "text": "weekend, it comes from a popular"
+ },
+ {
+  "start": 452.72,
+  "duration": 4.84,
+  "text": "investment newsletter, and it's titled"
+ },
+ {
+  "start": 454.56,
+  "duration": 4.68,
+  "text": "The 2028 Global Intelligence Crisis."
+ },
+ {
+  "start": 457.56,
+  "duration": 3.96,
+  "text": "This is a thought experiment that plays"
+ },
+ {
+  "start": 459.24,
+  "duration": 4.32,
+  "text": "out what happens if AI works so well"
+ },
+ {
+  "start": 461.52,
+  "duration": 3.88,
+  "text": "that it hollows out the white-collar"
+ },
+ {
+  "start": 463.56,
+  "duration": 3.12,
+  "text": "economy. And it's going viral because it"
+ },
+ {
+  "start": 465.4,
+  "duration": 3.36,
+  "text": "puts a name on what the software"
+ },
+ {
+  "start": 466.68,
+  "duration": 3.68,
+  "text": "sell-off is already pricing in. Now,"
+ },
+ {
+  "start": 468.76,
+  "duration": 3.44,
+  "text": "this week may be the biggest test yet."
+ },
+ {
+  "start": 470.36,
+  "duration": 4.36,
+  "text": "You've got Salesforce, Snowflake,"
+ },
+ {
+  "start": 472.2,
+  "duration": 3.72,
+  "text": "Workday, big names in the SaaS sell-off."
+ },
+ {
+  "start": 474.72,
+  "duration": 2.48,
+  "text": "They're going to be reporting, and"
+ },
+ {
+  "start": 475.92,
+  "duration": 3.24,
+  "text": "they're going to have to answer how"
+ },
+ {
+  "start": 477.2,
+  "duration": 4.12,
+  "text": "their models survive when AI can"
+ },
+ {
+  "start": 479.16,
+  "duration": 3.8,
+  "text": "automate their workflows directly. Now,"
+ },
+ {
+  "start": 481.32,
+  "duration": 3.6,
+  "text": "it may not matter. ServiceNow and"
+ },
+ {
+  "start": 482.96,
+  "duration": 4.24,
+  "text": "Palantir, they reported quarters over"
+ },
+ {
+  "start": 484.92,
+  "duration": 4.48,
+  "text": "the last few weeks that did show real"
+ },
+ {
+  "start": 487.2,
+  "duration": 3.68,
+  "text": "traction and resilience, but investors,"
+ },
+ {
+  "start": 489.4,
+  "duration": 3.08,
+  "text": "they just didn't buy it. They have"
+ },
+ {
+  "start": 490.88,
+  "duration": 3.16,
+  "text": "continued to sell them off along with"
+ },
+ {
+  "start": 492.48,
+  "duration": 3.16,
+  "text": "the rest of the space. Now, Kelly,"
+ },
+ {
+  "start": 494.04,
+  "duration": 3.32,
+  "text": "there's a chart circulating from Goldman"
+ },
+ {
+  "start": 495.64,
+  "duration": 3.68,
+  "text": "Sachs that might explain why investors"
+ },
+ {
+  "start": 497.36,
+  "duration": 4.12,
+  "text": "are nervous even when the numbers look"
+ },
+ {
+  "start": 499.32,
+  "duration": 5.52,
+  "text": "fine. It shows newspaper stocks from"
+ },
+ {
+  "start": 501.48,
+  "duration": 6.0,
+  "text": "2002 to 2009. As they fell, earnings"
+ },
+ {
+  "start": 504.84,
+  "duration": 4.4,
+  "text": "held up, and the business looked okay"
+ },
+ {
+  "start": 507.48,
+  "duration": 4.2,
+  "text": "until all of a sudden it wasn't. The"
+ },
+ {
+  "start": 509.24,
+  "duration": 4.799,
+  "text": "market saw internet disruption coming"
+ },
+ {
+  "start": 511.68,
+  "duration": 4.4,
+  "text": "and priced it in years before the actual"
+ },
+ {
+  "start": 514.039,
+  "duration": 3.761,
+  "text": "P&L confirmed it. So, the worry here is"
+ },
+ {
+  "start": 516.08,
+  "duration": 3.8,
+  "text": "that software is in the same pattern"
+ },
+ {
+  "start": 517.8,
+  "duration": 4.2,
+  "text": "right now. Earnings are still holding."
+ },
+ {
+  "start": 519.88,
+  "duration": 4.52,
+  "text": "Stocks are in freefall. The market may"
+ },
+ {
+  "start": 522.0,
+  "duration": 4.76,
+  "text": "be pricing in a world where AI agents do"
+ },
+ {
+  "start": 524.4,
+  "duration": 4.6,
+  "text": "the work that software was built to help"
+ },
+ {
+  "start": 526.76,
+  "duration": 4.4,
+  "text": "humans do. And you see that again today"
+ },
+ {
+  "start": 529.0,
+  "duration": 4.16,
+  "text": "with the cybersecurity stocks, Kelly."
+ },
+ {
+  "start": 531.16,
+  "duration": 4.08,
+  "text": "Even George Kurtz is out there on X"
+ },
+ {
+  "start": 533.16,
+  "duration": 4.84,
+  "text": "saying, you know, that Claude didn't"
+ },
+ {
+  "start": 535.24,
+  "duration": 5.12,
+  "text": "give him a CrowdStrike replica. And yet"
+ },
+ {
+  "start": 538.0,
+  "duration": 2.92,
+  "text": "the stock is down another 10% last time"
+ },
+ {
+  "start": 540.36,
+  "duration": 2.12,
+  "text": "I looked."
+ },
+ {
+  "start": 540.92,
+  "duration": 2.8,
+  "text": ">> Who made that newspaper analogy there,"
+ },
+ {
+  "start": 542.48,
+  "duration": 2.72,
+  "text": "Derman?"
+ },
+ {
+  "start": 543.72,
+  "duration": 1.92,
+  "text": "Oh, that was a chart I got from Goldman"
+ },
+ {
+  "start": 545.2,
+  "duration": 2.76,
+  "text": "Sachs."
+ },
+ {
+  "start": 545.64,
+  "duration": 3.32,
+  "text": ">> I see. It's It's clever. But now now"
+ },
+ {
+  "start": 547.96,
+  "duration": 2.68,
+  "text": "you've got me going back and like"
+ },
+ {
+  "start": 548.96,
+  "duration": 3.0,
+  "text": "looking at shares of News Corp A, you"
+ },
+ {
+  "start": 550.64,
+  "duration": 3.16,
+  "text": "know, the New York Times. If you sell"
+ },
+ {
+  "start": 551.96,
+  "duration": 3.2,
+  "text": "them a recipe, yeah."
+ },
+ {
+  "start": 553.8,
+  "duration": 2.96,
+  "text": ">> Sarah asked me about the New York Times,"
+ },
+ {
+  "start": 555.16,
+  "duration": 2.6,
+  "text": "and I think that is such a great one"
+ },
+ {
+  "start": 556.76,
+  "duration": 4.36,
+  "text": "because"
+ },
+ {
+  "start": 557.76,
+  "duration": 7.079,
+  "text": "they adapted, right? Is the New York"
+ },
+ {
+  "start": 561.12,
+  "duration": 5.44,
+  "text": "Times still a newspaper company? No."
+ },
+ {
+  "start": 564.839,
+  "duration": 3.0,
+  "text": "It's a gaming company. It's all these"
+ },
+ {
+  "start": 566.56,
+  "duration": 3.24,
+  "text": "other things. They found all of these"
+ },
+ {
+  "start": 567.839,
+  "duration": 4.801,
+  "text": "other revenue streams, and the key is"
+ },
+ {
+  "start": 569.8,
+  "duration": 5.0,
+  "text": "that they became part of the disruption,"
+ },
+ {
+  "start": 572.64,
+  "duration": 4.36,
+  "text": "not just the disrupted. And that's what"
+ },
+ {
+  "start": 574.8,
+  "duration": 3.84,
+  "text": "a A of the folks I talk to here in tech"
+ },
+ {
+  "start": 577.0,
+  "duration": 3.52,
+  "text": "in San Francisco says that if you don't"
+ },
+ {
+  "start": 578.64,
+  "duration": 2.64,
+  "text": "embrace these tools, you're going to get"
+ },
+ {
+  "start": 580.52,
+  "duration": 2.48,
+  "text": "left behind."
+ },
+ {
+  "start": 581.28,
+  "duration": 4.68,
+  "text": ">> The software market faces the same"
+ },
+ {
+  "start": 583.0,
+  "duration": 5.12,
+  "text": "structural disruption as newspapers. AI"
+ },
+ {
+  "start": 585.96,
+  "duration": 4.92,
+  "text": "agents are replacing the workflows that"
+ },
+ {
+  "start": 588.12,
+  "duration": 4.48,
+  "text": "SAS was built to manage. So, the Goldman"
+ },
+ {
+  "start": 590.88,
+  "duration": 3.56,
+  "text": "chart is making the rounds because it"
+ },
+ {
+  "start": 592.6,
+  "duration": 4.32,
+  "text": "captures something investors are"
+ },
+ {
+  "start": 594.44,
+  "duration": 5.84,
+  "text": "struggling to articulate. Newspaper"
+ },
+ {
+  "start": 596.92,
+  "duration": 5.32,
+  "text": "stocks from 2002 to 2009,"
+ },
+ {
+  "start": 600.28,
+  "duration": 3.92,
+  "text": "earnings held up for years while the"
+ },
+ {
+  "start": 602.24,
+  "duration": 4.36,
+  "text": "stocks got destroyed. The market figured"
+ },
+ {
+  "start": 604.2,
+  "duration": 5.2,
+  "text": "out that this tool classified ads,"
+ },
+ {
+  "start": 606.6,
+  "duration": 4.64,
+  "text": "Google's ad network, and Craigslist were"
+ },
+ {
+  "start": 609.4,
+  "duration": 3.92,
+  "text": "going to gut the business model long"
+ },
+ {
+  "start": 611.24,
+  "duration": 4.12,
+  "text": "before the P&L showed it. And by the"
+ },
+ {
+  "start": 613.32,
+  "duration": 5.04,
+  "text": "time the revenue actually fell off,"
+ },
+ {
+  "start": 615.36,
+  "duration": 5.04,
+  "text": "you'd already missed the exit. The worry"
+ },
+ {
+  "start": 618.36,
+  "duration": 4.24,
+  "text": "is software is in exactly that position"
+ },
+ {
+  "start": 620.4,
+  "duration": 4.24,
+  "text": "right now. Salesforce, Workday,"
+ },
+ {
+  "start": 622.6,
+  "duration": 4.88,
+  "text": "ServiceNow, these companies sell"
+ },
+ {
+  "start": 624.64,
+  "duration": 6.16,
+  "text": "software that helps human manage complex"
+ },
+ {
+  "start": 627.48,
+  "duration": 5.96,
+  "text": "workflows. CRM, HR systems, IT"
+ },
+ {
+  "start": 630.8,
+  "duration": 4.12,
+  "text": "ticketing, the whole pitch is, \"We make"
+ },
+ {
+  "start": 633.44,
+  "duration": 3.44,
+  "text": "your people more efficient.\""
+ },
+ {
+  "start": 634.92,
+  "duration": 4.08,
+  "text": ">> But if AI agents can just do the"
+ },
+ {
+  "start": 636.88,
+  "duration": 4.56,
+  "text": "workflow directly, log the customer"
+ },
+ {
+  "start": 639.0,
+  "duration": 4.72,
+  "text": "interaction, update the record, route"
+ },
+ {
+  "start": 641.44,
+  "duration": 3.88,
+  "text": "the ticket, trigger the follow-up, then"
+ },
+ {
+  "start": 643.72,
+  "duration": 4.08,
+  "text": "you don't need the software that was"
+ },
+ {
+  "start": 645.32,
+  "duration": 5.16,
+  "text": "built to assist the human. You just need"
+ },
+ {
+  "start": 647.8,
+  "duration": 4.72,
+  "text": "the AI. Now, I'd push back slightly on"
+ },
+ {
+  "start": 650.48,
+  "duration": 3.88,
+  "text": "the newspaper comparison though, because"
+ },
+ {
+  "start": 652.52,
+  "duration": 4.48,
+  "text": "there's a version of this where the best"
+ },
+ {
+  "start": 654.36,
+  "duration": 4.96,
+  "text": "SAS companies adapt. The New York Times"
+ },
+ {
+  "start": 657.0,
+  "duration": 4.92,
+  "text": "is the obvious example. They pivoted to"
+ },
+ {
+  "start": 659.32,
+  "duration": 4.84,
+  "text": "Wordle, cooking, game subscription, and"
+ },
+ {
+  "start": 661.92,
+  "duration": 4.52,
+  "text": "now they're a media platform with"
+ },
+ {
+  "start": 664.16,
+  "duration": 4.4,
+  "text": "multiple revenue streams. They became"
+ },
+ {
+  "start": 666.44,
+  "duration": 4.68,
+  "text": "part of the disruption. The question for"
+ },
+ {
+  "start": 668.56,
+  "duration": 5.279,
+  "text": "Salesforce or Workday is whether they"
+ },
+ {
+  "start": 671.12,
+  "duration": 4.6,
+  "text": "can make that same transition or whether"
+ },
+ {
+  "start": 673.839,
+  "duration": 4.721,
+  "text": "they're more like a regional newspaper"
+ },
+ {
+  "start": 675.72,
+  "duration": 5.04,
+  "text": "that ran a digital strategy too late."
+ },
+ {
+  "start": 678.56,
+  "duration": 5.08,
+  "text": "ServiceNow's last quarter suggests they"
+ },
+ {
+  "start": 680.76,
+  "duration": 5.12,
+  "text": "might have a plan. Actual AI traction,"
+ },
+ {
+  "start": 683.64,
+  "duration": 4.36,
+  "text": "not just narrative, but the market sold"
+ },
+ {
+  "start": 685.88,
+  "duration": 4.12,
+  "text": "them off anyway. Yeah, and that's the"
+ },
+ {
+  "start": 688.0,
+  "duration": 3.76,
+  "text": "uncomfortable part of this. Even good"
+ },
+ {
+  "start": 690.0,
+  "duration": 3.92,
+  "text": "quarters aren't saving these stocks"
+ },
+ {
+  "start": 691.76,
+  "duration": 3.8,
+  "text": "right now. Investors aren't selling"
+ },
+ {
+  "start": 693.92,
+  "duration": 3.12,
+  "text": "because the numbers are bad. They're"
+ },
+ {
+  "start": 695.56,
+  "duration": 4.28,
+  "text": "selling because they think the business"
+ },
+ {
+  "start": 697.04,
+  "duration": 5.08,
+  "text": "model has a structural ceiling. If AI"
+ },
+ {
+  "start": 699.84,
+  "duration": 4.52,
+  "text": "agents commoditize the workflows, the"
+ },
+ {
+  "start": 702.12,
+  "duration": 4.36,
+  "text": "TAM shrinks. And in a market that pays"
+ },
+ {
+  "start": 704.36,
+  "duration": 5.28,
+  "text": "10 to 15 times revenue for software"
+ },
+ {
+  "start": 706.48,
+  "duration": 5.36,
+  "text": "companies, a shrinking TAM reprices the"
+ },
+ {
+  "start": 709.64,
+  "duration": 4.2,
+  "text": "whole sector fast. The companies that"
+ },
+ {
+  "start": 711.84,
+  "duration": 4.0,
+  "text": "figure out how to own the AI agent"
+ },
+ {
+  "start": 713.84,
+  "duration": 4.24,
+  "text": "layer, rather than just the workflow"
+ },
+ {
+  "start": 715.84,
+  "duration": 4.12,
+  "text": "management layer, are the ones that"
+ },
+ {
+  "start": 718.08,
+  "duration": 4.4,
+  "text": "survive this. The ones that don't make"
+ },
+ {
+  "start": 719.96,
+  "duration": 5.0,
+  "text": "that shift are probably still expensive"
+ },
+ {
+  "start": 722.48,
+  "duration": 4.84,
+  "text": "relative to where they eventually land."
+ },
+ {
+  "start": 724.96,
+  "duration": 4.92,
+  "text": "Now, let's watch the Moonshots podcast"
+ },
+ {
+  "start": 727.32,
+  "duration": 4.84,
+  "text": "guys discuss some really exciting things"
+ },
+ {
+  "start": 729.88,
+  "duration": 5.32,
+  "text": "AI are doing right now in the medicine"
+ },
+ {
+  "start": 732.16,
+  "duration": 7.2,
+  "text": "world and what it can do in the near"
+ },
+ {
+  "start": 735.2,
+  "duration": 6.72,
+  "text": "future. Um I do want to uh hit one or"
+ },
+ {
+  "start": 739.36,
+  "duration": 4.4,
+  "text": "two more items. Uh are you tracking"
+ },
+ {
+  "start": 741.92,
+  "duration": 5.24,
+  "text": "what's going on right now with like"
+ },
+ {
+  "start": 743.76,
+  "duration": 5.96,
+  "text": "Isomorphic Labs and uh and science"
+ },
+ {
+  "start": 747.16,
+  "duration": 4.28,
+  "text": "uh AI driven science? I mean, this is"
+ },
+ {
+  "start": 749.72,
+  "duration": 4.08,
+  "text": "probably the most the most exciting"
+ },
+ {
+  "start": 751.44,
+  "duration": 5.68,
+  "text": "thing going on right now, at least to"
+ },
+ {
+  "start": 753.8,
+  "duration": 6.56,
+  "text": "Alex, Dave, Suli, myself, you."
+ },
+ {
+  "start": 757.12,
+  "duration": 4.76,
+  "text": "Yeah, so it does feel like um"
+ },
+ {
+  "start": 760.36,
+  "duration": 4.2,
+  "text": "now,"
+ },
+ {
+  "start": 761.88,
+  "duration": 4.28,
+  "text": "you know, if we have a disease, we can"
+ },
+ {
+  "start": 764.56,
+  "duration": 2.92,
+  "text": "just go, \"Well, what's the right"
+ },
+ {
+  "start": 766.16,
+  "duration": 3.12,
+  "text": "protein?\""
+ },
+ {
+  "start": 767.48,
+  "duration": 4.08,
+  "text": "And just make it."
+ },
+ {
+  "start": 769.28,
+  "duration": 5.36,
+  "text": "Um which"
+ },
+ {
+  "start": 771.56,
+  "duration": 6.4,
+  "text": "is so like"
+ },
+ {
+  "start": 774.64,
+  "duration": 5.48,
+  "text": "it puts us in such a new world um"
+ },
+ {
+  "start": 777.96,
+  "duration": 3.64,
+  "text": "that"
+ },
+ {
+  "start": 780.12,
+  "duration": 6.0,
+  "text": "Yeah, I"
+ },
+ {
+  "start": 781.6,
+  "duration": 6.8,
+  "text": "it is it's hard to even kind of"
+ },
+ {
+  "start": 786.12,
+  "duration": 3.88,
+  "text": "fathom all the implications, but it is"
+ },
+ {
+  "start": 788.4,
+  "duration": 3.24,
+  "text": "really"
+ },
+ {
+  "start": 790.0,
+  "duration": 2.72,
+  "text": "really something."
+ },
+ {
+  "start": 791.64,
+  "duration": 1.96,
+  "text": "Mhm."
+ },
+ {
+  "start": 792.72,
+  "duration": 4.44,
+  "text": "Yeah."
+ },
+ {
+  "start": 793.6,
+  "duration": 5.64,
+  "text": "For sure. Um and you know, this was a a"
+ },
+ {
+  "start": 797.16,
+  "duration": 4.92,
+  "text": "new a new announcement this week."
+ },
+ {
+  "start": 799.24,
+  "duration": 4.44,
+  "text": ">> This is the Shenzhen uh Yes. lab, yeah."
+ },
+ {
+  "start": 802.08,
+  "duration": 3.92,
+  "text": "Okay. Yeah."
+ },
+ {
+  "start": 803.68,
+  "duration": 4.2,
+  "text": "I mean, I I love these scientific these"
+ },
+ {
+  "start": 806.0,
+  "duration": 4.32,
+  "text": "science factories that are basically"
+ },
+ {
+  "start": 807.88,
+  "duration": 4.8,
+  "text": "running 24/7 putting forward a"
+ },
+ {
+  "start": 810.32,
+  "duration": 4.48,
+  "text": "scientific hypothesis running it on"
+ },
+ {
+  "start": 812.68,
+  "duration": 4.0,
+  "text": "on their their robots and coming back"
+ },
+ {
+  "start": 814.8,
+  "duration": 3.32,
+  "text": "and and driving discoveries."
+ },
+ {
+  "start": 816.68,
+  "duration": 4.0,
+  "text": "Alex, do you want to add anything on on"
+ },
+ {
+  "start": 818.12,
+  "duration": 5.24,
+  "text": "the Mars system workflow? I'll just add"
+ },
+ {
+  "start": 820.68,
+  "duration": 5.16,
+  "text": "to this is for Ben's benefit. Peter and"
+ },
+ {
+  "start": 823.36,
+  "duration": 5.56,
+  "text": "I just wrote call it a book call it an"
+ },
+ {
+  "start": 825.84,
+  "duration": 5.8,
+  "text": "extended essay called solve everything"
+ },
+ {
+  "start": 828.92,
+  "duration": 4.52,
+  "text": "solve everything.org there's the plug"
+ },
+ {
+  "start": 831.64,
+  "duration": 4.08,
+  "text": "where we argue that every single"
+ },
+ {
+  "start": 833.44,
+  "duration": 4.24,
+  "text": "discipline math physics chemistry"
+ },
+ {
+  "start": 835.72,
+  "duration": 4.4,
+  "text": "medicine bunch of other disciplines are"
+ },
+ {
+  "start": 837.68,
+  "duration": 6.24,
+  "text": "just going to get flattened steamrolled"
+ },
+ {
+  "start": 840.12,
+  "duration": 6.72,
+  "text": "by well-targeted generalist AIs and in"
+ },
+ {
+  "start": 843.92,
+  "duration": 4.6,
+  "text": "my mind materials research biology and"
+ },
+ {
+  "start": 846.84,
+  "duration": 3.32,
+  "text": "in the previous slide these are just"
+ },
+ {
+  "start": 848.52,
+  "duration": 3.56,
+  "text": "case studies. Everything is going to"
+ },
+ {
+  "start": 850.16,
+  "duration": 4.48,
+  "text": "start to look like AlphaFold 3 where"
+ },
+ {
+  "start": 852.08,
+  "duration": 5.24,
+  "text": "structural biology got solved overnight"
+ },
+ {
+  "start": 854.64,
+  "duration": 6.56,
+  "text": "and including medicine and I'm I'm"
+ },
+ {
+  "start": 857.32,
+  "duration": 6.92,
+  "text": "curious does does a16z have a strategy"
+ },
+ {
+  "start": 861.2,
+  "duration": 4.56,
+  "text": "for a world where AI doesn't just sort"
+ },
+ {
+  "start": 864.24,
+  "duration": 4.08,
+  "text": "of solving individual"
+ },
+ {
+  "start": 865.76,
+  "duration": 5.68,
+  "text": "problems but kills entire categories of"
+ },
+ {
+  "start": 868.32,
+  "duration": 5.72,
+  "text": "human endeavor like AI solves physics AI"
+ },
+ {
+  "start": 871.44,
+  "duration": 5.08,
+  "text": "solves chemistry and it's just a single"
+ },
+ {
+  "start": 874.04,
+  "duration": 5.0,
+  "text": "system that solves an entire discipline."
+ },
+ {
+  "start": 876.52,
+  "duration": 4.52,
+  "text": "Yeah, I think you know"
+ },
+ {
+  "start": 879.04,
+  "duration": 4.52,
+  "text": "we may not be needed at that point like"
+ },
+ {
+  "start": 881.04,
+  "duration": 2.52,
+  "text": "that's a"
+ },
+ {
+  "start": 883.6,
+  "duration": 3.44,
+  "text": "a real question. I do think there's a"
+ },
+ {
+  "start": 885.32,
+  "duration": 6.48,
+  "text": "long"
+ },
+ {
+  "start": 887.04,
+  "duration": 7.12,
+  "text": "way at least in things like medicine uh"
+ },
+ {
+  "start": 891.8,
+  "duration": 4.12,
+  "text": "well and then also in some of the other"
+ },
+ {
+  "start": 894.16,
+  "duration": 5.32,
+  "text": "areas"
+ },
+ {
+  "start": 895.92,
+  "duration": 6.64,
+  "text": "it's solved to"
+ },
+ {
+  "start": 899.48,
+  "duration": 4.96,
+  "text": "you know it's deployed like you still"
+ },
+ {
+  "start": 902.56,
+  "duration": 3.08,
+  "text": "have you know with anything biological"
+ },
+ {
+  "start": 904.44,
+  "duration": 2.88,
+  "text": "you have"
+ },
+ {
+  "start": 905.64,
+  "duration": 3.72,
+  "text": "the whole young human trials and all"
+ },
+ {
+  "start": 907.32,
+  "duration": 3.64,
+  "text": "these kinds of things and"
+ },
+ {
+  "start": 909.36,
+  "duration": 4.479,
+  "text": "well I'll give you like an example we"
+ },
+ {
+  "start": 910.96,
+  "duration": 4.64,
+  "text": "we're close partners with Eli Lilly and"
+ },
+ {
+  "start": 913.839,
+  "duration": 4.481,
+  "text": "they have this thing Lilly Direct and"
+ },
+ {
+  "start": 915.6,
+  "duration": 4.239,
+  "text": "like the natural thing is like"
+ },
+ {
+  "start": 918.32,
+  "duration": 3.519,
+  "text": "an AI doctor can write those"
+ },
+ {
+  "start": 919.839,
+  "duration": 3.881,
+  "text": "prescriptions you know tell us tell us"
+ },
+ {
+  "start": 921.839,
+  "duration": 4.001,
+  "text": "what's wrong with you and we'll figure"
+ },
+ {
+  "start": 923.72,
+  "duration": 3.92,
+  "text": "out the right track. Um"
+ },
+ {
+  "start": 925.84,
+  "duration": 3.92,
+  "text": "that that's very hard to launch in the"
+ },
+ {
+  "start": 927.64,
+  "duration": 4.4,
+  "text": "US. Um it's uh you know, that's going to"
+ },
+ {
+  "start": 929.76,
+  "duration": 4.64,
+  "text": "take quite a bit of work. Um"
+ },
+ {
+  "start": 932.04,
+  "duration": 3.32,
+  "text": "very easy to launch in UAE."
+ },
+ {
+  "start": 934.4,
+  "duration": 3.68,
+  "text": "Uh"
+ },
+ {
+  "start": 935.36,
+  "duration": 6.96,
+  "text": "so and I think um"
+ },
+ {
+  "start": 938.08,
+  "duration": 4.24,
+  "text": "you know, I also think that as you"
+ },
+ {
+  "start": 942.48,
+  "duration": 5.12,
+  "text": "well, it's it's a little also hard to"
+ },
+ {
+  "start": 944.96,
+  "duration": 6.0,
+  "text": "anticipate, okay, once we solve"
+ },
+ {
+  "start": 947.6,
+  "duration": 5.56,
+  "text": "like, you know, if you solve physics"
+ },
+ {
+  "start": 950.96,
+  "duration": 4.56,
+  "text": "um like"
+ },
+ {
+  "start": 953.16,
+  "duration": 3.96,
+  "text": "we don't know what we don't know."
+ },
+ {
+  "start": 955.52,
+  "duration": 3.72,
+  "text": "I I I would just say uh just cuz we"
+ },
+ {
+  "start": 957.12,
+  "duration": 3.52,
+  "text": "haven't solved physics and so is there"
+ },
+ {
+  "start": 959.24,
+  "duration": 3.32,
+  "text": "another"
+ },
+ {
+  "start": 960.64,
+  "duration": 3.32,
+  "text": "you know, is there door number two would"
+ },
+ {
+  "start": 962.56,
+  "duration": 3.2,
+  "text": "be a"
+ },
+ {
+  "start": 963.96,
+  "duration": 2.52,
+  "text": "a question. I have no idea what the"
+ },
+ {
+  "start": 965.76,
+  "duration": 2.24,
+  "text": "answer to that is."
+ },
+ {
+  "start": 966.48,
+  "duration": 3.24,
+  "text": ">> I I'll I'll answer your your question"
+ },
+ {
+  "start": 968.0,
+  "duration": 3.0,
+  "text": "back to my because I think about this"
+ },
+ {
+  "start": 969.72,
+  "duration": 2.36,
+  "text": "all day long like what what does he"
+ },
+ {
+  "start": 971.0,
+  "duration": 4.2,
+  "text": "solve"
+ },
+ {
+  "start": 972.08,
+  "duration": 4.64,
+  "text": "with AI even look like uh and I I think"
+ },
+ {
+  "start": 975.2,
+  "duration": 3.64,
+  "text": "there probably will be doors behind the"
+ },
+ {
+  "start": 976.72,
+  "duration": 3.8,
+  "text": "doors, but there are so many doors that"
+ },
+ {
+  "start": 978.84,
+  "duration": 3.0,
+  "text": "are right in front of us that we haven't"
+ },
+ {
+  "start": 980.52,
+  "duration": 3.28,
+  "text": "yet unlocked that would be I think"
+ },
+ {
+  "start": 981.84,
+  "duration": 4.56,
+  "text": "completely economically transformative"
+ },
+ {
+  "start": 983.8,
+  "duration": 4.48,
+  "text": "if if we could use AI to solve them. I I"
+ },
+ {
+  "start": 986.4,
+  "duration": 3.32,
+  "text": "I think this is one of the"
+ },
+ {
+  "start": 988.28,
+  "duration": 3.04,
+  "text": "again, talking my own book to some"
+ },
+ {
+  "start": 989.72,
+  "duration": 3.16,
+  "text": "extent, but I think this is one of the"
+ },
+ {
+  "start": 991.32,
+  "duration": 3.16,
+  "text": "the grandest opportunities facing"
+ },
+ {
+  "start": 992.88,
+  "duration": 6.08,
+  "text": "civilization right now, just solve all"
+ },
+ {
+  "start": 994.48,
+  "duration": 4.48,
+  "text": "physics. Yeah. Yeah, amazing."
+ }
+]

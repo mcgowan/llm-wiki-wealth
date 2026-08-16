@@ -62,3 +62,4 @@ The channel says the real test comes Monday after the long weekend, as markets p
 - [Smart Money Is Doing It Again? [Sp500, Nasdaq]](/topics/smart-money-is-doing-it-again-sp500-nasdaq-ijBQp104DkE.md) — outcome — peak-print distribution precedes the July semiconductor crack
 - [Wall Street Is Doing Something Here…](/topics/wall-street-is-doing-something-here-HDifPyLbh4o.md) — outcome — peak-cluster distribution vindicated by SanDisk's July collapse
 - [Wall Street Is At It Again... Are YOU Watching This?](/topics/wall-street-is-at-it-again-are-you-watching-this-1Ti9qWDdEHg.md) — outcome — SOXL crack becomes full semiconductor capitulation, 0% above 20-day
+- [The AI Hardware Cycle Top Watch](../../theses/topics/ai-hardware-cycle-2026.md) — synthesis — this episode is a source for the thesis

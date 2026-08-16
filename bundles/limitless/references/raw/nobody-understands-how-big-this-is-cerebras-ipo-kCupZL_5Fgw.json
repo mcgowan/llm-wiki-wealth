@@ -1,0 +1,3472 @@
+[
+ {
+  "start": 0.0,
+  "duration": 3.28,
+  "text": "There's a chip being built right now in"
+ },
+ {
+  "start": 1.64,
+  "duration": 3.24,
+  "text": "California that the founders of OpenAI,"
+ },
+ {
+  "start": 3.28,
+  "duration": 3.52,
+  "text": "I believe, is so important that getting"
+ },
+ {
+  "start": 4.88,
+  "duration": 4.4,
+  "text": "access to it could decide who builds AGI"
+ },
+ {
+  "start": 6.8,
+  "duration": 4.04,
+  "text": "first. In fact, the co-founder of OpenAI"
+ },
+ {
+  "start": 9.28,
+  "duration": 3.56,
+  "text": "just testified last week that he and"
+ },
+ {
+  "start": 10.84,
+  "duration": 4.4,
+  "text": "Ilya Sutskever calculated it would take"
+ },
+ {
+  "start": 12.84,
+  "duration": 3.88,
+  "text": "15 years to build AGI until they"
+ },
+ {
+  "start": 15.24,
+  "duration": 3.12,
+  "text": "discovered this hardware that could get"
+ },
+ {
+  "start": 16.72,
+  "duration": 3.48,
+  "text": "them there in just five. The name of"
+ },
+ {
+  "start": 18.36,
+  "duration": 4.0,
+  "text": "this company is called Cerebrus, and"
+ },
+ {
+  "start": 20.2,
+  "duration": 4.88,
+  "text": "they're actually going public tomorrow."
+ },
+ {
+  "start": 22.36,
+  "duration": 4.96,
+  "text": ">> For the longest time, it has been a"
+ },
+ {
+  "start": 25.08,
+  "duration": 4.48,
+  "text": "unanimous consensus of who the king of"
+ },
+ {
+  "start": 27.32,
+  "duration": 4.56,
+  "text": "AI is. It's been Nvidia, and they have"
+ },
+ {
+  "start": 29.56,
+  "duration": 4.6,
+  "text": "owned the entire moat on AI, AI chips"
+ },
+ {
+  "start": 31.88,
+  "duration": 4.28,
+  "text": "specifically. And this moat has made"
+ },
+ {
+  "start": 34.16,
+  "duration": 4.44,
+  "text": "them famous and pretty valuable. They"
+ },
+ {
+  "start": 36.16,
+  "duration": 4.56,
+  "text": "are worth $5.3 trillion, the most"
+ },
+ {
+  "start": 38.6,
+  "duration": 4.28,
+  "text": "valuable company in the world. But with"
+ },
+ {
+  "start": 40.72,
+  "duration": 3.28,
+  "text": "success, there's a double-edged sword,"
+ },
+ {
+  "start": 42.88,
+  "duration": 3.28,
+  "text": "and it highlighted a bunch of"
+ },
+ {
+  "start": 44.0,
+  "duration": 4.36,
+  "text": "constraints that Nvidia GPUs couldn't"
+ },
+ {
+  "start": 46.16,
+  "duration": 4.32,
+  "text": "really fix. One of these constraints is"
+ },
+ {
+  "start": 48.36,
+  "duration": 4.92,
+  "text": "something known as inference. GPUs that"
+ },
+ {
+  "start": 50.48,
+  "duration": 4.8,
+  "text": "Nvidia create aren't as hyper-optimized"
+ },
+ {
+  "start": 53.28,
+  "duration": 4.32,
+  "text": "towards that, and that is the issue that"
+ },
+ {
+  "start": 55.28,
+  "duration": 4.64,
+  "text": "Cerebrus focuses on specifically. They"
+ },
+ {
+  "start": 57.6,
+  "duration": 3.84,
+  "text": "create these chips which generate"
+ },
+ {
+  "start": 59.92,
+  "duration": 3.8,
+  "text": "lightning-fast inference. What this"
+ },
+ {
+  "start": 61.44,
+  "duration": 4.2,
+  "text": "means is, if your AI models run on these"
+ },
+ {
+  "start": 63.72,
+  "duration": 4.28,
+  "text": "Cerebrus chips, they are lightning"
+ },
+ {
+  "start": 65.64,
+  "duration": 3.68,
+  "text": "quick. And in the current AI industry,"
+ },
+ {
+  "start": 68.0,
+  "duration": 4.56,
+  "text": "we're heading towards a world where"
+ },
+ {
+  "start": 69.32,
+  "duration": 5.8,
+  "text": "inference is valued and matters way more"
+ },
+ {
+  "start": 72.56,
+  "duration": 4.76,
+  "text": "than AI training for models. In fact,"
+ },
+ {
+  "start": 75.12,
+  "duration": 3.96,
+  "text": "it's estimated to be 10 to 50x as large"
+ },
+ {
+  "start": 77.32,
+  "duration": 4.48,
+  "text": "by JPMorgan in their latest reports. So,"
+ },
+ {
+  "start": 79.08,
+  "duration": 5.12,
+  "text": "the point is, if Cerebrus's chips can"
+ },
+ {
+  "start": 81.8,
+  "duration": 4.68,
+  "text": "fulfill that constraint found for"
+ },
+ {
+  "start": 84.2,
+  "duration": 4.68,
+  "text": "inference for AI models specifically,"
+ },
+ {
+  "start": 86.48,
+  "duration": 4.24,
+  "text": "this could be the first real threat that"
+ },
+ {
+  "start": 88.88,
+  "duration": 3.32,
+  "text": "Nvidia faces on their own."
+ },
+ {
+  "start": 90.72,
+  "duration": 3.36,
+  "text": ">> Okay, so let's talk about briefly before"
+ },
+ {
+  "start": 92.2,
+  "duration": 3.56,
+  "text": "we get into the IPO, what makes Cerebrus"
+ },
+ {
+  "start": 94.08,
+  "duration": 3.28,
+  "text": "so special, so different? Cuz clearly"
+ },
+ {
+  "start": 95.76,
+  "duration": 3.56,
+  "text": "there's some novel architecture here."
+ },
+ {
+  "start": 97.36,
+  "duration": 3.76,
+  "text": "And perhaps we can use this, describing"
+ },
+ {
+  "start": 99.32,
+  "duration": 3.0,
+  "text": "it as the pizza problem, where every"
+ },
+ {
+  "start": 101.12,
+  "duration": 2.32,
+  "text": "chip you've ever owned, it kind of"
+ },
+ {
+  "start": 102.32,
+  "duration": 3.56,
+  "text": "starts the same way. It takes the"
+ },
+ {
+  "start": 103.44,
+  "duration": 4.72,
+  "text": "silicon wafer about the size of a dinner"
+ },
+ {
+  "start": 105.88,
+  "duration": 3.8,
+  "text": "plate here that I have for scale. So,"
+ },
+ {
+  "start": 108.16,
+  "duration": 2.84,
+  "text": "it's this big giant thing, and it gets"
+ },
+ {
+  "start": 109.68,
+  "duration": 3.12,
+  "text": "cut into a series of tiny little chips"
+ },
+ {
+  "start": 111.0,
+  "duration": 3.92,
+  "text": "that goes into your iPhone or your iPod"
+ },
+ {
+  "start": 112.8,
+  "duration": 3.48,
+  "text": "or your MacBook or whatever it is. But"
+ },
+ {
+  "start": 114.92,
+  "duration": 3.16,
+  "text": "Cerebrus decided to question that. They"
+ },
+ {
+  "start": 116.28,
+  "duration": 3.84,
+  "text": "said, \"What if you don't cut the pizza?"
+ },
+ {
+  "start": 118.08,
+  "duration": 3.24,
+  "text": "What if the whole pizza is the chip?\""
+ },
+ {
+  "start": 120.12,
+  "duration": 3.28,
+  "text": "And that's exactly what they did. They"
+ },
+ {
+  "start": 121.32,
+  "duration": 3.68,
+  "text": "just took that giant wafer, and instead"
+ },
+ {
+  "start": 123.4,
+  "duration": 3.16,
+  "text": "of chopping it up into smaller chips,"
+ },
+ {
+  "start": 125.0,
+  "duration": 3.32,
+  "text": "they just created it all in one big"
+ },
+ {
+  "start": 126.56,
+  "duration": 5.04,
+  "text": "thing. And they had this breakthrough"
+ },
+ {
+  "start": 128.32,
+  "duration": 5.48,
+  "text": "that allowed them to fit 1.2 trillion"
+ },
+ {
+  "start": 131.6,
+  "duration": 4.16,
+  "text": "transistors on a single wafer as opposed"
+ },
+ {
+  "start": 133.8,
+  "duration": 4.6,
+  "text": "to someone like Nvidia who currently has"
+ },
+ {
+  "start": 135.76,
+  "duration": 4.0,
+  "text": "21.5 billion. And we could see the"
+ },
+ {
+  "start": 138.4,
+  "duration": 3.96,
+  "text": "discrepancies on the screen here. It is"
+ },
+ {
+  "start": 139.76,
+  "duration": 3.84,
+  "text": "a huge amount of additional compute that"
+ },
+ {
+  "start": 142.36,
+  "duration": 2.8,
+  "text": "you could put on a single chip. Now,"
+ },
+ {
+  "start": 143.6,
+  "duration": 2.8,
+  "text": "what does that result in? Because the"
+ },
+ {
+  "start": 145.16,
+  "duration": 3.08,
+  "text": "information doesn't have to travel as"
+ },
+ {
+  "start": 146.4,
+  "duration": 3.6,
+  "text": "far, the chip is able to access it all"
+ },
+ {
+  "start": 148.24,
+  "duration": 3.08,
+  "text": "so much faster. So, they put all of the"
+ },
+ {
+  "start": 150.0,
+  "duration": 3.28,
+  "text": "memory on the chip, all of the"
+ },
+ {
+  "start": 151.32,
+  "duration": 3.92,
+  "text": "processors on the chip, and the result"
+ },
+ {
+  "start": 153.28,
+  "duration": 4.08,
+  "text": "is just significantly faster AI that"
+ },
+ {
+  "start": 155.24,
+  "duration": 3.12,
+  "text": "works for the entire stack between"
+ },
+ {
+  "start": 157.36,
+  "duration": 2.72,
+  "text": "inference all the way up to"
+ },
+ {
+  "start": 158.36,
+  "duration": 3.72,
+  "text": "pre-training. And this is a really huge"
+ },
+ {
+  "start": 160.08,
+  "duration": 2.72,
+  "text": "win for for a lot of the industry. It's"
+ },
+ {
+  "start": 162.08,
+  "duration": 2.6,
+  "text": "a big breakthrough."
+ },
+ {
+  "start": 162.8,
+  "duration": 4.159,
+  "text": ">> And it's not just a theoretical concept,"
+ },
+ {
+  "start": 164.68,
+  "duration": 4.48,
+  "text": "is it, either. Like, so OpenAI, um,"
+ },
+ {
+  "start": 166.959,
+  "duration": 5.521,
+  "text": "about probably like 6 months ago"
+ },
+ {
+  "start": 169.16,
+  "duration": 4.68,
+  "text": "invested $10 billion into that company."
+ },
+ {
+  "start": 172.48,
+  "duration": 2.76,
+  "text": "And they acquired the rights to"
+ },
+ {
+  "start": 173.84,
+  "duration": 4.08,
+  "text": "basically take over all their chip"
+ },
+ {
+  "start": 175.24,
+  "duration": 4.68,
+  "text": "designs and use it for OpenAI models"
+ },
+ {
+  "start": 177.92,
+  "duration": 3.8,
+  "text": "specifically. And we've seen that"
+ },
+ {
+  "start": 179.92,
+  "duration": 3.72,
+  "text": "manifest in their existing models. So,"
+ },
+ {
+  "start": 181.72,
+  "duration": 3.36,
+  "text": "OpenAI has this like world-leading"
+ },
+ {
+  "start": 183.64,
+  "duration": 3.44,
+  "text": "coding AI model, right? It's called"
+ },
+ {
+  "start": 185.08,
+  "duration": 4.24,
+  "text": "Codex. But what most people don't know"
+ },
+ {
+  "start": 187.08,
+  "duration": 5.6,
+  "text": "is there's a fast mode for Codex. It's"
+ },
+ {
+  "start": 189.32,
+  "duration": 5.639,
+  "text": "called, uh, GPT Codex Spark. And it is"
+ },
+ {
+  "start": 192.68,
+  "duration": 4.92,
+  "text": "absolutely rapid. There's like near zero"
+ },
+ {
+  "start": 194.959,
+  "duration": 4.881,
+  "text": "latency. It's running on Cerebras chips."
+ },
+ {
+  "start": 197.6,
+  "duration": 4.32,
+  "text": "So, the concept isn't a concept anymore."
+ },
+ {
+  "start": 199.84,
+  "duration": 4.88,
+  "text": "It's proven at scale to work with these"
+ },
+ {
+  "start": 201.92,
+  "duration": 4.68,
+  "text": "big models. And if you are, uh, someone"
+ },
+ {
+  "start": 204.72,
+  "duration": 3.28,
+  "text": "that is working on the frontier of"
+ },
+ {
+  "start": 206.6,
+  "duration": 3.24,
+  "text": "software engineering, and, you know,"
+ },
+ {
+  "start": 208.0,
+  "duration": 4.0,
+  "text": "every iteration cycle, the speed at"
+ },
+ {
+  "start": 209.84,
+  "duration": 3.56,
+  "text": "which you, uh, design and ship software"
+ },
+ {
+  "start": 212.0,
+  "duration": 3.0,
+  "text": "matters a lot. If you're in financial"
+ },
+ {
+  "start": 213.4,
+  "duration": 3.72,
+  "text": "services and you need to get that"
+ },
+ {
+  "start": 215.0,
+  "duration": 4.239,
+  "text": "product out or make that trade, you need"
+ },
+ {
+  "start": 217.12,
+  "duration": 4.2,
+  "text": "the fastest chips. So, these chips are"
+ },
+ {
+  "start": 219.239,
+  "duration": 4.961,
+  "text": "incredibly fast. I mean, we're talking"
+ },
+ {
+  "start": 221.32,
+  "duration": 4.88,
+  "text": "50 times more data on a chip than some"
+ },
+ {
+  "start": 224.2,
+  "duration": 3.6,
+  "text": "of the Nvidia chips. But the result is"
+ },
+ {
+  "start": 226.2,
+  "duration": 3.72,
+  "text": "that it's very expensive. These chips"
+ },
+ {
+  "start": 227.8,
+  "duration": 3.84,
+  "text": "are not cheap to make. The good thing is"
+ },
+ {
+  "start": 229.92,
+  "duration": 3.08,
+  "text": "is is money doesn't seem to be a problem"
+ },
+ {
+  "start": 231.64,
+  "duration": 3.6,
+  "text": "when it comes to a lot of these AI"
+ },
+ {
+  "start": 233.0,
+  "duration": 4.28,
+  "text": "companies and open AI has committed to"
+ },
+ {
+  "start": 235.24,
+  "duration": 4.04,
+  "text": "what 10 to 20 billion dollars already"
+ },
+ {
+  "start": 237.28,
+  "duration": 3.56,
+  "text": "and this is taking us to the headline"
+ },
+ {
+  "start": 239.28,
+  "duration": 3.8,
+  "text": "news of the day which is the IPO. The"
+ },
+ {
+  "start": 240.84,
+  "duration": 4.2,
+  "text": "company that everyone is super excited"
+ },
+ {
+  "start": 243.08,
+  "duration": 4.0,
+  "text": "about in terms of accelerating the rate"
+ },
+ {
+  "start": 245.04,
+  "duration": 3.64,
+  "text": "that we get to AGI is actually going"
+ },
+ {
+  "start": 247.08,
+  "duration": 2.64,
+  "text": "public and the numbers are pretty big. I"
+ },
+ {
+  "start": 248.68,
+  "duration": 3.68,
+  "text": "mean this is a big deal. This is the"
+ },
+ {
+  "start": 249.72,
+  "duration": 4.84,
+  "text": "first AI hardware company to really go"
+ },
+ {
+  "start": 252.36,
+  "duration": 4.439,
+  "text": "public as we're going on this parabolic"
+ },
+ {
+  "start": 254.56,
+  "duration": 4.04,
+  "text": "trajectory and I think the numbers are"
+ },
+ {
+  "start": 256.799,
+  "duration": 2.56,
+  "text": "going to get pretty staggering in in a"
+ },
+ {
+  "start": 258.6,
+  "duration": 2.68,
+  "text": "very quick way."
+ },
+ {
+  "start": 259.359,
+  "duration": 4.321,
+  "text": ">> Yeah, so to give some context on this,"
+ },
+ {
+  "start": 261.28,
+  "duration": 4.24,
+  "text": "about a week and a half ago Cerebras"
+ },
+ {
+  "start": 263.68,
+  "duration": 4.48,
+  "text": "announces or basically files for their"
+ },
+ {
+  "start": 265.52,
+  "duration": 4.12,
+  "text": "IPO and there's a prospectus that comes"
+ },
+ {
+  "start": 268.16,
+  "duration": 3.0,
+  "text": "out, right? Which explains basically,"
+ },
+ {
+  "start": 269.64,
+  "duration": 2.56,
+  "text": "you know, why they're raising and how"
+ },
+ {
+  "start": 271.16,
+  "duration": 2.88,
+  "text": "much specifically they're going to"
+ },
+ {
+  "start": 272.2,
+  "duration": 4.12,
+  "text": "raise. A week and a half ago that number"
+ },
+ {
+  "start": 274.04,
+  "duration": 4.44,
+  "text": "was 3.5 billion dollars that they were"
+ },
+ {
+  "start": 276.32,
+  "duration": 5.599,
+  "text": "going to raise and the price per share"
+ },
+ {
+  "start": 278.48,
+  "duration": 5.04,
+  "text": "was roughly around 115 bucks. Something"
+ },
+ {
+  "start": 281.919,
+  "duration": 5.401,
+  "text": "happened immediately after that though,"
+ },
+ {
+  "start": 283.52,
+  "duration": 6.68,
+  "text": "which is they became 20x oversubscribed."
+ },
+ {
+  "start": 287.32,
+  "duration": 3.84,
+  "text": "So there were 20 times more people that"
+ },
+ {
+  "start": 290.2,
+  "duration": 3.12,
+  "text": "wanted to invest in this thing,"
+ },
+ {
+  "start": 291.16,
+  "duration": 4.6,
+  "text": "qualified institutional, etc. for their"
+ },
+ {
+  "start": 293.32,
+  "duration": 5.04,
+  "text": "IPO such that they had to revise the"
+ },
+ {
+  "start": 295.76,
+  "duration": 4.64,
+  "text": "terms, Josh. So this ended up issuing 2"
+ },
+ {
+  "start": 298.36,
+  "duration": 5.44,
+  "text": "million more shares at a higher"
+ },
+ {
+  "start": 300.4,
+  "duration": 4.88,
+  "text": "expensive price per share. It's 150"
+ },
+ {
+  "start": 303.8,
+  "duration": 3.64,
+  "text": "bucks. So the total amount that they're"
+ },
+ {
+  "start": 305.28,
+  "duration": 4.72,
+  "text": "raising is actually 4.8 billion dollars,"
+ },
+ {
+  "start": 307.44,
+  "duration": 3.96,
+  "text": "call it 5 billion dollars, 1.3 billion"
+ },
+ {
+  "start": 310.0,
+  "duration": 3.24,
+  "text": "dollars above what they were expecting"
+ },
+ {
+  "start": 311.4,
+  "duration": 3.84,
+  "text": "to do, which tells me that there's an"
+ },
+ {
+  "start": 313.24,
+  "duration": 4.0,
+  "text": "insatiable amount of demand for this"
+ },
+ {
+  "start": 315.24,
+  "duration": 3.44,
+  "text": "particular IPO. Everyone's talking about"
+ },
+ {
+  "start": 317.24,
+  "duration": 3.32,
+  "text": "SpaceX, they're talking about Anthropic"
+ },
+ {
+  "start": 318.68,
+  "duration": 4.2,
+  "text": "and OpenAI's potential IPOs later this"
+ },
+ {
+  "start": 320.56,
+  "duration": 4.44,
+  "text": "year, but this is one of the real IPOs"
+ },
+ {
+  "start": 322.88,
+  "duration": 4.6,
+  "text": "that show that there's a huge demand in"
+ },
+ {
+  "start": 325.0,
+  "duration": 3.8,
+  "text": "the West for AI companies and it's"
+ },
+ {
+  "start": 327.48,
+  "duration": 2.6,
+  "text": "exciting to see because this is the"
+ },
+ {
+  "start": 328.8,
+  "duration": 2.72,
+  "text": "first of many."
+ },
+ {
+  "start": 330.08,
+  "duration": 3.04,
+  "text": ">> Yeah, well we have Cerebras kicking"
+ },
+ {
+  "start": 331.52,
+  "duration": 4.48,
+  "text": "things off, then we have the rumor for"
+ },
+ {
+  "start": 333.12,
+  "duration": 4.96,
+  "text": "SpaceX, OpenAI, Anthropic, Databricks,"
+ },
+ {
+  "start": 336.0,
+  "duration": 5.08,
+  "text": "perhaps even Stripe. That's a combined"
+ },
+ {
+  "start": 338.08,
+  "duration": 5.2,
+  "text": "potential 3.6 trillion dollars in market"
+ },
+ {
+  "start": 341.08,
+  "duration": 3.56,
+  "text": "cap that could be entering the market"
+ },
+ {
+  "start": 343.28,
+  "duration": 2.76,
+  "text": "and we have this hot ball of money. We"
+ },
+ {
+  "start": 344.64,
+  "duration": 3.36,
+  "text": "just filmed an amazing episode last week"
+ },
+ {
+  "start": 346.04,
+  "duration": 3.44,
+  "text": "about the AI stack and where every"
+ },
+ {
+  "start": 348.0,
+  "duration": 4.16,
+  "text": "company kind of lines up in where the"
+ },
+ {
+  "start": 349.48,
+  "duration": 4.84,
+  "text": "opportunities are for this new era of AI"
+ },
+ {
+  "start": 352.16,
+  "duration": 4.6,
+  "text": "investing. And this sits very squarely"
+ },
+ {
+  "start": 354.32,
+  "duration": 4.04,
+  "text": "right in the hardware era right next to"
+ },
+ {
+  "start": 356.76,
+  "duration": 2.76,
+  "text": "someone kind of like Nvidia, right? Like"
+ },
+ {
+  "start": 358.36,
+  "duration": 3.36,
+  "text": "they're not quite Nvidia's size. They're"
+ },
+ {
+  "start": 359.52,
+  "duration": 3.8,
+  "text": "nowhere near Nvidia's size, but they're"
+ },
+ {
+  "start": 361.72,
+  "duration": 3.04,
+  "text": "competing on the same kind of level, the"
+ },
+ {
+  "start": 363.32,
+  "duration": 3.44,
+  "text": "same type of architecture that a company"
+ },
+ {
+  "start": 364.76,
+  "duration": 4.0,
+  "text": "like Nvidia is just at a very different"
+ },
+ {
+  "start": 366.76,
+  "duration": 2.44,
+  "text": "angle using these huge pizza-sized"
+ },
+ {
+  "start": 368.76,
+  "duration": 2.28,
+  "text": "wafers."
+ },
+ {
+  "start": 369.2,
+  "duration": 4.28,
+  "text": ">> Yeah, so so a point I want to make on"
+ },
+ {
+  "start": 371.04,
+  "duration": 4.56,
+  "text": "the Nvidia thing specifically is, okay,"
+ },
+ {
+  "start": 373.48,
+  "duration": 4.8,
+  "text": "so there's one framing of this where if"
+ },
+ {
+  "start": 375.6,
+  "duration": 5.72,
+  "text": "the Cerebras IPO is successful, it's the"
+ },
+ {
+  "start": 378.28,
+  "duration": 5.639,
+  "text": "first real signal that Nvidia's monopoly"
+ },
+ {
+  "start": 381.32,
+  "duration": 4.44,
+  "text": "on AI chips is actually going to be"
+ },
+ {
+  "start": 383.919,
+  "duration": 3.241,
+  "text": "threatened, right? And this might sound"
+ },
+ {
+  "start": 385.76,
+  "duration": 3.72,
+  "text": "like a crazy thing to say, right? It's a"
+ },
+ {
+  "start": 387.16,
+  "duration": 4.759,
+  "text": "small company, they're raising $5 versus"
+ },
+ {
+  "start": 389.48,
+  "duration": 4.4,
+  "text": "Nvidia's $5.3 trillion,"
+ },
+ {
+  "start": 391.919,
+  "duration": 3.841,
+  "text": "but there's another company which proved"
+ },
+ {
+  "start": 393.88,
+  "duration": 3.76,
+  "text": "that Nvidia's moat might also be"
+ },
+ {
+  "start": 395.76,
+  "duration": 4.2,
+  "text": "shakeable, right? And that is Google"
+ },
+ {
+  "start": 397.64,
+  "duration": 3.32,
+  "text": "last week who became the most valuable"
+ },
+ {
+  "start": 399.96,
+  "duration": 2.4,
+  "text": "company. I don't think they're currently"
+ },
+ {
+  "start": 400.96,
+  "duration": 3.2,
+  "text": "the most valuable company, but they beat"
+ },
+ {
+  "start": 402.36,
+  "duration": 3.6,
+  "text": "Nvidia. And the reason why they did that"
+ },
+ {
+  "start": 404.16,
+  "duration": 3.52,
+  "text": "was because they released these brand"
+ },
+ {
+  "start": 405.96,
+  "duration": 3.2,
+  "text": "new TPUs, their version of their own"
+ },
+ {
+  "start": 407.68,
+  "duration": 3.68,
+  "text": "GPUs which they trained their Gemini"
+ },
+ {
+  "start": 409.16,
+  "duration": 4.08,
+  "text": "model on, which so many customers"
+ },
+ {
+  "start": 411.36,
+  "duration": 3.28,
+  "text": "including Anthropic and OpenAI want to"
+ },
+ {
+  "start": 413.24,
+  "duration": 4.28,
+  "text": "use to train and inference their own"
+ },
+ {
+  "start": 414.64,
+  "duration": 5.24,
+  "text": "models. So, the point is the the"
+ },
+ {
+  "start": 417.52,
+  "duration": 3.8,
+  "text": "the ground is shifting beneath Nvidia,"
+ },
+ {
+  "start": 419.88,
+  "duration": 2.76,
+  "text": "even though they have like decades and"
+ },
+ {
+  "start": 421.32,
+  "duration": 4.92,
+  "text": "decades worth of experience building"
+ },
+ {
+  "start": 422.64,
+  "duration": 5.48,
+  "text": "these GPUs, there might still be valid"
+ },
+ {
+  "start": 426.24,
+  "duration": 3.56,
+  "text": "compatible threats against their"
+ },
+ {
+  "start": 428.12,
+  "duration": 3.64,
+  "text": "particular moat. Um the other thing I"
+ },
+ {
+  "start": 429.8,
+  "duration": 4.76,
+  "text": "want to say is um and I mentioned this"
+ },
+ {
+  "start": 431.76,
+  "duration": 5.36,
+  "text": "earlier, inference versus training. For"
+ },
+ {
+  "start": 434.56,
+  "duration": 4.4,
+  "text": "the longest time people have said AI"
+ },
+ {
+  "start": 437.12,
+  "duration": 3.68,
+  "text": "training is where all the money's going"
+ },
+ {
+  "start": 438.96,
+  "duration": 4.16,
+  "text": "to be and that's where Nvidia has lived"
+ },
+ {
+  "start": 440.8,
+  "duration": 4.56,
+  "text": "and breathed over the last decade. But"
+ },
+ {
+  "start": 443.12,
+  "duration": 4.12,
+  "text": "what has shifted recently is what"
+ },
+ {
+  "start": 445.36,
+  "duration": 3.32,
+  "text": "matters more is what happens after the"
+ },
+ {
+  "start": 447.24,
+  "duration": 4.0,
+  "text": "training. How many people are going to"
+ },
+ {
+  "start": 448.68,
+  "duration": 4.04,
+  "text": "be using agents that query the models?"
+ },
+ {
+  "start": 451.24,
+  "duration": 2.64,
+  "text": "Inference is where the money's going to"
+ },
+ {
+  "start": 452.72,
+  "duration": 2.64,
+  "text": "be made, where the value of the"
+ },
+ {
+  "start": 453.88,
+  "duration": 3.88,
+  "text": "opportunities are going to be huge. And"
+ },
+ {
+  "start": 455.36,
+  "duration": 4.44,
+  "text": "Cerebras plays directly in that point."
+ },
+ {
+  "start": 457.76,
+  "duration": 3.88,
+  "text": "Nvidia actually proved this because they"
+ },
+ {
+  "start": 459.8,
+  "duration": 3.24,
+  "text": "acquired another company called Groq for"
+ },
+ {
+  "start": 461.64,
+  "duration": 2.76,
+  "text": "$20"
+ },
+ {
+  "start": 463.04,
+  "duration": 3.32,
+  "text": "which does something similar to what"
+ },
+ {
+  "start": 464.4,
+  "duration": 3.52,
+  "text": "Cerebras did. So, it's validating the"
+ },
+ {
+  "start": 466.36,
+  "duration": 3.2,
+  "text": "fact that Cerebras is going to be"
+ },
+ {
+  "start": 467.92,
+  "duration": 3.28,
+  "text": "valuable and now the public can get"
+ },
+ {
+  "start": 469.56,
+  "duration": 3.36,
+  "text": "exposure to it. It's cool. And I have"
+ },
+ {
+  "start": 471.2,
+  "duration": 3.36,
+  "text": "some some older benchmarks about how"
+ },
+ {
+  "start": 472.92,
+  "duration": 3.84,
+  "text": "fast Cerebras runs versus the rest of"
+ },
+ {
+  "start": 474.56,
+  "duration": 4.6,
+  "text": "the world. Uh taking a model like Llama"
+ },
+ {
+  "start": 476.76,
+  "duration": 5.08,
+  "text": "4 Maverick, uh Cerebras was delivering"
+ },
+ {
+  "start": 479.16,
+  "duration": 4.84,
+  "text": "at 2,500 tokens per second which is more"
+ },
+ {
+  "start": 481.84,
+  "duration": 4.4,
+  "text": "than two times Nvidia's flagship"
+ },
+ {
+  "start": 484.0,
+  "duration": 4.96,
+  "text": "Blackwell chip. And then if you lower it"
+ },
+ {
+  "start": 486.24,
+  "duration": 4.92,
+  "text": "down to Llama 3.1 which is a 70 billion"
+ },
+ {
+  "start": 488.96,
+  "duration": 4.72,
+  "text": "70 billion parameter model, it was 20"
+ },
+ {
+  "start": 491.16,
+  "duration": 3.92,
+  "text": "times faster than Nvidia. So, the the"
+ },
+ {
+  "start": 493.68,
+  "duration": 3.0,
+  "text": "actual rate that it's able to deliver"
+ },
+ {
+  "start": 495.08,
+  "duration": 2.8,
+  "text": "these tokens is huge. And one of the"
+ },
+ {
+  "start": 496.68,
+  "duration": 3.4,
+  "text": "most important things that we're seeing"
+ },
+ {
+  "start": 497.88,
+  "duration": 4.24,
+  "text": "right now is kind of reasoning, chain of"
+ },
+ {
+  "start": 500.08,
+  "duration": 3.8,
+  "text": "thought, deep thinking of these agents."
+ },
+ {
+  "start": 502.12,
+  "duration": 4.28,
+  "text": "And when you're able to deliver tokens"
+ },
+ {
+  "start": 503.88,
+  "duration": 4.88,
+  "text": "at a much faster rate, you can get from"
+ },
+ {
+  "start": 506.4,
+  "duration": 3.56,
+  "text": "the question to the answer much quicker."
+ },
+ {
+  "start": 508.76,
+  "duration": 2.6,
+  "text": "One of the new things that we've seen in"
+ },
+ {
+  "start": 509.96,
+  "duration": 3.88,
+  "text": "Codex recently that has become super"
+ },
+ {
+  "start": 511.36,
+  "duration": 4.16,
+  "text": "popular is the backslash goal command"
+ },
+ {
+  "start": 513.84,
+  "duration": 5.04,
+  "text": "where you can set it a command, it'll go"
+ },
+ {
+  "start": 515.52,
+  "duration": 5.56,
+  "text": "off and think for 24, 36, 72 hours of"
+ },
+ {
+  "start": 518.88,
+  "duration": 4.48,
+  "text": "time to collect enough information to"
+ },
+ {
+  "start": 521.08,
+  "duration": 4.2,
+  "text": "get to a single answer. This can make"
+ },
+ {
+  "start": 523.36,
+  "duration": 4.24,
+  "text": "that process significantly quicker and"
+ },
+ {
+  "start": 525.28,
+  "duration": 4.52,
+  "text": "therefore make agents much more capable."
+ },
+ {
+  "start": 527.6,
+  "duration": 3.4,
+  "text": "So, the reasoning speed in terms of"
+ },
+ {
+  "start": 529.8,
+  "duration": 3.4,
+  "text": "inference, in terms of delivering"
+ },
+ {
+  "start": 531.0,
+  "duration": 4.12,
+  "text": "reasoning, it's so important. And"
+ },
+ {
+  "start": 533.2,
+  "duration": 4.68,
+  "text": "although currently I believe fast mode"
+ },
+ {
+  "start": 535.12,
+  "duration": 4.2,
+  "text": "on ChatGPT is about 1.5 times the cost,"
+ },
+ {
+  "start": 537.88,
+  "duration": 3.2,
+  "text": "you have to suspect that that cost is"
+ },
+ {
+  "start": 539.32,
+  "duration": 3.76,
+  "text": "going to go down at some point. And that"
+ },
+ {
+  "start": 541.08,
+  "duration": 3.52,
+  "text": "makes Cerebras a really compelling"
+ },
+ {
+  "start": 543.08,
+  "duration": 2.759,
+  "text": "company. And I think that's what OpenAI"
+ },
+ {
+  "start": 544.6,
+  "duration": 3.04,
+  "text": "saw when they made this huge investment"
+ },
+ {
+  "start": 545.839,
+  "duration": 3.321,
+  "text": "in them. Now, Yujia, I have to ask you,"
+ },
+ {
+  "start": 547.64,
+  "duration": 2.92,
+  "text": "what are you thinking about this IPO? Is"
+ },
+ {
+  "start": 549.16,
+  "duration": 2.08,
+  "text": "this something that you're interested in"
+ },
+ {
+  "start": 550.56,
+  "duration": 3.16,
+  "text": "investing in?"
+ },
+ {
+  "start": 551.24,
+  "duration": 5.28,
+  "text": ">> Ah, it's it's a tricky one because my"
+ },
+ {
+  "start": 553.72,
+  "duration": 5.2,
+  "text": "default answer is yes, but if I want to"
+ },
+ {
+  "start": 556.52,
+  "duration": 3.84,
+  "text": "like touch grass for a second and get"
+ },
+ {
+  "start": 558.92,
+  "duration": 5.4,
+  "text": "off my high horse,"
+ },
+ {
+  "start": 560.36,
+  "duration": 5.479,
+  "text": "um the IPO is kind of already happening."
+ },
+ {
+  "start": 564.32,
+  "duration": 3.44,
+  "text": "It's just happening in the private"
+ },
+ {
+  "start": 565.839,
+  "duration": 3.441,
+  "text": "market if that makes sense. Like think"
+ },
+ {
+  "start": 567.76,
+  "duration": 4.32,
+  "text": "about this, right? Nvidia when they"
+ },
+ {
+  "start": 569.28,
+  "duration": 4.64,
+  "text": "IPO'd, I believe was they IPO'd at"
+ },
+ {
+  "start": 572.08,
+  "duration": 3.84,
+  "text": "around $800M."
+ },
+ {
+  "start": 573.92,
+  "duration": 3.88,
+  "text": "That's million. It's under a billion"
+ },
+ {
+  "start": 575.92,
+  "duration": 3.44,
+  "text": "dollars, right? And currently we have"
+ },
+ {
+  "start": 577.8,
+  "duration": 3.48,
+  "text": "like Cerebras, which you know, they have"
+ },
+ {
+  "start": 579.36,
+  "duration": 3.72,
+  "text": "one major customer as OpenAI. They prove"
+ },
+ {
+  "start": 581.28,
+  "duration": 3.76,
+  "text": "the concept fair well, but they're"
+ },
+ {
+  "start": 583.08,
+  "duration": 3.88,
+  "text": "raising $5"
+ },
+ {
+  "start": 585.04,
+  "duration": 3.64,
+  "text": "billion. And this is all pre-IPO. So,"
+ },
+ {
+  "start": 586.96,
+  "duration": 2.84,
+  "text": "there's a lot of people that are making"
+ },
+ {
+  "start": 588.68,
+  "duration": 3.16,
+  "text": "a lot of money. We see this with the"
+ },
+ {
+  "start": 589.8,
+  "duration": 4.6,
+  "text": "Anthropic secondary shares, OpenAI the"
+ },
+ {
+  "start": 591.84,
+  "duration": 4.4,
+  "text": "same thing with SpaceX as well uh before"
+ },
+ {
+  "start": 594.4,
+  "duration": 3.48,
+  "text": "the actual IPO happens. So, the skeptics"
+ },
+ {
+  "start": 596.24,
+  "duration": 3.28,
+  "text": "are saying this is just going to be a"
+ },
+ {
+  "start": 597.88,
+  "duration": 3.36,
+  "text": "retail liquidity event where they're"
+ },
+ {
+  "start": 599.52,
+  "duration": 2.92,
+  "text": "going to dump on retail and you know, no"
+ },
+ {
+  "start": 601.24,
+  "duration": 3.52,
+  "text": "one's going to really kind of make any"
+ },
+ {
+  "start": 602.44,
+  "duration": 3.84,
+  "text": "money off of that. I don't think there's"
+ },
+ {
+  "start": 604.76,
+  "duration": 3.56,
+  "text": "a zero chance of that happening, but"
+ },
+ {
+  "start": 606.28,
+  "duration": 4.76,
+  "text": "there is a chance. Now, the bull case"
+ },
+ {
+  "start": 608.32,
+  "duration": 4.76,
+  "text": "for this IPO is one specific reason,"
+ },
+ {
+  "start": 611.04,
+  "duration": 5.0,
+  "text": "which is there's going to be an"
+ },
+ {
+  "start": 613.08,
+  "duration": 5.8,
+  "text": "insatiable demand for two things, Josh."
+ },
+ {
+  "start": 616.04,
+  "duration": 4.44,
+  "text": "One is I need to use this AI to do"
+ },
+ {
+  "start": 618.88,
+  "duration": 3.28,
+  "text": "things for me, whether it's agents or"
+ },
+ {
+  "start": 620.48,
+  "duration": 2.88,
+  "text": "whether it's me prompting. Actually, I'm"
+ },
+ {
+  "start": 622.16,
+  "duration": 3.2,
+  "text": "more bullish on the agent side, but we"
+ },
+ {
+  "start": 623.36,
+  "duration": 4.84,
+  "text": "can tap into that as a second thing."
+ },
+ {
+  "start": 625.36,
+  "duration": 5.64,
+  "text": "Second thing is uh Cerebras' chips has"
+ },
+ {
+  "start": 628.2,
+  "duration": 4.52,
+  "text": "something very unique that Nvidia chips"
+ },
+ {
+  "start": 631.0,
+  "duration": 4.44,
+  "text": "can't get enough of. And that's"
+ },
+ {
+  "start": 632.72,
+  "duration": 5.12,
+  "text": "something called memory, specifically"
+ },
+ {
+  "start": 635.44,
+  "duration": 5.2,
+  "text": "static random access memory. It's a very"
+ },
+ {
+  "start": 637.84,
+  "duration": 4.32,
+  "text": "unique type of memory, which Cerebras"
+ },
+ {
+  "start": 640.64,
+  "duration": 3.24,
+  "text": "installs into their chips and it's"
+ },
+ {
+  "start": 642.16,
+  "duration": 4.04,
+  "text": "actually what makes them incredibly"
+ },
+ {
+  "start": 643.88,
+  "duration": 6.08,
+  "text": "unique. Now, if you look at all the"
+ },
+ {
+  "start": 646.2,
+  "duration": 4.68,
+  "text": "typical 99.9% of GPUs that people use,"
+ },
+ {
+  "start": 649.96,
+  "duration": 2.76,
+  "text": "they use this thing called"
+ },
+ {
+  "start": 650.88,
+  "duration": 3.6,
+  "text": "high-bandwidth memory. It's composed of"
+ },
+ {
+  "start": 652.72,
+  "duration": 3.52,
+  "text": "something known as dynamic random access"
+ },
+ {
+  "start": 654.48,
+  "duration": 3.48,
+  "text": "memory. It's kind of like the sister to"
+ },
+ {
+  "start": 656.24,
+  "duration": 4.0,
+  "text": "static random access memory. It's"
+ },
+ {
+  "start": 657.96,
+  "duration": 3.76,
+  "text": "cheaper, it's more scalable, it's the"
+ },
+ {
+  "start": 660.24,
+  "duration": 3.4,
+  "text": "sexier thing right now. It's what all"
+ },
+ {
+  "start": 661.72,
+  "duration": 3.76,
+  "text": "the major memory manufacturers have"
+ },
+ {
+  "start": 663.64,
+  "duration": 3.84,
+  "text": "focused on for the last decade. And"
+ },
+ {
+  "start": 665.48,
+  "duration": 4.8,
+  "text": "that's what's being installed by default"
+ },
+ {
+  "start": 667.48,
+  "duration": 5.12,
+  "text": "into these GPUs. But there's one issue,"
+ },
+ {
+  "start": 670.28,
+  "duration": 4.96,
+  "text": "they don't deliver the information that"
+ },
+ {
+  "start": 672.6,
+  "duration": 4.44,
+  "text": "the memory stores very effectively or"
+ },
+ {
+  "start": 675.24,
+  "duration": 3.84,
+  "text": "quickly enough to allow these models to"
+ },
+ {
+  "start": 677.04,
+  "duration": 5.0,
+  "text": "run very quickly. Now, one solution to"
+ },
+ {
+  "start": 679.08,
+  "duration": 5.08,
+  "text": "this is static random access memory,"
+ },
+ {
+  "start": 682.04,
+  "duration": 4.24,
+  "text": "which Cerebras has focused on for their"
+ },
+ {
+  "start": 684.16,
+  "duration": 4.16,
+  "text": "entirety of their existence and they've"
+ },
+ {
+  "start": 686.28,
+  "duration": 3.64,
+  "text": "perfected the design and installation"
+ },
+ {
+  "start": 688.32,
+  "duration": 3.56,
+  "text": "method for their particular chips."
+ },
+ {
+  "start": 689.92,
+  "duration": 2.92,
+  "text": "There's a reason why it looks so much"
+ },
+ {
+  "start": 691.88,
+  "duration": 3.4,
+  "text": "larger. You know, you used that"
+ },
+ {
+  "start": 692.84,
+  "duration": 4.56,
+  "text": "dinaplate just now, Josh. Uh versus um"
+ },
+ {
+  "start": 695.28,
+  "duration": 3.76,
+  "text": "the Nvidia chips. It is more expensive."
+ },
+ {
+  "start": 697.4,
+  "duration": 3.04,
+  "text": "You mentioned that like the cost to use"
+ },
+ {
+  "start": 699.04,
+  "duration": 3.04,
+  "text": "these things is more expensive, but"
+ },
+ {
+  "start": 700.44,
+  "duration": 4.48,
+  "text": "think about how much more value you"
+ },
+ {
+  "start": 702.08,
+  "duration": 4.52,
+  "text": "could get by using quicker turns of your"
+ },
+ {
+  "start": 704.92,
+  "duration": 3.72,
+  "text": "AI model. You could end up having a"
+ },
+ {
+  "start": 706.6,
+  "duration": 4.8,
+  "text": "super fast quant algorithm to trade your"
+ },
+ {
+  "start": 708.64,
+  "duration": 4.28,
+  "text": "fund or to deliver access to a product"
+ },
+ {
+  "start": 711.4,
+  "duration": 3.52,
+  "text": "for, you know, millions of your"
+ },
+ {
+  "start": 712.92,
+  "duration": 3.92,
+  "text": "different customers, and that in itself"
+ },
+ {
+  "start": 714.92,
+  "duration": 4.04,
+  "text": "might be worth, you know, billions and"
+ },
+ {
+  "start": 716.84,
+  "duration": 3.88,
+  "text": "billions more than having a slower uh"
+ },
+ {
+  "start": 718.96,
+  "duration": 3.24,
+  "text": "memory component. So, that is the clear"
+ },
+ {
+  "start": 720.72,
+  "duration": 3.88,
+  "text": "distinction between them and what makes"
+ },
+ {
+  "start": 722.2,
+  "duration": 3.08,
+  "text": "me the most bullish on Cerebras uh IPO"
+ },
+ {
+  "start": 724.6,
+  "duration": 1.64,
+  "text": "specifically."
+ },
+ {
+  "start": 725.28,
+  "duration": 2.64,
+  "text": ">> Yeah, as I was reading about it earlier"
+ },
+ {
+  "start": 726.24,
+  "duration": 3.4,
+  "text": "this morning, the SRAM versus DRAM"
+ },
+ {
+  "start": 727.92,
+  "duration": 3.68,
+  "text": "conversation, one of the easiest ways"
+ },
+ {
+  "start": 729.64,
+  "duration": 3.68,
+  "text": "that I was able to kind of differentiate"
+ },
+ {
+  "start": 731.6,
+  "duration": 4.12,
+  "text": "between the two is an SRAM is much more"
+ },
+ {
+  "start": 733.32,
+  "duration": 4.96,
+  "text": "similar to an SSD, a solid state drive,"
+ },
+ {
+  "start": 735.72,
+  "duration": 4.56,
+  "text": "whereas DRAM is kind of similar to a"
+ },
+ {
+  "start": 738.28,
+  "duration": 3.4,
+  "text": "HDD, a hard drive, a hard disk drive,"
+ },
+ {
+  "start": 740.28,
+  "duration": 2.76,
+  "text": "something that has an actual needle."
+ },
+ {
+  "start": 741.68,
+  "duration": 3.8,
+  "text": "Where it has a lot more capacity, but"
+ },
+ {
+  "start": 743.04,
+  "duration": 4.32,
+  "text": "it's a bit slower. Meanwhile, SRAM,"
+ },
+ {
+  "start": 745.48,
+  "duration": 3.68,
+  "text": "so long as there is power provided to"
+ },
+ {
+  "start": 747.36,
+  "duration": 4.56,
+  "text": "it, it will retain that memory and"
+ },
+ {
+  "start": 749.16,
+  "duration": 4.08,
+  "text": "information indefinitely. So, in DRAM,"
+ },
+ {
+  "start": 751.92,
+  "duration": 3.04,
+  "text": "one of the big problems that happens is"
+ },
+ {
+  "start": 753.24,
+  "duration": 3.2,
+  "text": "there is this cache memory, and it has"
+ },
+ {
+  "start": 754.96,
+  "duration": 3.879,
+  "text": "to continue to refresh itself over and"
+ },
+ {
+  "start": 756.44,
+  "duration": 4.96,
+  "text": "over cuz it's very short shelf life."
+ },
+ {
+  "start": 758.839,
+  "duration": 4.481,
+  "text": "With SRAM, that shelf life is infinite,"
+ },
+ {
+  "start": 761.4,
+  "duration": 3.4,
+  "text": "and it can be stored as long as there's"
+ },
+ {
+  "start": 763.32,
+  "duration": 3.56,
+  "text": "power, and it can be recalled very"
+ },
+ {
+  "start": 764.8,
+  "duration": 3.72,
+  "text": "quickly without that constant refresh,"
+ },
+ {
+  "start": 766.88,
+  "duration": 3.12,
+  "text": "and that's the huge breakthrough. So,"
+ },
+ {
+  "start": 768.52,
+  "duration": 3.84,
+  "text": "it's a really compelling product that I"
+ },
+ {
+  "start": 770.0,
+  "duration": 5.28,
+  "text": "think is is very impressive and very"
+ },
+ {
+  "start": 772.36,
+  "duration": 4.56,
+  "text": "necessary in this world. The only real"
+ },
+ {
+  "start": 775.28,
+  "duration": 4.08,
+  "text": "other GPU architecture we've seen that"
+ },
+ {
+  "start": 776.92,
+  "duration": 4.12,
+  "text": "has had success is Groq."
+ },
+ {
+  "start": 779.36,
+  "duration": 3.56,
+  "text": "And we saw what happened with them. They"
+ },
+ {
+  "start": 781.04,
+  "duration": 4.0,
+  "text": "had an amazing exit, and they're working"
+ },
+ {
+  "start": 782.92,
+  "duration": 4.24,
+  "text": "now directly with Nvidia. So, this is"
+ },
+ {
+  "start": 785.04,
+  "duration": 4.12,
+  "text": "the direct comparison, and for that"
+ },
+ {
+  "start": 787.16,
+  "duration": 3.88,
+  "text": "reason, I think I'm pretty bullish on"
+ },
+ {
+  "start": 789.16,
+  "duration": 3.76,
+  "text": "the company because"
+ },
+ {
+  "start": 791.04,
+  "duration": 4.2,
+  "text": "essentially, Cerebras is tied to"
+ },
+ {
+  "start": 792.92,
+  "duration": 3.56,
+  "text": "OpenAI's success, right? Is we know that"
+ },
+ {
+  "start": 795.24,
+  "duration": 3.2,
+  "text": "both founders are actually invested"
+ },
+ {
+  "start": 796.48,
+  "duration": 3.76,
+  "text": "personally. Greg Altman and or Greg"
+ },
+ {
+  "start": 798.44,
+  "duration": 3.28,
+  "text": "Brockman and Sam Altman are both"
+ },
+ {
+  "start": 800.24,
+  "duration": 3.8,
+  "text": "personally invested in the company."
+ },
+ {
+  "start": 801.72,
+  "duration": 4.0,
+  "text": "OpenAI is invested in the company, and"
+ },
+ {
+  "start": 804.04,
+  "duration": 3.72,
+  "text": "OpenAI has every incentive in the world"
+ },
+ {
+  "start": 805.72,
+  "duration": 3.28,
+  "text": "to scale with them and to grow with"
+ },
+ {
+  "start": 807.76,
+  "duration": 3.2,
+  "text": "Cerebras."
+ },
+ {
+  "start": 809.0,
+  "duration": 4.08,
+  "text": "That aligned with the fact that this is"
+ },
+ {
+  "start": 810.96,
+  "duration": 3.28,
+  "text": "the first AI IPO we've really had in"
+ },
+ {
+  "start": 813.08,
+  "duration": 2.56,
+  "text": "this chain that's going to kick things"
+ },
+ {
+  "start": 814.24,
+  "duration": 3.44,
+  "text": "off. I expect there to be a lot of"
+ },
+ {
+  "start": 815.64,
+  "duration": 3.48,
+  "text": "excitement, a lot of enthusiasm, so long"
+ },
+ {
+  "start": 817.68,
+  "duration": 2.88,
+  "text": "as the market continues to go up, so"
+ },
+ {
+  "start": 819.12,
+  "duration": 3.56,
+  "text": "long as these this token demand"
+ },
+ {
+  "start": 820.56,
+  "duration": 3.48,
+  "text": "continues, I see no reason why Cerebras"
+ },
+ {
+  "start": 822.68,
+  "duration": 3.88,
+  "text": "wouldn't follow in that path and"
+ },
+ {
+  "start": 824.04,
+  "duration": 4.12,
+  "text": "actually be somewhat successful. I think"
+ },
+ {
+  "start": 826.56,
+  "duration": 3.68,
+  "text": "I'd love for everyone who's watching to"
+ },
+ {
+  "start": 828.16,
+  "duration": 5.0,
+  "text": "share their takes. Are you investing in"
+ },
+ {
+  "start": 830.24,
+  "duration": 3.96,
+  "text": "the IPO? Why? Why not? This is a It's"
+ },
+ {
+  "start": 833.16,
+  "duration": 2.36,
+  "text": "going to be a big conversation over the"
+ },
+ {
+  "start": 834.2,
+  "duration": 1.52,
+  "text": "next coming weeks as we go through this"
+ },
+ {
+  "start": 835.52,
+  "duration": 2.36,
+  "text": "thing."
+ },
+ {
+  "start": 835.72,
+  "duration": 3.56,
+  "text": ">> Another thing is like um like it's one"
+ },
+ {
+  "start": 837.88,
+  "duration": 2.76,
+  "text": "thing having a good product, right? It's"
+ },
+ {
+  "start": 839.28,
+  "duration": 3.2,
+  "text": "another thing like getting the right"
+ },
+ {
+  "start": 840.64,
+  "duration": 4.24,
+  "text": "distribution. Now, them signing this"
+ },
+ {
+  "start": 842.48,
+  "duration": 4.08,
+  "text": "like 20 billion uh dollar partnership"
+ },
+ {
+  "start": 844.88,
+  "duration": 3.56,
+  "text": "with OpenAI is good, right? You get"
+ },
+ {
+  "start": 846.56,
+  "duration": 2.96,
+  "text": "access to What it What do they have now?"
+ },
+ {
+  "start": 848.44,
+  "duration": 3.16,
+  "text": "Almost like"
+ },
+ {
+  "start": 849.52,
+  "duration": 4.36,
+  "text": "a billion uh weekly active users or"
+ },
+ {
+  "start": 851.6,
+  "duration": 5.28,
+  "text": "something crazy like that. Um the other"
+ },
+ {
+  "start": 853.88,
+  "duration": 5.92,
+  "text": "thing is their chips are um integrated"
+ },
+ {
+  "start": 856.88,
+  "duration": 4.8,
+  "text": "into Amazon's Bedrock platform. I don't"
+ },
+ {
+  "start": 859.8,
+  "duration": 4.12,
+  "text": "know if you knew this, Josh, but Amazon"
+ },
+ {
+  "start": 861.68,
+  "duration": 5.28,
+  "text": "basically like owns the entire"
+ },
+ {
+  "start": 863.92,
+  "duration": 5.32,
+  "text": "enterprise compute market because they"
+ },
+ {
+  "start": 866.96,
+  "duration": 4.56,
+  "text": "give access to every enterprise uh that"
+ },
+ {
+  "start": 869.24,
+  "duration": 5.24,
+  "text": "wants to spin up an AWS instance or get"
+ },
+ {
+  "start": 871.52,
+  "duration": 5.52,
+  "text": "access to specific tools through AWS,"
+ },
+ {
+  "start": 874.48,
+  "duration": 4.24,
+  "text": "their Amazon Web Service. Now, they run"
+ },
+ {
+  "start": 877.04,
+  "duration": 3.44,
+  "text": "Cerebras chips themselves there. So,"
+ },
+ {
+  "start": 878.72,
+  "duration": 3.48,
+  "text": "Cerebras now has a distribution mode"
+ },
+ {
+  "start": 880.48,
+  "duration": 4.12,
+  "text": "through that, right? So, the point is"
+ },
+ {
+  "start": 882.2,
+  "duration": 4.36,
+  "text": "distribution is solved, the ingenuity of"
+ },
+ {
+  "start": 884.6,
+  "duration": 4.08,
+  "text": "going zero to one with SRAM is also"
+ },
+ {
+  "start": 886.56,
+  "duration": 3.84,
+  "text": "solved, and they have the consumer mode"
+ },
+ {
+  "start": 888.68,
+  "duration": 3.68,
+  "text": "being funneled through OpenAI. So, all"
+ },
+ {
+  "start": 890.4,
+  "duration": 4.32,
+  "text": "of this sounds incredibly bullish, but I"
+ },
+ {
+  "start": 892.36,
+  "duration": 4.56,
+  "text": "do want to touch on like the bear case"
+ },
+ {
+  "start": 894.72,
+  "duration": 4.24,
+  "text": "for for a very for a very brief moment,"
+ },
+ {
+  "start": 896.92,
+  "duration": 4.24,
+  "text": "right? And I mentioned the first one um"
+ },
+ {
+  "start": 898.96,
+  "duration": 3.56,
+  "text": "earlier on, which is the valuation is"
+ },
+ {
+  "start": 901.16,
+  "duration": 2.88,
+  "text": "pretty steep, right? The fact that they"
+ },
+ {
+  "start": 902.52,
+  "duration": 3.56,
+  "text": "were 20x oversubscribed and they just"
+ },
+ {
+  "start": 904.04,
+  "duration": 4.2,
+  "text": "revised the terms in the last 5 days to"
+ },
+ {
+  "start": 906.08,
+  "duration": 4.12,
+  "text": "give even more access is kind of I'm"
+ },
+ {
+  "start": 908.24,
+  "duration": 3.8,
+  "text": "just like So, typically, just for those"
+ },
+ {
+  "start": 910.2,
+  "duration": 4.0,
+  "text": "of you who don't know, um for the"
+ },
+ {
+  "start": 912.04,
+  "duration": 5.72,
+  "text": "average IPO over the last, I think, 5"
+ },
+ {
+  "start": 914.2,
+  "duration": 6.76,
+  "text": "years, um the price on IPO pops up"
+ },
+ {
+  "start": 917.76,
+  "duration": 4.92,
+  "text": "between 30 to 80%. So, if you're a"
+ },
+ {
+  "start": 920.96,
+  "duration": 3.8,
+  "text": "retailer, right, that wants to get"
+ },
+ {
+  "start": 922.68,
+  "duration": 3.2,
+  "text": "involved here and like buy this thing,"
+ },
+ {
+  "start": 924.76,
+  "duration": 2.84,
+  "text": "you might be buying it for like a"
+ },
+ {
+  "start": 925.88,
+  "duration": 3.32,
+  "text": "significant premium and these things"
+ },
+ {
+  "start": 927.6,
+  "duration": 3.24,
+  "text": "tend to dump a little bit after the"
+ },
+ {
+  "start": 929.2,
+  "duration": 3.84,
+  "text": "first couple of days and then, you know,"
+ },
+ {
+  "start": 930.84,
+  "duration": 4.12,
+  "text": "whatever it figures itself out. So, the"
+ },
+ {
+  "start": 933.04,
+  "duration": 3.92,
+  "text": "valuation is pretty steep. The other"
+ },
+ {
+  "start": 934.96,
+  "duration": 4.08,
+  "text": "thing I want to say is that um"
+ },
+ {
+  "start": 936.96,
+  "duration": 4.88,
+  "text": "OpenAI is also building their own"
+ },
+ {
+  "start": 939.04,
+  "duration": 4.68,
+  "text": "silicon. They have a deal with Broadcom,"
+ },
+ {
+  "start": 941.84,
+  "duration": 4.6,
+  "text": "MediaTek, and a bunch of these other"
+ },
+ {
+  "start": 943.72,
+  "duration": 4.84,
+  "text": "intermediaries to design their own chip."
+ },
+ {
+  "start": 946.44,
+  "duration": 3.64,
+  "text": "And Sam has specifically said that one"
+ },
+ {
+  "start": 948.56,
+  "duration": 3.64,
+  "text": "of the major cases that he's trying to"
+ },
+ {
+  "start": 950.08,
+  "duration": 3.56,
+  "text": "solve is inference. So, I'm kind of"
+ },
+ {
+  "start": 952.2,
+  "duration": 3.24,
+  "text": "looking at this and I'm like, \"Okay, so"
+ },
+ {
+  "start": 953.64,
+  "duration": 3.12,
+  "text": "you've invested in this company, you're"
+ },
+ {
+  "start": 955.44,
+  "duration": 3.12,
+  "text": "going, you know, you're running their"
+ },
+ {
+  "start": 956.76,
+  "duration": 3.8,
+  "text": "chips, it's doing the thing, but you're"
+ },
+ {
+  "start": 958.56,
+  "duration": 3.2,
+  "text": "also building your own custom silicon.\""
+ },
+ {
+  "start": 960.56,
+  "duration": 3.32,
+  "text": "Now, granted, that's probably going to"
+ },
+ {
+  "start": 961.76,
+  "duration": 4.52,
+  "text": "take years to try and figure out, but is"
+ },
+ {
+  "start": 963.88,
+  "duration": 3.84,
+  "text": "the idea that you eventually acquire"
+ },
+ {
+  "start": 966.28,
+  "duration": 2.92,
+  "text": "kind of Cerebras, but they're IPO'ing,"
+ },
+ {
+  "start": 967.72,
+  "duration": 3.4,
+  "text": "so I guess you can't really do this and"
+ },
+ {
+  "start": 969.2,
+  "duration": 3.44,
+  "text": "merge them together, or are you going to"
+ },
+ {
+  "start": 971.12,
+  "duration": 3.16,
+  "text": "eventually ditch them and this they're"
+ },
+ {
+  "start": 972.64,
+  "duration": 3.2,
+  "text": "like an intermediary solution and so"
+ },
+ {
+  "start": 974.28,
+  "duration": 2.68,
+  "text": "Cerebras might end up like losing this"
+ },
+ {
+  "start": 975.84,
+  "duration": 2.28,
+  "text": "customer"
+ },
+ {
+  "start": 976.96,
+  "duration": 2.36,
+  "text": "going down the road. I don't know, but"
+ },
+ {
+  "start": 978.12,
+  "duration": 1.76,
+  "text": "those are the two things that stand out"
+ },
+ {
+  "start": 979.32,
+  "duration": 1.8,
+  "text": "for me."
+ },
+ {
+  "start": 979.88,
+  "duration": 3.08,
+  "text": ">> That's fair. Yeah, there's also they're"
+ },
+ {
+  "start": 981.12,
+  "duration": 4.44,
+  "text": "trying to compete against the CUDA mode,"
+ },
+ {
+  "start": 982.96,
+  "duration": 5.0,
+  "text": "which is, I mean, very powerful and very"
+ },
+ {
+  "start": 985.56,
+  "duration": 3.48,
+  "text": "very strong, as we know. They also are I"
+ },
+ {
+  "start": 987.96,
+  "duration": 3.6,
+  "text": "mean, they're trading the valuation"
+ },
+ {
+  "start": 989.04,
+  "duration": 4.2,
+  "text": "point 51 times revenue. A lot of these"
+ },
+ {
+  "start": 991.56,
+  "duration": 3.6,
+  "text": "larger AI companies are trading actually"
+ },
+ {
+  "start": 993.24,
+  "duration": 4.2,
+  "text": "at fairly low multiples right now. A lot"
+ },
+ {
+  "start": 995.16,
+  "duration": 4.04,
+  "text": "of the major players in the Mag 7 are"
+ },
+ {
+  "start": 997.44,
+  "duration": 4.08,
+  "text": "are no more than like a 20 times"
+ },
+ {
+  "start": 999.2,
+  "duration": 4.2,
+  "text": "revenue. This is at 51. And there's also"
+ },
+ {
+  "start": 1001.52,
+  "duration": 3.36,
+  "text": "an interesting component where there is"
+ },
+ {
+  "start": 1003.4,
+  "duration": 3.28,
+  "text": "actually a memory ceiling currently on"
+ },
+ {
+  "start": 1004.88,
+  "duration": 3.76,
+  "text": "the chips where they're able to fit 44"
+ },
+ {
+  "start": 1006.68,
+  "duration": 5.6,
+  "text": "GB on a chip and currently, that's"
+ },
+ {
+  "start": 1008.64,
+  "duration": 5.16,
+  "text": "unbelievable, but it requires a lot more"
+ },
+ {
+  "start": 1012.28,
+  "duration": 4.24,
+  "text": "innovation if they're going to continue"
+ },
+ {
+  "start": 1013.8,
+  "duration": 5.039,
+  "text": "to scale to provide inference for"
+ },
+ {
+  "start": 1016.52,
+  "duration": 4.12,
+  "text": "multimodality and for video models or"
+ },
+ {
+  "start": 1018.839,
+  "duration": 5.321,
+  "text": "for ultra-long context, there's going to"
+ },
+ {
+  "start": 1020.64,
+  "duration": 6.64,
+  "text": "need to be continued innovation and I"
+ },
+ {
+  "start": 1024.16,
+  "duration": 4.64,
+  "text": "think that the ceiling is not quite as"
+ },
+ {
+  "start": 1027.28,
+  "duration": 2.96,
+  "text": "clear. Like we're not quite clear where"
+ },
+ {
+  "start": 1028.8,
+  "duration": 3.08,
+  "text": "this can go to. We know it's incredible"
+ },
+ {
+  "start": 1030.24,
+  "duration": 2.68,
+  "text": "now. I'm not sure people really know"
+ },
+ {
+  "start": 1031.88,
+  "duration": 3.28,
+  "text": "where that's going to go to. That's"
+ },
+ {
+  "start": 1032.92,
+  "duration": 3.44,
+  "text": "perhaps a longer-term problem. That's"
+ },
+ {
+  "start": 1035.16,
+  "duration": 3.0,
+  "text": "not something that would really impact"
+ },
+ {
+  "start": 1036.36,
+  "duration": 3.719,
+  "text": "company short-term, but it is something"
+ },
+ {
+  "start": 1038.16,
+  "duration": 3.6,
+  "text": "to be noteworthy of. I mean, this is"
+ },
+ {
+  "start": 1040.079,
+  "duration": 4.281,
+  "text": "It's an amazing technology. It's like in"
+ },
+ {
+  "start": 1041.76,
+  "duration": 4.48,
+  "text": "your computer, if you have um your RAM"
+ },
+ {
+  "start": 1044.36,
+  "duration": 3.64,
+  "text": "and your hard drive as separate"
+ },
+ {
+  "start": 1046.24,
+  "duration": 3.0,
+  "text": "components, this merges them into one."
+ },
+ {
+  "start": 1048.0,
+  "duration": 2.68,
+  "text": "And now everything is so much faster"
+ },
+ {
+  "start": 1049.24,
+  "duration": 3.0,
+  "text": "because of it. And the unlock that has"
+ },
+ {
+  "start": 1050.68,
+  "duration": 3.44,
+  "text": "for generating tokens, which is the"
+ },
+ {
+  "start": 1052.24,
+  "duration": 3.56,
+  "text": "single most important thing that we do,"
+ },
+ {
+  "start": 1054.12,
+  "duration": 3.36,
+  "text": "is huge. So, I think as a company"
+ },
+ {
+  "start": 1055.8,
+  "duration": 3.6,
+  "text": "Cerebras is something to be very excited"
+ },
+ {
+  "start": 1057.48,
+  "duration": 4.32,
+  "text": "about. This is going to be a fascinating"
+ },
+ {
+  "start": 1059.4,
+  "duration": 3.76,
+  "text": "use case or a fascinating case study as"
+ },
+ {
+  "start": 1061.8,
+  "duration": 3.2,
+  "text": "they go public this week to see what"
+ },
+ {
+  "start": 1063.16,
+  "duration": 3.24,
+  "text": "that type of impact has on the market."
+ },
+ {
+  "start": 1065.0,
+  "duration": 2.88,
+  "text": "And overall, I'm just feeling really"
+ },
+ {
+  "start": 1066.4,
+  "duration": 3.68,
+  "text": "excited for some bullish innovation. I"
+ },
+ {
+  "start": 1067.88,
+  "duration": 4.68,
+  "text": "mean, Cerebras is a a huge unlock in the"
+ },
+ {
+  "start": 1070.08,
+  "duration": 3.52,
+  "text": "world of AI. Sam and Greg saw it first."
+ },
+ {
+  "start": 1072.56,
+  "duration": 2.88,
+  "text": "The rest of the world is going to see it"
+ },
+ {
+  "start": 1073.6,
+  "duration": 2.92,
+  "text": "this week as they go public. And we'll"
+ },
+ {
+  "start": 1075.44,
+  "duration": 1.52,
+  "text": "see what the downstream effects of it"
+ },
+ {
+  "start": 1076.52,
+  "duration": 2.6,
+  "text": "are."
+ },
+ {
+  "start": 1076.96,
+  "duration": 4.64,
+  "text": ">> it's the first domino of many, right? I"
+ },
+ {
+  "start": 1079.12,
+  "duration": 4.24,
+  "text": "think another obvious reason why it's"
+ },
+ {
+  "start": 1081.6,
+  "duration": 3.68,
+  "text": "getting a lot of attention is like it"
+ },
+ {
+  "start": 1083.36,
+  "duration": 4.44,
+  "text": "it's AI summer, right? We we've got a"
+ },
+ {
+  "start": 1085.28,
+  "duration": 3.88,
+  "text": "bunch of cool IPOs that are coming up."
+ },
+ {
+  "start": 1087.8,
+  "duration": 3.2,
+  "text": "You know, I've I've got a graphic here,"
+ },
+ {
+  "start": 1089.16,
+  "duration": 3.88,
+  "text": "which is actually severely outdated."
+ },
+ {
+  "start": 1091.0,
+  "duration": 4.92,
+  "text": "It's funny. It it it values Anthropic's"
+ },
+ {
+  "start": 1093.04,
+  "duration": 4.04,
+  "text": "IPO as being around 230 billion dollars."
+ },
+ {
+  "start": 1095.92,
+  "duration": 2.68,
+  "text": "And I'm like, have you looked at the"
+ },
+ {
+  "start": 1097.08,
+  "duration": 3.12,
+  "text": "secondary market for their shares"
+ },
+ {
+  "start": 1098.6,
+  "duration": 3.0,
+  "text": "recently? They're selling at like at a"
+ },
+ {
+  "start": 1100.2,
+  "duration": 3.88,
+  "text": "trillion-dollar valuation. People are"
+ },
+ {
+  "start": 1101.6,
+  "duration": 4.16,
+  "text": "literally leasing their homes out to be"
+ },
+ {
+  "start": 1104.08,
+  "duration": 3.16,
+  "text": "able to like fund like a purchase of"
+ },
+ {
+  "start": 1105.76,
+  "duration": 3.56,
+  "text": "Anthropic secondary shares. It's pretty"
+ },
+ {
+  "start": 1107.24,
+  "duration": 4.0,
+  "text": "crazy out there. But the point being is,"
+ },
+ {
+  "start": 1109.32,
+  "duration": 3.48,
+  "text": "you've got SpaceX. You've got OpenAI."
+ },
+ {
+  "start": 1111.24,
+  "duration": 3.2,
+  "text": "You've got ByteDance from China. You've"
+ },
+ {
+  "start": 1112.8,
+  "duration": 5.2,
+  "text": "got Anthropic that are all planning to"
+ },
+ {
+  "start": 1114.44,
+  "duration": 5.16,
+  "text": "IPO this year. There is a lot of money"
+ },
+ {
+  "start": 1118.0,
+  "duration": 3.36,
+  "text": "that's going to be entering the market."
+ },
+ {
+  "start": 1119.6,
+  "duration": 3.44,
+  "text": "Some of it will be net new coming in"
+ },
+ {
+  "start": 1121.36,
+  "duration": 3.0,
+  "text": "from retail, coming in from funds that"
+ },
+ {
+  "start": 1123.04,
+  "duration": 3.24,
+  "text": "don't typically invest in these things."
+ },
+ {
+  "start": 1124.36,
+  "duration": 4.24,
+  "text": "But a lot of it is going to come from"
+ },
+ {
+  "start": 1126.28,
+  "duration": 4.68,
+  "text": "alternative types of companies. Now,"
+ },
+ {
+  "start": 1128.6,
+  "duration": 3.48,
+  "text": "we've seen signals of where this is"
+ },
+ {
+  "start": 1130.96,
+  "duration": 2.96,
+  "text": "going to come from. Whenever, for"
+ },
+ {
+  "start": 1132.08,
+  "duration": 4.72,
+  "text": "example, whenever Anthropic announces a"
+ },
+ {
+  "start": 1133.92,
+  "duration": 4.96,
+  "text": "new product or feature that replaces a"
+ },
+ {
+  "start": 1136.8,
+  "duration": 4.6,
+  "text": "certain segment or industrial sector,"
+ },
+ {
+  "start": 1138.88,
+  "duration": 5.04,
+  "text": "you see the top market cap stocks of"
+ },
+ {
+  "start": 1141.4,
+  "duration": 4.12,
+  "text": "those sectors dump as they've tweeted"
+ },
+ {
+  "start": 1143.92,
+  "duration": 3.64,
+  "text": "the announcement out, right? So, it"
+ },
+ {
+  "start": 1145.52,
+  "duration": 3.6,
+  "text": "might be like SaaS companies are cooked"
+ },
+ {
+  "start": 1147.56,
+  "duration": 3.08,
+  "text": "or whatever that might be, but it it'll"
+ },
+ {
+  "start": 1149.12,
+  "duration": 2.84,
+  "text": "be interesting to see the the dynamics"
+ },
+ {
+  "start": 1150.64,
+  "duration": 3.16,
+  "text": "because I think there'll be a lot of"
+ },
+ {
+  "start": 1151.96,
+  "duration": 3.92,
+  "text": "money sloshing around into these big"
+ },
+ {
+  "start": 1153.8,
+  "duration": 3.96,
+  "text": "ideas. And then the major question that"
+ },
+ {
+  "start": 1155.88,
+  "duration": 3.76,
+  "text": "skeptics have is they don't think"
+ },
+ {
+  "start": 1157.76,
+  "duration": 3.8,
+  "text": "there's enough money and this might be,"
+ },
+ {
+  "start": 1159.64,
+  "duration": 4.24,
+  "text": "you know, the popping of the bubble"
+ },
+ {
+  "start": 1161.56,
+  "duration": 4.12,
+  "text": "metaphorically at all financially. We"
+ },
+ {
+  "start": 1163.88,
+  "duration": 3.44,
+  "text": "might see a bunch of these like crash"
+ },
+ {
+  "start": 1165.68,
+  "duration": 3.4,
+  "text": "after the liquidity event. That's more"
+ },
+ {
+  "start": 1167.32,
+  "duration": 3.44,
+  "text": "of the bad case, but I'm I'm choosing to"
+ },
+ {
+  "start": 1169.08,
+  "duration": 4.36,
+  "text": "remain bullish on this because I think"
+ },
+ {
+  "start": 1170.76,
+  "duration": 4.2,
+  "text": "the demand is pretty insatiable, right?"
+ },
+ {
+  "start": 1173.44,
+  "duration": 3.52,
+  "text": "Today OpenAI"
+ },
+ {
+  "start": 1174.96,
+  "duration": 3.92,
+  "text": "announced like a huge partnership with"
+ },
+ {
+  "start": 1176.96,
+  "duration": 3.88,
+  "text": "enterprise for deployed engineers."
+ },
+ {
+  "start": 1178.88,
+  "duration": 3.84,
+  "text": "Anthropic did the same thing 5 days ago."
+ },
+ {
+  "start": 1180.84,
+  "duration": 4.36,
+  "text": "So they're generating highest revenues"
+ },
+ {
+  "start": 1182.72,
+  "duration": 4.72,
+  "text": "like Anthropic hit 45 billion ARR."
+ },
+ {
+  "start": 1185.2,
+  "duration": 3.76,
+  "text": "They're aiming to hit 100 by the end of"
+ },
+ {
+  "start": 1187.44,
+  "duration": 3.44,
+  "text": "the year. This These aren't made up"
+ },
+ {
+  "start": 1188.96,
+  "duration": 2.4,
+  "text": "numbers. So, you know, I'm excited about"
+ },
+ {
+  "start": 1190.88,
+  "duration": 2.12,
+  "text": "it."
+ },
+ {
+  "start": 1191.36,
+  "duration": 3.48,
+  "text": ">> Unbelievable businesses. And yeah, I"
+ },
+ {
+  "start": 1193.0,
+  "duration": 3.88,
+  "text": "think to your point there may be some"
+ },
+ {
+  "start": 1194.84,
+  "duration": 3.64,
+  "text": "liquidity issues as we get to IPO number"
+ },
+ {
+  "start": 1196.88,
+  "duration": 3.72,
+  "text": "four, five, and six. This is the"
+ },
+ {
+  "start": 1198.48,
+  "duration": 4.16,
+  "text": "smallest of all among the smallest of"
+ },
+ {
+  "start": 1200.6,
+  "duration": 3.92,
+  "text": "all of them that's happening. So I'm not"
+ },
+ {
+  "start": 1202.64,
+  "duration": 3.48,
+  "text": "exactly concerned about that yet, but"
+ },
+ {
+  "start": 1204.52,
+  "duration": 2.96,
+  "text": "it's going to be a crazy year and this"
+ },
+ {
+  "start": 1206.12,
+  "duration": 3.44,
+  "text": "will certainly set some sort of a"
+ },
+ {
+  "start": 1207.48,
+  "duration": 2.92,
+  "text": "precedent for how the market considers"
+ },
+ {
+  "start": 1209.56,
+  "duration": 2.12,
+  "text": "IPOs."
+ },
+ {
+  "start": 1210.4,
+  "duration": 2.04,
+  "text": ">> Are you buying some of this tomorrow? I"
+ },
+ {
+  "start": 1211.68,
+  "duration": 3.12,
+  "text": "have to ask you."
+ },
+ {
+  "start": 1212.44,
+  "duration": 4.08,
+  "text": ">> You know what? I think it'll depend on"
+ },
+ {
+  "start": 1214.8,
+  "duration": 3.44,
+  "text": "how it trades. I probably won't buy it"
+ },
+ {
+  "start": 1216.52,
+  "duration": 3.44,
+  "text": "at the open. Maybe wait a little bit."
+ },
+ {
+  "start": 1218.24,
+  "duration": 4.2,
+  "text": ">> You're going to wait for that 30 to 80%"
+ },
+ {
+  "start": 1219.96,
+  "duration": 2.48,
+  "text": "premium."
+ },
+ {
+  "start": 1222.6,
+  "duration": 3.4,
+  "text": ">> I think the answer is yes. Like I feel"
+ },
+ {
+  "start": 1224.28,
+  "duration": 3.72,
+  "text": "like I should I should participate at"
+ },
+ {
+  "start": 1226.0,
+  "duration": 3.88,
+  "text": "least in a small amount in an IPO like"
+ },
+ {
+  "start": 1228.0,
+  "duration": 3.32,
+  "text": "this because even if it is overpriced in"
+ },
+ {
+  "start": 1229.88,
+  "duration": 3.88,
+  "text": "the short term, it'll reprice itself"
+ },
+ {
+  "start": 1231.32,
+  "duration": 4.36,
+  "text": "over the next few weeks and I feel like"
+ },
+ {
+  "start": 1233.76,
+  "duration": 3.4,
+  "text": "6 months from now this company will"
+ },
+ {
+  "start": 1235.68,
+  "duration": 3.44,
+  "text": "produce better products than it does"
+ },
+ {
+  "start": 1237.16,
+  "duration": 3.84,
+  "text": "today and the same will also be true 12"
+ },
+ {
+  "start": 1239.12,
+  "duration": 3.52,
+  "text": "months from now. So I'm not much of a"
+ },
+ {
+  "start": 1241.0,
+  "duration": 3.16,
+  "text": "trader. I'm more of an investor. This is"
+ },
+ {
+  "start": 1242.64,
+  "duration": 3.12,
+  "text": "a compelling investment and I could also"
+ },
+ {
+  "start": 1244.16,
+  "duration": 3.24,
+  "text": "see a world in which it does get"
+ },
+ {
+  "start": 1245.76,
+  "duration": 3.36,
+  "text": "acquired or a majority of it does wind"
+ },
+ {
+  "start": 1247.4,
+  "duration": 3.04,
+  "text": "up getting bought out by another"
+ },
+ {
+  "start": 1249.12,
+  "duration": 3.4,
+  "text": "company. It's just incredibly important"
+ },
+ {
+  "start": 1250.44,
+  "duration": 3.68,
+  "text": "infrastructure. It seems valuable. We"
+ },
+ {
+  "start": 1252.52,
+  "duration": 2.68,
+  "text": "saw what happened with Grok. We might"
+ },
+ {
+  "start": 1254.12,
+  "duration": 2.84,
+  "text": "have an opportunity to actually"
+ },
+ {
+  "start": 1255.2,
+  "duration": 2.92,
+  "text": "participate in it again with Cerebras."
+ },
+ {
+  "start": 1256.96,
+  "duration": 2.72,
+  "text": "I'm feeling bullish. I'm feeling like I"
+ },
+ {
+  "start": 1258.12,
+  "duration": 2.6,
+  "text": "want to get I want to get in the mix. I"
+ },
+ {
+  "start": 1259.68,
+  "duration": 1.84,
+  "text": "think I want to get involved a little"
+ },
+ {
+  "start": 1260.72,
+  "duration": 3.28,
+  "text": "bit."
+ },
+ {
+  "start": 1261.52,
+  "duration": 5.52,
+  "text": ">> Same. I'm I'm I'm Hey, I'm it's I'm down"
+ },
+ {
+  "start": 1264.0,
+  "duration": 4.0,
+  "text": "to buy Nvidia Uh, at under a 10 billion"
+ },
+ {
+  "start": 1267.04,
+  "duration": 1.8,
+  "text": "dollar"
+ },
+ {
+  "start": 1268.0,
+  "duration": 3.32,
+  "text": "you know,"
+ },
+ {
+  "start": 1268.84,
+  "duration": 4.24,
+  "text": "if it even achieves whatever 10% of"
+ },
+ {
+  "start": 1271.32,
+  "duration": 3.4,
+  "text": "Nvidia's market cap, you know, that"
+ },
+ {
+  "start": 1273.08,
+  "duration": 2.72,
+  "text": "would be a win. So, yeah, I'm excited to"
+ },
+ {
+  "start": 1274.72,
+  "duration": 2.68,
+  "text": "see how this plays out."
+ },
+ {
+  "start": 1275.8,
+  "duration": 3.16,
+  "text": ">> Yeah, assuming that thesis holds up"
+ },
+ {
+  "start": 1277.4,
+  "duration": 2.6,
+  "text": "where we continue to need tokens and"
+ },
+ {
+  "start": 1278.96,
+  "duration": 3.52,
+  "text": "those tokens are able to generate a"
+ },
+ {
+  "start": 1280.0,
+  "duration": 3.76,
+  "text": "profit, the people who can distribute"
+ },
+ {
+  "start": 1282.48,
+  "duration": 3.0,
+  "text": "and produce those tokens faster than"
+ },
+ {
+  "start": 1283.76,
+  "duration": 3.8,
+  "text": "everyone else will win. And I think that"
+ },
+ {
+  "start": 1285.48,
+  "duration": 4.08,
+  "text": "is that is a valid enough thesis to have"
+ },
+ {
+  "start": 1287.56,
+  "duration": 4.08,
+  "text": "me convinced. But, to the listener, to"
+ },
+ {
+  "start": 1289.56,
+  "duration": 3.4,
+  "text": "everyone out there who has just watched"
+ },
+ {
+  "start": 1291.64,
+  "duration": 3.12,
+  "text": "20 minutes of this episode, do you"
+ },
+ {
+  "start": 1292.96,
+  "duration": 3.04,
+  "text": "agree? Are you participating in Three"
+ },
+ {
+  "start": 1294.76,
+  "duration": 2.96,
+  "text": "Arrows? Is this overpriced? Is it"
+ },
+ {
+  "start": 1296.0,
+  "duration": 3.64,
+  "text": "underpriced? Is it stupid? Should we"
+ },
+ {
+  "start": 1297.72,
+  "duration": 2.8,
+  "text": "even be investing or considering? Let us"
+ },
+ {
+  "start": 1299.64,
+  "duration": 2.44,
+  "text": "know in the comments down below. If you"
+ },
+ {
+  "start": 1300.52,
+  "duration": 3.0,
+  "text": "enjoyed this video, please don't forget"
+ },
+ {
+  "start": 1302.08,
+  "duration": 2.68,
+  "text": "to share with your friends. Egor, any"
+ },
+ {
+  "start": 1303.52,
+  "duration": 3.2,
+  "text": "final parting thoughts?"
+ },
+ {
+  "start": 1304.76,
+  "duration": 3.4,
+  "text": ">> I'm actually curious whether the"
+ },
+ {
+  "start": 1306.72,
+  "duration": 3.36,
+  "text": "listeners of the show enjoyed this"
+ },
+ {
+  "start": 1308.16,
+  "duration": 3.32,
+  "text": "episode. We do various different types"
+ },
+ {
+  "start": 1310.08,
+  "duration": 4.56,
+  "text": "of investment ones. The ones that we did"
+ },
+ {
+  "start": 1311.48,
+  "duration": 4.52,
+  "text": "last week on the AI in first stack got"
+ },
+ {
+  "start": 1314.64,
+  "duration": 2.88,
+  "text": "so much attention and we're going to do"
+ },
+ {
+  "start": 1316.0,
+  "duration": 2.88,
+  "text": "a follow-up episode on that. Just we"
+ },
+ {
+  "start": 1317.52,
+  "duration": 3.0,
+  "text": "heard we read all your comments, we're"
+ },
+ {
+  "start": 1318.88,
+  "duration": 2.76,
+  "text": "going to do it. But, on something like"
+ },
+ {
+  "start": 1320.52,
+  "duration": 2.2,
+  "text": "this, like is this something that's"
+ },
+ {
+  "start": 1321.64,
+  "duration": 3.04,
+  "text": "interesting? Do you want to hear about"
+ },
+ {
+  "start": 1322.72,
+  "duration": 3.64,
+  "text": "upcoming IPOs? I'm curious to hear from"
+ },
+ {
+  "start": 1324.68,
+  "duration": 4.32,
+  "text": "you guys. But, aside from that, I think"
+ },
+ {
+  "start": 1326.36,
+  "duration": 2.64,
+  "text": "we're all good."
+ }
+]

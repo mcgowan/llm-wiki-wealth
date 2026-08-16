@@ -1,0 +1,1992 @@
+[
+ {
+  "start": 0.08,
+  "duration": 4.96,
+  "text": "Okay, ladies and gentlemen, I have a big"
+ },
+ {
+  "start": 2.08,
+  "duration": 5.44,
+  "text": "show for you today. Firstly, a"
+ },
+ {
+  "start": 5.04,
+  "duration": 4.4,
+  "text": "discussion on open AI and how much more"
+ },
+ {
+  "start": 7.52,
+  "duration": 5.36,
+  "text": "money the company could potentially"
+ },
+ {
+  "start": 9.44,
+  "duration": 5.44,
+  "text": "make. Then in clip two, we see how AI is"
+ },
+ {
+  "start": 12.88,
+  "duration": 4.159,
+  "text": "moving from something you can chat with"
+ },
+ {
+  "start": 14.88,
+  "duration": 4.8,
+  "text": "to something you can actually build"
+ },
+ {
+  "start": 17.039,
+  "duration": 5.601,
+  "text": "with. And then finally, my favorite clip"
+ },
+ {
+  "start": 19.68,
+  "duration": 6.56,
+  "text": "of the three is Tom Lee and his top"
+ },
+ {
+  "start": 22.64,
+  "duration": 5.92,
+  "text": "picks for 2026. Firstly, on OpenAI,"
+ },
+ {
+  "start": 26.24,
+  "duration": 4.64,
+  "text": "their API business is becoming more"
+ },
+ {
+  "start": 28.56,
+  "duration": 3.839,
+  "text": "valuable than chat GBT itself, believe"
+ },
+ {
+  "start": 30.88,
+  "duration": 3.839,
+  "text": "it or not, and they're now trying to"
+ },
+ {
+  "start": 32.399,
+  "duration": 5.201,
+  "text": "figure out how to capture a share of the"
+ },
+ {
+  "start": 34.719,
+  "duration": 5.52,
+  "text": "economic value their models help create."
+ },
+ {
+  "start": 37.6,
+  "duration": 5.04,
+  "text": ">> As this AI race now shifts beyond chat"
+ },
+ {
+  "start": 40.239,
+  "duration": 4.801,
+  "text": "bots, our dear DBosa explains in today's"
+ },
+ {
+  "start": 42.64,
+  "duration": 4.32,
+  "text": "tech. Morning D."
+ },
+ {
+  "start": 45.04,
+  "duration": 3.44,
+  "text": ">> Hey, good morning Carl. So, Alman's not"
+ },
+ {
+  "start": 46.96,
+  "duration": 3.119,
+  "text": "the only one talking about this."
+ },
+ {
+  "start": 48.48,
+  "duration": 3.04,
+  "text": "Google's Gemini has also been growing"
+ },
+ {
+  "start": 50.079,
+  "duration": 4.48,
+  "text": "this metric and you're going to start"
+ },
+ {
+  "start": 51.52,
+  "duration": 5.039,
+  "text": "hearing a lot more about it. So the"
+ },
+ {
+  "start": 54.559,
+  "duration": 4.081,
+  "text": "metric is API usage. How often the model"
+ },
+ {
+  "start": 56.559,
+  "duration": 4.081,
+  "text": "is being used by enterprise and by"
+ },
+ {
+  "start": 58.64,
+  "duration": 4.16,
+  "text": "developers who are using open AI"
+ },
+ {
+  "start": 60.64,
+  "duration": 4.799,
+  "text": "technology to run their own products. So"
+ },
+ {
+  "start": 62.8,
+  "duration": 5.12,
+  "text": "instead of human typing in a prompt, the"
+ },
+ {
+  "start": 65.439,
+  "duration": 4.641,
+  "text": "software talks directly to the API. One"
+ },
+ {
+  "start": 67.92,
+  "duration": 4.559,
+  "text": "system sends a request. The AI sends"
+ },
+ {
+  "start": 70.08,
+  "duration": 5.039,
+  "text": "back an answer. When a company uses an"
+ },
+ {
+  "start": 72.479,
+  "duration": 5.201,
+  "text": "API, the model that could be chat GPT or"
+ },
+ {
+  "start": 75.119,
+  "duration": 4.64,
+  "text": "Gemini or Claude, it's running inside."
+ },
+ {
+  "start": 77.68,
+  "duration": 4.24,
+  "text": "It could be inside enterprise software,"
+ },
+ {
+  "start": 79.759,
+  "duration": 4.161,
+  "text": "drug discovery tools, scientific"
+ },
+ {
+  "start": 81.92,
+  "duration": 3.68,
+  "text": "simulations. It's essentially the back"
+ },
+ {
+  "start": 83.92,
+  "duration": 3.68,
+  "text": "end where AI could really drive"
+ },
+ {
+  "start": 85.6,
+  "duration": 4.72,
+  "text": "breakthroughs. It's also one that could"
+ },
+ {
+  "start": 87.6,
+  "duration": 5.76,
+  "text": "be a whole lot more lucrative for OpenAI"
+ },
+ {
+  "start": 90.32,
+  "duration": 5.759,
+  "text": "and transformative for the industry as a"
+ },
+ {
+  "start": 93.36,
+  "duration": 5.04,
+  "text": "whole. Then came the controversial part"
+ },
+ {
+  "start": 96.079,
+  "duration": 5.281,
+  "text": "though, as is often the case with OpenAI"
+ },
+ {
+  "start": 98.4,
+  "duration": 5.6,
+  "text": "CFO Sarah Frier. She suggested that she"
+ },
+ {
+  "start": 101.36,
+  "duration": 4.799,
+  "text": "sees a new opportunity in APIs and that"
+ },
+ {
+  "start": 104.0,
+  "duration": 5.52,
+  "text": "is a value exchange model. In other"
+ },
+ {
+  "start": 106.159,
+  "duration": 6.24,
+  "text": "words, OpenAI could take a cut of its"
+ },
+ {
+  "start": 109.52,
+  "duration": 4.559,
+  "text": "customers AI aided discoveries. Now,"
+ },
+ {
+  "start": 112.399,
+  "duration": 4.161,
+  "text": "some of the immediate feedback pointed"
+ },
+ {
+  "start": 114.079,
+  "duration": 4.881,
+  "text": "to the irony of OpenAI scraping vast"
+ },
+ {
+  "start": 116.56,
+  "duration": 4.159,
+  "text": "amounts of copyrighted data to train its"
+ },
+ {
+  "start": 118.96,
+  "duration": 4.72,
+  "text": "models and then turning around and"
+ },
+ {
+  "start": 120.719,
+  "duration": 5.04,
+  "text": "asking for a share of the value created"
+ },
+ {
+  "start": 123.68,
+  "duration": 4.0,
+  "text": "on top of that intelligence. But another"
+ },
+ {
+  "start": 125.759,
+  "duration": 4.241,
+  "text": "way of looking at it is that this is"
+ },
+ {
+  "start": 127.68,
+  "duration": 4.8,
+  "text": "exactly how Frontier Technology gets"
+ },
+ {
+  "start": 130.0,
+  "duration": 3.92,
+  "text": "funded at scale. That is by tying the"
+ },
+ {
+  "start": 132.48,
+  "duration": 4.08,
+  "text": "economics of the model to the"
+ },
+ {
+  "start": 133.92,
+  "duration": 4.48,
+  "text": "breakthroughs that it helps to unlock."
+ },
+ {
+  "start": 136.56,
+  "duration": 3.84,
+  "text": "Now, this all raises a bigger question"
+ },
+ {
+  "start": 138.4,
+  "duration": 4.24,
+  "text": "guys about AI economics. Who owns the"
+ },
+ {
+  "start": 140.4,
+  "duration": 4.16,
+  "text": "inputs? who gets paid for the outcomes,"
+ },
+ {
+  "start": 142.64,
+  "duration": 4.0,
+  "text": "not to mention the mechanics of actually"
+ },
+ {
+  "start": 144.56,
+  "duration": 3.2,
+  "text": "executing this kind of a model. Seen"
+ },
+ {
+  "start": 146.64,
+  "duration": 2.4,
+  "text": "together though, and here's maybe the"
+ },
+ {
+  "start": 147.76,
+  "duration": 4.16,
+  "text": "big takeaway at the moment because this"
+ },
+ {
+  "start": 149.04,
+  "duration": 5.12,
+  "text": "is still far away. You had ads earlier"
+ },
+ {
+  "start": 151.92,
+  "duration": 3.76,
+  "text": "this week. Now you have Frier floating"
+ },
+ {
+  "start": 154.16,
+  "duration": 3.439,
+  "text": "another kind of business model. It"
+ },
+ {
+  "start": 155.68,
+  "duration": 3.919,
+  "text": "really shows the pressure that is on"
+ },
+ {
+  "start": 157.599,
+  "duration": 4.72,
+  "text": "OpenAI to find revenue models that are"
+ },
+ {
+  "start": 159.599,
+  "duration": 4.081,
+  "text": "big enough to support its commitments,"
+ },
+ {
+  "start": 162.319,
+  "duration": 3.761,
+  "text": "more than a trillion dollars of"
+ },
+ {
+  "start": 163.68,
+  "duration": 4.08,
+  "text": "commitments that are already locked in."
+ },
+ {
+  "start": 166.08,
+  "duration": 3.28,
+  "text": "So you see a ramp up and sort of these"
+ },
+ {
+  "start": 167.76,
+  "duration": 2.96,
+  "text": "ideas and how to just create more money"
+ },
+ {
+  "start": 169.36,
+  "duration": 2.08,
+  "text": "and pay for everything it wants to"
+ },
+ {
+  "start": 170.72,
+  "duration": 3.12,
+  "text": "achieve"
+ },
+ {
+  "start": 171.44,
+  "duration": 3.84,
+  "text": ">> on a micro level."
+ },
+ {
+  "start": 173.84,
+  "duration": 5.2,
+  "text": "Then what happens [clears throat] like"
+ },
+ {
+  "start": 175.28,
+  "duration": 5.52,
+  "text": "for instance I asked my AI a question"
+ },
+ {
+  "start": 179.04,
+  "duration": 4.362,
+  "text": ">> and it used an article that I had"
+ },
+ {
+  "start": 180.8,
+  "duration": 4.32,
+  "text": "written for cnbc.com as the answer."
+ },
+ {
+  "start": 183.402,
+  "duration": 2.917,
+  "text": "[laughter] So what you know like who"
+ },
+ {
+  "start": 185.12,
+  "duration": 2.64,
+  "text": "should get a piece of that?"
+ },
+ {
+  "start": 186.319,
+  "duration": 3.761,
+  "text": ">> That's exactly"
+ },
+ {
+  "start": 187.76,
+  "duration": 5.04,
+  "text": ">> the irony. Well, that's that's what many"
+ },
+ {
+  "start": 190.08,
+  "duration": 4.64,
+  "text": "are pointing out, right? Is that OpenAI"
+ },
+ {
+  "start": 192.8,
+  "duration": 3.04,
+  "text": "basically scraped the web, all of the"
+ },
+ {
+  "start": 194.72,
+  "duration": 2.96,
+  "text": "articles, everything that was"
+ },
+ {
+  "start": 195.84,
+  "duration": 4.08,
+  "text": "copyrighted, vast amounts of this kind"
+ },
+ {
+  "start": 197.68,
+  "duration": 4.479,
+  "text": "of copyrighted data to build the model,"
+ },
+ {
+  "start": 199.92,
+  "duration": 4.56,
+  "text": "and now it wants to charge people using"
+ },
+ {
+  "start": 202.159,
+  "duration": 3.841,
+  "text": "its model. So, Contessa, you hit the"
+ },
+ {
+  "start": 204.48,
+  "duration": 4.72,
+  "text": "irony exactly. That's why people are"
+ },
+ {
+  "start": 206.0,
+  "duration": 5.12,
+  "text": "kind of upset about the entire idea. Um,"
+ },
+ {
+  "start": 209.2,
+  "duration": 4.959,
+  "text": "but I guess the thinking is like what's"
+ },
+ {
+  "start": 211.12,
+  "duration": 5.28,
+  "text": "done is done. Where do we go next? If"
+ },
+ {
+  "start": 214.159,
+  "duration": 4.561,
+  "text": ">> open AI models can enable these huge"
+ },
+ {
+  "start": 216.4,
+  "duration": 4.16,
+  "text": "scientific discoveries, that's great and"
+ },
+ {
+  "start": 218.72,
+  "duration": 3.92,
+  "text": "maybe they deserve more of a cut, but"
+ },
+ {
+  "start": 220.56,
+  "duration": 3.84,
+  "text": "you know, you're not you're not wrong."
+ },
+ {
+  "start": 222.64,
+  "duration": 5.28,
+  "text": ">> So, I think this point was really"
+ },
+ {
+  "start": 224.4,
+  "duration": 5.199,
+  "text": "important about API usage being a key"
+ },
+ {
+  "start": 227.92,
+  "duration": 4.48,
+  "text": "metric. When most people think about"
+ },
+ {
+  "start": 229.599,
+  "duration": 4.72,
+  "text": "open AI, they think about chat GPT,"
+ },
+ {
+  "start": 232.4,
+  "duration": 4.16,
+  "text": "which is the standard typing in prompts"
+ },
+ {
+  "start": 234.319,
+  "duration": 3.84,
+  "text": "and getting answers on the UI we are all"
+ },
+ {
+  "start": 236.56,
+  "duration": 3.039,
+  "text": "familiar with. But the real money or"
+ },
+ {
+  "start": 238.159,
+  "duration": 3.041,
+  "text": "potentially the real money and the real"
+ },
+ {
+  "start": 239.599,
+  "duration": 3.441,
+  "text": "transformational stuff is what's"
+ },
+ {
+  "start": 241.2,
+  "duration": 4.72,
+  "text": "happening in the back end where other"
+ },
+ {
+  "start": 243.04,
+  "duration": 4.96,
+  "text": "software is talking directly to OpenAI's"
+ },
+ {
+  "start": 245.92,
+  "duration": 4.239,
+  "text": "models. For example, drug discovery"
+ },
+ {
+  "start": 248.0,
+  "duration": 4.799,
+  "text": "tools, scientific simulators, and"
+ },
+ {
+  "start": 250.159,
+  "duration": 4.481,
+  "text": "enterprise applications. All of this is"
+ },
+ {
+  "start": 252.799,
+  "duration": 3.68,
+  "text": "running through the API. And the"
+ },
+ {
+  "start": 254.64,
+  "duration": 3.599,
+  "text": "economics are completely different."
+ },
+ {
+  "start": 256.479,
+  "duration": 4.0,
+  "text": "Instead of one person asking one"
+ },
+ {
+  "start": 258.239,
+  "duration": 4.561,
+  "text": "question, you've got automated systems"
+ },
+ {
+  "start": 260.479,
+  "duration": 4.081,
+  "text": "making thousands of requests per second."
+ },
+ {
+  "start": 262.8,
+  "duration": 4.0,
+  "text": "And that's where the revenue really"
+ },
+ {
+  "start": 264.56,
+  "duration": 5.359,
+  "text": "scales. And also this idea was dropped"
+ },
+ {
+  "start": 266.8,
+  "duration": 5.28,
+  "text": "of a value exchange model. Essentially,"
+ },
+ {
+  "start": 269.919,
+  "duration": 4.481,
+  "text": "Open AI wanting a cut of whatever"
+ },
+ {
+  "start": 272.08,
+  "duration": 4.64,
+  "text": "breakthroughs that AI helps create."
+ },
+ {
+  "start": 274.4,
+  "duration": 5.359,
+  "text": "Think about what that means. If Eli Liy"
+ },
+ {
+  "start": 276.72,
+  "duration": 5.039,
+  "text": "uses Open AI's API to help discover a"
+ },
+ {
+  "start": 279.759,
+  "duration": 4.481,
+  "text": "new drug, Open AAI might want a"
+ },
+ {
+  "start": 281.759,
+  "duration": 4.961,
+  "text": "percentage of the upside. It's basically"
+ },
+ {
+  "start": 284.24,
+  "duration": 5.04,
+  "text": "the pharmaceutical royalty model applied"
+ },
+ {
+  "start": 286.72,
+  "duration": 4.8,
+  "text": "to AI. You provided the brain that made"
+ },
+ {
+  "start": 289.28,
+  "duration": 4.16,
+  "text": "the discovery possible. So you use a"
+ },
+ {
+  "start": 291.52,
+  "duration": 3.76,
+  "text": "slice of that outcome that could"
+ },
+ {
+  "start": 293.44,
+  "duration": 4.72,
+  "text": "potentially be a way more lucrative"
+ },
+ {
+  "start": 295.28,
+  "duration": 6.0,
+  "text": "business than just charging per API call"
+ },
+ {
+  "start": 298.16,
+  "duration": 5.12,
+  "text": "if OpenAI can pull it off, which we'll"
+ },
+ {
+  "start": 301.28,
+  "duration": 4.08,
+  "text": "see. There is a certain level of irony"
+ },
+ {
+  "start": 303.28,
+  "duration": 4.32,
+  "text": "here though, and it's a pretty big one."
+ },
+ {
+  "start": 305.36,
+  "duration": 4.559,
+  "text": "Open AAI built these models by scraping"
+ },
+ {
+  "start": 307.6,
+  "duration": 4.56,
+  "text": "the entire internet, articles, research"
+ },
+ {
+  "start": 309.919,
+  "duration": 5.12,
+  "text": "papers, books, basically everything that"
+ },
+ {
+  "start": 312.16,
+  "duration": 4.4,
+  "text": "was ever written online. They didn't ask"
+ },
+ {
+  "start": 315.039,
+  "duration": 3.201,
+  "text": "for permission. They didn't pay for"
+ },
+ {
+  "start": 316.56,
+  "duration": 3.199,
+  "text": "almost all of it. and are they want to"
+ },
+ {
+  "start": 318.24,
+  "duration": 3.76,
+  "text": "charge other people for the value"
+ },
+ {
+  "start": 319.759,
+  "duration": 3.921,
+  "text": "created on top of that intelligence? The"
+ },
+ {
+  "start": 322.0,
+  "duration": 4.88,
+  "text": "journalist literally asks about her own"
+ },
+ {
+  "start": 323.68,
+  "duration": 5.12,
+  "text": "CNBC article being used as an answer."
+ },
+ {
+  "start": 326.88,
+  "duration": 4.0,
+  "text": "Where's her cup? It's a fair question"
+ },
+ {
+  "start": 328.8,
+  "duration": 4.16,
+  "text": "that doesn't have a great answer to it"
+ },
+ {
+  "start": 330.88,
+  "duration": 3.52,
+  "text": "for Open AI, but still there's another"
+ },
+ {
+  "start": 332.96,
+  "duration": 4.64,
+  "text": "way of looking at this. Building"
+ },
+ {
+  "start": 334.4,
+  "duration": 5.44,
+  "text": "Frontier AI is insanely expensive. Open"
+ },
+ {
+  "start": 337.6,
+  "duration": 4.24,
+  "text": "AAI has over a trillion dollars in"
+ },
+ {
+  "start": 339.84,
+  "duration": 3.76,
+  "text": "commitment already locked in. They're"
+ },
+ {
+  "start": 341.84,
+  "duration": 4.0,
+  "text": "burning through cash, buying data"
+ },
+ {
+  "start": 343.6,
+  "duration": 4.08,
+  "text": "centers, hiring talent, buying compute."
+ },
+ {
+  "start": 345.84,
+  "duration": 3.6,
+  "text": "The subscription model for chatb"
+ },
+ {
+  "start": 347.68,
+  "duration": 3.519,
+  "text": "probably isn't enough to sustain that."
+ },
+ {
+  "start": 349.44,
+  "duration": 4.16,
+  "text": "You're seeing the idea of ads floated"
+ },
+ {
+  "start": 351.199,
+  "duration": 4.56,
+  "text": "one day, value exchange models the next."
+ },
+ {
+  "start": 353.6,
+  "duration": 4.48,
+  "text": "That tells you how much pressure openai"
+ },
+ {
+  "start": 355.759,
+  "duration": 4.241,
+  "text": "is under to find revenue streams big"
+ },
+ {
+  "start": 358.08,
+  "duration": 4.48,
+  "text": "enough to match their ambition. The"
+ },
+ {
+  "start": 360.0,
+  "duration": 4.72,
+  "text": "desperate creativity around monetization"
+ },
+ {
+  "start": 362.56,
+  "duration": 4.079,
+  "text": "is kind of the point here. If you want"
+ },
+ {
+  "start": 364.72,
+  "duration": 4.16,
+  "text": "to go from AI is confusing, the"
+ },
+ {
+  "start": 366.639,
+  "duration": 4.321,
+  "text": "desperate creativity around monetization"
+ },
+ {
+  "start": 368.88,
+  "duration": 4.0,
+  "text": "is kind of the point here. Quick plug."
+ },
+ {
+  "start": 370.96,
+  "duration": 4.56,
+  "text": "If you're enjoying all this AI talk and"
+ },
+ {
+  "start": 372.88,
+  "duration": 4.56,
+  "text": "you want to go from AI is confusing to"
+ },
+ {
+  "start": 375.52,
+  "duration": 3.92,
+  "text": "feeling confident using and understand"
+ },
+ {
+  "start": 377.44,
+  "duration": 4.319,
+  "text": "it, I built a course that is built for"
+ },
+ {
+  "start": 379.44,
+  "duration": 4.479,
+  "text": "you. It breaks down the essentials and"
+ },
+ {
+  "start": 381.759,
+  "duration": 4.481,
+  "text": "covers things like compute, hardware,"
+ },
+ {
+  "start": 383.919,
+  "duration": 3.84,
+  "text": "and how AI actually works in the real"
+ },
+ {
+  "start": 386.24,
+  "duration": 3.44,
+  "text": "world. If you join today, you get"
+ },
+ {
+  "start": 387.759,
+  "duration": 4.16,
+  "text": "lifetime access, and because the course"
+ },
+ {
+  "start": 389.68,
+  "duration": 4.32,
+  "text": "expands over time, the price will also"
+ },
+ {
+  "start": 391.919,
+  "duration": 4.4,
+  "text": "go up over time. So, now is the best"
+ },
+ {
+  "start": 394.0,
+  "duration": 4.319,
+  "text": "time to join. Back to the video. So,"
+ },
+ {
+  "start": 396.319,
+  "duration": 4.081,
+  "text": "OpenAI is scrambling to find business"
+ },
+ {
+  "start": 398.319,
+  "duration": 3.841,
+  "text": "models that work. But meanwhile,"
+ },
+ {
+  "start": 400.4,
+  "duration": 3.519,
+  "text": "Anthropic is taking a completely"
+ },
+ {
+  "start": 402.16,
+  "duration": 3.36,
+  "text": "different approach. In this next clip,"
+ },
+ {
+  "start": 403.919,
+  "duration": 3.681,
+  "text": "we'll see something that I think"
+ },
+ {
+  "start": 405.52,
+  "duration": 4.48,
+  "text": "actually signals where AI is headed."
+ },
+ {
+  "start": 407.6,
+  "duration": 4.48,
+  "text": "Anthropics Claude is turning AI into a"
+ },
+ {
+  "start": 410.0,
+  "duration": 3.919,
+  "text": "tool that anyone can build with, and the"
+ },
+ {
+  "start": 412.08,
+  "duration": 3.36,
+  "text": "results are kind of mind-blowing."
+ },
+ {
+  "start": 413.919,
+  "duration": 3.28,
+  "text": ">> So, OpenAI is playing catch-up here"
+ },
+ {
+  "start": 415.44,
+  "duration": 3.759,
+  "text": "because it's been win after win for"
+ },
+ {
+  "start": 417.199,
+  "duration": 4.0,
+  "text": "Anthropics Cloud Code over the last few"
+ },
+ {
+  "start": 419.199,
+  "duration": 3.921,
+  "text": "weeks as I've been talking all about it."
+ },
+ {
+  "start": 421.199,
+  "duration": 3.761,
+  "text": "With Co-work, Cloud made it possible to"
+ },
+ {
+  "start": 423.12,
+  "duration": 3.76,
+  "text": "build fully functional apps with just a"
+ },
+ {
+  "start": 424.96,
+  "duration": 3.84,
+  "text": "few prompts. Now with its Excel"
+ },
+ {
+  "start": 426.88,
+  "duration": 3.599,
+  "text": "integration, anyone can do the work of a"
+ },
+ {
+  "start": 428.8,
+  "duration": 3.839,
+  "text": "financial analyst with just a few"
+ },
+ {
+  "start": 430.479,
+  "duration": 3.761,
+  "text": "prompts. Now we all as CNBC anchors and"
+ },
+ {
+  "start": 432.639,
+  "duration": 4.081,
+  "text": "reporters, we pour through sellside"
+ },
+ {
+  "start": 434.24,
+  "duration": 4.399,
+  "text": "notes on the daily. But with Claude and"
+ },
+ {
+  "start": 436.72,
+  "duration": 3.52,
+  "text": "Excel, I could get at exactly the"
+ },
+ {
+  "start": 438.639,
+  "duration": 3.601,
+  "text": "insight that I was looking for. Key"
+ },
+ {
+  "start": 440.24,
+  "duration": 4.32,
+  "text": "assumptions, sensitivities that matter,"
+ },
+ {
+  "start": 442.24,
+  "duration": 4.56,
+  "text": "bull and bear cases, all without digging"
+ },
+ {
+  "start": 444.56,
+  "duration": 4.4,
+  "text": "through 20 or 100 pages of someone"
+ },
+ {
+  "start": 446.8,
+  "duration": 4.72,
+  "text": "else's framework. Now for Alphabet, the"
+ },
+ {
+  "start": 448.96,
+  "duration": 4.639,
+  "text": "question heading into earnings is the AI"
+ },
+ {
+  "start": 451.52,
+  "duration": 4.239,
+  "text": "tax. AI search queries, they cost more"
+ },
+ {
+  "start": 453.599,
+  "duration": 4.16,
+  "text": "to serve than traditional ones. And with"
+ },
+ {
+  "start": 455.759,
+  "duration": 4.241,
+  "text": "AI mode, Google is serving them to a"
+ },
+ {
+  "start": 457.759,
+  "duration": 5.041,
+  "text": "billion plus users. The big question is"
+ },
+ {
+  "start": 460.0,
+  "duration": 4.72,
+  "text": "whether AI search expands or quietly"
+ },
+ {
+  "start": 462.8,
+  "duration": 3.92,
+  "text": "erodess the business. So I asked Claude"
+ },
+ {
+  "start": 464.72,
+  "duration": 3.28,
+  "text": "to build a scenarios tab that you're"
+ },
+ {
+  "start": 466.72,
+  "duration": 3.759,
+  "text": "looking at it right now. It shows the"
+ },
+ {
+  "start": 468.0,
+  "duration": 5.12,
+  "text": "bull bear base cases that I can toggle"
+ },
+ {
+  "start": 470.479,
+  "duration": 4.56,
+  "text": "between by just writing bull or bear in"
+ },
+ {
+  "start": 473.12,
+  "duration": 3.84,
+  "text": "that cell. In less than 10 minutes, I"
+ },
+ {
+  "start": 475.039,
+  "duration": 4.081,
+  "text": "had this this analysis. You can see"
+ },
+ {
+  "start": 476.96,
+  "duration": 4.799,
+  "text": "exactly where AI costs start to pressure"
+ },
+ {
+  "start": 479.12,
+  "duration": 5.12,
+  "text": "margins. How much revenue has to grow to"
+ },
+ {
+  "start": 481.759,
+  "duration": 4.081,
+  "text": "offset it all without touching a single"
+ },
+ {
+  "start": 484.24,
+  "duration": 3.44,
+  "text": "cell to build this. Now, with another"
+ },
+ {
+  "start": 485.84,
+  "duration": 4.0,
+  "text": "prompt, Claude gave me this takeaway"
+ },
+ {
+  "start": 487.68,
+  "duration": 4.32,
+  "text": "showing that the best case versus worst"
+ },
+ {
+  "start": 489.84,
+  "duration": 4.32,
+  "text": "case scenario for Alphabet in this"
+ },
+ {
+  "start": 492.0,
+  "duration": 4.72,
+  "text": "scenario is a nearly 11 billion"
+ },
+ {
+  "start": 494.16,
+  "duration": 5.12,
+  "text": "difference on gross income. Now, guys,"
+ },
+ {
+  "start": 496.72,
+  "duration": 5.28,
+  "text": "this does beg the question, why hasn't"
+ },
+ {
+  "start": 499.28,
+  "duration": 5.759,
+  "text": "Microsoft or Google built this into"
+ },
+ {
+  "start": 502.0,
+  "duration": 4.72,
+  "text": "Excel or Sheets itself? Now legacy tech"
+ },
+ {
+  "start": 505.039,
+  "duration": 4.641,
+  "text": "one reason maybe it's because they're"
+ },
+ {
+  "start": 506.72,
+  "duration": 5.439,
+  "text": "layering AI on top of old foundations"
+ },
+ {
+  "start": 509.68,
+  "duration": 4.799,
+  "text": "the sort of innovator's dilemma whereas"
+ },
+ {
+  "start": 512.159,
+  "duration": 5.76,
+  "text": "anthropic is AI native it's actually"
+ },
+ {
+  "start": 514.479,
+  "duration": 5.521,
+  "text": "rebuilding how these tools get used so"
+ },
+ {
+  "start": 517.919,
+  "duration": 3.761,
+  "text": "it's not just formatting it's not just"
+ },
+ {
+  "start": 520.0,
+  "duration": 3.12,
+  "text": "looking and calculating but it's"
+ },
+ {
+  "start": 521.68,
+  "duration": 3.12,
+  "text": "reasoning with the numbers in the"
+ },
+ {
+  "start": 523.12,
+  "duration": 3.68,
+  "text": "spreadsheet guys I know that this sounds"
+ },
+ {
+  "start": 524.8,
+  "duration": 3.599,
+  "text": "wonky but it does point to a real shift"
+ },
+ {
+  "start": 526.8,
+  "duration": 3.2,
+  "text": "AI is moving from something that most"
+ },
+ {
+  "start": 528.399,
+  "duration": 3.281,
+  "text": "people chat with to something that you"
+ },
+ {
+  "start": 530.0,
+  "duration": 3.6,
+  "text": "can actually build with I mean even"
+ },
+ {
+  "start": 531.68,
+  "duration": 3.44,
+  "text": "without coding or Excel skills I'm"
+ },
+ {
+  "start": 533.6,
+  "duration": 3.6,
+  "text": "creating stuff that used to require a"
+ },
+ {
+  "start": 535.12,
+  "duration": 4.24,
+  "text": "whole team or very specific training."
+ },
+ {
+  "start": 537.2,
+  "duration": 4.639,
+  "text": "So, we'll see what OpenAI unveils today."
+ },
+ {
+  "start": 539.36,
+  "duration": 4.56,
+  "text": "But the race, it is no longer about who"
+ },
+ {
+  "start": 541.839,
+  "duration": 4.161,
+  "text": "has the best chatbot. And that is going"
+ },
+ {
+  "start": 543.92,
+  "duration": 3.919,
+  "text": "to lead to a very, very interesting year"
+ },
+ {
+  "start": 546.0,
+  "duration": 2.48,
+  "text": "ahead in the industry and for us as"
+ },
+ {
+  "start": 547.839,
+  "duration": 3.12,
+  "text": "users."
+ },
+ {
+  "start": 548.48,
+  "duration": 4.64,
+  "text": ">> AI is evolving from something you ask"
+ },
+ {
+  "start": 550.959,
+  "duration": 4.081,
+  "text": "questions to to something that builds"
+ },
+ {
+  "start": 553.12,
+  "duration": 3.6,
+  "text": "for you and whoever wins that race"
+ },
+ {
+  "start": 555.04,
+  "duration": 3.04,
+  "text": "captures a fundamentally different"
+ },
+ {
+  "start": 556.72,
+  "duration": 3.679,
+  "text": "market. So, we've just been walked"
+ },
+ {
+  "start": 558.08,
+  "duration": 4.319,
+  "text": "through this demo where she built a full"
+ },
+ {
+  "start": 560.399,
+  "duration": 3.921,
+  "text": "financial analyst to tour in Excel. bull"
+ },
+ {
+  "start": 562.399,
+  "duration": 4.401,
+  "text": "and best scenarios for Google, otherwise"
+ },
+ {
+  "start": 564.32,
+  "duration": 4.72,
+  "text": "known as Alphabet. Sensitivity analysis,"
+ },
+ {
+  "start": 566.8,
+  "duration": 4.159,
+  "text": "the works, and she did it in under 10"
+ },
+ {
+  "start": 569.04,
+  "duration": 3.44,
+  "text": "minutes with no coding. I'm personally"
+ },
+ {
+  "start": 570.959,
+  "duration": 3.521,
+  "text": "working with tools that are giving me"
+ },
+ {
+  "start": 572.48,
+  "duration": 4.24,
+  "text": "mind-blowing results with clawed code"
+ },
+ {
+  "start": 574.48,
+  "duration": 4.08,
+  "text": "and replet. I'm making applications just"
+ },
+ {
+  "start": 576.72,
+  "duration": 3.2,
+  "text": "by describing what I want. A year ago,"
+ },
+ {
+  "start": 578.56,
+  "duration": 2.959,
+  "text": "that would have required a development"
+ },
+ {
+  "start": 579.92,
+  "duration": 3.44,
+  "text": "team and a few weeks or maybe even"
+ },
+ {
+  "start": 581.519,
+  "duration": 4.32,
+  "text": "months of work. Now, someone with no"
+ },
+ {
+  "start": 583.36,
+  "duration": 4.08,
+  "text": "expertise like me can do it over lunch."
+ },
+ {
+  "start": 585.839,
+  "duration": 3.44,
+  "text": "And this is the key insight. The"
+ },
+ {
+  "start": 587.44,
+  "duration": 4.399,
+  "text": "competitive battlefield for AI has"
+ },
+ {
+  "start": 589.279,
+  "duration": 4.721,
+  "text": "shifted. Open AAI, Google, and Anthropic"
+ },
+ {
+  "start": 591.839,
+  "duration": 3.761,
+  "text": "all have roughly comparable chat bots at"
+ },
+ {
+  "start": 594.0,
+  "duration": 3.44,
+  "text": "this point. If you ask them the same"
+ },
+ {
+  "start": 595.6,
+  "duration": 3.84,
+  "text": "question, you'll get answers that are"
+ },
+ {
+  "start": 597.44,
+  "duration": 4.72,
+  "text": "maybe one percentage point different in"
+ },
+ {
+  "start": 599.44,
+  "duration": 5.04,
+  "text": "quality. So, the chatbot race is"
+ },
+ {
+  "start": 602.16,
+  "duration": 4.88,
+  "text": "basically a tie. The new race is about"
+ },
+ {
+  "start": 604.48,
+  "duration": 4.56,
+  "text": "who can turn AI into the best building"
+ },
+ {
+  "start": 607.04,
+  "duration": 3.6,
+  "text": "tool. Something that doesn't just answer"
+ },
+ {
+  "start": 609.04,
+  "duration": 3.359,
+  "text": "your questions, but actually creates"
+ },
+ {
+  "start": 610.64,
+  "duration": 4.0,
+  "text": "things on your behalf. And this is a"
+ },
+ {
+  "start": 612.399,
+  "duration": 4.481,
+  "text": "very fair question. Why hasn't Microsoft"
+ },
+ {
+  "start": 614.64,
+  "duration": 4.639,
+  "text": "or Google built this into Excel or"
+ },
+ {
+  "start": 616.88,
+  "duration": 4.8,
+  "text": "sheets themselves in an effective manner"
+ },
+ {
+  "start": 619.279,
+  "duration": 4.321,
+  "text": "yet? The short answer is the innovator's"
+ },
+ {
+  "start": 621.68,
+  "duration": 3.76,
+  "text": "dilemma. These companies have decades of"
+ },
+ {
+  "start": 623.6,
+  "duration": 4.72,
+  "text": "legacy architecture they're trying to"
+ },
+ {
+  "start": 625.44,
+  "duration": 5.04,
+  "text": "layer AI on top of whereas Anthropic has"
+ },
+ {
+  "start": 628.32,
+  "duration": 3.84,
+  "text": "started from fresh. They're AI native."
+ },
+ {
+  "start": 630.48,
+  "duration": 4.08,
+  "text": "So they're not constrained by what"
+ },
+ {
+  "start": 632.16,
+  "duration": 4.08,
+  "text": "spreadsheets or word processes were"
+ },
+ {
+  "start": 634.56,
+  "duration": 4.32,
+  "text": "supposed to be used for. They can"
+ },
+ {
+  "start": 636.24,
+  "duration": 4.32,
+  "text": "rethink the whole workflow from scratch."
+ },
+ {
+  "start": 638.88,
+  "duration": 3.84,
+  "text": "And that's a structural advantage that's"
+ },
+ {
+  "start": 640.56,
+  "duration": 3.92,
+  "text": "hard to replicate. And this matters for"
+ },
+ {
+  "start": 642.72,
+  "duration": 4.0,
+  "text": "what we're all going to be doing with AI"
+ },
+ {
+  "start": 644.48,
+  "duration": 3.84,
+  "text": "over the next few years. The chatbot era"
+ },
+ {
+  "start": 646.72,
+  "duration": 3.84,
+  "text": "was asking questions and getting"
+ },
+ {
+  "start": 648.32,
+  "duration": 4.959,
+  "text": "answers. The next era is about building"
+ },
+ {
+  "start": 650.56,
+  "duration": 4.399,
+  "text": "apps, analysis, and entire workflows."
+ },
+ {
+  "start": 653.279,
+  "duration": 3.761,
+  "text": "The companies that figure out how to"
+ },
+ {
+  "start": 654.959,
+  "duration": 4.641,
+  "text": "make AI the best collaborator, not just"
+ },
+ {
+  "start": 657.04,
+  "duration": 4.64,
+  "text": "the best answer are going to capture the"
+ },
+ {
+  "start": 659.6,
+  "duration": 4.32,
+  "text": "real valuable piece of this market. And"
+ },
+ {
+  "start": 661.68,
+  "duration": 4.24,
+  "text": "right now, Anthropic seems to be ahead"
+ },
+ {
+  "start": 663.92,
+  "duration": 4.4,
+  "text": "on that particular race. And now let's"
+ },
+ {
+  "start": 665.92,
+  "duration": 5.919,
+  "text": "take a look at this clip with Tom Lee"
+ },
+ {
+  "start": 668.32,
+  "duration": 5.92,
+  "text": "where he picks his top sectors for 2026."
+ },
+ {
+  "start": 671.839,
+  "duration": 4.881,
+  "text": ">> It's been a turbulent week."
+ },
+ {
+  "start": 674.24,
+  "duration": 4.0,
+  "text": ">> Is it portend something that's going to"
+ },
+ {
+  "start": 676.72,
+  "duration": 4.16,
+  "text": "come forward here for us?"
+ },
+ {
+  "start": 678.24,
+  "duration": 4.24,
+  "text": ">> Uh well part of it is of course as you"
+ },
+ {
+  "start": 680.88,
+  "duration": 4.16,
+  "text": "know we're in earnings season and"
+ },
+ {
+  "start": 682.48,
+  "duration": 5.2,
+  "text": "markets tend to be volatile around"
+ },
+ {
+  "start": 685.04,
+  "duration": 5.84,
+  "text": "earnings. I I'd say that some of the"
+ },
+ {
+  "start": 687.68,
+  "duration": 5.68,
+  "text": "high-profile declines like Intel look"
+ },
+ {
+  "start": 690.88,
+  "duration": 5.68,
+  "text": "bad over a one-day period, but Intel was"
+ },
+ {
+  "start": 693.36,
+  "duration": 5.039,
+  "text": "$17 a year ago. So to me, it doesn't"
+ },
+ {
+  "start": 696.56,
+  "duration": 4.8,
+  "text": "surprise me that you could see some of"
+ },
+ {
+  "start": 698.399,
+  "duration": 4.801,
+  "text": "those uh stocks have done really well"
+ },
+ {
+  "start": 701.36,
+  "duration": 4.0,
+  "text": "get punished a little bit on earnings."
+ },
+ {
+  "start": 703.2,
+  "duration": 5.04,
+  "text": ">> I don't I mean this is a hard one to say"
+ },
+ {
+  "start": 705.36,
+  "duration": 4.4,
+  "text": "it's representative of of anything. I"
+ },
+ {
+  "start": 708.24,
+  "duration": 2.56,
+  "text": "mean, you know, the company's obviously"
+ },
+ {
+  "start": 709.76,
+  "duration": 2.56,
+  "text": "been challenged. They have the"
+ },
+ {
+  "start": 710.8,
+  "duration": 3.12,
+  "text": "government backs stop in there and the"
+ },
+ {
+  "start": 712.32,
+  "duration": 3.92,
+  "text": "stock was up a ton"
+ },
+ {
+  "start": 713.92,
+  "duration": 5.12,
+  "text": ">> going into the into the print. As we"
+ },
+ {
+  "start": 716.24,
+  "duration": 4.64,
+  "text": "turn, speaking of the print, the prints"
+ },
+ {
+  "start": 719.04,
+  "duration": 3.039,
+  "text": "that matter next week, the mega caps,"
+ },
+ {
+  "start": 720.88,
+  "duration": 4.0,
+  "text": "which you still love"
+ },
+ {
+  "start": 722.079,
+  "duration": 5.521,
+  "text": ">> but not quite as much. Uh, I mean, we we"
+ },
+ {
+  "start": 724.88,
+  "duration": 4.72,
+  "text": "we still like the Mag 7 and the Mega"
+ },
+ {
+  "start": 727.6,
+  "duration": 3.2,
+  "text": "Caps because they're great earning"
+ },
+ {
+  "start": 729.6,
+  "duration": 3.2,
+  "text": "stories and they have a lot of"
+ },
+ {
+  "start": 730.8,
+  "duration": 4.08,
+  "text": "visibility, but as you know, our top"
+ },
+ {
+  "start": 732.8,
+  "duration": 4.32,
+  "text": "picks this year in terms of sector is"
+ },
+ {
+  "start": 734.88,
+  "duration": 3.68,
+  "text": "energy and basic materials, but as far"
+ },
+ {
+  "start": 737.12,
+  "duration": 3.839,
+  "text": "as earning stories go, yeah, I think"
+ },
+ {
+  "start": 738.56,
+  "duration": 3.68,
+  "text": "next week's critical cuz you got most of"
+ },
+ {
+  "start": 740.959,
+  "duration": 2.88,
+  "text": "the mag 7 reporting."
+ },
+ {
+  "start": 742.24,
+  "duration": 3.52,
+  "text": ">> Tom, you're crushing that so far with"
+ },
+ {
+  "start": 743.839,
+  "duration": 4.961,
+  "text": "that call. Energy and materials are the"
+ },
+ {
+  "start": 745.76,
+  "duration": 5.199,
+  "text": "two top sectors. Why were you leaning"
+ },
+ {
+  "start": 748.8,
+  "duration": 4.96,
+  "text": "that direction as the year began?"
+ },
+ {
+  "start": 750.959,
+  "duration": 5.921,
+  "text": "uh you know we were betting a bit of"
+ },
+ {
+  "start": 753.76,
+  "duration": 4.639,
+  "text": "mean reversion taking place in 2026. Uh"
+ },
+ {
+  "start": 756.88,
+  "duration": 4.16,
+  "text": "one of the things we identified in our"
+ },
+ {
+  "start": 758.399,
+  "duration": 5.041,
+  "text": "2026 outlook in early December was that"
+ },
+ {
+  "start": 761.04,
+  "duration": 4.479,
+  "text": "energy and materials underperformed over"
+ },
+ {
+  "start": 763.44,
+  "duration": 4.16,
+  "text": "the last 5 years at a level that if in"
+ },
+ {
+  "start": 765.519,
+  "duration": 4.481,
+  "text": "the last 50 years have marked turning"
+ },
+ {
+  "start": 767.6,
+  "duration": 4.72,
+  "text": "points higher. So we were betting that"
+ },
+ {
+  "start": 770.0,
+  "duration": 4.72,
+  "text": "so much of the bad news was baked in"
+ },
+ {
+  "start": 772.32,
+  "duration": 3.84,
+  "text": "that they could have okay fundamental"
+ },
+ {
+  "start": 774.72,
+  "duration": 4.239,
+  "text": "years but the stocks could do really"
+ },
+ {
+  "start": 776.16,
+  "duration": 5.359,
+  "text": "well. I feel like you were on the right"
+ },
+ {
+  "start": 778.959,
+  "duration": 5.761,
+  "text": "path as it pertains to small caps and"
+ },
+ {
+  "start": 781.519,
+  "duration": 4.801,
+  "text": "the Russell just a little early. I mean,"
+ },
+ {
+  "start": 784.72,
+  "duration": 3.2,
+  "text": "remember, let's remind people last year"
+ },
+ {
+  "start": 786.32,
+  "duration": 4.72,
+  "text": "you told me up here that we're going to"
+ },
+ {
+  "start": 787.92,
+  "duration": 6.24,
+  "text": "have a 50% gain in in the Russell. Um,"
+ },
+ {
+  "start": 791.04,
+  "duration": 6.08,
+  "text": "now obviously we didn't have that, but"
+ },
+ {
+  "start": 794.16,
+  "duration": 7.2,
+  "text": ">> the the Russell is almost outperforming"
+ },
+ {
+  "start": 797.12,
+  "duration": 6.399,
+  "text": "everything else over the past year and"
+ },
+ {
+  "start": 801.36,
+  "duration": 3.36,
+  "text": "in one month it's up 5%. Yeah."
+ },
+ {
+  "start": 803.519,
+  "duration": 3.44,
+  "text": ">> That going to continue?"
+ },
+ {
+  "start": 804.72,
+  "duration": 3.679,
+  "text": ">> Yeah. Uh, one of the things we we talked"
+ },
+ {
+  "start": 806.959,
+  "duration": 4.161,
+  "text": "about a lot about last year was that"
+ },
+ {
+  "start": 808.399,
+  "duration": 4.721,
+  "text": "when small caps turn, it tends to be a"
+ },
+ {
+  "start": 811.12,
+  "duration": 4.48,
+  "text": "multi-year, in fact, it could be up to a"
+ },
+ {
+  "start": 813.12,
+  "duration": 4.32,
+  "text": "12-ear period. So, the last turning"
+ },
+ {
+  "start": 815.6,
+  "duration": 3.679,
+  "text": "point for small caps and on a relative"
+ },
+ {
+  "start": 817.44,
+  "duration": 3.6,
+  "text": "price to sales last year or price to"
+ },
+ {
+  "start": 819.279,
+  "duration": 4.641,
+  "text": "book, they were at the exact same point"
+ },
+ {
+  "start": 821.04,
+  "duration": 4.4,
+  "text": "they were in 2001. That was a launch"
+ },
+ {
+  "start": 823.92,
+  "duration": 3.919,
+  "text": "point for 12 years of relative"
+ },
+ {
+  "start": 825.44,
+  "duration": 5.28,
+  "text": "outperformance. So, I think small caps"
+ },
+ {
+  "start": 827.839,
+  "duration": 5.68,
+  "text": "benefit from a Fed turning dovish,"
+ },
+ {
+  "start": 830.72,
+  "duration": 5.119,
+  "text": "possible M&A wave coming, an ISM turning"
+ },
+ {
+  "start": 833.519,
+  "duration": 4.801,
+  "text": "back above 50, and then catching up to"
+ },
+ {
+  "start": 835.839,
+  "duration": 4.0,
+  "text": "where EM cuz EM did really well last"
+ },
+ {
+  "start": 838.32,
+  "duration": 3.36,
+  "text": "year, but and small caps usually track"
+ },
+ {
+  "start": 839.839,
+  "duration": 3.601,
+  "text": "that. It didn't. YouTube isn't just"
+ },
+ {
+  "start": 841.68,
+  "duration": 3.839,
+  "text": "entertainment. It's one of the best"
+ },
+ {
+  "start": 843.44,
+  "duration": 4.24,
+  "text": "client acquisition tools because it"
+ },
+ {
+  "start": 845.519,
+  "duration": 4.161,
+  "text": "builds trust at scale. We've helped"
+ },
+ {
+  "start": 847.68,
+  "duration": 4.719,
+  "text": "businesses grow from scratch to a"
+ },
+ {
+  "start": 849.68,
+  "duration": 4.48,
+  "text": "$100,000 month just by launching them a"
+ },
+ {
+  "start": 852.399,
+  "duration": 3.761,
+  "text": "YouTube channel. Book a call with me"
+ },
+ {
+  "start": 854.16,
+  "duration": 5.039,
+  "text": "below and let's see how YouTube could"
+ },
+ {
+  "start": 856.16,
+  "duration": 3.039,
+  "text": "help your business scale."
+ }
+]

@@ -60,3 +60,4 @@ The channel bills the next two to four weeks as potentially the most important i
 - [Did things just get worse for Investors?](/topics/did-things-just-get-worse-for-investors-5_AvwktJIAg.md) — outcome — SK Hynix leveraged-ETF mania meets Korea's margin-call rate hike
 - [Things Just Got Serious… (SP500, Nasdaq)](/topics/things-just-got-serious-sp500-nasdaq-YsDNHDZbemA.md) — outcome — margin-fueled hardware bets unwind in KOSPI waterfall selloff
 - [The Debt-Fueled Bull (mid-2026)](../../theses/topics/debt-fueled-bull-mid-2026.md) — shared-mechanism — record margin debt past 2000/2007/2021 defines the thesis
+- [Leverage Flush Mechanics](../../theses/topics/leverage-flush-mechanics.md) — synthesis — this episode is a source for the thesis

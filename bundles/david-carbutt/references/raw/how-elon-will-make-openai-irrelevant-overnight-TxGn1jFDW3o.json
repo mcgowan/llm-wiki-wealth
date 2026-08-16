@@ -1,0 +1,1477 @@
+[
+ {
+  "start": 0.0,
+  "duration": 6.2,
+  "text": "Every day, 500 million posts hit X."
+ },
+ {
+  "start": 3.76,
+  "duration": 5.8,
+  "text": "People sharing their thoughts, fears,"
+ },
+ {
+  "start": 6.2,
+  "duration": 5.76,
+  "text": "arguments, and reactions. Most of it is"
+ },
+ {
+  "start": 9.56,
+  "duration": 4.92,
+  "text": "noise, but some of it is the earliest"
+ },
+ {
+  "start": 11.96,
+  "duration": 4.96,
+  "text": "signal of the things that matter. Market"
+ },
+ {
+  "start": 14.48,
+  "duration": 4.44,
+  "text": "moves, political shifts, bank runs,"
+ },
+ {
+  "start": 16.92,
+  "duration": 4.96,
+  "text": "hours before any official source"
+ },
+ {
+  "start": 18.92,
+  "duration": 5.08,
+  "text": "confirms them. Elon Musk owns that feed."
+ },
+ {
+  "start": 21.88,
+  "duration": 4.08,
+  "text": "He's training an AI on it, and he's"
+ },
+ {
+  "start": 24.0,
+  "duration": 4.12,
+  "text": "doing it while simultaneously running"
+ },
+ {
+  "start": 25.96,
+  "duration": 4.44,
+  "text": "the most public corporate rivalry in the"
+ },
+ {
+  "start": 28.12,
+  "duration": 5.32,
+  "text": "history of technology against the"
+ },
+ {
+  "start": 30.4,
+  "duration": 5.4,
+  "text": "company he co-founded and left in 2018"
+ },
+ {
+  "start": 33.44,
+  "duration": 5.12,
+  "text": "because he said the mission was already"
+ },
+ {
+  "start": 35.8,
+  "duration": 4.96,
+  "text": "drifting. Just over half a decade later,"
+ },
+ {
+  "start": 38.56,
+  "duration": 4.2,
+  "text": "the lawsuit is filed, the competing"
+ },
+ {
+  "start": 40.76,
+  "duration": 4.8,
+  "text": "product is live, and the technical"
+ },
+ {
+  "start": 42.76,
+  "duration": 4.6,
+  "text": "argument underneath all the drama is one"
+ },
+ {
+  "start": 45.56,
+  "duration": 4.48,
+  "text": "of the most interesting things happening"
+ },
+ {
+  "start": 47.36,
+  "duration": 4.52,
+  "text": "in AI right now. That's what I want to"
+ },
+ {
+  "start": 50.04,
+  "duration": 4.72,
+  "text": "get into today. This is the most"
+ },
+ {
+  "start": 51.88,
+  "duration": 5.32,
+  "text": "consequential corporate conflict of our"
+ },
+ {
+  "start": 54.76,
+  "duration": 5.08,
+  "text": "lifetime, and the argument underneath"
+ },
+ {
+  "start": 57.2,
+  "duration": 5.2,
+  "text": "the drama is worth understanding on its"
+ },
+ {
+  "start": 59.84,
+  "duration": 4.359,
+  "text": "own terms. There are three layers to the"
+ },
+ {
+  "start": 62.4,
+  "duration": 4.16,
+  "text": "story. A technical argument, an"
+ },
+ {
+  "start": 64.199,
+  "duration": 5.041,
+  "text": "organizational argument, and a market"
+ },
+ {
+  "start": 66.56,
+  "duration": 4.6,
+  "text": "argument. Most coverage picks up one and"
+ },
+ {
+  "start": 69.24,
+  "duration": 3.96,
+  "text": "ignores the other two, but they all"
+ },
+ {
+  "start": 71.16,
+  "duration": 4.12,
+  "text": "point at the same conclusion. The"
+ },
+ {
+  "start": 73.2,
+  "duration": 4.08,
+  "text": "company that wins this doesn't just"
+ },
+ {
+  "start": 75.28,
+  "duration": 4.4,
+  "text": "build a better product, they become the"
+ },
+ {
+  "start": 77.28,
+  "duration": 4.16,
+  "text": "infrastructure everything else runs on."
+ },
+ {
+  "start": 79.68,
+  "duration": 3.96,
+  "text": "And I don't think anyone is saying that"
+ },
+ {
+  "start": 81.44,
+  "duration": 4.48,
+  "text": "clearly enough yet. The disagreement"
+ },
+ {
+  "start": 83.64,
+  "duration": 3.88,
+  "text": "starts at the architectural level, how"
+ },
+ {
+  "start": 85.92,
+  "duration": 3.8,
+  "text": "each of them thinks intelligence"
+ },
+ {
+  "start": 87.52,
+  "duration": 4.24,
+  "text": "actually works. Sam Altman's model of"
+ },
+ {
+  "start": 89.72,
+  "duration": 3.96,
+  "text": "intelligence is essentially a library"
+ },
+ {
+  "start": 91.76,
+  "duration": 4.48,
+  "text": "model. You collect as much text as"
+ },
+ {
+  "start": 93.68,
+  "duration": 4.8,
+  "text": "possible, articles, books, forums,"
+ },
+ {
+  "start": 96.24,
+  "duration": 4.12,
+  "text": "academic papers, code repositories. You"
+ },
+ {
+  "start": 98.48,
+  "duration": 4.24,
+  "text": "train it, you compress it, you get a"
+ },
+ {
+  "start": 100.36,
+  "duration": 5.76,
+  "text": "system that can reason across a massive"
+ },
+ {
+  "start": 102.72,
+  "duration": 6.2,
+  "text": "static body of human knowledge. GPT-4"
+ },
+ {
+  "start": 106.12,
+  "duration": 4.84,
+  "text": "was trained on enormous corpus. OpenAI"
+ },
+ {
+  "start": 108.92,
+  "duration": 3.56,
+  "text": "hasn't published the exact figure, but"
+ },
+ {
+  "start": 110.96,
+  "duration": 4.76,
+  "text": "independent estimates put it in the"
+ },
+ {
+  "start": 112.48,
+  "duration": 6.64,
+  "text": "range of tens of terabytes of filtered"
+ },
+ {
+  "start": 115.72,
+  "duration": 5.64,
+  "text": "text. And for a lot of tasks, it works"
+ },
+ {
+  "start": 119.12,
+  "duration": 4.52,
+  "text": "extraordinarily well. You probably use"
+ },
+ {
+  "start": 121.36,
+  "duration": 4.36,
+  "text": "it. The problem with a library is that"
+ },
+ {
+  "start": 123.64,
+  "duration": 4.68,
+  "text": "it doesn't update. It captures what"
+ },
+ {
+  "start": 125.72,
+  "duration": 5.6,
+  "text": "humans thought, argued about, and wrote"
+ },
+ {
+  "start": 128.32,
+  "duration": 5.16,
+  "text": "down as of some past date. The world"
+ },
+ {
+  "start": 131.32,
+  "duration": 4.639,
+  "text": "keeps moving, the library doesn't, and"
+ },
+ {
+  "start": 133.48,
+  "duration": 4.12,
+  "text": "that gap matters a lot more than I think"
+ },
+ {
+  "start": 135.959,
+  "duration": 3.921,
+  "text": "most people appreciate because the"
+ },
+ {
+  "start": 137.6,
+  "duration": 4.64,
+  "text": "valuable decisions anyone makes are"
+ },
+ {
+  "start": 139.88,
+  "duration": 4.16,
+  "text": "about what's happening right now, not"
+ },
+ {
+  "start": 142.24,
+  "duration": 4.8,
+  "text": "what happened 2 years ago when the"
+ },
+ {
+  "start": 144.04,
+  "duration": 4.8,
+  "text": "training run finished. Elon's model is"
+ },
+ {
+  "start": 147.04,
+  "duration": 4.919,
+  "text": "built around something different at the"
+ },
+ {
+  "start": 148.84,
+  "duration": 5.4,
+  "text": "architectural level. X gets roughly 500"
+ },
+ {
+  "start": 151.959,
+  "duration": 4.961,
+  "text": "million posts per day. When Silicon"
+ },
+ {
+  "start": 154.24,
+  "duration": 5.0,
+  "text": "Valley Bank collapsed in March 2023, the"
+ },
+ {
+  "start": 156.92,
+  "duration": 4.28,
+  "text": "first signals, the withdrawal rumors,"
+ },
+ {
+  "start": 159.24,
+  "duration": 4.44,
+  "text": "the fear spreading between founders, the"
+ },
+ {
+  "start": 161.2,
+  "duration": 5.2,
+  "text": "domino effect starting, that happened on"
+ },
+ {
+  "start": 163.68,
+  "duration": 4.16,
+  "text": "X hours before it hit any news wire."
+ },
+ {
+  "start": 166.4,
+  "duration": 3.96,
+  "text": "Journalists were still writing the"
+ },
+ {
+  "start": 167.84,
+  "duration": 4.16,
+  "text": "story, the Fed hadn't commented, and the"
+ },
+ {
+  "start": 170.36,
+  "duration": 4.88,
+  "text": "people closest to the situation were"
+ },
+ {
+  "start": 172.0,
+  "duration": 6.04,
+  "text": "already reacting on X in real time. A"
+ },
+ {
+  "start": 175.24,
+  "duration": 4.719,
+  "text": "model relying on a static training run"
+ },
+ {
+  "start": 178.04,
+  "duration": 4.4,
+  "text": "couldn't see that coming the way a"
+ },
+ {
+  "start": 179.959,
+  "duration": 4.201,
+  "text": "system plugged into the raw feed could."
+ },
+ {
+  "start": 182.44,
+  "duration": 3.96,
+  "text": "That's the difference between a library"
+ },
+ {
+  "start": 184.16,
+  "duration": 3.72,
+  "text": "and a nervous system. One tells you what"
+ },
+ {
+  "start": 186.4,
+  "duration": 3.24,
+  "text": "happened, the other tells you what's"
+ },
+ {
+  "start": 187.88,
+  "duration": 3.96,
+  "text": "happening. The thing that makes human"
+ },
+ {
+  "start": 189.64,
+  "duration": 4.72,
+  "text": "intelligence powerful is the ability to"
+ },
+ {
+  "start": 191.84,
+  "duration": 4.72,
+  "text": "update, to read the room, to notice when"
+ },
+ {
+  "start": 194.36,
+  "duration": 4.599,
+  "text": "the thing everyone believed last month"
+ },
+ {
+  "start": 196.56,
+  "duration": 4.679,
+  "text": "has shifted, and to adjust accordingly."
+ },
+ {
+  "start": 198.959,
+  "duration": 4.641,
+  "text": "A model trained on static data can"
+ },
+ {
+  "start": 201.239,
+  "duration": 4.761,
+  "text": "simulate reasoning about the present. A"
+ },
+ {
+  "start": 203.6,
+  "duration": 5.24,
+  "text": "model plugged into a live feed of human"
+ },
+ {
+  "start": 206.0,
+  "duration": 4.519,
+  "text": "cognition is doing it. That gap gets"
+ },
+ {
+  "start": 208.84,
+  "duration": 4.16,
+  "text": "more important as the models get"
+ },
+ {
+  "start": 210.519,
+  "duration": 4.481,
+  "text": "smarter, not less, because the smarter"
+ },
+ {
+  "start": 213.0,
+  "duration": 3.92,
+  "text": "the model, the more it can do with"
+ },
+ {
+  "start": 215.0,
+  "duration": 4.16,
+  "text": "current information. A highly capable"
+ },
+ {
+  "start": 216.92,
+  "duration": 3.88,
+  "text": "model with stale data is like a"
+ },
+ {
+  "start": 219.16,
+  "duration": 3.76,
+  "text": "brilliant analyst who's been off the"
+ },
+ {
+  "start": 220.8,
+  "duration": 5.04,
+  "text": "grid for 2 years. The reasoning is"
+ },
+ {
+  "start": 222.92,
+  "duration": 5.52,
+  "text": "sharp, the inputs are wrong, and Open AI"
+ },
+ {
+  "start": 225.84,
+  "duration": 4.64,
+  "text": "can't just go and buy that. X isn't for"
+ },
+ {
+  "start": 228.44,
+  "duration": 5.0,
+  "text": "sale. The data firehose that X"
+ },
+ {
+  "start": 230.48,
+  "duration": 5.52,
+  "text": "represents took 15 to 20 years and"
+ },
+ {
+  "start": 233.44,
+  "duration": 4.76,
+  "text": "billions of dollars and all the organic"
+ },
+ {
+  "start": 236.0,
+  "duration": 4.32,
+  "text": "behavior of hundreds of millions of"
+ },
+ {
+  "start": 238.2,
+  "duration": 5.0,
+  "text": "users to build. You can't replicate it"
+ },
+ {
+  "start": 240.32,
+  "duration": 4.76,
+  "text": "by scraping Reddit harder. The value is"
+ },
+ {
+  "start": 243.2,
+  "duration": 3.96,
+  "text": "the behavior of the people on it. That"
+ },
+ {
+  "start": 245.08,
+  "duration": 4.76,
+  "text": "takes time and network effects to"
+ },
+ {
+  "start": 247.16,
+  "duration": 5.24,
+  "text": "accumulate. There is no shortcut. The"
+ },
+ {
+  "start": 249.84,
+  "duration": 4.28,
+  "text": "OpenAI counterargument is worth engaging"
+ },
+ {
+  "start": 252.4,
+  "duration": 3.92,
+  "text": "with properly though. Volume of data"
+ },
+ {
+  "start": 254.12,
+  "duration": 4.239,
+  "text": "matters, but arguably less than the"
+ },
+ {
+  "start": 256.32,
+  "duration": 4.88,
+  "text": "quality of reasoning. And on X"
+ },
+ {
+  "start": 258.359,
+  "duration": 4.481,
+  "text": "specifically, the noise problem is real."
+ },
+ {
+  "start": 261.2,
+  "duration": 4.0,
+  "text": "A significant portion of what gets"
+ },
+ {
+  "start": 262.84,
+  "duration": 4.48,
+  "text": "posted every day is misinformation,"
+ },
+ {
+  "start": 265.2,
+  "duration": 5.0,
+  "text": "emotional volatility, coordinated"
+ },
+ {
+  "start": 267.32,
+  "duration": 4.88,
+  "text": "manipulation, and sometimes low-quality"
+ },
+ {
+  "start": 270.2,
+  "duration": 3.719,
+  "text": "takes. That's not a clean training"
+ },
+ {
+  "start": 272.2,
+  "duration": 3.56,
+  "text": "signal. If Grok is learning from the"
+ },
+ {
+  "start": 273.919,
+  "duration": 3.921,
+  "text": "rawest version of human thought on the"
+ },
+ {
+  "start": 275.76,
+  "duration": 4.04,
+  "text": "internet, it might be learning the worst"
+ },
+ {
+  "start": 277.84,
+  "duration": 4.36,
+  "text": "of it as well as the best. It's"
+ },
+ {
+  "start": 279.8,
+  "duration": 4.119,
+  "text": "genuinely a hard technical problem and"
+ },
+ {
+  "start": 282.2,
+  "duration": 4.08,
+  "text": "anyone who spent time thinking about it"
+ },
+ {
+  "start": 283.919,
+  "duration": 4.601,
+  "text": "knows it. The question is whether xAI"
+ },
+ {
+  "start": 286.28,
+  "duration": 4.6,
+  "text": "can build filters sophisticated enough"
+ },
+ {
+  "start": 288.52,
+  "duration": 4.84,
+  "text": "to extract the signal without losing the"
+ },
+ {
+  "start": 290.88,
+  "duration": 4.16,
+  "text": "currency advantage. I think they can,"
+ },
+ {
+  "start": 293.36,
+  "duration": 4.44,
+  "text": "the same way Google figured out how to"
+ },
+ {
+  "start": 295.04,
+  "duration": 4.68,
+  "text": "rank quality pages in an ocean of spam."
+ },
+ {
+  "start": 297.8,
+  "duration": 3.4,
+  "text": "The filtering problem is hard, but it's"
+ },
+ {
+  "start": 299.72,
+  "duration": 3.44,
+  "text": "an engineering problem, not a"
+ },
+ {
+  "start": 301.2,
+  "duration": 3.88,
+  "text": "fundamental limitation. But anyone"
+ },
+ {
+  "start": 303.16,
+  "duration": 4.4,
+  "text": "telling you the noise problem is already"
+ },
+ {
+  "start": 305.08,
+  "duration": 4.88,
+  "text": "solved is ahead of the evidence. The"
+ },
+ {
+  "start": 307.56,
+  "duration": 4.88,
+  "text": "upside on the other side of solving it"
+ },
+ {
+  "start": 309.96,
+  "duration": 5.08,
+  "text": "is enormous. A better input signal beats"
+ },
+ {
+  "start": 312.44,
+  "duration": 5.84,
+  "text": "a smarter inference engine over time."
+ },
+ {
+  "start": 315.04,
+  "duration": 4.879,
+  "text": "That's the bet xAI is making and I think"
+ },
+ {
+  "start": 318.28,
+  "duration": 4.08,
+  "text": "is the right one. Because the thing that"
+ },
+ {
+  "start": 319.919,
+  "duration": 5.041,
+  "text": "makes intelligence useful in markets, in"
+ },
+ {
+  "start": 322.36,
+  "duration": 5.2,
+  "text": "decisions that matter, is currency."
+ },
+ {
+  "start": 324.96,
+  "duration": 4.8,
+  "text": "Knowing what's true now, not what was"
+ },
+ {
+  "start": 327.56,
+  "duration": 4.96,
+  "text": "true when the training run finished. The"
+ },
+ {
+  "start": 329.76,
+  "duration": 4.72,
+  "text": "data architecture argument is important."
+ },
+ {
+  "start": 332.52,
+  "duration": 4.88,
+  "text": "The organizational argument underneath"
+ },
+ {
+  "start": 334.48,
+  "duration": 5.36,
+  "text": "it is more important. OpenAI started as"
+ },
+ {
+  "start": 337.4,
+  "duration": 4.96,
+  "text": "a non-profit research lab with a mission"
+ },
+ {
+  "start": 339.84,
+  "duration": 6.32,
+  "text": "to build AI safely for the benefit of"
+ },
+ {
+  "start": 342.36,
+  "duration": 4.8,
+  "text": "humanity. Then it took Microsoft's $13"
+ },
+ {
+  "start": 346.16,
+  "duration": 2.52,
+  "text": "billion."
+ },
+ {
+  "start": 347.16,
+  "duration": 4.28,
+  "text": "So now it's in the middle of a"
+ },
+ {
+  "start": 348.68,
+  "duration": 4.88,
+  "text": "conversion to a for-profit structure,"
+ },
+ {
+  "start": 351.44,
+  "duration": 4.32,
+  "text": "messy enough that several of its own"
+ },
+ {
+  "start": 353.56,
+  "duration": 4.6,
+  "text": "board members have publicly questioned"
+ },
+ {
+  "start": 355.76,
+  "duration": 4.72,
+  "text": "whether the nonprofit mission is still"
+ },
+ {
+  "start": 358.16,
+  "duration": 4.2,
+  "text": "real. The tension runs deep. You cannot"
+ },
+ {
+  "start": 360.48,
+  "duration": 5.04,
+  "text": "simultaneously optimize for investor"
+ },
+ {
+  "start": 362.36,
+  "duration": 4.96,
+  "text": "returns and for don't deploy until it's"
+ },
+ {
+  "start": 365.52,
+  "duration": 3.96,
+  "text": "safe. Those two pressures pull in"
+ },
+ {
+  "start": 367.32,
+  "duration": 4.56,
+  "text": "opposite directions, and at some point"
+ },
+ {
+  "start": 369.48,
+  "duration": 4.72,
+  "text": "one wins. Investors have quarterly"
+ },
+ {
+  "start": 371.88,
+  "duration": 4.28,
+  "text": "earnings calls. Safety researchers don't"
+ },
+ {
+  "start": 374.2,
+  "duration": 4.08,
+  "text": "run on a quarterly schedule. Elon's"
+ },
+ {
+  "start": 376.16,
+  "duration": 4.68,
+  "text": "position is that this conversation is"
+ },
+ {
+  "start": 378.28,
+  "duration": 4.4,
+  "text": "the original sin, that OpenAI was always"
+ },
+ {
+  "start": 380.84,
+  "duration": 3.76,
+  "text": "going to end up here once it let"
+ },
+ {
+  "start": 382.68,
+  "duration": 3.68,
+  "text": "commercial pressure in the door. The"
+ },
+ {
+  "start": 384.6,
+  "duration": 3.96,
+  "text": "for-profit conversation, the board"
+ },
+ {
+  "start": 386.36,
+  "duration": 4.88,
+  "text": "crisis of 2023 when Sam Altman was"
+ },
+ {
+  "start": 388.56,
+  "duration": 4.48,
+  "text": "briefly fired and then reinstated after"
+ },
+ {
+  "start": 391.24,
+  "duration": 4.0,
+  "text": "a staff revolt, the Microsoft"
+ },
+ {
+  "start": 393.04,
+  "duration": 4.2,
+  "text": "dependency, the evidence all seems to"
+ },
+ {
+  "start": 395.24,
+  "duration": 3.76,
+  "text": "fit. You can agree with that or not, but"
+ },
+ {
+  "start": 397.24,
+  "duration": 4.48,
+  "text": "the sequence of events is hard to"
+ },
+ {
+  "start": 399.0,
+  "duration": 5.36,
+  "text": "explain away. xAI is a for-profit"
+ },
+ {
+  "start": 401.72,
+  "duration": 4.6,
+  "text": "company from day one. Elon doesn't"
+ },
+ {
+  "start": 404.36,
+  "duration": 3.84,
+  "text": "pretend otherwise. His argument is"
+ },
+ {
+  "start": 406.32,
+  "duration": 3.76,
+  "text": "simpler than it sounds. At least the"
+ },
+ {
+  "start": 408.2,
+  "duration": 3.88,
+  "text": "structure is honest, which means he's"
+ },
+ {
+  "start": 410.08,
+  "duration": 4.12,
+  "text": "not pretending to have constraints he"
+ },
+ {
+  "start": 412.08,
+  "duration": 5.12,
+  "text": "doesn't have. It's a cleaner position"
+ },
+ {
+  "start": 414.2,
+  "duration": 5.12,
+  "text": "than a nonprofit to profit conversion"
+ },
+ {
+  "start": 417.2,
+  "duration": 3.88,
+  "text": "and harder to attack. When your stated"
+ },
+ {
+  "start": 419.32,
+  "duration": 4.04,
+  "text": "values and your actual incentives"
+ },
+ {
+  "start": 421.08,
+  "duration": 5.0,
+  "text": "diverge, the organization starts making"
+ },
+ {
+  "start": 423.36,
+  "duration": 4.96,
+  "text": "decisions that don't fully make sense to"
+ },
+ {
+  "start": 426.08,
+  "duration": 4.24,
+  "text": "either set of criteria. You slow walk"
+ },
+ {
+  "start": 428.32,
+  "duration": 4.12,
+  "text": "safety concerns because the product"
+ },
+ {
+  "start": 430.32,
+  "duration": 4.12,
+  "text": "needs to ship, but you can't say that"
+ },
+ {
+  "start": 432.44,
+  "duration": 4.479,
+  "text": "aloud because of the mission. So, the"
+ },
+ {
+  "start": 434.44,
+  "duration": 4.72,
+  "text": "decisions look confusing from the"
+ },
+ {
+  "start": 436.919,
+  "duration": 5.361,
+  "text": "outside because they are. That's a bad"
+ },
+ {
+  "start": 439.16,
+  "duration": 5.04,
+  "text": "way to build anything, let alone AGI. A"
+ },
+ {
+  "start": 442.28,
+  "duration": 3.84,
+  "text": "lot of companies are exposed to this in"
+ },
+ {
+  "start": 444.2,
+  "duration": 3.719,
+  "text": "ways they haven't fully accounted for."
+ },
+ {
+  "start": 446.12,
+  "duration": 3.96,
+  "text": "Companies like Salesforce, Morgan"
+ },
+ {
+  "start": 447.919,
+  "duration": 4.961,
+  "text": "Stanley, and Coca-Cola have publicly"
+ },
+ {
+  "start": 450.08,
+  "duration": 5.24,
+  "text": "committed to building on top of OpenAI's"
+ },
+ {
+  "start": 452.88,
+  "duration": 4.76,
+  "text": "API, multi-year engineering decisions"
+ },
+ {
+  "start": 455.32,
+  "duration": 5.56,
+  "text": "baked into their core infrastructure."
+ },
+ {
+  "start": 457.64,
+  "duration": 5.2,
+  "text": "Salesforce's Einstein AI runs on GPT."
+ },
+ {
+  "start": 460.88,
+  "duration": 4.76,
+  "text": "Morgan Stanley's wealth management tools"
+ },
+ {
+  "start": 462.84,
+  "duration": 4.72,
+  "text": "use it for client-facing research. Their"
+ },
+ {
+  "start": 465.64,
+  "duration": 4.0,
+  "text": "product systems with real users"
+ },
+ {
+  "start": 467.56,
+  "duration": 4.04,
+  "text": "depending on them. If Grok deploys a"
+ },
+ {
+  "start": 469.64,
+  "duration": 3.6,
+  "text": "better product for real-time decisions"
+ },
+ {
+  "start": 471.6,
+  "duration": 3.68,
+  "text": "and their enterprise customers start"
+ },
+ {
+  "start": 473.24,
+  "duration": 4.92,
+  "text": "asking why they're not using it, the"
+ },
+ {
+  "start": 475.28,
+  "duration": 5.36,
+  "text": "answer isn't we'll swap it next quarter."
+ },
+ {
+  "start": 478.16,
+  "duration": 4.44,
+  "text": "The answer is an 18-month rebuild"
+ },
+ {
+  "start": 480.64,
+  "duration": 4.04,
+  "text": "involving legal, compliance,"
+ },
+ {
+  "start": 482.6,
+  "duration": 3.76,
+  "text": "engineering, and retraining staff."
+ },
+ {
+  "start": 484.68,
+  "duration": 4.28,
+  "text": "That's the exposure and the current"
+ },
+ {
+  "start": 486.36,
+  "duration": 4.72,
+  "text": "valuations don't price in that rebuild"
+ },
+ {
+  "start": 488.96,
+  "duration": 3.88,
+  "text": "risk at all. On the other side, if Open"
+ },
+ {
+  "start": 491.08,
+  "duration": 3.36,
+  "text": "AI's bet on reasoning depth and"
+ },
+ {
+  "start": 492.84,
+  "duration": 4.32,
+  "text": "enterprise relationships hold,"
+ },
+ {
+  "start": 494.44,
+  "duration": 4.6,
+  "text": "Microsoft's distribution is formidable"
+ },
+ {
+  "start": 497.16,
+  "duration": 5.48,
+  "text": "in a way that's hard to overstate."
+ },
+ {
+  "start": 499.04,
+  "duration": 6.08,
+  "text": "Office 365 has 400 million users. GitHub"
+ },
+ {
+  "start": 502.64,
+  "duration": 4.84,
+  "text": "Copilot is already embedded in developer"
+ },
+ {
+  "start": 505.12,
+  "duration": 4.08,
+  "text": "workflows at thousands of companies."
+ },
+ {
+  "start": 507.48,
+  "duration": 4.64,
+  "text": "Azure is the cloud infrastructure for a"
+ },
+ {
+  "start": 509.2,
+  "duration": 5.279,
+  "text": "significant chunk of the Fortune 500. If"
+ },
+ {
+  "start": 512.12,
+  "duration": 3.76,
+  "text": "GPT is the AI layer built into all of"
+ },
+ {
+  "start": 514.479,
+  "duration": 3.761,
+  "text": "that, then there's a huge amount of"
+ },
+ {
+  "start": 515.88,
+  "duration": 4.159,
+  "text": "technical and organizational switching"
+ },
+ {
+  "start": 518.24,
+  "duration": 4.359,
+  "text": "costs to get through. Company running"
+ },
+ {
+  "start": 520.039,
+  "duration": 5.161,
+  "text": "GPT across its entire workflow has"
+ },
+ {
+  "start": 522.599,
+  "duration": 4.961,
+  "text": "trained its people on GPT outputs, built"
+ },
+ {
+  "start": 525.2,
+  "duration": 4.52,
+  "text": "its processes around GPT behavior, and"
+ },
+ {
+  "start": 527.56,
+  "duration": 4.36,
+  "text": "accumulated institutional knowledge"
+ },
+ {
+  "start": 529.72,
+  "duration": 4.4,
+  "text": "about how to prompt it effectively. You"
+ },
+ {
+  "start": 531.92,
+  "duration": 4.84,
+  "text": "don't just swap the model, you retrain"
+ },
+ {
+  "start": 534.12,
+  "duration": 4.8,
+  "text": "the organization. That moat is hard to"
+ },
+ {
+  "start": 536.76,
+  "duration": 4.44,
+  "text": "displace and it's the strongest argument"
+ },
+ {
+  "start": 538.92,
+  "duration": 4.68,
+  "text": "for Open AI that doesn't depend on the"
+ },
+ {
+  "start": 541.2,
+  "duration": 5.08,
+  "text": "model being better. Which means Elon"
+ },
+ {
+  "start": 543.6,
+  "duration": 4.76,
+  "text": "needs X to grow, not just survive."
+ },
+ {
+  "start": 546.28,
+  "duration": 4.84,
+  "text": "Without a thriving X platform generating"
+ },
+ {
+  "start": 548.36,
+  "duration": 4.88,
+  "text": "that 500 million daily posts, the data"
+ },
+ {
+  "start": 551.12,
+  "duration": 4.56,
+  "text": "advantage erodes. That pressure barely"
+ },
+ {
+  "start": 553.24,
+  "duration": 4.76,
+  "text": "gets mentioned in convergence of this"
+ },
+ {
+  "start": 555.68,
+  "duration": 4.08,
+  "text": "rivalry, but it means Elon is fighting"
+ },
+ {
+  "start": 558.0,
+  "duration": 3.8,
+  "text": "two battles simultaneously. Building a"
+ },
+ {
+  "start": 559.76,
+  "duration": 4.24,
+  "text": "better AI and keeping the data source"
+ },
+ {
+  "start": 561.8,
+  "duration": 4.2,
+  "text": "that makes it better alive and growing."
+ },
+ {
+  "start": 564.0,
+  "duration": 4.16,
+  "text": "Neither of these companies is competing"
+ },
+ {
+  "start": 566.0,
+  "duration": 4.6,
+  "text": "on what they say they're competing on."
+ },
+ {
+  "start": 568.16,
+  "duration": 4.88,
+  "text": "Open AI says it's competing on safety"
+ },
+ {
+  "start": 570.6,
+  "duration": 4.72,
+  "text": "and reasoning. XAI says it's competing"
+ },
+ {
+  "start": 573.04,
+  "duration": 4.68,
+  "text": "on truth and real-time intelligence. But"
+ },
+ {
+  "start": 575.32,
+  "duration": 4.24,
+  "text": "the prize is the layer, the"
+ },
+ {
+  "start": 577.72,
+  "duration": 4.12,
+  "text": "infrastructure that businesses,"
+ },
+ {
+  "start": 579.56,
+  "duration": 4.08,
+  "text": "governments, and individuals run on. The"
+ },
+ {
+  "start": 581.84,
+  "duration": 4.0,
+  "text": "company that becomes the default layer"
+ },
+ {
+  "start": 583.64,
+  "duration": 4.28,
+  "text": "for AI-powered economic activity"
+ },
+ {
+  "start": 585.84,
+  "duration": 4.04,
+  "text": "controls more of the global economy than"
+ },
+ {
+  "start": 587.92,
+  "duration": 3.68,
+  "text": "any company in history, more than"
+ },
+ {
+  "start": 589.88,
+  "duration": 4.08,
+  "text": "Standard Oil controlled energy, more"
+ },
+ {
+  "start": 591.6,
+  "duration": 4.16,
+  "text": "than AT&T controlled communications,"
+ },
+ {
+  "start": 593.96,
+  "duration": 3.92,
+  "text": "because intelligence touches every"
+ },
+ {
+  "start": 595.76,
+  "duration": 4.28,
+  "text": "industry simultaneously in a way that"
+ },
+ {
+  "start": 597.88,
+  "duration": 3.6,
+  "text": "oil and telephone lines never did."
+ },
+ {
+  "start": 600.04,
+  "duration": 3.44,
+  "text": "That's what both of them are building"
+ },
+ {
+  "start": 601.48,
+  "duration": 4.52,
+  "text": "towards. Neither company puts it in"
+ },
+ {
+  "start": 603.48,
+  "duration": 4.36,
+  "text": "those terms publicly. Companies playing"
+ },
+ {
+  "start": 606.0,
+  "duration": 4.56,
+  "text": "for the whole board really do. The"
+ },
+ {
+  "start": 607.84,
+  "duration": 3.88,
+  "text": "rivalry runs deep. What's still open is"
+ },
+ {
+  "start": 610.56,
+  "duration": 3.32,
+  "text": "whether the difference in their"
+ },
+ {
+  "start": 611.72,
+  "duration": 4.72,
+  "text": "underlying architectures produces a"
+ },
+ {
+  "start": 613.88,
+  "duration": 4.92,
+  "text": "different outcome at intelligence scale."
+ },
+ {
+  "start": 616.44,
+  "duration": 4.76,
+  "text": "It does, but the bet Elon is making is"
+ },
+ {
+  "start": 618.8,
+  "duration": 4.52,
+  "text": "that a live feed of human cognition"
+ },
+ {
+  "start": 621.2,
+  "duration": 4.04,
+  "text": "beats a compressed archive of it. And"
+ },
+ {
+  "start": 623.32,
+  "duration": 4.16,
+  "text": "the longer that gap compounds, the"
+ },
+ {
+  "start": 625.24,
+  "duration": 4.12,
+  "text": "harder it gets to close. For investors,"
+ },
+ {
+  "start": 627.48,
+  "duration": 4.04,
+  "text": "the practical question is which layer"
+ },
+ {
+  "start": 629.36,
+  "duration": 4.72,
+  "text": "wins. And right now, the market is"
+ },
+ {
+  "start": 631.52,
+  "duration": 4.8,
+  "text": "pricing OpenAI's distribution mode and"
+ },
+ {
+  "start": 634.08,
+  "duration": 4.56,
+  "text": "largely ignoring xAI's data"
+ },
+ {
+  "start": 636.32,
+  "duration": 4.0,
+  "text": "architectural advantage. That gap is"
+ },
+ {
+  "start": 638.64,
+  "duration": 3.12,
+  "text": "where the trade lives. For anyone"
+ },
+ {
+  "start": 640.32,
+  "duration": 3.72,
+  "text": "building on top of these models, the"
+ },
+ {
+  "start": 641.76,
+  "duration": 4.4,
+  "text": "risk is the same one that always hits"
+ },
+ {
+  "start": 644.04,
+  "duration": 4.04,
+  "text": "the middle layer in a platform war. You"
+ },
+ {
+  "start": 646.16,
+  "duration": 3.76,
+  "text": "build on someone else's foundation, you"
+ },
+ {
+  "start": 648.08,
+  "duration": 3.88,
+  "text": "inherit their vulnerabilities, and the"
+ },
+ {
+  "start": 649.92,
+  "duration": 4.28,
+  "text": "foundation is still very much in"
+ },
+ {
+  "start": 651.96,
+  "duration": 5.08,
+  "text": "contest. The tweets and the lawsuits are"
+ },
+ {
+  "start": 654.2,
+  "duration": 4.76,
+  "text": "noise, the data architecture is the war."
+ },
+ {
+  "start": 657.04,
+  "duration": 3.76,
+  "text": "If you found this video of any value,"
+ },
+ {
+  "start": 658.96,
+  "duration": 4.44,
+  "text": "I'd really appreciate a subscribe to try"
+ },
+ {
+  "start": 660.8,
+  "duration": 6.48,
+  "text": "and get me to 100,000 subscribers. I'll"
+ },
+ {
+  "start": 663.4,
+  "duration": 3.88,
+  "text": "see you in the next one. Cheers."
+ }
+]

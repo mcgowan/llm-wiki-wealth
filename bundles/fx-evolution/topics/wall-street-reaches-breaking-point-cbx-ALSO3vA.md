@@ -53,3 +53,4 @@ The channel expects the "real market" to show itself after earnings hype fades �
 - [Wall Street Has A New Number 1...](/topics/wall-street-has-a-new-number-1-FAnx5YCsm0s.md) — agreement — same rotation thesis from different evidence: out of semis, into energy, metals and old-economy indices
 - [Are Wall Street Trapping Dumb Money?](/topics/are-wall-street-trapping-dumb-money-Ft2xjxUMH3k.md) — outcome — rotation into financials, biotech, software completes by August highs
 - [This Has Only Happened 3 Times…](/topics/this-has-only-happened-3-times-GmUSi8MYEVg.md) — outcome — the software revival leads the post-liquidation rotation
+- [The Great Rotation of 2026](../../theses/topics/the-great-rotation-2026.md) — synthesis — this episode is a source for the thesis

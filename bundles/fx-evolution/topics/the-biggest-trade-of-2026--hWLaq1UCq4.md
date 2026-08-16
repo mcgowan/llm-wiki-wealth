@@ -62,3 +62,5 @@ The channel expects a weaker jobs number with the real story in revisions, which
 - [The Last Time This Happened Markets Crashed...](/topics/the-last-time-this-happened-markets-crashed-BX6OMvFnYls.md) — same-series continuation — breakdown funnels into the decade-high 6,800 put wall
 - [Is The Worst Still To Come?](/topics/is-the-worst-still-to-come-6Q8yDs_tS8M.md) — outcome — the feared negative-gamma waterfall materializes toward 6,200
 - [Could This Really Happen?](/topics/could-this-really-happen-lWaei_4JSxU.md) — outcome — quiet software dark-pool accumulation blooms into sector leadership
+- [The Debt-Fueled Bull (2026)](../../theses/topics/debt-fueled-bull-mid-2026.md) — synthesis — this episode is a source for the thesis
+- [FX Evolution Scorecard 2026](../../theses/topics/fx-evolution-scorecard-2026.md) — synthesis — this episode is a source for the thesis

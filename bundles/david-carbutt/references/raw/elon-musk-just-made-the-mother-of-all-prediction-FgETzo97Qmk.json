@@ -1,0 +1,2407 @@
+[
+ {
+  "start": 0.0,
+  "duration": 5.68,
+  "text": "Hello, ladies and gentlemen. I have a"
+ },
+ {
+  "start": 2.76,
+  "duration": 6.36,
+  "text": "massive video for you today. We have"
+ },
+ {
+  "start": 5.68,
+  "duration": 5.6,
+  "text": "Elon Musk and Jensen Huang in one video."
+ },
+ {
+  "start": 9.12,
+  "duration": 4.96,
+  "text": "In clip one, Jensen explains why"
+ },
+ {
+  "start": 11.28,
+  "duration": 5.08,
+  "text": "Nvidia's Vera Rubin system is close to"
+ },
+ {
+  "start": 14.08,
+  "duration": 4.68,
+  "text": "impossible for competitors to match and"
+ },
+ {
+  "start": 16.36,
+  "duration": 5.4,
+  "text": "why single chip companies are basically"
+ },
+ {
+  "start": 18.76,
+  "duration": 4.6,
+  "text": "dead in the water. Then, in clip two,"
+ },
+ {
+  "start": 21.76,
+  "duration": 4.24,
+  "text": "we've got Elon Musk who makes a"
+ },
+ {
+  "start": 23.36,
+  "duration": 6.48,
+  "text": "prediction that sounds absolutely"
+ },
+ {
+  "start": 26.0,
+  "duration": 6.279,
+  "text": "insane. I think it's the mother of all"
+ },
+ {
+  "start": 29.84,
+  "duration": 4.6,
+  "text": "predictions. Let's get stuck in with"
+ },
+ {
+  "start": 32.279,
+  "duration": 3.561,
+  "text": "Jensen Huang. And yet, between Hopper"
+ },
+ {
+  "start": 34.44,
+  "duration": 3.16,
+  "text": "and Blackwell,"
+ },
+ {
+  "start": 35.84,
+  "duration": 3.32,
+  "text": "the transistor count was only two times,"
+ },
+ {
+  "start": 37.6,
+  "duration": 3.04,
+  "text": "right?"
+ },
+ {
+  "start": 39.16,
+  "duration": 3.64,
+  "text": "And so, that tells you"
+ },
+ {
+  "start": 40.64,
+  "duration": 3.52,
+  "text": "why it's so essential anymore to do"
+ },
+ {
+  "start": 42.8,
+  "duration": 3.64,
+  "text": "co-design at the level that we're"
+ },
+ {
+  "start": 44.16,
+  "duration": 4.56,
+  "text": "talking about. Because if you can't"
+ },
+ {
+  "start": 46.44,
+  "duration": 4.24,
+  "text": "change everything across the whole"
+ },
+ {
+  "start": 48.72,
+  "duration": 4.52,
+  "text": "thing, how are you going to overcome"
+ },
+ {
+  "start": 50.68,
+  "duration": 2.56,
+  "text": "Moore's Law?"
+ },
+ {
+  "start": 53.28,
+  "duration": 3.16,
+  "text": "If your if your architecture is"
+ },
+ {
+  "start": 54.88,
+  "duration": 3.28,
+  "text": "basically the same and you're just, you"
+ },
+ {
+  "start": 56.44,
+  "duration": 4.84,
+  "text": "know, making a faster"
+ },
+ {
+  "start": 58.16,
+  "duration": 5.0,
+  "text": "XPU, whatever PU you like to build, if"
+ },
+ {
+  "start": 61.28,
+  "duration": 3.76,
+  "text": "you're just building one chip,"
+ },
+ {
+  "start": 63.16,
+  "duration": 4.28,
+  "text": "who cares?"
+ },
+ {
+  "start": 65.04,
+  "duration": 3.48,
+  "text": "Amdahl's Law gets in the way."
+ },
+ {
+  "start": 67.44,
+  "duration": 3.64,
+  "text": "And you're not getting that many"
+ },
+ {
+  "start": 68.52,
+  "duration": 4.88,
+  "text": "transistors anyhow. And so, so I think"
+ },
+ {
+  "start": 71.08,
+  "duration": 5.4,
+  "text": "we've we've fairly fairly clearly"
+ },
+ {
+  "start": 73.4,
+  "duration": 5.48,
+  "text": "revealed that in this new world, if you"
+ },
+ {
+  "start": 76.48,
+  "duration": 5.76,
+  "text": "want to keep up with with the rate of"
+ },
+ {
+  "start": 78.88,
+  "duration": 6.52,
+  "text": "model size growth, 10X growth, and token"
+ },
+ {
+  "start": 82.24,
+  "duration": 5.04,
+  "text": "growth, and cost decline, and new"
+ },
+ {
+  "start": 85.4,
+  "duration": 3.36,
+  "text": "getting to the new frontier, and you"
+ },
+ {
+  "start": 87.28,
+  "duration": 3.32,
+  "text": "want to go fight every single one of"
+ },
+ {
+  "start": 88.76,
+  "duration": 3.44,
+  "text": "these battles, unless you're able to"
+ },
+ {
+  "start": 90.6,
+  "duration": 2.68,
+  "text": "keep up with the type of systems we're"
+ },
+ {
+  "start": 92.2,
+  "duration": 4.08,
+  "text": "talking about, I think you're going to"
+ },
+ {
+  "start": 93.28,
+  "duration": 3.0,
+  "text": "have a very hard time."
+ },
+ {
+  "start": 97.8,
+  "duration": 4.56,
+  "text": "Yeah. Hi, Jensen. Hi, Colette. Vivek"
+ },
+ {
+  "start": 100.52,
+  "duration": 4.0,
+  "text": "Arya from Bank of America Securities."
+ },
+ {
+  "start": 102.36,
+  "duration": 3.84,
+  "text": "Thanks for the informative keynote. I"
+ },
+ {
+  "start": 104.52,
+  "duration": 3.96,
+  "text": "just wanted to clarify, Jensen, this"
+ },
+ {
+  "start": 106.2,
+  "duration": 3.8,
+  "text": "Vera Rubin in full production, what does"
+ },
+ {
+  "start": 108.48,
+  "duration": 3.68,
+  "text": "this mean? How is it different than what"
+ },
+ {
+  "start": 110.0,
+  "duration": 3.68,
+  "text": "you thought, you know, before? Are you"
+ },
+ {
+  "start": 112.16,
+  "duration": 2.8,
+  "text": "able to now ship it and recognize"
+ },
+ {
+  "start": 113.68,
+  "duration": 3.32,
+  "text": "revenue faster? So, just wanted to"
+ },
+ {
+  "start": 114.96,
+  "duration": 4.48,
+  "text": "clarify that. And then, my more"
+ },
+ {
+  "start": 117.0,
+  "duration": 5.48,
+  "text": "strategic question is about your Grok"
+ },
+ {
+  "start": 119.44,
+  "duration": 5.4,
+  "text": "licensing announcement."
+ },
+ {
+  "start": 122.48,
+  "duration": 4.16,
+  "text": "What does it mean in in kind of the near"
+ },
+ {
+  "start": 124.84,
+  "duration": 3.6,
+  "text": "and and longer term that are we now"
+ },
+ {
+  "start": 126.64,
+  "duration": 3.8,
+  "text": "getting to a place where Nvidia thinks"
+ },
+ {
+  "start": 128.44,
+  "duration": 4.04,
+  "text": "that you will need more specialized, you"
+ },
+ {
+  "start": 130.44,
+  "duration": 3.56,
+  "text": "know, dare I say ASIC-like chips for"
+ },
+ {
+  "start": 132.48,
+  "duration": 3.64,
+  "text": "certain kinds of inferencing? What What"
+ },
+ {
+  "start": 134.0,
+  "duration": 3.959,
+  "text": "does it mean for your"
+ },
+ {
+  "start": 136.12,
+  "duration": 3.24,
+  "text": "you know, a road map you know, going"
+ },
+ {
+  "start": 137.959,
+  "duration": 2.921,
+  "text": "forward? Or or you know, should we"
+ },
+ {
+  "start": 139.36,
+  "duration": 3.36,
+  "text": "expect to see a lot more of this kind of"
+ },
+ {
+  "start": 140.88,
+  "duration": 3.8,
+  "text": "specialization, right? And what the"
+ },
+ {
+  "start": 142.72,
+  "duration": 3.0,
+  "text": "implications are? Okay."
+ },
+ {
+  "start": 144.68,
+  "duration": 2.72,
+  "text": "Yeah."
+ },
+ {
+  "start": 145.72,
+  "duration": 3.8,
+  "text": "You know, I"
+ },
+ {
+  "start": 147.4,
+  "duration": 4.48,
+  "text": "I I don't mean to be pedantic, but"
+ },
+ {
+  "start": 149.52,
+  "duration": 4.96,
+  "text": "Nvidia's chips are ASICs."
+ },
+ {
+  "start": 151.88,
+  "duration": 5.0,
+  "text": "You know, ASICs, as you know,"
+ },
+ {
+  "start": 154.48,
+  "duration": 4.44,
+  "text": "I was the youngest employee at the first"
+ },
+ {
+  "start": 156.88,
+  "duration": 5.0,
+  "text": "ASIC company the world ever created"
+ },
+ {
+  "start": 158.92,
+  "duration": 6.12,
+  "text": "called LSI Logic. Wilf Corrigan."
+ },
+ {
+  "start": 161.88,
+  "duration": 4.8,
+  "text": "Um I I I think I was employee number 150"
+ },
+ {
+  "start": 165.04,
+  "duration": 3.16,
+  "text": "or something like that. And I was just a"
+ },
+ {
+  "start": 166.68,
+  "duration": 3.64,
+  "text": "kid out of school."
+ },
+ {
+  "start": 168.2,
+  "duration": 4.44,
+  "text": "And um"
+ },
+ {
+  "start": 170.32,
+  "duration": 5.2,
+  "text": "and I was interested in ASICs because it"
+ },
+ {
+  "start": 172.64,
+  "duration": 5.319,
+  "text": "was really about system designers using"
+ },
+ {
+  "start": 175.52,
+  "duration": 4.88,
+  "text": "design tools to design their own chips."
+ },
+ {
+  "start": 177.959,
+  "duration": 4.161,
+  "text": "That's really what that meant."
+ },
+ {
+  "start": 180.4,
+  "duration": 4.32,
+  "text": "Nvidia in a lot of large ways just a"
+ },
+ {
+  "start": 182.12,
+  "duration": 4.28,
+  "text": "systems company, you know?"
+ },
+ {
+  "start": 184.72,
+  "duration": 5.0,
+  "text": "It's much more natural for us to stand"
+ },
+ {
+  "start": 186.4,
+  "duration": 5.36,
+  "text": "in front of a rack like the Vera Rubin"
+ },
+ {
+  "start": 189.72,
+  "duration": 3.32,
+  "text": "pod than it is for us to stand in front"
+ },
+ {
+  "start": 191.76,
+  "duration": 3.24,
+  "text": "of a chip."
+ },
+ {
+  "start": 193.04,
+  "duration": 5.32,
+  "text": "And and so, we're we're very much a"
+ },
+ {
+  "start": 195.0,
+  "duration": 5.28,
+  "text": "systems company. And and um we build we"
+ },
+ {
+  "start": 198.36,
+  "duration": 3.52,
+  "text": "use design tools and TSMC to build our"
+ },
+ {
+  "start": 200.28,
+  "duration": 2.92,
+  "text": "version of ASICs, you know? So, that"
+ },
+ {
+  "start": 201.88,
+  "duration": 3.44,
+  "text": "they're ASICs."
+ },
+ {
+  "start": 203.2,
+  "duration": 3.8,
+  "text": "Um"
+ },
+ {
+  "start": 205.32,
+  "duration": 4.16,
+  "text": "there's there's no question in my mind"
+ },
+ {
+  "start": 207.0,
+  "duration": 3.92,
+  "text": "that that"
+ },
+ {
+  "start": 209.48,
+  "duration": 3.92,
+  "text": "it will be"
+ },
+ {
+  "start": 210.92,
+  "duration": 2.48,
+  "text": "um"
+ },
+ {
+  "start": 215.28,
+  "duration": 3.56,
+  "text": "I think the probabilities of of"
+ },
+ {
+  "start": 217.76,
+  "duration": 2.92,
+  "text": "of um"
+ },
+ {
+  "start": 218.84,
+  "duration": 3.28,
+  "text": "keeping up with Vera Rubin is very low"
+ },
+ {
+  "start": 220.68,
+  "duration": 3.32,
+  "text": "for the industry if you're building one"
+ },
+ {
+  "start": 222.12,
+  "duration": 4.92,
+  "text": "chip at a time."
+ },
+ {
+  "start": 224.0,
+  "duration": 4.28,
+  "text": "I I would say that it would"
+ },
+ {
+  "start": 227.04,
+  "duration": 5.48,
+  "text": "you know, I don't want to say"
+ },
+ {
+  "start": 228.28,
+  "duration": 6.6,
+  "text": "impossible, but it's modulo something"
+ },
+ {
+  "start": 232.52,
+  "duration": 4.52,
+  "text": "close to impossible."
+ },
+ {
+  "start": 234.88,
+  "duration": 3.68,
+  "text": "It's not a one-chip-wonder thing. And"
+ },
+ {
+  "start": 237.04,
+  "duration": 3.56,
+  "text": "you're not going to build a chip,"
+ },
+ {
+  "start": 238.56,
+  "duration": 3.72,
+  "text": "connect them in a torus point-to-point"
+ },
+ {
+  "start": 240.6,
+  "duration": 3.88,
+  "text": "because it's easier to build this It's"
+ },
+ {
+  "start": 242.28,
+  "duration": 3.48,
+  "text": "easier to build the interconnect if one"
+ },
+ {
+  "start": 244.48,
+  "duration": 2.76,
+  "text": "chip connects to another chip connects"
+ },
+ {
+  "start": 245.76,
+  "duration": 2.76,
+  "text": "to another chip. There's no switches to"
+ },
+ {
+  "start": 247.24,
+  "duration": 2.719,
+  "text": "design."
+ },
+ {
+  "start": 248.52,
+  "duration": 3.84,
+  "text": "But,"
+ },
+ {
+  "start": 249.959,
+  "duration": 3.841,
+  "text": "in the case of MoE, you need all-to-all."
+ },
+ {
+  "start": 252.36,
+  "duration": 2.76,
+  "text": "Every single layer is an all-to-all"
+ },
+ {
+  "start": 253.8,
+  "duration": 3.6,
+  "text": "layer."
+ },
+ {
+  "start": 255.12,
+  "duration": 3.839,
+  "text": "And so, in our case, we literally just"
+ },
+ {
+  "start": 257.4,
+  "duration": 3.6,
+  "text": "send information all-to-all to all the"
+ },
+ {
+  "start": 258.959,
+  "duration": 3.921,
+  "text": "GPUs. The GPUs just send information to"
+ },
+ {
+  "start": 261.0,
+  "duration": 3.0,
+  "text": "each other through the switch. It's one"
+ },
+ {
+  "start": 262.88,
+  "duration": 2.64,
+  "text": "hop."
+ },
+ {
+  "start": 264.0,
+  "duration": 3.64,
+  "text": "In everybody else's case, you got to"
+ },
+ {
+  "start": 265.52,
+  "duration": 4.24,
+  "text": "pass the token,"
+ },
+ {
+  "start": 267.64,
+  "duration": 3.44,
+  "text": "you know, from one one chip to another"
+ },
+ {
+  "start": 269.76,
+  "duration": 3.08,
+  "text": "chip to another chip. Depending on the"
+ },
+ {
+  "start": 271.08,
+  "duration": 3.32,
+  "text": "size of your pod,"
+ },
+ {
+  "start": 272.84,
+  "duration": 4.16,
+  "text": "that could be"
+ },
+ {
+  "start": 274.4,
+  "duration": 4.8,
+  "text": "nine hops, it could be five hops."
+ },
+ {
+  "start": 277.0,
+  "duration": 4.48,
+  "text": "And if you're doing this repeatedly as a"
+ },
+ {
+  "start": 279.2,
+  "duration": 4.16,
+  "text": "fundamental part of the processing, it"
+ },
+ {
+  "start": 281.48,
+  "duration": 4.439,
+  "text": "really adds up. And also, all gets in"
+ },
+ {
+  "start": 283.36,
+  "duration": 3.92,
+  "text": "the way. And so,"
+ },
+ {
+  "start": 285.919,
+  "duration": 3.201,
+  "text": "so I I think the"
+ },
+ {
+  "start": 287.28,
+  "duration": 4.68,
+  "text": "the um"
+ },
+ {
+  "start": 289.12,
+  "duration": 4.28,
+  "text": "it's not that that I I think in the case"
+ },
+ {
+  "start": 291.96,
+  "duration": 2.52,
+  "text": "of Vera Rubin, in the case of Grace"
+ },
+ {
+  "start": 293.4,
+  "duration": 3.8,
+  "text": "Blackwell,"
+ },
+ {
+  "start": 294.48,
+  "duration": 4.439,
+  "text": "um I I think that"
+ },
+ {
+  "start": 297.2,
+  "duration": 4.68,
+  "text": "to build a high-throughput,"
+ },
+ {
+  "start": 298.919,
+  "duration": 4.561,
+  "text": "high-performing AI factory,"
+ },
+ {
+  "start": 301.88,
+  "duration": 3.76,
+  "text": "um I'm"
+ },
+ {
+  "start": 303.48,
+  "duration": 4.2,
+  "text": "fairly confident confident with the with"
+ },
+ {
+  "start": 305.64,
+  "duration": 3.52,
+  "text": "the strategy that we have."
+ },
+ {
+  "start": 307.68,
+  "duration": 3.48,
+  "text": "Now, the question is,"
+ },
+ {
+  "start": 309.16,
+  "duration": 3.8,
+  "text": "in the case of Groq,"
+ },
+ {
+  "start": 311.16,
+  "duration": 3.96,
+  "text": "I think they came to the conclusion that"
+ },
+ {
+  "start": 312.96,
+  "duration": 4.88,
+  "text": "they there's just no no nook and cranny"
+ },
+ {
+  "start": 315.12,
+  "duration": 5.32,
+  "text": "to fit into. And so, they were quite"
+ },
+ {
+  "start": 317.84,
+  "duration": 4.36,
+  "text": "interested in being part of our company."
+ },
+ {
+  "start": 320.44,
+  "duration": 4.4,
+  "text": "And and I really like the team. And the"
+ },
+ {
+  "start": 322.2,
+  "duration": 5.28,
+  "text": "reason for that is because"
+ },
+ {
+  "start": 324.84,
+  "duration": 3.88,
+  "text": "even though the mainstream part of AI is"
+ },
+ {
+  "start": 327.48,
+  "duration": 4.0,
+  "text": "likely"
+ },
+ {
+  "start": 328.72,
+  "duration": 4.199,
+  "text": "to remain the type of,"
+ },
+ {
+  "start": 331.48,
+  "duration": 3.56,
+  "text": "you know,"
+ },
+ {
+  "start": 332.919,
+  "duration": 4.041,
+  "text": "Remember, the model the model builders"
+ },
+ {
+  "start": 335.04,
+  "duration": 4.28,
+  "text": "are building for an architecture that"
+ },
+ {
+  "start": 336.96,
+  "duration": 4.0,
+  "text": "would run, right? And whose architecture"
+ },
+ {
+  "start": 339.32,
+  "duration": 4.0,
+  "text": "is the most per safe pervasive in the"
+ },
+ {
+  "start": 340.96,
+  "duration": 4.12,
+  "text": "world? It's ours. So, by definition, the"
+ },
+ {
+  "start": 343.32,
+  "duration": 3.44,
+  "text": "model shape kind of wants to fit the"
+ },
+ {
+  "start": 345.08,
+  "duration": 3.16,
+  "text": "processor."
+ },
+ {
+  "start": 346.76,
+  "duration": 4.36,
+  "text": "It's a bit of a chicken and egg, you"
+ },
+ {
+  "start": 348.24,
+  "duration": 4.64,
+  "text": "know, egg chicken, you know. And and so"
+ },
+ {
+  "start": 351.12,
+  "duration": 3.92,
+  "text": "it's a feedback, it's a positive virus"
+ },
+ {
+  "start": 352.88,
+  "duration": 4.8,
+  "text": "through, you know, virtual cycle now."
+ },
+ {
+  "start": 355.04,
+  "duration": 5.28,
+  "text": "Nvidia's building entire AI factory"
+ },
+ {
+  "start": 357.68,
+  "duration": 5.44,
+  "text": "systems that competitors can't replicate"
+ },
+ {
+  "start": 360.32,
+  "duration": 5.28,
+  "text": "by just making a faster chip. So between"
+ },
+ {
+  "start": 363.12,
+  "duration": 5.0,
+  "text": "Hopper and Blackwell, transistor count"
+ },
+ {
+  "start": 365.6,
+  "duration": 4.92,
+  "text": "only doubled two times. That's all you"
+ },
+ {
+  "start": 368.12,
+  "duration": 4.92,
+  "text": "get. Instead of shrinking transistors to"
+ },
+ {
+  "start": 370.52,
+  "duration": 5.96,
+  "text": "fit more on a chip, they hit a physical"
+ },
+ {
+  "start": 373.04,
+  "duration": 5.879,
+  "text": "wall and just stitched two giant chips"
+ },
+ {
+  "start": 376.48,
+  "duration": 4.88,
+  "text": "together. And if you're a company whose"
+ },
+ {
+  "start": 378.919,
+  "duration": 4.561,
+  "text": "entire strategy is we'll just make a"
+ },
+ {
+  "start": 381.36,
+  "duration": 4.559,
+  "text": "better chip, that's a massive problem"
+ },
+ {
+  "start": 383.48,
+  "duration": 4.68,
+  "text": "for you. Moore's law used to bail"
+ },
+ {
+  "start": 385.919,
+  "duration": 4.321,
+  "text": "everyone out. You'd wait 18 months, get"
+ },
+ {
+  "start": 388.16,
+  "duration": 4.72,
+  "text": "twice the transistors, and your product"
+ },
+ {
+  "start": 390.24,
+  "duration": 4.4,
+  "text": "got better almost by default. That's"
+ },
+ {
+  "start": 392.88,
+  "duration": 3.92,
+  "text": "done now. The gains from shrinking"
+ },
+ {
+  "start": 394.64,
+  "duration": 5.16,
+  "text": "transistors are getting smaller every"
+ },
+ {
+  "start": 396.8,
+  "duration": 5.16,
+  "text": "generation, and Jensen clearly knows it."
+ },
+ {
+  "start": 399.8,
+  "duration": 4.32,
+  "text": "That's why Nvidia moved to full system"
+ },
+ {
+  "start": 401.96,
+  "duration": 4.0,
+  "text": "co-design. They're building the chip,"
+ },
+ {
+  "start": 404.12,
+  "duration": 4.32,
+  "text": "the networking, the switches, the rack,"
+ },
+ {
+  "start": 405.96,
+  "duration": 4.8,
+  "text": "the cooling, the software stack. All of"
+ },
+ {
+  "start": 408.44,
+  "duration": 5.36,
+  "text": "it designed together from the ground up."
+ },
+ {
+  "start": 410.76,
+  "duration": 6.88,
+  "text": "With Nvidia's setup, every GPU talks to"
+ },
+ {
+  "start": 413.8,
+  "duration": 5.8,
+  "text": "every other GPU through a switch in one"
+ },
+ {
+  "start": 417.64,
+  "duration": 3.92,
+  "text": "hop. If your competitor using"
+ },
+ {
+  "start": 419.6,
+  "duration": 4.24,
+  "text": "point-to-point connectors where chips"
+ },
+ {
+  "start": 421.56,
+  "duration": 4.56,
+  "text": "pass data from one to the next to the"
+ },
+ {
+  "start": 423.84,
+  "duration": 5.2,
+  "text": "next, you could be looking at five to"
+ },
+ {
+  "start": 426.12,
+  "duration": 4.76,
+  "text": "nine hops depending on your pod size."
+ },
+ {
+  "start": 429.04,
+  "duration": 4.16,
+  "text": "When you're running mixture of experts"
+ },
+ {
+  "start": 430.88,
+  "duration": 4.76,
+  "text": "models where every single layer requires"
+ },
+ {
+  "start": 433.2,
+  "duration": 5.16,
+  "text": "all-to-all communication, those extra"
+ },
+ {
+  "start": 435.64,
+  "duration": 5.0,
+  "text": "hops compound fast. It's everyone in a"
+ },
+ {
+  "start": 438.36,
+  "duration": 4.48,
+  "text": "room being able to talk directly versus"
+ },
+ {
+  "start": 440.64,
+  "duration": 4.88,
+  "text": "playing a game of telephone. And then"
+ },
+ {
+  "start": 442.84,
+  "duration": 4.92,
+  "text": "there's a GR acquisition. Jensen said"
+ },
+ {
+  "start": 445.52,
+  "duration": 4.84,
+  "text": "this team came to Nvidia because they"
+ },
+ {
+  "start": 447.76,
+  "duration": 4.52,
+  "text": "realized there's no gap left to squeeze"
+ },
+ {
+  "start": 450.36,
+  "duration": 3.8,
+  "text": "into. A chip company looked at the"
+ },
+ {
+  "start": 452.28,
+  "duration": 3.96,
+  "text": "market and concluded there's no way to"
+ },
+ {
+  "start": 454.16,
+  "duration": 3.96,
+  "text": "compete against Nvidia's full stack"
+ },
+ {
+  "start": 456.24,
+  "duration": 4.36,
+  "text": "approach. Instead of trying to carve out"
+ },
+ {
+  "start": 458.12,
+  "duration": 4.44,
+  "text": "a niche, they joined. Jensen welcomed"
+ },
+ {
+  "start": 460.6,
+  "duration": 3.84,
+  "text": "them because even though mainstream AI"
+ },
+ {
+  "start": 462.56,
+  "duration": 3.88,
+  "text": "training and inference will keep running"
+ },
+ {
+  "start": 464.44,
+  "duration": 3.88,
+  "text": "on Nvidia's architecture, there could be"
+ },
+ {
+  "start": 466.44,
+  "duration": 4.04,
+  "text": "specialized workloads down the road"
+ },
+ {
+  "start": 468.32,
+  "duration": 4.0,
+  "text": "where that team's expertise adds"
+ },
+ {
+  "start": 470.48,
+  "duration": 3.68,
+  "text": "something. You bring in talent, you take"
+ },
+ {
+  "start": 472.32,
+  "duration": 4.36,
+  "text": "a potential competitor off the board,"
+ },
+ {
+  "start": 474.16,
+  "duration": 4.68,
+  "text": "and you widen what you can cover. Hard"
+ },
+ {
+  "start": 476.68,
+  "duration": 4.08,
+  "text": "to argue with that. And now, the"
+ },
+ {
+  "start": 478.84,
+  "duration": 3.8,
+  "text": "flywheel Jensen is describing, model"
+ },
+ {
+  "start": 480.76,
+  "duration": 4.48,
+  "text": "builders design their architectures to"
+ },
+ {
+  "start": 482.64,
+  "duration": 4.8,
+  "text": "run on Nvidia's chips because Nvidia's"
+ },
+ {
+  "start": 485.24,
+  "duration": 3.48,
+  "text": "chips are the most widely used, and"
+ },
+ {
+  "start": 487.44,
+  "duration": 4.08,
+  "text": "because the models are designed for"
+ },
+ {
+  "start": 488.72,
+  "duration": 4.6,
+  "text": "Nvidia, you guessed it, more people buy"
+ },
+ {
+  "start": 491.52,
+  "duration": 4.0,
+  "text": "Nvidia. The model shape fits the"
+ },
+ {
+  "start": 493.32,
+  "duration": 4.24,
+  "text": "processor, and the processor shapes the"
+ },
+ {
+  "start": 495.52,
+  "duration": 3.8,
+  "text": "model. That's going to be very difficult"
+ },
+ {
+  "start": 497.56,
+  "duration": 3.84,
+  "text": "to break into. You need to convince"
+ },
+ {
+  "start": 499.32,
+  "duration": 4.16,
+  "text": "model builders to design for your chip,"
+ },
+ {
+  "start": 501.4,
+  "duration": 4.28,
+  "text": "but they won't until you have scale, and"
+ },
+ {
+  "start": 503.48,
+  "duration": 3.72,
+  "text": "you can't get scale until models run on"
+ },
+ {
+  "start": 505.68,
+  "duration": 3.64,
+  "text": "your hardware. That's probably the"
+ },
+ {
+  "start": 507.2,
+  "duration": 5.04,
+  "text": "strongest moat in semiconductors right"
+ },
+ {
+  "start": 509.32,
+  "duration": 4.96,
+  "text": "now, and I'm not sure it's even close,"
+ },
+ {
+  "start": 512.24,
+  "duration": 3.479,
+  "text": "to be honest. So, that's Nvidia's"
+ },
+ {
+  "start": 514.28,
+  "duration": 4.36,
+  "text": "hardware lead, and it's almost"
+ },
+ {
+  "start": 515.719,
+  "duration": 6.281,
+  "text": "impossible to close, but all of that"
+ },
+ {
+  "start": 518.64,
+  "duration": 5.12,
+  "text": "compute has to go somewhere. So, he sat"
+ },
+ {
+  "start": 522.0,
+  "duration": 4.44,
+  "text": "down with Peter Diamandis and made a"
+ },
+ {
+  "start": 523.76,
+  "duration": 4.6,
+  "text": "prediction about the global economy. I"
+ },
+ {
+  "start": 526.44,
+  "duration": 3.36,
+  "text": "think you're going to want to hear. I"
+ },
+ {
+  "start": 528.36,
+  "duration": 2.96,
+  "text": "think we'll don't quite understand just"
+ },
+ {
+  "start": 529.8,
+  "duration": 3.4,
+  "text": "how"
+ },
+ {
+  "start": 531.32,
+  "duration": 4.36,
+  "text": "much intelligence there will be, or you"
+ },
+ {
+  "start": 533.2,
+  "duration": 3.92,
+  "text": "know, just how far it will exceed human"
+ },
+ {
+  "start": 535.68,
+  "duration": 3.28,
+  "text": "intelligence."
+ },
+ {
+  "start": 537.12,
+  "duration": 4.56,
+  "text": "To a degree that is uh"
+ },
+ {
+  "start": 538.96,
+  "duration": 4.04,
+  "text": "impossible to fully understand."
+ },
+ {
+  "start": 541.68,
+  "duration": 3.8,
+  "text": "Um but you can totally imagine a"
+ },
+ {
+  "start": 543.0,
+  "duration": 3.64,
+  "text": "situation where"
+ },
+ {
+  "start": 545.48,
+  "duration": 3.04,
+  "text": "we"
+ },
+ {
+  "start": 546.64,
+  "duration": 3.68,
+  "text": "Let's say if let's say a million times"
+ },
+ {
+  "start": 548.52,
+  "duration": 3.4,
+  "text": "more energy"
+ },
+ {
+  "start": 550.32,
+  "duration": 3.28,
+  "text": "is harnessed"
+ },
+ {
+  "start": 551.92,
+  "duration": 4.12,
+  "text": "uh"
+ },
+ {
+  "start": 553.6,
+  "duration": 4.52,
+  "text": "than all of Earth's current electricity"
+ },
+ {
+  "start": 556.04,
+  "duration": 3.76,
+  "text": "usage."
+ },
+ {
+  "start": 558.12,
+  "duration": 3.96,
+  "text": "That would still only be a roughly a"
+ },
+ {
+  "start": 559.8,
+  "duration": 4.84,
+  "text": "millionth of the sun's"
+ },
+ {
+  "start": 562.08,
+  "duration": 4.44,
+  "text": "energy output."
+ },
+ {
+  "start": 564.64,
+  "duration": 3.84,
+  "text": "So, essentially if you increase Earth's"
+ },
+ {
+  "start": 566.52,
+  "duration": 4.44,
+  "text": "economy by a factor of a million, it's"
+ },
+ {
+  "start": 568.48,
+  "duration": 3.72,
+  "text": "still roughly a trillion"
+ },
+ {
+  "start": 570.96,
+  "duration": 3.08,
+  "text": "So, since we're a trillionth of the"
+ },
+ {
+  "start": 572.2,
+  "duration": 3.36,
+  "text": "sun's energy, if you increase"
+ },
+ {
+  "start": 574.04,
+  "duration": 4.16,
+  "text": "Earth's economy in in in terms of"
+ },
+ {
+  "start": 575.56,
+  "duration": 5.64,
+  "text": "electricity usage by roughly a million"
+ },
+ {
+  "start": 578.2,
+  "duration": 6.0,
+  "text": "you will be roughly 1 millionth only of"
+ },
+ {
+  "start": 581.2,
+  "duration": 4.56,
+  "text": "the sun's energy harnessed."
+ },
+ {
+  "start": 584.2,
+  "duration": 3.28,
+  "text": "But but what is it what is what is an"
+ },
+ {
+  "start": 585.76,
+  "duration": 3.16,
+  "text": "economy or an intelligence using a"
+ },
+ {
+  "start": 587.48,
+  "duration": 3.44,
+  "text": "million times more electricity than all"
+ },
+ {
+  "start": 588.92,
+  "duration": 4.92,
+  "text": "of our civilization"
+ },
+ {
+  "start": 590.92,
+  "duration": 4.32,
+  "text": "think about or look like or do?"
+ },
+ {
+  "start": 593.84,
+  "duration": 3.04,
+  "text": "It's going to be something pretty"
+ },
+ {
+  "start": 595.24,
+  "duration": 2.68,
+  "text": "magnificent."
+ },
+ {
+  "start": 596.88,
+  "duration": 3.24,
+  "text": "Uh"
+ },
+ {
+  "start": 597.92,
+  "duration": 3.96,
+  "text": "the challenge will be even vaguely"
+ },
+ {
+  "start": 600.12,
+  "duration": 4.32,
+  "text": "appreciating in that level of"
+ },
+ {
+  "start": 601.88,
+  "duration": 4.4,
+  "text": "intelligence."
+ },
+ {
+  "start": 604.44,
+  "duration": 3.32,
+  "text": "Um But it's it's safe to say it will it"
+ },
+ {
+  "start": 606.28,
+  "duration": 3.0,
+  "text": "will solve everything you can possibly"
+ },
+ {
+  "start": 607.76,
+  "duration": 4.08,
+  "text": "think of. Yes."
+ },
+ {
+  "start": 609.28,
+  "duration": 4.72,
+  "text": ">> Uh longevity being, you know,"
+ },
+ {
+  "start": 611.84,
+  "duration": 3.64,
+  "text": "certainly one of them. Um"
+ },
+ {
+  "start": 614.0,
+  "duration": 3.56,
+  "text": "and um"
+ },
+ {
+  "start": 615.48,
+  "duration": 3.48,
+  "text": "I I I do enjoy your unrelenting"
+ },
+ {
+  "start": 617.56,
+  "duration": 2.0,
+  "text": "optimism."
+ },
+ {
+  "start": 618.96,
+  "duration": 2.68,
+  "text": "Um"
+ },
+ {
+  "start": 619.56,
+  "duration": 3.08,
+  "text": "Thank you, pal. I see you I see you"
+ },
+ {
+  "start": 621.64,
+  "duration": 3.76,
+  "text": "you've you've uh"
+ },
+ {
+  "start": 622.64,
+  "duration": 4.8,
+  "text": "Hope. Hope. Yeah, exactly. You've"
+ },
+ {
+  "start": 625.4,
+  "duration": 5.16,
+  "text": "taken to heart monetizing hope, uh which"
+ },
+ {
+  "start": 627.44,
+  "duration": 5.0,
+  "text": "is pretty funny. Yeah, it was it was"
+ },
+ {
+  "start": 630.56,
+  "duration": 4.56,
+  "text": "It was Grok's It was Grok's marketing"
+ },
+ {
+  "start": 632.44,
+  "duration": 4.48,
+  "text": "advice to me when you roasted me on"
+ },
+ {
+  "start": 635.12,
+  "duration": 3.08,
+  "text": "Right, okay."
+ },
+ {
+  "start": 636.92,
+  "duration": 3.08,
+  "text": "Grok was roasting you and saying you"
+ },
+ {
+  "start": 638.2,
+  "duration": 3.04,
+  "text": "monetize hope. But hey, if you've got a"
+ },
+ {
+  "start": 640.0,
+  "duration": 3.839,
+  "text": "month it's better than monetizing"
+ },
+ {
+  "start": 641.24,
+  "duration": 3.2,
+  "text": "misery, I suppose. Yes. I don't know."
+ },
+ {
+  "start": 643.839,
+  "duration": 2.801,
+  "text": "For sure."
+ },
+ {
+  "start": 644.44,
+  "duration": 5.2,
+  "text": ">> So, yeah."
+ },
+ {
+  "start": 646.64,
+  "duration": 5.84,
+  "text": "Um But but yeah, just the the"
+ },
+ {
+  "start": 649.64,
+  "duration": 5.56,
+  "text": "When you when you have AI AI and robots"
+ },
+ {
+  "start": 652.48,
+  "duration": 2.72,
+  "text": "are going to"
+ },
+ {
+  "start": 655.24,
+  "duration": 5.88,
+  "text": "uh increase the"
+ },
+ {
+  "start": 658.24,
+  "duration": 5.32,
+  "text": "like economic output or or by by so many"
+ },
+ {
+  "start": 661.12,
+  "duration": 5.56,
+  "text": "orders of magnitude we we we cannot"
+ },
+ {
+  "start": 663.56,
+  "duration": 3.12,
+  "text": "possibly comprehend it."
+ },
+ {
+  "start": 667.0,
+  "duration": 4.0,
+  "text": "We're"
+ },
+ {
+  "start": 668.32,
+  "duration": 4.84,
+  "text": "likely in a very short time to become a"
+ },
+ {
+  "start": 671.0,
+  "duration": 4.24,
+  "text": "minority then a vast minority then a"
+ },
+ {
+  "start": 673.16,
+  "duration": 3.679,
+  "text": "microscopic minority of intelligence on"
+ },
+ {
+  "start": 675.24,
+  "duration": 2.68,
+  "text": "this planet."
+ },
+ {
+  "start": 676.839,
+  "duration": 3.121,
+  "text": "Um"
+ },
+ {
+  "start": 677.92,
+  "duration": 2.88,
+  "text": "Yes, not even on this planet but in the"
+ },
+ {
+  "start": 679.96,
+  "duration": 1.84,
+  "text": "solar system."
+ },
+ {
+  "start": 680.8,
+  "duration": 2.64,
+  "text": ">> Yes, for sure."
+ },
+ {
+  "start": 681.8,
+  "duration": 2.68,
+  "text": ">> Because um"
+ },
+ {
+  "start": 683.44,
+  "duration": 1.88,
+  "text": "Like I"
+ },
+ {
+  "start": 684.48,
+  "duration": 3.44,
+  "text": "If you know,"
+ },
+ {
+  "start": 685.32,
+  "duration": 6.12,
+  "text": "your best case outcome for"
+ },
+ {
+  "start": 687.92,
+  "duration": 6.64,
+  "text": "uh Earth for intelligence is roughly 1"
+ },
+ {
+  "start": 691.44,
+  "duration": 5.92,
+  "text": "billionth of the sun's energy."
+ },
+ {
+  "start": 694.56,
+  "duration": 5.12,
+  "text": "Uh that's your best-case outcome."
+ },
+ {
+  "start": 697.36,
+  "duration": 4.16,
+  "text": "Uh if you if you if you generate"
+ },
+ {
+  "start": 699.68,
+  "duration": 3.68,
+  "text": "intelligence only on Earth. Intercept"
+ },
+ {
+  "start": 701.52,
+  "duration": 4.88,
+  "text": "it, right?"
+ },
+ {
+  "start": 703.36,
+  "duration": 4.44,
+  "text": "Yes. Yes. It's roughly one roughly half"
+ },
+ {
+  "start": 706.4,
+  "duration": 2.88,
+  "text": "a billionth of the sun's energy hits"
+ },
+ {
+  "start": 707.8,
+  "duration": 3.32,
+  "text": "Earth, and that's the vast majority of"
+ },
+ {
+  "start": 709.28,
+  "duration": 3.96,
+  "text": "energy that that's out there."
+ },
+ {
+  "start": 711.12,
+  "duration": 4.16,
+  "text": "Um but that that we can access."
+ },
+ {
+  "start": 713.24,
+  "duration": 3.24,
+  "text": "Uh so"
+ },
+ {
+  "start": 715.28,
+  "duration": 3.08,
+  "text": "uh"
+ },
+ {
+  "start": 716.48,
+  "duration": 3.2,
+  "text": "really the intelligence in the solar"
+ },
+ {
+  "start": 718.36,
+  "duration": 4.08,
+  "text": "system"
+ },
+ {
+  "start": 719.68,
+  "duration": 5.52,
+  "text": "will be many orders of magnitude greater"
+ },
+ {
+  "start": 722.44,
+  "duration": 5.64,
+  "text": "than the intelligence on Earth itself."
+ },
+ {
+  "start": 725.2,
+  "duration": 5.6,
+  "text": "How May I ask you a question, Elon? Um"
+ },
+ {
+  "start": 728.08,
+  "duration": 5.36,
+  "text": "how far out can you see? How many years"
+ },
+ {
+  "start": 730.8,
+  "duration": 5.2,
+  "text": "out can you make reasonable predictions"
+ },
+ {
+  "start": 733.44,
+  "duration": 2.56,
+  "text": "right now?"
+ },
+ {
+  "start": 740.28,
+  "duration": 5.0,
+  "text": "It's hard to predict the"
+ },
+ {
+  "start": 742.88,
+  "duration": 5.4,
+  "text": "the the path exactly, especially if it"
+ },
+ {
+  "start": 745.28,
+  "duration": 5.16,
+  "text": "cuz often things are kind of an S curve"
+ },
+ {
+  "start": 748.28,
+  "duration": 4.2,
+  "text": "uh or a series of S curves where it"
+ },
+ {
+  "start": 750.44,
+  "duration": 3.84,
+  "text": "starts off slow,"
+ },
+ {
+  "start": 752.48,
+  "duration": 3.76,
+  "text": "uh grows exponentially, hits a linear"
+ },
+ {
+  "start": 754.28,
+  "duration": 4.68,
+  "text": "zone, and then goes logarithmic."
+ },
+ {
+  "start": 756.24,
+  "duration": 4.44,
+  "text": "Um that generally has been what what"
+ },
+ {
+  "start": 758.96,
+  "duration": 4.04,
+  "text": "I've seen with the breakthroughs in in"
+ },
+ {
+  "start": 760.68,
+  "duration": 4.0,
+  "text": "in AI AI, for example, is you'll you'll"
+ },
+ {
+  "start": 763.0,
+  "duration": 2.56,
+  "text": "there'll be some breakthrough, it'll do"
+ },
+ {
+  "start": 764.68,
+  "duration": 2.48,
+  "text": "uh"
+ },
+ {
+  "start": 765.56,
+  "duration": 2.76,
+  "text": "have an S curve, but and then it looks"
+ },
+ {
+  "start": 767.16,
+  "duration": 2.6,
+  "text": "like it's just going to go to infinity,"
+ },
+ {
+  "start": 768.32,
+  "duration": 2.16,
+  "text": "but then you hit logarithmic returns,"
+ },
+ {
+  "start": 769.76,
+  "duration": 3.12,
+  "text": "and then all of a sudden there's another"
+ },
+ {
+  "start": 770.48,
+  "duration": 4.24,
+  "text": "breakthrough. Yeah. Um"
+ },
+ {
+  "start": 772.88,
+  "duration": 4.56,
+  "text": "so progress in AI is just a sort of"
+ },
+ {
+  "start": 774.72,
+  "duration": 5.8,
+  "text": "series of uh you know, sort of"
+ },
+ {
+  "start": 777.44,
+  "duration": 4.72,
+  "text": "overlapping S curves. Um connected S"
+ },
+ {
+  "start": 780.52,
+  "duration": 4.16,
+  "text": "curves."
+ },
+ {
+  "start": 782.16,
+  "duration": 2.52,
+  "text": "Um"
+ },
+ {
+  "start": 785.0,
+  "duration": 3.32,
+  "text": "I mean, there was a point where you"
+ },
+ {
+  "start": 786.24,
+  "duration": 4.24,
+  "text": "could probably predict out a decade or"
+ },
+ {
+  "start": 788.32,
+  "duration": 3.16,
+  "text": "two decades."
+ },
+ {
+  "start": 790.48,
+  "duration": 3.2,
+  "text": "What are your thoughts now?"
+ },
+ {
+  "start": 791.48,
+  "duration": 2.2,
+  "text": ">> Yeah."
+ },
+ {
+  "start": 802.24,
+  "duration": 3.32,
+  "text": "Okay, this is going to sound pretty"
+ },
+ {
+  "start": 803.64,
+  "duration": 3.84,
+  "text": "crazy."
+ },
+ {
+  "start": 805.56,
+  "duration": 3.72,
+  "text": "It's okay. We we've been we've been"
+ },
+ {
+  "start": 807.48,
+  "duration": 4.32,
+  "text": "talking about crazy stuff. Sure, there's"
+ },
+ {
+  "start": 809.28,
+  "duration": 6.0,
+  "text": "a receptive audience to wild"
+ },
+ {
+  "start": 811.8,
+  "duration": 6.04,
+  "text": "prognostications. Yes."
+ },
+ {
+  "start": 815.28,
+  "duration": 2.56,
+  "text": "Um"
+ },
+ {
+  "start": 820.76,
+  "duration": 5.04,
+  "text": "I'd say the economy is 10 times this its"
+ },
+ {
+  "start": 823.2,
+  "duration": 4.28,
+  "text": "current size in 10 years."
+ },
+ {
+  "start": 825.8,
+  "duration": 4.04,
+  "text": "Greater than."
+ },
+ {
+  "start": 827.48,
+  "duration": 2.36,
+  "text": "Okay."
+ },
+ {
+  "start": 830.6,
+  "duration": 2.0,
+  "text": "Um"
+ },
+ {
+  "start": 832.0,
+  "duration": 3.0,
+  "text": "Yeah, you"
+ },
+ {
+  "start": 832.6,
+  "duration": 5.88,
+  "text": ">> saying something. Yeah, you said triple"
+ },
+ {
+  "start": 835.0,
+  "duration": 5.64,
+  "text": "digit growth in in 5 plus years from now"
+ },
+ {
+  "start": 838.48,
+  "duration": 4.52,
+  "text": "on on GDP"
+ },
+ {
+  "start": 840.64,
+  "duration": 3.6,
+  "text": "and 10x the economy."
+ },
+ {
+  "start": 843.0,
+  "duration": 4.08,
+  "text": "But in terms of your ability"
+ },
+ {
+  "start": 844.24,
+  "duration": 4.04,
+  "text": ">> I feel like that's that's that's a 10x"
+ },
+ {
+  "start": 847.08,
+  "duration": 3.64,
+  "text": "in roughly"
+ },
+ {
+  "start": 848.28,
+  "duration": 5.76,
+  "text": "10 years."
+ },
+ {
+  "start": 850.72,
+  "duration": 3.32,
+  "text": "Um I feel is a"
+ },
+ {
+  "start": 854.84,
+  "duration": 3.36,
+  "text": "It actually a fairly comfortable"
+ },
+ {
+  "start": 856.52,
+  "duration": 3.16,
+  "text": "prediction"
+ },
+ {
+  "start": 858.2,
+  "duration": 3.8,
+  "text": "with"
+ },
+ {
+  "start": 859.68,
+  "duration": 4.76,
+  "text": "This is obviously if there's like World"
+ },
+ {
+  "start": 862.0,
+  "duration": 3.68,
+  "text": "War or something that that could put a"
+ },
+ {
+  "start": 864.44,
+  "duration": 4.0,
+  "text": "kink in those"
+ },
+ {
+  "start": 865.68,
+  "duration": 4.6,
+  "text": "plans or those expectations. Yeah. Uh"
+ },
+ {
+  "start": 868.44,
+  "duration": 5.28,
+  "text": "but in the absence of World War current"
+ },
+ {
+  "start": 870.28,
+  "duration": 6.2,
+  "text": "trends continue, I would say that"
+ },
+ {
+  "start": 873.72,
+  "duration": 3.8,
+  "text": "the economy 10x is in 10 years."
+ },
+ {
+  "start": 876.48,
+  "duration": 2.88,
+  "text": "Love it."
+ },
+ {
+  "start": 877.52,
+  "duration": 5.04,
+  "text": "Elon's predicting the global economy"
+ },
+ {
+  "start": 879.36,
+  "duration": 6.4,
+  "text": "hits 10x its current size in 10 years"
+ },
+ {
+  "start": 882.56,
+  "duration": 6.279,
+  "text": "driven by AI and robotics increasing"
+ },
+ {
+  "start": 885.76,
+  "duration": 5.52,
+  "text": "output by orders of magnitude. So Elon"
+ },
+ {
+  "start": 888.839,
+  "duration": 5.121,
+  "text": "starts with his energy framing. That's"
+ },
+ {
+  "start": 891.28,
+  "duration": 4.72,
+  "text": "really useful for context. Right now,"
+ },
+ {
+  "start": 893.96,
+  "duration": 4.8,
+  "text": "all of Earth's electricity usage is"
+ },
+ {
+  "start": 896.0,
+  "duration": 5.32,
+  "text": "roughly a billionth of the sun's total"
+ },
+ {
+  "start": 898.76,
+  "duration": 4.84,
+  "text": "energy output. A billionth. So even if"
+ },
+ {
+  "start": 901.32,
+  "duration": 4.32,
+  "text": "you scaled Earth's energy consumption by"
+ },
+ {
+  "start": 903.6,
+  "duration": 3.6,
+  "text": "a factor of a million, which is an"
+ },
+ {
+  "start": 905.64,
+  "duration": 4.36,
+  "text": "absurd amount, you'd still only be"
+ },
+ {
+  "start": 907.2,
+  "duration": 5.32,
+  "text": "capturing a millionth of what the sun"
+ },
+ {
+  "start": 910.0,
+  "duration": 4.52,
+  "text": "puts out. Ceiling for growth is so far"
+ },
+ {
+  "start": 912.52,
+  "duration": 4.0,
+  "text": "above where we are today that we can"
+ },
+ {
+  "start": 914.52,
+  "duration": 3.96,
+  "text": "barely wrap our heads around it. And"
+ },
+ {
+  "start": 916.52,
+  "duration": 4.28,
+  "text": "when you pair that energy potential with"
+ },
+ {
+  "start": 918.48,
+  "duration": 5.4,
+  "text": "AI systems that could be orders of"
+ },
+ {
+  "start": 920.8,
+  "duration": 5.32,
+  "text": "magnitude smarter than humans, economic"
+ },
+ {
+  "start": 923.88,
+  "duration": 5.08,
+  "text": "output becomes something we don't have a"
+ },
+ {
+  "start": 926.12,
+  "duration": 5.24,
+  "text": "way to measure yet. So, Elon's talking"
+ },
+ {
+  "start": 928.96,
+  "duration": 4.72,
+  "text": "about AI and robotics increasing"
+ },
+ {
+  "start": 931.36,
+  "duration": 4.4,
+  "text": "economic output by so many orders of"
+ },
+ {
+  "start": 933.68,
+  "duration": 3.96,
+  "text": "magnitude that we can't possibly"
+ },
+ {
+  "start": 935.76,
+  "duration": 4.8,
+  "text": "comprehend it. Those are his words, not"
+ },
+ {
+  "start": 937.64,
+  "duration": 5.12,
+  "text": "mine, but the 10x number, he says he's"
+ },
+ {
+  "start": 940.56,
+  "duration": 3.68,
+  "text": "fairly comfortable with that. And that's"
+ },
+ {
+  "start": 942.76,
+  "duration": 3.24,
+  "text": "why I think this is such a big"
+ },
+ {
+  "start": 944.24,
+  "duration": 3.88,
+  "text": "prediction. If you look around, we're"
+ },
+ {
+  "start": 946.0,
+  "duration": 4.2,
+  "text": "already seeing AI compress timelines"
+ },
+ {
+  "start": 948.12,
+  "duration": 4.8,
+  "text": "across industries. Drug discovery that"
+ },
+ {
+  "start": 950.2,
+  "duration": 5.32,
+  "text": "took 5 years now takes months. Code that"
+ },
+ {
+  "start": 952.92,
+  "duration": 5.04,
+  "text": "took a team of developers weeks can be"
+ },
+ {
+  "start": 955.52,
+  "duration": 4.28,
+  "text": "roughed out in hours. And it's not just"
+ },
+ {
+  "start": 957.96,
+  "duration": 4.24,
+  "text": "those two areas, it's happening across"
+ },
+ {
+  "start": 959.8,
+  "duration": 4.44,
+  "text": "legal review, financial modeling,"
+ },
+ {
+  "start": 962.2,
+  "duration": 4.0,
+  "text": "content production, you name it. When"
+ },
+ {
+  "start": 964.24,
+  "duration": 4.4,
+  "text": "those efficiency gains compound across"
+ },
+ {
+  "start": 966.2,
+  "duration": 5.32,
+  "text": "every sector at the same time, 10x in a"
+ },
+ {
+  "start": 968.64,
+  "duration": 4.72,
+  "text": "decade starts to feel less crazy. Elon's"
+ },
+ {
+  "start": 971.52,
+  "duration": 3.64,
+  "text": "saying AI progress doesn't move in a"
+ },
+ {
+  "start": 973.36,
+  "duration": 3.72,
+  "text": "straight line, you get a breakthrough,"
+ },
+ {
+  "start": 975.16,
+  "duration": 4.32,
+  "text": "it accelerates faster, then it flattens"
+ },
+ {
+  "start": 977.08,
+  "duration": 4.24,
+  "text": "out the next time one comes along. And"
+ },
+ {
+  "start": 979.48,
+  "duration": 4.16,
+  "text": "the overall trajectory is a series of"
+ },
+ {
+  "start": 981.32,
+  "duration": 4.6,
+  "text": "these overlapping S curves. That's a"
+ },
+ {
+  "start": 983.64,
+  "duration": 4.76,
+  "text": "more realistic model than people who say"
+ },
+ {
+  "start": 985.92,
+  "duration": 4.36,
+  "text": "AI will hit wall or the ones who think"
+ },
+ {
+  "start": 988.4,
+  "duration": 4.04,
+  "text": "AI goes to infinity. Closer to what"
+ },
+ {
+  "start": 990.28,
+  "duration": 4.72,
+  "text": "happens in practice, bursts of rapid"
+ },
+ {
+  "start": 992.44,
+  "duration": 4.48,
+  "text": "progress followed by consolidation, then"
+ },
+ {
+  "start": 995.0,
+  "duration": 3.44,
+  "text": "another burst. And each one takes you"
+ },
+ {
+  "start": 996.92,
+  "duration": 3.72,
+  "text": "further than the last because you're"
+ },
+ {
+  "start": 998.44,
+  "duration": 5.52,
+  "text": "building on a higher baseline. There is"
+ },
+ {
+  "start": 1000.64,
+  "duration": 6.24,
+  "text": "though one caveat. Elon's saying barring"
+ },
+ {
+  "start": 1003.96,
+  "duration": 4.32,
+  "text": "World War III, this is what he expects."
+ },
+ {
+  "start": 1006.88,
+  "duration": 3.56,
+  "text": "The bottleneck for this kind of growth"
+ },
+ {
+  "start": 1008.28,
+  "duration": 4.36,
+  "text": "probably isn't the technology anymore."
+ },
+ {
+  "start": 1010.44,
+  "duration": 4.04,
+  "text": "Geopolitics, regulation, energy"
+ },
+ {
+  "start": 1012.64,
+  "duration": 3.36,
+  "text": "buildout, governments keeping pace with"
+ },
+ {
+  "start": 1014.48,
+  "duration": 3.8,
+  "text": "what the tech can already do. The"
+ },
+ {
+  "start": 1016.0,
+  "duration": 4.6,
+  "text": "compute is there, Jensen just showed us"
+ },
+ {
+  "start": 1018.28,
+  "duration": 4.2,
+  "text": "that. The AI models are improving every"
+ },
+ {
+  "start": 1020.6,
+  "duration": 4.12,
+  "text": "few months. Question is whether the rest"
+ },
+ {
+  "start": 1022.48,
+  "duration": 4.12,
+  "text": "of the world could build the power grids"
+ },
+ {
+  "start": 1024.72,
+  "duration": 3.359,
+  "text": "and the data centers fast enough to"
+ },
+ {
+  "start": 1026.6,
+  "duration": 3.8,
+  "text": "capture that growth. From what I can"
+ },
+ {
+  "start": 1028.079,
+  "duration": 3.88,
+  "text": "tell, some countries are moving on this,"
+ },
+ {
+  "start": 1030.4,
+  "duration": 3.799,
+  "text": "others aren't, and that gap is going to"
+ },
+ {
+  "start": 1031.959,
+  "duration": 3.88,
+  "text": "define the next decade. Now, if you"
+ },
+ {
+  "start": 1034.199,
+  "duration": 5.361,
+  "text": "enjoyed this video, why not consider"
+ },
+ {
+  "start": 1035.839,
+  "duration": 3.721,
+  "text": "hitting subscribe? Cheers."
+ }
+]

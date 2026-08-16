@@ -1,0 +1,3197 @@
+[
+ {
+  "start": 0.0,
+  "duration": 3.28,
+  "text": "The story of Cursor is quite possibly"
+ },
+ {
+  "start": 1.8,
+  "duration": 3.76,
+  "text": "the greatest comeback story in the"
+ },
+ {
+  "start": 3.28,
+  "duration": 3.68,
+  "text": "history of AI. Just 90 days ago, [music]"
+ },
+ {
+  "start": 5.56,
+  "duration": 2.84,
+  "text": "some of the smartest people in tech had"
+ },
+ {
+  "start": 6.96,
+  "duration": 3.52,
+  "text": "completely buried this company. They"
+ },
+ {
+  "start": 8.4,
+  "duration": 3.52,
+  "text": "gave up on it, and Cursor was just an AI"
+ },
+ {
+  "start": 10.48,
+  "duration": 3.4,
+  "text": "wrapper that had raised too much money,"
+ },
+ {
+  "start": 11.92,
+  "duration": 3.84,
+  "text": "and Anthropic was about to crush them."
+ },
+ {
+  "start": 13.88,
+  "duration": 3.64,
+  "text": "Then, seemingly overnight, everything"
+ },
+ {
+  "start": 15.76,
+  "duration": 3.52,
+  "text": "changed. If you look back to January of"
+ },
+ {
+  "start": 17.52,
+  "duration": 3.96,
+  "text": "last year, they were running at about"
+ },
+ {
+  "start": 19.28,
+  "duration": 4.68,
+  "text": "$100 million in ARR. [music] Fast"
+ },
+ {
+  "start": 21.48,
+  "duration": 4.0,
+  "text": "forward to today, that number is 3"
+ },
+ {
+  "start": 23.96,
+  "duration": 3.96,
+  "text": "billion. This is one of the fastest"
+ },
+ {
+  "start": 25.48,
+  "duration": 5.16,
+  "text": "software ramps in history, way faster"
+ },
+ {
+  "start": 27.92,
+  "duration": 3.6,
+  "text": "than OpenAI. So, why? And on this"
+ },
+ {
+  "start": 30.64,
+  "duration": 3.2,
+  "text": "episode, we're going to discover the"
+ },
+ {
+  "start": 31.52,
+  "duration": 4.12,
+  "text": "moat that just about every single critic"
+ },
+ {
+  "start": 33.84,
+  "duration": 3.8,
+  "text": "on the internet missed. To truly"
+ },
+ {
+  "start": 35.64,
+  "duration": 4.12,
+  "text": "understand how impressive of a run-up"
+ },
+ {
+  "start": 37.64,
+  "duration": 4.0,
+  "text": "Cursor's had, we have to start from the"
+ },
+ {
+  "start": 39.76,
+  "duration": 5.32,
+  "text": "beginning. So, Cursor was founded by"
+ },
+ {
+  "start": 41.64,
+  "duration": 6.0,
+  "text": "four MIT graduates in 2022. Their"
+ },
+ {
+  "start": 45.08,
+  "duration": 5.16,
+  "text": "founder, Michael Truel, is only 25 years"
+ },
+ {
+  "start": 47.64,
+  "duration": 4.52,
+  "text": "old right now. He was 23 when it was"
+ },
+ {
+  "start": 50.24,
+  "duration": 3.72,
+  "text": "founded. So, it's an incredibly young"
+ },
+ {
+  "start": 52.16,
+  "duration": 4.88,
+  "text": "team. All four of these founders, by the"
+ },
+ {
+  "start": 53.96,
+  "duration": 5.44,
+  "text": "way, are on the Forbes 30 under 30 list."
+ },
+ {
+  "start": 57.04,
+  "duration": 3.96,
+  "text": "So, massively successful young company."
+ },
+ {
+  "start": 59.4,
+  "duration": 3.92,
+  "text": "But, what were they building? Well, they"
+ },
+ {
+  "start": 61.0,
+  "duration": 4.92,
+  "text": "discovered a problem. If all these new"
+ },
+ {
+  "start": 63.32,
+  "duration": 5.2,
+  "text": "AI models, like Claude, like ChatGPT,"
+ },
+ {
+  "start": 65.92,
+  "duration": 5.08,
+  "text": "could code for people, you would still"
+ },
+ {
+  "start": 68.52,
+  "duration": 5.48,
+  "text": "need some sort of a system, some form of"
+ },
+ {
+  "start": 71.0,
+  "duration": 5.56,
+  "text": "a harness, some form of a coding editor"
+ },
+ {
+  "start": 74.0,
+  "duration": 4.48,
+  "text": "to be modernized around new AI coding"
+ },
+ {
+  "start": 76.56,
+  "duration": 3.6,
+  "text": "models. Traditionally, you would have an"
+ },
+ {
+  "start": 78.48,
+  "duration": 3.52,
+  "text": "IDE, an integrated developer"
+ },
+ {
+  "start": 80.16,
+  "duration": 3.88,
+  "text": "environment, and you would use this to"
+ },
+ {
+  "start": 82.0,
+  "duration": 4.12,
+  "text": "kind of like edit your software, see"
+ },
+ {
+  "start": 84.04,
+  "duration": 3.44,
+  "text": "what the code looks like in reality,"
+ },
+ {
+  "start": 86.12,
+  "duration": 3.36,
+  "text": "like right next to it, side-by-side"
+ },
+ {
+  "start": 87.48,
+  "duration": 4.52,
+  "text": "screen. But, there was nothing quite for"
+ },
+ {
+  "start": 89.48,
+  "duration": 5.08,
+  "text": "that when it came to coding AI models."
+ },
+ {
+  "start": 92.0,
+  "duration": 4.64,
+  "text": "Cursor wanted to be that. And so, they"
+ },
+ {
+  "start": 94.56,
+  "duration": 3.28,
+  "text": "forked VS Code, which is a popular"
+ },
+ {
+  "start": 96.64,
+  "duration": 4.36,
+  "text": "open-source software program from"
+ },
+ {
+  "start": 97.84,
+  "duration": 6.08,
+  "text": "Microsoft, and they created what critics"
+ },
+ {
+  "start": 101.0,
+  "duration": 5.32,
+  "text": "ended up calling it a wrapper, a harness"
+ },
+ {
+  "start": 103.92,
+  "duration": 4.36,
+  "text": "around AI models. Now, initially, the"
+ },
+ {
+  "start": 106.32,
+  "duration": 4.28,
+  "text": "criticism was, \"This is just an AI"
+ },
+ {
+  "start": 108.28,
+  "duration": 3.96,
+  "text": "wrapper, and the actual brain, the AI"
+ },
+ {
+  "start": 110.6,
+  "duration": 2.6,
+  "text": "models, are the smartest thing and the"
+ },
+ {
+  "start": 112.24,
+  "duration": 2.84,
+  "text": "most valuable thing, and they'll"
+ },
+ {
+  "start": 113.2,
+  "duration": 3.92,
+  "text": "eventually replace the wrapper.\" That"
+ },
+ {
+  "start": 115.08,
+  "duration": 4.92,
+  "text": "actually didn't didn't end up happening."
+ },
+ {
+  "start": 117.12,
+  "duration": 4.96,
+  "text": "If you look at this crazy growth curve"
+ },
+ {
+  "start": 120.0,
+  "duration": 4.76,
+  "text": "that we have on the screen right now, um"
+ },
+ {
+  "start": 122.08,
+  "duration": 6.08,
+  "text": "they started off in Jan 2025 with a $100"
+ },
+ {
+  "start": 124.76,
+  "duration": 6.12,
+  "text": "million ARR. That then 5x a few months"
+ },
+ {
+  "start": 128.16,
+  "duration": 4.88,
+  "text": "later $500 million, and then by the end"
+ },
+ {
+  "start": 130.88,
+  "duration": 4.4,
+  "text": "of 2025 they were at $1 billion. And"
+ },
+ {
+  "start": 133.04,
+  "duration": 5.32,
+  "text": "then we just got the news this week that"
+ },
+ {
+  "start": 135.28,
+  "duration": 4.44,
+  "text": "they hit $3 billion. Now,"
+ },
+ {
+  "start": 138.36,
+  "duration": 3.64,
+  "text": "what's crazy about this is their"
+ },
+ {
+  "start": 139.72,
+  "duration": 3.6,
+  "text": "projection uh for the end of this year"
+ },
+ {
+  "start": 142.0,
+  "duration": 2.72,
+  "text": "is $6 billion."
+ },
+ {
+  "start": 143.32,
+  "duration": 4.04,
+  "text": "I actually think they might kind of blow"
+ },
+ {
+  "start": 144.72,
+  "duration": 4.52,
+  "text": "the roof on this entirely. Um it sounds"
+ },
+ {
+  "start": 147.36,
+  "duration": 3.64,
+  "text": "similar to Anthropic um because"
+ },
+ {
+  "start": 149.24,
+  "duration": 3.24,
+  "text": "Anthropic started with Claude Code, and"
+ },
+ {
+  "start": 151.0,
+  "duration": 3.0,
+  "text": "they had this kind of like meteoric"
+ },
+ {
+  "start": 152.48,
+  "duration": 3.28,
+  "text": "exponential rise. The same thing is"
+ },
+ {
+  "start": 154.0,
+  "duration": 4.52,
+  "text": "happening with Cursor, but they have a"
+ },
+ {
+  "start": 155.76,
+  "duration": 4.84,
+  "text": "very different moat. 67% of the Fortune"
+ },
+ {
+  "start": 158.52,
+  "duration": 3.56,
+  "text": "500 companies all use Cursor, and they"
+ },
+ {
+  "start": 160.6,
+  "duration": 3.04,
+  "text": "went from being the hottest commodity to"
+ },
+ {
+  "start": 162.08,
+  "duration": 2.92,
+  "text": "the most criticized commodity to now"
+ },
+ {
+  "start": 163.64,
+  "duration": 3.84,
+  "text": "potentially being acquired by one of the"
+ },
+ {
+  "start": 165.0,
+  "duration": 4.4,
+  "text": "biggest frontier AI labs in the world."
+ },
+ {
+  "start": 167.48,
+  "duration": 3.2,
+  "text": "Yeah, it's amazing how quick the tides"
+ },
+ {
+  "start": 169.4,
+  "duration": 2.84,
+  "text": "have turned. I remember back in the day"
+ },
+ {
+  "start": 170.68,
+  "duration": 3.84,
+  "text": "Cursor was actually the hottest piece of"
+ },
+ {
+  "start": 172.24,
+  "duration": 4.88,
+  "text": "software in AI because everyone was"
+ },
+ {
+  "start": 174.52,
+  "duration": 4.88,
+  "text": "using it to write my code. Then the AI"
+ },
+ {
+  "start": 177.12,
+  "duration": 3.72,
+  "text": "models that came out like ChatGPT and"
+ },
+ {
+  "start": 179.4,
+  "duration": 2.76,
+  "text": "Anthropic's Claude, they kind of crushed"
+ },
+ {
+  "start": 180.84,
+  "duration": 2.92,
+  "text": "it. Everyone forgot about it. The"
+ },
+ {
+  "start": 182.16,
+  "duration": 3.2,
+  "text": "comeback story is huge, and it's a"
+ },
+ {
+  "start": 183.76,
+  "duration": 3.28,
+  "text": "testament to where the AI industry is"
+ },
+ {
+  "start": 185.36,
+  "duration": 2.72,
+  "text": "headed now. A big part of this we're"
+ },
+ {
+  "start": 187.04,
+  "duration": 3.0,
+  "text": "going to talk about all the time is"
+ },
+ {
+  "start": 188.08,
+  "duration": 4.36,
+  "text": "Harness. Is Harness, if you think about"
+ },
+ {
+  "start": 190.04,
+  "duration": 4.8,
+  "text": "like a human being and the LLM being the"
+ },
+ {
+  "start": 192.44,
+  "duration": 3.76,
+  "text": "brain, a basic LLM is kind of like a"
+ },
+ {
+  "start": 194.84,
+  "duration": 3.0,
+  "text": "brain that's been concussed a thousand"
+ },
+ {
+  "start": 196.2,
+  "duration": 4.0,
+  "text": "times. It has no memory. It has no"
+ },
+ {
+  "start": 197.84,
+  "duration": 4.8,
+  "text": "ability to kind of function outside of"
+ },
+ {
+  "start": 200.2,
+  "duration": 4.52,
+  "text": "itself. The Harness is the body. It's"
+ },
+ {
+  "start": 202.64,
+  "duration": 3.56,
+  "text": "the containing mechanism that provides"
+ },
+ {
+  "start": 204.72,
+  "duration": 3.68,
+  "text": "the system with memory. It provides the"
+ },
+ {
+  "start": 206.2,
+  "duration": 3.48,
+  "text": "system with uh custom tool sets and"
+ },
+ {
+  "start": 208.4,
+  "duration": 3.0,
+  "text": "inputs and outputs, and it gives it"
+ },
+ {
+  "start": 209.68,
+  "duration": 3.4,
+  "text": "everything it needs to think critically."
+ },
+ {
+  "start": 211.4,
+  "duration": 4.24,
+  "text": "So, that's why you'll notice that on"
+ },
+ {
+  "start": 213.08,
+  "duration": 4.68,
+  "text": "some of these Harness companies, they're"
+ },
+ {
+  "start": 215.64,
+  "duration": 4.16,
+  "text": "actually just making a living off of"
+ },
+ {
+  "start": 217.76,
+  "duration": 3.24,
+  "text": "building harnesses for AI models in the"
+ },
+ {
+  "start": 219.8,
+  "duration": 3.159,
+  "text": "hopes that they could do so better than"
+ },
+ {
+  "start": 221.0,
+  "duration": 3.84,
+  "text": "companies like Anthropic, better than"
+ },
+ {
+  "start": 222.959,
+  "duration": 4.081,
+  "text": "companies like OpenAI. And funny enough,"
+ },
+ {
+  "start": 224.84,
+  "duration": 3.84,
+  "text": "even though they made some progress in"
+ },
+ {
+  "start": 227.04,
+  "duration": 3.32,
+  "text": "creating these harnesses, people were"
+ },
+ {
+  "start": 228.68,
+  "duration": 4.72,
+  "text": "still kind of writing them off as"
+ },
+ {
+  "start": 230.36,
+  "duration": 4.84,
+  "text": "trivial and non-necessary because I mean"
+ },
+ {
+  "start": 233.4,
+  "duration": 3.4,
+  "text": "if you think about it Anthropic has the"
+ },
+ {
+  "start": 235.2,
+  "duration": 3.56,
+  "text": "intelligence, OpenAI has the"
+ },
+ {
+  "start": 236.8,
+  "duration": 4.48,
+  "text": "intelligence, why is just a wrapper"
+ },
+ {
+  "start": 238.76,
+  "duration": 4.44,
+  "text": "going to make a difference on that? And"
+ },
+ {
+  "start": 241.28,
+  "duration": 3.12,
+  "text": "I think that was the single point that a"
+ },
+ {
+  "start": 243.2,
+  "duration": 2.8,
+  "text": "lot of people got confused on and"
+ },
+ {
+  "start": 244.4,
+  "duration": 3.64,
+  "text": "tripped up on."
+ },
+ {
+  "start": 246.0,
+  "duration": 4.44,
+  "text": "And that's not necessarily true. Yeah, I"
+ },
+ {
+  "start": 248.04,
+  "duration": 6.08,
+  "text": "think the the best way to analogize"
+ },
+ {
+  "start": 250.44,
+  "duration": 5.519,
+  "text": "around this is if an AI model is the"
+ },
+ {
+  "start": 254.12,
+  "duration": 3.48,
+  "text": "brain, you still need a bunch of"
+ },
+ {
+  "start": 255.959,
+  "duration": 3.441,
+  "text": "appendages. You still need the eyes to"
+ },
+ {
+  "start": 257.6,
+  "duration": 3.56,
+  "text": "take in data, you still need the ears to"
+ },
+ {
+  "start": 259.4,
+  "duration": 3.519,
+  "text": "hear things, you still need a body, a"
+ },
+ {
+  "start": 261.16,
+  "duration": 4.28,
+  "text": "medium to kind of like translate that"
+ },
+ {
+  "start": 262.919,
+  "duration": 4.641,
+  "text": "intelligence into the real life, right?"
+ },
+ {
+  "start": 265.44,
+  "duration": 3.52,
+  "text": "That is basically what Cursor is to all"
+ },
+ {
+  "start": 267.56,
+  "duration": 3.52,
+  "text": "these different AI models and that's"
+ },
+ {
+  "start": 268.96,
+  "duration": 4.32,
+  "text": "what they have proven. So, what is this"
+ },
+ {
+  "start": 271.08,
+  "duration": 4.72,
+  "text": "exact product? What is this exact mode"
+ },
+ {
+  "start": 273.28,
+  "duration": 4.28,
+  "text": "that Cursor has? It's known as the agent"
+ },
+ {
+  "start": 275.8,
+  "duration": 3.119,
+  "text": "harness as you just mentioned and the"
+ },
+ {
+  "start": 277.56,
+  "duration": 3.2,
+  "text": "way to think about it is it's kind of"
+ },
+ {
+  "start": 278.919,
+  "duration": 4.521,
+  "text": "like a scaffolding that turns like a raw"
+ },
+ {
+  "start": 280.76,
+  "duration": 5.6,
+  "text": "model into an autonomous coding agent"
+ },
+ {
+  "start": 283.44,
+  "duration": 4.76,
+  "text": "that can manage its time well, learn"
+ },
+ {
+  "start": 286.36,
+  "duration": 4.72,
+  "text": "when to use a prompt for what particular"
+ },
+ {
+  "start": 288.2,
+  "duration": 4.68,
+  "text": "intent or purpose, and most importantly,"
+ },
+ {
+  "start": 291.08,
+  "duration": 4.48,
+  "text": "do it efficiently. Um there was news"
+ },
+ {
+  "start": 292.88,
+  "duration": 5.08,
+  "text": "that broke this week that Microsoft is"
+ },
+ {
+  "start": 295.56,
+  "duration": 4.359,
+  "text": "now relinquishing all their employees"
+ },
+ {
+  "start": 297.96,
+  "duration": 4.24,
+  "text": "access to Claude code because they're"
+ },
+ {
+  "start": 299.919,
+  "duration": 4.281,
+  "text": "just using way too much money of the"
+ },
+ {
+  "start": 302.2,
+  "duration": 4.16,
+  "text": "budget that Microsoft has for it. Uh"
+ },
+ {
+  "start": 304.2,
+  "duration": 3.48,
+  "text": "Uber, they had an annual budget at the"
+ },
+ {
+  "start": 306.36,
+  "duration": 3.28,
+  "text": "start of this year for all their"
+ },
+ {
+  "start": 307.68,
+  "duration": 4.08,
+  "text": "employees, all their employees burned"
+ },
+ {
+  "start": 309.64,
+  "duration": 3.76,
+  "text": "through it in 4 months, it's completely"
+ },
+ {
+  "start": 311.76,
+  "duration": 3.6,
+  "text": "gone. So, everyone's trying to like"
+ },
+ {
+  "start": 313.4,
+  "duration": 3.08,
+  "text": "reassess how the best way is to use the"
+ },
+ {
+  "start": 315.36,
+  "duration": 2.36,
+  "text": "different coding models. It's kind of"
+ },
+ {
+  "start": 316.48,
+  "duration": 2.4,
+  "text": "like they're using it as kind of like a"
+ },
+ {
+  "start": 317.72,
+  "duration": 3.16,
+  "text": "blunt tool, they're kind of like"
+ },
+ {
+  "start": 318.88,
+  "duration": 3.2,
+  "text": "throwing kind of like stuff at it and"
+ },
+ {
+  "start": 320.88,
+  "duration": 3.2,
+  "text": "like hoping it would like come up with"
+ },
+ {
+  "start": 322.08,
+  "duration": 3.56,
+  "text": "an answer. It's very inefficient. Cursor"
+ },
+ {
+  "start": 324.08,
+  "duration": 4.04,
+  "text": "is the number one product to kind of"
+ },
+ {
+  "start": 325.64,
+  "duration": 4.44,
+  "text": "like formalize all of this and make you"
+ },
+ {
+  "start": 328.12,
+  "duration": 3.68,
+  "text": "kind of like an additional genius on top"
+ },
+ {
+  "start": 330.08,
+  "duration": 3.48,
+  "text": "of like what you're already prompting"
+ },
+ {
+  "start": 331.8,
+  "duration": 3.24,
+  "text": "with these coding models. So, the way"
+ },
+ {
+  "start": 333.56,
+  "duration": 3.04,
+  "text": "that the harness works is you kind of"
+ },
+ {
+  "start": 335.04,
+  "duration": 3.84,
+  "text": "build up different aspects of it. You"
+ },
+ {
+  "start": 336.6,
+  "duration": 4.2,
+  "text": "kind of like teach it how to use muscle"
+ },
+ {
+  "start": 338.88,
+  "duration": 4.68,
+  "text": "memory in the correct way when it comes"
+ },
+ {
+  "start": 340.8,
+  "duration": 4.24,
+  "text": "to specific flows or coding programs"
+ },
+ {
+  "start": 343.56,
+  "duration": 3.68,
+  "text": "that you're working on. It teaches you"
+ },
+ {
+  "start": 345.04,
+  "duration": 3.76,
+  "text": "how to manage your work. It spins up"
+ },
+ {
+  "start": 347.24,
+  "duration": 3.32,
+  "text": "different types of agents. It gives the"
+ },
+ {
+  "start": 348.8,
+  "duration": 4.04,
+  "text": "agents specific personalities. It"
+ },
+ {
+  "start": 350.56,
+  "duration": 3.72,
+  "text": "orchestrates these agents across"
+ },
+ {
+  "start": 352.84,
+  "duration": 2.96,
+  "text": "effectively all the workflows. So, if"
+ },
+ {
+  "start": 354.28,
+  "duration": 2.68,
+  "text": "you're a company, this is hugely"
+ },
+ {
+  "start": 355.8,
+  "duration": 2.6,
+  "text": "important cuz you have many different"
+ },
+ {
+  "start": 356.96,
+  "duration": 3.76,
+  "text": "subteams that are doing this particular"
+ },
+ {
+  "start": 358.4,
+  "duration": 5.2,
+  "text": "thing. And then, of course, this is"
+ },
+ {
+  "start": 360.72,
+  "duration": 4.72,
+  "text": "translated into distribution for Cursor"
+ },
+ {
+  "start": 363.6,
+  "duration": 5.32,
+  "text": "themselves. So, I mentioned companies,"
+ },
+ {
+  "start": 365.44,
+  "duration": 5.12,
+  "text": "67% of Fortune 500 companies use Cursor."
+ },
+ {
+  "start": 368.92,
+  "duration": 3.68,
+  "text": "And they may say like, \"Hey, we used"
+ },
+ {
+  "start": 370.56,
+  "duration": 3.72,
+  "text": "Claude code or we used GPT-5.5.\" But it"
+ },
+ {
+  "start": 372.6,
+  "duration": 3.56,
+  "text": "is through Cursor. So, they're the"
+ },
+ {
+  "start": 374.28,
+  "duration": 4.0,
+  "text": "surrounding environment that has been"
+ },
+ {
+  "start": 376.16,
+  "duration": 3.6,
+  "text": "able to build this."
+ },
+ {
+  "start": 378.28,
+  "duration": 3.0,
+  "text": "Yeah, when we think about motes, there"
+ },
+ {
+  "start": 379.76,
+  "duration": 3.04,
+  "text": "are some pretty unexpected ones that I"
+ },
+ {
+  "start": 381.28,
+  "duration": 4.0,
+  "text": "found out in researching about Cursor."
+ },
+ {
+  "start": 382.8,
+  "duration": 4.36,
+  "text": "Did you know that 3/4 of Cursor's final"
+ },
+ {
+  "start": 385.28,
+  "duration": 4.2,
+  "text": "compute was their own reinforcement"
+ },
+ {
+  "start": 387.16,
+  "duration": 4.2,
+  "text": "learning training? A lot of it was done"
+ },
+ {
+  "start": 389.48,
+  "duration": 3.24,
+  "text": "internally and proprietary. This isn't"
+ },
+ {
+  "start": 391.36,
+  "duration": 3.72,
+  "text": "stuff that you can find on GitHub. This"
+ },
+ {
+  "start": 392.72,
+  "duration": 4.48,
+  "text": "isn't open-source data. And they also"
+ },
+ {
+  "start": 395.08,
+  "duration": 4.72,
+  "text": "have a tremendous amount of data on how"
+ },
+ {
+  "start": 397.2,
+  "duration": 5.04,
+  "text": "millions of developers actually accept,"
+ },
+ {
+  "start": 399.8,
+  "duration": 4.119,
+  "text": "reject, and edit their suggestions. And"
+ },
+ {
+  "start": 402.24,
+  "duration": 3.8,
+  "text": "that feedback loop is a really big data"
+ },
+ {
+  "start": 403.919,
+  "duration": 3.641,
+  "text": "set that's also proprietary. So, they"
+ },
+ {
+  "start": 406.04,
+  "duration": 3.879,
+  "text": "take all these data sets, they loop them"
+ },
+ {
+  "start": 407.56,
+  "duration": 4.28,
+  "text": "together, and they build in this really"
+ },
+ {
+  "start": 409.919,
+  "duration": 3.881,
+  "text": "refined reinforcement learning stack on"
+ },
+ {
+  "start": 411.84,
+  "duration": 4.4,
+  "text": "top of the harness that creates a bit of"
+ },
+ {
+  "start": 413.8,
+  "duration": 4.04,
+  "text": "a mote that other companies don't have."
+ },
+ {
+  "start": 416.24,
+  "duration": 3.679,
+  "text": "And that data is incredibly valuable"
+ },
+ {
+  "start": 417.84,
+  "duration": 3.6,
+  "text": "because a lot of other companies,"
+ },
+ {
+  "start": 419.919,
+  "duration": 3.041,
+  "text": "they'll create a wrapper, it's just an"
+ },
+ {
+  "start": 421.44,
+  "duration": 3.12,
+  "text": "API to another model. They don't"
+ },
+ {
+  "start": 422.96,
+  "duration": 3.72,
+  "text": "actually get the full training loop"
+ },
+ {
+  "start": 424.56,
+  "duration": 3.72,
+  "text": "there. Cursor has figured this out, and"
+ },
+ {
+  "start": 426.68,
+  "duration": 3.36,
+  "text": "they've done so. And their new model"
+ },
+ {
+  "start": 428.28,
+  "duration": 3.88,
+  "text": "proves the thesis because now Cursor"
+ },
+ {
+  "start": 430.04,
+  "duration": 3.879,
+  "text": "isn't just a harness company. Cursor is"
+ },
+ {
+  "start": 432.16,
+  "duration": 3.88,
+  "text": "actually creating very highly"
+ },
+ {
+  "start": 433.919,
+  "duration": 4.721,
+  "text": "intelligent models, most recently with"
+ },
+ {
+  "start": 436.04,
+  "duration": 7.04,
+  "text": "Cursor 2.5, which I believe is just as"
+ },
+ {
+  "start": 438.64,
+  "duration": 6.279,
+  "text": "good as Claude Opus 4.7 and GPT-5.5"
+ },
+ {
+  "start": 443.08,
+  "duration": 3.839,
+  "text": "high, at least on some benchmarks. Like,"
+ },
+ {
+  "start": 444.919,
+  "duration": 4.201,
+  "text": "this is incredibly impressive to go from"
+ },
+ {
+  "start": 446.919,
+  "duration": 3.881,
+  "text": "just a wrapper company to an incredibly"
+ },
+ {
+  "start": 449.12,
+  "duration": 3.28,
+  "text": "powerful harness with a leading-edge"
+ },
+ {
+  "start": 450.8,
+  "duration": 3.16,
+  "text": "frontier model. I mean, we just covered"
+ },
+ {
+  "start": 452.4,
+  "duration": 3.32,
+  "text": "Google last week. They didn't even get"
+ },
+ {
+  "start": 453.96,
+  "duration": 4.0,
+  "text": "to the frontier, and now suddenly Cursor"
+ },
+ {
+  "start": 455.72,
+  "duration": 4.56,
+  "text": "is. This is a pretty big deal. Okay, so"
+ },
+ {
+  "start": 457.96,
+  "duration": 5.08,
+  "text": "some some fun facts from the recent"
+ },
+ {
+  "start": 460.28,
+  "duration": 4.88,
+  "text": "model uh I I really, really enjoy. So,"
+ },
+ {
+  "start": 463.04,
+  "duration": 4.6,
+  "text": "number one, um it is trained on a"
+ },
+ {
+  "start": 465.16,
+  "duration": 4.4,
+  "text": "completely open-source model, which is"
+ },
+ {
+  "start": 467.64,
+  "duration": 3.4,
+  "text": "significantly smaller"
+ },
+ {
+  "start": 469.56,
+  "duration": 3.8,
+  "text": "uh than the current frontier models that"
+ },
+ {
+  "start": 471.04,
+  "duration": 5.64,
+  "text": "come out of Anthropic or OpenAI. It's"
+ },
+ {
+  "start": 473.36,
+  "duration": 4.56,
+  "text": "called Kimiko 2.5. Now, if you uh"
+ },
+ {
+  "start": 476.68,
+  "duration": 3.4,
+  "text": "reading that or listening to that and"
+ },
+ {
+  "start": 477.92,
+  "duration": 5.0,
+  "text": "thinking, \"Hmm, that isn't there like a"
+ },
+ {
+  "start": 480.08,
+  "duration": 5.32,
+  "text": "Kimiko 2.6?\" You'd be right. But, they"
+ },
+ {
+  "start": 482.92,
+  "duration": 4.88,
+  "text": "use an older model and still built uh a"
+ },
+ {
+  "start": 485.4,
+  "duration": 5.44,
+  "text": "harness around it that competes directly"
+ },
+ {
+  "start": 487.8,
+  "duration": 4.16,
+  "text": "with Opus 4.7 Max and GPT 5.5 extra"
+ },
+ {
+  "start": 490.84,
+  "duration": 2.72,
+  "text": "high. I'm showing you on the screen"
+ },
+ {
+  "start": 491.96,
+  "duration": 3.8,
+  "text": "here. If you look at it, the discrepancy"
+ },
+ {
+  "start": 493.56,
+  "duration": 4.0,
+  "text": "is literally like 0.5 or like uh 1"
+ },
+ {
+  "start": 495.76,
+  "duration": 3.04,
+  "text": "percentage point. But, a few things that"
+ },
+ {
+  "start": 497.56,
+  "duration": 3.92,
+  "text": "I want to um"
+ },
+ {
+  "start": 498.8,
+  "duration": 4.68,
+  "text": "uh suggest here is look at how cheap"
+ },
+ {
+  "start": 501.48,
+  "duration": 5.68,
+  "text": "Composer 2.5, which is Cursor's frontier"
+ },
+ {
+  "start": 503.48,
+  "duration": 6.32,
+  "text": "model, is compared to GPT 5.5 extra high"
+ },
+ {
+  "start": 507.16,
+  "duration": 5.16,
+  "text": "and Opus 4.7 despite being as good. It"
+ },
+ {
+  "start": 509.8,
+  "duration": 6.28,
+  "text": "is four times uh sorry, it is eight"
+ },
+ {
+  "start": 512.32,
+  "duration": 6.719,
+  "text": "times cheaper than GPT 5.5 and 11 to 12"
+ },
+ {
+  "start": 516.08,
+  "duration": 5.0,
+  "text": "times cheaper than 4.7. But, I also want"
+ },
+ {
+  "start": 519.039,
+  "duration": 3.641,
+  "text": "to point out that another frontier AI"
+ },
+ {
+  "start": 521.08,
+  "duration": 5.24,
+  "text": "lab released their model this week. It"
+ },
+ {
+  "start": 522.68,
+  "duration": 5.84,
+  "text": "is Google Gemini 3.5 Flash, and it not"
+ },
+ {
+  "start": 526.32,
+  "duration": 4.44,
+  "text": "only is dumber, technically, than"
+ },
+ {
+  "start": 528.52,
+  "duration": 4.16,
+  "text": "Composer 2.5, this harness that is"
+ },
+ {
+  "start": 530.76,
+  "duration": 4.24,
+  "text": "wrapped around just a small careless"
+ },
+ {
+  "start": 532.68,
+  "duration": 3.76,
+  "text": "open-source model, but it is also four"
+ },
+ {
+  "start": 535.0,
+  "duration": 3.28,
+  "text": "times more expensive. So, the point I'm"
+ },
+ {
+  "start": 536.44,
+  "duration": 4.0,
+  "text": "trying to make here is this proves the"
+ },
+ {
+  "start": 538.28,
+  "duration": 3.88,
+  "text": "thesis that the harness is the moat. And"
+ },
+ {
+  "start": 540.44,
+  "duration": 3.399,
+  "text": "actually, Sam Altman recently commented"
+ },
+ {
+  "start": 542.16,
+  "duration": 4.32,
+  "text": "on this saying, \"I don't get all the"
+ },
+ {
+  "start": 543.839,
+  "duration": 4.721,
+  "text": "criticism around agent harnesses. It is"
+ },
+ {
+  "start": 546.48,
+  "duration": 4.12,
+  "text": "quite obvious that you have foundational"
+ },
+ {
+  "start": 548.56,
+  "duration": 3.84,
+  "text": "pre-training and post-training of a uh"
+ },
+ {
+  "start": 550.6,
+  "duration": 3.68,
+  "text": "foundational model, but then you also"
+ },
+ {
+  "start": 552.4,
+  "duration": 3.48,
+  "text": "need to wrap all this orchestration"
+ },
+ {
+  "start": 554.28,
+  "duration": 3.6,
+  "text": "layer around that.\" And Cursor is the"
+ },
+ {
+  "start": 555.88,
+  "duration": 4.88,
+  "text": "only one or the number one company right"
+ },
+ {
+  "start": 557.88,
+  "duration": 4.76,
+  "text": "now to have built that moat that Sam"
+ },
+ {
+  "start": 560.76,
+  "duration": 3.4,
+  "text": "Altman himself tried to acquire, and"
+ },
+ {
+  "start": 562.64,
+  "duration": 3.04,
+  "text": "they rejected it."
+ },
+ {
+  "start": 564.16,
+  "duration": 3.16,
+  "text": "That's funny. Yes, I got to give Sam"
+ },
+ {
+  "start": 565.68,
+  "duration": 3.88,
+  "text": "credit. He saw this coming. He knew what"
+ },
+ {
+  "start": 567.32,
+  "duration": 4.44,
+  "text": "was happening. He tried to acquire them."
+ },
+ {
+  "start": 569.56,
+  "duration": 4.6,
+  "text": "I believe the number was $3 billion at"
+ },
+ {
+  "start": 571.76,
+  "duration": 5.0,
+  "text": "the time. Uh now their ARR is double"
+ },
+ {
+  "start": 574.16,
+  "duration": 4.6,
+  "text": "that. So, clearly, it was a good deal"
+ },
+ {
+  "start": 576.76,
+  "duration": 3.96,
+  "text": "that he would have had. They rejected it"
+ },
+ {
+  "start": 578.76,
+  "duration": 3.72,
+  "text": "for a good reason, but there is a new"
+ },
+ {
+  "start": 580.72,
+  "duration": 2.64,
+  "text": "entrant into this deal space. We've"
+ },
+ {
+  "start": 582.48,
+  "duration": 2.72,
+  "text": "mentioned it before if you've been"
+ },
+ {
+  "start": 583.36,
+  "duration": 5.04,
+  "text": "listening to the show. Um it's Elon and"
+ },
+ {
+  "start": 585.2,
+  "duration": 5.6,
+  "text": "SpaceX. They have acquired the option to"
+ },
+ {
+  "start": 588.4,
+  "duration": 5.0,
+  "text": "purchase Cursor. Now, that option was"
+ },
+ {
+  "start": 590.8,
+  "duration": 4.32,
+  "text": "$10 billion guaranteed to Cursor. No"
+ },
+ {
+  "start": 593.4,
+  "duration": 3.4,
+  "text": "matter what happens,"
+ },
+ {
+  "start": 595.12,
+  "duration": 3.72,
+  "text": "Cursor gets $10 billion. SpaceX gets"
+ },
+ {
+  "start": 596.8,
+  "duration": 4.16,
+  "text": "paid out zero for that. That gives them"
+ },
+ {
+  "start": 598.84,
+  "duration": 4.36,
+  "text": "the right, the option to buy Cursor"
+ },
+ {
+  "start": 600.96,
+  "duration": 3.84,
+  "text": "outright for $60 billion"
+ },
+ {
+  "start": 603.2,
+  "duration": 3.88,
+  "text": "within the first 30 days of their IPO."
+ },
+ {
+  "start": 604.8,
+  "duration": 4.24,
+  "text": "Now, we have new information on this IPO"
+ },
+ {
+  "start": 607.08,
+  "duration": 4.48,
+  "text": "in that it is likely going to launch"
+ },
+ {
+  "start": 609.04,
+  "duration": 4.2,
+  "text": "June 12th. So, SpaceX is now on the"
+ },
+ {
+  "start": 611.56,
+  "duration": 4.24,
+  "text": "clock. They have until the middle of"
+ },
+ {
+  "start": 613.24,
+  "duration": 4.84,
+  "text": "July to decide if they want to spend $60"
+ },
+ {
+  "start": 615.8,
+  "duration": 4.64,
+  "text": "billion or not to acquire this company."
+ },
+ {
+  "start": 618.08,
+  "duration": 5.24,
+  "text": "It seems as if the decision has already"
+ },
+ {
+  "start": 620.44,
+  "duration": 4.84,
+  "text": "been made. It seems that Elon is going"
+ },
+ {
+  "start": 623.32,
+  "duration": 4.56,
+  "text": "to indeed buy SpaceX, and now the new"
+ },
+ {
+  "start": 625.28,
+  "duration": 5.36,
+  "text": "number is 20 times what Sam Altman"
+ },
+ {
+  "start": 627.88,
+  "duration": 4.56,
+  "text": "offered at $60 billion. So, clearly the"
+ },
+ {
+  "start": 630.64,
+  "duration": 3.68,
+  "text": "value's being realized, and now this is"
+ },
+ {
+  "start": 632.44,
+  "duration": 5.16,
+  "text": "being bundled into"
+ },
+ {
+  "start": 634.32,
+  "duration": 5.04,
+  "text": "a pretty impressive frontier AI company."
+ },
+ {
+  "start": 637.6,
+  "duration": 3.6,
+  "text": "I mean, SpaceX has the data centers in"
+ },
+ {
+  "start": 639.36,
+  "duration": 3.24,
+  "text": "space. They have all the infrastructure."
+ },
+ {
+  "start": 641.2,
+  "duration": 3.96,
+  "text": "They've been leasing out their Colossus"
+ },
+ {
+  "start": 642.6,
+  "duration": 4.0,
+  "text": "data centers to Anthropic, but all of"
+ },
+ {
+  "start": 645.16,
+  "duration": 4.92,
+  "text": "those resources are going to be"
+ },
+ {
+  "start": 646.6,
+  "duration": 5.72,
+  "text": "available to the Cursor team, and I have"
+ },
+ {
+  "start": 650.08,
+  "duration": 4.0,
+  "text": "to imagine that combining XAI with"
+ },
+ {
+  "start": 652.32,
+  "duration": 4.6,
+  "text": "Cursor is going to create a pretty"
+ },
+ {
+  "start": 654.08,
+  "duration": 4.64,
+  "text": "meaningful run on the new frontier. And"
+ },
+ {
+  "start": 656.92,
+  "duration": 3.84,
+  "text": "Anthropic and OpenAI are going to have"
+ },
+ {
+  "start": 658.72,
+  "duration": 3.92,
+  "text": "some serious competition incoming. Yeah,"
+ },
+ {
+  "start": 660.76,
+  "duration": 4.2,
+  "text": "I I think it's important to point out"
+ },
+ {
+  "start": 662.64,
+  "duration": 4.24,
+  "text": "like why this deal is so symbiotic"
+ },
+ {
+  "start": 664.96,
+  "duration": 3.52,
+  "text": "between both of these companies. So,"
+ },
+ {
+  "start": 666.88,
+  "duration": 3.48,
+  "text": "Cursor runs into a problem, right? They"
+ },
+ {
+  "start": 668.48,
+  "duration": 3.8,
+  "text": "have this amazing agent harness, but"
+ },
+ {
+  "start": 670.36,
+  "duration": 4.36,
+  "text": "they're always relying on waiting for"
+ },
+ {
+  "start": 672.28,
+  "duration": 4.16,
+  "text": "Frontier AI Labs to release new model"
+ },
+ {
+  "start": 674.72,
+  "duration": 3.4,
+  "text": "and then build a new harness around"
+ },
+ {
+  "start": 676.44,
+  "duration": 3.64,
+  "text": "them, right? So, they're like, \"Okay,"
+ },
+ {
+  "start": 678.12,
+  "duration": 3.44,
+  "text": "well, I wish we could build our own"
+ },
+ {
+  "start": 680.08,
+  "duration": 2.68,
+  "text": "models, but like we don't have enough"
+ },
+ {
+  "start": 681.56,
+  "duration": 2.64,
+  "text": "compute. So, I guess we'll take this"
+ },
+ {
+  "start": 682.76,
+  "duration": 3.24,
+  "text": "open source model and wrap a harness"
+ },
+ {
+  "start": 684.2,
+  "duration": 3.84,
+  "text": "around it.\" Ideally, you get access to"
+ },
+ {
+  "start": 686.0,
+  "duration": 4.64,
+  "text": "the foundational Frontier American model"
+ },
+ {
+  "start": 688.04,
+  "duration": 3.72,
+  "text": "first. So, Elon saw this and and"
+ },
+ {
+  "start": 690.64,
+  "duration": 2.76,
+  "text": "\"Hey, uh"
+ },
+ {
+  "start": 691.76,
+  "duration": 3.04,
+  "text": "not only will I give you the computer,"
+ },
+ {
+  "start": 693.4,
+  "duration": 3.44,
+  "text": "I'll give you access to my frontier"
+ },
+ {
+  "start": 694.8,
+  "duration": 4.12,
+  "text": "model, Grok, which gets to train on a"
+ },
+ {
+  "start": 696.84,
+  "duration": 3.88,
+  "text": "million plus, uh"
+ },
+ {
+  "start": 698.92,
+  "duration": 5.12,
+  "text": "bleeding edge GPUs that I have in"
+ },
+ {
+  "start": 700.72,
+  "duration": 5.2,
+  "text": "Colossus 1, 2, uh and in the future, 3.\""
+ },
+ {
+  "start": 704.04,
+  "duration": 3.8,
+  "text": "So, Michael Troll saw this and was like,"
+ },
+ {
+  "start": 705.92,
+  "duration": 4.08,
+  "text": "\"Hell yeah, we'll take the compute and"
+ },
+ {
+  "start": 707.84,
+  "duration": 3.72,
+  "text": "you give me an optional buyout of of $60"
+ },
+ {
+  "start": 710.0,
+  "duration": 3.52,
+  "text": "billion if this goes well, or $10"
+ },
+ {
+  "start": 711.56,
+  "duration": 3.84,
+  "text": "billion for the compute if this like"
+ },
+ {
+  "start": 713.52,
+  "duration": 3.8,
+  "text": "goes like a pear shape.\" So, that's"
+ },
+ {
+  "start": 715.4,
+  "duration": 4.68,
+  "text": "completely fine for me. Now, on Elon's"
+ },
+ {
+  "start": 717.32,
+  "duration": 4.8,
+  "text": "side, he wants nothing more"
+ },
+ {
+  "start": 720.08,
+  "duration": 3.64,
+  "text": "than to beat Sam Altman, OpenAI"
+ },
+ {
+  "start": 722.12,
+  "duration": 3.52,
+  "text": "specifically. Currently, Sam Altman is"
+ },
+ {
+  "start": 723.72,
+  "duration": 5.08,
+  "text": "sitting somewhere near the top. So, he"
+ },
+ {
+  "start": 725.64,
+  "duration": 4.64,
+  "text": "did two things. He partnered with Dario"
+ },
+ {
+  "start": 728.8,
+  "duration": 2.92,
+  "text": "uh and Anthropic recently to give them"
+ },
+ {
+  "start": 730.28,
+  "duration": 3.4,
+  "text": "compute and like make more money off of"
+ },
+ {
+  "start": 731.72,
+  "duration": 4.48,
+  "text": "that, but most importantly, he intends"
+ },
+ {
+  "start": 733.68,
+  "duration": 4.16,
+  "text": "to acquire Cursor specifically so that"
+ },
+ {
+  "start": 736.2,
+  "duration": 5.24,
+  "text": "he can get access to this harness and"
+ },
+ {
+  "start": 737.84,
+  "duration": 5.08,
+  "text": "wrap it round Grok. So, Grok overnight"
+ },
+ {
+  "start": 741.44,
+  "duration": 4.04,
+  "text": "ends up becoming"
+ },
+ {
+  "start": 742.92,
+  "duration": 5.0,
+  "text": "probably somewhere near the number one"
+ },
+ {
+  "start": 745.48,
+  "duration": 4.36,
+  "text": "coding AI model. And that instantly puts"
+ },
+ {
+  "start": 747.92,
+  "duration": 4.6,
+  "text": "Elon in the mix for the most important"
+ },
+ {
+  "start": 749.84,
+  "duration": 4.92,
+  "text": "AI race in the world, which is coding."
+ },
+ {
+  "start": 752.52,
+  "duration": 3.92,
+  "text": "Yeah, like if you believe that AI writes"
+ },
+ {
+  "start": 754.76,
+  "duration": 3.8,
+  "text": "most software over the next 5 years,"
+ },
+ {
+  "start": 756.44,
+  "duration": 4.04,
+  "text": "then Cursor becomes a toll booth. And"
+ },
+ {
+  "start": 758.56,
+  "duration": 3.2,
+  "text": "this is something that Grok didn't have"
+ },
+ {
+  "start": 760.48,
+  "duration": 2.88,
+  "text": "previously. They've been trying to build"
+ },
+ {
+  "start": 761.76,
+  "duration": 3.32,
+  "text": "a coding model. It hasn't been going"
+ },
+ {
+  "start": 763.36,
+  "duration": 3.6,
+  "text": "super great. They're training some now,"
+ },
+ {
+  "start": 765.08,
+  "duration": 3.6,
+  "text": "but Cursor gives them a shortcut right"
+ },
+ {
+  "start": 766.96,
+  "duration": 3.32,
+  "text": "to the front. And owning that toll booth"
+ },
+ {
+  "start": 768.68,
+  "duration": 3.159,
+  "text": "is far more valuable than owning the"
+ },
+ {
+  "start": 770.28,
+  "duration": 3.24,
+  "text": "cars that run by it. And that's"
+ },
+ {
+  "start": 771.839,
+  "duration": 3.481,
+  "text": "basically what Grok was prior to the"
+ },
+ {
+  "start": 773.52,
+  "duration": 3.36,
+  "text": "acquisition of Cursor and the harness."
+ },
+ {
+  "start": 775.32,
+  "duration": 3.28,
+  "text": "So, now Elon is assembling this full"
+ },
+ {
+  "start": 776.88,
+  "duration": 3.12,
+  "text": "vertical stack. He has rockets to deploy"
+ },
+ {
+  "start": 778.6,
+  "duration": 3.28,
+  "text": "the satellites, satellites to deliver"
+ },
+ {
+  "start": 780.0,
+  "duration": 3.839,
+  "text": "bandwidth, X to capture attention,"
+ },
+ {
+  "start": 781.88,
+  "duration": 4.28,
+  "text": "Colossus to train the models, and Cursor"
+ },
+ {
+  "start": 783.839,
+  "duration": 3.801,
+  "text": "to write the software as the toll booth."
+ },
+ {
+  "start": 786.16,
+  "duration": 2.8,
+  "text": "Then, there's Grok on top of all of this"
+ },
+ {
+  "start": 787.64,
+  "duration": 3.68,
+  "text": "to talk to the users. It's this really"
+ },
+ {
+  "start": 788.96,
+  "duration": 4.52,
+  "text": "unbelievably compelling stack. And I"
+ },
+ {
+  "start": 791.32,
+  "duration": 5.8,
+  "text": "think SpaceX has this super unique"
+ },
+ {
+  "start": 793.48,
+  "duration": 5.359,
+  "text": "ability to kind of change the AI"
+ },
+ {
+  "start": 797.12,
+  "duration": 3.04,
+  "text": "industry at their will. Like currently,"
+ },
+ {
+  "start": 798.839,
+  "duration": 2.961,
+  "text": "they're empowering Anthropic by giving"
+ },
+ {
+  "start": 800.16,
+  "duration": 3.32,
+  "text": "them the data centers, but we both know"
+ },
+ {
+  "start": 801.8,
+  "duration": 3.72,
+  "text": "there's a 3-month option on that that"
+ },
+ {
+  "start": 803.48,
+  "duration": 3.44,
+  "text": "they're not beholden to. So, in In that"
+ },
+ {
+  "start": 805.52,
+  "duration": 2.88,
+  "text": "Cursor does really come up with some"
+ },
+ {
+  "start": 806.92,
+  "duration": 2.56,
+  "text": "breakthrough training, in the case that"
+ },
+ {
+  "start": 808.4,
+  "duration": 3.04,
+  "text": "Cursor comes up with some breakthrough"
+ },
+ {
+  "start": 809.48,
+  "duration": 3.52,
+  "text": "models, it needs all the training data."
+ },
+ {
+  "start": 811.44,
+  "duration": 3.12,
+  "text": "They can claw that back. And it sounds"
+ },
+ {
+  "start": 813.0,
+  "duration": 3.12,
+  "text": "like they're kind of testing that now"
+ },
+ {
+  "start": 814.56,
+  "duration": 3.4,
+  "text": "with these larger models. They I mean,"
+ },
+ {
+  "start": 816.12,
+  "duration": 3.88,
+  "text": "this post is teasing Elon with a half"
+ },
+ {
+  "start": 817.96,
+  "duration": 3.6,
+  "text": "trillion Grok model and then a 1.5"
+ },
+ {
+  "start": 820.0,
+  "duration": 3.76,
+  "text": "trillion parameter model. So, they're"
+ },
+ {
+  "start": 821.56,
+  "duration": 4.36,
+  "text": "increasing the size fairly quickly."
+ },
+ {
+  "start": 823.76,
+  "duration": 4.6,
+  "text": "Yeah, Elon has publicly stated uh"
+ },
+ {
+  "start": 825.92,
+  "duration": 4.48,
+  "text": "recently that he has got a 15 trillion"
+ },
+ {
+  "start": 828.36,
+  "duration": 3.6,
+  "text": "parameter model and in the future, very"
+ },
+ {
+  "start": 830.4,
+  "duration": 3.44,
+  "text": "near future, a 20 trillion parameter"
+ },
+ {
+  "start": 831.96,
+  "duration": 4.52,
+  "text": "model. Now, the 15 trillion parameter"
+ },
+ {
+  "start": 833.84,
+  "duration": 5.88,
+  "text": "model plans to go live in July. If he's"
+ },
+ {
+  "start": 836.48,
+  "duration": 6.2,
+  "text": "using Cursor's uh agent harness and data"
+ },
+ {
+  "start": 839.72,
+  "duration": 5.12,
+  "text": "mode to feed Grok into becoming a"
+ },
+ {
+  "start": 842.68,
+  "duration": 4.08,
+  "text": "frontier coding AI model, we may get"
+ },
+ {
+  "start": 844.84,
+  "duration": 4.12,
+  "text": "this number one frontier coding model to"
+ },
+ {
+  "start": 846.76,
+  "duration": 4.6,
+  "text": "compete with Anthropic and OpenAI as"
+ },
+ {
+  "start": 848.96,
+  "duration": 4.08,
+  "text": "soon as July, which is insane"
+ },
+ {
+  "start": 851.36,
+  "duration": 3.04,
+  "text": "given that the IPO is happening very"
+ },
+ {
+  "start": 853.04,
+  "duration": 3.24,
+  "text": "soon and they're looking for different"
+ },
+ {
+  "start": 854.4,
+  "duration": 3.96,
+  "text": "new revenue incomes and they need a"
+ },
+ {
+  "start": 856.28,
+  "duration": 3.84,
+  "text": "reason to kind of like propel them even"
+ },
+ {
+  "start": 858.36,
+  "duration": 3.2,
+  "text": "further. Um and then like there's the"
+ },
+ {
+  "start": 860.12,
+  "duration": 3.64,
+  "text": "other part of this which you kind of"
+ },
+ {
+  "start": 861.56,
+  "duration": 4.12,
+  "text": "touch upon just now, which is you"
+ },
+ {
+  "start": 863.76,
+  "duration": 3.24,
+  "text": "obviously need so much more compute to"
+ },
+ {
+  "start": 865.68,
+  "duration": 2.96,
+  "text": "kind of like feed these different models"
+ },
+ {
+  "start": 867.0,
+  "duration": 3.36,
+  "text": "and SpaceX is the number one company to"
+ },
+ {
+  "start": 868.64,
+  "duration": 3.72,
+  "text": "scale that massively. They're doing this"
+ },
+ {
+  "start": 870.36,
+  "duration": 3.8,
+  "text": "through space, through AI data centers,"
+ },
+ {
+  "start": 872.36,
+  "duration": 3.479,
+  "text": "which people still think is a fairy tale"
+ },
+ {
+  "start": 874.16,
+  "duration": 2.88,
+  "text": "but ends up probably becoming the most"
+ },
+ {
+  "start": 875.839,
+  "duration": 3.521,
+  "text": "feasible one given all the power"
+ },
+ {
+  "start": 877.04,
+  "duration": 4.2,
+  "text": "constraints on Earth. So, Cursor not"
+ },
+ {
+  "start": 879.36,
+  "duration": 4.76,
+  "text": "only gets acquired by a frontier AI lab"
+ },
+ {
+  "start": 881.24,
+  "duration": 4.52,
+  "text": "by a guy that is obsessed with scaling"
+ },
+ {
+  "start": 884.12,
+  "duration": 3.76,
+  "text": "things. And so like if he can scale the"
+ },
+ {
+  "start": 885.76,
+  "duration": 5.36,
+  "text": "harness, it's a win-win for them. But"
+ },
+ {
+  "start": 887.88,
+  "duration": 6.28,
+  "text": "also, the tollway booth to infinite"
+ },
+ {
+  "start": 891.12,
+  "duration": 5.64,
+  "text": "compute that could make Composer 2.5, 3,"
+ },
+ {
+  "start": 894.16,
+  "duration": 4.679,
+  "text": "4.5, 5 the number one leading model in"
+ },
+ {
+  "start": 896.76,
+  "duration": 3.6,
+  "text": "the entire world. It's pretty cool. It"
+ },
+ {
+  "start": 898.839,
+  "duration": 2.761,
+  "text": "seems cool. But there are a few risks."
+ },
+ {
+  "start": 900.36,
+  "duration": 3.52,
+  "text": "There's a few things that we need to"
+ },
+ {
+  "start": 901.6,
+  "duration": 4.08,
+  "text": "look out for, a few landmines that still"
+ },
+ {
+  "start": 903.88,
+  "duration": 3.24,
+  "text": "could be stepped on, things to take note"
+ },
+ {
+  "start": 905.68,
+  "duration": 4.96,
+  "text": "of. One of those being that Composer"
+ },
+ {
+  "start": 907.12,
+  "duration": 5.8,
+  "text": "2.5, it does still run on Kimmy K2.5"
+ },
+ {
+  "start": 910.64,
+  "duration": 5.96,
+  "text": "weights, which is the model from the"
+ },
+ {
+  "start": 912.92,
+  "duration": 5.64,
+  "text": "Chinese lab, Moonshot AI, and Cursor"
+ },
+ {
+  "start": 916.6,
+  "duration": 4.6,
+  "text": "runs it on Cursor's own infrastructure."
+ },
+ {
+  "start": 918.56,
+  "duration": 4.44,
+  "text": "So, user code routes to Cursor servers,"
+ },
+ {
+  "start": 921.2,
+  "duration": 4.76,
+  "text": "not Moonshot's. So, the data is"
+ },
+ {
+  "start": 923.0,
+  "duration": 4.8,
+  "text": "defensible, but the actual model is not."
+ },
+ {
+  "start": 925.96,
+  "duration": 3.32,
+  "text": "Uh we'll see if they could continue that"
+ },
+ {
+  "start": 927.8,
+  "duration": 3.44,
+  "text": "with the Grok models. I'm assuming"
+ },
+ {
+  "start": 929.28,
+  "duration": 4.32,
+  "text": "that's what's going to happen is Cursor"
+ },
+ {
+  "start": 931.24,
+  "duration": 5.56,
+  "text": "is going to shift their harness to fully"
+ },
+ {
+  "start": 933.6,
+  "duration": 5.24,
+  "text": "support Grok, and we'll see. I mean, xAI"
+ },
+ {
+  "start": 936.8,
+  "duration": 3.4,
+  "text": "has not historically been at the"
+ },
+ {
+  "start": 938.84,
+  "duration": 3.16,
+  "text": "frontier, been able to create the most"
+ },
+ {
+  "start": 940.2,
+  "duration": 4.72,
+  "text": "capable models. I will say they're the"
+ },
+ {
+  "start": 942.0,
+  "duration": 4.76,
+  "text": "most price-performant models, and that's"
+ },
+ {
+  "start": 944.92,
+  "duration": 3.32,
+  "text": "really interesting for the case for a"
+ },
+ {
+  "start": 946.76,
+  "duration": 2.96,
+  "text": "Cursor. But, it is something to note"
+ },
+ {
+  "start": 948.24,
+  "duration": 4.56,
+  "text": "that the current underlying technology"
+ },
+ {
+  "start": 949.72,
+  "duration": 4.88,
+  "text": "is still that Chinese lab from Moonshot."
+ },
+ {
+  "start": 952.8,
+  "duration": 3.52,
+  "text": "It's not an actual AI model that they"
+ },
+ {
+  "start": 954.6,
+  "duration": 4.08,
+  "text": "own. So, that is one wild card that I"
+ },
+ {
+  "start": 956.32,
+  "duration": 3.72,
+  "text": "think is is noteworthy. Mhm. I see the"
+ },
+ {
+  "start": 958.68,
+  "duration": 2.68,
+  "text": "the other criticism is also the"
+ },
+ {
+  "start": 960.04,
+  "duration": 3.16,
+  "text": "commodity thing, right? They're saying,"
+ },
+ {
+  "start": 961.36,
+  "duration": 3.64,
+  "text": "\"Okay, well, if Cursor has been able to"
+ },
+ {
+  "start": 963.2,
+  "duration": 3.32,
+  "text": "build this agent harness, what's"
+ },
+ {
+  "start": 965.0,
+  "duration": 3.8,
+  "text": "stopping a really well-funded competitor"
+ },
+ {
+  "start": 966.52,
+  "duration": 3.84,
+  "text": "from doing the same?\" The same reason"
+ },
+ {
+  "start": 968.8,
+  "duration": 2.68,
+  "text": "why you would give that that to"
+ },
+ {
+  "start": 970.36,
+  "duration": 2.84,
+  "text": "Anthropic or you wouldn't make that"
+ },
+ {
+  "start": 971.48,
+  "duration": 3.08,
+  "text": "argument to Anthropic or OpenAI. They"
+ },
+ {
+  "start": 973.2,
+  "duration": 3.6,
+  "text": "have the lead right now, and I would"
+ },
+ {
+  "start": 974.56,
+  "duration": 4.32,
+  "text": "actually argue that they have a more"
+ },
+ {
+  "start": 976.8,
+  "duration": 4.28,
+  "text": "distinctly lead because the harness"
+ },
+ {
+  "start": 978.88,
+  "duration": 3.64,
+  "text": "isn't just one thing. It is multiple"
+ },
+ {
+  "start": 981.08,
+  "duration": 3.0,
+  "text": "singular things that you need to kind of"
+ },
+ {
+  "start": 982.52,
+  "duration": 2.64,
+  "text": "orchestrate and combine into one thing."
+ },
+ {
+  "start": 984.08,
+  "duration": 2.32,
+  "text": "You've got the memories out of things."
+ },
+ {
+  "start": 985.16,
+  "duration": 2.64,
+  "text": "You've got the agent creation. You've"
+ },
+ {
+  "start": 986.4,
+  "duration": 2.96,
+  "text": "got"
+ },
+ {
+  "start": 987.8,
+  "duration": 3.16,
+  "text": "MD file management. You've got all these"
+ },
+ {
+  "start": 989.36,
+  "duration": 2.96,
+  "text": "tool orchestrations. There's so many"
+ },
+ {
+  "start": 990.96,
+  "duration": 4.4,
+  "text": "different things that Cursor does well,"
+ },
+ {
+  "start": 992.32,
+  "duration": 4.56,
+  "text": "which is exactly why WinSurf and a bunch"
+ },
+ {
+  "start": 995.36,
+  "duration": 3.44,
+  "text": "of other competitors hasn't really been"
+ },
+ {
+  "start": 996.88,
+  "duration": 4.0,
+  "text": "able to translate what Cursor has been"
+ },
+ {
+  "start": 998.8,
+  "duration": 3.92,
+  "text": "able to do. So, I don't think that's a"
+ },
+ {
+  "start": 1000.88,
+  "duration": 3.24,
+  "text": "major issue. I also think like, to be"
+ },
+ {
+  "start": 1002.72,
+  "duration": 2.96,
+  "text": "honest, like"
+ },
+ {
+  "start": 1004.12,
+  "duration": 4.719,
+  "text": "the Chinese open-source model, whether"
+ },
+ {
+  "start": 1005.68,
+  "duration": 5.0,
+  "text": "it is that or not, isn't really"
+ },
+ {
+  "start": 1008.839,
+  "duration": 3.281,
+  "text": "a point of contention here because I"
+ },
+ {
+  "start": 1010.68,
+  "duration": 2.96,
+  "text": "know when they get access to a Western"
+ },
+ {
+  "start": 1012.12,
+  "duration": 3.48,
+  "text": "model, specifically Grok, they'll be"
+ },
+ {
+  "start": 1013.64,
+  "duration": 5.56,
+  "text": "able to do an even better job. The proof"
+ },
+ {
+  "start": 1015.6,
+  "duration": 5.8,
+  "text": "in the pudding is they took Opus 4.7,"
+ },
+ {
+  "start": 1019.2,
+  "duration": 4.28,
+  "text": "and they took GPT 5.5, and they wrapped"
+ },
+ {
+  "start": 1021.4,
+  "duration": 4.12,
+  "text": "Cursor's harness around it, and it ended"
+ },
+ {
+  "start": 1023.48,
+  "duration": 3.599,
+  "text": "up giving them a 10 to 20% percentage"
+ },
+ {
+  "start": 1025.52,
+  "duration": 3.4,
+  "text": "point increase across all key"
+ },
+ {
+  "start": 1027.079,
+  "duration": 3.681,
+  "text": "benchmarks. So, the point is the agent"
+ },
+ {
+  "start": 1028.92,
+  "duration": 3.72,
+  "text": "is definitely very valuable, and I think"
+ },
+ {
+  "start": 1030.76,
+  "duration": 3.48,
+  "text": "if Elon and Grok"
+ },
+ {
+  "start": 1032.64,
+  "duration": 3.4,
+  "text": "and Cursor work closely together right"
+ },
+ {
+  "start": 1034.24,
+  "duration": 3.079,
+  "text": "from the foundational model training,"
+ },
+ {
+  "start": 1036.04,
+  "duration": 3.6,
+  "text": "you know, that they see what the"
+ },
+ {
+  "start": 1037.319,
+  "duration": 3.961,
+  "text": "architectures being used on a Colossus"
+ },
+ {
+  "start": 1039.64,
+  "duration": 2.72,
+  "text": "one right right from the ground up."
+ },
+ {
+  "start": 1041.28,
+  "duration": 3.28,
+  "text": "They'll be able to create something"
+ },
+ {
+  "start": 1042.36,
+  "duration": 4.36,
+  "text": "pretty special in my opinion. Yeah, I"
+ },
+ {
+  "start": 1044.56,
+  "duration": 4.6,
+  "text": "think I am going to remain pretty"
+ },
+ {
+  "start": 1046.72,
+  "duration": 4.44,
+  "text": "bullish on SpaceX, bullish on Cursor. I"
+ },
+ {
+  "start": 1049.16,
+  "duration": 4.28,
+  "text": "mean, we saw what happened when OpenAI"
+ },
+ {
+  "start": 1051.16,
+  "duration": 4.44,
+  "text": "acquired Windswept. Code X very quickly"
+ },
+ {
+  "start": 1053.44,
+  "duration": 3.6,
+  "text": "got very good. And I'm sure they took a"
+ },
+ {
+  "start": 1055.6,
+  "duration": 3.8,
+  "text": "lot of that data and rolled it into it."
+ },
+ {
+  "start": 1057.04,
+  "duration": 5.08,
+  "text": "And now Code X is probably the top"
+ },
+ {
+  "start": 1059.4,
+  "duration": 4.52,
+  "text": "coding harness, if not very close right"
+ },
+ {
+  "start": 1062.12,
+  "duration": 3.0,
+  "text": "neck and neck with Claude code. So,"
+ },
+ {
+  "start": 1063.92,
+  "duration": 2.84,
+  "text": "these things do make a meaningful"
+ },
+ {
+  "start": 1065.12,
+  "duration": 3.0,
+  "text": "difference. It's clear that SpaceX has"
+ },
+ {
+  "start": 1066.76,
+  "duration": 3.0,
+  "text": "been trying to get into the world of"
+ },
+ {
+  "start": 1068.12,
+  "duration": 3.8,
+  "text": "coding. Cursor is going to be that"
+ },
+ {
+  "start": 1069.76,
+  "duration": 4.8,
+  "text": "company. One thing to note is when this"
+ },
+ {
+  "start": 1071.92,
+  "duration": 4.32,
+  "text": "company sells for $60 billion. Um the"
+ },
+ {
+  "start": 1074.56,
+  "duration": 2.84,
+  "text": "CEO is 25 years old. We mentioned this"
+ },
+ {
+  "start": 1076.24,
+  "duration": 2.64,
+  "text": "on the roundup last week if you were"
+ },
+ {
+  "start": 1077.4,
+  "duration": 2.48,
+  "text": "listening. Um but he's probably going to"
+ },
+ {
+  "start": 1078.88,
+  "duration": 2.72,
+  "text": "become the youngest billionaire in the"
+ },
+ {
+  "start": 1079.88,
+  "duration": 3.32,
+  "text": "world. That's pretty exciting. That's"
+ },
+ {
+  "start": 1081.6,
+  "duration": 2.84,
+  "text": "got to feel good. And I wonder what the"
+ },
+ {
+  "start": 1083.2,
+  "duration": 3.44,
+  "text": "integration between those companies"
+ },
+ {
+  "start": 1084.44,
+  "duration": 4.32,
+  "text": "looks like. A lot of these acquisitions"
+ },
+ {
+  "start": 1086.64,
+  "duration": 4.04,
+  "text": "that we find are acquire hires. They are"
+ },
+ {
+  "start": 1088.76,
+  "duration": 4.12,
+  "text": "to acquire talent. So, we'll see how the"
+ },
+ {
+  "start": 1090.68,
+  "duration": 4.16,
+  "text": "talent gets distributed, but a huge exit"
+ },
+ {
+  "start": 1092.88,
+  "duration": 3.64,
+  "text": "nonetheless. I mean, I remember"
+ },
+ {
+  "start": 1094.84,
+  "duration": 3.04,
+  "text": "what was it last year? Maybe it feels"
+ },
+ {
+  "start": 1096.52,
+  "duration": 2.64,
+  "text": "like an eternity ago, but like Cursor"
+ },
+ {
+  "start": 1097.88,
+  "duration": 2.96,
+  "text": "actually was the hottest software on the"
+ },
+ {
+  "start": 1099.16,
+  "duration": 3.16,
+  "text": "block. Everyone was using Cursor."
+ },
+ {
+  "start": 1100.84,
+  "duration": 4.28,
+  "text": "Everyone was really excited to write"
+ },
+ {
+  "start": 1102.32,
+  "duration": 4.28,
+  "text": "agentic code. That was when live coding"
+ },
+ {
+  "start": 1105.12,
+  "duration": 3.64,
+  "text": "didn't even exist. It could just kind of"
+ },
+ {
+  "start": 1106.6,
+  "duration": 4.08,
+  "text": "help you complete sentences. Now, the"
+ },
+ {
+  "start": 1108.76,
+  "duration": 3.48,
+  "text": "whole world has shifted and Cursor has"
+ },
+ {
+  "start": 1110.68,
+  "duration": 3.12,
+  "text": "gone through the entire narrative cycle"
+ },
+ {
+  "start": 1112.24,
+  "duration": 3.16,
+  "text": "of being the hottest thing in the world"
+ },
+ {
+  "start": 1113.8,
+  "duration": 5.24,
+  "text": "to being dead and now being right back"
+ },
+ {
+  "start": 1115.4,
+  "duration": 5.4,
+  "text": "at that frontier helping XAI um push"
+ },
+ {
+  "start": 1119.04,
+  "duration": 4.04,
+  "text": "themselves to the frontier. So, it's a"
+ },
+ {
+  "start": 1120.8,
+  "duration": 3.32,
+  "text": "huge comeback story and just like it"
+ },
+ {
+  "start": 1123.08,
+  "duration": 2.6,
+  "text": "it's a good time to be bullish on"
+ },
+ {
+  "start": 1124.12,
+  "duration": 3.64,
+  "text": "Cursor. Yeah, you know, I I just"
+ },
+ {
+  "start": 1125.68,
+  "duration": 4.68,
+  "text": "realized something. Um there's a really"
+ },
+ {
+  "start": 1127.76,
+  "duration": 4.84,
+  "text": "hot new job role that is becoming more"
+ },
+ {
+  "start": 1130.36,
+  "duration": 4.24,
+  "text": "pervasive in AI and it is called the"
+ },
+ {
+  "start": 1132.6,
+  "duration": 4.24,
+  "text": "forward deployed engineer. Anthropic and"
+ },
+ {
+  "start": 1134.6,
+  "duration": 4.52,
+  "text": "OpenAI are like obsessed with this role."
+ },
+ {
+  "start": 1136.84,
+  "duration": 4.68,
+  "text": "And what it is is basically an engineer"
+ },
+ {
+  "start": 1139.12,
+  "duration": 5.24,
+  "text": "/ consultant which goes into enterprise"
+ },
+ {
+  "start": 1141.52,
+  "duration": 5.32,
+  "text": "companies and teaches them how to use"
+ },
+ {
+  "start": 1144.36,
+  "duration": 3.56,
+  "text": "Claude or GPT in an effective manner."
+ },
+ {
+  "start": 1146.84,
+  "duration": 2.92,
+  "text": "And the number one problem they're"
+ },
+ {
+  "start": 1147.92,
+  "duration": 3.48,
+  "text": "trying to solve is"
+ },
+ {
+  "start": 1149.76,
+  "duration": 3.0,
+  "text": "how does all this tool use actually make"
+ },
+ {
+  "start": 1151.4,
+  "duration": 2.72,
+  "text": "sense? Like we need to create custom"
+ },
+ {
+  "start": 1152.76,
+  "duration": 3.08,
+  "text": "tool use, we need to create a custom"
+ },
+ {
+  "start": 1154.12,
+  "duration": 3.88,
+  "text": "agent, we need to create custom"
+ },
+ {
+  "start": 1155.84,
+  "duration": 4.52,
+  "text": "orchestration management."
+ },
+ {
+  "start": 1158.0,
+  "duration": 3.8,
+  "text": "Sounds pretty much like Cursor. I"
+ },
+ {
+  "start": 1160.36,
+  "duration": 2.4,
+  "text": "wonder if there's a world in the future"
+ },
+ {
+  "start": 1161.8,
+  "duration": 3.76,
+  "text": "where"
+ },
+ {
+  "start": 1162.76,
+  "duration": 4.28,
+  "text": "you don't need to get a forward deployed"
+ },
+ {
+  "start": 1165.56,
+  "duration": 2.96,
+  "text": "employee to come in and like kind of"
+ },
+ {
+  "start": 1167.04,
+  "duration": 3.44,
+  "text": "build it from the ground up custom"
+ },
+ {
+  "start": 1168.52,
+  "duration": 3.52,
+  "text": "systems for your company. You just have"
+ },
+ {
+  "start": 1170.48,
+  "duration": 3.2,
+  "text": "Cursor which has an orchestrated tool"
+ },
+ {
+  "start": 1172.04,
+  "duration": 3.96,
+  "text": "which does all of this for you and that"
+ },
+ {
+  "start": 1173.68,
+  "duration": 4.32,
+  "text": "becomes the kind of like new SAS version"
+ },
+ {
+  "start": 1176.0,
+  "duration": 3.28,
+  "text": "of this forward deployed engineer."
+ },
+ {
+  "start": 1178.0,
+  "duration": 3.32,
+  "text": "Um Yeah."
+ },
+ {
+  "start": 1179.28,
+  "duration": 4.04,
+  "text": "Either way, I I'm impressed with"
+ },
+ {
+  "start": 1181.32,
+  "duration": 2.96,
+  "text": "Cursor's kind of like bouncing around"
+ },
+ {
+  "start": 1183.32,
+  "duration": 4.04,
+  "text": "but"
+ },
+ {
+  "start": 1184.28,
+  "duration": 5.2,
+  "text": "like undeniable ascent as of recent. A"
+ },
+ {
+  "start": 1187.36,
+  "duration": 4.4,
+  "text": "25 years old Forbes 30 under 30, he's"
+ },
+ {
+  "start": 1189.48,
+  "duration": 4.24,
+  "text": "not in jail. So he's hopefully breaking"
+ },
+ {
+  "start": 1191.76,
+  "duration": 3.96,
+  "text": "the stereotype. We still have time. We"
+ },
+ {
+  "start": 1193.72,
+  "duration": 3.6,
+  "text": "have around probably 60 days"
+ },
+ {
+  "start": 1195.72,
+  "duration": 3.72,
+  "text": "until the IPO and potential acquisition"
+ },
+ {
+  "start": 1197.32,
+  "duration": 3.52,
+  "text": "but that is the story of Cursor. We"
+ },
+ {
+  "start": 1199.44,
+  "duration": 2.56,
+  "text": "thought it was a really important story"
+ },
+ {
+  "start": 1200.84,
+  "duration": 4.36,
+  "text": "to tell."
+ },
+ {
+  "start": 1202.0,
+  "duration": 4.96,
+  "text": "Mainly because it was burst off of my"
+ },
+ {
+  "start": 1205.2,
+  "duration": 3.92,
+  "text": "I'll speak for myself my own kind of"
+ },
+ {
+  "start": 1206.96,
+  "duration": 3.48,
+  "text": "like incorrectness around calling Cursor"
+ },
+ {
+  "start": 1209.12,
+  "duration": 2.08,
+  "text": "a rabbi or something last year. I was"
+ },
+ {
+  "start": 1210.44,
+  "duration": 1.6,
+  "text": "like"
+ },
+ {
+  "start": 1211.2,
+  "duration": 2.88,
+  "text": "they're going to get replaced by"
+ },
+ {
+  "start": 1212.04,
+  "duration": 3.2,
+  "text": "Anthropic but we had a learning recently"
+ },
+ {
+  "start": 1214.08,
+  "duration": 2.72,
+  "text": "that was like that's definitely not the"
+ },
+ {
+  "start": 1215.24,
+  "duration": 2.92,
+  "text": "case and they have a mode that we"
+ },
+ {
+  "start": 1216.8,
+  "duration": 3.2,
+  "text": "haven't spoken about on this show so"
+ },
+ {
+  "start": 1218.16,
+  "duration": 3.92,
+  "text": "far. So we hope you found this"
+ },
+ {
+  "start": 1220.0,
+  "duration": 4.08,
+  "text": "informative and we're going to keep"
+ },
+ {
+  "start": 1222.08,
+  "duration": 3.64,
+  "text": "tracking all of these processes going"
+ },
+ {
+  "start": 1224.08,
+  "duration": 3.0,
+  "text": "forward. Josh, do you have any final"
+ },
+ {
+  "start": 1225.72,
+  "duration": 2.68,
+  "text": "words? Well, there's that's that's the"
+ },
+ {
+  "start": 1227.08,
+  "duration": 3.28,
+  "text": "mode that's the change of heart. In"
+ },
+ {
+  "start": 1228.4,
+  "duration": 3.08,
+  "text": "fact, you wrote about it this week on"
+ },
+ {
+  "start": 1230.36,
+  "duration": 2.8,
+  "text": "our newsletter. So if you're not"
+ },
+ {
+  "start": 1231.48,
+  "duration": 3.92,
+  "text": "subscribed to the newsletter, you can do"
+ },
+ {
+  "start": 1233.16,
+  "duration": 4.0,
+  "text": "and go read that piece on where this"
+ },
+ {
+  "start": 1235.4,
+  "duration": 3.44,
+  "text": "change of heart came from and kind of a"
+ },
+ {
+  "start": 1237.16,
+  "duration": 3.6,
+  "text": "complimentary version to this podcast"
+ },
+ {
+  "start": 1238.84,
+  "duration": 3.16,
+  "text": "episode. So if you enjoyed please don't"
+ },
+ {
+  "start": 1240.76,
+  "duration": 2.72,
+  "text": "forget to share it with your friend."
+ },
+ {
+  "start": 1242.0,
+  "duration": 2.96,
+  "text": "Leave us a nice comment letting us know"
+ },
+ {
+  "start": 1243.48,
+  "duration": 3.24,
+  "text": "what you think about maybe about Cursor,"
+ },
+ {
+  "start": 1244.96,
+  "duration": 3.68,
+  "text": "SpaceX IPO, you investing, you think"
+ },
+ {
+  "start": 1246.72,
+  "duration": 2.96,
+  "text": "this is bullish or not. Share with your"
+ },
+ {
+  "start": 1248.64,
+  "duration": 2.48,
+  "text": "friends. Don't forget to give us a"
+ },
+ {
+  "start": 1249.68,
+  "duration": 3.64,
+  "text": "five-star rating wherever you [music]"
+ },
+ {
+  "start": 1251.12,
+  "duration": 3.52,
+  "text": "get your podcast and like always we'll"
+ },
+ {
+  "start": 1253.32,
+  "duration": 3.639,
+  "text": "see you guys in the next episode. Thank"
+ },
+ {
+  "start": 1254.64,
+  "duration": 4.339,
+  "text": "you so much for watching. See you guys."
+ },
+ {
+  "start": 1256.959,
+  "duration": 2.02,
+  "text": ">> [music]"
+ },
+ {
+  "start": 1261.544,
+  "duration": 2.02,
+  "text": "[music]"
+ }
+]

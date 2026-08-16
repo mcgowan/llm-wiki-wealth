@@ -1,0 +1,1297 @@
+[
+ {
+  "start": 0.0,
+  "duration": 5.64,
+  "text": "Today, I'm reacting to a conversation"
+ },
+ {
+  "start": 2.12,
+  "duration": 6.68,
+  "text": "between two legendary chip commentators,"
+ },
+ {
+  "start": 5.64,
+  "duration": 4.96,
+  "text": "Dylan and Dork Ishpatel. Yes, they are"
+ },
+ {
+  "start": 8.8,
+  "duration": 3.12,
+  "text": "related. They are in fact cousins"
+ },
+ {
+  "start": 10.6,
+  "duration": 4.28,
+  "text": "breaking down what's actually"
+ },
+ {
+  "start": 11.92,
+  "duration": 5.08,
+  "text": "bottlenecking AI right now. From why"
+ },
+ {
+  "start": 14.88,
+  "duration": 4.64,
+  "text": "Elon's space data centers might not work"
+ },
+ {
+  "start": 17.0,
+  "duration": 5.68,
+  "text": "this decade to why Nvidia going from"
+ },
+ {
+  "start": 19.52,
+  "duration": 5.28,
+  "text": "eight GPUs to 72 in a single rack might"
+ },
+ {
+  "start": 22.68,
+  "duration": 5.32,
+  "text": "be the most important infrastructure"
+ },
+ {
+  "start": 24.8,
+  "duration": 5.2,
+  "text": "shift happening in AI. There is some"
+ },
+ {
+  "start": 28.0,
+  "duration": 4.64,
+  "text": "really technical stuff in here, but I"
+ },
+ {
+  "start": 30.0,
+  "duration": 4.4,
+  "text": "think the implications are massive. So,"
+ },
+ {
+  "start": 32.64,
+  "duration": 3.8,
+  "text": "let's get cracking."
+ },
+ {
+  "start": 34.4,
+  "duration": 3.52,
+  "text": ">> And at the end of the day, all that"
+ },
+ {
+  "start": 36.44,
+  "duration": 3.4,
+  "text": "matters in a chip constrained world is"
+ },
+ {
+  "start": 37.92,
+  "duration": 5.36,
+  "text": "get these chips working on producing"
+ },
+ {
+  "start": 39.84,
+  "duration": 6.24,
+  "text": "tokens ASAP in a world"
+ },
+ {
+  "start": 43.28,
+  "duration": 4.76,
+  "text": "you know, maybe 2035 once the"
+ },
+ {
+  "start": 46.08,
+  "duration": 3.76,
+  "text": "semiconductor industry and ASML and"
+ },
+ {
+  "start": 48.04,
+  "duration": 3.56,
+  "text": "Zeiss and all these other suppliers Lam"
+ },
+ {
+  "start": 49.84,
+  "duration": 4.12,
+  "text": "Research Applied Materials fab"
+ },
+ {
+  "start": 51.6,
+  "duration": 3.96,
+  "text": "manufacturers like pendulum swings and"
+ },
+ {
+  "start": 53.96,
+  "duration": 3.92,
+  "text": "they're able to make enough chips and"
+ },
+ {
+  "start": 55.56,
+  "duration": 4.6,
+  "text": "really we're optimizing every dial and"
+ },
+ {
+  "start": 57.88,
+  "duration": 4.48,
+  "text": "like it makes sense to optimize the 10%"
+ },
+ {
+  "start": 60.16,
+  "duration": 4.48,
+  "text": "of energy costs or 15% of energy costs"
+ },
+ {
+  "start": 62.36,
+  "duration": 4.36,
+  "text": "or as we move to ASICs potentially and"
+ },
+ {
+  "start": 64.64,
+  "duration": 4.0,
+  "text": "Nvidia's margins aren't 70 plus percent,"
+ },
+ {
+  "start": 66.72,
+  "duration": 2.96,
+  "text": "maybe that energy cost is 30% of the"
+ },
+ {
+  "start": 68.64,
+  "duration": 2.36,
+  "text": "cluster"
+ },
+ {
+  "start": 69.68,
+  "duration": 2.16,
+  "text": "and fab construction all this like these"
+ },
+ {
+  "start": 71.0,
+  "duration": 1.68,
+  "text": "are the things our data center"
+ },
+ {
+  "start": 71.84,
+  "duration": 2.48,
+  "text": "construction these are the things to"
+ },
+ {
+  "start": 72.68,
+  "duration": 4.36,
+  "text": "optimize, but that's not a you know,"
+ },
+ {
+  "start": 74.32,
+  "duration": 5.28,
+  "text": "Elon doesn't win by doing"
+ },
+ {
+  "start": 77.04,
+  "duration": 4.08,
+  "text": "you know, 20% gains. Elon never wins"
+ },
+ {
+  "start": 79.6,
+  "duration": 4.36,
+  "text": "that way. Elon wins when he swings for"
+ },
+ {
+  "start": 81.12,
+  "duration": 4.28,
+  "text": "the fences and does 10x gains, right?"
+ },
+ {
+  "start": 83.96,
+  "duration": 3.52,
+  "text": "That's what SpaceX is about. That's what"
+ },
+ {
+  "start": 85.4,
+  "duration": 4.32,
+  "text": "Tesla was about. That's what all of this"
+ },
+ {
+  "start": 87.48,
+  "duration": 4.68,
+  "text": "success has been about, right? It's not"
+ },
+ {
+  "start": 89.72,
+  "duration": 3.64,
+  "text": "about these chasing the 20%. So, I think"
+ },
+ {
+  "start": 92.16,
+  "duration": 4.0,
+  "text": "I think space data centers will"
+ },
+ {
+  "start": 93.36,
+  "duration": 5.08,
+  "text": "eventually be a 10x gain potentially as"
+ },
+ {
+  "start": 96.16,
+  "duration": 4.04,
+  "text": "as Earth's resources get more and more"
+ },
+ {
+  "start": 98.44,
+  "duration": 3.44,
+  "text": "contentious, but that's not this decade."
+ },
+ {
+  "start": 100.2,
+  "duration": 4.4,
+  "text": ">> So, I think the framing here is really"
+ },
+ {
+  "start": 101.88,
+  "duration": 5.6,
+  "text": "important. Right now, the single biggest"
+ },
+ {
+  "start": 104.6,
+  "duration": 5.12,
+  "text": "constraint in AI is chips. There aren't"
+ },
+ {
+  "start": 107.48,
+  "duration": 4.88,
+  "text": "enough of them. Every major company,"
+ },
+ {
+  "start": 109.72,
+  "duration": 5.72,
+  "text": "Meta, Google, Microsoft, xAI, they're"
+ },
+ {
+  "start": 112.36,
+  "duration": 5.24,
+  "text": "all fighting over the same Nvidia supply"
+ },
+ {
+  "start": 115.44,
+  "duration": 3.92,
+  "text": "and when you're chip constrained, the"
+ },
+ {
+  "start": 117.6,
+  "duration": 4.52,
+  "text": "only thing that matters is getting those"
+ },
+ {
+  "start": 119.36,
+  "duration": 5.68,
+  "text": "chips racked up and producing tokens as"
+ },
+ {
+  "start": 122.12,
+  "duration": 5.68,
+  "text": "fast as possible. Energy costs, cooling"
+ },
+ {
+  "start": 125.04,
+  "duration": 5.12,
+  "text": "efficiency, construction timelines, all"
+ },
+ {
+  "start": 127.8,
+  "duration": 4.12,
+  "text": "of that is currently secondary. You're"
+ },
+ {
+  "start": 130.16,
+  "duration": 3.799,
+  "text": "trying to get the bottleneck resource"
+ },
+ {
+  "start": 131.92,
+  "duration": 4.16,
+  "text": "working. And I love how they bring up"
+ },
+ {
+  "start": 133.959,
+  "duration": 4.841,
+  "text": "the Elon point because it's true. Elon's"
+ },
+ {
+  "start": 136.08,
+  "duration": 6.4,
+  "text": "whole playbook is 10x improvements, not"
+ },
+ {
+  "start": 138.8,
+  "duration": 5.88,
+  "text": "20% optimization. That's SpaceX with"
+ },
+ {
+  "start": 142.48,
+  "duration": 4.44,
+  "text": "reusable rockets. That's Tesla with the"
+ },
+ {
+  "start": 144.68,
+  "duration": 4.84,
+  "text": "gigafactory. He doesn't win by shaving"
+ },
+ {
+  "start": 146.92,
+  "duration": 4.88,
+  "text": "margins, but the argument they're making"
+ },
+ {
+  "start": 149.52,
+  "duration": 7.32,
+  "text": "is that space data centers are a 10x"
+ },
+ {
+  "start": 151.8,
+  "duration": 6.8,
+  "text": "play, but maybe for 2035, not 2025. But"
+ },
+ {
+  "start": 156.84,
+  "duration": 3.84,
+  "text": "the argument they're making is that"
+ },
+ {
+  "start": 158.6,
+  "duration": 6.72,
+  "text": "space data centers are a 10x play for"
+ },
+ {
+  "start": 160.68,
+  "duration": 8.72,
+  "text": "maybe 2035, but not 2026. Right now, the"
+ },
+ {
+  "start": 165.32,
+  "duration": 7.04,
+  "text": "semiconductor supply chain, ASML, TSMC,"
+ },
+ {
+  "start": 169.4,
+  "duration": 4.92,
+  "text": "Applied Materials, all these companies,"
+ },
+ {
+  "start": 172.36,
+  "duration": 3.84,
+  "text": "they're still scaling up. Once they"
+ },
+ {
+  "start": 174.32,
+  "duration": 4.28,
+  "text": "catch up and chips aren't the bottleneck"
+ },
+ {
+  "start": 176.2,
+  "duration": 4.759,
+  "text": "anymore, then you can start optimizing"
+ },
+ {
+  "start": 178.6,
+  "duration": 5.32,
+  "text": "everything else. Energy, which is an"
+ },
+ {
+  "start": 180.959,
+  "duration": 5.601,
+  "text": "important one, cooling, location, that's"
+ },
+ {
+  "start": 183.92,
+  "duration": 4.48,
+  "text": "when space might also make sense. But we"
+ },
+ {
+  "start": 186.56,
+  "duration": 3.04,
+  "text": "are likely years away from that"
+ },
+ {
+  "start": 188.4,
+  "duration": 2.76,
+  "text": "crossover."
+ },
+ {
+  "start": 189.6,
+  "duration": 2.88,
+  "text": ">> Yeah, I mean I I think just to drive"
+ },
+ {
+  "start": 191.16,
+  "duration": 3.72,
+  "text": "some intuition about how much land there"
+ },
+ {
+  "start": 192.48,
+  "duration": 3.84,
+  "text": "is on Earth. Um obviously the chips"
+ },
+ {
+  "start": 194.88,
+  "duration": 2.92,
+  "text": "themselves, especially if we move to a"
+ },
+ {
+  "start": 196.32,
+  "duration": 2.84,
+  "text": "world where you have racks that are"
+ },
+ {
+  "start": 197.8,
+  "duration": 3.159,
+  "text": "megawatts"
+ },
+ {
+  "start": 199.16,
+  "duration": 2.92,
+  "text": "uh megawatt each or something. Literally"
+ },
+ {
+  "start": 200.959,
+  "duration": 2.481,
+  "text": "it's not even a running factor."
+ },
+ {
+  "start": 202.08,
+  "duration": 2.6,
+  "text": ">> That's the other thing, right? The power"
+ },
+ {
+  "start": 203.44,
+  "duration": 2.92,
+  "text": "density, you know, if chips are in"
+ },
+ {
+  "start": 204.68,
+  "duration": 3.8,
+  "text": "manufacturing is the constraint, right"
+ },
+ {
+  "start": 206.36,
+  "duration": 2.48,
+  "text": "now roughly it's 1 W per mm squared"
+ },
+ {
+  "start": 208.48,
+  "duration": 3.12,
+  "text": ">> Yeah."
+ },
+ {
+  "start": 208.84,
+  "duration": 5.2,
+  "text": ">> uh for AI chips and such."
+ },
+ {
+  "start": 211.6,
+  "duration": 4.88,
+  "text": "One easy way is to pump that to 2 W per"
+ },
+ {
+  "start": 214.04,
+  "duration": 4.56,
+  "text": "mm squared. Now you may not get 2x the"
+ },
+ {
+  "start": 216.48,
+  "duration": 4.039,
+  "text": "performance, you may only get 20% more"
+ },
+ {
+  "start": 218.6,
+  "duration": 3.52,
+  "text": "performance, and that requires much more"
+ },
+ {
+  "start": 220.519,
+  "duration": 3.281,
+  "text": "exotic cooling, right? It requires uh"
+ },
+ {
+  "start": 222.12,
+  "duration": 3.64,
+  "text": "more complicated cold plates and very"
+ },
+ {
+  "start": 223.8,
+  "duration": 2.96,
+  "text": "complicated liquid cooling and or maybe"
+ },
+ {
+  "start": 225.76,
+  "duration": 3.24,
+  "text": "it even requires like things like"
+ },
+ {
+  "start": 226.76,
+  "duration": 3.96,
+  "text": "immersion cooling. But in space higher W"
+ },
+ {
+  "start": 229.0,
+  "duration": 4.64,
+  "text": "per mm is very difficult, whereas on"
+ },
+ {
+  "start": 230.72,
+  "duration": 4.76,
+  "text": "Earth these are solved problems. And one"
+ },
+ {
+  "start": 233.64,
+  "duration": 4.68,
+  "text": "of these things enables you to get a lot"
+ },
+ {
+  "start": 235.48,
+  "duration": 5.04,
+  "text": "more tokens. Maybe it's 20% more tokens"
+ },
+ {
+  "start": 238.32,
+  "duration": 3.32,
+  "text": "per wafer that's manufactured. And"
+ },
+ {
+  "start": 240.52,
+  "duration": 3.08,
+  "text": "that's a humongous win."
+ },
+ {
+  "start": 241.64,
+  "duration": 3.6,
+  "text": ">> Square millimeter, you mean of die area?"
+ },
+ {
+  "start": 243.6,
+  "duration": 2.4,
+  "text": ">> Yeah, of die area. Square millimeters of"
+ },
+ {
+  "start": 245.24,
+  "duration": 1.96,
+  "text": "a die area."
+ },
+ {
+  "start": 246.0,
+  "duration": 3.52,
+  "text": ">> I mean, it would be better for space"
+ },
+ {
+  "start": 247.2,
+  "duration": 3.88,
+  "text": "because if you can run more watts per"
+ },
+ {
+  "start": 249.52,
+  "duration": 2.88,
+  "text": "millimeter would be the chip runs hotter"
+ },
+ {
+  "start": 251.08,
+  "duration": 3.6,
+  "text": "and the hotter the chip I guess it's a"
+ },
+ {
+  "start": 252.4,
+  "duration": 3.92,
+  "text": "question of computer chip engineering."
+ },
+ {
+  "start": 254.68,
+  "duration": 3.88,
+  "text": "But but it like it cools to the power of"
+ },
+ {
+  "start": 256.32,
+  "duration": 3.8,
+  "text": "fourth by Stefan-Boltzmann's law. So, if"
+ },
+ {
+  "start": 258.56,
+  "duration": 3.12,
+  "text": "you can run a very hot chip in"
+ },
+ {
+  "start": 260.12,
+  "duration": 3.44,
+  "text": ">> No, no, but you can't run it hotter. You"
+ },
+ {
+  "start": 261.68,
+  "duration": 3.52,
+  "text": "can only run it denser. And the problem"
+ },
+ {
+  "start": 263.56,
+  "duration": 4.32,
+  "text": "is getting the heat out of that dense"
+ },
+ {
+  "start": 265.2,
+  "duration": 4.28,
+  "text": "area means you have to move away from"
+ },
+ {
+  "start": 267.88,
+  "duration": 3.44,
+  "text": "standard liquid air cooling and liquid"
+ },
+ {
+  "start": 269.48,
+  "duration": 3.439,
+  "text": "cooling to more exotic forms of liquid"
+ },
+ {
+  "start": 271.32,
+  "duration": 4.52,
+  "text": "cooling or even immersion to get to"
+ },
+ {
+  "start": 272.919,
+  "duration": 4.841,
+  "text": "higher power densities. And that's more"
+ },
+ {
+  "start": 275.84,
+  "duration": 2.16,
+  "text": "difficult in space than it is on Earth."
+ },
+ {
+  "start": 277.76,
+  "duration": 2.64,
+  "text": ">> Yeah."
+ },
+ {
+  "start": 278.0,
+  "duration": 4.52,
+  "text": ">> Okay, so this is where it gets really"
+ },
+ {
+  "start": 280.4,
+  "duration": 3.44,
+  "text": "interesting from a practical standpoint."
+ },
+ {
+  "start": 282.52,
+  "duration": 4.36,
+  "text": "They're talking about watts per"
+ },
+ {
+  "start": 283.84,
+  "duration": 4.76,
+  "text": "millimeter squared of die area."
+ },
+ {
+  "start": 286.88,
+  "duration": 4.12,
+  "text": "Basically, how much power you can pump"
+ },
+ {
+  "start": 288.6,
+  "duration": 4.68,
+  "text": "through each tiny piece of silicon."
+ },
+ {
+  "start": 291.0,
+  "duration": 4.2,
+  "text": "Right now, it's about 1 watt per"
+ },
+ {
+  "start": 293.28,
+  "duration": 3.44,
+  "text": "millimeter squared. If you push that to"
+ },
+ {
+  "start": 295.2,
+  "duration": 4.04,
+  "text": "two, you don't get double the"
+ },
+ {
+  "start": 296.72,
+  "duration": 5.76,
+  "text": "performance, you might only get 20%"
+ },
+ {
+  "start": 299.24,
+  "duration": 6.36,
+  "text": "more, but 20% more tokens per wafer"
+ },
+ {
+  "start": 302.48,
+  "duration": 4.92,
+  "text": "across every chip Nvidia manufactures at"
+ },
+ {
+  "start": 305.6,
+  "duration": 3.84,
+  "text": "the scale we're talking about, that's"
+ },
+ {
+  "start": 307.4,
+  "duration": 4.56,
+  "text": "enormous. That's billions of dollars of"
+ },
+ {
+  "start": 309.44,
+  "duration": 4.96,
+  "text": "additional AI compute from the same"
+ },
+ {
+  "start": 311.96,
+  "duration": 5.2,
+  "text": "manufacturing output. The trade-off is"
+ },
+ {
+  "start": 314.4,
+  "duration": 4.36,
+  "text": "cooling. At higher power densities, you"
+ },
+ {
+  "start": 317.16,
+  "duration": 3.96,
+  "text": "can't just blow air over the chip"
+ },
+ {
+  "start": 318.76,
+  "duration": 4.72,
+  "text": "anymore. You need liquid cooling, cold"
+ },
+ {
+  "start": 321.12,
+  "duration": 4.0,
+  "text": "plates, maybe even immersion cooling"
+ },
+ {
+  "start": 323.48,
+  "duration": 4.84,
+  "text": "where you literally submerge the whole"
+ },
+ {
+  "start": 325.12,
+  "duration": 5.96,
+  "text": "server in liquid. And this is at the"
+ },
+ {
+  "start": 328.32,
+  "duration": 4.48,
+  "text": "moment where the space argument could be"
+ },
+ {
+  "start": 331.08,
+  "duration": 4.24,
+  "text": "challenged. All of these advanced"
+ },
+ {
+  "start": 332.8,
+  "duration": 5.119,
+  "text": "cooling methods are way harder in zero"
+ },
+ {
+  "start": 335.32,
+  "duration": 5.32,
+  "text": "gravity. Radiating heat just out into"
+ },
+ {
+  "start": 337.919,
+  "duration": 5.801,
+  "text": "the vacuum of space will only go so far"
+ },
+ {
+  "start": 340.64,
+  "duration": 5.2,
+  "text": "on its own. On Earth, these are solved"
+ },
+ {
+  "start": 343.72,
+  "duration": 4.28,
+  "text": "problems. Companies like Equinix and"
+ },
+ {
+  "start": 345.84,
+  "duration": 5.04,
+  "text": "major hyperscalers are already rolling"
+ },
+ {
+  "start": 348.0,
+  "duration": 4.36,
+  "text": "out liquid cooled racks. In space,"
+ },
+ {
+  "start": 350.88,
+  "duration": 4.16,
+  "text": "you're dealing with fluid dynamics that"
+ },
+ {
+  "start": 352.36,
+  "duration": 4.56,
+  "text": "don't work in the same way. So, this is"
+ },
+ {
+  "start": 355.04,
+  "duration": 4.52,
+  "text": "a further argument as to why the near"
+ },
+ {
+  "start": 356.92,
+  "duration": 5.32,
+  "text": "term play is clear. Push power density"
+ },
+ {
+  "start": 359.56,
+  "duration": 5.28,
+  "text": "higher on Earth using better cooling,"
+ },
+ {
+  "start": 362.24,
+  "duration": 3.92,
+  "text": "squeeze more out of every chip that gets"
+ },
+ {
+  "start": 364.84,
+  "duration": 2.68,
+  "text": "manufactured."
+ },
+ {
+  "start": 366.16,
+  "duration": 3.12,
+  "text": ">> And maybe it's at this point worth"
+ },
+ {
+  "start": 367.52,
+  "duration": 3.72,
+  "text": "explaining what what what exactly a"
+ },
+ {
+  "start": 369.28,
+  "duration": 4.24,
+  "text": "scale-up is and what it looks like for"
+ },
+ {
+  "start": 371.24,
+  "duration": 4.6,
+  "text": "Nvidia versus"
+ },
+ {
+  "start": 373.52,
+  "duration": 4.2,
+  "text": "Cerebrium versus"
+ },
+ {
+  "start": 375.84,
+  "duration": 4.44,
+  "text": "versus TPUs."
+ },
+ {
+  "start": 377.72,
+  "duration": 3.92,
+  "text": ">> Yeah, so earlier I was mentioning how"
+ },
+ {
+  "start": 380.28,
+  "duration": 3.24,
+  "text": "communication within a chip is super"
+ },
+ {
+  "start": 381.64,
+  "duration": 3.88,
+  "text": "fast. Communication within chips that"
+ },
+ {
+  "start": 383.52,
+  "duration": 3.16,
+  "text": "are in the same rack is fast, but it's"
+ },
+ {
+  "start": 385.52,
+  "duration": 2.64,
+  "text": "not as fast. And then, you know, it's on"
+ },
+ {
+  "start": 386.68,
+  "duration": 3.64,
+  "text": "the order of terabytes. And then,"
+ },
+ {
+  "start": 388.16,
+  "duration": 3.88,
+  "text": "communication very far away is on the"
+ },
+ {
+  "start": 390.32,
+  "duration": 3.32,
+  "text": "order of gigabytes, hundreds of"
+ },
+ {
+  "start": 392.04,
+  "duration": 3.32,
+  "text": "gigabytes, right? So, this this order of"
+ },
+ {
+  "start": 393.64,
+  "duration": 3.08,
+  "text": "magnitude as you get further distance,"
+ },
+ {
+  "start": 395.36,
+  "duration": 2.48,
+  "text": "compute and maybe across the country"
+ },
+ {
+  "start": 396.72,
+  "duration": 3.04,
+  "text": "it's on the order of gigabytes a second,"
+ },
+ {
+  "start": 397.84,
+  "duration": 3.44,
+  "text": "right? Scale-up domain is this like"
+ },
+ {
+  "start": 399.76,
+  "duration": 4.56,
+  "text": "tight domain"
+ },
+ {
+  "start": 401.28,
+  "duration": 7.08,
+  "text": "where the chips are communicating on the"
+ },
+ {
+  "start": 404.32,
+  "duration": 6.72,
+  "text": "order of terabytes a second. And so, for"
+ },
+ {
+  "start": 408.36,
+  "duration": 4.72,
+  "text": "Nvidia, previously this meant an H100"
+ },
+ {
+  "start": 411.04,
+  "duration": 3.68,
+  "text": "server had eight GPUs and those eight"
+ },
+ {
+  "start": 413.08,
+  "duration": 3.76,
+  "text": "GPUs could talk to each other at"
+ },
+ {
+  "start": 414.72,
+  "duration": 5.48,
+  "text": "terabytes a second. With Blackwell and"
+ },
+ {
+  "start": 416.84,
+  "duration": 5.48,
+  "text": "VL72, they implemented rack-scale"
+ },
+ {
+  "start": 420.2,
+  "duration": 3.6,
+  "text": "scale-up. And that meant all 72 GPUs in"
+ },
+ {
+  "start": 422.32,
+  "duration": 3.64,
+  "text": "the rack would connect to could connect"
+ },
+ {
+  "start": 423.8,
+  "duration": 3.6,
+  "text": "to each other at terabytes a second"
+ },
+ {
+  "start": 425.96,
+  "duration": 2.8,
+  "text": "speed. And and the speed doubled gen on"
+ },
+ {
+  "start": 427.4,
+  "duration": 3.32,
+  "text": "gen, but also the most important"
+ },
+ {
+  "start": 428.76,
+  "duration": 3.88,
+  "text": "innovation they did was going from eight"
+ },
+ {
+  "start": 430.72,
+  "duration": 3.32,
+  "text": "to 72 in the domain."
+ },
+ {
+  "start": 432.64,
+  "duration": 3.279,
+  "text": "When we look at Google, their scale-up"
+ },
+ {
+  "start": 434.04,
+  "duration": 3.4,
+  "text": "domain is completely different, right?"
+ },
+ {
+  "start": 435.919,
+  "duration": 3.801,
+  "text": "It has always been on the order of"
+ },
+ {
+  "start": 437.44,
+  "duration": 4.0,
+  "text": "thousands, right? With TPU V4, they had"
+ },
+ {
+  "start": 439.72,
+  "duration": 3.6,
+  "text": "pods the size of 4,000 chips."
+ },
+ {
+  "start": 441.44,
+  "duration": 4.36,
+  "text": ">> Okay, so I think this is a very"
+ },
+ {
+  "start": 443.32,
+  "duration": 5.04,
+  "text": "important point to understand where AI"
+ },
+ {
+  "start": 445.8,
+  "duration": 5.0,
+  "text": "infrastructure is heading. The concept"
+ },
+ {
+  "start": 448.36,
+  "duration": 5.2,
+  "text": "is simple. Chips that are physically"
+ },
+ {
+  "start": 450.8,
+  "duration": 4.76,
+  "text": "close to each other can talk faster. In"
+ },
+ {
+  "start": 453.56,
+  "duration": 4.6,
+  "text": "a single chip, communication is"
+ },
+ {
+  "start": 455.56,
+  "duration": 5.2,
+  "text": "incredibly fast. Within a rack, it's"
+ },
+ {
+  "start": 458.16,
+  "duration": 4.92,
+  "text": "terabytes per second. Across a data"
+ },
+ {
+  "start": 460.76,
+  "duration": 4.92,
+  "text": "center or across the country, it drops"
+ },
+ {
+  "start": 463.08,
+  "duration": 5.2,
+  "text": "to gigabytes or hundreds gigabytes per"
+ },
+ {
+  "start": 465.68,
+  "duration": 4.72,
+  "text": "second, orders of magnitude slower."
+ },
+ {
+  "start": 468.28,
+  "duration": 4.08,
+  "text": "Nvidia's big move with Blackwell was"
+ },
+ {
+  "start": 470.4,
+  "duration": 5.92,
+  "text": "expanding that fast communication zone"
+ },
+ {
+  "start": 472.36,
+  "duration": 6.64,
+  "text": "from eight GPUs to 72. That means 72"
+ },
+ {
+  "start": 476.32,
+  "duration": 5.28,
+  "text": "GPUs can all talk to each other at"
+ },
+ {
+  "start": 479.0,
+  "duration": 5.24,
+  "text": "terabytes per second. For training large"
+ },
+ {
+  "start": 481.6,
+  "duration": 4.12,
+  "text": "AI models, this is a massive deal"
+ },
+ {
+  "start": 484.24,
+  "duration": 3.64,
+  "text": "because the model needs to be split"
+ },
+ {
+  "start": 485.72,
+  "duration": 4.6,
+  "text": "across multiple chips, and those chips"
+ },
+ {
+  "start": 487.88,
+  "duration": 4.64,
+  "text": "need to constantly share data. The"
+ },
+ {
+  "start": 490.32,
+  "duration": 3.88,
+  "text": "bigger your fast zone, the larger and"
+ },
+ {
+  "start": 492.52,
+  "duration": 4.36,
+  "text": "more efficient your training runs can"
+ },
+ {
+  "start": 494.2,
+  "duration": 5.08,
+  "text": "be. But, this is where Google enters the"
+ },
+ {
+  "start": 496.88,
+  "duration": 4.88,
+  "text": "chat. Google's been doing this at a"
+ },
+ {
+  "start": 499.28,
+  "duration": 4.6,
+  "text": "completely different scale. Their TPU"
+ },
+ {
+  "start": 501.76,
+  "duration": 6.36,
+  "text": "pods have had thousands of chips in the"
+ },
+ {
+  "start": 503.88,
+  "duration": 6.92,
+  "text": "fast communication zone since TPU V4,"
+ },
+ {
+  "start": 508.12,
+  "duration": 5.56,
+  "text": "and we're talking like 4,000 to 9,000"
+ },
+ {
+  "start": 510.8,
+  "duration": 4.0,
+  "text": "chips all connected at high speed, which"
+ },
+ {
+  "start": 513.68,
+  "duration": 4.039,
+  "text": "is a fundamentally different"
+ },
+ {
+  "start": 514.8,
+  "duration": 5.88,
+  "text": "architecture than what Nvidia offers."
+ },
+ {
+  "start": 517.719,
+  "duration": 4.161,
+  "text": "Nvidia's catching up with the 72 GPU"
+ },
+ {
+  "start": 520.68,
+  "duration": 3.68,
+  "text": "rack, that sounds a bit small now,"
+ },
+ {
+  "start": 521.88,
+  "duration": 4.84,
+  "text": "doesn't it? But, Google's had pod scale"
+ },
+ {
+  "start": 524.36,
+  "duration": 3.76,
+  "text": "interconnect for years. This is one of"
+ },
+ {
+  "start": 526.72,
+  "duration": 3.64,
+  "text": "the reasons Google can train their"
+ },
+ {
+  "start": 528.12,
+  "duration": 4.76,
+  "text": "Gemini models so efficiently. The"
+ },
+ {
+  "start": 530.36,
+  "duration": 5.56,
+  "text": "hardware was designed for it from the"
+ },
+ {
+  "start": 532.88,
+  "duration": 5.4,
+  "text": "ground up. So, the takeaway here, AI"
+ },
+ {
+  "start": 535.92,
+  "duration": 4.52,
+  "text": "compute is still chip constrained, and"
+ },
+ {
+  "start": 538.28,
+  "duration": 4.76,
+  "text": "until that changes, everything else is a"
+ },
+ {
+  "start": 540.44,
+  "duration": 5.68,
+  "text": "distraction. Push power density, improve"
+ },
+ {
+  "start": 543.04,
+  "duration": 5.96,
+  "text": "cooling, get chips racked faster, space"
+ },
+ {
+  "start": 546.12,
+  "duration": 4.88,
+  "text": "data centers, exotic new architectures,"
+ },
+ {
+  "start": 549.0,
+  "duration": 4.32,
+  "text": "all of that matters eventually, but the"
+ },
+ {
+  "start": 551.0,
+  "duration": 4.44,
+  "text": "companies winning right now are the ones"
+ },
+ {
+  "start": 553.32,
+  "duration": 4.32,
+  "text": "solving the boring engineering problems"
+ },
+ {
+  "start": 555.44,
+  "duration": 3.84,
+  "text": "on Earth today. If you enjoyed this"
+ },
+ {
+  "start": 557.64,
+  "duration": 5.08,
+  "text": "video, please consider hitting"
+ },
+ {
+  "start": 559.28,
+  "duration": 3.44,
+  "text": "subscribe. Cheers."
+ }
+]

@@ -1,0 +1,5297 @@
+[
+ {
+  "start": 0.16,
+  "duration": 4.639,
+  "text": "Welcome back to the AI roundup. The"
+ },
+ {
+  "start": 2.159,
+  "duration": 4.72,
+  "text": "first of the year in 2026 and the first"
+ },
+ {
+  "start": 4.799,
+  "duration": 3.681,
+  "text": "year of every year always comes with a"
+ },
+ {
+  "start": 6.879,
+  "duration": 3.521,
+  "text": "lot of excitement for me at least"
+ },
+ {
+  "start": 8.48,
+  "duration": 3.76,
+  "text": "because it is the biggest consumer"
+ },
+ {
+  "start": 10.4,
+  "duration": 4.56,
+  "text": "electronic show in the world. In fact,"
+ },
+ {
+  "start": 12.24,
+  "duration": 4.64,
+  "text": "that's what it's called. CES 2026 has"
+ },
+ {
+  "start": 14.96,
+  "duration": 3.28,
+  "text": "come. It is on the way out and there"
+ },
+ {
+  "start": 16.88,
+  "duration": 2.8,
+  "text": "have been some pretty amazing"
+ },
+ {
+  "start": 18.24,
+  "duration": 2.72,
+  "text": "announcements that have come out of it."
+ },
+ {
+  "start": 19.68,
+  "duration": 2.4,
+  "text": "But through all of these amazing"
+ },
+ {
+  "start": 20.96,
+  "duration": 3.2,
+  "text": "announcements, it has become"
+ },
+ {
+  "start": 22.08,
+  "duration": 3.76,
+  "text": "increasingly clear that almost every CES"
+ },
+ {
+  "start": 24.16,
+  "duration": 4.64,
+  "text": "now should just be rebranded to the"
+ },
+ {
+  "start": 25.84,
+  "duration": 5.12,
+  "text": "Nvidia show. Nvidia is releasing the"
+ },
+ {
+  "start": 28.8,
+  "duration": 3.919,
+  "text": "coolest, most badass technology. Every"
+ },
+ {
+  "start": 30.96,
+  "duration": 3.68,
+  "text": "year, Jensen shows up with this like"
+ },
+ {
+  "start": 32.719,
+  "duration": 3.921,
+  "text": "really fancy, shiny alligator leather"
+ },
+ {
+  "start": 34.64,
+  "duration": 3.439,
+  "text": "jacket, and he just drops the most,"
+ },
+ {
+  "start": 36.64,
+  "duration": 3.759,
+  "text": "honestly, the most groundbreaking new"
+ },
+ {
+  "start": 38.079,
+  "duration": 4.0,
+  "text": "technology that we've ever seen. And"
+ },
+ {
+  "start": 40.399,
+  "duration": 3.121,
+  "text": "this year is no different. There are two"
+ },
+ {
+  "start": 42.079,
+  "duration": 2.881,
+  "text": "major announcements he made. One around"
+ },
+ {
+  "start": 43.52,
+  "duration": 3.039,
+  "text": "full self-driving, the other around"
+ },
+ {
+  "start": 44.96,
+  "duration": 3.2,
+  "text": "their new chip architecture. And then"
+ },
+ {
+  "start": 46.559,
+  "duration": 2.881,
+  "text": "also this week on the roundup, we have a"
+ },
+ {
+  "start": 48.16,
+  "duration": 4.399,
+  "text": "few other updates. One of them being"
+ },
+ {
+  "start": 49.44,
+  "duration": 4.16,
+  "text": "OpenAI's new health application. Are you"
+ },
+ {
+  "start": 52.559,
+  "duration": 2.48,
+  "text": "going to give them all of your health"
+ },
+ {
+  "start": 53.6,
+  "duration": 2.639,
+  "text": "data? Do you want them to know"
+ },
+ {
+  "start": 55.039,
+  "duration": 2.801,
+  "text": "everything about you? We'll get into"
+ },
+ {
+  "start": 56.239,
+  "duration": 3.84,
+  "text": "that. But ez, I want to start with the"
+ },
+ {
+  "start": 57.84,
+  "duration": 4.16,
+  "text": "autonomous car situation because as a"
+ },
+ {
+  "start": 60.079,
+  "duration": 3.521,
+  "text": "Tesla die hard, as someone who has been"
+ },
+ {
+  "start": 62.0,
+  "duration": 4.0,
+  "text": "driven around autonomously for the last"
+ },
+ {
+  "start": 63.6,
+  "duration": 4.72,
+  "text": "x amount of years, what's going on with"
+ },
+ {
+  "start": 66.0,
+  "duration": 3.68,
+  "text": "Nvidia and their attempt at doing this?"
+ },
+ {
+  "start": 68.32,
+  "duration": 2.96,
+  "text": "Because it feels like if Nvidia puts"
+ },
+ {
+  "start": 69.68,
+  "duration": 2.72,
+  "text": "their mind to something, normally they"
+ },
+ {
+  "start": 71.28,
+  "duration": 3.04,
+  "text": "can do it. And this is the first real"
+ },
+ {
+  "start": 72.4,
+  "duration": 3.6,
+  "text": "attempt I've seen at someone else who"
+ },
+ {
+  "start": 74.32,
+  "duration": 3.04,
+  "text": "doesn't actually manufacture the cars"
+ },
+ {
+  "start": 76.0,
+  "duration": 2.64,
+  "text": "trying to build some sort of full"
+ },
+ {
+  "start": 77.36,
+  "duration": 2.96,
+  "text": "self-driving technology."
+ },
+ {
+  "start": 78.64,
+  "duration": 4.0,
+  "text": ">> I don't think you need to start selling"
+ },
+ {
+  "start": 80.32,
+  "duration": 5.04,
+  "text": "your Tesla shares just yet, but it it's"
+ },
+ {
+  "start": 82.64,
+  "duration": 3.44,
+  "text": "something to be uh aware of. um video"
+ },
+ {
+  "start": 85.36,
+  "duration": 3.119,
+  "text": "just"
+ },
+ {
+  "start": 86.08,
+  "duration": 5.999,
+  "text": ">> yeah so they announced this uh new"
+ },
+ {
+  "start": 88.479,
+  "duration": 6.241,
+  "text": "self-driving AI model called Alpa Mayo"
+ },
+ {
+  "start": 92.079,
+  "duration": 5.121,
+  "text": "and in Jensen's words himself it's the"
+ },
+ {
+  "start": 94.72,
+  "duration": 5.439,
+  "text": "world's first thinking reasoning"
+ },
+ {
+  "start": 97.2,
+  "duration": 6.8,
+  "text": "autonomous vehicle AI and he's launching"
+ },
+ {
+  "start": 100.159,
+  "duration": 7.201,
+  "text": "it on US roads as soon as Q1 of this"
+ },
+ {
+  "start": 104.0,
+  "duration": 5.119,
+  "text": "year with Mercedes CLA cars which is"
+ },
+ {
+  "start": 107.36,
+  "duration": 4.719,
+  "text": "going to be like an insane turnaround"
+ },
+ {
+  "start": 109.119,
+  "duration": 5.68,
+  "text": "time he says it's trained end to end"
+ },
+ {
+  "start": 112.079,
+  "duration": 4.801,
+  "text": "literally from camera in to actuation"
+ },
+ {
+  "start": 114.799,
+  "duration": 4.241,
+  "text": "out. It reasons what action it's about"
+ },
+ {
+  "start": 116.88,
+  "duration": 4.48,
+  "text": "to take, the reason by which is came"
+ },
+ {
+  "start": 119.04,
+  "duration": 5.2,
+  "text": "about that action and the trajectory. If"
+ },
+ {
+  "start": 121.36,
+  "duration": 6.16,
+  "text": "this sounds similar to end to end neural"
+ },
+ {
+  "start": 124.24,
+  "duration": 5.999,
+  "text": "net, which is exactly what Tesla FSD is,"
+ },
+ {
+  "start": 127.52,
+  "duration": 4.4,
+  "text": "you would be correct. That's basically"
+ },
+ {
+  "start": 130.239,
+  "duration": 3.841,
+  "text": "what he's built with Alpameo. It's a"
+ },
+ {
+  "start": 131.92,
+  "duration": 4.08,
+  "text": "vision language action model which takes"
+ },
+ {
+  "start": 134.08,
+  "duration": 4.799,
+  "text": "in a lot of data via different types of"
+ },
+ {
+  "start": 136.0,
+  "duration": 4.959,
+  "text": "sensors such as cameras um kind of"
+ },
+ {
+  "start": 138.879,
+  "duration": 4.481,
+  "text": "barometers stuff like that and it feeds"
+ },
+ {
+  "start": 140.959,
+  "duration": 4.881,
+  "text": "it into the neural net and judges what"
+ },
+ {
+  "start": 143.36,
+  "duration": 4.56,
+  "text": "to do in a particular scenario. Um, but"
+ },
+ {
+  "start": 145.84,
+  "duration": 3.6,
+  "text": "it's not just one model, Josh. There's a"
+ },
+ {
+  "start": 147.92,
+  "duration": 3.52,
+  "text": "few other aspects to it, such as"
+ },
+ {
+  "start": 149.44,
+  "duration": 4.56,
+  "text": "simulation testing, which is also what"
+ },
+ {
+  "start": 151.44,
+  "duration": 4.799,
+  "text": "Tesla FSD does to kind of generate"
+ },
+ {
+  "start": 154.0,
+  "duration": 5.04,
+  "text": "different types of hypothetical ways to"
+ },
+ {
+  "start": 156.239,
+  "duration": 5.201,
+  "text": "deal with a particular scenario on a car"
+ },
+ {
+  "start": 159.04,
+  "duration": 4.32,
+  "text": "so that it can judge and reason to kind"
+ },
+ {
+  "start": 161.44,
+  "duration": 4.0,
+  "text": "of do the right types of action whether"
+ },
+ {
+  "start": 163.36,
+  "duration": 5.599,
+  "text": "to decelerate, accelerate, change"
+ },
+ {
+  "start": 165.44,
+  "duration": 5.6,
+  "text": "steering, etc. Now, the main core"
+ },
+ {
+  "start": 168.959,
+  "duration": 5.761,
+  "text": "difference between what Nvidia's built"
+ },
+ {
+  "start": 171.04,
+  "duration": 5.44,
+  "text": "here versus Tesla FSD is that he's not"
+ },
+ {
+  "start": 174.72,
+  "duration": 2.96,
+  "text": "building the actual car. In fact, he"
+ },
+ {
+  "start": 176.48,
+  "duration": 2.399,
+  "text": "doesn't want to go anywhere near it."
+ },
+ {
+  "start": 177.68,
+  "duration": 3.6,
+  "text": "He's not going to be building any of the"
+ },
+ {
+  "start": 178.879,
+  "duration": 5.28,
+  "text": "sensors either. What he's proposing here"
+ },
+ {
+  "start": 181.28,
+  "duration": 4.959,
+  "text": "is the end-to-end model itself that you"
+ },
+ {
+  "start": 184.159,
+  "duration": 4.321,
+  "text": "can retrofit into a car. And the first"
+ },
+ {
+  "start": 186.239,
+  "duration": 5.201,
+  "text": "brand that he's working with is Mercedes"
+ },
+ {
+  "start": 188.48,
+  "duration": 4.72,
+  "text": "to achieve this. What I like about this"
+ },
+ {
+  "start": 191.44,
+  "duration": 3.68,
+  "text": "is that Nvidia in a way they're kind of"
+ },
+ {
+  "start": 193.2,
+  "duration": 3.759,
+  "text": "acting like Apple where Apple normally"
+ },
+ {
+  "start": 195.12,
+  "duration": 3.92,
+  "text": "kind of sits on their hands, lets the"
+ },
+ {
+  "start": 196.959,
+  "duration": 3.601,
+  "text": "field play out, decides what the winning"
+ },
+ {
+  "start": 199.04,
+  "duration": 5.04,
+  "text": "strategy is, and then goes all in on"
+ },
+ {
+  "start": 200.56,
+  "duration": 5.84,
+  "text": "that. We had really Whimo and Google and"
+ },
+ {
+  "start": 204.08,
+  "duration": 3.76,
+  "text": "Tesla kind of competing on these"
+ },
+ {
+  "start": 206.4,
+  "duration": 2.72,
+  "text": "different types of way that you could"
+ },
+ {
+  "start": 207.84,
+  "duration": 3.039,
+  "text": "train it. One was hard-coded, one was"
+ },
+ {
+  "start": 209.12,
+  "duration": 3.119,
+  "text": "neural nets. It became clear that the"
+ },
+ {
+  "start": 210.879,
+  "duration": 2.64,
+  "text": "convergence was on neural nets. And"
+ },
+ {
+  "start": 212.239,
+  "duration": 2.961,
+  "text": "that's what Nvidia did is they built"
+ },
+ {
+  "start": 213.519,
+  "duration": 4.161,
+  "text": "this architecture just for that. What I"
+ },
+ {
+  "start": 215.2,
+  "duration": 5.44,
+  "text": "find interesting is that this is kind of"
+ },
+ {
+  "start": 217.68,
+  "duration": 5.04,
+  "text": "like Apple CarPlay but for full"
+ },
+ {
+  "start": 220.64,
+  "duration": 3.36,
+  "text": "self-driving where Apple doesn't make"
+ },
+ {
+  "start": 222.72,
+  "duration": 2.879,
+  "text": "any cars and yet their software is"
+ },
+ {
+  "start": 224.0,
+  "duration": 3.519,
+  "text": "prevalent in every single car that's"
+ },
+ {
+  "start": 225.599,
+  "duration": 4.321,
+  "text": "basically made in the US today because"
+ },
+ {
+  "start": 227.519,
+  "duration": 3.36,
+  "text": "everyone has an iPhone. Well, Nvidia is"
+ },
+ {
+  "start": 229.92,
+  "duration": 2.48,
+  "text": "doing the same thing but for full"
+ },
+ {
+  "start": 230.879,
+  "duration": 3.041,
+  "text": "self-driving where they're not going to"
+ },
+ {
+  "start": 232.4,
+  "duration": 2.559,
+  "text": "actually try to manufacture these cars"
+ },
+ {
+  "start": 233.92,
+  "duration": 2.56,
+  "text": "like you said. They're just going to"
+ },
+ {
+  "start": 234.959,
+  "duration": 3.681,
+  "text": "license them to other dealers like"
+ },
+ {
+  "start": 236.48,
+  "duration": 3.6,
+  "text": "Mercedes using this thing called Drive"
+ },
+ {
+  "start": 238.64,
+  "duration": 3.28,
+  "text": "Hyperion which is this reference"
+ },
+ {
+  "start": 240.08,
+  "duration": 3.84,
+  "text": "architecture and it's built on this"
+ },
+ {
+  "start": 241.92,
+  "duration": 3.76,
+  "text": "standardized sensor set. And one thing"
+ },
+ {
+  "start": 243.92,
+  "duration": 4.72,
+  "text": "that I found interesting with the sensor"
+ },
+ {
+  "start": 245.68,
+  "duration": 5.36,
+  "text": "set is how detailed it was, how much"
+ },
+ {
+  "start": 248.64,
+  "duration": 5.2,
+  "text": "there was going on in this. It included"
+ },
+ {
+  "start": 251.04,
+  "duration": 6.479,
+  "text": "but not limited to 14 cameras, nine"
+ },
+ {
+  "start": 253.84,
+  "duration": 6.079,
+  "text": "radars, one LAR, 12 ultrasonic sensors,"
+ },
+ {
+  "start": 257.519,
+  "duration": 4.321,
+  "text": "and a microphone array. So this is a"
+ },
+ {
+  "start": 259.919,
+  "duration": 4.56,
+  "text": "full stack suite of tools that they're"
+ },
+ {
+  "start": 261.84,
+  "duration": 3.919,
+  "text": "giving to car companies like Mercedes to"
+ },
+ {
+  "start": 264.479,
+  "duration": 3.361,
+  "text": "do whatever they want with it. And"
+ },
+ {
+  "start": 265.759,
+  "duration": 5.841,
+  "text": "notably, it's funny that there the ratio"
+ },
+ {
+  "start": 267.84,
+  "duration": 6.079,
+  "text": "of LAR to cameras is like 75. There's"
+ },
+ {
+  "start": 271.6,
+  "duration": 4.24,
+  "text": "still a lot of LAR built into this. So,"
+ },
+ {
+  "start": 273.919,
+  "duration": 3.201,
+  "text": "it's interesting to see someone who"
+ },
+ {
+  "start": 275.84,
+  "duration": 3.44,
+  "text": "feels like they actually have a chance"
+ },
+ {
+  "start": 277.12,
+  "duration": 3.84,
+  "text": "at competing with Tesla in the world of"
+ },
+ {
+  "start": 279.28,
+  "duration": 3.84,
+  "text": "autonomy. This is the first real threat"
+ },
+ {
+  "start": 280.96,
+  "duration": 3.519,
+  "text": "that I think exists. Not to say that"
+ },
+ {
+  "start": 283.12,
+  "duration": 3.44,
+  "text": "it's a real threat just yet because they"
+ },
+ {
+  "start": 284.479,
+  "duration": 4.481,
+  "text": "have a long way to go before they reach"
+ },
+ {
+  "start": 286.56,
+  "duration": 4.24,
+  "text": "the 84 billion miles or whatever it is"
+ },
+ {
+  "start": 288.96,
+  "duration": 3.04,
+  "text": "that Tesla has of training data, but"
+ },
+ {
+  "start": 290.8,
+  "duration": 2.48,
+  "text": "they're on their way and this is the"
+ },
+ {
+  "start": 292.0,
+  "duration": 3.36,
+  "text": "correct approach to do it."
+ },
+ {
+  "start": 293.28,
+  "duration": 5.199,
+  "text": ">> Yeah, it's interesting. Um, we were"
+ },
+ {
+  "start": 295.36,
+  "duration": 4.64,
+  "text": "watching the C CES Q&A after this"
+ },
+ {
+  "start": 298.479,
+  "duration": 3.761,
+  "text": "announcement and someone actually asked"
+ },
+ {
+  "start": 300.0,
+  "duration": 5.04,
+  "text": "him like is this a direct competitor to"
+ },
+ {
+  "start": 302.24,
+  "duration": 4.16,
+  "text": "Tesla FSD and he he start Jensen starts"
+ },
+ {
+  "start": 305.04,
+  "duration": 2.8,
+  "text": "off the response with saying like hey"
+ },
+ {
+  "start": 306.4,
+  "duration": 4.079,
+  "text": "listen Tesla is an amazing company blah"
+ },
+ {
+  "start": 307.84,
+  "duration": 4.48,
+  "text": "blah blah. Then he says Alpameo was"
+ },
+ {
+  "start": 310.479,
+  "duration": 3.201,
+  "text": "designed around a different kind of"
+ },
+ {
+  "start": 312.32,
+  "duration": 2.96,
+  "text": "idea. The first difference being that"
+ },
+ {
+  "start": 313.68,
+  "duration": 3.04,
+  "text": "Nvidia doesn't want to actually build"
+ },
+ {
+  "start": 315.28,
+  "duration": 3.52,
+  "text": "the self-driving cars which is the point"
+ },
+ {
+  "start": 316.72,
+  "duration": 3.919,
+  "text": "that we we just mentioned but he wants"
+ },
+ {
+  "start": 318.8,
+  "duration": 3.6,
+  "text": "to build the full stack of technology"
+ },
+ {
+  "start": 320.639,
+  "duration": 3.921,
+  "text": "for everyone else that is trying to"
+ },
+ {
+  "start": 322.4,
+  "duration": 3.519,
+  "text": "build self-driving cars. So reinforcing"
+ },
+ {
+  "start": 324.56,
+  "duration": 3.199,
+  "text": "the point that he just wants to be"
+ },
+ {
+  "start": 325.919,
+  "duration": 4.881,
+  "text": "around the software and maybe some of"
+ },
+ {
+  "start": 327.759,
+  "duration": 5.44,
+  "text": "the sensor stack, but otherwise it's on"
+ },
+ {
+  "start": 330.8,
+  "duration": 4.959,
+  "text": "the car producers themselves to kind of"
+ },
+ {
+  "start": 333.199,
+  "duration": 4.481,
+  "text": "manufacture the actual vehicle itself."
+ },
+ {
+  "start": 335.759,
+  "duration": 4.321,
+  "text": "And this is an interesting strategy"
+ },
+ {
+  "start": 337.68,
+  "duration": 4.239,
+  "text": "because you could argue that like Tesla"
+ },
+ {
+  "start": 340.08,
+  "duration": 3.36,
+  "text": "has easy scalability because they've"
+ },
+ {
+  "start": 341.919,
+  "duration": 2.72,
+  "text": "built their product end to end, right?"
+ },
+ {
+  "start": 343.44,
+  "duration": 3.759,
+  "text": "And they're churning it out of their"
+ },
+ {
+  "start": 344.639,
+  "duration": 4.081,
+  "text": "factories. They've um kind of refactored"
+ },
+ {
+  "start": 347.199,
+  "duration": 3.921,
+  "text": "the die architecture so that they can"
+ },
+ {
+  "start": 348.72,
+  "duration": 4.72,
+  "text": "kind of pump these cars out once an hour"
+ },
+ {
+  "start": 351.12,
+  "duration": 3.12,
+  "text": "or whatever. And Nvidia is kind of"
+ },
+ {
+  "start": 353.44,
+  "duration": 1.92,
+  "text": "taking a different approach where"
+ },
+ {
+  "start": 354.24,
+  "duration": 2.799,
+  "text": "they're like, \"Okay, we'll just let"
+ },
+ {
+  "start": 355.36,
+  "duration": 3.6,
+  "text": "every single other car manufacturer do"
+ },
+ {
+  "start": 357.039,
+  "duration": 4.0,
+  "text": "this and we'll retrofit with our own"
+ },
+ {
+  "start": 358.96,
+  "duration": 3.679,
+  "text": "kind of model.\" So, I like the approach"
+ },
+ {
+  "start": 361.039,
+  "duration": 3.521,
+  "text": "that they're taking. And I don't know if"
+ },
+ {
+  "start": 362.639,
+  "duration": 4.801,
+  "text": "you saw this as well, Josh, but um kind"
+ },
+ {
+  "start": 364.56,
+  "duration": 5.199,
+  "text": "of within all the C CES announcements,"
+ },
+ {
+  "start": 367.44,
+  "duration": 4.0,
+  "text": "Uber and Lucid announced that they were"
+ },
+ {
+  "start": 369.759,
+  "duration": 4.401,
+  "text": "also going to launch an autonomous"
+ },
+ {
+  "start": 371.44,
+  "duration": 4.319,
+  "text": "vehicle uh fleet or network system. So,"
+ },
+ {
+  "start": 374.16,
+  "duration": 4.08,
+  "text": "every single car company is kind of"
+ },
+ {
+  "start": 375.759,
+  "duration": 4.56,
+  "text": "veering towards doing this. Um, and I"
+ },
+ {
+  "start": 378.24,
+  "duration": 4.32,
+  "text": "think Nvidia kind of pitching the"
+ },
+ {
+  "start": 380.319,
+  "duration": 4.16,
+  "text": "software play like the Apple CarPlay"
+ },
+ {
+  "start": 382.56,
+  "duration": 3.44,
+  "text": "analogy that you just used is actually a"
+ },
+ {
+  "start": 384.479,
+  "duration": 2.961,
+  "text": "really really smart one because if this"
+ },
+ {
+  "start": 386.0,
+  "duration": 2.72,
+  "text": "ends up kind of like if they end up"
+ },
+ {
+  "start": 387.44,
+  "duration": 3.12,
+  "text": "signing like all the right partnerships"
+ },
+ {
+  "start": 388.72,
+  "duration": 3.36,
+  "text": "with the right kinds of car makers, they"
+ },
+ {
+  "start": 390.56,
+  "duration": 3.84,
+  "text": "could end up with the same amount of"
+ },
+ {
+  "start": 392.08,
+  "duration": 4.88,
+  "text": "data and therefore as good a model as"
+ },
+ {
+  "start": 394.4,
+  "duration": 3.68,
+  "text": "Tesla does in fewer years that Tesla's"
+ },
+ {
+  "start": 396.96,
+  "duration": 2.799,
+  "text": "taken to get to the standard that they"
+ },
+ {
+  "start": 398.08,
+  "duration": 2.959,
+  "text": "are at right now. Jen, it's funny. It's"
+ },
+ {
+  "start": 399.759,
+  "duration": 2.72,
+  "text": "not like companies haven't tried to do"
+ },
+ {
+  "start": 401.039,
+  "duration": 3.6,
+  "text": "this. I mean, Rivian's tried force of"
+ },
+ {
+  "start": 402.479,
+  "duration": 3.681,
+  "text": "driving forward, Chevy, a whole bunch of"
+ },
+ {
+  "start": 404.639,
+  "duration": 3.28,
+  "text": "companies have tried. They just can't"
+ },
+ {
+  "start": 406.16,
+  "duration": 3.28,
+  "text": "figure it out. So Nvidia is like, \"Okay,"
+ },
+ {
+  "start": 407.919,
+  "duration": 3.12,
+  "text": "well clearly there's a huge market"
+ },
+ {
+  "start": 409.44,
+  "duration": 4.24,
+  "text": "demand. We're going to step in to fill"
+ },
+ {
+  "start": 411.039,
+  "duration": 4.081,
+  "text": "this.\" And to me, it feels like I mean"
+ },
+ {
+  "start": 413.68,
+  "duration": 2.88,
+  "text": "they are the Nvidia but of the full"
+ },
+ {
+  "start": 415.12,
+  "duration": 3.359,
+  "text": "self-driving industry. Whereas you could"
+ },
+ {
+  "start": 416.56,
+  "duration": 3.44,
+  "text": "kind of compare Tesla to Google where"
+ },
+ {
+  "start": 418.479,
+  "duration": 2.56,
+  "text": "they own the entire stack. They own the"
+ },
+ {
+  "start": 420.0,
+  "duration": 3.12,
+  "text": "chip architecture. They own the"
+ },
+ {
+  "start": 421.039,
+  "duration": 4.081,
+  "text": "training. They own everything. Nvidia is"
+ },
+ {
+  "start": 423.12,
+  "duration": 2.88,
+  "text": "just the the pick and shovel salesman."
+ },
+ {
+  "start": 425.12,
+  "duration": 2.4,
+  "text": "They're like, \"Hey, if you want to sell"
+ },
+ {
+  "start": 426.0,
+  "duration": 3.52,
+  "text": "a car, you're going to need to have it"
+ },
+ {
+  "start": 427.52,
+  "duration": 4.079,
+  "text": "fully autonomously. You're going to want"
+ },
+ {
+  "start": 429.52,
+  "duration": 3.28,
+  "text": "our software.\" And this is actually I"
+ },
+ {
+  "start": 431.599,
+  "duration": 2.961,
+  "text": "mean people will view this as a threat"
+ },
+ {
+  "start": 432.8,
+  "duration": 3.76,
+  "text": "to Tesla, but a lot of people don't know"
+ },
+ {
+  "start": 434.56,
+  "duration": 3.759,
+  "text": "that Tesla open sourced all of their"
+ },
+ {
+  "start": 436.56,
+  "duration": 4.32,
+  "text": "patents for any other car manufacturer"
+ },
+ {
+  "start": 438.319,
+  "duration": 4.561,
+  "text": "to use from day one. The problem is just"
+ },
+ {
+  "start": 440.88,
+  "duration": 3.68,
+  "text": "it's incredibly difficult to do these"
+ },
+ {
+  "start": 442.88,
+  "duration": 3.12,
+  "text": "things. So it's not like Tesla has not"
+ },
+ {
+  "start": 444.56,
+  "duration": 2.639,
+  "text": "wanted the industry to keep up because"
+ },
+ {
+  "start": 446.0,
+  "duration": 2.639,
+  "text": "the mission is to move the whole world"
+ },
+ {
+  "start": 447.199,
+  "duration": 3.44,
+  "text": "forward. It's just that no one actually"
+ },
+ {
+  "start": 448.639,
+  "duration": 3.521,
+  "text": "took them up on this and use the patents"
+ },
+ {
+  "start": 450.639,
+  "duration": 3.12,
+  "text": "to actually build something meaningful."
+ },
+ {
+  "start": 452.16,
+  "duration": 2.96,
+  "text": "So Nvidia came along. They're building"
+ },
+ {
+  "start": 453.759,
+  "duration": 3.44,
+  "text": "the the picks and shovels and they're"
+ },
+ {
+  "start": 455.12,
+  "duration": 3.44,
+  "text": "doing it at scale, right? Like a"
+ },
+ {
+  "start": 457.199,
+  "duration": 4.56,
+  "text": "significant percentage of the company is"
+ },
+ {
+  "start": 458.56,
+  "duration": 5.6,
+  "text": "now shifted to work. % yeah 7,000"
+ },
+ {
+  "start": 461.759,
+  "duration": 4.241,
+  "text": "people. So 20% of Nvidia employees are"
+ },
+ {
+  "start": 464.16,
+  "duration": 3.52,
+  "text": "now going to be working"
+ },
+ {
+  "start": 466.0,
+  "duration": 3.12,
+  "text": ">> um you know Monday to Friday and"
+ },
+ {
+  "start": 467.68,
+  "duration": 2.88,
+  "text": "probably on the weekends uh for the"
+ },
+ {
+  "start": 469.12,
+  "duration": 4.16,
+  "text": "foreseeable future. And that is just"
+ },
+ {
+  "start": 470.56,
+  "duration": 4.319,
+  "text": "like a huge signal that Jensen thinks"
+ },
+ {
+  "start": 473.28,
+  "duration": 3.68,
+  "text": "that this is one of the most important"
+ },
+ {
+  "start": 474.879,
+  "duration": 4.241,
+  "text": "industries to win. He said multiple"
+ },
+ {
+  "start": 476.96,
+  "duration": 4.88,
+  "text": "times during CES that he thinks robotics"
+ },
+ {
+  "start": 479.12,
+  "duration": 5.44,
+  "text": "is undeniably going to be the future and"
+ },
+ {
+  "start": 481.84,
+  "duration": 5.84,
+  "text": "the next industry to face a chat GPT"
+ },
+ {
+  "start": 484.56,
+  "duration": 4.479,
+  "text": "like moment. Um, and so he thinks that"
+ },
+ {
+  "start": 487.68,
+  "duration": 3.199,
+  "text": "with this bet, it's going to be"
+ },
+ {
+  "start": 489.039,
+  "duration": 4.481,
+  "text": "autonomous cars that kind of like flag"
+ },
+ {
+  "start": 490.879,
+  "duration": 5.121,
+  "text": "the play first. Um, it's interesting. I"
+ },
+ {
+  "start": 493.52,
+  "duration": 4.0,
+  "text": "saw Yeah, I saw a response from uh from"
+ },
+ {
+  "start": 496.0,
+  "duration": 3.28,
+  "text": "Elon here because someone asked him"
+ },
+ {
+  "start": 497.52,
+  "duration": 3.119,
+  "text": "like, \"Hey, Elon, do you do you see this"
+ },
+ {
+  "start": 499.28,
+  "duration": 4.16,
+  "text": "as kind of like a threat?\" The way that"
+ },
+ {
+  "start": 500.639,
+  "duration": 5.041,
+  "text": "I kind of think about this is that it's"
+ },
+ {
+  "start": 503.44,
+  "duration": 4.4,
+  "text": "not really a threat because whilst"
+ },
+ {
+  "start": 505.68,
+  "duration": 5.44,
+  "text": "Nvidia is kind of like uh creating a"
+ },
+ {
+  "start": 507.84,
+  "duration": 5.6,
+  "text": "software that is 95% as good, the extra"
+ },
+ {
+  "start": 511.12,
+  "duration": 4.479,
+  "text": "5% takes years and years to actually"
+ },
+ {
+  "start": 513.44,
+  "duration": 4.0,
+  "text": "improve. And Elon replies, \"You know"
+ },
+ {
+  "start": 515.599,
+  "duration": 4.161,
+  "text": "what? You're right. The actual time from"
+ },
+ {
+  "start": 517.44,
+  "duration": 4.24,
+  "text": "when FSD sort of works to where it is"
+ },
+ {
+  "start": 519.76,
+  "duration": 3.92,
+  "text": "much safer than a human is several"
+ },
+ {
+  "start": 521.68,
+  "duration": 4.159,
+  "text": "years. So maybe this is a competitive"
+ },
+ {
+  "start": 523.68,
+  "duration": 4.64,
+  "text": "pressure on Tesla in five or 6 years,"
+ },
+ {
+  "start": 525.839,
+  "duration": 3.601,
+  "text": "but probably longer.\" So Elon's"
+ },
+ {
+  "start": 528.32,
+  "duration": 3.04,
+  "text": "probably, you know, saying this for"
+ },
+ {
+  "start": 529.44,
+  "duration": 3.76,
+  "text": "public opinion, but he doesn't see it"
+ },
+ {
+  "start": 531.36,
+  "duration": 3.2,
+  "text": "generally as a threat. And to your point"
+ },
+ {
+  "start": 533.2,
+  "duration": 3.44,
+  "text": "around like the Google full stack"
+ },
+ {
+  "start": 534.56,
+  "duration": 3.839,
+  "text": "architecture, I think Tesla still very"
+ },
+ {
+  "start": 536.64,
+  "duration": 3.28,
+  "text": "much has the moat right now. Yeah. And"
+ },
+ {
+  "start": 538.399,
+  "duration": 3.361,
+  "text": "they'll win on the margins. I mean, no"
+ },
+ {
+  "start": 539.92,
+  "duration": 4.64,
+  "text": "one's going to be able to create a lower"
+ },
+ {
+  "start": 541.76,
+  "duration": 4.24,
+  "text": "cost per uh kilometer for traveling if"
+ },
+ {
+  "start": 544.56,
+  "duration": 3.44,
+  "text": "you don't own the whole stack than Tesla"
+ },
+ {
+  "start": 546.0,
+  "duration": 4.56,
+  "text": "will. So, it is good that I think it's"
+ },
+ {
+  "start": 548.0,
+  "duration": 4.72,
+  "text": "it's a net positive for the world. It is"
+ },
+ {
+  "start": 550.56,
+  "duration": 3.6,
+  "text": "slightly negative for Tesla, but not in"
+ },
+ {
+  "start": 552.72,
+  "duration": 3.84,
+  "text": "a meaningful way. Both of these"
+ },
+ {
+  "start": 554.16,
+  "duration": 3.76,
+  "text": "companies are going to do excellent. And"
+ },
+ {
+  "start": 556.56,
+  "duration": 2.88,
+  "text": "we probably should get into the other"
+ },
+ {
+  "start": 557.92,
+  "duration": 3.52,
+  "text": "excellent thing that was announced from"
+ },
+ {
+  "start": 559.44,
+  "duration": 3.519,
+  "text": "Nvidia this week, which is probably even"
+ },
+ {
+  "start": 561.44,
+  "duration": 3.76,
+  "text": "bigger than the full drawing"
+ },
+ {
+  "start": 562.959,
+  "duration": 4.721,
+  "text": "architecture. That is their new Vera"
+ },
+ {
+  "start": 565.2,
+  "duration": 4.319,
+  "text": "Rubin chip, which EJZ, I know you were"
+ },
+ {
+  "start": 567.68,
+  "duration": 5.04,
+  "text": "looking at this. I was taking a peek."
+ },
+ {
+  "start": 569.519,
+  "duration": 5.921,
+  "text": "This chip is incredible. It's like"
+ },
+ {
+  "start": 572.72,
+  "duration": 4.72,
+  "text": "outrageous how meaningfully an impact"
+ },
+ {
+  "start": 575.44,
+  "duration": 4.079,
+  "text": "this will have on the world of AI"
+ },
+ {
+  "start": 577.44,
+  "duration": 5.12,
+  "text": "training. Some fun facts just to get"
+ },
+ {
+  "start": 579.519,
+  "duration": 4.401,
+  "text": "started. Hopper was the first major chip"
+ },
+ {
+  "start": 582.56,
+  "duration": 3.52,
+  "text": "that was being trained that was from"
+ },
+ {
+  "start": 583.92,
+  "duration": 5.52,
+  "text": "Nvidia. They went from Hopper to"
+ },
+ {
+  "start": 586.08,
+  "duration": 5.36,
+  "text": "Blackwell. That was a 10% or sorry a 10x"
+ },
+ {
+  "start": 589.44,
+  "duration": 3.68,
+  "text": "energy efficiency improvement. And then"
+ },
+ {
+  "start": 591.44,
+  "duration": 4.48,
+  "text": "from Blackwell to what we have today,"
+ },
+ {
+  "start": 593.12,
+  "duration": 4.96,
+  "text": "Vera Rubin is another 10x improvement."
+ },
+ {
+  "start": 595.92,
+  "duration": 4.96,
+  "text": "So, we have two orders of magnitude"
+ },
+ {
+  "start": 598.08,
+  "duration": 5.759,
+  "text": "energy efficiency in addition to other"
+ },
+ {
+  "start": 600.88,
+  "duration": 5.12,
+  "text": "crazy stats like Reuben. The GPU is now"
+ },
+ {
+  "start": 603.839,
+  "duration": 4.961,
+  "text": "five times faster than just the previous"
+ },
+ {
+  "start": 606.0,
+  "duration": 5.04,
+  "text": "generation of Blackwell, but it only has"
+ },
+ {
+  "start": 608.8,
+  "duration": 4.0,
+  "text": "1.6 times the amount of transistors. So,"
+ },
+ {
+  "start": 611.04,
+  "duration": 4.4,
+  "text": "they've managed to squeeze a tremendous"
+ },
+ {
+  "start": 612.8,
+  "duration": 4.96,
+  "text": "amount of compute, energy efficiency,"
+ },
+ {
+  "start": 615.44,
+  "duration": 4.72,
+  "text": "and also ease of integration. If you"
+ },
+ {
+  "start": 617.76,
+  "duration": 5.4,
+  "text": "remember the hopper from Hopper to"
+ },
+ {
+  "start": 620.16,
+  "duration": 3.0,
+  "text": "Blackwell"
+ },
+ {
+  "start": 623.68,
+  "duration": 2.88,
+  "text": "because the whole architecture was"
+ },
+ {
+  "start": 625.12,
+  "duration": 3.52,
+  "text": "different. So you had to rip out the"
+ },
+ {
+  "start": 626.56,
+  "duration": 3.92,
+  "text": "guts of the entire data center, rewire"
+ },
+ {
+  "start": 628.64,
+  "duration": 3.52,
+  "text": "all the electricity, rewire all the"
+ },
+ {
+  "start": 630.48,
+  "duration": 3.44,
+  "text": "cooling. What's nice about this is it's"
+ },
+ {
+  "start": 632.16,
+  "duration": 3.6,
+  "text": "a hot swap. It's easy. You just pull one"
+ },
+ {
+  "start": 633.92,
+  "duration": 3.84,
+  "text": "out, you pop one in, and you're on your"
+ },
+ {
+  "start": 635.76,
+  "duration": 3.84,
+  "text": "way. And what's also interesting about"
+ },
+ {
+  "start": 637.76,
+  "duration": 3.28,
+  "text": "this new chip is this is one of the most"
+ },
+ {
+  "start": 639.6,
+  "duration": 3.2,
+  "text": "amazing things to me is is the cooling,"
+ },
+ {
+  "start": 641.04,
+  "duration": 3.52,
+  "text": "how they cool this thing. So with"
+ },
+ {
+  "start": 642.8,
+  "duration": 3.2,
+  "text": "Blackwell, they had a lot of these tubes"
+ },
+ {
+  "start": 644.56,
+  "duration": 2.88,
+  "text": "and wires that would run through that"
+ },
+ {
+  "start": 646.0,
+  "duration": 3.12,
+  "text": "would cool it with liquid. They still"
+ },
+ {
+  "start": 647.44,
+  "duration": 3.28,
+  "text": "have liquid cooling, but there's no more"
+ },
+ {
+  "start": 649.12,
+  "duration": 4.959,
+  "text": "tubes or wires hanging out of this"
+ },
+ {
+  "start": 650.72,
+  "duration": 7.2,
+  "text": "thing. And the water required to cool it"
+ },
+ {
+  "start": 654.079,
+  "duration": 5.76,
+  "text": "can be, I think, 115° F."
+ },
+ {
+  "start": 657.92,
+  "duration": 4.64,
+  "text": "So they're cooling these GPUs with hot"
+ },
+ {
+  "start": 659.839,
+  "duration": 4.481,
+  "text": "water now because there's so"
+ },
+ {
+  "start": 662.56,
+  "duration": 3.04,
+  "text": "like this is huge for cost per token. If"
+ },
+ {
+  "start": 664.32,
+  "duration": 2.639,
+  "text": "you want to generate more tokens at a"
+ },
+ {
+  "start": 665.6,
+  "duration": 3.04,
+  "text": "lower cost, this is great for training."
+ },
+ {
+  "start": 666.959,
+  "duration": 5.201,
+  "text": "I mean, Reuben across the board seems"
+ },
+ {
+  "start": 668.64,
+  "duration": 5.52,
+  "text": "incredible. And Josh, it's four times"
+ },
+ {
+  "start": 672.16,
+  "duration": 2.56,
+  "text": "cheaper when it comes to inference costs"
+ },
+ {
+  "start": 674.16,
+  "duration": 1.84,
+  "text": "as well."
+ },
+ {
+  "start": 674.72,
+  "duration": 2.4,
+  "text": ">> That's what it is. Four times. That's"
+ },
+ {
+  "start": 676.0,
+  "duration": 3.36,
+  "text": "huge."
+ },
+ {
+  "start": 677.12,
+  "duration": 3.68,
+  "text": ">> It's insane. So, so to to put this into"
+ },
+ {
+  "start": 679.36,
+  "duration": 4.0,
+  "text": "context for listeners and watch and"
+ },
+ {
+  "start": 680.8,
+  "duration": 6.64,
+  "text": "viewers here, this kind of a jump"
+ },
+ {
+  "start": 683.36,
+  "duration": 6.56,
+  "text": "between uh one GPU model to the next is"
+ },
+ {
+  "start": 687.44,
+  "duration": 5.12,
+  "text": "unprecedented. Usually, you'll get like"
+ },
+ {
+  "start": 689.92,
+  "duration": 5.359,
+  "text": "a 2x better performance output. To get a"
+ },
+ {
+  "start": 692.56,
+  "duration": 5.2,
+  "text": "5x is you you must have done something"
+ },
+ {
+  "start": 695.279,
+  "duration": 6.081,
+  "text": "different here, right? And the answer is"
+ },
+ {
+  "start": 697.76,
+  "duration": 5.36,
+  "text": "they did. So typically when you refactor"
+ },
+ {
+  "start": 701.36,
+  "duration": 3.44,
+  "text": "a GPU for the next version, which is"
+ },
+ {
+  "start": 703.12,
+  "duration": 5.04,
+  "text": "what they've done from Blackwell to"
+ },
+ {
+  "start": 704.8,
+  "duration": 6.4,
+  "text": "Verra Rubin, you kind of have six"
+ },
+ {
+  "start": 708.16,
+  "duration": 4.96,
+  "text": "components in your AI chip architecture,"
+ },
+ {
+  "start": 711.2,
+  "duration": 3.759,
+  "text": "right? It's not just the GPU that you"
+ },
+ {
+  "start": 713.12,
+  "duration": 3.92,
+  "text": "want to refactor. It's the software"
+ },
+ {
+  "start": 714.959,
+  "duration": 4.401,
+  "text": "components. It's the CPU that helps"
+ },
+ {
+  "start": 717.04,
+  "duration": 4.0,
+  "text": "orchestrate and help these GPUs kind of"
+ },
+ {
+  "start": 719.36,
+  "duration": 3.36,
+  "text": "like talk to each other. It's how you"
+ },
+ {
+  "start": 721.04,
+  "duration": 3.44,
+  "text": "stack these GPUs together. You'll notice"
+ },
+ {
+  "start": 722.72,
+  "duration": 4.0,
+  "text": "in the tweet that we just had up here,"
+ },
+ {
+  "start": 724.48,
+  "duration": 4.56,
+  "text": "I'll show it right here. Um, Jensen"
+ },
+ {
+  "start": 726.72,
+  "duration": 4.799,
+  "text": "Huang talks about a Reuben pod which"
+ },
+ {
+  "start": 729.04,
+  "duration": 5.2,
+  "text": "consists of 1,152"
+ },
+ {
+  "start": 731.519,
+  "duration": 4.56,
+  "text": "GPUs, 16 racks of these GPUs stacked"
+ },
+ {
+  "start": 734.24,
+  "duration": 4.08,
+  "text": "together, which if you stack this"
+ },
+ {
+  "start": 736.079,
+  "duration": 3.601,
+  "text": "together in this pod gives you the best"
+ },
+ {
+  "start": 738.32,
+  "duration": 3.28,
+  "text": "performance output, the performance"
+ },
+ {
+  "start": 739.68,
+  "duration": 5.44,
+  "text": "output and metrics that Josh and I just"
+ },
+ {
+  "start": 741.6,
+  "duration": 8.4,
+  "text": "covered, right? Um, what Nvidia did was"
+ },
+ {
+  "start": 745.12,
+  "duration": 7.519,
+  "text": "they rebuilt from scratch all six of"
+ },
+ {
+  "start": 750.0,
+  "duration": 4.959,
+  "text": "these components to build out this pod,"
+ },
+ {
+  "start": 752.639,
+  "duration": 3.521,
+  "text": "Josh. So, it wasn't just the GPU"
+ },
+ {
+  "start": 754.959,
+  "duration": 2.641,
+  "text": "architecture. It wasn't just kind of"
+ },
+ {
+  "start": 756.16,
+  "duration": 4.08,
+  "text": "like neatly fitting in a bunch of"
+ },
+ {
+  "start": 757.6,
+  "duration": 5.76,
+  "text": "transistors in a much more impactful"
+ },
+ {
+  "start": 760.24,
+  "duration": 5.039,
+  "text": "way. They refactored the central"
+ },
+ {
+  "start": 763.36,
+  "duration": 4.32,
+  "text": "processing unit, so the CPU, the"
+ },
+ {
+  "start": 765.279,
+  "duration": 4.161,
+  "text": "graphics processing unit, the MVLink 6"
+ },
+ {
+  "start": 767.68,
+  "duration": 3.839,
+  "text": "switch, which is what helps the software"
+ },
+ {
+  "start": 769.44,
+  "duration": 4.32,
+  "text": "communicate between the CPU and the"
+ },
+ {
+  "start": 771.519,
+  "duration": 4.161,
+  "text": "GPUs, and a bunch of other Ethernet"
+ },
+ {
+  "start": 773.76,
+  "duration": 4.079,
+  "text": "cables. You'll notice Spectrum um 6"
+ },
+ {
+  "start": 775.68,
+  "duration": 3.44,
+  "text": "Ethernet switch as well. So the point"
+ },
+ {
+  "start": 777.839,
+  "duration": 3.68,
+  "text": "I'm saying here is they did something"
+ },
+ {
+  "start": 779.12,
+  "duration": 4.32,
+  "text": "unprecedented and rebuilt everything all"
+ },
+ {
+  "start": 781.519,
+  "duration": 4.88,
+  "text": "six components from scratch which is"
+ },
+ {
+  "start": 783.44,
+  "duration": 5.28,
+  "text": "what led to this massive massive jump"
+ },
+ {
+  "start": 786.399,
+  "duration": 4.0,
+  "text": "and it's just like crazy to kind of see"
+ },
+ {
+  "start": 788.72,
+  "duration": 3.6,
+  "text": "um some of the takeaways here. So"
+ },
+ {
+  "start": 790.399,
+  "duration": 4.081,
+  "text": "there's a summary here where um Rohan"
+ },
+ {
+  "start": 792.32,
+  "duration": 3.84,
+  "text": "over here goes Nvidia rolled out six new"
+ },
+ {
+  "start": 794.48,
+  "duration": 4.0,
+  "text": "chips under the Ruben platform and one"
+ },
+ {
+  "start": 796.16,
+  "duration": 5.359,
+  "text": "highlight highlight is the Verra Rubin"
+ },
+ {
+  "start": 798.48,
+  "duration": 5.599,
+  "text": "super chip which pairs one Vera CPU with"
+ },
+ {
+  "start": 801.519,
+  "duration": 4.241,
+  "text": "two Ruben GPUs on a single processor."
+ },
+ {
+  "start": 804.079,
+  "duration": 3.76,
+  "text": "Now, if none of that is making sense,"
+ },
+ {
+  "start": 805.76,
+  "duration": 3.92,
+  "text": "the summary is here where it talks about"
+ },
+ {
+  "start": 807.839,
+  "duration": 3.601,
+  "text": "the Reuben pod, and I mentioned that."
+ },
+ {
+  "start": 809.68,
+  "duration": 4.719,
+  "text": "Now, they haven't released pricing for"
+ },
+ {
+  "start": 811.44,
+  "duration": 5.68,
+  "text": "this thing, but let's conservatively"
+ },
+ {
+  "start": 814.399,
+  "duration": 5.201,
+  "text": "take the cost of a Blackwell GPU, which"
+ },
+ {
+  "start": 817.12,
+  "duration": 5.04,
+  "text": "was between 35 to $40,000. I'm going to"
+ },
+ {
+  "start": 819.6,
+  "duration": 5.44,
+  "text": "take the high-end uh estimate of that."
+ },
+ {
+  "start": 822.16,
+  "duration": 5.6,
+  "text": "If we factor in uh the number of GPUs in"
+ },
+ {
+  "start": 825.04,
+  "duration": 6.32,
+  "text": "this pod, which is 1,152, that comes out"
+ },
+ {
+  "start": 827.76,
+  "duration": 6.879,
+  "text": "at $46 billion for the cost of this"
+ },
+ {
+  "start": 831.36,
+  "duration": 4.88,
+  "text": "entire pod. So if you're an AI lab or a"
+ },
+ {
+  "start": 834.639,
+  "duration": 3.281,
+  "text": "startup, god forbid, that's trying to"
+ },
+ {
+  "start": 836.24,
+  "duration": 3.599,
+  "text": "enter this market with the best of the"
+ },
+ {
+  "start": 837.92,
+  "duration": 3.919,
+  "text": "best GPUs, you're going to need to fork"
+ },
+ {
+  "start": 839.839,
+  "duration": 4.881,
+  "text": "out 46 to get some of the best metrics"
+ },
+ {
+  "start": 841.839,
+  "duration": 5.44,
+  "text": "ever. So this will continue to be a game"
+ },
+ {
+  "start": 844.72,
+  "duration": 5.119,
+  "text": "played by very uh big hyperscalers and"
+ },
+ {
+  "start": 847.279,
+  "duration": 4.56,
+  "text": "big AI labs like Google, OpenAI, and"
+ },
+ {
+  "start": 849.839,
+  "duration": 4.481,
+  "text": "XAI, which are securing majority of the"
+ },
+ {
+  "start": 851.839,
+  "duration": 4.721,
+  "text": "capacity so far. But you know why that"
+ },
+ {
+  "start": 854.32,
+  "duration": 4.319,
+  "text": "price doesn't matter at all is because"
+ },
+ {
+  "start": 856.56,
+  "duration": 4.399,
+  "text": "the constraint isn't dollars. The"
+ },
+ {
+  "start": 858.639,
+  "duration": 4.961,
+  "text": "constraint is energy. So they could"
+ },
+ {
+  "start": 860.959,
+  "duration": 4.961,
+  "text": "probably charge double for that rack and"
+ },
+ {
+  "start": 863.6,
+  "duration": 4.56,
+  "text": "there will still no be no shortage of"
+ },
+ {
+  "start": 865.92,
+  "duration": 3.68,
+  "text": "demand because again that energy"
+ },
+ {
+  "start": 868.16,
+  "duration": 3.359,
+  "text": "constraint means everything. And when"
+ },
+ {
+  "start": 869.6,
+  "duration": 4.72,
+  "text": "you look at the performance per watt of"
+ },
+ {
+  "start": 871.519,
+  "duration": 4.721,
+  "text": "a Vera Rubin rack versus a black hole"
+ },
+ {
+  "start": 874.32,
+  "duration": 4.24,
+  "text": "rack, it is that that multiple. Would"
+ },
+ {
+  "start": 876.24,
+  "duration": 4.24,
+  "text": "you say four times multiple that is"
+ },
+ {
+  "start": 878.56,
+  "duration": 4.16,
+  "text": "worth so much money because you are"
+ },
+ {
+  "start": 880.48,
+  "duration": 3.919,
+  "text": "limited in energy that you cannot make"
+ },
+ {
+  "start": 882.72,
+  "duration": 3.359,
+  "text": "more of. But now you can get four times"
+ },
+ {
+  "start": 884.399,
+  "duration": 4.0,
+  "text": "the amount of compute for the same"
+ },
+ {
+  "start": 886.079,
+  "duration": 3.521,
+  "text": "energy. That is worth more than any"
+ },
+ {
+  "start": 888.399,
+  "duration": 2.641,
+  "text": "amount of dollars you can possibly"
+ },
+ {
+  "start": 889.6,
+  "duration": 3.12,
+  "text": "spend. Like they will spend infinite"
+ },
+ {
+  "start": 891.04,
+  "duration": 3.2,
+  "text": "money to get that efficiency. And that's"
+ },
+ {
+  "start": 892.72,
+  "duration": 3.28,
+  "text": "why the ship is going to do so good."
+ },
+ {
+  "start": 894.24,
+  "duration": 4.08,
+  "text": "Another really interesting fact for"
+ },
+ {
+  "start": 896.0,
+  "duration": 4.24,
+  "text": "those who just who don't really spend"
+ },
+ {
+  "start": 898.32,
+  "duration": 4.079,
+  "text": "their life in this world, think of the"
+ },
+ {
+  "start": 900.24,
+  "duration": 4.32,
+  "text": "internet, how much global bandwidth the"
+ },
+ {
+  "start": 902.399,
+  "duration": 5.44,
+  "text": "entire internet uses every single day."
+ },
+ {
+  "start": 904.56,
+  "duration": 6.079,
+  "text": "One of these racks moves 240 terabs per"
+ },
+ {
+  "start": 907.839,
+  "duration": 5.44,
+  "text": "second, which is equivalent to twice the"
+ },
+ {
+  "start": 910.639,
+  "duration": 6.081,
+  "text": "entire global internet bandwidth in one"
+ },
+ {
+  "start": 913.279,
+  "duration": 4.881,
+  "text": "rack. Double. So this is a tremendous"
+ },
+ {
+  "start": 916.72,
+  "duration": 3.6,
+  "text": "amount of compute that we're talking"
+ },
+ {
+  "start": 918.16,
+  "duration": 3.76,
+  "text": "about. And it is all powered by Nvidia."
+ },
+ {
+  "start": 920.32,
+  "duration": 3.6,
+  "text": "Now ejas if you scroll down to the first"
+ },
+ {
+  "start": 921.92,
+  "duration": 4.159,
+  "text": "reply here on this post it's from none"
+ },
+ {
+  "start": 923.92,
+  "duration": 4.32,
+  "text": "other than our good pal Elon Musk who"
+ },
+ {
+  "start": 926.079,
+  "duration": 3.681,
+  "text": "says this will probably take about 9"
+ },
+ {
+  "start": 928.24,
+  "duration": 3.279,
+  "text": "months or so before the hardware is"
+ },
+ {
+  "start": 929.76,
+  "duration": 3.68,
+  "text": "operational at scale and this is an"
+ },
+ {
+  "start": 931.519,
+  "duration": 4.641,
+  "text": "important thing to note because to move"
+ },
+ {
+  "start": 933.44,
+  "duration": 5.92,
+  "text": "from hopper to blackwell it took like 16"
+ },
+ {
+  "start": 936.16,
+  "duration": 4.64,
+  "text": "to 18 months and we had this weird lull"
+ },
+ {
+  "start": 939.36,
+  "duration": 3.44,
+  "text": "period where there wasn't a lot of"
+ },
+ {
+  "start": 940.8,
+  "duration": 3.52,
+  "text": "progress on the hardware front the"
+ },
+ {
+  "start": 942.8,
+  "duration": 3.12,
+  "text": "progress came from software so this is"
+ },
+ {
+  "start": 944.32,
+  "duration": 2.4,
+  "text": "when we started to get these chain of"
+ },
+ {
+  "start": 945.92,
+  "duration": 2.719,
+  "text": "thought and these reasoning"
+ },
+ {
+  "start": 946.72,
+  "duration": 3.6,
+  "text": "breakthroughs that kind of held us"
+ },
+ {
+  "start": 948.639,
+  "duration": 4.161,
+  "text": "through that lull period between Hopper"
+ },
+ {
+  "start": 950.32,
+  "duration": 4.319,
+  "text": "to Blackwell. What we're getting now is"
+ },
+ {
+  "start": 952.8,
+  "duration": 3.44,
+  "text": "is we're just starting to feel the"
+ },
+ {
+  "start": 954.639,
+  "duration": 5.041,
+  "text": "effects of Blackwell and then we have"
+ },
+ {
+  "start": 956.24,
+  "duration": 5.279,
+  "text": "this 9month period until Vera Rubin. So"
+ },
+ {
+  "start": 959.68,
+  "duration": 3.12,
+  "text": "there should be this weird lull period"
+ },
+ {
+  "start": 961.519,
+  "duration": 2.88,
+  "text": "where we're starting to see what happens"
+ },
+ {
+  "start": 962.8,
+  "duration": 2.959,
+  "text": "with Blackwell, but we're not actually"
+ },
+ {
+  "start": 964.399,
+  "duration": 3.201,
+  "text": "going to feel the effects of this new"
+ },
+ {
+  "start": 965.759,
+  "duration": 3.921,
+  "text": "chip until probably the end of this"
+ },
+ {
+  "start": 967.6,
+  "duration": 4.08,
+  "text": "year. So I would say if we're going to"
+ },
+ {
+  "start": 969.68,
+  "duration": 4.32,
+  "text": "get AGI, it's going to come from these"
+ },
+ {
+  "start": 971.68,
+  "duration": 3.92,
+  "text": "chips. It's going to happen in Q4 once"
+ },
+ {
+  "start": 974.0,
+  "duration": 3.44,
+  "text": "these things are actually online and"
+ },
+ {
+  "start": 975.6,
+  "duration": 3.359,
+  "text": "fully operational and training things."
+ },
+ {
+  "start": 977.44,
+  "duration": 3.04,
+  "text": "And there's also just one random fun"
+ },
+ {
+  "start": 978.959,
+  "duration": 2.721,
+  "text": "fact that I thought EJ you probably"
+ },
+ {
+  "start": 980.48,
+  "duration": 3.12,
+  "text": "didn't know that you should know that I"
+ },
+ {
+  "start": 981.68,
+  "duration": 3.92,
+  "text": "found out. Uh Vera Rubin is actually the"
+ },
+ {
+  "start": 983.6,
+  "duration": 3.919,
+  "text": "name of a person. It's an American"
+ },
+ {
+  "start": 985.6,
+  "duration": 3.44,
+  "text": "astronomer whose work helped convince"
+ },
+ {
+  "start": 987.519,
+  "duration": 2.56,
+  "text": "the world that dark matter was real. So"
+ },
+ {
+  "start": 989.04,
+  "duration": 2.88,
+  "text": "I just thought that was like a fun"
+ },
+ {
+  "start": 990.079,
+  "duration": 3.281,
+  "text": "little fun fact. It's like okay cool."
+ },
+ {
+  "start": 991.92,
+  "duration": 2.8,
+  "text": "They uh they got some cool meaning"
+ },
+ {
+  "start": 993.36,
+  "duration": 2.399,
+  "text": "behind it. But yeah, this ship is"
+ },
+ {
+  "start": 994.72,
+  "duration": 3.28,
+  "text": "remarkable."
+ },
+ {
+  "start": 995.759,
+  "duration": 4.161,
+  "text": ">> Insane. I'm I'm super pumped about it."
+ },
+ {
+  "start": 998.0,
+  "duration": 4.959,
+  "text": "It is a impressive feat of engineering."
+ },
+ {
+  "start": 999.92,
+  "duration": 5.44,
+  "text": "I just wish it was here to play with"
+ },
+ {
+  "start": 1002.959,
+  "duration": 4.88,
+  "text": "already. um you know like Black Wall"
+ },
+ {
+  "start": 1005.36,
+  "duration": 4.8,
+  "text": "announced what is it like five to six"
+ },
+ {
+  "start": 1007.839,
+  "duration": 3.92,
+  "text": "months ago and it's only now coming"
+ },
+ {
+  "start": 1010.16,
+  "duration": 4.32,
+  "text": "online probably the first data center is"
+ },
+ {
+  "start": 1011.759,
+  "duration": 4.32,
+  "text": "going to be XAI's Colossus 2. So we're"
+ },
+ {
+  "start": 1014.48,
+  "duration": 4.32,
+  "text": "going to see the real effects of that"
+ },
+ {
+  "start": 1016.079,
+  "duration": 4.801,
+  "text": "generation of GPUs um kind of like"
+ },
+ {
+  "start": 1018.8,
+  "duration": 3.92,
+  "text": "relatively soon. So V Rubin's probably"
+ },
+ {
+  "start": 1020.88,
+  "duration": 4.559,
+  "text": "not going to be seen until early next"
+ },
+ {
+  "start": 1022.72,
+  "duration": 5.119,
+  "text": "year if we factor in pre-training and"
+ },
+ {
+  "start": 1025.439,
+  "duration": 4.721,
+  "text": "post-training for AI models once they've"
+ },
+ {
+  "start": 1027.839,
+  "duration": 4.08,
+  "text": "spun up these pod clusters. So, um I'm"
+ },
+ {
+  "start": 1030.16,
+  "duration": 3.919,
+  "text": "excited to see that, but I I hate that"
+ },
+ {
+  "start": 1031.919,
+  "duration": 4.081,
+  "text": "we have to wait uh so long. Another"
+ },
+ {
+  "start": 1034.079,
+  "duration": 4.72,
+  "text": "point to make, I guess, is Nvidia is"
+ },
+ {
+  "start": 1036.0,
+  "duration": 4.48,
+  "text": "pumping out these new GPU versions way"
+ },
+ {
+  "start": 1038.799,
+  "duration": 3.76,
+  "text": "more frequently than they used to be."
+ },
+ {
+  "start": 1040.48,
+  "duration": 5.12,
+  "text": "And that just is kind of a sign of the"
+ },
+ {
+  "start": 1042.559,
+  "duration": 5.36,
+  "text": "competitive times as the likes of AMD,"
+ },
+ {
+  "start": 1045.6,
+  "duration": 4.0,
+  "text": "Intel, Google's TPU kind of breathes"
+ },
+ {
+  "start": 1047.919,
+  "duration": 3.76,
+  "text": "down their neck. They kind of want to"
+ },
+ {
+  "start": 1049.6,
+  "duration": 3.52,
+  "text": "make sure that they're top dog, and"
+ },
+ {
+  "start": 1051.679,
+  "duration": 3.201,
+  "text": "they've shown this with the 5x"
+ },
+ {
+  "start": 1053.12,
+  "duration": 3.919,
+  "text": "performance increase. I expect to see"
+ },
+ {
+  "start": 1054.88,
+  "duration": 4.0,
+  "text": "probably a new Nvidia GPU probably come"
+ },
+ {
+  "start": 1057.039,
+  "duration": 4.0,
+  "text": "out at a cadence of once every year"
+ },
+ {
+  "start": 1058.88,
+  "duration": 5.2,
+  "text": "eventually, which gets me thinking if"
+ },
+ {
+  "start": 1061.039,
+  "duration": 5.201,
+  "text": "there are constraints around memory. We"
+ },
+ {
+  "start": 1064.08,
+  "duration": 3.52,
+  "text": "actually did an amazing episode on this"
+ },
+ {
+  "start": 1066.24,
+  "duration": 3.12,
+  "text": "um earlier this week. Definitely go"
+ },
+ {
+  "start": 1067.6,
+  "duration": 3.12,
+  "text": "check that out. Um and other types of"
+ },
+ {
+  "start": 1069.36,
+  "duration": 3.92,
+  "text": "things like energy, as you mentioned,"
+ },
+ {
+  "start": 1070.72,
+  "duration": 4.319,
+  "text": "Josh. Um I wonder how many of these GPUs"
+ },
+ {
+  "start": 1073.28,
+  "duration": 4.0,
+  "text": "are just going to be collecting dust. Do"
+ },
+ {
+  "start": 1075.039,
+  "duration": 3.841,
+  "text": "you remember we uh spoke about or there"
+ },
+ {
+  "start": 1077.28,
+  "duration": 3.36,
+  "text": "was that clip of Sachi and Nadella"
+ },
+ {
+  "start": 1078.88,
+  "duration": 4.08,
+  "text": "saying, \"Hey, I have like $300 million"
+ },
+ {
+  "start": 1080.64,
+  "duration": 3.52,
+  "text": "worth of H100s just collecting DOS"
+ },
+ {
+  "start": 1082.96,
+  "duration": 3.04,
+  "text": "because I don't have the energy to kind"
+ },
+ {
+  "start": 1084.16,
+  "duration": 2.879,
+  "text": "of like fit this out.\" I wonder if we'll"
+ },
+ {
+  "start": 1086.0,
+  "duration": 3.28,
+  "text": "start running into those kinds of"
+ },
+ {
+  "start": 1087.039,
+  "duration": 3.361,
+  "text": "problems going forwards. But such a such"
+ },
+ {
+  "start": 1089.28,
+  "duration": 2.399,
+  "text": "a cool announcement."
+ },
+ {
+  "start": 1090.4,
+  "duration": 2.48,
+  "text": ">> Yeah, it's exciting. And then in the"
+ },
+ {
+  "start": 1091.679,
+  "duration": 3.761,
+  "text": "meantime, we're just going to get these"
+ },
+ {
+  "start": 1092.88,
+  "duration": 4.32,
+  "text": "software breakthroughs. So the the um"
+ },
+ {
+  "start": 1095.44,
+  "duration": 4.16,
+  "text": "like you were saying, the breakthroughs"
+ },
+ {
+  "start": 1097.2,
+  "duration": 4.08,
+  "text": "from Blackwell have not totally come. We"
+ },
+ {
+  "start": 1099.6,
+  "duration": 2.64,
+  "text": "have this like ninemonth lull period in"
+ },
+ {
+  "start": 1101.28,
+  "duration": 3.12,
+  "text": "between where we're going to make some"
+ },
+ {
+  "start": 1102.24,
+  "duration": 4.559,
+  "text": "software innovations and it's it's just"
+ },
+ {
+  "start": 1104.4,
+  "duration": 3.68,
+  "text": "this like double parallel exponential"
+ },
+ {
+  "start": 1106.799,
+  "duration": 2.561,
+  "text": "progress. They're both building on each"
+ },
+ {
+  "start": 1108.08,
+  "duration": 3.28,
+  "text": "other. They're both compounding. The"
+ },
+ {
+  "start": 1109.36,
+  "duration": 3.439,
+  "text": "line is going vertical progress. As fast"
+ },
+ {
+  "start": 1111.36,
+  "duration": 3.6,
+  "text": "as you think it's moving, it is moving"
+ },
+ {
+  "start": 1112.799,
+  "duration": 3.76,
+  "text": "so much faster. But I want to round out"
+ },
+ {
+  "start": 1114.96,
+  "duration": 4.0,
+  "text": "the CES segment with something a little"
+ },
+ {
+  "start": 1116.559,
+  "duration": 4.161,
+  "text": "more fun because it wasn't just the"
+ },
+ {
+  "start": 1118.96,
+  "duration": 3.839,
+  "text": "Nvidia show. There was other stuff. I'm"
+ },
+ {
+  "start": 1120.72,
+  "duration": 3.92,
+  "text": "curious if you saw anything personally"
+ },
+ {
+  "start": 1122.799,
+  "duration": 3.441,
+  "text": "that got you excited because for people"
+ },
+ {
+  "start": 1124.64,
+  "duration": 2.96,
+  "text": "who don't know, this is the consumer"
+ },
+ {
+  "start": 1126.24,
+  "duration": 3.2,
+  "text": "electronic show. This is where they"
+ },
+ {
+  "start": 1127.6,
+  "duration": 3.6,
+  "text": "announce all the cool new technology"
+ },
+ {
+  "start": 1129.44,
+  "duration": 4.239,
+  "text": "that for the most part you can actually"
+ },
+ {
+  "start": 1131.2,
+  "duration": 3.599,
+  "text": "buy sometime this year to put into your"
+ },
+ {
+  "start": 1133.679,
+  "duration": 2.88,
+  "text": "life. So, is there anything that caught"
+ },
+ {
+  "start": 1134.799,
+  "duration": 4.481,
+  "text": "your eye in particular?"
+ },
+ {
+  "start": 1136.559,
+  "duration": 4.48,
+  "text": ">> Yeah. Uh, this is Peak AI. For for any"
+ },
+ {
+  "start": 1139.28,
+  "duration": 4.56,
+  "text": "of you who are just listening, I suggest"
+ },
+ {
+  "start": 1141.039,
+  "duration": 5.601,
+  "text": "you you turn the screens on. The world's"
+ },
+ {
+  "start": 1143.84,
+  "duration": 4.0,
+  "text": "first robot vacuum, Josh, that has legs."
+ },
+ {
+  "start": 1146.64,
+  "duration": 4.159,
+  "text": ">> With legs."
+ },
+ {
+  "start": 1147.84,
+  "duration": 5.52,
+  "text": ">> So, hey, hey, hey, listen. The number"
+ },
+ {
+  "start": 1150.799,
+  "duration": 6.081,
+  "text": "one issue I had with Roomba, which by"
+ },
+ {
+  "start": 1153.36,
+  "duration": 5.52,
+  "text": "the way went bankrupt last week, was"
+ },
+ {
+  "start": 1156.88,
+  "duration": 4.159,
+  "text": "that, okay, it can move around my floor"
+ },
+ {
+  "start": 1158.88,
+  "duration": 4.799,
+  "text": "and vacuum and kind of get into"
+ },
+ {
+  "start": 1161.039,
+  "duration": 4.481,
+  "text": "crevices, but it can't climb stairs. So,"
+ },
+ {
+  "start": 1163.679,
+  "duration": 4.081,
+  "text": "how can it can I I just want to leave it"
+ },
+ {
+  "start": 1165.52,
+  "duration": 5.519,
+  "text": "alone and let it clean my entire house."
+ },
+ {
+  "start": 1167.76,
+  "duration": 4.96,
+  "text": "This Robo Rock SOS rover has the ability"
+ },
+ {
+  "start": 1171.039,
+  "duration": 3.921,
+  "text": "to now climb stairs. You have a video of"
+ },
+ {
+  "start": 1172.72,
+  "duration": 4.079,
+  "text": "this where it basically helps it put it"
+ },
+ {
+  "start": 1174.96,
+  "duration": 4.16,
+  "text": "up there. It has a rectangular surface"
+ },
+ {
+  "start": 1176.799,
+  "duration": 4.321,
+  "text": "versus a circular surface. It has AI"
+ },
+ {
+  "start": 1179.12,
+  "duration": 4.4,
+  "text": "powered software and sensors which"
+ },
+ {
+  "start": 1181.12,
+  "duration": 4.799,
+  "text": "allows it to map out your entire house"
+ },
+ {
+  "start": 1183.52,
+  "duration": 4.0,
+  "text": "in 3D so that once it's mapped it uh the"
+ },
+ {
+  "start": 1185.919,
+  "duration": 3.12,
+  "text": "entire house out, it can just kind of"
+ },
+ {
+  "start": 1187.52,
+  "duration": 3.68,
+  "text": "run the same routine over and over"
+ },
+ {
+  "start": 1189.039,
+  "duration": 3.921,
+  "text": "again. Here is a separate angle for"
+ },
+ {
+  "start": 1191.2,
+  "duration": 3.04,
+  "text": "those of you who are really keen to see"
+ },
+ {
+  "start": 1192.96,
+  "duration": 2.8,
+  "text": "like, hey, I don't know if it's cleaning"
+ },
+ {
+  "start": 1194.24,
+  "duration": 3.12,
+  "text": "the entire step. It is. Look at this."
+ },
+ {
+  "start": 1195.76,
+  "duration": 4.08,
+  "text": "Look at this like flexibility and"
+ },
+ {
+  "start": 1197.36,
+  "duration": 4.8,
+  "text": "mobility on this. I I I just freaking"
+ },
+ {
+  "start": 1199.84,
+  "duration": 4.56,
+  "text": "love it. Um so it's going to be coming"
+ },
+ {
+  "start": 1202.16,
+  "duration": 4.16,
+  "text": "out relatively soon. They haven't kind"
+ },
+ {
+  "start": 1204.4,
+  "duration": 3.44,
+  "text": "of like gone into production yet, but I"
+ },
+ {
+  "start": 1206.32,
+  "duration": 2.96,
+  "text": "like the fact that it's a prototype that"
+ },
+ {
+  "start": 1207.84,
+  "duration": 3.92,
+  "text": "actually works, Josh, versus something"
+ },
+ {
+  "start": 1209.28,
+  "duration": 3.36,
+  "text": "that is a kind of like graphics video"
+ },
+ {
+  "start": 1211.76,
+  "duration": 2.08,
+  "text": "demo. Very cool."
+ },
+ {
+  "start": 1212.64,
+  "duration": 2.8,
+  "text": ">> That's pretty sick. Yeah, I love I love"
+ },
+ {
+  "start": 1213.84,
+  "duration": 3.04,
+  "text": "the robots. Look, it could even jump. It"
+ },
+ {
+  "start": 1215.44,
+  "duration": 2.0,
+  "text": "was hopping a little bit earlier. Very"
+ },
+ {
+  "start": 1216.88,
+  "duration": 2.0,
+  "text": "impressive."
+ },
+ {
+  "start": 1217.44,
+  "duration": 3.52,
+  "text": ">> Exactly. All right. What about What"
+ },
+ {
+  "start": 1218.88,
+  "duration": 2.56,
+  "text": "about you? What you got? What were you"
+ },
+ {
+  "start": 1220.96,
+  "duration": 1.839,
+  "text": "excited about?"
+ },
+ {
+  "start": 1221.44,
+  "duration": 3.2,
+  "text": ">> Yes. This year this was the year of"
+ },
+ {
+  "start": 1222.799,
+  "duration": 3.361,
+  "text": "displays, man. This this display"
+ },
+ {
+  "start": 1224.64,
+  "duration": 4.159,
+  "text": "technology in general was so exciting"
+ },
+ {
+  "start": 1226.16,
+  "duration": 4.56,
+  "text": "for me. Um, first I want to reference"
+ },
+ {
+  "start": 1228.799,
+  "duration": 3.601,
+  "text": "the Samsung folding display because what"
+ },
+ {
+  "start": 1230.72,
+  "duration": 3.12,
+  "text": "you're seeing here isn't just a Samsung"
+ },
+ {
+  "start": 1232.4,
+  "duration": 2.72,
+  "text": "folding display. This is the display in"
+ },
+ {
+  "start": 1233.84,
+  "duration": 2.88,
+  "text": "the new iPhone that's coming later this"
+ },
+ {
+  "start": 1235.12,
+  "duration": 3.679,
+  "text": "year. And it's cool that we get to see"
+ },
+ {
+  "start": 1236.72,
+  "duration": 3.52,
+  "text": "the core technology displayed before it"
+ },
+ {
+  "start": 1238.799,
+  "duration": 3.441,
+  "text": "gets placed into products that we'll all"
+ },
+ {
+  "start": 1240.24,
+  "duration": 3.439,
+  "text": "use later in the year. And the cool"
+ },
+ {
+  "start": 1242.24,
+  "duration": 3.84,
+  "text": "thing about this new Samsung folding"
+ },
+ {
+  "start": 1243.679,
+  "duration": 4.48,
+  "text": "display is for the first time ever, your"
+ },
+ {
+  "start": 1246.08,
+  "duration": 4.0,
+  "text": "display can fold in half and when it"
+ },
+ {
+  "start": 1248.159,
+  "duration": 3.281,
+  "text": "unfolds will not leave a seam. So if you"
+ },
+ {
+  "start": 1250.08,
+  "duration": 2.88,
+  "text": "see on the left here, there's a display"
+ },
+ {
+  "start": 1251.44,
+  "duration": 2.719,
+  "text": "that has a seam right down the middle."
+ },
+ {
+  "start": 1252.96,
+  "duration": 3.599,
+  "text": "It doesn't look that good. You could"
+ },
+ {
+  "start": 1254.159,
+  "duration": 3.601,
+  "text": "tell that it's folded, but the display"
+ },
+ {
+  "start": 1256.559,
+  "duration": 2.801,
+  "text": "on the right looks no different than an"
+ },
+ {
+  "start": 1257.76,
+  "duration": 3.6,
+  "text": "iPad. And this is what we're going to be"
+ },
+ {
+  "start": 1259.36,
+  "duration": 3.6,
+  "text": "getting in the iPhone Fold later this"
+ },
+ {
+  "start": 1261.36,
+  "duration": 4.0,
+  "text": "year. So, it's cool to see Samsung, who"
+ },
+ {
+  "start": 1262.96,
+  "duration": 4.16,
+  "text": "is a supplier of Apple, showcasing their"
+ },
+ {
+  "start": 1265.36,
+  "duration": 3.52,
+  "text": "new technology that will eventually be"
+ },
+ {
+  "start": 1267.12,
+  "duration": 2.32,
+  "text": "in our hands and pockets later this"
+ },
+ {
+  "start": 1268.88,
+  "duration": 2.72,
+  "text": "year."
+ },
+ {
+  "start": 1269.44,
+  "duration": 3.599,
+  "text": ">> Android users are punching the air right"
+ },
+ {
+  "start": 1271.6,
+  "duration": 3.76,
+  "text": "now, Josh."
+ },
+ {
+  "start": 1273.039,
+  "duration": 4.88,
+  "text": ">> This for 10 years now for so long."
+ },
+ {
+  "start": 1275.36,
+  "duration": 3.92,
+  "text": ">> Yeah, but yours had a seam. Ours doesn't"
+ },
+ {
+  "start": 1277.919,
+  "duration": 3.201,
+  "text": "have a seam."
+ },
+ {
+  "start": 1279.28,
+  "duration": 3.68,
+  "text": ">> Yeah. Okay. Yeah. Sorry. I thought"
+ },
+ {
+  "start": 1281.12,
+  "duration": 2.16,
+  "text": "attacking me. I'm I'm an Apple user."
+ },
+ {
+  "start": 1282.96,
+  "duration": 1.68,
+  "text": "Come on."
+ },
+ {
+  "start": 1283.28,
+  "duration": 2.56,
+  "text": ">> No, I'm attacking the the Android"
+ },
+ {
+  "start": 1284.64,
+  "duration": 2.64,
+  "text": "people. Like, yeah. Okay. You guys have"
+ },
+ {
+  "start": 1285.84,
+  "duration": 3.52,
+  "text": "been folding for years, but like, yeah,"
+ },
+ {
+  "start": 1287.28,
+  "duration": 4.48,
+  "text": "have fun with your seam. Anyways, the"
+ },
+ {
+  "start": 1289.36,
+  "duration": 4.0,
+  "text": "second cool technology is microLEDD"
+ },
+ {
+  "start": 1291.76,
+  "duration": 3.52,
+  "text": "displays. And what's cool, what we're"
+ },
+ {
+  "start": 1293.36,
+  "duration": 3.6,
+  "text": "seeing on screen is they're transparent."
+ },
+ {
+  "start": 1295.28,
+  "duration": 3.519,
+  "text": "You can actually create these beautiful"
+ },
+ {
+  "start": 1296.96,
+  "duration": 3.04,
+  "text": "transparent displays that use microLEDs."
+ },
+ {
+  "start": 1298.799,
+  "duration": 3.76,
+  "text": "And the difference between a standard"
+ },
+ {
+  "start": 1300.0,
+  "duration": 4.64,
+  "text": "LED and a microLED is a microLEDD"
+ },
+ {
+  "start": 1302.559,
+  "duration": 4.24,
+  "text": "actually has all three color dodes. It"
+ },
+ {
+  "start": 1304.64,
+  "duration": 3.84,
+  "text": "has RGB built into each one of the tiny"
+ },
+ {
+  "start": 1306.799,
+  "duration": 3.521,
+  "text": "little pixels. So, it's really high"
+ },
+ {
+  "start": 1308.48,
+  "duration": 3.36,
+  "text": "fidelity, really cool, interesting"
+ },
+ {
+  "start": 1310.32,
+  "duration": 3.28,
+  "text": "displays. And then the third and final"
+ },
+ {
+  "start": 1311.84,
+  "duration": 5.44,
+  "text": "thing in the display world is for people"
+ },
+ {
+  "start": 1313.6,
+  "duration": 7.12,
+  "text": "who use Macs. There is no 5K"
+ },
+ {
+  "start": 1317.28,
+  "duration": 5.92,
+  "text": "120 Hz display for a Mac and that has"
+ },
+ {
+  "start": 1320.72,
+  "duration": 5.52,
+  "text": "driven me absolutely crazy because 120"
+ },
+ {
+  "start": 1323.2,
+  "duration": 5.44,
+  "text": "Hz is what is it feels very smooth. It's"
+ },
+ {
+  "start": 1326.24,
+  "duration": 3.36,
+  "text": "what the new iPhones use and 60 Hz just"
+ },
+ {
+  "start": 1328.64,
+  "duration": 2.32,
+  "text": "doesn't cut it. But they haven't been"
+ },
+ {
+  "start": 1329.6,
+  "duration": 3.439,
+  "text": "able to do this because they've been"
+ },
+ {
+  "start": 1330.96,
+  "duration": 3.68,
+  "text": "throttled by Thunderbolt. And long story"
+ },
+ {
+  "start": 1333.039,
+  "duration": 3.281,
+  "text": "short, if you are a MacBook user and you"
+ },
+ {
+  "start": 1334.64,
+  "duration": 2.96,
+  "text": "want the native display resolution, this"
+ },
+ {
+  "start": 1336.32,
+  "duration": 2.56,
+  "text": "is a big year for you. You will be"
+ },
+ {
+  "start": 1337.6,
+  "duration": 4.48,
+  "text": "buying a new monitor. It is very"
+ },
+ {
+  "start": 1338.88,
+  "duration": 5.12,
+  "text": "exciting. But that wraps up our CES news"
+ },
+ {
+  "start": 1342.08,
+  "duration": 4.24,
+  "text": "this week. EJZ, we had some other big"
+ },
+ {
+  "start": 1344.0,
+  "duration": 4.24,
+  "text": "news, not CBS related, but instead from"
+ },
+ {
+  "start": 1346.32,
+  "duration": 3.92,
+  "text": "big dog open AAI, this is their first"
+ },
+ {
+  "start": 1348.24,
+  "duration": 3.76,
+  "text": "big announcement to be here with uh"
+ },
+ {
+  "start": 1350.24,
+  "duration": 3.04,
+  "text": "yeah, Chat GBT health. You were very"
+ },
+ {
+  "start": 1352.0,
+  "duration": 3.12,
+  "text": "excited about this. So, please explain"
+ },
+ {
+  "start": 1353.28,
+  "duration": 5.04,
+  "text": "to myself and the audience."
+ },
+ {
+  "start": 1355.12,
+  "duration": 5.36,
+  "text": ">> What caught your eye with chatb health?"
+ },
+ {
+  "start": 1358.32,
+  "duration": 4.96,
+  "text": ">> So, one of the biggest ways that I use"
+ },
+ {
+  "start": 1360.48,
+  "duration": 4.559,
+  "text": "chat GBT is through all the research and"
+ },
+ {
+  "start": 1363.28,
+  "duration": 3.6,
+  "text": "reading that we do, including prep for"
+ },
+ {
+  "start": 1365.039,
+  "duration": 4.801,
+  "text": "for the episodes that we that we talk"
+ },
+ {
+  "start": 1366.88,
+  "duration": 5.76,
+  "text": "about. Um but the other probably second"
+ },
+ {
+  "start": 1369.84,
+  "duration": 5.28,
+  "text": "most used one is around personal health"
+ },
+ {
+  "start": 1372.64,
+  "duration": 4.96,
+  "text": "and fitness. Um I would use it to kind"
+ },
+ {
+  "start": 1375.12,
+  "duration": 5.2,
+  "text": "of design uh gym routines for me, diet"
+ },
+ {
+  "start": 1377.6,
+  "duration": 5.28,
+  "text": "plans for myself and in some ways Josh I"
+ },
+ {
+  "start": 1380.32,
+  "duration": 4.88,
+  "text": "will give it my medical labs, my"
+ },
+ {
+  "start": 1382.88,
+  "duration": 4.32,
+  "text": "reports, my records to kind of like"
+ },
+ {
+  "start": 1385.2,
+  "duration": 4.4,
+  "text": "gauge whether I'm going to be facing"
+ },
+ {
+  "start": 1387.2,
+  "duration": 5.12,
+  "text": "some sort of issue in the future or"
+ },
+ {
+  "start": 1389.6,
+  "duration": 5.28,
+  "text": "whether the diagnosis or rather symptom"
+ },
+ {
+  "start": 1392.32,
+  "duration": 4.56,
+  "text": "that I'm feeling or getting today is"
+ },
+ {
+  "start": 1394.88,
+  "duration": 4.96,
+  "text": "actually accurate. And I've run into a"
+ },
+ {
+  "start": 1396.88,
+  "duration": 4.64,
+  "text": "few obstacles. Typically chat would give"
+ },
+ {
+  "start": 1399.84,
+  "duration": 3.76,
+  "text": "me a weird sort of answer that isn't"
+ },
+ {
+  "start": 1401.52,
+  "duration": 3.76,
+  "text": "really accurate or it'll just politely"
+ },
+ {
+  "start": 1403.6,
+  "duration": 4.48,
+  "text": "decline and say, \"Sorry, I'm not a"
+ },
+ {
+  "start": 1405.28,
+  "duration": 4.96,
+  "text": "doctor. I can't do this until this"
+ },
+ {
+  "start": 1408.08,
+  "duration": 3.92,
+  "text": "week.\" Um, OpenAI released something"
+ },
+ {
+  "start": 1410.24,
+  "duration": 4.319,
+  "text": "called Chat GPT Health, which is a"
+ },
+ {
+  "start": 1412.0,
+  "duration": 5.2,
+  "text": "dedicated space for health conversations"
+ },
+ {
+  "start": 1414.559,
+  "duration": 4.561,
+  "text": "in chat. Okay, so what does that mean?"
+ },
+ {
+  "start": 1417.2,
+  "duration": 4.56,
+  "text": "Um, basically it's a separate space that"
+ },
+ {
+  "start": 1419.12,
+  "duration": 4.96,
+  "text": "you can connect your medical records and"
+ },
+ {
+  "start": 1421.76,
+  "duration": 5.36,
+  "text": "health fitness apps. So now Apple"
+ },
+ {
+  "start": 1424.08,
+  "duration": 5.599,
+  "text": "Health, the likes of My Fitness Pal, and"
+ },
+ {
+  "start": 1427.12,
+  "duration": 4.32,
+  "text": "also Pelaton and an array of other apps."
+ },
+ {
+  "start": 1429.679,
+  "duration": 3.041,
+  "text": "I'm hoping eight sleep, if you're"
+ },
+ {
+  "start": 1431.44,
+  "duration": 3.92,
+  "text": "listening to this, please connect to"
+ },
+ {
+  "start": 1432.72,
+  "duration": 5.36,
+  "text": "this. Um, and you can feed this data"
+ },
+ {
+  "start": 1435.36,
+  "duration": 5.12,
+  "text": "into your chat GBT, and it can start to"
+ },
+ {
+  "start": 1438.08,
+  "duration": 3.839,
+  "text": "identify certain patterns of health,"
+ },
+ {
+  "start": 1440.48,
+  "duration": 3.28,
+  "text": "whether you're feeling some, it can"
+ },
+ {
+  "start": 1441.919,
+  "duration": 3.76,
+  "text": "recognize whether you've consumed uh too"
+ },
+ {
+  "start": 1443.76,
+  "duration": 4.0,
+  "text": "much alcohol the night before, and it"
+ },
+ {
+  "start": 1445.679,
+  "duration": 4.081,
+  "text": "can give you personalized information"
+ },
+ {
+  "start": 1447.76,
+  "duration": 4.32,
+  "text": "about how you can start to improve your"
+ },
+ {
+  "start": 1449.76,
+  "duration": 4.64,
+  "text": "life. Now, it's important to stress that"
+ },
+ {
+  "start": 1452.08,
+  "duration": 3.76,
+  "text": "it's not trying to replace the role of a"
+ },
+ {
+  "start": 1454.4,
+  "duration": 3.519,
+  "text": "doctor. And they've been very explicit"
+ },
+ {
+  "start": 1455.84,
+  "duration": 3.839,
+  "text": "in actually saying that, but it's meant"
+ },
+ {
+  "start": 1457.919,
+  "duration": 3.681,
+  "text": "to be an aid. It's meant to be an"
+ },
+ {
+  "start": 1459.679,
+  "duration": 3.681,
+  "text": "assistant, and it's that jump into a"
+ },
+ {
+  "start": 1461.6,
+  "duration": 4.72,
+  "text": "personal AI assistant that extends"
+ },
+ {
+  "start": 1463.36,
+  "duration": 4.88,
+  "text": "beyond just becoming your essay writer"
+ },
+ {
+  "start": 1466.32,
+  "duration": 3.76,
+  "text": "or kind of writing up a product plan for"
+ },
+ {
+  "start": 1468.24,
+  "duration": 3.36,
+  "text": "you for your kind of 9 to5 knowledge"
+ },
+ {
+  "start": 1470.08,
+  "duration": 3.599,
+  "text": "worker job. This is something that"
+ },
+ {
+  "start": 1471.6,
+  "duration": 4.72,
+  "text": "actually applies to pretty much anyone"
+ },
+ {
+  "start": 1473.679,
+  "duration": 4.641,
+  "text": "that wants to live, which is every human"
+ },
+ {
+  "start": 1476.32,
+  "duration": 4.0,
+  "text": "on Earth. And so I'm excited to see"
+ },
+ {
+  "start": 1478.32,
+  "duration": 4.0,
+  "text": "something like this scale. This this to"
+ },
+ {
+  "start": 1480.32,
+  "duration": 5.52,
+  "text": "me is something useful that I would like"
+ },
+ {
+  "start": 1482.32,
+  "duration": 6.08,
+  "text": "pay an extra 10 to 20 heck even 50 bucks"
+ },
+ {
+  "start": 1485.84,
+  "duration": 5.28,
+  "text": "to use. I'm finding it funny the roles"
+ },
+ {
+  "start": 1488.4,
+  "duration": 4.879,
+  "text": "that companies are finding themselves in"
+ },
+ {
+  "start": 1491.12,
+  "duration": 3.76,
+  "text": "where we have in one corner anthropic."
+ },
+ {
+  "start": 1493.279,
+  "duration": 3.361,
+  "text": "They are the world's best at coding."
+ },
+ {
+  "start": 1494.88,
+  "duration": 3.6,
+  "text": "They are sounding the alarm that we are"
+ },
+ {
+  "start": 1496.64,
+  "duration": 3.6,
+  "text": "building AGI very quickly. We need to be"
+ },
+ {
+  "start": 1498.48,
+  "duration": 3.92,
+  "text": "careful. We need to make sure this is"
+ },
+ {
+  "start": 1500.24,
+  "duration": 4.08,
+  "text": "aligned. Then we have Grock which is"
+ },
+ {
+  "start": 1502.4,
+  "duration": 3.44,
+  "text": "dead set on building the truth seeeking"
+ },
+ {
+  "start": 1504.32,
+  "duration": 3.2,
+  "text": "AI. They're building the biggest data"
+ },
+ {
+  "start": 1505.84,
+  "duration": 3.68,
+  "text": "center in the world as fast as possible."
+ },
+ {
+  "start": 1507.52,
+  "duration": 3.36,
+  "text": "And then chat GBT is like, we partnered"
+ },
+ {
+  "start": 1509.52,
+  "duration": 2.56,
+  "text": "with Disney to give you cute little"
+ },
+ {
+  "start": 1510.88,
+  "duration": 3.12,
+  "text": "things that you could pair with your"
+ },
+ {
+  "start": 1512.08,
+  "duration": 3.92,
+  "text": "videos. And now we have this like fun"
+ },
+ {
+  "start": 1514.0,
+  "duration": 3.44,
+  "text": "little health feature where we can"
+ },
+ {
+  "start": 1516.0,
+  "duration": 3.76,
+  "text": "improve your health by ingesting your"
+ },
+ {
+  "start": 1517.44,
+  "duration": 4.16,
+  "text": "records. And it's it's nice. It's"
+ },
+ {
+  "start": 1519.76,
+  "duration": 5.12,
+  "text": "important. It's just this stark contrast"
+ },
+ {
+  "start": 1521.6,
+  "duration": 4.48,
+  "text": "between the other companies. And OpenAI"
+ },
+ {
+  "start": 1524.88,
+  "duration": 2.399,
+  "text": "kind of made it clear this year that"
+ },
+ {
+  "start": 1526.08,
+  "duration": 4.24,
+  "text": "they're going to be leaning more into"
+ },
+ {
+  "start": 1527.279,
+  "duration": 4.481,
+  "text": "the commercial uh side of the business"
+ },
+ {
+  "start": 1530.32,
+  "duration": 3.28,
+  "text": "versus the consumer side of the"
+ },
+ {
+  "start": 1531.76,
+  "duration": 4.48,
+  "text": "business. Um so this is interesting to"
+ },
+ {
+  "start": 1533.6,
+  "duration": 4.16,
+  "text": "me. I think the personal take was that"
+ },
+ {
+  "start": 1536.24,
+  "duration": 2.64,
+  "text": "we're reaching a crossroads now where"
+ },
+ {
+  "start": 1537.76,
+  "duration": 3.68,
+  "text": "you kind of have to make the personal"
+ },
+ {
+  "start": 1538.88,
+  "duration": 4.399,
+  "text": "decision of how deep do you want to go"
+ },
+ {
+  "start": 1541.44,
+  "duration": 4.719,
+  "text": "with these LLMs with these companies."
+ },
+ {
+  "start": 1543.279,
+  "duration": 4.801,
+  "text": "Are you ready to go allin? Because if"
+ },
+ {
+  "start": 1546.159,
+  "duration": 3.201,
+  "text": "you do, then you open yourself up to all"
+ },
+ {
+  "start": 1548.08,
+  "duration": 2.959,
+  "text": "the benefits that will come from it. You"
+ },
+ {
+  "start": 1549.36,
+  "duration": 3.52,
+  "text": "give them your health data. Well, you'll"
+ },
+ {
+  "start": 1551.039,
+  "duration": 3.52,
+  "text": "get all the health advisory stuff and"
+ },
+ {
+  "start": 1552.88,
+  "duration": 3.2,
+  "text": "then as the hardware comes, it'll track"
+ },
+ {
+  "start": 1554.559,
+  "duration": 3.041,
+  "text": "more of your health. It'll it'll gain"
+ },
+ {
+  "start": 1556.08,
+  "duration": 2.64,
+  "text": "this full stack profile on you and know"
+ },
+ {
+  "start": 1557.6,
+  "duration": 3.28,
+  "text": "you better than anything else in the"
+ },
+ {
+  "start": 1558.72,
+  "duration": 4.319,
+  "text": "world. And if you're okay with the"
+ },
+ {
+  "start": 1560.88,
+  "duration": 3.919,
+  "text": "people at OpenAI having that data to use"
+ },
+ {
+  "start": 1563.039,
+  "duration": 3.681,
+  "text": "at their will, then this is a great"
+ },
+ {
+  "start": 1564.799,
+  "duration": 3.201,
+  "text": "thing. But I think it's it's a personal"
+ },
+ {
+  "start": 1566.72,
+  "duration": 3.439,
+  "text": "decision whether or not you want to"
+ },
+ {
+  "start": 1568.0,
+  "duration": 4.32,
+  "text": "decide to go all in on a company like"
+ },
+ {
+  "start": 1570.159,
+  "duration": 4.161,
+  "text": "this and give them all your data versus"
+ },
+ {
+  "start": 1572.32,
+  "duration": 3.359,
+  "text": "kind of reserving it and maybe giving it"
+ },
+ {
+  "start": 1574.32,
+  "duration": 3.12,
+  "text": "to someone else who you trust more or"
+ },
+ {
+  "start": 1575.679,
+  "duration": 3.281,
+  "text": "just keeping it for yourself. It's this"
+ },
+ {
+  "start": 1577.44,
+  "duration": 3.359,
+  "text": "interesting moral dilemma, but this is"
+ },
+ {
+  "start": 1578.96,
+  "duration": 4.16,
+  "text": "like really awesome and really"
+ },
+ {
+  "start": 1580.799,
+  "duration": 5.841,
+  "text": "impressive. And I frequently think about"
+ },
+ {
+  "start": 1583.12,
+  "duration": 6.88,
+  "text": "how Steve Jobs would think about AI and"
+ },
+ {
+  "start": 1586.64,
+  "duration": 5.36,
+  "text": "how someone like him would sell AI. And"
+ },
+ {
+  "start": 1590.0,
+  "duration": 4.08,
+  "text": "it's not the way that OpenAI is doing"
+ },
+ {
+  "start": 1592.0,
+  "duration": 4.159,
+  "text": "it, but it follow I would imagine it"
+ },
+ {
+  "start": 1594.08,
+  "duration": 4.24,
+  "text": "would follow similar principles where"
+ },
+ {
+  "start": 1596.159,
+  "duration": 3.601,
+  "text": "listen now you have a doctor in your"
+ },
+ {
+  "start": 1598.32,
+  "duration": 2.959,
+  "text": "pocket that knows everything about you."
+ },
+ {
+  "start": 1599.76,
+  "duration": 2.72,
+  "text": "It can help save your life. It can save"
+ },
+ {
+  "start": 1601.279,
+  "duration": 4.0,
+  "text": "your loved one's life. It's like this"
+ },
+ {
+  "start": 1602.48,
+  "duration": 3.84,
+  "text": "very powerful technology and open is"
+ },
+ {
+  "start": 1605.279,
+  "duration": 2.241,
+  "text": "leaning into it with this health thing."
+ },
+ {
+  "start": 1606.32,
+  "duration": 2.959,
+  "text": "So I don't know. I'm feeling excited"
+ },
+ {
+  "start": 1607.52,
+  "duration": 3.12,
+  "text": "about it. I'm not there yet. I I signed"
+ },
+ {
+  "start": 1609.279,
+  "duration": 3.52,
+  "text": "up for the weight list. I'm not sure I'm"
+ },
+ {
+  "start": 1610.64,
+  "duration": 3.44,
+  "text": "going to be user number one, but if they"
+ },
+ {
+  "start": 1612.799,
+  "duration": 2.801,
+  "text": "could prove that it really is valuable"
+ },
+ {
+  "start": 1614.08,
+  "duration": 2.32,
+  "text": "enough, it seems like it makes sense to"
+ },
+ {
+  "start": 1615.6,
+  "duration": 2.88,
+  "text": "do it."
+ },
+ {
+  "start": 1616.4,
+  "duration": 4.56,
+  "text": ">> Well, what I appreciate with OpenAI from"
+ },
+ {
+  "start": 1618.48,
+  "duration": 5.439,
+  "text": "the start is that they've hyperfocused"
+ },
+ {
+  "start": 1620.96,
+  "duration": 4.8,
+  "text": "on the retail consumer, like the average"
+ },
+ {
+  "start": 1623.919,
+  "duration": 3.281,
+  "text": "Joe, and how they can benefit from AI."
+ },
+ {
+  "start": 1625.76,
+  "duration": 2.799,
+  "text": "Yeah, they're focused on enterprise. I'd"
+ },
+ {
+  "start": 1627.2,
+  "duration": 3.04,
+  "text": "say anthropic actually is focused more"
+ },
+ {
+  "start": 1628.559,
+  "duration": 3.12,
+  "text": "on enterprise, but OpenAI has always"
+ },
+ {
+  "start": 1630.24,
+  "duration": 3.52,
+  "text": "tried to figure out, okay, what's the"
+ },
+ {
+  "start": 1631.679,
+  "duration": 3.681,
+  "text": "best consumer product loop that I can"
+ },
+ {
+  "start": 1633.76,
+  "duration": 4.799,
+  "text": "provide them? And I think health is a"
+ },
+ {
+  "start": 1635.36,
+  "duration": 6.24,
+  "text": "really good one to to focus on. Um uh it"
+ },
+ {
+  "start": 1638.559,
+  "duration": 4.72,
+  "text": "was the we've just obviously ended 2025"
+ },
+ {
+  "start": 1641.6,
+  "duration": 4.0,
+  "text": "and one of the most painful tasks that I"
+ },
+ {
+  "start": 1643.279,
+  "duration": 4.161,
+  "text": "need to do at the end of every year is"
+ },
+ {
+  "start": 1645.6,
+  "duration": 4.64,
+  "text": "figure out my health insurance for the"
+ },
+ {
+  "start": 1647.44,
+  "duration": 5.119,
+  "text": "next year living in America right and uh"
+ },
+ {
+  "start": 1650.24,
+  "duration": 4.96,
+  "text": "being in New York on the east coast it"
+ },
+ {
+  "start": 1652.559,
+  "duration": 4.72,
+  "text": "is the most arduous"
+ },
+ {
+  "start": 1655.2,
+  "duration": 3.52,
+  "text": "uh pro I absolutely hate it I have to"
+ },
+ {
+  "start": 1657.279,
+  "duration": 3.441,
+  "text": "like sign up to like 10 different"
+ },
+ {
+  "start": 1658.72,
+  "duration": 3.68,
+  "text": "accounts I need to evaluate a million"
+ },
+ {
+  "start": 1660.72,
+  "duration": 4.48,
+  "text": "different plans and then even when I'm"
+ },
+ {
+  "start": 1662.4,
+  "duration": 5.04,
+  "text": "on the plan it is super hard to kind of"
+ },
+ {
+  "start": 1665.2,
+  "duration": 4.079,
+  "text": "verify whether the information about a"
+ },
+ {
+  "start": 1667.44,
+  "duration": 3.76,
+  "text": "particular doctor and their address is"
+ },
+ {
+  "start": 1669.279,
+  "duration": 3.361,
+  "text": "even correct. So, it's very very"
+ },
+ {
+  "start": 1671.2,
+  "duration": 3.52,
+  "text": "antiquated and I've been waiting for"
+ },
+ {
+  "start": 1672.64,
+  "duration": 4.639,
+  "text": "this industry to be disrupted. And then"
+ },
+ {
+  "start": 1674.72,
+  "duration": 3.679,
+  "text": "came along an app like um Oscar Health"
+ },
+ {
+  "start": 1677.279,
+  "duration": 3.76,
+  "text": "for those of you who haven't heard about"
+ },
+ {
+  "start": 1678.399,
+  "duration": 4.081,
+  "text": "this. This kind of like changed um"
+ },
+ {
+  "start": 1681.039,
+  "duration": 3.201,
+  "text": "healthcare in many different ways in"
+ },
+ {
+  "start": 1682.48,
+  "duration": 3.679,
+  "text": "America in particular because you could"
+ },
+ {
+  "start": 1684.24,
+  "duration": 3.52,
+  "text": "just pick up your phone and FaceTime"
+ },
+ {
+  "start": 1686.159,
+  "duration": 4.481,
+  "text": "your doctor and get that life"
+ },
+ {
+  "start": 1687.76,
+  "duration": 5.2,
+  "text": "healthcare. Right. Chat GPT Health to me"
+ },
+ {
+  "start": 1690.64,
+  "duration": 3.84,
+  "text": "is that nextstep evolution where"
+ },
+ {
+  "start": 1692.96,
+  "duration": 3.12,
+  "text": "eventually, you mentioned Josh, it's"
+ },
+ {
+  "start": 1694.48,
+  "duration": 3.84,
+  "text": "funny that you'll have a doctor in your"
+ },
+ {
+  "start": 1696.08,
+  "duration": 3.68,
+  "text": "pocket. Uh you'll have the best doctor"
+ },
+ {
+  "start": 1698.32,
+  "duration": 2.56,
+  "text": "in your pocket. In fact, you won't just"
+ },
+ {
+  "start": 1699.76,
+  "duration": 3.279,
+  "text": "have the best specialists in your"
+ },
+ {
+  "start": 1700.88,
+  "duration": 4.08,
+  "text": "pocket. You'll have the equivalent of 10"
+ },
+ {
+  "start": 1703.039,
+  "duration": 3.841,
+  "text": "specialists in one doctor. How much"
+ },
+ {
+  "start": 1704.96,
+  "duration": 4.719,
+  "text": "would you be willing to pay to see that"
+ },
+ {
+  "start": 1706.88,
+  "duration": 4.88,
+  "text": "doctor every single day 24/7? These"
+ },
+ {
+  "start": 1709.679,
+  "duration": 3.281,
+  "text": "doctors don't sleep, right? And then I"
+ },
+ {
+  "start": 1711.76,
+  "duration": 3.12,
+  "text": "think about the next step evolution"
+ },
+ {
+  "start": 1712.96,
+  "duration": 3.599,
+  "text": "which is if it if you have this doctor"
+ },
+ {
+  "start": 1714.88,
+  "duration": 3.519,
+  "text": "in your pocket it can start feeding"
+ },
+ {
+  "start": 1716.559,
+  "duration": 4.081,
+  "text": "intoarmacies which can start delivering"
+ },
+ {
+  "start": 1718.399,
+  "duration": 4.241,
+  "text": "personalized pill packs or maybe even"
+ },
+ {
+  "start": 1720.64,
+  "duration": 3.6,
+  "text": "personalized treatments peptides stuff"
+ },
+ {
+  "start": 1722.64,
+  "duration": 3.68,
+  "text": "like that going on into the future. So"
+ },
+ {
+  "start": 1724.24,
+  "duration": 3.84,
+  "text": "this is the first step of many and Sam"
+ },
+ {
+  "start": 1726.32,
+  "duration": 3.28,
+  "text": "Alman has said for a while now I'd say"
+ },
+ {
+  "start": 1728.08,
+  "duration": 3.44,
+  "text": "like for the last 5 months that he"
+ },
+ {
+  "start": 1729.6,
+  "duration": 3.92,
+  "text": "intends for health to be a big component"
+ },
+ {
+  "start": 1731.52,
+  "duration": 3.92,
+  "text": "for open AI. They have retro sciences as"
+ },
+ {
+  "start": 1733.52,
+  "duration": 3.759,
+  "text": "well which are kind of like their lab to"
+ },
+ {
+  "start": 1735.44,
+  "duration": 4.479,
+  "text": "kind of build out future cures for"
+ },
+ {
+  "start": 1737.279,
+  "duration": 5.201,
+  "text": "diseases that chat helps discover. I"
+ },
+ {
+  "start": 1739.919,
+  "duration": 4.721,
+  "text": "think this is part of a much larger"
+ },
+ {
+  "start": 1742.48,
+  "duration": 4.079,
+  "text": "puzzle that will help kind of like build"
+ },
+ {
+  "start": 1744.64,
+  "duration": 3.12,
+  "text": "this health AGI which they're aiming for"
+ },
+ {
+  "start": 1746.559,
+  "duration": 2.801,
+  "text": "by the end of this year."
+ },
+ {
+  "start": 1747.76,
+  "duration": 4.0,
+  "text": ">> Yeah. And the the key piece to the"
+ },
+ {
+  "start": 1749.36,
+  "duration": 3.76,
+  "text": "health puzzle is data. And the problem"
+ },
+ {
+  "start": 1751.76,
+  "duration": 2.88,
+  "text": "is that a lot of for a lot of people"
+ },
+ {
+  "start": 1753.12,
+  "duration": 3.439,
+  "text": "it's just difficult to collect the data."
+ },
+ {
+  "start": 1754.64,
+  "duration": 3.84,
+  "text": "You're not really going for MRIs and CT"
+ },
+ {
+  "start": 1756.559,
+  "duration": 3.84,
+  "text": "scans and scanning a lot of parts. It's"
+ },
+ {
+  "start": 1758.48,
+  "duration": 3.439,
+  "text": "very topical. It collects data from"
+ },
+ {
+  "start": 1760.399,
+  "duration": 2.721,
+  "text": "something like an Apple Watch or maybe"
+ },
+ {
+  "start": 1761.919,
+  "duration": 3.201,
+  "text": "some blood results you got from a"
+ },
+ {
+  "start": 1763.12,
+  "duration": 4.48,
+  "text": "doctor. One interesting thing I've seen"
+ },
+ {
+  "start": 1765.12,
+  "duration": 4.88,
+  "text": "people doing that I would advise you to"
+ },
+ {
+  "start": 1767.6,
+  "duration": 4.64,
+  "text": "possibly try if you've ever done a DNA"
+ },
+ {
+  "start": 1770.0,
+  "duration": 4.24,
+  "text": "test or you've ever done Ancestry or 23"
+ },
+ {
+  "start": 1772.24,
+  "duration": 4.799,
+  "text": "andMe or whatever companies give you"
+ },
+ {
+  "start": 1774.24,
+  "duration": 4.88,
+  "text": "your DNA profile. It's normally a couple"
+ },
+ {
+  "start": 1777.039,
+  "duration": 4.721,
+  "text": "hundred gigabytes of raw data, but you"
+ },
+ {
+  "start": 1779.12,
+  "duration": 5.919,
+  "text": "can actually upload this into an LLM and"
+ },
+ {
+  "start": 1781.76,
+  "duration": 5.2,
+  "text": "get customized feedback on what types of"
+ },
+ {
+  "start": 1785.039,
+  "duration": 4.0,
+  "text": "things could possibly affect you based"
+ },
+ {
+  "start": 1786.96,
+  "duration": 4.959,
+  "text": "on your genomic makeup. So you could see"
+ },
+ {
+  "start": 1789.039,
+  "duration": 5.841,
+  "text": "if you're resistant to insulin or if you"
+ },
+ {
+  "start": 1791.919,
+  "duration": 5.12,
+  "text": "are prone to these types of diseases and"
+ },
+ {
+  "start": 1794.88,
+  "duration": 4.399,
+  "text": "these LLMs do a remarkably good job of"
+ },
+ {
+  "start": 1797.039,
+  "duration": 4.081,
+  "text": "analyzing this tremendous amount of data"
+ },
+ {
+  "start": 1799.279,
+  "duration": 3.28,
+  "text": "and kind of giving you the places that"
+ },
+ {
+  "start": 1801.12,
+  "duration": 3.52,
+  "text": "you need to focus on and be most"
+ },
+ {
+  "start": 1802.559,
+  "duration": 4.24,
+  "text": "cautious of as you move forward. So this"
+ },
+ {
+  "start": 1804.64,
+  "duration": 3.6,
+  "text": "type of health practice as we collect"
+ },
+ {
+  "start": 1806.799,
+  "duration": 3.36,
+  "text": "more data and figure out how to parse"
+ },
+ {
+  "start": 1808.24,
+  "duration": 3.76,
+  "text": "through it, it's really exciting and"
+ },
+ {
+  "start": 1810.159,
+  "duration": 3.601,
+  "text": "it's it's made me want to go get a DNA"
+ },
+ {
+  "start": 1812.0,
+  "duration": 3.279,
+  "text": "test and try to load it up in to an LLM"
+ },
+ {
+  "start": 1813.76,
+  "duration": 3.039,
+  "text": "and see and I think it's it's super"
+ },
+ {
+  "start": 1815.279,
+  "duration": 3.041,
+  "text": "exciting stuff. Health is going to be a"
+ },
+ {
+  "start": 1816.799,
+  "duration": 3.841,
+  "text": "very large category this year and Open"
+ },
+ {
+  "start": 1818.32,
+  "duration": 5.44,
+  "text": "AI is making sure of it. Going to be"
+ },
+ {
+  "start": 1820.64,
+  "duration": 5.84,
+  "text": "huge. Okay, in the final story on the"
+ },
+ {
+  "start": 1823.76,
+  "duration": 5.039,
+  "text": "docket, we have some capital raise news"
+ },
+ {
+  "start": 1826.48,
+  "duration": 3.76,
+  "text": "from two of our favorite AI labs that"
+ },
+ {
+  "start": 1828.799,
+  "duration": 3.441,
+  "text": "are out there. We got Anthropic of"
+ },
+ {
+  "start": 1830.24,
+  "duration": 5.039,
+  "text": "Claude Code. They've confirmed that"
+ },
+ {
+  "start": 1832.24,
+  "duration": 5.2,
+  "text": "they're raising $10 billion at a $350"
+ },
+ {
+  "start": 1835.279,
+  "duration": 5.841,
+  "text": "billion valuation. Now, this nearly"
+ },
+ {
+  "start": 1837.44,
+  "duration": 7.359,
+  "text": "doubles its previous valuation of $183"
+ },
+ {
+  "start": 1841.12,
+  "duration": 6.4,
+  "text": "billion. Josh, you gave me the timeline"
+ },
+ {
+  "start": 1844.799,
+  "duration": 4.801,
+  "text": "uh of if you were an investor in August"
+ },
+ {
+  "start": 1847.52,
+  "duration": 3.759,
+  "text": "of last year. What's the return?"
+ },
+ {
+  "start": 1849.6,
+  "duration": 3.04,
+  "text": ">> Yeah, I was looking at like uh I think"
+ },
+ {
+  "start": 1851.279,
+  "duration": 3.601,
+  "text": "it was Foundry is the name of the"
+ },
+ {
+  "start": 1852.64,
+  "duration": 4.159,
+  "text": "company. There's like um basically SPVS"
+ },
+ {
+  "start": 1854.88,
+  "duration": 3.039,
+  "text": "you could buy into them. Employees will"
+ },
+ {
+  "start": 1856.799,
+  "duration": 2.321,
+  "text": "sell some of their shares in the public"
+ },
+ {
+  "start": 1857.919,
+  "duration": 2.961,
+  "text": "market or private market you could buy"
+ },
+ {
+  "start": 1859.12,
+  "duration": 4.4,
+  "text": "into them. It showed the chart over time"
+ },
+ {
+  "start": 1860.88,
+  "duration": 4.48,
+  "text": "and I think August 1st of 2025 it was"
+ },
+ {
+  "start": 1863.52,
+  "duration": 5.759,
+  "text": "trading at $69 a share and now it's"
+ },
+ {
+  "start": 1865.36,
+  "duration": 5.679,
+  "text": "something like 260. So 4x in a couple of"
+ },
+ {
+  "start": 1869.279,
+  "duration": 3.28,
+  "text": "months. I mean, if you own any of these"
+ },
+ {
+  "start": 1871.039,
+  "duration": 2.961,
+  "text": "things, if you are an employee at any of"
+ },
+ {
+  "start": 1872.559,
+  "duration": 4.24,
+  "text": "these things, congratulations. You are"
+ },
+ {
+  "start": 1874.0,
+  "duration": 5.36,
+  "text": "getting generationally wealthy. And the"
+ },
+ {
+  "start": 1876.799,
+  "duration": 4.401,
+  "text": "train is not stopping anytime soon. This"
+ },
+ {
+  "start": 1879.36,
+  "duration": 6.4,
+  "text": "is not the only big raise this week. We"
+ },
+ {
+  "start": 1881.2,
+  "duration": 8.079,
+  "text": "had a second one, XAI in the news, a $20"
+ },
+ {
+  "start": 1885.76,
+  "duration": 5.12,
+  "text": "billion series E. Um, and they were"
+ },
+ {
+  "start": 1889.279,
+  "duration": 4.88,
+  "text": "targeting 15 billion. It was over"
+ },
+ {
+  "start": 1890.88,
+  "duration": 5.039,
+  "text": "subscrib over. One of the interesting"
+ },
+ {
+  "start": 1894.159,
+  "duration": 4.081,
+  "text": "stats here is that top line there, the"
+ },
+ {
+  "start": 1895.919,
+  "duration": 4.721,
+  "text": "600 million monthly active users that is"
+ },
+ {
+  "start": 1898.24,
+  "duration": 3.76,
+  "text": "encroaching on OpenAI and they are"
+ },
+ {
+  "start": 1900.64,
+  "duration": 3.6,
+  "text": "getting closer and closer to that"
+ },
+ {
+  "start": 1902.0,
+  "duration": 3.84,
+  "text": "mythical 800 million weekly active user"
+ },
+ {
+  "start": 1904.24,
+  "duration": 2.88,
+  "text": "number. Granted, monthly to weekly, so"
+ },
+ {
+  "start": 1905.84,
+  "duration": 4.319,
+  "text": "it's a little bit different, but uh"
+ },
+ {
+  "start": 1907.12,
+  "duration": 5.52,
+  "text": "they're on a roll and I think this"
+ },
+ {
+  "start": 1910.159,
+  "duration": 4.801,
+  "text": "capital raise will be enough to this is"
+ },
+ {
+  "start": 1912.64,
+  "duration": 6.24,
+  "text": "a crazy take. This could be enough to"
+ },
+ {
+  "start": 1914.96,
+  "duration": 6.16,
+  "text": "get them to the Could be. could be $20"
+ },
+ {
+  "start": 1918.88,
+  "duration": 4.24,
+  "text": "billion applied to Blackwell and Vera"
+ },
+ {
+  "start": 1921.12,
+  "duration": 4.96,
+  "text": "Rubin over the course of the next 24"
+ },
+ {
+  "start": 1923.12,
+  "duration": 5.679,
+  "text": "months leads to some pretty unbelievable"
+ },
+ {
+  "start": 1926.08,
+  "duration": 4.479,
+  "text": "progress and $20 billion may be enough"
+ },
+ {
+  "start": 1928.799,
+  "duration": 3.441,
+  "text": "to get there. You you might have noticed"
+ },
+ {
+  "start": 1930.559,
+  "duration": 5.281,
+  "text": "for regular listeners on this show,"
+ },
+ {
+  "start": 1932.24,
+  "duration": 6.0,
+  "text": "we've been kind of quiet about Grock and"
+ },
+ {
+  "start": 1935.84,
+  "duration": 3.839,
+  "text": "the simple reason is since Grock 4, we"
+ },
+ {
+  "start": 1938.24,
+  "duration": 5.12,
+  "text": "haven't really got their unofficial"
+ },
+ {
+  "start": 1939.679,
+  "duration": 5.441,
+  "text": "release of Gro Gro 4.2 or any rumors"
+ },
+ {
+  "start": 1943.36,
+  "duration": 4.4,
+  "text": "around Grock 5. And the reason behind"
+ },
+ {
+  "start": 1945.12,
+  "duration": 5.439,
+  "text": "this is because I think Elon has gone"
+ },
+ {
+  "start": 1947.76,
+  "duration": 6.08,
+  "text": "kind of full on founder mode and he"
+ },
+ {
+  "start": 1950.559,
+  "duration": 6.96,
+  "text": "wants to assemble the largest armory of"
+ },
+ {
+  "start": 1953.84,
+  "duration": 5.6,
+  "text": "top end GPUs in Colossus 1 and Colossus"
+ },
+ {
+  "start": 1957.519,
+  "duration": 3.52,
+  "text": "2 data centers. Once he's acquired"
+ },
+ {
+  "start": 1959.44,
+  "duration": 3.76,
+  "text": "these, once he's scaled these data"
+ },
+ {
+  "start": 1961.039,
+  "duration": 4.64,
+  "text": "centers quicker than any other competing"
+ },
+ {
+  "start": 1963.2,
+  "duration": 6.719,
+  "text": "AI lab, he'll be able to train the"
+ },
+ {
+  "start": 1965.679,
+  "duration": 7.441,
+  "text": "mother of all AIS. And rumor has it that"
+ },
+ {
+  "start": 1969.919,
+  "duration": 5.841,
+  "text": "he's going to amass 900,000 GPUs in"
+ },
+ {
+  "start": 1973.12,
+  "duration": 5.039,
+  "text": "Colossus 2 data center alone. And these"
+ },
+ {
+  "start": 1975.76,
+  "duration": 5.36,
+  "text": "aren't just any GPUs. These are he's the"
+ },
+ {
+  "start": 1978.159,
+  "duration": 4.64,
+  "text": "largest uh acquirer of Blackwell GPUs."
+ },
+ {
+  "start": 1981.12,
+  "duration": 4.399,
+  "text": "Fun fact, the ones that are going to go"
+ },
+ {
+  "start": 1982.799,
+  "duration": 4.641,
+  "text": "live very very soon in this quarter. And"
+ },
+ {
+  "start": 1985.519,
+  "duration": 4.801,
+  "text": "he's also one of the largest purchasers"
+ },
+ {
+  "start": 1987.44,
+  "duration": 4.479,
+  "text": "of Verra Rubin GPUs. Uh Jensen"
+ },
+ {
+  "start": 1990.32,
+  "duration": 3.92,
+  "text": "absolutely loves this guy and says he's"
+ },
+ {
+  "start": 1991.919,
+  "duration": 4.961,
+  "text": "the guy that can scale GPUs quicker than"
+ },
+ {
+  "start": 1994.24,
+  "duration": 6.4,
+  "text": "anyone. So, he's aiming for 900,000 GPUs"
+ },
+ {
+  "start": 1996.88,
+  "duration": 5.76,
+  "text": "by the end uh sorry, by mid Q2. That is"
+ },
+ {
+  "start": 2000.64,
+  "duration": 4.0,
+  "text": "like astoundingly quick and will beat"
+ },
+ {
+  "start": 2002.64,
+  "duration": 3.759,
+  "text": "OpenAI to the punch even though they"
+ },
+ {
+  "start": 2004.64,
+  "duration": 3.759,
+  "text": "started well before. So, if he pulls"
+ },
+ {
+  "start": 2006.399,
+  "duration": 3.841,
+  "text": "this off, Josh, I think that prediction"
+ },
+ {
+  "start": 2008.399,
+  "duration": 3.681,
+  "text": "is not too far-fetched. He will end up"
+ },
+ {
+  "start": 2010.24,
+  "duration": 3.2,
+  "text": "building the best AI model this year."
+ },
+ {
+  "start": 2012.08,
+  "duration": 2.8,
+  "text": "That's that's my bet at least."
+ },
+ {
+  "start": 2013.44,
+  "duration": 2.88,
+  "text": ">> Yeah. No, and I say this with very high"
+ },
+ {
+  "start": 2014.88,
+  "duration": 4.32,
+  "text": "levels of conviction. Do not mistake"
+ },
+ {
+  "start": 2016.32,
+  "duration": 5.359,
+  "text": "their silence for weakness. XAI is"
+ },
+ {
+  "start": 2019.2,
+  "duration": 4.079,
+  "text": "building faster than anybody else. And I"
+ },
+ {
+  "start": 2021.679,
+  "duration": 3.84,
+  "text": "think they were my winner for the the"
+ },
+ {
+  "start": 2023.279,
+  "duration": 4.0,
+  "text": "like winner of 2026 in terms of who's"
+ },
+ {
+  "start": 2025.519,
+  "duration": 3.201,
+  "text": "going to create the best AI models. They"
+ },
+ {
+  "start": 2027.279,
+  "duration": 4.321,
+  "text": "are building at a rate faster than"
+ },
+ {
+  "start": 2028.72,
+  "duration": 5.439,
+  "text": "anybody else in the world. And in these"
+ },
+ {
+  "start": 2031.6,
+  "duration": 4.319,
+  "text": "races where the resources are the"
+ },
+ {
+  "start": 2034.159,
+  "duration": 4.081,
+  "text": "constraint, the person to deploy them"
+ },
+ {
+  "start": 2035.919,
+  "duration": 4.161,
+  "text": "the fastest and the most efficiency most"
+ },
+ {
+  "start": 2038.24,
+  "duration": 4.0,
+  "text": "efficiently is the one that wins the"
+ },
+ {
+  "start": 2040.08,
+  "duration": 4.16,
+  "text": "race. And XAI right now is winning that"
+ },
+ {
+  "start": 2042.24,
+  "duration": 4.72,
+  "text": "race if you're looking at it from a more"
+ },
+ {
+  "start": 2044.24,
+  "duration": 5.28,
+  "text": "long-term perspective. But with that, we"
+ },
+ {
+  "start": 2046.96,
+  "duration": 4.879,
+  "text": "conclude our weekly roundup. all the"
+ },
+ {
+  "start": 2049.52,
+  "duration": 5.119,
+  "text": "topics that we want to get into about I"
+ },
+ {
+  "start": 2051.839,
+  "duration": 4.881,
+  "text": "think the prompt for this week maybe is"
+ },
+ {
+  "start": 2054.639,
+  "duration": 3.841,
+  "text": "CES announcements. What's the coolest"
+ },
+ {
+  "start": 2056.72,
+  "duration": 3.52,
+  "text": "CES announcement? There's so many fun"
+ },
+ {
+  "start": 2058.48,
+  "duration": 3.52,
+  "text": "gadgets and gizmos that I saw come out"
+ },
+ {
+  "start": 2060.24,
+  "duration": 3.04,
+  "text": "this week and a lot of them are"
+ },
+ {
+  "start": 2062.0,
+  "duration": 2.8,
+  "text": "available to purchase right now. Like"
+ },
+ {
+  "start": 2063.28,
+  "duration": 2.96,
+  "text": "even Anker, the charger company that I"
+ },
+ {
+  "start": 2064.8,
+  "duration": 3.2,
+  "text": "use a lot. They put like these cute"
+ },
+ {
+  "start": 2066.24,
+  "duration": 3.439,
+  "text": "little LEDs in the charging bricks. Now,"
+ },
+ {
+  "start": 2068.0,
+  "duration": 3.28,
+  "text": "it's like a lot of cool stuff. So, I"
+ },
+ {
+  "start": 2069.679,
+  "duration": 3.521,
+  "text": "think the prompt for today could maybe"
+ },
+ {
+  "start": 2071.28,
+  "duration": 3.599,
+  "text": "be what what's the coolest thing you saw"
+ },
+ {
+  "start": 2073.2,
+  "duration": 3.439,
+  "text": "from CES? What are you buying from CES"
+ },
+ {
+  "start": 2074.879,
+  "duration": 4.161,
+  "text": "or what are you most excited about from"
+ },
+ {
+  "start": 2076.639,
+  "duration": 4.161,
+  "text": "CES? Did you got anything from them? I I"
+ },
+ {
+  "start": 2079.04,
+  "duration": 4.079,
+  "text": "have a slightly different prompt. Um I"
+ },
+ {
+  "start": 2080.8,
+  "duration": 4.16,
+  "text": "know a lot of you listeners are Tesla"
+ },
+ {
+  "start": 2083.119,
+  "duration": 3.921,
+  "text": "balls and even in some cases Tesla"
+ },
+ {
+  "start": 2084.96,
+  "duration": 4.959,
+  "text": "haters. I want to hear from both of you"
+ },
+ {
+  "start": 2087.04,
+  "duration": 6.0,
+  "text": "guys whether you think Nvidia's"
+ },
+ {
+  "start": 2089.919,
+  "duration": 5.44,
+  "text": "competing Alpomeo vehicle AI is actually"
+ },
+ {
+  "start": 2093.04,
+  "duration": 3.76,
+  "text": "a legitimate threat or not. Uh kind of"
+ },
+ {
+  "start": 2095.359,
+  "duration": 3.201,
+  "text": "let us know in the comments. I I want to"
+ },
+ {
+  "start": 2096.8,
+  "duration": 3.52,
+  "text": "hear all about this. And yeah, that that"
+ },
+ {
+  "start": 2098.56,
+  "duration": 3.76,
+  "text": "is all we have for the docket today. Um"
+ },
+ {
+  "start": 2100.32,
+  "duration": 4.64,
+  "text": "we released two episodes earlier this"
+ },
+ {
+  "start": 2102.32,
+  "duration": 5.039,
+  "text": "week. One on the semiconductor memory"
+ },
+ {
+  "start": 2104.96,
+  "duration": 4.32,
+  "text": "squeeze as well as OpenAI's new secret"
+ },
+ {
+  "start": 2107.359,
+  "duration": 5.201,
+  "text": "device. Definitely go check those videos"
+ },
+ {
+  "start": 2109.28,
+  "duration": 5.68,
+  "text": "out. We also dropped a sick kind of"
+ },
+ {
+  "start": 2112.56,
+  "duration": 3.68,
+  "text": "thesis and essay on the memory squeeze"
+ },
+ {
+  "start": 2114.96,
+  "duration": 3.84,
+  "text": "as well. For those of you who don't want"
+ },
+ {
+  "start": 2116.24,
+  "duration": 3.92,
+  "text": "to be consuming video content all day,"
+ },
+ {
+  "start": 2118.8,
+  "duration": 2.799,
+  "text": "we've got a nice little article that"
+ },
+ {
+  "start": 2120.16,
+  "duration": 3.12,
+  "text": "we've written out for you. Um,"
+ },
+ {
+  "start": 2121.599,
+  "duration": 3.041,
+  "text": ">> and all linked in the description. Don't"
+ },
+ {
+  "start": 2123.28,
+  "duration": 2.96,
+  "text": "forget to click that down below."
+ },
+ {
+  "start": 2124.64,
+  "duration": 3.36,
+  "text": ">> All linked in the description. And also,"
+ },
+ {
+  "start": 2126.24,
+  "duration": 3.839,
+  "text": "as you're watching this video, we"
+ },
+ {
+  "start": 2128.0,
+  "duration": 4.079,
+  "text": "dropped the five biggest highlights of"
+ },
+ {
+  "start": 2130.079,
+  "duration": 3.441,
+  "text": "this week. Um, so definitely go check"
+ },
+ {
+  "start": 2132.079,
+  "duration": 2.721,
+  "text": "that out. Um, if you're wondering where"
+ },
+ {
+  "start": 2133.52,
+  "duration": 3.76,
+  "text": "the hell that is, that's on our"
+ },
+ {
+  "start": 2134.8,
+  "duration": 3.76,
+  "text": "newsletter. Subscribe. Um, like and"
+ },
+ {
+  "start": 2137.28,
+  "duration": 2.72,
+  "text": "subscribe on our video channels,"
+ },
+ {
+  "start": 2138.56,
+  "duration": 3.6,
+  "text": "wherever you listen to, Spotify, Apple"
+ },
+ {
+  "start": 2140.0,
+  "duration": 5.28,
+  "text": "Music, RSS feeds, wherever you are."
+ },
+ {
+  "start": 2142.16,
+  "duration": 5.199,
+  "text": ">> And we will see you hopefully on the"
+ },
+ {
+  "start": 2145.28,
+  "duration": 3.839,
+  "text": "next one. Number two, 2026."
+ },
+ {
+  "start": 2147.359,
+  "duration": 4.48,
+  "text": ">> Buckle up. We are in it now. This is"
+ },
+ {
+  "start": 2149.119,
+  "duration": 5.121,
+  "text": "going to be a huge year and we will be"
+ },
+ {
+  "start": 2151.839,
+  "duration": 3.681,
+  "text": "here to cover the entirety of it as we"
+ },
+ {
+  "start": 2154.24,
+  "duration": 2.4,
+  "text": "go through. So yeah, thanks for"
+ },
+ {
+  "start": 2155.52,
+  "duration": 4.68,
+  "text": "watching. We'll see you guys in the next"
+ },
+ {
+  "start": 2156.64,
+  "duration": 3.56,
+  "text": "one. Cheers, guys."
+ }
+]

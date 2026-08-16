@@ -65,3 +65,4 @@ The channel plans a Monday-open live stream and frames the week as structure-hun
 - [Are The FED About To Make A Huge Mistake…](/topics/are-the-fed-about-to-make-a-huge-mistake-SotOfjAReno.md) — outcome — Fed chair pick Warsh starts reshaping policy in April
 - [We've Seen This Before...](/topics/we-ve-seen-this-before-oNTysJegkcU.md) — outcome — the silver gamma squeeze ends in the record 39% crash
 - [History Is Being Made In 2026...](/topics/history-is-being-made-in-2026-bOxz59MjmK4.md) — outcome — reported bank silver shorts culminate in the record 39% crash
+- [Leverage Flush Mechanics](../../theses/topics/leverage-flush-mechanics.md) — synthesis — this episode is a source for the thesis

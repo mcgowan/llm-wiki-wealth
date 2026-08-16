@@ -1,0 +1,2087 @@
+[
+ {
+  "start": 0.0,
+  "duration": 3.64,
+  "text": "OpenAI and Anthropic raced ahead."
+ },
+ {
+  "start": 2.4,
+  "duration": 2.52,
+  "text": ">> Claude has emerged as one of the most"
+ },
+ {
+  "start": 3.64,
+  "duration": 2.96,
+  "text": "favored AI platforms."
+ },
+ {
+  "start": 4.92,
+  "duration": 4.04,
+  "text": ">> It's the first time that AI can"
+ },
+ {
+  "start": 6.6,
+  "duration": 3.08,
+  "text": "perceive, it can reason, but it can also"
+ },
+ {
+  "start": 8.96,
+  "duration": 2.28,
+  "text": "do work."
+ },
+ {
+  "start": 9.68,
+  "duration": 3.42,
+  "text": ">> We obviously want all of the brilliant"
+ },
+ {
+  "start": 11.24,
+  "duration": 3.36,
+  "text": "things that these AI systems can do."
+ },
+ {
+  "start": 13.1,
+  "duration": 4.585,
+  "text": "[music] This last year, we saw an"
+ },
+ {
+  "start": 14.6,
+  "duration": 3.8,
+  "text": "inflection point in AI. AI became super"
+ },
+ {
+  "start": 17.685,
+  "duration": 2.715,
+  "text": "[music] useful."
+ },
+ {
+  "start": 18.4,
+  "duration": 4.92,
+  "text": ">> Incredible things for humanity. That's"
+ },
+ {
+  "start": 20.4,
+  "duration": 4.92,
+  "text": "the promise of AI."
+ },
+ {
+  "start": 23.32,
+  "duration": 5.28,
+  "text": "Everyone treats the AI race like it's a"
+ },
+ {
+  "start": 25.32,
+  "duration": 7.0,
+  "text": "competition between models. OpenAI"
+ },
+ {
+  "start": 28.6,
+  "duration": 5.56,
+  "text": "versus Anthropic, GPT versus Claude, but"
+ },
+ {
+  "start": 32.32,
+  "duration": 4.92,
+  "text": "the model layer might actually be the"
+ },
+ {
+  "start": 34.16,
+  "duration": 5.04,
+  "text": "worst business in the entire stack. And"
+ },
+ {
+  "start": 37.24,
+  "duration": 4.64,
+  "text": "there's one layer that is capturing more"
+ },
+ {
+  "start": 39.2,
+  "duration": 5.04,
+  "text": "value than any of them. I want to walk"
+ },
+ {
+  "start": 41.88,
+  "duration": 5.16,
+  "text": "you through all four layers that make up"
+ },
+ {
+  "start": 44.24,
+  "duration": 5.64,
+  "text": "the AI industry. Compute, foundational"
+ },
+ {
+  "start": 47.04,
+  "duration": 5.0,
+  "text": "models, orchestration, and physical"
+ },
+ {
+  "start": 49.88,
+  "duration": 4.16,
+  "text": "deployment, and show you why the most"
+ },
+ {
+  "start": 52.04,
+  "duration": 5.12,
+  "text": "famous companies aren't necessarily the"
+ },
+ {
+  "start": 54.04,
+  "duration": 6.88,
+  "text": "ones with the best economics. Starts"
+ },
+ {
+  "start": 57.16,
+  "duration": 6.88,
+  "text": "with chips. Nvidia made $130"
+ },
+ {
+  "start": 60.92,
+  "duration": 6.08,
+  "text": "billion in revenue in full year 2025,"
+ },
+ {
+  "start": 64.04,
+  "duration": 7.0,
+  "text": "which ended in January 2025, with data"
+ },
+ {
+  "start": 67.0,
+  "duration": 7.4,
+  "text": "center revenue at around $115 billion."
+ },
+ {
+  "start": 71.04,
+  "duration": 7.8,
+  "text": "However, full year 2026, which ended in"
+ },
+ {
+  "start": 74.4,
+  "duration": 7.08,
+  "text": "January 2026, revenue jumped to $215"
+ },
+ {
+  "start": 78.84,
+  "duration": 4.96,
+  "text": "billion, with data center revenue alone"
+ },
+ {
+  "start": 81.48,
+  "duration": 5.64,
+  "text": "around $193"
+ },
+ {
+  "start": 83.8,
+  "duration": 6.32,
+  "text": "billion. That's data centers, not gaming"
+ },
+ {
+  "start": 87.12,
+  "duration": 4.88,
+  "text": "or laptops. Data centers buying chips"
+ },
+ {
+  "start": 90.12,
+  "duration": 4.12,
+  "text": "for AI training runs, inference"
+ },
+ {
+  "start": 92.0,
+  "duration": 4.72,
+  "text": "clusters, and the computational"
+ },
+ {
+  "start": 94.24,
+  "duration": 7.52,
+  "text": "infrastructure that every layer above"
+ },
+ {
+  "start": 96.72,
+  "duration": 8.12,
+  "text": "depends on. Nvidia has around 86% to 92%"
+ },
+ {
+  "start": 101.76,
+  "duration": 6.28,
+  "text": "of AI accelerator market share, a"
+ },
+ {
+  "start": 104.84,
+  "duration": 5.24,
+  "text": "monopoly. AMD is the only serious"
+ },
+ {
+  "start": 108.04,
+  "duration": 6.12,
+  "text": "alternative at scale, sitting somewhere"
+ },
+ {
+  "start": 110.08,
+  "duration": 6.52,
+  "text": "between 5% and 11%, growing, but not"
+ },
+ {
+  "start": 114.16,
+  "duration": 4.96,
+  "text": "hugely threatening to Nvidia's monopoly,"
+ },
+ {
+  "start": 116.6,
+  "duration": 4.52,
+  "text": "in my opinion. Though I am invested in"
+ },
+ {
+  "start": 119.12,
+  "duration": 4.68,
+  "text": "AMD and have enjoyed a great run-up over"
+ },
+ {
+  "start": 121.12,
+  "duration": 4.8,
+  "text": "the past year. Congrats to all AMD"
+ },
+ {
+  "start": 123.8,
+  "duration": 4.76,
+  "text": "shareholders, it's been quite the run."
+ },
+ {
+  "start": 125.92,
+  "duration": 4.28,
+  "text": "Nvidia is the clearest beneficiary of"
+ },
+ {
+  "start": 128.56,
+  "duration": 3.399,
+  "text": "this first wave of AI investment,"
+ },
+ {
+  "start": 130.2,
+  "duration": 4.96,
+  "text": "precisely because it doesn't matter who"
+ },
+ {
+  "start": 131.959,
+  "duration": 5.601,
+  "text": "wins the model race. Whether OpenAI or"
+ },
+ {
+  "start": 135.16,
+  "duration": 4.12,
+  "text": "Anthropic or Google takes the crown,"
+ },
+ {
+  "start": 137.56,
+  "duration": 5.08,
+  "text": "they're all running their training jobs"
+ },
+ {
+  "start": 139.28,
+  "duration": 5.8,
+  "text": "on Nvidia hardware. The chipmaker wins"
+ },
+ {
+  "start": 142.64,
+  "duration": 4.72,
+  "text": "regardless of what gets built on top."
+ },
+ {
+  "start": 145.08,
+  "duration": 4.56,
+  "text": "But the computational layer is also the"
+ },
+ {
+  "start": 147.36,
+  "duration": 6.04,
+  "text": "one that could potentially commoditize"
+ },
+ {
+  "start": 149.64,
+  "duration": 5.84,
+  "text": "first. Nvidia sells scarcity. The H100"
+ },
+ {
+  "start": 153.4,
+  "duration": 4.559,
+  "text": "was scarce, the Blackwell chips are"
+ },
+ {
+  "start": 155.48,
+  "duration": 5.12,
+  "text": "scarce. Data center operators are paying"
+ },
+ {
+  "start": 157.959,
+  "duration": 6.041,
+  "text": "well above list price and waiting months"
+ },
+ {
+  "start": 160.6,
+  "duration": 6.44,
+  "text": "for delivery. That scarcity has created"
+ },
+ {
+  "start": 164.0,
+  "duration": 6.0,
+  "text": "70% plus gross margins and it creates a"
+ },
+ {
+  "start": 167.04,
+  "duration": 5.56,
+  "text": "narrative that Nvidia is indispensable"
+ },
+ {
+  "start": 170.0,
+  "duration": 4.48,
+  "text": "and right now it most certainly is."
+ },
+ {
+  "start": 172.6,
+  "duration": 5.2,
+  "text": "There is some pressure though building"
+ },
+ {
+  "start": 174.48,
+  "duration": 5.92,
+  "text": "up underneath. Google has its TPUs,"
+ },
+ {
+  "start": 177.8,
+  "duration": 4.64,
+  "text": "Tensor Processing Units, custom chips"
+ },
+ {
+  "start": 180.4,
+  "duration": 5.72,
+  "text": "designed from the ground up for AI"
+ },
+ {
+  "start": 182.44,
+  "duration": 5.96,
+  "text": "workloads. Amazon has Trainium, Meta has"
+ },
+ {
+  "start": 186.12,
+  "duration": 4.119,
+  "text": "its own silicon roadmap. They're"
+ },
+ {
+  "start": 188.4,
+  "duration": 5.4,
+  "text": "billion-dollar efforts by the largest"
+ },
+ {
+  "start": 190.239,
+  "duration": 5.881,
+  "text": "compute consumers on Earth to cut Nvidia"
+ },
+ {
+  "start": 193.8,
+  "duration": 4.2,
+  "text": "or at least take away a portion of their"
+ },
+ {
+  "start": 196.12,
+  "duration": 4.32,
+  "text": "workload from that monopoly. I do"
+ },
+ {
+  "start": 198.0,
+  "duration": 4.6,
+  "text": "believe AMD is further along, hence the"
+ },
+ {
+  "start": 200.44,
+  "duration": 5.36,
+  "text": "recent run-up as of late. Their Instinct"
+ },
+ {
+  "start": 202.6,
+  "duration": 6.28,
+  "text": "lineup, the MI300, the MI350"
+ },
+ {
+  "start": 205.8,
+  "duration": 5.24,
+  "text": "and the MI450 sampling in 2026 has"
+ },
+ {
+  "start": 208.88,
+  "duration": 4.8,
+  "text": "generated over $5 billion"
+ },
+ {
+  "start": 211.04,
+  "duration": 4.4,
+  "text": "in annualized revenue as of last year."
+ },
+ {
+  "start": 213.68,
+  "duration": 4.12,
+  "text": "It's not Nvidia level, at least just"
+ },
+ {
+  "start": 215.44,
+  "duration": 4.24,
+  "text": "yet, but a legitimate alternative that"
+ },
+ {
+  "start": 217.8,
+  "duration": 4.6,
+  "text": "enterprise customers are beginning to"
+ },
+ {
+  "start": 219.68,
+  "duration": 4.839,
+  "text": "evaluate seriously for cost reasons"
+ },
+ {
+  "start": 222.4,
+  "duration": 4.52,
+  "text": "alone, let alone anything else. So"
+ },
+ {
+  "start": 224.519,
+  "duration": 4.401,
+  "text": "compute is where the capital flows first"
+ },
+ {
+  "start": 226.92,
+  "duration": 4.44,
+  "text": "and it's where the most undeniable"
+ },
+ {
+  "start": 228.92,
+  "duration": 4.72,
+  "text": "revenue sits right now. Nvidia is a"
+ },
+ {
+  "start": 231.36,
+  "duration": 4.04,
+  "text": "monopoly in motion, but the clock on"
+ },
+ {
+  "start": 233.64,
+  "duration": 4.04,
+  "text": "that monopoly might have started ticking"
+ },
+ {
+  "start": 235.4,
+  "duration": 4.24,
+  "text": "the moment hyperscalers began designing"
+ },
+ {
+  "start": 237.68,
+  "duration": 3.76,
+  "text": "their own silicon. So, at the moment,"
+ },
+ {
+  "start": 239.64,
+  "duration": 3.4,
+  "text": "the compute revenue generates the most"
+ },
+ {
+  "start": 241.44,
+  "duration": 3.88,
+  "text": "amount of revenue, but it may not"
+ },
+ {
+  "start": 243.04,
+  "duration": 4.48,
+  "text": "generate the most value for the next"
+ },
+ {
+  "start": 245.32,
+  "duration": 4.8,
+  "text": "decade. In a moment, I want to walk you"
+ },
+ {
+  "start": 247.52,
+  "duration": 4.52,
+  "text": "through the foundational model layer and"
+ },
+ {
+  "start": 250.12,
+  "duration": 4.52,
+  "text": "specifically why the business case for"
+ },
+ {
+  "start": 252.04,
+  "duration": 5.56,
+  "text": "the companies everyone talks about most,"
+ },
+ {
+  "start": 254.64,
+  "duration": 5.4,
+  "text": "looked at honestly, is uncomfortable."
+ },
+ {
+  "start": 257.6,
+  "duration": 4.32,
+  "text": "But first, a quick word on something"
+ },
+ {
+  "start": 260.04,
+  "duration": 3.72,
+  "text": "related. One of the things that becomes"
+ },
+ {
+  "start": 261.92,
+  "duration": 3.84,
+  "text": "obvious when you spend time mapping a"
+ },
+ {
+  "start": 263.76,
+  "duration": 3.96,
+  "text": "stack like this is that companies"
+ },
+ {
+  "start": 265.76,
+  "duration": 4.04,
+  "text": "capturing the most value aren't always"
+ },
+ {
+  "start": 267.72,
+  "duration": 4.4,
+  "text": "the ones with the most visibility. The"
+ },
+ {
+  "start": 269.8,
+  "duration": 4.84,
+  "text": "same dynamic shows up in how businesses"
+ },
+ {
+  "start": 272.12,
+  "duration": 4.76,
+  "text": "think about YouTube. Most of them treat"
+ },
+ {
+  "start": 274.64,
+  "duration": 4.4,
+  "text": "it as a branding exercise or ignore it"
+ },
+ {
+  "start": 276.88,
+  "duration": 4.12,
+  "text": "entirely, which means the ones that do"
+ },
+ {
+  "start": 279.04,
+  "duration": 4.48,
+  "text": "use it well are picking up clients their"
+ },
+ {
+  "start": 281.0,
+  "duration": 4.88,
+  "text": "competitors don't even know they are"
+ },
+ {
+  "start": 283.52,
+  "duration": 4.8,
+  "text": "competing for. My team at DC Social"
+ },
+ {
+  "start": 285.88,
+  "duration": 4.68,
+  "text": "Media runs the whole YouTube operation"
+ },
+ {
+  "start": 288.32,
+  "duration": 4.88,
+  "text": "for businesses end-to-end, from"
+ },
+ {
+  "start": 290.56,
+  "duration": 4.16,
+  "text": "research, scripting, prompting. So,"
+ },
+ {
+  "start": 293.2,
+  "duration": 4.12,
+  "text": "you're not choosing between growing a"
+ },
+ {
+  "start": 294.72,
+  "duration": 4.32,
+  "text": "channel and running your business. If"
+ },
+ {
+  "start": 297.32,
+  "duration": 4.32,
+  "text": "you're interested in a service like"
+ },
+ {
+  "start": 299.04,
+  "duration": 5.36,
+  "text": "this, link's in the description and it's"
+ },
+ {
+  "start": 301.64,
+  "duration": 5.88,
+  "text": "worth a look. Right, back to the model"
+ },
+ {
+  "start": 304.4,
+  "duration": 5.32,
+  "text": "layer. Foundational models, OpenAI and"
+ },
+ {
+  "start": 307.52,
+  "duration": 4.6,
+  "text": "Anthropic. These are the names everyone"
+ },
+ {
+  "start": 309.72,
+  "duration": 3.92,
+  "text": "knows. They deserve the attention. They"
+ },
+ {
+  "start": 312.12,
+  "duration": 3.4,
+  "text": "are building genuinely impressive"
+ },
+ {
+  "start": 313.64,
+  "duration": 4.24,
+  "text": "things, but the business case for"
+ },
+ {
+  "start": 315.52,
+  "duration": 3.8,
+  "text": "foundational models companies could"
+ },
+ {
+  "start": 317.88,
+  "duration": 4.64,
+  "text": "potentially be looking a bit"
+ },
+ {
+  "start": 319.32,
+  "duration": 5.96,
+  "text": "uncomfortable. Anthropic has around 31%"
+ },
+ {
+  "start": 322.52,
+  "duration": 5.12,
+  "text": "of global LLM large language model"
+ },
+ {
+  "start": 325.28,
+  "duration": 6.92,
+  "text": "revenue share as of the first quarter of"
+ },
+ {
+  "start": 327.64,
+  "duration": 6.68,
+  "text": "2026. OpenAI sits at 29%."
+ },
+ {
+  "start": 332.2,
+  "duration": 4.48,
+  "text": "Together, they are about 60% of the"
+ },
+ {
+  "start": 334.32,
+  "duration": 5.4,
+  "text": "market. That sounds like an incredible"
+ },
+ {
+  "start": 336.68,
+  "duration": 5.32,
+  "text": "position to be in. OpenAI hit somewhere"
+ },
+ {
+  "start": 339.72,
+  "duration": 4.84,
+  "text": "around 20 to 25 billion dollars in"
+ },
+ {
+  "start": 342.0,
+  "duration": 5.52,
+  "text": "annualized revenue by early 2026."
+ },
+ {
+  "start": 344.56,
+  "duration": 6.08,
+  "text": "Anthropic is at approximately 30 billion"
+ },
+ {
+  "start": 347.52,
+  "duration": 6.24,
+  "text": "in annualized revenue as of April 2026,"
+ },
+ {
+  "start": 350.64,
+  "duration": 7.28,
+  "text": "having grown 30x in 15 months from 1"
+ },
+ {
+  "start": 353.76,
+  "duration": 6.96,
+  "text": "billion ARR in January 2025. But, both"
+ },
+ {
+  "start": 357.92,
+  "duration": 4.56,
+  "text": "are still likely unprofitable. Training"
+ },
+ {
+  "start": 360.72,
+  "duration": 3.84,
+  "text": "a single frontier model now costs"
+ },
+ {
+  "start": 362.48,
+  "duration": 4.56,
+  "text": "somewhere between 1 and 10 billion"
+ },
+ {
+  "start": 364.56,
+  "duration": 4.56,
+  "text": "dollars depending on scale and compute"
+ },
+ {
+  "start": 367.04,
+  "duration": 4.32,
+  "text": "efficiency. And that's just the training"
+ },
+ {
+  "start": 369.12,
+  "duration": 4.28,
+  "text": "run. Then you have inference costs,"
+ },
+ {
+  "start": 371.36,
+  "duration": 4.44,
+  "text": "which is declining but still material"
+ },
+ {
+  "start": 373.4,
+  "duration": 4.4,
+  "text": "when you're serving millions of requests"
+ },
+ {
+  "start": 375.8,
+  "duration": 3.76,
+  "text": "per day. Then you have the research"
+ },
+ {
+  "start": 377.8,
+  "duration": 4.24,
+  "text": "teams, the safety infrastructure, the"
+ },
+ {
+  "start": 379.56,
+  "duration": 4.4,
+  "text": "enterprise sales teams. The unit"
+ },
+ {
+  "start": 382.04,
+  "duration": 3.879,
+  "text": "economics of foundational models are"
+ },
+ {
+  "start": 383.96,
+  "duration": 4.36,
+  "text": "still being figured out. What's"
+ },
+ {
+  "start": 385.919,
+  "duration": 5.481,
+  "text": "happening is that model capability is"
+ },
+ {
+  "start": 388.32,
+  "duration": 5.599,
+  "text": "converging. As of mid-2025, something"
+ },
+ {
+  "start": 391.4,
+  "duration": 6.56,
+  "text": "like 30 or more models have crossed what"
+ },
+ {
+  "start": 393.919,
+  "duration": 7.321,
+  "text": "researchers call GPT-4 class capability."
+ },
+ {
+  "start": 397.96,
+  "duration": 5.12,
+  "text": "GPT-4 was a landmark 18 months ago. Now"
+ },
+ {
+  "start": 401.24,
+  "duration": 4.72,
+  "text": "it's a threshold that dozens of models"
+ },
+ {
+  "start": 403.08,
+  "duration": 5.64,
+  "text": "have crossed. Open source models, Meta's"
+ },
+ {
+  "start": 405.96,
+  "duration": 5.68,
+  "text": "Llama, and various others are making"
+ },
+ {
+  "start": 408.72,
+  "duration": 5.88,
+  "text": "that capability freely available. So,"
+ },
+ {
+  "start": 411.64,
+  "duration": 5.279,
+  "text": "the pricing pressure here is undeniable."
+ },
+ {
+  "start": 414.6,
+  "duration": 5.2,
+  "text": "API prices for frontier class models"
+ },
+ {
+  "start": 416.919,
+  "duration": 5.201,
+  "text": "have dropped by something like 90% in"
+ },
+ {
+  "start": 419.8,
+  "duration": 4.84,
+  "text": "recent years. The per token cost of"
+ },
+ {
+  "start": 422.12,
+  "duration": 5.32,
+  "text": "intelligence is falling towards a"
+ },
+ {
+  "start": 424.64,
+  "duration": 4.72,
+  "text": "marginal cost. The counter argument is"
+ },
+ {
+  "start": 427.44,
+  "duration": 3.96,
+  "text": "that the best models will still command"
+ },
+ {
+  "start": 429.36,
+  "duration": 4.2,
+  "text": "premium prices. Enterprise customers"
+ },
+ {
+  "start": 431.4,
+  "duration": 3.88,
+  "text": "will pay for the smartest system."
+ },
+ {
+  "start": 433.56,
+  "duration": 3.359,
+  "text": "There's truth to that for sure."
+ },
+ {
+  "start": 435.28,
+  "duration": 3.92,
+  "text": "Anthropic's average revenue per"
+ },
+ {
+  "start": 436.919,
+  "duration": 4.121,
+  "text": "enterprise customer is higher than"
+ },
+ {
+  "start": 439.2,
+  "duration": 4.04,
+  "text": "almost everyone, and enterprise"
+ },
+ {
+  "start": 441.04,
+  "duration": 4.44,
+  "text": "contracts have been stickier than"
+ },
+ {
+  "start": 443.24,
+  "duration": 4.12,
+  "text": "expected. The trajectory is still clear"
+ },
+ {
+  "start": 445.48,
+  "duration": 3.56,
+  "text": "enough that even the companies building"
+ },
+ {
+  "start": 447.36,
+  "duration": 3.64,
+  "text": "these models are worried about it."
+ },
+ {
+  "start": 449.04,
+  "duration": 4.2,
+  "text": "They're pivoting towards agents, towards"
+ },
+ {
+  "start": 451.0,
+  "duration": 4.32,
+  "text": "enterprise integration, towards the"
+ },
+ {
+  "start": 453.24,
+  "duration": 4.32,
+  "text": "layer above. And that pivot from model"
+ },
+ {
+  "start": 455.32,
+  "duration": 3.96,
+  "text": "to orchestration is where this stops"
+ },
+ {
+  "start": 457.56,
+  "duration": 4.24,
+  "text": "being a story about AI companies and"
+ },
+ {
+  "start": 459.28,
+  "duration": 5.4,
+  "text": "starts being a story about who controls"
+ },
+ {
+  "start": 461.8,
+  "duration": 4.64,
+  "text": "the actual workflow. So, model"
+ },
+ {
+  "start": 464.68,
+  "duration": 4.36,
+  "text": "orchestration. The term sounds"
+ },
+ {
+  "start": 466.44,
+  "duration": 4.56,
+  "text": "technical, but what it means is the"
+ },
+ {
+  "start": 469.04,
+  "duration": 5.04,
+  "text": "software that connects the model to the"
+ },
+ {
+  "start": 471.0,
+  "duration": 5.48,
+  "text": "task. A foundational model on its own"
+ },
+ {
+  "start": 474.08,
+  "duration": 5.12,
+  "text": "answers a question. It doesn't file a"
+ },
+ {
+  "start": 476.48,
+  "duration": 5.36,
+  "text": "contract. It doesn't analyze a database"
+ },
+ {
+  "start": 479.2,
+  "duration": 5.56,
+  "text": "and execute a trade. It doesn't plan a"
+ },
+ {
+  "start": 481.84,
+  "duration": 4.48,
+  "text": "supply chain. For AI to do those things,"
+ },
+ {
+  "start": 484.76,
+  "duration": 4.24,
+  "text": "you need something that takes the"
+ },
+ {
+  "start": 486.32,
+  "duration": 5.72,
+  "text": "model's output, connects it to external"
+ },
+ {
+  "start": 489.0,
+  "duration": 5.52,
+  "text": "tools, manages multi-step reasoning,"
+ },
+ {
+  "start": 492.04,
+  "duration": 5.16,
+  "text": "handles failure, and produces an actual"
+ },
+ {
+  "start": 494.52,
+  "duration": 4.92,
+  "text": "result. That's orchestration, and why"
+ },
+ {
+  "start": 497.2,
+  "duration": 4.76,
+  "text": "does it matter so much? Orchestration"
+ },
+ {
+  "start": 499.44,
+  "duration": 4.479,
+  "text": "isn't itemized in most enterprise AI"
+ },
+ {
+  "start": 501.96,
+  "duration": 3.92,
+  "text": "budgets. Companies know they're paying"
+ },
+ {
+  "start": 503.919,
+  "duration": 4.601,
+  "text": "for compute. They know they're paying"
+ },
+ {
+  "start": 505.88,
+  "duration": 4.76,
+  "text": "for model API access. They don't yet"
+ },
+ {
+  "start": 508.52,
+  "duration": 4.48,
+  "text": "have a line item for the software that"
+ },
+ {
+  "start": 510.64,
+  "duration": 4.279,
+  "text": "makes those things do actual work."
+ },
+ {
+  "start": 513.0,
+  "duration": 4.12,
+  "text": "That's an advantage for whoever claims"
+ },
+ {
+  "start": 514.919,
+  "duration": 3.961,
+  "text": "the category first. Once a company's"
+ },
+ {
+  "start": 517.12,
+  "duration": 4.24,
+  "text": "workflows are built on your"
+ },
+ {
+  "start": 518.88,
+  "duration": 4.4,
+  "text": "orchestration layer, the switching costs"
+ },
+ {
+  "start": 521.36,
+  "duration": 4.32,
+  "text": "are enormous. Palantir has been"
+ },
+ {
+  "start": 523.28,
+  "duration": 4.8,
+  "text": "positioning for this more deliberately"
+ },
+ {
+  "start": 525.68,
+  "duration": 5.0,
+  "text": "than any other company in this space."
+ },
+ {
+  "start": 528.08,
+  "duration": 4.64,
+  "text": "Their AIP, artificial intelligence"
+ },
+ {
+  "start": 530.68,
+  "duration": 4.08,
+  "text": "platform, is an orchestration layer"
+ },
+ {
+  "start": 532.72,
+  "duration": 4.32,
+  "text": "built on top of what they call an"
+ },
+ {
+  "start": 534.76,
+  "duration": 4.84,
+  "text": "ontology, which basically means a"
+ },
+ {
+  "start": 537.04,
+  "duration": 5.04,
+  "text": "structured map of how a company's data"
+ },
+ {
+  "start": 539.6,
+  "duration": 4.4,
+  "text": "and processes relate to each other. When"
+ },
+ {
+  "start": 542.08,
+  "duration": 4.88,
+  "text": "you connect a foundational model to a"
+ },
+ {
+  "start": 544.0,
+  "duration": 5.72,
+  "text": "Palantir ontology, the model knows what"
+ },
+ {
+  "start": 546.96,
+  "duration": 4.2,
+  "text": "the company supply chain looks like, who"
+ },
+ {
+  "start": 549.72,
+  "duration": 2.92,
+  "text": "the counter parties are, what the"
+ },
+ {
+  "start": 551.16,
+  "duration": 4.2,
+  "text": "compliance rules are, what"
+ },
+ {
+  "start": 552.64,
+  "duration": 4.72,
+  "text": "decision-making authority exists at each"
+ },
+ {
+  "start": 555.36,
+  "duration": 5.4,
+  "text": "level. That's why Palantir's US"
+ },
+ {
+  "start": 557.36,
+  "duration": 5.76,
+  "text": "commercial revenue is growing at 133%"
+ },
+ {
+  "start": 560.76,
+  "duration": 5.88,
+  "text": "year over year, with US commercial"
+ },
+ {
+  "start": 563.12,
+  "duration": 6.719,
+  "text": "guidance raised to in excess of 3.2"
+ },
+ {
+  "start": 566.64,
+  "duration": 7.199,
+  "text": "billion for fiscal 2026, representing"
+ },
+ {
+  "start": 569.839,
+  "duration": 5.641,
+  "text": "120% plus growth. The AI boom is finding"
+ },
+ {
+  "start": 573.839,
+  "duration": 4.281,
+  "text": "them because enterprises need more"
+ },
+ {
+  "start": 575.48,
+  "duration": 5.28,
+  "text": "orchestration more than they need raw"
+ },
+ {
+  "start": 578.12,
+  "duration": 4.56,
+  "text": "model access. Microsoft is fighting for"
+ },
+ {
+  "start": 580.76,
+  "duration": 3.96,
+  "text": "the same territory from a different"
+ },
+ {
+  "start": 582.68,
+  "duration": 3.96,
+  "text": "angle. Microsoft's advantage is"
+ },
+ {
+  "start": 584.72,
+  "duration": 5.4,
+  "text": "distribution. If you're already running"
+ },
+ {
+  "start": 586.64,
+  "duration": 5.96,
+  "text": "on Azure and paying for Microsoft 365,"
+ },
+ {
+  "start": 590.12,
+  "duration": 4.88,
+  "text": "Copilot Studio, which lets enterprises"
+ },
+ {
+  "start": 592.6,
+  "duration": 4.4,
+  "text": "build their own agent workflows, is the"
+ },
+ {
+  "start": 595.0,
+  "duration": 3.76,
+  "text": "path of least resistance for AI"
+ },
+ {
+  "start": 597.0,
+  "duration": 3.56,
+  "text": "integration. They're embedding"
+ },
+ {
+  "start": 598.76,
+  "duration": 4.08,
+  "text": "orchestration into software that"
+ },
+ {
+  "start": 600.56,
+  "duration": 5.44,
+  "text": "enterprises already depend on. The"
+ },
+ {
+  "start": 602.84,
+  "duration": 6.92,
+  "text": "open-source side is building here, too."
+ },
+ {
+  "start": 606.0,
+  "duration": 6.24,
+  "text": "LangChain has over 200,000 GitHub stars,"
+ },
+ {
+  "start": 609.76,
+  "duration": 4.92,
+  "text": "and frameworks like LangGraph and Crew"
+ },
+ {
+  "start": 612.24,
+  "duration": 4.2,
+  "text": "AI are serious tools, but they're"
+ },
+ {
+  "start": 614.68,
+  "duration": 3.84,
+  "text": "probably still a little way away from"
+ },
+ {
+  "start": 616.44,
+  "duration": 4.48,
+  "text": "being production ready at enterprise"
+ },
+ {
+  "start": 618.52,
+  "duration": 3.92,
+  "text": "scale without significant engineering"
+ },
+ {
+  "start": 620.92,
+  "duration": 4.32,
+  "text": "overhead. Palantir's government"
+ },
+ {
+  "start": 622.44,
+  "duration": 4.4,
+  "text": "contracts, which are deeply entrenched,"
+ },
+ {
+  "start": 625.24,
+  "duration": 3.48,
+  "text": "exist because once you've built your"
+ },
+ {
+  "start": 626.84,
+  "duration": 3.88,
+  "text": "decision-making processes on top of"
+ },
+ {
+  "start": 628.72,
+  "duration": 3.64,
+  "text": "their system, you rebuild your"
+ },
+ {
+  "start": 630.72,
+  "duration": 3.6,
+  "text": "operational infrastructure. The"
+ },
+ {
+  "start": 632.36,
+  "duration": 5.2,
+  "text": "enterprise commercial version of that"
+ },
+ {
+  "start": 634.32,
+  "duration": 4.8,
+  "text": "dynamic is now playing out with AIP."
+ },
+ {
+  "start": 637.56,
+  "duration": 3.56,
+  "text": "What I want to get into next is why"
+ },
+ {
+  "start": 639.12,
+  "duration": 4.12,
+  "text": "physical deployment is where the"
+ },
+ {
+  "start": 641.12,
+  "duration": 5.08,
+  "text": "economics of this whole stack change"
+ },
+ {
+  "start": 643.24,
+  "duration": 5.12,
+  "text": "entirely, and why that matters so much."
+ },
+ {
+  "start": 646.2,
+  "duration": 4.72,
+  "text": "But first, if you're finding this"
+ },
+ {
+  "start": 648.36,
+  "duration": 4.56,
+  "text": "useful, I want to raise something. The"
+ },
+ {
+  "start": 650.92,
+  "duration": 4.36,
+  "text": "reason this kind of analysis is hard to"
+ },
+ {
+  "start": 652.92,
+  "duration": 4.52,
+  "text": "do on your own is that the AI industry"
+ },
+ {
+  "start": 655.28,
+  "duration": 4.76,
+  "text": "spans a genuinely large number of"
+ },
+ {
+  "start": 657.44,
+  "duration": 5.16,
+  "text": "layers, and most coverage collapses them"
+ },
+ {
+  "start": 660.04,
+  "duration": 5.0,
+  "text": "into one story. I built a course called"
+ },
+ {
+  "start": 662.6,
+  "duration": 4.64,
+  "text": "the AI landscape, a clear guide to the"
+ },
+ {
+  "start": 665.04,
+  "duration": 4.32,
+  "text": "key players, specifically to give people"
+ },
+ {
+  "start": 667.24,
+  "duration": 3.72,
+  "text": "a structured map of how the whole thing"
+ },
+ {
+  "start": 669.36,
+  "duration": 4.08,
+  "text": "fits together. From chips to"
+ },
+ {
+  "start": 670.96,
+  "duration": 4.84,
+  "text": "semiconductors to supply chains, cloud"
+ },
+ {
+  "start": 673.44,
+  "duration": 4.12,
+  "text": "infrastructure, frontier models, the"
+ },
+ {
+  "start": 675.8,
+  "duration": 3.76,
+  "text": "software layers, and the applications"
+ },
+ {
+  "start": 677.56,
+  "duration": 3.72,
+  "text": "being built on top. If you've been"
+ },
+ {
+  "start": 679.56,
+  "duration": 3.76,
+  "text": "following the AI space and want to"
+ },
+ {
+  "start": 681.28,
+  "duration": 4.28,
+  "text": "actually understand how it connects"
+ },
+ {
+  "start": 683.32,
+  "duration": 4.32,
+  "text": "rather than just tracking headlines, the"
+ },
+ {
+  "start": 685.56,
+  "duration": 4.88,
+  "text": "link to the course is in the description"
+ },
+ {
+  "start": 687.64,
+  "duration": 4.28,
+  "text": "below. Right, the physical layer."
+ },
+ {
+  "start": 690.44,
+  "duration": 3.84,
+  "text": "Physical deployment is where the"
+ },
+ {
+  "start": 691.92,
+  "duration": 4.92,
+  "text": "economics change entirely. Everything"
+ },
+ {
+  "start": 694.28,
+  "duration": 5.12,
+  "text": "covered so far, chips, models,"
+ },
+ {
+  "start": 696.84,
+  "duration": 5.56,
+  "text": "orchestration, lives in software."
+ },
+ {
+  "start": 699.4,
+  "duration": 5.96,
+  "text": "Revenue is measured in API calls,"
+ },
+ {
+  "start": 702.4,
+  "duration": 5.84,
+  "text": "license fees, and seat counts. High"
+ },
+ {
+  "start": 705.36,
+  "duration": 5.12,
+  "text": "margin at scale, low marginal cost per"
+ },
+ {
+  "start": 708.24,
+  "duration": 4.56,
+  "text": "unit, and massive upfront capital"
+ },
+ {
+  "start": 710.48,
+  "duration": 5.24,
+  "text": "requirements. Physical AI deployment"
+ },
+ {
+  "start": 712.8,
+  "duration": 4.8,
+  "text": "breaks that model. When AI runs a robot,"
+ },
+ {
+  "start": 715.72,
+  "duration": 4.2,
+  "text": "the revenue model is different. You're"
+ },
+ {
+  "start": 717.6,
+  "duration": 5.36,
+  "text": "selling a physical unit that performs a"
+ },
+ {
+  "start": 719.92,
+  "duration": 5.52,
+  "text": "labor, generates data, and either holds"
+ },
+ {
+  "start": 722.96,
+  "duration": 5.2,
+  "text": "or loses value like any other capital"
+ },
+ {
+  "start": 725.44,
+  "duration": 5.76,
+  "text": "asset. Tesla is the clearest case study."
+ },
+ {
+  "start": 728.16,
+  "duration": 5.08,
+  "text": "Optimus, the humanoid robot, has dozens"
+ },
+ {
+  "start": 731.2,
+  "duration": 4.16,
+  "text": "to low hundreds of units in internal"
+ },
+ {
+  "start": 733.24,
+  "duration": 5.56,
+  "text": "testing across their factories as of"
+ },
+ {
+  "start": 735.36,
+  "duration": 6.36,
+  "text": "early 2026, but CEO Elon Musk admitted"
+ },
+ {
+  "start": 738.8,
+  "duration": 5.44,
+  "text": "in January 2026 that zero robots were"
+ },
+ {
+  "start": 741.72,
+  "duration": 4.44,
+  "text": "yet doing completely useful work like"
+ },
+ {
+  "start": 744.24,
+  "duration": 4.4,
+  "text": "actively building cars. On the other"
+ },
+ {
+  "start": 746.16,
+  "duration": 5.0,
+  "text": "hand, the production scale they're"
+ },
+ {
+  "start": 748.64,
+  "duration": 5.48,
+  "text": "targeting is staggering. 1 million units"
+ },
+ {
+  "start": 751.16,
+  "duration": 5.88,
+  "text": "per year on the Fremont factory lines,"
+ },
+ {
+  "start": 754.12,
+  "duration": 6.88,
+  "text": "10 million per year long-term out of"
+ },
+ {
+  "start": 757.04,
+  "duration": 6.04,
+  "text": "Giga Texas at a unit cost of 20 to 30"
+ },
+ {
+  "start": 761.0,
+  "duration": 4.96,
+  "text": "thousand dollars at scale. Compared to"
+ },
+ {
+  "start": 763.08,
+  "duration": 5.48,
+  "text": "human manufacturing worker costing 60"
+ },
+ {
+  "start": 765.96,
+  "duration": 5.2,
+  "text": "thousand dollars a year in wages alone,"
+ },
+ {
+  "start": 768.56,
+  "duration": 4.96,
+  "text": "so the realistic payback period for one"
+ },
+ {
+  "start": 771.16,
+  "duration": 4.6,
+  "text": "of these robots could easily be one to"
+ },
+ {
+  "start": 773.52,
+  "duration": 4.04,
+  "text": "two years, and that's being fairly"
+ },
+ {
+  "start": 775.76,
+  "duration": 4.68,
+  "text": "conservative. After that, you're just"
+ },
+ {
+  "start": 777.56,
+  "duration": 5.2,
+  "text": "paying for maintenance and energy costs,"
+ },
+ {
+  "start": 780.44,
+  "duration": 4.96,
+  "text": "no salary, no benefits, and no"
+ },
+ {
+  "start": 782.76,
+  "duration": 4.4,
+  "text": "insurance. And that maths is what makes"
+ },
+ {
+  "start": 785.4,
+  "duration": 4.36,
+  "text": "the physical layer categorically"
+ },
+ {
+  "start": 787.16,
+  "duration": 5.28,
+  "text": "different from everything else above it."
+ },
+ {
+  "start": 789.76,
+  "duration": 5.12,
+  "text": "Per unit revenue, the recurring service"
+ },
+ {
+  "start": 792.44,
+  "duration": 4.24,
+  "text": "revenue on top, training, maintenance,"
+ },
+ {
+  "start": 794.88,
+  "duration": 4.84,
+  "text": "software updates, running at something"
+ },
+ {
+  "start": 796.68,
+  "duration": 5.92,
+  "text": "like 20 to 30% of hardware costs"
+ },
+ {
+  "start": 799.72,
+  "duration": 5.08,
+  "text": "annually, Tesla's position here is built"
+ },
+ {
+  "start": 802.6,
+  "duration": 4.52,
+  "text": "on something most robotics companies"
+ },
+ {
+  "start": 804.8,
+  "duration": 4.68,
+  "text": "don't have. They've been training neural"
+ },
+ {
+  "start": 807.12,
+  "duration": 5.2,
+  "text": "networks on real-world driving data for"
+ },
+ {
+  "start": 809.48,
+  "duration": 6.24,
+  "text": "years. That's the foundation of FSD, the"
+ },
+ {
+  "start": 812.32,
+  "duration": 5.6,
+  "text": "full self-driving system. Optimus uses a"
+ },
+ {
+  "start": 815.72,
+  "duration": 4.44,
+  "text": "related approach. Neural networks"
+ },
+ {
+  "start": 817.92,
+  "duration": 4.68,
+  "text": "trained on human demonstrations, then"
+ },
+ {
+  "start": 820.16,
+  "duration": 4.08,
+  "text": "refined through reinforcement learning"
+ },
+ {
+  "start": 822.6,
+  "duration": 3.52,
+  "text": "in factory environments. The"
+ },
+ {
+  "start": 824.24,
+  "duration": 4.64,
+  "text": "manufacturing data feedback loop from"
+ },
+ {
+  "start": 826.12,
+  "duration": 5.64,
+  "text": "those thousand plus deployed units is"
+ },
+ {
+  "start": 828.88,
+  "duration": 5.36,
+  "text": "building a training data set that no lab"
+ },
+ {
+  "start": 831.76,
+  "duration": 4.12,
+  "text": "only robotics company can replicate."
+ },
+ {
+  "start": 834.24,
+  "duration": 3.84,
+  "text": "Physical deployment is also where"
+ },
+ {
+  "start": 835.88,
+  "duration": 4.64,
+  "text": "regulatory friction is highest and where"
+ },
+ {
+  "start": 838.08,
+  "duration": 5.04,
+  "text": "capital intensity is highest. You need"
+ },
+ {
+  "start": 840.52,
+  "duration": 4.56,
+  "text": "factories, you need logistics, you need"
+ },
+ {
+  "start": 843.12,
+  "duration": 3.84,
+  "text": "maintenance infrastructure, and those"
+ },
+ {
+  "start": 845.08,
+  "duration": 4.08,
+  "text": "are serious barriers to entry, and they"
+ },
+ {
+  "start": 846.96,
+  "duration": 4.44,
+  "text": "also are the reason that whoever gets"
+ },
+ {
+  "start": 849.16,
+  "duration": 4.6,
+  "text": "the scale first builds a position that's"
+ },
+ {
+  "start": 851.4,
+  "duration": 5.16,
+  "text": "hard to replicate because of the reality"
+ },
+ {
+  "start": 853.76,
+  "duration": 4.88,
+  "text": "of manufacturing, not just coding. So,"
+ },
+ {
+  "start": 856.56,
+  "duration": 4.24,
+  "text": "what does this add up to? The compute"
+ },
+ {
+  "start": 858.64,
+  "duration": 4.2,
+  "text": "layer captures the most dollars right"
+ },
+ {
+  "start": 860.8,
+  "duration": 4.12,
+  "text": "now. Something like 80% of AI"
+ },
+ {
+  "start": 862.84,
+  "duration": 4.36,
+  "text": "infrastructure spending flows to chips"
+ },
+ {
+  "start": 864.92,
+  "duration": 4.36,
+  "text": "and data center hardware. Nvidia's"
+ },
+ {
+  "start": 867.2,
+  "duration": 4.84,
+  "text": "margins are outsized. Foundational"
+ },
+ {
+  "start": 869.28,
+  "duration": 4.32,
+  "text": "models capture around 10 to 15% of"
+ },
+ {
+  "start": 872.04,
+  "duration": 3.0,
+  "text": "spending, but they're burning through"
+ },
+ {
+  "start": 873.6,
+  "duration": 4.4,
+  "text": "capital at a rate that makes the"
+ },
+ {
+  "start": 875.04,
+  "duration": 5.04,
+  "text": "long-term margin math look difficult."
+ },
+ {
+  "start": 878.0,
+  "duration": 4.48,
+  "text": "The per token price of intelligence is"
+ },
+ {
+  "start": 880.08,
+  "duration": 5.28,
+  "text": "collapsing. Orchestration barely shows"
+ },
+ {
+  "start": 882.48,
+  "duration": 5.92,
+  "text": "up as a line item yet. Call it two to"
+ },
+ {
+  "start": 885.36,
+  "duration": 5.2,
+  "text": "three percent of explicit AI budgets,"
+ },
+ {
+  "start": 888.4,
+  "duration": 4.56,
+  "text": "but that's changing fast. Palantir's"
+ },
+ {
+  "start": 890.56,
+  "duration": 4.16,
+  "text": "growth numbers aren't a coincidence."
+ },
+ {
+  "start": 892.96,
+  "duration": 4.6,
+  "text": "They're capturing value in a category"
+ },
+ {
+  "start": 894.72,
+  "duration": 5.0,
+  "text": "that enterprises haven't even named yet."
+ },
+ {
+  "start": 897.56,
+  "duration": 4.68,
+  "text": "Physical deployment is the earliest"
+ },
+ {
+  "start": 899.72,
+  "duration": 4.24,
+  "text": "stage, maybe three to five percent of AI"
+ },
+ {
+  "start": 902.24,
+  "duration": 3.44,
+  "text": "adjacent spending, but the unit"
+ },
+ {
+  "start": 903.96,
+  "duration": 3.4,
+  "text": "economics are categorically different"
+ },
+ {
+  "start": 905.68,
+  "duration": 4.24,
+  "text": "from the rest of the stack. You're"
+ },
+ {
+  "start": 907.36,
+  "duration": 5.0,
+  "text": "selling a robot that does a job. The"
+ },
+ {
+  "start": 909.92,
+  "duration": 5.12,
+  "text": "thesis that emerges from watching all"
+ },
+ {
+  "start": 912.36,
+  "duration": 4.8,
+  "text": "four layers simultaneously, money flows"
+ },
+ {
+  "start": 915.04,
+  "duration": 4.76,
+  "text": "into the compute layer, but it gets"
+ },
+ {
+  "start": 917.16,
+  "duration": 4.08,
+  "text": "earned and kept in the physical layer."
+ },
+ {
+  "start": 919.8,
+  "duration": 3.56,
+  "text": "The software layers in between are"
+ },
+ {
+  "start": 921.24,
+  "duration": 4.92,
+  "text": "important, but they're all pointing"
+ },
+ {
+  "start": 923.36,
+  "duration": 5.16,
+  "text": "towards the same destination. An AI that"
+ },
+ {
+  "start": 926.16,
+  "duration": 4.2,
+  "text": "does physical work in the world. That's"
+ },
+ {
+  "start": 928.52,
+  "duration": 4.24,
+  "text": "why the convergence happening between"
+ },
+ {
+  "start": 930.36,
+  "duration": 4.72,
+  "text": "Tesla's Optimus, their supercomputers,"
+ },
+ {
+  "start": 932.76,
+  "duration": 4.6,
+  "text": "and the X AI partnership with Grok and"
+ },
+ {
+  "start": 935.08,
+  "duration": 4.0,
+  "text": "Tesla's FSD neural network isn't"
+ },
+ {
+  "start": 937.36,
+  "duration": 4.04,
+  "text": "accidental. It's a company that"
+ },
+ {
+  "start": 939.08,
+  "duration": 4.36,
+  "text": "understood earlier than most that the"
+ },
+ {
+  "start": 941.4,
+  "duration": 4.96,
+  "text": "full value chain has to be controlled"
+ },
+ {
+  "start": 943.44,
+  "duration": 5.24,
+  "text": "vertically to extract maximum value at"
+ },
+ {
+  "start": 946.36,
+  "duration": 5.08,
+  "text": "the physical layer. The convergence of"
+ },
+ {
+  "start": 948.68,
+  "duration": 6.8,
+  "text": "AI tends to compress all four layers"
+ },
+ {
+  "start": 951.44,
+  "duration": 6.84,
+  "text": "into one narrative. Nvidia is AI, OpenAI"
+ },
+ {
+  "start": 955.48,
+  "duration": 4.76,
+  "text": "is AI, chips, and chatbots. But each"
+ },
+ {
+  "start": 958.28,
+  "duration": 3.72,
+  "text": "layer has different economics, different"
+ },
+ {
+  "start": 960.24,
+  "duration": 4.6,
+  "text": "competitive dynamics, different"
+ },
+ {
+  "start": 962.0,
+  "duration": 4.84,
+  "text": "timelines to value capture. Compress"
+ },
+ {
+  "start": 964.84,
+  "duration": 4.4,
+  "text": "them into one story and you lose the"
+ },
+ {
+  "start": 966.84,
+  "duration": 4.48,
+  "text": "actual shape of where the money ends up."
+ },
+ {
+  "start": 969.24,
+  "duration": 4.2,
+  "text": "That's where the trillions are going,"
+ },
+ {
+  "start": 971.32,
+  "duration": 4.88,
+  "text": "not evenly, but in a direction that a"
+ },
+ {
+  "start": 973.44,
+  "duration": 4.4,
+  "text": "four-layer map makes a lot easier to"
+ },
+ {
+  "start": 976.2,
+  "duration": 3.6,
+  "text": "read. I'm going to keep making videos"
+ },
+ {
+  "start": 977.84,
+  "duration": 4.0,
+  "text": "that try to give that structural view of"
+ },
+ {
+  "start": 979.8,
+  "duration": 4.96,
+  "text": "the AI industry, the layers most"
+ },
+ {
+  "start": 981.84,
+  "duration": 4.64,
+  "text": "coverage skips over. Now, most of you"
+ },
+ {
+  "start": 984.76,
+  "duration": 3.72,
+  "text": "aren't subscribed, which means YouTube"
+ },
+ {
+  "start": 986.48,
+  "duration": 3.72,
+  "text": "probably won't show you the next video."
+ },
+ {
+  "start": 988.48,
+  "duration": 4.08,
+  "text": "If this kind of analysis is useful to"
+ },
+ {
+  "start": 990.2,
+  "duration": 4.12,
+  "text": "you, subscribing is a straightforward"
+ },
+ {
+  "start": 992.56,
+  "duration": 3.92,
+  "text": "way to make sure you actually see the"
+ },
+ {
+  "start": 994.32,
+  "duration": 4.6,
+  "text": "next video and support the channel."
+ },
+ {
+  "start": 996.48,
+  "duration": 2.44,
+  "text": "Cheers."
+ }
+]

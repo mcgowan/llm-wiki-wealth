@@ -1,0 +1,2167 @@
+[
+ {
+  "start": 0.0,
+  "duration": 6.24,
+  "text": "So, the Anthropic CEO, Dario Modi, just"
+ },
+ {
+  "start": 4.0,
+  "duration": 4.52,
+  "text": "said something crazy. He says his"
+ },
+ {
+  "start": 6.24,
+  "duration": 5.12,
+  "text": "engineers haven't written any code in"
+ },
+ {
+  "start": 8.52,
+  "duration": 4.28,
+  "text": "two months. Claude does all of it. So,"
+ },
+ {
+  "start": 11.36,
+  "duration": 4.32,
+  "text": "we're going to break down what that"
+ },
+ {
+  "start": 12.8,
+  "duration": 5.4,
+  "text": "means for every industry. Then, in clip"
+ },
+ {
+  "start": 15.68,
+  "duration": 4.8,
+  "text": "two, Tom Lee explains why he thinks"
+ },
+ {
+  "start": 18.2,
+  "duration": 4.52,
+  "text": "Greenland anxiety was actually your"
+ },
+ {
+  "start": 20.48,
+  "duration": 4.48,
+  "text": "buying opportunity, and I want to dig in"
+ },
+ {
+  "start": 22.72,
+  "duration": 4.2,
+  "text": "as to whether that logic holds up. And"
+ },
+ {
+  "start": 24.96,
+  "duration": 4.72,
+  "text": "at the end, I've got a bonus clip where"
+ },
+ {
+  "start": 26.92,
+  "duration": 4.0,
+  "text": "Dario tells us what he thinks about AI"
+ },
+ {
+  "start": 29.68,
+  "duration": 3.44,
+  "text": "and I know it's not being a bubble."
+ },
+ {
+  "start": 30.92,
+  "duration": 4.36,
+  "text": "Check this out. Can we start with a kind"
+ },
+ {
+  "start": 33.12,
+  "duration": 3.28,
+  "text": "of rough status of how the industry is"
+ },
+ {
+  "start": 35.28,
+  "duration": 3.0,
+  "text": "going?"
+ },
+ {
+  "start": 36.4,
+  "duration": 4.68,
+  "text": "You and your rivals, how close are we"
+ },
+ {
+  "start": 38.28,
+  "duration": 4.88,
+  "text": "now to artificial general intelligence?"
+ },
+ {
+  "start": 41.08,
+  "duration": 4.24,
+  "text": "So, set the stage for us first, and then"
+ },
+ {
+  "start": 43.16,
+  "duration": 4.04,
+  "text": "we can talk about the morality of it"
+ },
+ {
+  "start": 45.32,
+  "duration": 3.88,
+  "text": "all. Yeah, yeah, thanks for thanks for"
+ },
+ {
+  "start": 47.2,
+  "duration": 4.04,
+  "text": "having me. I mean, you know, I've I've"
+ },
+ {
+  "start": 49.2,
+  "duration": 4.32,
+  "text": "never liked the artificial general"
+ },
+ {
+  "start": 51.24,
+  "duration": 4.4,
+  "text": "intelligence or superintelligence, not"
+ },
+ {
+  "start": 53.52,
+  "duration": 3.72,
+  "text": "because I I I I don't think AI is very"
+ },
+ {
+  "start": 55.64,
+  "duration": 3.32,
+  "text": "powerful, right? I'm not I'm I'm not a"
+ },
+ {
+  "start": 57.24,
+  "duration": 3.12,
+  "text": "skeptic. I'm actually extreme in terms"
+ },
+ {
+  "start": 58.96,
+  "duration": 3.08,
+  "text": "of my views of how powerful the"
+ },
+ {
+  "start": 60.36,
+  "duration": 3.52,
+  "text": "technology is going to be. But, it's the"
+ },
+ {
+  "start": 62.04,
+  "duration": 4.24,
+  "text": "wrong model for thinking about it, that"
+ },
+ {
+  "start": 63.88,
+  "duration": 4.36,
+  "text": "there will be some one point where we"
+ },
+ {
+  "start": 66.28,
+  "duration": 4.12,
+  "text": "build something completely different."
+ },
+ {
+  "start": 68.24,
+  "duration": 4.84,
+  "text": "What we see here actually, what we've"
+ },
+ {
+  "start": 70.4,
+  "duration": 4.88,
+  "text": "seen for the last 10 years, maybe even"
+ },
+ {
+  "start": 73.08,
+  "duration": 3.72,
+  "text": "15, and and, you know, me and"
+ },
+ {
+  "start": 75.28,
+  "duration": 4.0,
+  "text": "Anthropic's co-founders were among the"
+ },
+ {
+  "start": 76.8,
+  "duration": 5.76,
+  "text": "first to document it, is this very"
+ },
+ {
+  "start": 79.28,
+  "duration": 5.8,
+  "text": "smooth exponential exponential process."
+ },
+ {
+  "start": 82.56,
+  "duration": 4.76,
+  "text": "Just like in the '90s, you saw Moore's"
+ },
+ {
+  "start": 85.08,
+  "duration": 4.32,
+  "text": "law, that, you know, the the the amount"
+ },
+ {
+  "start": 87.32,
+  "duration": 4.2,
+  "text": "of computing power would double every 12"
+ },
+ {
+  "start": 89.4,
+  "duration": 4.88,
+  "text": "months or every 18 months. We have a"
+ },
+ {
+  "start": 91.52,
+  "duration": 4.72,
+  "text": "Moore's law-like law, except it's for"
+ },
+ {
+  "start": 94.28,
+  "duration": 4.32,
+  "text": "intelligence itself, for for the"
+ },
+ {
+  "start": 96.24,
+  "duration": 5.36,
+  "text": "cognitive ability of the model across"
+ },
+ {
+  "start": 98.6,
+  "duration": 5.2,
+  "text": "many tasks. And so, what we are seeing"
+ },
+ {
+  "start": 101.6,
+  "duration": 3.16,
+  "text": "is that that cognitive ability is, you"
+ },
+ {
+  "start": 103.8,
+  "duration": 2.36,
+  "text": "know,"
+ },
+ {
+  "start": 104.76,
+  "duration": 4.04,
+  "text": "depending on how you measure it,"
+ },
+ {
+  "start": 106.16,
+  "duration": 4.68,
+  "text": "doubling every, you know, 4 to 4 to 12"
+ },
+ {
+  "start": 108.8,
+  "duration": 3.68,
+  "text": "months. Uh and and so, you know, we're"
+ },
+ {
+  "start": 110.84,
+  "duration": 3.92,
+  "text": "just climbing the ladder of cognitive"
+ },
+ {
+  "start": 112.48,
+  "duration": 3.96,
+  "text": "ability, and where we are now is, you"
+ },
+ {
+  "start": 114.76,
+  "duration": 4.16,
+  "text": "know, to take coding as one example"
+ },
+ {
+  "start": 116.44,
+  "duration": 5.48,
+  "text": "that's been exploding really fast over"
+ },
+ {
+  "start": 118.92,
+  "duration": 5.76,
+  "text": "the last year or two. I have engineers,"
+ },
+ {
+  "start": 121.92,
+  "duration": 4.8,
+  "text": "in fact, the the team that leads one of"
+ },
+ {
+  "start": 124.68,
+  "duration": 3.719,
+  "text": "our lead products, Claude Code, which is"
+ },
+ {
+  "start": 126.72,
+  "duration": 3.2,
+  "text": "the way you use our models for for"
+ },
+ {
+  "start": 128.399,
+  "duration": 5.041,
+  "text": "coding, um"
+ },
+ {
+  "start": 129.92,
+  "duration": 6.6,
+  "text": "uh he says he hasn't written any code in"
+ },
+ {
+  "start": 133.44,
+  "duration": 5.04,
+  "text": "the last two months. Uh he's it's all"
+ },
+ {
+  "start": 136.52,
+  "duration": 4.12,
+  "text": "Claude. He's he's edited he's looked at"
+ },
+ {
+  "start": 138.48,
+  "duration": 3.96,
+  "text": "it, but it's all been written by Claude."
+ },
+ {
+  "start": 140.64,
+  "duration": 3.68,
+  "text": "Indeed, we recently released this thing"
+ },
+ {
+  "start": 142.44,
+  "duration": 4.4,
+  "text": "called Co-work, which was bringing"
+ },
+ {
+  "start": 144.32,
+  "duration": 5.4,
+  "text": "Claude Code to, um"
+ },
+ {
+  "start": 146.84,
+  "duration": 4.96,
+  "text": "you know, non-coding tasks. It it really"
+ },
+ {
+  "start": 149.72,
+  "duration": 4.2,
+  "text": "seems to have taken off. We wrote it in"
+ },
+ {
+  "start": 151.8,
+  "duration": 4.0,
+  "text": "like a week and a half almost entirely"
+ },
+ {
+  "start": 153.92,
+  "duration": 3.72,
+  "text": "with Claude Code. So, I think we're"
+ },
+ {
+  "start": 155.8,
+  "duration": 4.04,
+  "text": "entering the world where, you know, the"
+ },
+ {
+  "start": 157.64,
+  "duration": 4.56,
+  "text": "the junior-level software engineers,"
+ },
+ {
+  "start": 159.84,
+  "duration": 4.24,
+  "text": "maybe many of the tasks of the more"
+ },
+ {
+  "start": 162.2,
+  "duration": 4.24,
+  "text": "senior-level software engineers are are"
+ },
+ {
+  "start": 164.08,
+  "duration": 4.76,
+  "text": "starting to be done, you know, most of"
+ },
+ {
+  "start": 166.44,
+  "duration": 4.12,
+  "text": "the way by by AI systems. Now, that's"
+ },
+ {
+  "start": 168.84,
+  "duration": 4.16,
+  "text": "going to go further. It can be more end"
+ },
+ {
+  "start": 170.56,
+  "duration": 4.76,
+  "text": "to end. The projects can be more. But, I"
+ },
+ {
+  "start": 173.0,
+  "duration": 4.28,
+  "text": "think we're going to be surprised at how"
+ },
+ {
+  "start": 175.32,
+  "duration": 4.28,
+  "text": "the exponential turns upward, right? The"
+ },
+ {
+  "start": 177.28,
+  "duration": 3.72,
+  "text": "whole The whole thing about exponentials"
+ },
+ {
+  "start": 179.6,
+  "duration": 3.48,
+  "text": "is, you know, it it looks like it's"
+ },
+ {
+  "start": 181.0,
+  "duration": 4.2,
+  "text": "going very, very slowly, it speeds up a"
+ },
+ {
+  "start": 183.08,
+  "duration": 4.36,
+  "text": "little bit, and then it just zooms past"
+ },
+ {
+  "start": 185.2,
+  "duration": 3.92,
+  "text": "you. And I I I think we're I think we're"
+ },
+ {
+  "start": 187.44,
+  "duration": 3.6,
+  "text": "on the precipice. I think we're a year"
+ },
+ {
+  "start": 189.12,
+  "duration": 2.12,
+  "text": "or two away from it really zooming past"
+ },
+ {
+  "start": 191.04,
+  "duration": 1.72,
+  "text": "us."
+ },
+ {
+  "start": 191.24,
+  "duration": 4.76,
+  "text": ">> Sounds very like going bankrupt. But,"
+ },
+ {
+  "start": 192.76,
+  "duration": 4.56,
+  "text": "the when when this happens, you in terms"
+ },
+ {
+  "start": 196.0,
+  "duration": 3.04,
+  "text": "of the kind of running order, there's"
+ },
+ {
+  "start": 197.32,
+  "duration": 3.88,
+  "text": "yourself, there's Gemini, there's"
+ },
+ {
+  "start": 199.04,
+  "duration": 3.92,
+  "text": "OpenAI. Where Where do you put Are you"
+ },
+ {
+  "start": 201.2,
+  "duration": 3.4,
+  "text": "all together at the moment, roughly?"
+ },
+ {
+  "start": 202.96,
+  "duration": 2.56,
+  "text": "Yeah, I mean You've got a lot of hype"
+ },
+ {
+  "start": 204.6,
+  "duration": 4.08,
+  "text": "for almost a year."
+ },
+ {
+  "start": 205.52,
+  "duration": 4.48,
+  "text": ">> I think as the field has developed,"
+ },
+ {
+  "start": 208.68,
+  "duration": 3.12,
+  "text": "um you know,"
+ },
+ {
+  "start": 210.0,
+  "duration": 3.24,
+  "text": "I think it's no longer appropriate to"
+ },
+ {
+  "start": 211.8,
+  "duration": 3.52,
+  "text": "think of it as like, you know, like a"
+ },
+ {
+  "start": 213.24,
+  "duration": 3.84,
+  "text": "scalar, you know, like runners in a race"
+ },
+ {
+  "start": 215.32,
+  "duration": 3.92,
+  "text": "who are at one position. The players"
+ },
+ {
+  "start": 217.08,
+  "duration": 4.32,
+  "text": "have gone in different directions. So,"
+ },
+ {
+  "start": 219.24,
+  "duration": 5.04,
+  "text": "some of the other players have gone in a"
+ },
+ {
+  "start": 221.4,
+  "duration": 4.88,
+  "text": "very consumer-oriented direction. And"
+ },
+ {
+  "start": 224.28,
+  "duration": 4.4,
+  "text": "that leads you to make your models, you"
+ },
+ {
+  "start": 226.28,
+  "duration": 4.44,
+  "text": "know, superhumanly engaging or"
+ },
+ {
+  "start": 228.68,
+  "duration": 4.68,
+  "text": "superhumanly good at recommending"
+ },
+ {
+  "start": 230.72,
+  "duration": 3.72,
+  "text": "shopping or ads or various things like"
+ },
+ {
+  "start": 233.36,
+  "duration": 3.16,
+  "text": "that."
+ },
+ {
+  "start": 234.44,
+  "duration": 5.64,
+  "text": "Anthropic has focused, I think, first"
+ },
+ {
+  "start": 236.52,
+  "duration": 5.2,
+  "text": "and foremost on enterprises, developers,"
+ },
+ {
+  "start": 240.08,
+  "duration": 4.76,
+  "text": "and to the extent we do consumer, we're"
+ },
+ {
+  "start": 241.72,
+  "duration": 5.88,
+  "text": "very focused on productivity and and the"
+ },
+ {
+  "start": 244.84,
+  "duration": 5.08,
+  "text": "kind of high-value end of the of the"
+ },
+ {
+  "start": 247.6,
+  "duration": 3.64,
+  "text": "consumer work. And so, that that gives"
+ },
+ {
+  "start": 249.92,
+  "duration": 2.92,
+  "text": "very that gives very different"
+ },
+ {
+  "start": 251.24,
+  "duration": 3.56,
+  "text": "incentives, right? If you if you want to"
+ },
+ {
+  "start": 252.84,
+  "duration": 5.0,
+  "text": "get things done, um you know, we talked"
+ },
+ {
+  "start": 254.8,
+  "duration": 4.52,
+  "text": "about AGI and superintelligence before."
+ },
+ {
+  "start": 257.84,
+  "duration": 3.0,
+  "text": "One of the things I would say is that,"
+ },
+ {
+  "start": 259.32,
+  "duration": 2.759,
+  "text": "you know, there are superintelligences"
+ },
+ {
+  "start": 260.84,
+  "duration": 2.8,
+  "text": "today, and they're basically large"
+ },
+ {
+  "start": 262.079,
+  "duration": 4.361,
+  "text": "corporations, right? They're smarter"
+ },
+ {
+  "start": 263.64,
+  "duration": 4.56,
+  "text": "than any human can be at, you know,"
+ },
+ {
+  "start": 266.44,
+  "duration": 3.6,
+  "text": "solving the problem of, you know,"
+ },
+ {
+  "start": 268.2,
+  "duration": 3.76,
+  "text": "shipping shipping commerce at the lowest"
+ },
+ {
+  "start": 270.04,
+  "duration": 4.0,
+  "text": "possible cost or making solar panels at"
+ },
+ {
+  "start": 271.96,
+  "duration": 4.2,
+  "text": "the lowest possible cost or launching"
+ },
+ {
+  "start": 274.04,
+  "duration": 4.56,
+  "text": "rockets at the lowest possible possible"
+ },
+ {
+  "start": 276.16,
+  "duration": 4.52,
+  "text": "cost. And And so, there's really high"
+ },
+ {
+  "start": 278.6,
+  "duration": 4.88,
+  "text": "returns to intelligence in this area,"
+ },
+ {
+  "start": 280.68,
+  "duration": 5.36,
+  "text": "which I think incentivizes us to to kind"
+ },
+ {
+  "start": 283.48,
+  "duration": 5.92,
+  "text": "of to kind of build the right thing. AI"
+ },
+ {
+  "start": 286.04,
+  "duration": 5.28,
+  "text": "capability is doubling every 4 to 12"
+ },
+ {
+  "start": 289.4,
+  "duration": 4.0,
+  "text": "months, and we're about to hit the steep"
+ },
+ {
+  "start": 291.32,
+  "duration": 4.08,
+  "text": "part of the curve where it zooms past"
+ },
+ {
+  "start": 293.4,
+  "duration": 4.32,
+  "text": "human-level performance in most"
+ },
+ {
+  "start": 295.4,
+  "duration": 4.28,
+  "text": "cognitive tasks. So, Dario said"
+ },
+ {
+  "start": 297.72,
+  "duration": 3.56,
+  "text": "something here that I think is worth"
+ },
+ {
+  "start": 299.68,
+  "duration": 3.36,
+  "text": "highlighting. He says they've got an"
+ },
+ {
+  "start": 301.28,
+  "duration": 3.52,
+  "text": "engineer, and this isn't just some"
+ },
+ {
+  "start": 303.04,
+  "duration": 3.56,
+  "text": "random guy. This is the person that"
+ },
+ {
+  "start": 304.8,
+  "duration": 3.96,
+  "text": "leading Claude Code, one of their"
+ },
+ {
+  "start": 306.6,
+  "duration": 4.88,
+  "text": "flagship products, who hasn't written a"
+ },
+ {
+  "start": 308.76,
+  "duration": 5.24,
+  "text": "single line of code in two months. It's"
+ },
+ {
+  "start": 311.48,
+  "duration": 4.68,
+  "text": "all Claude. Now, he edits it, he reviews"
+ },
+ {
+  "start": 314.0,
+  "duration": 4.2,
+  "text": "it, but the actual writing of the code,"
+ },
+ {
+  "start": 316.16,
+  "duration": 4.52,
+  "text": "that's all AI. And they've built their"
+ },
+ {
+  "start": 318.2,
+  "duration": 4.28,
+  "text": "newest product, Co-work, in a week and a"
+ },
+ {
+  "start": 320.68,
+  "duration": 4.4,
+  "text": "half using the same product. The"
+ },
+ {
+  "start": 322.48,
+  "duration": 3.84,
+  "text": "exponential thing here he's describing,"
+ },
+ {
+  "start": 325.08,
+  "duration": 3.44,
+  "text": "and I've heard other people talk about"
+ },
+ {
+  "start": 326.32,
+  "duration": 4.44,
+  "text": "this, too. As the models get smarter at"
+ },
+ {
+  "start": 328.52,
+  "duration": 3.88,
+  "text": "coding, they accelerate the development"
+ },
+ {
+  "start": 330.76,
+  "duration": 3.92,
+  "text": "of everything else. You've got AI"
+ },
+ {
+  "start": 332.4,
+  "duration": 4.88,
+  "text": "systems now that can go through data,"
+ },
+ {
+  "start": 334.68,
+  "duration": 4.64,
+  "text": "restructure it, auto-tag edge cases, run"
+ },
+ {
+  "start": 337.28,
+  "duration": 4.44,
+  "text": "simulations, all the stuff that used to"
+ },
+ {
+  "start": 339.32,
+  "duration": 4.44,
+  "text": "take engineering teams months. And every"
+ },
+ {
+  "start": 341.72,
+  "duration": 4.24,
+  "text": "time the coding agent improves, that"
+ },
+ {
+  "start": 343.76,
+  "duration": 4.2,
+  "text": "development timeline compresses. Three"
+ },
+ {
+  "start": 345.96,
+  "duration": 4.0,
+  "text": "months from now, whatever took a week"
+ },
+ {
+  "start": 347.96,
+  "duration": 3.76,
+  "text": "takes a day. And I think what Dario is"
+ },
+ {
+  "start": 349.96,
+  "duration": 3.16,
+  "text": "really getting at is that we keep"
+ },
+ {
+  "start": 351.72,
+  "duration": 4.24,
+  "text": "underestimating this because"
+ },
+ {
+  "start": 353.12,
+  "duration": 5.12,
+  "text": "exponentials feel slow until suddenly"
+ },
+ {
+  "start": 355.96,
+  "duration": 4.16,
+  "text": "they don't. He uses the phrase \"zooming"
+ },
+ {
+  "start": 358.24,
+  "duration": 3.8,
+  "text": "past us,\" and I don't think he's being"
+ },
+ {
+  "start": 360.12,
+  "duration": 4.28,
+  "text": "hyperbolic. If we're doubling cognitive"
+ },
+ {
+  "start": 362.04,
+  "duration": 4.36,
+  "text": "capability every 4 to 12 months, you're"
+ },
+ {
+  "start": 364.4,
+  "duration": 4.64,
+  "text": "dealing with something that looks flat"
+ },
+ {
+  "start": 366.4,
+  "duration": 5.0,
+  "text": "flat flat and then suddenly vertical,"
+ },
+ {
+  "start": 369.04,
+  "duration": 5.68,
+  "text": "very vertical. And his prediction is"
+ },
+ {
+  "start": 371.4,
+  "duration": 5.32,
+  "text": "we're one or two years away from that"
+ },
+ {
+  "start": 374.72,
+  "duration": 3.96,
+  "text": "very vertical moment. I personally been"
+ },
+ {
+  "start": 376.72,
+  "duration": 4.08,
+  "text": "using Claude Code and other vibe coding"
+ },
+ {
+  "start": 378.68,
+  "duration": 3.72,
+  "text": "tools like Replit, and the results have"
+ },
+ {
+  "start": 380.8,
+  "duration": 3.2,
+  "text": "honestly been mind-blowing. I was a"
+ },
+ {
+  "start": 382.4,
+  "duration": 3.68,
+  "text": "complete amateur, never coded in my"
+ },
+ {
+  "start": 384.0,
+  "duration": 4.88,
+  "text": "life, and I was able to create useful"
+ },
+ {
+  "start": 386.08,
+  "duration": 5.12,
+  "text": "tools for myself and my company in a few"
+ },
+ {
+  "start": 388.88,
+  "duration": 4.4,
+  "text": "hours. It's really that powerful. For"
+ },
+ {
+  "start": 391.2,
+  "duration": 4.32,
+  "text": "example, I have lots of editors who"
+ },
+ {
+  "start": 393.28,
+  "duration": 3.88,
+  "text": "create text animations, and sometimes"
+ },
+ {
+  "start": 395.52,
+  "duration": 3.68,
+  "text": "they make spelling mistakes. It's a very"
+ },
+ {
+  "start": 397.16,
+  "duration": 4.12,
+  "text": "frustrating thing to find those spelling"
+ },
+ {
+  "start": 399.2,
+  "duration": 3.88,
+  "text": "mistakes in text animations. I can now"
+ },
+ {
+  "start": 401.28,
+  "duration": 4.32,
+  "text": "run it through an AI tool which I've"
+ },
+ {
+  "start": 403.08,
+  "duration": 4.04,
+  "text": "made, and it checks for all these typos."
+ },
+ {
+  "start": 405.6,
+  "duration": 3.72,
+  "text": "The other thing I found interesting is"
+ },
+ {
+  "start": 407.12,
+  "duration": 4.16,
+  "text": "when Dario pushes back on the AGI"
+ },
+ {
+  "start": 409.32,
+  "duration": 3.88,
+  "text": "framing. He says superintelligence"
+ },
+ {
+  "start": 411.28,
+  "duration": 4.2,
+  "text": "already exists, they're just called"
+ },
+ {
+  "start": 413.2,
+  "duration": 4.96,
+  "text": "corporations. A company like Amazon is"
+ },
+ {
+  "start": 415.48,
+  "duration": 5.04,
+  "text": "smarter than any living human at solving"
+ },
+ {
+  "start": 418.16,
+  "duration": 4.04,
+  "text": "logistic problems. What AI does is it"
+ },
+ {
+  "start": 420.52,
+  "duration": 4.56,
+  "text": "gives you the same kind of distributed"
+ },
+ {
+  "start": 422.2,
+  "duration": 5.04,
+  "text": "intelligence, but now any developer or"
+ },
+ {
+  "start": 425.08,
+  "duration": 4.32,
+  "text": "small team can now access it. That's a"
+ },
+ {
+  "start": 427.24,
+  "duration": 4.8,
+  "text": "massive power shift. The question isn't"
+ },
+ {
+  "start": 429.4,
+  "duration": 4.52,
+  "text": "really when do we hit AGI, it's how fast"
+ },
+ {
+  "start": 432.04,
+  "duration": 3.48,
+  "text": "does the capability spread, and who"
+ },
+ {
+  "start": 433.92,
+  "duration": 3.8,
+  "text": "captures the value from it. Now, if"
+ },
+ {
+  "start": 435.52,
+  "duration": 4.08,
+  "text": "you're finding all this AI stuff super"
+ },
+ {
+  "start": 437.72,
+  "duration": 4.0,
+  "text": "interesting, I built a course that"
+ },
+ {
+  "start": 439.6,
+  "duration": 4.56,
+  "text": "breaks it all down step by step. And to"
+ },
+ {
+  "start": 441.72,
+  "duration": 4.52,
+  "text": "be honest, it's the course I wish I had"
+ },
+ {
+  "start": 444.16,
+  "duration": 4.52,
+  "text": "when I first started researching AI. You"
+ },
+ {
+  "start": 446.24,
+  "duration": 4.28,
+  "text": "can join today to get lifetime access,"
+ },
+ {
+  "start": 448.68,
+  "duration": 3.8,
+  "text": "and the price will be going up as we add"
+ },
+ {
+  "start": 450.52,
+  "duration": 4.04,
+  "text": "new modules, which we're thinking about"
+ },
+ {
+  "start": 452.48,
+  "duration": 4.4,
+  "text": "doing soon. If you want to gain lifetime"
+ },
+ {
+  "start": 454.56,
+  "duration": 3.64,
+  "text": "access, join now before we increase the"
+ },
+ {
+  "start": 456.88,
+  "duration": 2.96,
+  "text": "price. So, that's the technology"
+ },
+ {
+  "start": 458.2,
+  "duration": 3.88,
+  "text": "accelerating, but what does that mean"
+ },
+ {
+  "start": 459.84,
+  "duration": 4.12,
+  "text": "for markets right now, especially when"
+ },
+ {
+  "start": 462.08,
+  "duration": 4.64,
+  "text": "you've got all this geopolitical noise"
+ },
+ {
+  "start": 463.96,
+  "duration": 4.64,
+  "text": "creating volatility? Tom Lee's been one"
+ },
+ {
+  "start": 466.72,
+  "duration": 3.44,
+  "text": "of the more consistently bullish voices"
+ },
+ {
+  "start": 468.6,
+  "duration": 3.52,
+  "text": "on Wall Street, and he's making the case"
+ },
+ {
+  "start": 470.16,
+  "duration": 4.28,
+  "text": "that the Greenland anxiety, or the"
+ },
+ {
+  "start": 472.12,
+  "duration": 4.96,
+  "text": "tariff fears, the Japan stuff, it was"
+ },
+ {
+  "start": 474.44,
+  "duration": 5.08,
+  "text": "all overdone, and he thinks you should"
+ },
+ {
+  "start": 477.08,
+  "duration": 4.56,
+  "text": "be buying that dip. Let's see if his"
+ },
+ {
+  "start": 479.52,
+  "duration": 4.2,
+  "text": "logistics holds up. Tom, it's great to"
+ },
+ {
+  "start": 481.64,
+  "duration": 3.36,
+  "text": "have you react to the president and"
+ },
+ {
+  "start": 483.72,
+  "duration": 4.72,
+  "text": "what's happening in the market. So,"
+ },
+ {
+  "start": 485.0,
+  "duration": 5.88,
+  "text": "framework to a deal, no force, all is"
+ },
+ {
+  "start": 488.44,
+  "duration": 4.96,
+  "text": "well now for the bulls?"
+ },
+ {
+  "start": 490.88,
+  "duration": 3.84,
+  "text": "Uh Scott, I I think so. You know, I I'd"
+ },
+ {
+  "start": 493.4,
+  "duration": 3.4,
+  "text": "say on"
+ },
+ {
+  "start": 494.72,
+  "duration": 4.08,
+  "text": "Monday morning before the open, I think"
+ },
+ {
+  "start": 496.8,
+  "duration": 4.52,
+  "text": "investors were very concerned about"
+ },
+ {
+  "start": 498.8,
+  "duration": 4.96,
+  "text": "Greenland and and what's happened in"
+ },
+ {
+  "start": 501.32,
+  "duration": 5.76,
+  "text": "Japan, and they thought of 20 you know,"
+ },
+ {
+  "start": 503.76,
+  "duration": 5.44,
+  "text": "2025 when it took eight weeks for stocks"
+ },
+ {
+  "start": 507.08,
+  "duration": 4.48,
+  "text": "to find their low, you know, down 20%."
+ },
+ {
+  "start": 509.2,
+  "duration": 4.48,
+  "text": "So, I think here was a lot of fear. So,"
+ },
+ {
+  "start": 511.56,
+  "duration": 4.359,
+  "text": "today's news really helped to do a lot"
+ },
+ {
+  "start": 513.68,
+  "duration": 4.84,
+  "text": "to diffuse a lot of that anxiety, and I"
+ },
+ {
+  "start": 515.919,
+  "duration": 3.68,
+  "text": "think it's wise to buy that dip. Yeah, I"
+ },
+ {
+  "start": 518.52,
+  "duration": 2.92,
+  "text": "mean, as part of this, of course, the"
+ },
+ {
+  "start": 519.599,
+  "duration": 4.481,
+  "text": "president also saying no tariffs on"
+ },
+ {
+  "start": 521.44,
+  "duration": 5.88,
+  "text": "Europe on February 1st, and that's what"
+ },
+ {
+  "start": 524.08,
+  "duration": 5.96,
+  "text": "really upset um the market. Are Are you"
+ },
+ {
+  "start": 527.32,
+  "duration": 5.8,
+  "text": "still looking, though, Tom, as positive"
+ },
+ {
+  "start": 530.04,
+  "duration": 6.4,
+  "text": "as you might sound for a bear market"
+ },
+ {
+  "start": 533.12,
+  "duration": 6.4,
+  "text": "sometime around midyear?"
+ },
+ {
+  "start": 536.44,
+  "duration": 5.4,
+  "text": "Uh that's right, Scott. I think we"
+ },
+ {
+  "start": 539.52,
+  "duration": 3.96,
+  "text": "have been pretty clear that we think"
+ },
+ {
+  "start": 541.84,
+  "duration": 4.68,
+  "text": "that there is going to be a midyear"
+ },
+ {
+  "start": 543.48,
+  "duration": 4.44,
+  "text": "hiccup. Uh it could be around policy, or"
+ },
+ {
+  "start": 546.52,
+  "duration": 4.08,
+  "text": "it could be around the new Fed being"
+ },
+ {
+  "start": 547.92,
+  "duration": 4.76,
+  "text": "challenged. Uh but, that's coming from"
+ },
+ {
+  "start": 550.6,
+  "duration": 4.24,
+  "text": "us markets being at a higher level. And"
+ },
+ {
+  "start": 552.68,
+  "duration": 3.24,
+  "text": "I think one of the mistakes people make"
+ },
+ {
+  "start": 554.84,
+  "duration": 2.88,
+  "text": "whenever"
+ },
+ {
+  "start": 555.92,
+  "duration": 4.52,
+  "text": "they hear that commentary, is they think"
+ },
+ {
+  "start": 557.72,
+  "duration": 5.16,
+  "text": "it means to go to cash now. As you know,"
+ },
+ {
+  "start": 560.44,
+  "duration": 5.12,
+  "text": "we've advised to stay invested and to"
+ },
+ {
+  "start": 562.88,
+  "duration": 5.56,
+  "text": "buy the dip. But, yeah. Uh there is a"
+ },
+ {
+  "start": 565.56,
+  "duration": 4.64,
+  "text": "lot of good baked in plate in 2026, but"
+ },
+ {
+  "start": 568.44,
+  "duration": 3.52,
+  "text": "we do have a lot that's already been"
+ },
+ {
+  "start": 570.2,
+  "duration": 3.72,
+  "text": "priced in because of three good years of"
+ },
+ {
+  "start": 571.96,
+  "duration": 5.08,
+  "text": "market gains. What dip would you be"
+ },
+ {
+  "start": 573.92,
+  "duration": 5.4,
+  "text": "buying specifically?"
+ },
+ {
+  "start": 577.04,
+  "duration": 4.32,
+  "text": "Uh well, for instance,"
+ },
+ {
+  "start": 579.32,
+  "duration": 3.6,
+  "text": "I would I would be buying the dip on"
+ },
+ {
+  "start": 581.36,
+  "duration": 4.0,
+  "text": "companies that have good earnings"
+ },
+ {
+  "start": 582.92,
+  "duration": 4.92,
+  "text": "visibility or a structural reason to be"
+ },
+ {
+  "start": 585.36,
+  "duration": 4.64,
+  "text": "long, because those that got sold"
+ },
+ {
+  "start": 587.84,
+  "duration": 3.76,
+  "text": "yesterday, for instance, they're still"
+ },
+ {
+  "start": 590.0,
+  "duration": 3.4,
+  "text": "the same great company, they were just"
+ },
+ {
+  "start": 591.6,
+  "duration": 4.4,
+  "text": "10% cheaper. I mean, to me, that's a"
+ },
+ {
+  "start": 593.4,
+  "duration": 4.56,
+  "text": "stock I'd want to buy. Uh the names I'd"
+ },
+ {
+  "start": 596.0,
+  "duration": 4.08,
+  "text": "want to avoid are companies that are in"
+ },
+ {
+  "start": 597.96,
+  "duration": 4.56,
+  "text": "the bull's-eye of White House policy. As"
+ },
+ {
+  "start": 600.08,
+  "duration": 4.08,
+  "text": "we know last year, White House The White"
+ },
+ {
+  "start": 602.52,
+  "duration": 3.28,
+  "text": "House picked winners and losers. You"
+ },
+ {
+  "start": 604.16,
+  "duration": 3.28,
+  "text": "know, created problems for health care"
+ },
+ {
+  "start": 605.8,
+  "duration": 4.0,
+  "text": "and consulting company."
+ },
+ {
+  "start": 607.44,
+  "duration": 3.68,
+  "text": "This year it's credit card issuers, you"
+ },
+ {
+  "start": 609.8,
+  "duration": 3.04,
+  "text": "know, institutional buyers of"
+ },
+ {
+  "start": 611.12,
+  "duration": 3.84,
+  "text": "single-family homes and that's, you"
+ },
+ {
+  "start": 612.84,
+  "duration": 3.84,
+  "text": "know, some countries choose. So,"
+ },
+ {
+  "start": 614.96,
+  "duration": 3.6,
+  "text": "I think that's the stocks to avoid, but"
+ },
+ {
+  "start": 616.68,
+  "duration": 3.68,
+  "text": "I think fundamentally strong names you"
+ },
+ {
+  "start": 618.56,
+  "duration": 3.72,
+  "text": "you still want to buy the dip. Tom's"
+ },
+ {
+  "start": 620.36,
+  "duration": 3.36,
+  "text": "framework for buying dips was better"
+ },
+ {
+  "start": 622.28,
+  "duration": 3.52,
+  "text": "when you separate companies with"
+ },
+ {
+  "start": 623.72,
+  "duration": 4.64,
+  "text": "structural tailwinds from companies"
+ },
+ {
+  "start": 625.8,
+  "duration": 4.84,
+  "text": "caught in policy crosshairs. So, Tom's"
+ },
+ {
+  "start": 628.36,
+  "duration": 4.28,
+  "text": "core argument is pretty straightforward."
+ },
+ {
+  "start": 630.64,
+  "duration": 3.6,
+  "text": "Investors were scared at the start of"
+ },
+ {
+  "start": 632.64,
+  "duration": 3.76,
+  "text": "last week. They thought they were"
+ },
+ {
+  "start": 634.24,
+  "duration": 4.0,
+  "text": "looking at another eight-week drawdown"
+ },
+ {
+  "start": 636.4,
+  "duration": 4.2,
+  "text": "like in 2020 or the correction we had"
+ },
+ {
+  "start": 638.24,
+  "duration": 4.4,
+  "text": "last year, and then the news diffused"
+ },
+ {
+  "start": 640.6,
+  "duration": 4.24,
+  "text": "the anxiety. Stocks on sale, good"
+ },
+ {
+  "start": 642.64,
+  "duration": 4.28,
+  "text": "companies are cheaper. Tom says buy the"
+ },
+ {
+  "start": 644.84,
+  "duration": 3.96,
+  "text": "dip, and he's been pretty accurate with"
+ },
+ {
+  "start": 646.92,
+  "duration": 4.08,
+  "text": "these calls over the years. To be fair"
+ },
+ {
+  "start": 648.8,
+  "duration": 3.64,
+  "text": "to him, the guy has a track record. But"
+ },
+ {
+  "start": 651.0,
+  "duration": 3.0,
+  "text": "I think the more useful part of what he"
+ },
+ {
+  "start": 652.44,
+  "duration": 3.4,
+  "text": "said is the distinction between"
+ },
+ {
+  "start": 654.0,
+  "duration": 4.52,
+  "text": "fundamentally strong names versus"
+ },
+ {
+  "start": 655.84,
+  "duration": 4.08,
+  "text": "companies in the policy bull's-eye. Tom"
+ },
+ {
+  "start": 658.52,
+  "duration": 3.319,
+  "text": "specifically calls out credit card"
+ },
+ {
+  "start": 659.92,
+  "duration": 4.2,
+  "text": "issuers, institutional buyers of"
+ },
+ {
+  "start": 661.839,
+  "duration": 4.081,
+  "text": "single-family homes, and certain"
+ },
+ {
+  "start": 664.12,
+  "duration": 3.8,
+  "text": "countries. These are names where the"
+ },
+ {
+  "start": 665.92,
+  "duration": 4.4,
+  "text": "White House can create problems through"
+ },
+ {
+  "start": 667.92,
+  "duration": 3.8,
+  "text": "executive action or regulatory pressure."
+ },
+ {
+  "start": 670.32,
+  "duration": 3.04,
+  "text": "And that's a different kind of risk than"
+ },
+ {
+  "start": 671.72,
+  "duration": 3.56,
+  "text": "just market volatility. That's"
+ },
+ {
+  "start": 673.36,
+  "duration": 3.88,
+  "text": "structural risk that doesn't go away"
+ },
+ {
+  "start": 675.28,
+  "duration": 4.12,
+  "text": "when anxiety settles down. The dip"
+ },
+ {
+  "start": 677.24,
+  "duration": 4.48,
+  "text": "buying logic works best when you've got"
+ },
+ {
+  "start": 679.4,
+  "duration": 4.48,
+  "text": "companies with good earnings visibility"
+ },
+ {
+  "start": 681.72,
+  "duration": 3.84,
+  "text": "or what Tom calls a structural reason to"
+ },
+ {
+  "start": 683.88,
+  "duration": 3.84,
+  "text": "be wrong, meaning the market is"
+ },
+ {
+  "start": 685.56,
+  "duration": 3.88,
+  "text": "mispricing something fundamental about"
+ },
+ {
+  "start": 687.72,
+  "duration": 3.92,
+  "text": "the business. What I'd add to Tom's"
+ },
+ {
+  "start": 689.44,
+  "duration": 4.56,
+  "text": "framework is we're in a market where the"
+ },
+ {
+  "start": 691.64,
+  "duration": 4.24,
+  "text": "AI beneficiaries, the companies actually"
+ },
+ {
+  "start": 694.0,
+  "duration": 4.04,
+  "text": "capturing value from the exponential"
+ },
+ {
+  "start": 695.88,
+  "duration": 4.12,
+  "text": "improvement that I was talking about,"
+ },
+ {
+  "start": 698.04,
+  "duration": 3.44,
+  "text": "those are increasingly separating from"
+ },
+ {
+  "start": 700.0,
+  "duration": 3.48,
+  "text": "everything else. So, when you're looking"
+ },
+ {
+  "start": 701.48,
+  "duration": 4.12,
+  "text": "at the dip, the question isn't just, in"
+ },
+ {
+  "start": 703.48,
+  "duration": 4.4,
+  "text": "my opinion, is the company fundamentally"
+ },
+ {
+  "start": 705.6,
+  "duration": 3.92,
+  "text": "strong? It's also, is this company"
+ },
+ {
+  "start": 707.88,
+  "duration": 3.64,
+  "text": "positioned for where computer and"
+ },
+ {
+  "start": 709.52,
+  "duration": 4.28,
+  "text": "automation are going? Because if you're"
+ },
+ {
+  "start": 711.52,
+  "duration": 4.52,
+  "text": "buying a dip in a business that AI is"
+ },
+ {
+  "start": 713.8,
+  "duration": 3.84,
+  "text": "about to disrupt, cheap price might be"
+ },
+ {
+  "start": 716.04,
+  "duration": 3.76,
+  "text": "justified. Now, let's watch my bonus"
+ },
+ {
+  "start": 717.64,
+  "duration": 4.4,
+  "text": "clip. This is from Anthropic CEO, and"
+ },
+ {
+  "start": 719.8,
+  "duration": 5.12,
+  "text": "it's about where AI is heading and if"
+ },
+ {
+  "start": 722.04,
+  "duration": 4.64,
+  "text": "that is towards a bubble or not. Another"
+ },
+ {
+  "start": 724.92,
+  "duration": 3.36,
+  "text": "issue in this, you know, it could be you"
+ },
+ {
+  "start": 726.68,
+  "duration": 3.56,
+  "text": "could be right. All this technology"
+ },
+ {
+  "start": 728.28,
+  "duration": 3.64,
+  "text": "could be going in the right direction,"
+ },
+ {
+  "start": 730.24,
+  "duration": 3.64,
+  "text": "but economically, we could be heading"
+ },
+ {
+  "start": 731.92,
+  "duration": 3.6,
+  "text": "towards a bubble."
+ },
+ {
+  "start": 733.88,
+  "duration": 3.76,
+  "text": "Do you think that's true? Yeah, yeah."
+ },
+ {
+  "start": 735.52,
+  "duration": 5.84,
+  "text": "So, um I would separate out the two"
+ },
+ {
+  "start": 737.64,
+  "duration": 5.04,
+  "text": "things. One is the basic exponential. Um"
+ },
+ {
+  "start": 741.36,
+  "duration": 2.84,
+  "text": "and that's what we've been talking"
+ },
+ {
+  "start": 742.68,
+  "duration": 5.36,
+  "text": "about. That's been kind of the"
+ },
+ {
+  "start": 744.2,
+  "duration": 5.36,
+  "text": "technological direction. Um and there,"
+ },
+ {
+  "start": 748.04,
+  "duration": 3.76,
+  "text": "you know, just like with Moore's law,"
+ },
+ {
+  "start": 749.56,
+  "duration": 4.68,
+  "text": "you can never be sure that the"
+ },
+ {
+  "start": 751.8,
+  "duration": 3.68,
+  "text": "technology is sort of fully going to"
+ },
+ {
+  "start": 754.24,
+  "duration": 3.08,
+  "text": "advance. It's going to keep going,"
+ },
+ {
+  "start": 755.48,
+  "duration": 4.44,
+  "text": "right? It's a fundamental inductive"
+ },
+ {
+  "start": 757.32,
+  "duration": 5.64,
+  "text": "problem. But now that I've seen well"
+ },
+ {
+  "start": 759.92,
+  "duration": 4.84,
+  "text": "over a decade of it, I would say I am"
+ },
+ {
+  "start": 762.96,
+  "duration": 4.08,
+  "text": "pretty confident that it's going to"
+ },
+ {
+  "start": 764.76,
+  "duration": 4.76,
+  "text": "continue, or at least I'm more confident"
+ },
+ {
+  "start": 767.04,
+  "duration": 4.56,
+  "text": "than I've ever been anytime in the past,"
+ },
+ {
+  "start": 769.52,
+  "duration": 5.2,
+  "text": "that it's going to continue to where the"
+ },
+ {
+  "start": 771.6,
+  "duration": 5.08,
+  "text": "models are basically smarter than humans"
+ },
+ {
+  "start": 774.72,
+  "duration": 3.56,
+  "text": "at at almost everything. And I think"
+ },
+ {
+  "start": 776.68,
+  "duration": 4.28,
+  "text": "there's a good chance that even happens"
+ },
+ {
+  "start": 778.28,
+  "duration": 5.08,
+  "text": "in the next year or two. Again, seems"
+ },
+ {
+  "start": 780.96,
+  "duration": 4.68,
+  "text": "far away, but but this property of"
+ },
+ {
+  "start": 783.36,
+  "duration": 3.8,
+  "text": "exponentials that they like they they"
+ },
+ {
+  "start": 785.64,
+  "duration": 3.48,
+  "text": "they catch you by surprise. And if it's"
+ },
+ {
+  "start": 787.16,
+  "duration": 3.84,
+  "text": "not a year or two, I think it's pretty"
+ },
+ {
+  "start": 789.12,
+  "duration": 4.08,
+  "text": "likely that it's, you know, at least"
+ },
+ {
+  "start": 791.0,
+  "duration": 3.52,
+  "text": "less than five years, within the 2020s."
+ },
+ {
+  "start": 793.2,
+  "duration": 4.08,
+  "text": "I think this moment will come in the"
+ },
+ {
+  "start": 794.52,
+  "duration": 4.319,
+  "text": "2020s. I I'll get into the economy AGI"
+ },
+ {
+  "start": 797.28,
+  "duration": 3.64,
+  "text": "Yeah, I'll I'll I'll I'll get into the"
+ },
+ {
+  "start": 798.839,
+  "duration": 4.361,
+  "text": "economic diffusion, which I think is"
+ },
+ {
+  "start": 800.92,
+  "duration": 3.72,
+  "text": "complicated, but I don't want anyone to"
+ },
+ {
+  "start": 803.2,
+  "duration": 4.04,
+  "text": "forget like"
+ },
+ {
+  "start": 804.64,
+  "duration": 5.199,
+  "text": "that, you know, that as long as we have"
+ },
+ {
+  "start": 807.24,
+  "duration": 5.12,
+  "text": "that fundamental technological gain,"
+ },
+ {
+  "start": 809.839,
+  "duration": 4.201,
+  "text": "like there's going to be many trillions"
+ },
+ {
+  "start": 812.36,
+  "duration": 4.24,
+  "text": "of revenue, maybe many trillions per"
+ },
+ {
+  "start": 814.04,
+  "duration": 5.16,
+  "text": "company in this in this area, because"
+ },
+ {
+  "start": 816.6,
+  "duration": 5.28,
+  "text": "the economic potential is so great. Now,"
+ },
+ {
+  "start": 819.2,
+  "duration": 6.16,
+  "text": "there's a separate thing, which is that"
+ },
+ {
+  "start": 821.88,
+  "duration": 6.48,
+  "text": "we don't know how fast enterprises,"
+ },
+ {
+  "start": 825.36,
+  "duration": 6.16,
+  "text": "companies, are actually going to be able"
+ },
+ {
+  "start": 828.36,
+  "duration": 5.16,
+  "text": "to use this technology, right? The The"
+ },
+ {
+  "start": 831.52,
+  "duration": 5.08,
+  "text": "The uses of this What the technology is"
+ },
+ {
+  "start": 833.52,
+  "duration": 4.56,
+  "text": "capable of today is probably 10 times"
+ },
+ {
+  "start": 836.6,
+  "duration": 3.84,
+  "text": "what the enterprises of the world are"
+ },
+ {
+  "start": 838.08,
+  "duration": 4.6,
+  "text": "are able to are able to deploy. And and"
+ },
+ {
+  "start": 840.44,
+  "duration": 4.64,
+  "text": "I see it with our customers every day,"
+ },
+ {
+  "start": 842.68,
+  "duration": 4.159,
+  "text": "where I'll talk to a CEO and they'll"
+ },
+ {
+  "start": 845.08,
+  "duration": 4.44,
+  "text": "understand and their executive team will"
+ },
+ {
+  "start": 846.839,
+  "duration": 4.481,
+  "text": "understand the power of this technology."
+ },
+ {
+  "start": 849.52,
+  "duration": 3.559,
+  "text": "You know, for for automating customer"
+ },
+ {
+  "start": 851.32,
+  "duration": 4.04,
+  "text": "service, for coding, for many other"
+ },
+ {
+  "start": 853.079,
+  "duration": 4.76,
+  "text": "things. But they have a company of tens"
+ },
+ {
+  "start": 855.36,
+  "duration": 4.08,
+  "text": "of thousands of people who are perfectly"
+ },
+ {
+  "start": 857.839,
+  "duration": 4.0,
+  "text": "brilliant people, but experts in"
+ },
+ {
+  "start": 859.44,
+  "duration": 5.44,
+  "text": "something that is not AI, and have to"
+ },
+ {
+  "start": 861.839,
+  "duration": 4.761,
+  "text": "learn to use AI. And that, you know,"
+ },
+ {
+  "start": 864.88,
+  "duration": 3.56,
+  "text": "different names for a change management,"
+ },
+ {
+  "start": 866.6,
+  "duration": 3.2,
+  "text": "enterprise transformation, whatever it's"
+ },
+ {
+  "start": 868.44,
+  "duration": 4.44,
+  "text": "called,"
+ },
+ {
+  "start": 869.8,
+  "duration": 5.2,
+  "text": "the the need to do this is very slow. It"
+ },
+ {
+  "start": 872.88,
+  "duration": 4.56,
+  "text": "can take years. And so, we have this"
+ },
+ {
+  "start": 875.0,
+  "duration": 4.52,
+  "text": "powerful technology that I have an"
+ },
+ {
+  "start": 877.44,
+  "duration": 4.24,
+  "text": "incredible amount of confidence will"
+ },
+ {
+  "start": 879.52,
+  "duration": 4.2,
+  "text": "generate trillions in revenue, but we"
+ },
+ {
+  "start": 881.68,
+  "duration": 4.04,
+  "text": "don't know exactly when."
+ },
+ {
+  "start": 883.72,
+  "duration": 4.16,
+  "text": "You know, plus plus or minus a few"
+ },
+ {
+  "start": 885.72,
+  "duration": 4.72,
+  "text": "years, we don't know exactly when."
+ },
+ {
+  "start": 887.88,
+  "duration": 4.8,
+  "text": "And and and in the meantime, companies"
+ },
+ {
+  "start": 890.44,
+  "duration": 4.2,
+  "text": "have to buy compute to serve all that"
+ },
+ {
+  "start": 892.68,
+  "duration": 4.12,
+  "text": "revenue. And you you don't want to buy"
+ },
+ {
+  "start": 894.64,
+  "duration": 4.28,
+  "text": "too much, because, you know, you could"
+ },
+ {
+  "start": 896.8,
+  "duration": 4.08,
+  "text": "financially overextend yourself, and you"
+ },
+ {
+  "start": 898.92,
+  "duration": 4.24,
+  "text": "don't want to buy too little, because"
+ },
+ {
+  "start": 900.88,
+  "duration": 4.44,
+  "text": "then you can't serve all the revenue."
+ },
+ {
+  "start": 903.16,
+  "duration": 4.28,
+  "text": "And and so, that's where the kind of"
+ },
+ {
+  "start": 905.32,
+  "duration": 4.0,
+  "text": "economic and financial"
+ },
+ {
+  "start": 907.44,
+  "duration": 4.68,
+  "text": "One of our clients started with zero"
+ },
+ {
+  "start": 909.32,
+  "duration": 5.24,
+  "text": "audience. Now, they're doing $100,000"
+ },
+ {
+  "start": 912.12,
+  "duration": 4.52,
+  "text": "months thanks to YouTube, and they're"
+ },
+ {
+  "start": 914.56,
+  "duration": 4.04,
+  "text": "not alone. We've helped three businesses"
+ },
+ {
+  "start": 916.64,
+  "duration": 3.48,
+  "text": "hit that level just by growing them a"
+ },
+ {
+  "start": 918.6,
+  "duration": 3.359,
+  "text": "YouTube channel. Want to see how this"
+ },
+ {
+  "start": 920.12,
+  "duration": 4.959,
+  "text": "could work for your business? Book a"
+ },
+ {
+  "start": 921.959,
+  "duration": 3.12,
+  "text": "call with me below."
+ }
+]

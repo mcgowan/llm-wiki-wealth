@@ -62,3 +62,4 @@ The channel expects a volatile, choppy stretch consistent with midterm-election-
 - [We Have NEVER SEEN THIS Before...](/topics/we-have-never-seen-this-before-yuWckfIX9u8.md) — outcome — Korean life-insurance leverage ends in 1.2M margin-call accounts
 - [The Craziest Market In The World Just Got Wilder…](/topics/the-craziest-market-in-the-world-just-got-wilder--K_or7zNHDw.md) — outcome — Korean retail leverage mania ends in mass margin calls
 - [Smart Money Is Doing It Again? [Sp500, Nasdaq]](/topics/smart-money-is-doing-it-again-sp500-nasdaq-ijBQp104DkE.md) — outcome — Korean retail leverage mania ends in mass margin-call territory
+- [Leverage Flush Mechanics](../../theses/topics/leverage-flush-mechanics.md) — synthesis — this episode is a source for the thesis

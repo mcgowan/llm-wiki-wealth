@@ -1,0 +1,3672 @@
+[
+ {
+  "start": 0.0,
+  "duration": 4.8,
+  "text": "If you invested $25,000 in Sandisk"
+ },
+ {
+  "start": 2.619,
+  "duration": 4.221,
+  "text": "[music] class gear, you'd have a million"
+ },
+ {
+  "start": 4.8,
+  "duration": 3.6,
+  "text": "dollars today. Memory stocks have"
+ },
+ {
+  "start": 6.84,
+  "duration": 3.84,
+  "text": "absolutely skyrocketed and the reason"
+ },
+ {
+  "start": 8.4,
+  "duration": 3.88,
+  "text": "behind that is simple. It's AI. Memory"
+ },
+ {
+  "start": 10.68,
+  "duration": 3.88,
+  "text": "has become the core component behind"
+ },
+ {
+  "start": 12.28,
+  "duration": 4.36,
+  "text": "GPUs, [music] CPUs. It actually makes up"
+ },
+ {
+  "start": 14.56,
+  "duration": 4.64,
+  "text": "50% of the materials cost to actually"
+ },
+ {
+  "start": 16.64,
+  "duration": 5.08,
+  "text": "build AI models today. And just [music]"
+ },
+ {
+  "start": 19.2,
+  "duration": 4.12,
+  "text": "6 weeks ago, a new memory ETF launched"
+ },
+ {
+  "start": 21.72,
+  "duration": 3.88,
+  "text": "giving you exposure to the top three"
+ },
+ {
+  "start": 23.32,
+  "duration": 5.28,
+  "text": "memory manufacturers, SK Hynix, Samsung"
+ },
+ {
+  "start": 25.6,
+  "duration": 6.56,
+  "text": "and Micron. And just under a month from"
+ },
+ {
+  "start": 28.6,
+  "duration": 6.56,
+  "text": "launching, it is up over 100%. It took"
+ },
+ {
+  "start": 32.16,
+  "duration": 5.32,
+  "text": "in over $6 billion in assets in the"
+ },
+ {
+  "start": 35.16,
+  "duration": 4.04,
+  "text": "first 5 weeks of it operating. In fact,"
+ },
+ {
+  "start": 37.48,
+  "duration": 4.2,
+  "text": "Goldman Sachs referred to it as the"
+ },
+ {
+  "start": 39.2,
+  "duration": 5.16,
+  "text": "fastest growing ETF that they've seen"
+ },
+ {
+  "start": 41.68,
+  "duration": 5.08,
+  "text": "with $1.1 billion worth of inflows in a"
+ },
+ {
+  "start": 44.36,
+  "duration": 4.28,
+  "text": "single day. So, this begs the question,"
+ },
+ {
+  "start": 46.76,
+  "duration": 4.16,
+  "text": "is memory stocks or AI memory"
+ },
+ {
+  "start": 48.64,
+  "duration": 4.0,
+  "text": "specifically a good investment to make"
+ },
+ {
+  "start": 50.92,
+  "duration": 4.04,
+  "text": "right now or has the bubble grown too"
+ },
+ {
+  "start": 52.64,
+  "duration": 5.2,
+  "text": "much? If we look historically at memory,"
+ },
+ {
+  "start": 54.96,
+  "duration": 4.84,
+  "text": "it's gone under very volatile boom and"
+ },
+ {
+  "start": 57.84,
+  "duration": 3.16,
+  "text": "bust cycle. So, in this episode we're"
+ },
+ {
+  "start": 59.8,
+  "duration": 3.08,
+  "text": "going to explore whether this makes"
+ },
+ {
+  "start": 61.0,
+  "duration": 3.879,
+  "text": "sense at all. And I think I would"
+ },
+ {
+  "start": 62.88,
+  "duration": 4.24,
+  "text": "personally argue that I think this time"
+ },
+ {
+  "start": 64.879,
+  "duration": 4.241,
+  "text": "is different. Memory has undergone a"
+ },
+ {
+  "start": 67.12,
+  "duration": 4.48,
+  "text": "significant shift of demand where AI is"
+ },
+ {
+  "start": 69.12,
+  "duration": 3.92,
+  "text": "just consuming all available supply. So,"
+ },
+ {
+  "start": 71.6,
+  "duration": 3.28,
+  "text": "maybe to take a step back before we get"
+ },
+ {
+  "start": 73.04,
+  "duration": 4.16,
+  "text": "into why, we could talk about what"
+ },
+ {
+  "start": 74.88,
+  "duration": 4.96,
+  "text": "memory is as it is referred to around"
+ },
+ {
+  "start": 77.2,
+  "duration": 4.44,
+  "text": "AI, which is basically high-speed chips"
+ },
+ {
+  "start": 79.84,
+  "duration": 3.32,
+  "text": "that's it physically next to the GPU and"
+ },
+ {
+  "start": 81.64,
+  "duration": 3.72,
+  "text": "they hold the model weights and the data"
+ },
+ {
+  "start": 83.16,
+  "duration": 3.92,
+  "text": "that the chips need in order to access"
+ },
+ {
+  "start": 85.36,
+  "duration": 3.16,
+  "text": "during the inference and training run."
+ },
+ {
+  "start": 87.08,
+  "duration": 3.64,
+  "text": "So, this matters because these large"
+ },
+ {
+  "start": 88.52,
+  "duration": 4.36,
+  "text": "models are bottlenecked by not really"
+ },
+ {
+  "start": 90.72,
+  "duration": 4.4,
+  "text": "how fast can do the math, but how fast"
+ },
+ {
+  "start": 92.88,
+  "duration": 4.04,
+  "text": "it can pull data from that memory. So,"
+ },
+ {
+  "start": 95.12,
+  "duration": 4.72,
+  "text": "the speed and capacity of that memory"
+ },
+ {
+  "start": 96.92,
+  "duration": 4.96,
+  "text": "directly determines how big and how fast"
+ },
+ {
+  "start": 99.84,
+  "duration": 3.44,
+  "text": "a model can run. So, if you want to"
+ },
+ {
+  "start": 101.88,
+  "duration": 3.64,
+  "text": "publish AI tokens, if you want to"
+ },
+ {
+  "start": 103.28,
+  "duration": 4.24,
+  "text": "generate tokens, memory is the single"
+ },
+ {
+  "start": 105.52,
+  "duration": 3.6,
+  "text": "critical kingpin. And this is different"
+ },
+ {
+  "start": 107.52,
+  "duration": 3.24,
+  "text": "than anything we've ever seen before"
+ },
+ {
+  "start": 109.12,
+  "duration": 3.32,
+  "text": "because for the last 40 years of time,"
+ },
+ {
+  "start": 110.76,
+  "duration": 4.36,
+  "text": "memory was the pretty much textbook"
+ },
+ {
+  "start": 112.44,
+  "duration": 3.84,
+  "text": "example of a horrible business. There"
+ },
+ {
+  "start": 115.12,
+  "duration": 2.6,
+  "text": "are three suppliers that make these"
+ },
+ {
+  "start": 116.28,
+  "duration": 3.16,
+  "text": "chips, there's Samsung, SK Hynix, and"
+ },
+ {
+  "start": 117.72,
+  "duration": 2.72,
+  "text": "Micron. And they make identical"
+ },
+ {
+  "start": 119.44,
+  "duration": 2.8,
+  "text": "products, which are essentially a"
+ },
+ {
+  "start": 120.44,
+  "duration": 4.0,
+  "text": "commodity. And it turned into this thing"
+ },
+ {
+  "start": 122.24,
+  "duration": 4.52,
+  "text": "called a pig cycle, which is basically"
+ },
+ {
+  "start": 124.44,
+  "duration": 3.4,
+  "text": "high prices, and then everyone builds"
+ },
+ {
+  "start": 126.76,
+  "duration": 2.56,
+  "text": "the same fabs, and then there's"
+ },
+ {
+  "start": 127.84,
+  "duration": 3.32,
+  "text": "oversupply, which results in price"
+ },
+ {
+  "start": 129.32,
+  "duration": 3.44,
+  "text": "collapse. And this cycle has kind of run"
+ },
+ {
+  "start": 131.16,
+  "duration": 4.12,
+  "text": "itself every couple of years since the"
+ },
+ {
+  "start": 132.76,
+  "duration": 4.12,
+  "text": "1980s. But E just like you said, this"
+ },
+ {
+  "start": 135.28,
+  "duration": 3.8,
+  "text": "time is different. There are these two"
+ },
+ {
+  "start": 136.88,
+  "duration": 4.16,
+  "text": "key traits that are converging that make"
+ },
+ {
+  "start": 139.08,
+  "duration": 5.32,
+  "text": "it different this time. So, the first"
+ },
+ {
+  "start": 141.04,
+  "duration": 3.88,
+  "text": "one is the demand sink that comes from"
+ },
+ {
+  "start": 144.4,
+  "duration": 3.36,
+  "text": "AI"
+ },
+ {
+  "start": 144.92,
+  "duration": 4.92,
+  "text": ">> for memory has vastly outpaced any other"
+ },
+ {
+  "start": 147.76,
+  "duration": 4.8,
+  "text": "demand sink that memory has had before."
+ },
+ {
+  "start": 149.84,
+  "duration": 5.28,
+  "text": "So, if you look at pre-AI memory stock"
+ },
+ {
+  "start": 152.56,
+  "duration": 4.0,
+  "text": "charts and post-AI, it looks like"
+ },
+ {
+  "start": 155.12,
+  "duration": 3.48,
+  "text": "completely like a penny stock. It's just"
+ },
+ {
+  "start": 156.56,
+  "duration": 3.92,
+  "text": "gone parabolic, right? And so, the"
+ },
+ {
+  "start": 158.6,
+  "duration": 3.64,
+  "text": "question everyone's asking is, is this"
+ },
+ {
+  "start": 160.48,
+  "duration": 4.76,
+  "text": "real? Well, the answer is it's true. If"
+ },
+ {
+  "start": 162.24,
+  "duration": 5.56,
+  "text": "you look at Nvidia specifically,"
+ },
+ {
+  "start": 165.24,
+  "duration": 4.96,
+  "text": "when the AI cycle really kicked off,"
+ },
+ {
+  "start": 167.8,
+  "duration": 4.88,
+  "text": "their GPUs were in incredible amounts of"
+ },
+ {
+  "start": 170.2,
+  "duration": 4.44,
+  "text": "demand. Now, back then, the models used"
+ },
+ {
+  "start": 172.68,
+  "duration": 4.0,
+  "text": "a significant chunk of memory, typically"
+ },
+ {
+  "start": 174.64,
+  "duration": 4.319,
+  "text": "around 30 to 40% of the bill of"
+ },
+ {
+  "start": 176.68,
+  "duration": 4.2,
+  "text": "materials cost for GPUs back then for"
+ },
+ {
+  "start": 178.959,
+  "duration": 3.921,
+  "text": "Nvidia's early models"
+ },
+ {
+  "start": 180.88,
+  "duration": 4.6,
+  "text": "was went to memory, basically. Now, if"
+ },
+ {
+  "start": 182.88,
+  "duration": 4.56,
+  "text": "you fast forward to today, it's 50%. And"
+ },
+ {
+  "start": 185.48,
+  "duration": 3.6,
+  "text": "if you look at every future iteration,"
+ },
+ {
+  "start": 187.44,
+  "duration": 3.04,
+  "text": "including Rubin, Rubin Ultra, and"
+ },
+ {
+  "start": 189.08,
+  "duration": 4.48,
+  "text": "Feynman that is going to be launched"
+ },
+ {
+  "start": 190.48,
+  "duration": 5.0,
+  "text": "later in 2028, it doesn't just require"
+ },
+ {
+  "start": 193.56,
+  "duration": 3.92,
+  "text": "the same amount of memory, it requires"
+ },
+ {
+  "start": 195.48,
+  "duration": 4.44,
+  "text": "two, three, and four X the amount of"
+ },
+ {
+  "start": 197.48,
+  "duration": 4.16,
+  "text": "memory for every single iteration. So,"
+ },
+ {
+  "start": 199.92,
+  "duration": 4.16,
+  "text": "the point being is there is an"
+ },
+ {
+  "start": 201.64,
+  "duration": 4.28,
+  "text": "insatiable amount of demand for memory,"
+ },
+ {
+  "start": 204.08,
+  "duration": 4.24,
+  "text": "and there are different types of memory."
+ },
+ {
+  "start": 205.92,
+  "duration": 4.88,
+  "text": "In fact, AI has created a completely new"
+ },
+ {
+  "start": 208.32,
+  "duration": 4.48,
+  "text": "novel type of memory structure known as"
+ },
+ {
+  "start": 210.8,
+  "duration": 4.8,
+  "text": "HBM, high bandwidth memory, which"
+ },
+ {
+  "start": 212.8,
+  "duration": 4.8,
+  "text": "functions above the status of local"
+ },
+ {
+  "start": 215.6,
+  "duration": 3.84,
+  "text": "genuine DRAM, which is like your your"
+ },
+ {
+  "start": 217.6,
+  "duration": 5.2,
+  "text": "standard DRAM, which a lot of other"
+ },
+ {
+  "start": 219.44,
+  "duration": 5.6,
+  "text": "consumer devices use just for AI"
+ },
+ {
+  "start": 222.8,
+  "duration": 4.52,
+  "text": "specifically. So, the point being is"
+ },
+ {
+  "start": 225.04,
+  "duration": 5.32,
+  "text": "there very limited amounts of memory"
+ },
+ {
+  "start": 227.32,
+  "duration": 5.4,
+  "text": "available, and AI is is eating up pretty"
+ },
+ {
+  "start": 230.36,
+  "duration": 3.88,
+  "text": "much the majority of it right now."
+ },
+ {
+  "start": 232.72,
+  "duration": 3.36,
+  "text": "Yeah, so we have the network effects"
+ },
+ {
+  "start": 234.24,
+  "duration": 3.52,
+  "text": "that are occurring just from AI demand,"
+ },
+ {
+  "start": 236.08,
+  "duration": 3.04,
+  "text": "but the high-bandwidth memory is a key"
+ },
+ {
+  "start": 237.76,
+  "duration": 3.12,
+  "text": "structural difference that I think a lot"
+ },
+ {
+  "start": 239.12,
+  "duration": 4.04,
+  "text": "of people aren't really aware of. If you"
+ },
+ {
+  "start": 240.88,
+  "duration": 3.56,
+  "text": "imagine a single traditional stick of"
+ },
+ {
+  "start": 243.16,
+  "duration": 2.84,
+  "text": "RAM, something that you might see"
+ },
+ {
+  "start": 244.44,
+  "duration": 3.44,
+  "text": "plugged into a computer, you could think"
+ },
+ {
+  "start": 246.0,
+  "duration": 3.76,
+  "text": "of it that's like a one-story warehouse."
+ },
+ {
+  "start": 247.88,
+  "duration": 3.6,
+  "text": "What these AI chips require right next"
+ },
+ {
+  "start": 249.76,
+  "duration": 3.44,
+  "text": "to the GPU is this thing called"
+ },
+ {
+  "start": 251.48,
+  "duration": 4.12,
+  "text": "high-bandwidth memory. And that is a"
+ },
+ {
+  "start": 253.2,
+  "duration": 4.0,
+  "text": "warehouse bisected vertically. Mostly"
+ },
+ {
+  "start": 255.6,
+  "duration": 3.68,
+  "text": "right now it's about 8 to 12 stacks"
+ },
+ {
+  "start": 257.2,
+  "duration": 4.72,
+  "text": "high. Soon there's going to be 16 stacks"
+ },
+ {
+  "start": 259.28,
+  "duration": 4.72,
+  "text": "high. And that requires a lot of very"
+ },
+ {
+  "start": 261.92,
+  "duration": 3.999,
+  "text": "precise materials, a lot of engineering,"
+ },
+ {
+  "start": 264.0,
+  "duration": 4.04,
+  "text": "a lot of resources that make these chips"
+ },
+ {
+  "start": 265.919,
+  "duration": 4.361,
+  "text": "far more complex, but also constrain the"
+ },
+ {
+  "start": 268.04,
+  "duration": 3.76,
+  "text": "supply far more. I mean, each GPU or"
+ },
+ {
+  "start": 270.28,
+  "duration": 3.68,
+  "text": "each stick of memory is now"
+ },
+ {
+  "start": 271.8,
+  "duration": 3.64,
+  "text": "approximately 8 to 12 sticks. So, you"
+ },
+ {
+  "start": 273.96,
+  "duration": 3.32,
+  "text": "have this convergence of a few things."
+ },
+ {
+  "start": 275.44,
+  "duration": 3.8,
+  "text": "One is just the need for them in order"
+ },
+ {
+  "start": 277.28,
+  "duration": 3.76,
+  "text": "to generate tokens, but specifically the"
+ },
+ {
+  "start": 279.24,
+  "duration": 3.8,
+  "text": "need for that high-bandwidth memory that"
+ },
+ {
+  "start": 281.04,
+  "duration": 3.24,
+  "text": "makes a huge difference. So, now not"
+ },
+ {
+  "start": 283.04,
+  "duration": 4.52,
+  "text": "only do we have the supply constraints"
+ },
+ {
+  "start": 284.28,
+  "duration": 5.08,
+  "text": "coming in terms of the actual structural"
+ },
+ {
+  "start": 287.56,
+  "duration": 3.92,
+  "text": "advantages that"
+ },
+ {
+  "start": 289.36,
+  "duration": 3.28,
+  "text": "HBM has, but you also only have three"
+ },
+ {
+  "start": 291.48,
+  "duration": 3.12,
+  "text": "people that actually produce this. There"
+ },
+ {
+  "start": 292.64,
+  "duration": 3.88,
+  "text": "are three manufacturers, and the"
+ },
+ {
+  "start": 294.6,
+  "duration": 2.96,
+  "text": "constraint is so tight that they have"
+ },
+ {
+  "start": 296.52,
+  "duration": 2.96,
+  "text": "actually some of them have stopped"
+ },
+ {
+  "start": 297.56,
+  "duration": 4.04,
+  "text": "making commercially available RAM"
+ },
+ {
+  "start": 299.48,
+  "duration": 4.84,
+  "text": "because they're so focused on building"
+ },
+ {
+  "start": 301.6,
+  "duration": 5.319,
+  "text": "purely me- memory for AI. Yeah, and"
+ },
+ {
+  "start": 304.32,
+  "duration": 5.24,
+  "text": "there's also a a recent shift that"
+ },
+ {
+  "start": 306.919,
+  "duration": 5.041,
+  "text": "has happened within AI in general where"
+ },
+ {
+  "start": 309.56,
+  "duration": 4.92,
+  "text": "previously it was very focused on AI"
+ },
+ {
+  "start": 311.96,
+  "duration": 4.04,
+  "text": "training, and so it was very GPU heavy."
+ },
+ {
+  "start": 314.48,
+  "duration": 3.48,
+  "text": "That's why Nvidia is now like the most"
+ },
+ {
+  "start": 316.0,
+  "duration": 4.08,
+  "text": "valuable company in the world. Now, that"
+ },
+ {
+  "start": 317.96,
+  "duration": 4.16,
+  "text": "recently shifted towards inference."
+ },
+ {
+  "start": 320.08,
+  "duration": 4.28,
+  "text": "Inference is like where you prompt or"
+ },
+ {
+  "start": 322.12,
+  "duration": 4.4,
+  "text": "call on a model and you get an answer"
+ },
+ {
+  "start": 324.36,
+  "duration": 3.84,
+  "text": "back. Instead of humans doing the"
+ },
+ {
+  "start": 326.52,
+  "duration": 4.64,
+  "text": "majority of the inference, we're finding"
+ },
+ {
+  "start": 328.2,
+  "duration": 5.36,
+  "text": "that AI models themselves or AI agents"
+ },
+ {
+  "start": 331.16,
+  "duration": 4.52,
+  "text": "specifically are spending a lot of time"
+ },
+ {
+  "start": 333.56,
+  "duration": 4.2,
+  "text": "thinking, talking amongst each other,"
+ },
+ {
+  "start": 335.68,
+  "duration": 3.96,
+  "text": "coming up with a better output at a"
+ },
+ {
+  "start": 337.76,
+  "duration": 3.4,
+  "text": "better answer. That's what a lot of"
+ },
+ {
+  "start": 339.64,
+  "duration": 3.52,
+  "text": "cutting-edge models and AI products"
+ },
+ {
+  "start": 341.16,
+  "duration": 4.6,
+  "text": "today actually do behind the scenes."
+ },
+ {
+  "start": 343.16,
+  "duration": 4.68,
+  "text": "That requires a lot of inference. Now,"
+ },
+ {
+  "start": 345.76,
+  "duration": 4.48,
+  "text": "if you want to do all that amount of"
+ },
+ {
+  "start": 347.84,
+  "duration": 4.08,
+  "text": "inference, you need not just a little"
+ },
+ {
+  "start": 350.24,
+  "duration": 3.08,
+  "text": "bit more memory, you need a load more"
+ },
+ {
+  "start": 351.92,
+  "duration": 4.28,
+  "text": "memory. So, the argument that's being"
+ },
+ {
+  "start": 353.32,
+  "duration": 6.12,
+  "text": "made right now is in a future where the"
+ },
+ {
+  "start": 356.2,
+  "duration": 5.28,
+  "text": "entire economy is facilitated or propped"
+ },
+ {
+  "start": 359.44,
+  "duration": 4.6,
+  "text": "up by AI agents, you're going to need"
+ },
+ {
+  "start": 361.48,
+  "duration": 5.44,
+  "text": "like 10 to 50x more memory than we have"
+ },
+ {
+  "start": 364.04,
+  "duration": 5.08,
+  "text": "available today. And Ben from"
+ },
+ {
+  "start": 366.92,
+  "duration": 3.76,
+  "text": "Stratechery did an amazing breakdown and"
+ },
+ {
+  "start": 369.12,
+  "duration": 2.8,
+  "text": "I kind of like summarized it here where"
+ },
+ {
+  "start": 370.68,
+  "duration": 3.52,
+  "text": "basically the value of the opportunity"
+ },
+ {
+  "start": 371.92,
+  "duration": 3.92,
+  "text": "is like 10 to 50x from now and we don't"
+ },
+ {
+  "start": 374.2,
+  "duration": 3.68,
+  "text": "currently have enough memory to do that."
+ },
+ {
+  "start": 375.84,
+  "duration": 4.52,
+  "text": "And it immediately reminded me of"
+ },
+ {
+  "start": 377.88,
+  "duration": 4.88,
+  "text": "another company which was Nvidia back"
+ },
+ {
+  "start": 380.36,
+  "duration": 4.0,
+  "text": "when they were building out GPUs for"
+ },
+ {
+  "start": 382.76,
+  "duration": 3.36,
+  "text": "gaming processing, graphics processing"
+ },
+ {
+  "start": 384.36,
+  "duration": 3.04,
+  "text": "specifically, and then they stumbled"
+ },
+ {
+  "start": 386.12,
+  "duration": 3.32,
+  "text": "across this AI thing where they were"
+ },
+ {
+  "start": 387.4,
+  "duration": 4.4,
+  "text": "like, \"Huh, this it also needs parallel"
+ },
+ {
+  "start": 389.44,
+  "duration": 3.96,
+  "text": "computing.\" And now like the demand"
+ },
+ {
+  "start": 391.8,
+  "duration": 3.119,
+  "text": "thing was crazy from AI. The same thing"
+ },
+ {
+  "start": 393.4,
+  "duration": 2.56,
+  "text": "is happening with memory and these"
+ },
+ {
+  "start": 394.919,
+  "duration": 2.721,
+  "text": "memory manufacturers are going to"
+ },
+ {
+  "start": 395.96,
+  "duration": 3.24,
+  "text": "benefit the most."
+ },
+ {
+  "start": 397.64,
+  "duration": 3.6,
+  "text": "So, we're going to get into what"
+ },
+ {
+  "start": 399.2,
+  "duration": 3.84,
+  "text": "companies are best positioned for"
+ },
+ {
+  "start": 401.24,
+  "duration": 3.76,
+  "text": "memory. But, prior to that, it it's"
+ },
+ {
+  "start": 403.04,
+  "duration": 3.48,
+  "text": "probably makes sense to explain why this"
+ },
+ {
+  "start": 405.0,
+  "duration": 3.64,
+  "text": "time is different, why the clock is"
+ },
+ {
+  "start": 406.52,
+  "duration": 4.04,
+  "text": "ticking, where there's a perhaps a"
+ },
+ {
+  "start": 408.64,
+  "duration": 3.92,
+  "text": "limited opportunity before the market"
+ },
+ {
+  "start": 410.56,
+  "duration": 3.8,
+  "text": "starts to realize this structural"
+ },
+ {
+  "start": 412.56,
+  "duration": 3.16,
+  "text": "change. Now, we mentioned the problems"
+ },
+ {
+  "start": 414.36,
+  "duration": 3.72,
+  "text": "that are occurring in terms of just"
+ },
+ {
+  "start": 415.72,
+  "duration": 3.68,
+  "text": "supply side due to the invention of HBM"
+ },
+ {
+  "start": 418.08,
+  "duration": 3.36,
+  "text": "and just the requirement of that in"
+ },
+ {
+  "start": 419.4,
+  "duration": 4.08,
+  "text": "every single GPU. But, there's also a"
+ },
+ {
+  "start": 421.44,
+  "duration": 3.72,
+  "text": "software side demand vector as well,"
+ },
+ {
+  "start": 423.48,
+  "duration": 2.76,
+  "text": "which is the rise of agents and we've"
+ },
+ {
+  "start": 425.16,
+  "duration": 2.32,
+  "text": "mentioned this in a previous episode,"
+ },
+ {
+  "start": 426.24,
+  "duration": 3.8,
+  "text": "but I think it's important to double"
+ },
+ {
+  "start": 427.48,
+  "duration": 4.52,
+  "text": "down on is the idea that you're not just"
+ },
+ {
+  "start": 430.04,
+  "duration": 4.16,
+  "text": "talking to a singular chatbot anymore."
+ },
+ {
+  "start": 432.0,
+  "duration": 4.08,
+  "text": "And when you send a query to an LLM like"
+ },
+ {
+  "start": 434.2,
+  "duration": 3.32,
+  "text": "ChatGPT or Claude, you create this thing"
+ },
+ {
+  "start": 436.08,
+  "duration": 3.0,
+  "text": "called the KB cache and that uses a lot"
+ },
+ {
+  "start": 437.52,
+  "duration": 4.0,
+  "text": "of memory. It stores a lot of the"
+ },
+ {
+  "start": 439.08,
+  "duration": 4.48,
+  "text": "context inside of this narrow window."
+ },
+ {
+  "start": 441.52,
+  "duration": 3.56,
+  "text": "Now, what happens with agents, which is"
+ },
+ {
+  "start": 443.56,
+  "duration": 2.68,
+  "text": "the new paradigm, which is what a lot of"
+ },
+ {
+  "start": 445.08,
+  "duration": 2.44,
+  "text": "these companies are shifting to and a"
+ },
+ {
+  "start": 446.24,
+  "duration": 4.04,
+  "text": "lot of people who are doing productive"
+ },
+ {
+  "start": 447.52,
+  "duration": 4.88,
+  "text": "work are actually using, those agents,"
+ },
+ {
+  "start": 450.28,
+  "duration": 3.639,
+  "text": "each one consumes their own KB cache,"
+ },
+ {
+  "start": 452.4,
+  "duration": 4.2,
+  "text": "which means it needs if you have 20"
+ },
+ {
+  "start": 453.919,
+  "duration": 4.441,
+  "text": "agents, you need 20 instances of memory."
+ },
+ {
+  "start": 456.6,
+  "duration": 3.4,
+  "text": "And there is no sign of that trend"
+ },
+ {
+  "start": 458.36,
+  "duration": 4.0,
+  "text": "slowing down where there's more"
+ },
+ {
+  "start": 460.0,
+  "duration": 4.04,
+  "text": "instances or more demand for agents,"
+ },
+ {
+  "start": 462.36,
+  "duration": 3.8,
+  "text": "which means more context that needs to"
+ },
+ {
+  "start": 464.04,
+  "duration": 3.8,
+  "text": "be remembered, which means significantly"
+ },
+ {
+  "start": 466.16,
+  "duration": 3.8,
+  "text": "more of that HBM, which is already"
+ },
+ {
+  "start": 467.84,
+  "duration": 5.08,
+  "text": "supply constrained. In fact, if you want"
+ },
+ {
+  "start": 469.96,
+  "duration": 6.12,
+  "text": "to get some memory now, lead times are"
+ },
+ {
+  "start": 472.92,
+  "duration": 4.64,
+  "text": "extended currently to the end of 2027"
+ },
+ {
+  "start": 476.08,
+  "duration": 3.56,
+  "text": "because there's just this inability to"
+ },
+ {
+  "start": 477.56,
+  "duration": 3.56,
+  "text": "scale production. And I think when we"
+ },
+ {
+  "start": 479.64,
+  "duration": 3.16,
+  "text": "answer the question of why this time is"
+ },
+ {
+  "start": 481.12,
+  "duration": 3.52,
+  "text": "different, there are these unique"
+ },
+ {
+  "start": 482.8,
+  "duration": 3.36,
+  "text": "structural changes both on the hardware"
+ },
+ {
+  "start": 484.64,
+  "duration": 4.96,
+  "text": "demand side, but also on the software"
+ },
+ {
+  "start": 486.16,
+  "duration": 5.92,
+  "text": "supply side that both point to"
+ },
+ {
+  "start": 489.6,
+  "duration": 3.76,
+  "text": "a pretty far out window in which you"
+ },
+ {
+  "start": 492.08,
+  "duration": 3.56,
+  "text": "should start to worry about demand"
+ },
+ {
+  "start": 493.36,
+  "duration": 4.36,
+  "text": "because there is just a very clear trend"
+ },
+ {
+  "start": 495.64,
+  "duration": 4.48,
+  "text": "in one direction and a very clear under"
+ },
+ {
+  "start": 497.72,
+  "duration": 3.76,
+  "text": "indexing of the ability to supply all of"
+ },
+ {
+  "start": 500.12,
+  "duration": 2.48,
+  "text": "the memory required to fulfill that"
+ },
+ {
+  "start": 501.48,
+  "duration": 3.12,
+  "text": "trend. So, I think that's that's"
+ },
+ {
+  "start": 502.6,
+  "duration": 3.36,
+  "text": "something worth noting is that there are"
+ },
+ {
+  "start": 504.6,
+  "duration": 3.72,
+  "text": "demands for this coming from all these"
+ },
+ {
+  "start": 505.96,
+  "duration": 4.88,
+  "text": "different areas. There's a physical"
+ },
+ {
+  "start": 508.32,
+  "duration": 4.399,
+  "text": "constraint to building memory."
+ },
+ {
+  "start": 510.84,
+  "duration": 4.4,
+  "text": "The top three providers"
+ },
+ {
+  "start": 512.719,
+  "duration": 4.801,
+  "text": "cannot physically build out more"
+ },
+ {
+  "start": 515.24,
+  "duration": 4.4,
+  "text": "capacity. In fact, I was reading a story"
+ },
+ {
+  "start": 517.52,
+  "duration": 5.88,
+  "text": "earlier this week where apparently a"
+ },
+ {
+  "start": 519.64,
+  "duration": 5.92,
+  "text": "bunch different AI customers have been"
+ },
+ {
+  "start": 523.4,
+  "duration": 5.68,
+  "text": "offering Micron and the likes of Samsung"
+ },
+ {
+  "start": 525.56,
+  "duration": 5.6,
+  "text": "and SK Hynix to help them build out or"
+ },
+ {
+  "start": 529.08,
+  "duration": 5.44,
+  "text": "purchase equipment in exchange for"
+ },
+ {
+  "start": 531.16,
+  "duration": 5.72,
+  "text": "guaranteed capacity or supply in 2027"
+ },
+ {
+  "start": 534.52,
+  "duration": 4.24,
+  "text": "and 2028, right? You're not exaggerating"
+ },
+ {
+  "start": 536.88,
+  "duration": 4.52,
+  "text": "that like currently where where they're"
+ },
+ {
+  "start": 538.76,
+  "duration": 4.28,
+  "text": "booked up until the end of 2027. And so"
+ },
+ {
+  "start": 541.4,
+  "duration": 4.16,
+  "text": "there's a physical constraint there."
+ },
+ {
+  "start": 543.04,
+  "duration": 4.04,
+  "text": "Typically in a bubble, whether it's a"
+ },
+ {
+  "start": 545.56,
+  "duration": 4.68,
+  "text": "memory bubble or a tech bubble in"
+ },
+ {
+  "start": 547.08,
+  "duration": 5.2,
+  "text": "general, you have some version of these"
+ },
+ {
+  "start": 550.24,
+  "duration": 4.96,
+  "text": "companies faking demand. And they're"
+ },
+ {
+  "start": 552.28,
+  "duration": 4.6,
+  "text": "like levering up to like create a supply"
+ },
+ {
+  "start": 555.2,
+  "duration": 3.52,
+  "text": "which ends up becoming an over supply."
+ },
+ {
+  "start": 556.88,
+  "duration": 3.44,
+  "text": "So, there's too much of the product out"
+ },
+ {
+  "start": 558.72,
+  "duration": 3.52,
+  "text": "there and so prices kind of like crash,"
+ },
+ {
+  "start": 560.32,
+  "duration": 4.6,
+  "text": "demand kind of like sinks."
+ },
+ {
+  "start": 562.24,
+  "duration": 4.24,
+  "text": "That isn't the case here. If you look at"
+ },
+ {
+  "start": 564.92,
+  "duration": 2.76,
+  "text": "every quarterly earnings report from"
+ },
+ {
+  "start": 566.48,
+  "duration": 2.92,
+  "text": "each of these"
+ },
+ {
+  "start": 567.68,
+  "duration": 4.28,
+  "text": "three manufacturers who are all public"
+ },
+ {
+  "start": 569.4,
+  "duration": 5.08,
+  "text": "by the way, you can see that these back"
+ },
+ {
+  "start": 571.96,
+  "duration": 4.76,
+  "text": "orders, that these bookings are not only"
+ },
+ {
+  "start": 574.48,
+  "duration": 3.76,
+  "text": "legitimate, but they're already paid for"
+ },
+ {
+  "start": 576.72,
+  "duration": 3.4,
+  "text": "in advance, which typically doesn't"
+ },
+ {
+  "start": 578.24,
+  "duration": 3.72,
+  "text": "happen with any of these contracts. So,"
+ },
+ {
+  "start": 580.12,
+  "duration": 3.96,
+  "text": "you have legitimate cash on the books"
+ },
+ {
+  "start": 581.96,
+  "duration": 4.6,
+  "text": "that you can then use as a cash"
+ },
+ {
+  "start": 584.08,
+  "duration": 3.8,
+  "text": "projection or a forward projection for a"
+ },
+ {
+  "start": 586.56,
+  "duration": 3.6,
+  "text": "lot of these companies. In fact, if you"
+ },
+ {
+  "start": 587.88,
+  "duration": 5.52,
+  "text": "look at Micron, their forwards earnings"
+ },
+ {
+  "start": 590.16,
+  "duration": 5.2,
+  "text": "right now is under 10, which isn't"
+ },
+ {
+  "start": 593.4,
+  "duration": 3.2,
+  "text": "definable within a bubble where if you"
+ },
+ {
+  "start": 595.36,
+  "duration": 3.6,
+  "text": "look at it in like past historical"
+ },
+ {
+  "start": 596.6,
+  "duration": 4.28,
+  "text": "cycles, that typically hits around 30 to"
+ },
+ {
+  "start": 598.96,
+  "duration": 4.64,
+  "text": "between 30 to 50 forwards earnings"
+ },
+ {
+  "start": 600.88,
+  "duration": 5.08,
+  "text": "ratio. So, the point is it's legitimate"
+ },
+ {
+  "start": 603.6,
+  "duration": 4.92,
+  "text": "as far as we can say. Now, skeptics are"
+ },
+ {
+  "start": 605.96,
+  "duration": 4.6,
+  "text": "saying, \"Hmm, maybe it's the the"
+ },
+ {
+  "start": 608.52,
+  "duration": 3.32,
+  "text": "earnings that is the bubble.\" So, the"
+ },
+ {
+  "start": 610.56,
+  "duration": 4.0,
+  "text": "earnings that they're reporting isn't"
+ },
+ {
+  "start": 611.84,
+  "duration": 4.48,
+  "text": "actually real, but it that's harder to"
+ },
+ {
+  "start": 614.56,
+  "duration": 3.12,
+  "text": "to pick apart than what we're seeing"
+ },
+ {
+  "start": 616.32,
+  "duration": 2.28,
+  "text": "right now. Yeah, I was actually going to"
+ },
+ {
+  "start": 617.68,
+  "duration": 3.36,
+  "text": "mention, I think that's such an"
+ },
+ {
+  "start": 618.6,
+  "duration": 3.6,
+  "text": "important point. The idea that although"
+ },
+ {
+  "start": 621.04,
+  "duration": 3.8,
+  "text": "these companies are trading so much"
+ },
+ {
+  "start": 622.2,
+  "duration": 4.16,
+  "text": "higher, SanDisk is up 1,500%. The"
+ },
+ {
+  "start": 624.84,
+  "duration": 3.0,
+  "text": "forward PE ratio, which is the price to"
+ },
+ {
+  "start": 626.36,
+  "duration": 3.28,
+  "text": "earnings, basically what premium it"
+ },
+ {
+  "start": 627.84,
+  "duration": 4.6,
+  "text": "trades for on a relative basis versus"
+ },
+ {
+  "start": 629.64,
+  "duration": 5.56,
+  "text": "what it's worth today, is only 9 to 12x."
+ },
+ {
+  "start": 632.44,
+  "duration": 5.24,
+  "text": "And it's lower for Samsung at 7x. And"
+ },
+ {
+  "start": 635.2,
+  "duration": 4.2,
+  "text": "it's even lower for SK Hynix at 5 to 6x."
+ },
+ {
+  "start": 637.68,
+  "duration": 3.96,
+  "text": "So, they're not really trading at a"
+ },
+ {
+  "start": 639.4,
+  "duration": 4.28,
+  "text": "premium relative to what they're guiding"
+ },
+ {
+  "start": 641.64,
+  "duration": 3.44,
+  "text": "to their estimates and revenue to be. If"
+ },
+ {
+  "start": 643.68,
+  "duration": 3.6,
+  "text": "you take a company like Tesla, I think"
+ },
+ {
+  "start": 645.08,
+  "duration": 4.16,
+  "text": "that's currently trading at 40 to 50x."
+ },
+ {
+  "start": 647.28,
+  "duration": 5.28,
+  "text": "And companies like Microsoft or Amazon"
+ },
+ {
+  "start": 649.24,
+  "duration": 4.84,
+  "text": "are are like 15 to 20x. So, these memory"
+ },
+ {
+  "start": 652.56,
+  "duration": 3.279,
+  "text": "stocks on a relative basis are actually"
+ },
+ {
+  "start": 654.08,
+  "duration": 4.28,
+  "text": "valued pretty in line with what you'd"
+ },
+ {
+  "start": 655.839,
+  "duration": 4.081,
+  "text": "expect for a industry that's doing very"
+ },
+ {
+  "start": 658.36,
+  "duration": 3.479,
+  "text": "well. And that's noteworthy. So, let's"
+ },
+ {
+  "start": 659.92,
+  "duration": 4.2,
+  "text": "get into the actual stocks, the"
+ },
+ {
+  "start": 661.839,
+  "duration": 3.561,
+  "text": "companies that people can participate in"
+ },
+ {
+  "start": 664.12,
+  "duration": 2.92,
+  "text": "or at least look at if they're"
+ },
+ {
+  "start": 665.4,
+  "duration": 4.52,
+  "text": "interested in participating in this."
+ },
+ {
+  "start": 667.04,
+  "duration": 4.32,
+  "text": "There are three large players. There is"
+ },
+ {
+  "start": 669.92,
+  "duration": 3.36,
+  "text": "SK Hynix, there's Samsung, and there's"
+ },
+ {
+  "start": 671.36,
+  "duration": 3.6,
+  "text": "SanDisk. I'm seeing another ticker here,"
+ },
+ {
+  "start": 673.28,
+  "duration": 4.8,
+  "text": "which perhaps you could walk us through,"
+ },
+ {
+  "start": 674.96,
+  "duration": 3.24,
+  "text": "which is MU up 864%. Why is that up so"
+ },
+ {
+  "start": 678.08,
+  "duration": 2.08,
+  "text": "much?"
+ },
+ {
+  "start": 678.2,
+  "duration": 5.48,
+  "text": ">> Yeah, I mean, Mike, Mike, it's Micron."
+ },
+ {
+  "start": 680.16,
+  "duration": 6.04,
+  "text": "Micron is up over 8x over the last year."
+ },
+ {
+  "start": 683.68,
+  "duration": 4.24,
+  "text": "The primary reason for that is the other"
+ },
+ {
+  "start": 686.2,
+  "duration": 3.44,
+  "text": "two companies, the biggest memory"
+ },
+ {
+  "start": 687.92,
+  "duration": 4.6,
+  "text": "manufacturers, which is SK Hynix and"
+ },
+ {
+  "start": 689.64,
+  "duration": 4.32,
+  "text": "Samsung Electronics, are based in Korea."
+ },
+ {
+  "start": 692.52,
+  "duration": 3.0,
+  "text": "So, if you're in the West or if you're"
+ },
+ {
+  "start": 693.96,
+  "duration": 3.6,
+  "text": "in America specifically and you want to"
+ },
+ {
+  "start": 695.52,
+  "duration": 4.68,
+  "text": "get exposure to these stocks, it's not"
+ },
+ {
+  "start": 697.56,
+  "duration": 4.44,
+  "text": "as easy as going on to your Chase stock"
+ },
+ {
+  "start": 700.2,
+  "duration": 2.92,
+  "text": "account and purchasing these. You can't"
+ },
+ {
+  "start": 702.0,
+  "duration": 2.56,
+  "text": "exactly do that. There's a few more"
+ },
+ {
+  "start": 703.12,
+  "duration": 4.16,
+  "text": "hoops to jump through and most people"
+ },
+ {
+  "start": 704.56,
+  "duration": 4.36,
+  "text": "aren't willing to to do that. So, um"
+ },
+ {
+  "start": 707.28,
+  "duration": 4.76,
+  "text": "another way of getting exposure to this"
+ },
+ {
+  "start": 708.92,
+  "duration": 5.08,
+  "text": "thing is to buy the main American memory"
+ },
+ {
+  "start": 712.04,
+  "duration": 3.88,
+  "text": "manufacturer and there is one clear"
+ },
+ {
+  "start": 714.0,
+  "duration": 4.12,
+  "text": "leader, which is Micron. So, their stock"
+ },
+ {
+  "start": 715.92,
+  "duration": 4.32,
+  "text": "has absolutely set and to be fair, in"
+ },
+ {
+  "start": 718.12,
+  "duration": 3.52,
+  "text": "Micron's defense, they produce a really"
+ },
+ {
+  "start": 720.24,
+  "duration": 3.4,
+  "text": "good product and they are one of the"
+ },
+ {
+  "start": 721.64,
+  "duration": 4.32,
+  "text": "advanced supplies. But, if you want to"
+ },
+ {
+  "start": 723.64,
+  "duration": 4.6,
+  "text": "talk about who the king is, it is SK"
+ },
+ {
+  "start": 725.96,
+  "duration": 5.72,
+  "text": "Hynix. They have been the sole and main"
+ },
+ {
+  "start": 728.24,
+  "duration": 5.52,
+  "text": "provider for memory uh for Nvidia uh and"
+ },
+ {
+  "start": 731.68,
+  "duration": 3.92,
+  "text": "all their future GPUs. In fact, um in"
+ },
+ {
+  "start": 733.76,
+  "duration": 3.76,
+  "text": "the same way that Nvidia has booked out"
+ },
+ {
+  "start": 735.6,
+  "duration": 3.52,
+  "text": "the majority of capacity for TSMC to"
+ },
+ {
+  "start": 737.52,
+  "duration": 3.64,
+  "text": "build their GPUs, they have done the"
+ },
+ {
+  "start": 739.12,
+  "duration": 3.2,
+  "text": "same with SK Hynix. So, the reason why"
+ },
+ {
+  "start": 741.16,
+  "duration": 3.12,
+  "text": "those people that I mentioned earlier"
+ },
+ {
+  "start": 742.32,
+  "duration": 3.64,
+  "text": "are trying to like pay off SK Hynix for"
+ },
+ {
+  "start": 744.28,
+  "duration": 3.96,
+  "text": "guaranteed supply in the future is"
+ },
+ {
+  "start": 745.96,
+  "duration": 4.64,
+  "text": "because Nvidia owns the monopoly on all"
+ },
+ {
+  "start": 748.24,
+  "duration": 4.12,
+  "text": "capacity for SK Hynix going forward. So,"
+ },
+ {
+  "start": 750.6,
+  "duration": 3.8,
+  "text": "SK Hynix is like the strongest. Samsung"
+ },
+ {
+  "start": 752.36,
+  "duration": 3.6,
+  "text": "Electronics is next. Samsung Electronics"
+ },
+ {
+  "start": 754.4,
+  "duration": 3.68,
+  "text": "does a ton of other stuff, which is why"
+ },
+ {
+  "start": 755.96,
+  "duration": 3.72,
+  "text": "it's not a pure concentrated bet on"
+ },
+ {
+  "start": 758.08,
+  "duration": 3.64,
+  "text": "memory. And then you have Micron, which"
+ },
+ {
+  "start": 759.68,
+  "duration": 4.72,
+  "text": "is like the American bet. Now, what I"
+ },
+ {
+  "start": 761.72,
+  "duration": 4.84,
+  "text": "want to speak about is um that ETF I"
+ },
+ {
+  "start": 764.4,
+  "duration": 4.4,
+  "text": "mentioned earlier, Josh, that launched"
+ },
+ {
+  "start": 766.56,
+  "duration": 4.56,
+  "text": "six weeks ago. That is like the fastest"
+ },
+ {
+  "start": 768.8,
+  "duration": 3.72,
+  "text": "growing ETF. I think it's like $5"
+ },
+ {
+  "start": 771.12,
+  "duration": 4.36,
+  "text": "billion worth of inflows over the last"
+ },
+ {
+  "start": 772.52,
+  "duration": 5.24,
+  "text": "five weeks or $6 billion. Um it's this"
+ },
+ {
+  "start": 775.48,
+  "duration": 5.16,
+  "text": "thing called DRAM. It's a fantastic"
+ },
+ {
+  "start": 777.76,
+  "duration": 5.16,
+  "text": "ticker and it's a memory ETF. And the"
+ },
+ {
+  "start": 780.64,
+  "duration": 3.76,
+  "text": "reason why it's so unique is two"
+ },
+ {
+  "start": 782.92,
+  "duration": 5.36,
+  "text": "reasons. One, it's accessible in the"
+ },
+ {
+  "start": 784.4,
+  "duration": 6.2,
+  "text": "West, but two, it's a basket exposure to"
+ },
+ {
+  "start": 788.28,
+  "duration": 5.04,
+  "text": "those two Korean companies that I"
+ },
+ {
+  "start": 790.6,
+  "duration": 5.0,
+  "text": "mentioned earlier on. It owns SK Hynix"
+ },
+ {
+  "start": 793.32,
+  "duration": 4.68,
+  "text": "shares. It owns Samsung Electronics"
+ },
+ {
+  "start": 795.6,
+  "duration": 3.76,
+  "text": "shares, but it also owns uh Micron. In"
+ },
+ {
+  "start": 798.0,
+  "duration": 4.04,
+  "text": "fact, all three of these companies, I"
+ },
+ {
+  "start": 799.36,
+  "duration": 4.28,
+  "text": "think make up around 70% of the entire"
+ },
+ {
+  "start": 802.04,
+  "duration": 4.48,
+  "text": "basket. So, it's a very concentrated"
+ },
+ {
+  "start": 803.64,
+  "duration": 4.8,
+  "text": "play on memory, AI memory specifically."
+ },
+ {
+  "start": 806.52,
+  "duration": 4.24,
+  "text": "And then it also owns smaller stakes in"
+ },
+ {
+  "start": 808.44,
+  "duration": 3.72,
+  "text": "the likes of SanDisk and Westgate, which"
+ },
+ {
+  "start": 810.76,
+  "duration": 3.36,
+  "text": "is a different type of memory that is"
+ },
+ {
+  "start": 812.16,
+  "duration": 3.0,
+  "text": "still equally important for the AI"
+ },
+ {
+  "start": 814.12,
+  "duration": 3.0,
+  "text": "trade."
+ },
+ {
+  "start": 815.16,
+  "duration": 3.44,
+  "text": "We have a great visual on this. I think"
+ },
+ {
+  "start": 817.12,
+  "duration": 3.36,
+  "text": "this is probably what most people will"
+ },
+ {
+  "start": 818.6,
+  "duration": 3.72,
+  "text": "be interested in participating in. Just"
+ },
+ {
+  "start": 820.48,
+  "duration": 3.72,
+  "text": "showing the holdings within this. I"
+ },
+ {
+  "start": 822.32,
+  "duration": 3.4,
+  "text": "mean, this is the access that you want"
+ },
+ {
+  "start": 824.2,
+  "duration": 4.84,
+  "text": "if you want access to the Korean"
+ },
+ {
+  "start": 825.72,
+  "duration": 7.56,
+  "text": "companies. It has 24% SK Hynix, 25%"
+ },
+ {
+  "start": 829.04,
+  "duration": 6.4,
+  "text": "Micron Technology, 5% in WD, 6% Seagate."
+ },
+ {
+  "start": 833.28,
+  "duration": 4.16,
+  "text": "Uh Samsung is 20%. So, this is probably"
+ },
+ {
+  "start": 835.44,
+  "duration": 3.12,
+  "text": "the most balanced basket of exposure."
+ },
+ {
+  "start": 837.44,
+  "duration": 2.32,
+  "text": "This is personally what I'm most"
+ },
+ {
+  "start": 838.56,
+  "duration": 2.88,
+  "text": "interested in if you don't want to think"
+ },
+ {
+  "start": 839.76,
+  "duration": 3.36,
+  "text": "about it too much. You just set it and"
+ },
+ {
+  "start": 841.44,
+  "duration": 3.44,
+  "text": "forget it. Uh Elish, you mentioned this"
+ },
+ {
+  "start": 843.12,
+  "duration": 3.56,
+  "text": "to me a little while ago, and since then"
+ },
+ {
+  "start": 844.88,
+  "duration": 4.04,
+  "text": "it has gone absolutely nuclear. This"
+ },
+ {
+  "start": 846.68,
+  "duration": 3.56,
+  "text": "seems to be the singular place in which"
+ },
+ {
+  "start": 848.92,
+  "duration": 3.08,
+  "text": "people are converging on if they don't"
+ },
+ {
+  "start": 850.24,
+  "duration": 4.24,
+  "text": "want to do all the hard work of picking"
+ },
+ {
+  "start": 852.0,
+  "duration": 4.4,
+  "text": "winners and losers. In fact, this has"
+ },
+ {
+  "start": 854.48,
+  "duration": 4.52,
+  "text": "recently gotten enough attention to"
+ },
+ {
+  "start": 856.4,
+  "duration": 4.8,
+  "text": "where they have leveled it up even once"
+ },
+ {
+  "start": 859.0,
+  "duration": 4.4,
+  "text": "more. So, now there is a ticker that"
+ },
+ {
+  "start": 861.2,
+  "duration": 3.96,
+  "text": "goes by the name of just RAM instead of"
+ },
+ {
+  "start": 863.4,
+  "duration": 3.44,
+  "text": "DRAM, which is the ETF that covers"
+ },
+ {
+  "start": 865.16,
+  "duration": 5.2,
+  "text": "basically the entire memory market. And"
+ },
+ {
+  "start": 866.84,
+  "duration": 5.44,
+  "text": "this is a 2x leverage long memory ETF"
+ },
+ {
+  "start": 870.36,
+  "duration": 3.72,
+  "text": "that is going to be launching very soon."
+ },
+ {
+  "start": 872.28,
+  "duration": 3.2,
+  "text": "So, if you really want to go risk on, if"
+ },
+ {
+  "start": 874.08,
+  "duration": 3.6,
+  "text": "you really believe in the memory trade"
+ },
+ {
+  "start": 875.48,
+  "duration": 5.72,
+  "text": "over a long period of time, there are"
+ },
+ {
+  "start": 877.68,
+  "duration": 5.24,
+  "text": "tools available to be able to enable you"
+ },
+ {
+  "start": 881.2,
+  "duration": 3.12,
+  "text": "to gamble on this to the full extent."
+ },
+ {
+  "start": 882.92,
+  "duration": 3.04,
+  "text": "I'll probably just stick with the"
+ },
+ {
+  "start": 884.32,
+  "duration": 3.44,
+  "text": "regular DRAM ETF, but for those"
+ },
+ {
+  "start": 885.96,
+  "duration": 3.12,
+  "text": "ambitious, this is probably the best way"
+ },
+ {
+  "start": 887.76,
+  "duration": 2.76,
+  "text": "to get access to those individuals,"
+ },
+ {
+  "start": 889.08,
+  "duration": 3.16,
+  "text": "particularly if you listen in the United"
+ },
+ {
+  "start": 890.52,
+  "duration": 3.88,
+  "text": "States like most of us do, and you want"
+ },
+ {
+  "start": 892.24,
+  "duration": 3.96,
+  "text": "access to those Korean powerhouses. Uh"
+ },
+ {
+  "start": 894.4,
+  "duration": 4.0,
+  "text": "this is a pretty good way of doing it."
+ },
+ {
+  "start": 896.2,
+  "duration": 4.72,
+  "text": "Now, I'm sure what a lot of listeners"
+ },
+ {
+  "start": 898.4,
+  "duration": 5.04,
+  "text": "are thinking as as you're hearing what"
+ },
+ {
+  "start": 900.92,
+  "duration": 6.36,
+  "text": "we're saying is, \"Okay, well, all these"
+ },
+ {
+  "start": 903.44,
+  "duration": 5.52,
+  "text": "stocks are up five to eight X. Um we've"
+ },
+ {
+  "start": 907.28,
+  "duration": 3.4,
+  "text": "completely missed the trade. Why on"
+ },
+ {
+  "start": 908.96,
+  "duration": 3.24,
+  "text": "earth would we potentially want to"
+ },
+ {
+  "start": 910.68,
+  "duration": 3.68,
+  "text": "invest in this? Is this a bubble? Is"
+ },
+ {
+  "start": 912.2,
+  "duration": 4.76,
+  "text": "this going to pop?\" And you know, there"
+ },
+ {
+  "start": 914.36,
+  "duration": 4.08,
+  "text": "is feasibility to argue that that might"
+ },
+ {
+  "start": 916.96,
+  "duration": 3.28,
+  "text": "be the case. This time that this time"
+ },
+ {
+  "start": 918.44,
+  "duration": 4.64,
+  "text": "isn't actually different. In fact, if we"
+ },
+ {
+  "start": 920.24,
+  "duration": 5.6,
+  "text": "look at the historical context of these"
+ },
+ {
+  "start": 923.08,
+  "duration": 6.64,
+  "text": "memory suppliers, on the left here in"
+ },
+ {
+  "start": 925.84,
+  "duration": 5.36,
+  "text": "2000, there were 11 main manufacturers"
+ },
+ {
+  "start": 929.72,
+  "duration": 3.32,
+  "text": "of memory. And it's important to"
+ },
+ {
+  "start": 931.2,
+  "duration": 3.84,
+  "text": "understand that memory has gone through"
+ },
+ {
+  "start": 933.04,
+  "duration": 5.08,
+  "text": "boom and bust cycles for the better part"
+ },
+ {
+  "start": 935.04,
+  "duration": 5.24,
+  "text": "of the last two to three decades. And"
+ },
+ {
+  "start": 938.12,
+  "duration": 4.0,
+  "text": "with every boom and bust cycle, you end"
+ },
+ {
+  "start": 940.28,
+  "duration": 4.08,
+  "text": "up with fewer players, which brings us"
+ },
+ {
+  "start": 942.12,
+  "duration": 4.16,
+  "text": "over to the right over here. Which This"
+ },
+ {
+  "start": 944.36,
+  "duration": 3.64,
+  "text": "is funny. This is in 2013, Josh. So"
+ },
+ {
+  "start": 946.28,
+  "duration": 3.92,
+  "text": "these three have have kind of stuck it"
+ },
+ {
+  "start": 948.0,
+  "duration": 4.72,
+  "text": "out. Um you have three companies which"
+ },
+ {
+  "start": 950.2,
+  "duration": 5.48,
+  "text": "basically dominate memory manufacturing"
+ },
+ {
+  "start": 952.72,
+  "duration": 3.76,
+  "text": "in its entirety. So the question now is"
+ },
+ {
+  "start": 955.68,
+  "duration": 2.88,
+  "text": "um"
+ },
+ {
+  "start": 956.48,
+  "duration": 4.36,
+  "text": "is this going to happen in the same way?"
+ },
+ {
+  "start": 958.56,
+  "duration": 5.28,
+  "text": "Now there's two sides of this argument."
+ },
+ {
+  "start": 960.84,
+  "duration": 7.0,
+  "text": "The side that argues against this thesis"
+ },
+ {
+  "start": 963.84,
+  "duration": 5.08,
+  "text": "is um AI has created a demand sink for"
+ },
+ {
+  "start": 967.84,
+  "duration": 2.52,
+  "text": "the reasons that we mentioned earlier,"
+ },
+ {
+  "start": 968.92,
+  "duration": 3.44,
+  "text": "agentic AI, the fact that you need it"
+ },
+ {
+  "start": 970.36,
+  "duration": 4.24,
+  "text": "for all successive GPUs in larger"
+ },
+ {
+  "start": 972.36,
+  "duration": 4.44,
+  "text": "quantities than we've seen in any other"
+ },
+ {
+  "start": 974.6,
+  "duration": 4.6,
+  "text": "technology shift. And that is the case."
+ },
+ {
+  "start": 976.8,
+  "duration": 4.56,
+  "text": "AI is pretty pervasive across every"
+ },
+ {
+  "start": 979.2,
+  "duration": 3.44,
+  "text": "single industry. So if you assume that"
+ },
+ {
+  "start": 981.36,
+  "duration": 3.72,
+  "text": "every single industry is going to have"
+ },
+ {
+  "start": 982.64,
+  "duration": 4.24,
+  "text": "some form of AI model that changes the"
+ },
+ {
+  "start": 985.08,
+  "duration": 4.0,
+  "text": "way that the industry works or AI agents"
+ },
+ {
+  "start": 986.88,
+  "duration": 5.52,
+  "text": "that can automate, say, I don't know, 10"
+ },
+ {
+  "start": 989.08,
+  "duration": 5.4,
+  "text": "to 40% of a working roles there, you can"
+ },
+ {
+  "start": 992.4,
+  "duration": 3.32,
+  "text": "then extrapolate to think, well, okay,"
+ },
+ {
+  "start": 994.48,
+  "duration": 2.88,
+  "text": "that's going to need a bunch of memory,"
+ },
+ {
+  "start": 995.72,
+  "duration": 3.68,
+  "text": "a bunch more GPUs, a bunch more CPUs, a"
+ },
+ {
+  "start": 997.36,
+  "duration": 3.92,
+  "text": "bunch more agents um to be able to"
+ },
+ {
+  "start": 999.4,
+  "duration": 3.72,
+  "text": "facilitate that. So you can then kind of"
+ },
+ {
+  "start": 1001.28,
+  "duration": 3.24,
+  "text": "mark up the amount of memory that is"
+ },
+ {
+  "start": 1003.12,
+  "duration": 3.48,
+  "text": "required. And that's why these stocks"
+ },
+ {
+  "start": 1004.52,
+  "duration": 4.24,
+  "text": "have probably a longer way to go. Now"
+ },
+ {
+  "start": 1006.6,
+  "duration": 4.88,
+  "text": "the skeptic would argue, okay, that's"
+ },
+ {
+  "start": 1008.76,
+  "duration": 4.72,
+  "text": "the case for now, but what if we launch"
+ },
+ {
+  "start": 1011.48,
+  "duration": 4.64,
+  "text": "an AI model or GPU which requires much"
+ },
+ {
+  "start": 1013.48,
+  "duration": 4.08,
+  "text": "less memory? Won't that mean that memory"
+ },
+ {
+  "start": 1016.12,
+  "duration": 4.24,
+  "text": "oversupply will happen? What happens"
+ },
+ {
+  "start": 1017.56,
+  "duration": 4.56,
+  "text": "when Micron's uh fab gets launched and"
+ },
+ {
+  "start": 1020.36,
+  "duration": 3.76,
+  "text": "we have a heck ton more memory? Will"
+ },
+ {
+  "start": 1022.12,
+  "duration": 4.4,
+  "text": "that decrease prices and demand? You"
+ },
+ {
+  "start": 1024.12,
+  "duration": 3.92,
+  "text": "could argue yes and no. Jevons paradox,"
+ },
+ {
+  "start": 1026.52,
+  "duration": 3.64,
+  "text": "people will just maybe want more of the"
+ },
+ {
+  "start": 1028.04,
+  "duration": 3.72,
+  "text": "thing, so you may need even more amounts"
+ },
+ {
+  "start": 1030.16,
+  "duration": 3.24,
+  "text": "of memory, but those are both sides of"
+ },
+ {
+  "start": 1031.76,
+  "duration": 3.439,
+  "text": "the opposing argument."
+ },
+ {
+  "start": 1033.4,
+  "duration": 3.919,
+  "text": "Okay, so I guess I have something that I"
+ },
+ {
+  "start": 1035.199,
+  "duration": 3.161,
+  "text": "I'd want to challenge you on in in kind"
+ },
+ {
+  "start": 1037.319,
+  "duration": 2.88,
+  "text": "of supporting why this time is"
+ },
+ {
+  "start": 1038.36,
+  "duration": 3.2,
+  "text": "different. If you think this time is"
+ },
+ {
+  "start": 1040.199,
+  "duration": 2.88,
+  "text": "truly different because when we look at"
+ },
+ {
+  "start": 1041.56,
+  "duration": 3.48,
+  "text": "the historical patterns of what these"
+ },
+ {
+  "start": 1043.079,
+  "duration": 4.681,
+  "text": "memory cycles are like, they generally"
+ },
+ {
+  "start": 1045.04,
+  "duration": 4.56,
+  "text": "last about 18 months and then experience"
+ },
+ {
+  "start": 1047.76,
+  "duration": 6.2,
+  "text": "a pullback of anywhere from like 40 to"
+ },
+ {
+  "start": 1049.6,
+  "duration": 6.48,
+  "text": "75%. This happened in 1995, 99, 2017,"
+ },
+ {
+  "start": 1053.96,
+  "duration": 4.16,
+  "text": "2023 and now this current cycle started"
+ },
+ {
+  "start": 1056.08,
+  "duration": 4.84,
+  "text": "actually in the fourth quarter of 2024."
+ },
+ {
+  "start": 1058.12,
+  "duration": 5.0,
+  "text": "So, we're about month 18 now, which is"
+ },
+ {
+  "start": 1060.92,
+  "duration": 3.96,
+  "text": "where things should be either taking a"
+ },
+ {
+  "start": 1063.12,
+  "duration": 3.8,
+  "text": "turn for the worse or changing for the"
+ },
+ {
+  "start": 1064.88,
+  "duration": 3.92,
+  "text": "better. So, if you're thinking about how"
+ },
+ {
+  "start": 1066.92,
+  "duration": 4.28,
+  "text": "you allocate personally and how you"
+ },
+ {
+  "start": 1068.8,
+  "duration": 4.16,
+  "text": "believe this to go,"
+ },
+ {
+  "start": 1071.2,
+  "duration": 2.96,
+  "text": "this is a pretty pivotal time. If you're"
+ },
+ {
+  "start": 1072.96,
+  "duration": 2.88,
+  "text": "looking at it as if there's like"
+ },
+ {
+  "start": 1074.16,
+  "duration": 3.6,
+  "text": "resistance on the chart, we're at that"
+ },
+ {
+  "start": 1075.84,
+  "duration": 3.4,
+  "text": "resistance right now. We're in month 18."
+ },
+ {
+  "start": 1077.76,
+  "duration": 3.6,
+  "text": "Does it seem like it's more probable"
+ },
+ {
+  "start": 1079.24,
+  "duration": 3.76,
+  "text": "that this actually is different or is"
+ },
+ {
+  "start": 1081.36,
+  "duration": 3.12,
+  "text": "this the natural cycle? Cuz it I mean,"
+ },
+ {
+  "start": 1083.0,
+  "duration": 3.08,
+  "text": "all the signs point to it being"
+ },
+ {
+  "start": 1084.48,
+  "duration": 4.0,
+  "text": "different this time, but you mentioned,"
+ },
+ {
+  "start": 1086.08,
+  "duration": 3.92,
+  "text": "I mean, the ETF it doubled in 5 weeks."
+ },
+ {
+  "start": 1088.48,
+  "duration": 3.12,
+  "text": "So, a lot of that like easy beta that"
+ },
+ {
+  "start": 1090.0,
+  "duration": 3.28,
+  "text": "people had is gone. Is there still"
+ },
+ {
+  "start": 1091.6,
+  "duration": 3.6,
+  "text": "opportunity for the upside and and what"
+ },
+ {
+  "start": 1093.28,
+  "duration": 4.2,
+  "text": "time scale are you thinking about? If"
+ },
+ {
+  "start": 1095.2,
+  "duration": 3.96,
+  "text": "you ask me personally, I do think that"
+ },
+ {
+  "start": 1097.48,
+  "duration": 5.04,
+  "text": "there is"
+ },
+ {
+  "start": 1099.16,
+  "duration": 4.96,
+  "text": "long-term a lot more upside, but it"
+ },
+ {
+  "start": 1102.52,
+  "duration": 4.24,
+  "text": "wouldn't surprise me if we see a"
+ },
+ {
+  "start": 1104.12,
+  "duration": 4.64,
+  "text": "short-term retrieval from stock price"
+ },
+ {
+  "start": 1106.76,
+  "duration": 5.68,
+  "text": "charts. Like, we have had like, I think,"
+ },
+ {
+  "start": 1108.76,
+  "duration": 5.48,
+  "text": "6 weeks of constant uptick in this DRAM"
+ },
+ {
+  "start": 1112.44,
+  "duration": 4.2,
+  "text": "ETF and then just memory stocks in"
+ },
+ {
+  "start": 1114.24,
+  "duration": 4.24,
+  "text": "general. And that has been on the basis"
+ },
+ {
+  "start": 1116.64,
+  "duration": 4.08,
+  "text": "of these quarterly earnings and a bunch"
+ },
+ {
+  "start": 1118.48,
+  "duration": 4.24,
+  "text": "of other partnership announcements. That"
+ },
+ {
+  "start": 1120.72,
+  "duration": 3.76,
+  "text": "can't keep happening every single week."
+ },
+ {
+  "start": 1122.72,
+  "duration": 3.92,
+  "text": "At some point, we're going to run out of"
+ },
+ {
+  "start": 1124.48,
+  "duration": 3.16,
+  "text": "news to kind of push prices up further"
+ },
+ {
+  "start": 1126.64,
+  "duration": 2.52,
+  "text": "and I think we're going to see a"
+ },
+ {
+  "start": 1127.64,
+  "duration": 3.28,
+  "text": "recession. I think people are kind of"
+ },
+ {
+  "start": 1129.16,
+  "duration": 3.2,
+  "text": "overthinking it. Now, the argument"
+ },
+ {
+  "start": 1130.92,
+  "duration": 3.56,
+  "text": "against that would be, well, forward's"
+ },
+ {
+  "start": 1132.36,
+  "duration": 3.24,
+  "text": "earnings ratios are still quite low and,"
+ },
+ {
+  "start": 1134.48,
+  "duration": 2.6,
+  "text": "you know, some people might see that,"
+ },
+ {
+  "start": 1135.6,
+  "duration": 3.6,
+  "text": "but I just don't think we can see a"
+ },
+ {
+  "start": 1137.08,
+  "duration": 3.76,
+  "text": "chart go up exponentially every single"
+ },
+ {
+  "start": 1139.2,
+  "duration": 2.88,
+  "text": "week. I think we're going to have some"
+ },
+ {
+  "start": 1140.84,
+  "duration": 3.68,
+  "text": "some back pull."
+ },
+ {
+  "start": 1142.08,
+  "duration": 5.0,
+  "text": "The thing that gives me optimism is"
+ },
+ {
+  "start": 1144.52,
+  "duration": 5.48,
+  "text": "those backlog of orders that I mentioned"
+ },
+ {
+  "start": 1147.08,
+  "duration": 3.76,
+  "text": "earlier that aren't just signed, sealed,"
+ },
+ {
+  "start": 1150.0,
+  "duration": 3.2,
+  "text": "Um,"
+ },
+ {
+  "start": 1150.84,
+  "duration": 4.52,
+  "text": "before they even delivered, people have"
+ },
+ {
+  "start": 1153.2,
+  "duration": 4.0,
+  "text": "paid for it up front. Um, there was a"
+ },
+ {
+  "start": 1155.36,
+  "duration": 4.76,
+  "text": "recent deal that was struck between, I"
+ },
+ {
+  "start": 1157.2,
+  "duration": 6.72,
+  "text": "believe it was Google and, uh, Micron"
+ },
+ {
+  "start": 1160.12,
+  "duration": 5.92,
+  "text": "for their TPUs. Um, and they paid 40% up"
+ },
+ {
+  "start": 1163.92,
+  "duration": 5.96,
+  "text": "front. Um, so, the point is, like, these"
+ },
+ {
+  "start": 1166.04,
+  "duration": 5.84,
+  "text": "companies, uh, really want memory. And"
+ },
+ {
+  "start": 1169.88,
+  "duration": 4.6,
+  "text": "the companies that really want memory"
+ },
+ {
+  "start": 1171.88,
+  "duration": 4.92,
+  "text": "are not unknown companies. They're the"
+ },
+ {
+  "start": 1174.48,
+  "duration": 4.72,
+  "text": "Mag 7 who have the cash flow and free"
+ },
+ {
+  "start": 1176.8,
+  "duration": 4.52,
+  "text": "cash flow to pay for it and back it up."
+ },
+ {
+  "start": 1179.2,
+  "duration": 3.04,
+  "text": "So, if you have some of the smartest,"
+ },
+ {
+  "start": 1181.32,
+  "duration": 2.48,
+  "text": "most intelligent companies, most"
+ },
+ {
+  "start": 1182.24,
+  "duration": 3.76,
+  "text": "valuable companies in the world putting"
+ },
+ {
+  "start": 1183.8,
+  "duration": 4.36,
+  "text": "up money in big, uh, like, risks like"
+ },
+ {
+  "start": 1186.0,
+  "duration": 3.72,
+  "text": "that, you could argue that this time is"
+ },
+ {
+  "start": 1188.16,
+  "duration": 3.16,
+  "text": "different and more legitimate. Now, of"
+ },
+ {
+  "start": 1189.72,
+  "duration": 3.12,
+  "text": "course, there is the non-zero chance"
+ },
+ {
+  "start": 1191.32,
+  "duration": 3.76,
+  "text": "that all of this blows up, that the"
+ },
+ {
+  "start": 1192.84,
+  "duration": 4.16,
+  "text": "demand is actually fake, that Anthropic"
+ },
+ {
+  "start": 1195.08,
+  "duration": 3.24,
+  "text": "and OpenAI, on their demand side,"
+ },
+ {
+  "start": 1197.0,
+  "duration": 2.6,
+  "text": "actually end up inflating their numbers"
+ },
+ {
+  "start": 1198.32,
+  "duration": 2.8,
+  "text": "too much, and that could lead to a"
+ },
+ {
+  "start": 1199.6,
+  "duration": 4.0,
+  "text": "waterfall cascade of all these things"
+ },
+ {
+  "start": 1201.12,
+  "duration": 4.36,
+  "text": "crashing, but I don't see the structural"
+ },
+ {
+  "start": 1203.6,
+  "duration": 3.84,
+  "text": "context for that happening right now. 12"
+ },
+ {
+  "start": 1205.48,
+  "duration": 2.84,
+  "text": "months from now, higher or lower?"
+ },
+ {
+  "start": 1207.44,
+  "duration": 2.44,
+  "text": "Higher."
+ },
+ {
+  "start": 1208.32,
+  "duration": 3.04,
+  "text": "I think higher, too. Yeah. That feels"
+ },
+ {
+  "start": 1209.88,
+  "duration": 3.6,
+  "text": "like the vibe. There is, like, very"
+ },
+ {
+  "start": 1211.36,
+  "duration": 3.32,
+  "text": "clear trajectory, and sure, there will"
+ },
+ {
+  "start": 1213.48,
+  "duration": 2.76,
+  "text": "be"
+ },
+ {
+  "start": 1214.68,
+  "duration": 3.44,
+  "text": "a bit of volatility along the way, but"
+ },
+ {
+  "start": 1216.24,
+  "duration": 2.96,
+  "text": "higher feels like, uh,"
+ },
+ {
+  "start": 1218.12,
+  "duration": 3.16,
+  "text": "feels like an optimistic version of the"
+ },
+ {
+  "start": 1219.2,
+  "duration": 3.56,
+  "text": "future that we have enough information"
+ },
+ {
+  "start": 1221.28,
+  "duration": 3.8,
+  "text": "to go on that, um, I could feel"
+ },
+ {
+  "start": 1222.76,
+  "duration": 4.28,
+  "text": "comfortable about about betting on. So,"
+ },
+ {
+  "start": 1225.08,
+  "duration": 3.6,
+  "text": "I think that's probably most of the the"
+ },
+ {
+  "start": 1227.04,
+  "duration": 3.76,
+  "text": "case for memory. That's why it's"
+ },
+ {
+  "start": 1228.68,
+  "duration": 4.48,
+  "text": "important, what unique market structures"
+ },
+ {
+  "start": 1230.8,
+  "duration": 4.96,
+  "text": "are now available that weren't in the"
+ },
+ {
+  "start": 1233.16,
+  "duration": 4.28,
+  "text": "past version of these 18-month cycles,"
+ },
+ {
+  "start": 1235.76,
+  "duration": 3.56,
+  "text": "and where the opportunity lies if you"
+ },
+ {
+  "start": 1237.44,
+  "duration": 4.4,
+  "text": "were interested in participating. I"
+ },
+ {
+  "start": 1239.32,
+  "duration": 4.72,
+  "text": "guess the ask for you, the person who's"
+ },
+ {
+  "start": 1241.84,
+  "duration": 3.56,
+  "text": "listening to this, is"
+ },
+ {
+  "start": 1244.04,
+  "duration": 2.68,
+  "text": "what do you think on that 12-month"
+ },
+ {
+  "start": 1245.4,
+  "duration": 2.72,
+  "text": "timescale, or what is the best way for"
+ },
+ {
+  "start": 1246.72,
+  "duration": 3.48,
+  "text": "you to get exposure? There's this chart"
+ },
+ {
+  "start": 1248.12,
+  "duration": 4.48,
+  "text": "that really devastates me personally,"
+ },
+ {
+  "start": 1250.2,
+  "duration": 5.6,
+  "text": "Ejas, as someone who loves to create my"
+ },
+ {
+  "start": 1252.6,
+  "duration": 4.92,
+  "text": "own custom PCs and build hardware. The"
+ },
+ {
+  "start": 1255.8,
+  "duration": 3.72,
+  "text": "cost, yeah, if you scroll down all the"
+ },
+ {
+  "start": 1257.52,
+  "duration": 4.92,
+  "text": "way to the bottom, even, the cost of"
+ },
+ {
+  "start": 1259.52,
+  "duration": 5.72,
+  "text": "these memories or memory systems for"
+ },
+ {
+  "start": 1262.44,
+  "duration": 4.0,
+  "text": "consumer products is through the roof."
+ },
+ {
+  "start": 1265.24,
+  "duration": 2.36,
+  "text": "And that that's been a little"
+ },
+ {
+  "start": 1266.44,
+  "duration": 2.76,
+  "text": "disappointing, because if you want to"
+ },
+ {
+  "start": 1267.6,
+  "duration": 3.56,
+  "text": "just go buy a PC, if you want to get a"
+ },
+ {
+  "start": 1269.2,
+  "duration": 3.72,
+  "text": "new Xbox, even the new Steam machines,"
+ },
+ {
+  "start": 1271.16,
+  "duration": 2.88,
+  "text": "they've all been delayed or the prices"
+ },
+ {
+  "start": 1272.92,
+  "duration": 3.88,
+  "text": "have been increased. In fact, if you"
+ },
+ {
+  "start": 1274.04,
+  "duration": 5.44,
+  "text": "want to go buy a PlayStation 5, it costs"
+ },
+ {
+  "start": 1276.8,
+  "duration": 4.72,
+  "text": "now today than it did What was it? 5"
+ },
+ {
+  "start": 1279.48,
+  "duration": 3.12,
+  "text": "years ago when it first came out because"
+ },
+ {
+  "start": 1281.52,
+  "duration": 3.28,
+  "text": "of these supply constraints. So, we're"
+ },
+ {
+  "start": 1282.6,
+  "duration": 4.8,
+  "text": "starting to see it permeate out into the"
+ },
+ {
+  "start": 1284.8,
+  "duration": 4.36,
+  "text": "general broad consumer market. And that"
+ },
+ {
+  "start": 1287.4,
+  "duration": 3.6,
+  "text": "feels a little discouraging. I wonder"
+ },
+ {
+  "start": 1289.16,
+  "duration": 3.8,
+  "text": "how high that can go. I wonder how much"
+ },
+ {
+  "start": 1291.0,
+  "duration": 3.24,
+  "text": "tolerance the consumer market has before"
+ },
+ {
+  "start": 1292.96,
+  "duration": 2.8,
+  "text": "it starts to bend. So, that's something"
+ },
+ {
+  "start": 1294.24,
+  "duration": 3.48,
+  "text": "I'm going to be looking at. Also, is"
+ },
+ {
+  "start": 1295.76,
+  "duration": 3.96,
+  "text": "following these prices as it relates to"
+ },
+ {
+  "start": 1297.72,
+  "duration": 3.64,
+  "text": "just general consumer hardware. Is the"
+ },
+ {
+  "start": 1299.72,
+  "duration": 2.96,
+  "text": "iPhone going to suffer? Are those prices"
+ },
+ {
+  "start": 1301.36,
+  "duration": 3.32,
+  "text": "going to go up? The average smartphone"
+ },
+ {
+  "start": 1302.68,
+  "duration": 3.6,
+  "text": "cost. Things of this nature are also on"
+ },
+ {
+  "start": 1304.68,
+  "duration": 3.0,
+  "text": "the watch list to see if they could if"
+ },
+ {
+  "start": 1306.28,
+  "duration": 3.24,
+  "text": "they could bear it. And if they can,"
+ },
+ {
+  "start": 1307.68,
+  "duration": 3.64,
+  "text": "then we're probably good. If not, it's"
+ },
+ {
+  "start": 1309.52,
+  "duration": 3.28,
+  "text": "something to just take some note of."
+ },
+ {
+  "start": 1311.32,
+  "duration": 3.36,
+  "text": "Personally, memory is going to be one of"
+ },
+ {
+  "start": 1312.8,
+  "duration": 4.28,
+  "text": "the biggest bets in the same way that"
+ },
+ {
+  "start": 1314.68,
+  "duration": 6.24,
+  "text": "GPUs won and it saw Nvidia, you know,"
+ },
+ {
+  "start": 1317.08,
+  "duration": 6.0,
+  "text": "breach above $5 trillion market cap. And"
+ },
+ {
+  "start": 1320.92,
+  "duration": 3.72,
+  "text": "the same thing is going to happen in"
+ },
+ {
+  "start": 1323.08,
+  "duration": 3.92,
+  "text": "memory this time and we have three"
+ },
+ {
+  "start": 1324.64,
+  "duration": 3.72,
+  "text": "concentrated players. One in America,"
+ },
+ {
+  "start": 1327.0,
+  "duration": 2.52,
+  "text": "Micron, that is going to do the same"
+ },
+ {
+  "start": 1328.36,
+  "duration": 3.8,
+  "text": "thing"
+ },
+ {
+  "start": 1329.52,
+  "duration": 5.32,
+  "text": "for memory. So, I'm excited about it. I"
+ },
+ {
+  "start": 1332.16,
+  "duration": 5.04,
+  "text": "am slightly nervous about the boom and"
+ },
+ {
+  "start": 1334.84,
+  "duration": 3.36,
+  "text": "bust of these different cycles, but I"
+ },
+ {
+  "start": 1337.2,
+  "duration": 3.52,
+  "text": "guess we'll see if this time is"
+ },
+ {
+  "start": 1338.2,
+  "duration": 4.4,
+  "text": "different. The fundamentals Yeah. Things"
+ },
+ {
+  "start": 1340.72,
+  "duration": 3.72,
+  "text": "are going up. Well, well, at some point"
+ },
+ {
+  "start": 1342.6,
+  "duration": 4.36,
+  "text": "it's going to break, right? Like I I'm"
+ },
+ {
+  "start": 1344.44,
+  "duration": 4.56,
+  "text": "looking at this like consumer PC memory"
+ },
+ {
+  "start": 1346.96,
+  "duration": 3.08,
+  "text": "chart and I'm like, at some point people"
+ },
+ {
+  "start": 1349.0,
+  "duration": 2.04,
+  "text": "are just going to throw their hands up"
+ },
+ {
+  "start": 1350.04,
+  "duration": 3.68,
+  "text": "in the air. Like it's going to be too"
+ },
+ {
+  "start": 1351.04,
+  "duration": 5.68,
+  "text": "expensive and something will need to"
+ },
+ {
+  "start": 1353.72,
+  "duration": 5.16,
+  "text": "shift. Whether it is these consumer"
+ },
+ {
+  "start": 1356.72,
+  "duration": 3.32,
+  "text": "device makers like Apple"
+ },
+ {
+  "start": 1358.88,
+  "duration": 3.12,
+  "text": "pushing back and saying, \"Listen, we're"
+ },
+ {
+  "start": 1360.04,
+  "duration": 3.72,
+  "text": "just not going to do this or we need to"
+ },
+ {
+  "start": 1362.0,
+  "duration": 3.2,
+  "text": "find an alternative.\" I don't know what"
+ },
+ {
+  "start": 1363.76,
+  "duration": 3.92,
+  "text": "that is, but"
+ },
+ {
+  "start": 1365.2,
+  "duration": 4.8,
+  "text": "one thing is for sure is the demand for"
+ },
+ {
+  "start": 1367.68,
+  "duration": 4.68,
+  "text": "AI models, the demand for AI agents is"
+ },
+ {
+  "start": 1370.0,
+  "duration": 3.4,
+  "text": "just going up and to the right. It's If"
+ },
+ {
+  "start": 1372.36,
+  "duration": 3.8,
+  "text": "it's not coming from consumer, it's"
+ },
+ {
+  "start": 1373.4,
+  "duration": 3.84,
+  "text": "coming from enterprise. So, I just don't"
+ },
+ {
+  "start": 1376.16,
+  "duration": 2.52,
+  "text": "know how this conundrum is going to be"
+ },
+ {
+  "start": 1377.24,
+  "duration": 3.44,
+  "text": "fixed. Maybe we create an alternative"
+ },
+ {
+  "start": 1378.68,
+  "duration": 4.04,
+  "text": "type of model, but either way, we will"
+ },
+ {
+  "start": 1380.68,
+  "duration": 4.68,
+  "text": "be tracking it and I'm bullish memory at"
+ },
+ {
+  "start": 1382.72,
+  "duration": 4.64,
+  "text": "least for the next six to to 12 months."
+ },
+ {
+  "start": 1385.36,
+  "duration": 3.84,
+  "text": "Um but that is it. Um I'm curious"
+ },
+ {
+  "start": 1387.36,
+  "duration": 3.92,
+  "text": "whether the listeners of this show have"
+ },
+ {
+  "start": 1389.2,
+  "duration": 4.28,
+  "text": "any other takes. Um we've released, I"
+ },
+ {
+  "start": 1391.28,
+  "duration": 3.88,
+  "text": "think, two other investment-themed"
+ },
+ {
+  "start": 1393.48,
+  "duration": 4.04,
+  "text": "episodes over the last week and a half,"
+ },
+ {
+  "start": 1395.16,
+  "duration": 4.92,
+  "text": "and the feedback has been tremendous."
+ },
+ {
+  "start": 1397.52,
+  "duration": 4.12,
+  "text": "Both uh uh comments telling us uh why"
+ },
+ {
+  "start": 1400.08,
+  "duration": 3.52,
+  "text": "we're right and why we are explicitly"
+ },
+ {
+  "start": 1401.64,
+  "duration": 4.24,
+  "text": "wrong. I want to hear from both sides"
+ },
+ {
+  "start": 1403.6,
+  "duration": 4.08,
+  "text": "because it helps us uh kind of like"
+ },
+ {
+  "start": 1405.88,
+  "duration": 3.52,
+  "text": "figure out where we're going next and"
+ },
+ {
+  "start": 1407.68,
+  "duration": 3.12,
+  "text": "what to cover next. Um Does anything"
+ },
+ {
+  "start": 1409.4,
+  "duration": 3.84,
+  "text": "that we miss on the memory side of"
+ },
+ {
+  "start": 1410.8,
+  "duration": 5.08,
+  "text": "things? Also, let us know. And finally,"
+ },
+ {
+  "start": 1413.24,
+  "duration": 6.64,
+  "text": "um we heard you on wanting to talk about"
+ },
+ {
+  "start": 1415.88,
+  "duration": 5.56,
+  "text": "or unpack the layers of uh substrates"
+ },
+ {
+  "start": 1419.88,
+  "duration": 2.96,
+  "text": "and infrastructure that we covered on"
+ },
+ {
+  "start": 1421.44,
+  "duration": 3.28,
+  "text": "our previous episode. We are going to"
+ },
+ {
+  "start": 1422.84,
+  "duration": 4.2,
+  "text": "plan and deliver that episode fairly"
+ },
+ {
+  "start": 1424.72,
+  "duration": 4.24,
+  "text": "soon. But this week, later on, we're"
+ },
+ {
+  "start": 1427.04,
+  "duration": 3.52,
+  "text": "getting Leopold's files."
+ },
+ {
+  "start": 1428.96,
+  "duration": 3.2,
+  "text": ">> Happy Leopold week. This is huge."
+ },
+ {
+  "start": 1430.56,
+  "duration": 3.56,
+  "text": ">> week. It's huge."
+ },
+ {
+  "start": 1432.16,
+  "duration": 3.36,
+  "text": ">> our last two episodes, those were those"
+ },
+ {
+  "start": 1434.12,
+  "duration": 3.0,
+  "text": "were among the biggest ever because it"
+ },
+ {
+  "start": 1435.52,
+  "duration": 3.28,
+  "text": "was covering Leopold. I don't want to"
+ },
+ {
+  "start": 1437.12,
+  "duration": 3.28,
+  "text": "say I don't want to take any credit, but"
+ },
+ {
+  "start": 1438.8,
+  "duration": 3.4,
+  "text": "if you search up Leopold's post oil or"
+ },
+ {
+  "start": 1440.4,
+  "duration": 3.36,
+  "text": "if you go on X, we're very much at the"
+ },
+ {
+  "start": 1442.2,
+  "duration": 4.04,
+  "text": "beginning of the Leopold narrative. And"
+ },
+ {
+  "start": 1443.76,
+  "duration": 4.56,
+  "text": "now it is the next chapter in that. So,"
+ },
+ {
+  "start": 1446.24,
+  "duration": 3.92,
+  "text": "Leopold's uh fund situational awareness"
+ },
+ {
+  "start": 1448.32,
+  "duration": 3.92,
+  "text": "has gone from 1.5 billion to like 6"
+ },
+ {
+  "start": 1450.16,
+  "duration": 3.52,
+  "text": "billion in the course of 2 years, and"
+ },
+ {
+  "start": 1452.24,
+  "duration": 3.2,
+  "text": "they publish these things called 13F"
+ },
+ {
+  "start": 1453.68,
+  "duration": 4.04,
+  "text": "filings every quarter that reveals the"
+ },
+ {
+  "start": 1455.44,
+  "duration": 4.2,
+  "text": "new set of positions. That 13F filing is"
+ },
+ {
+  "start": 1457.72,
+  "duration": 4.52,
+  "text": "going live sometime by the end of this"
+ },
+ {
+  "start": 1459.64,
+  "duration": 5.04,
+  "text": "week. It's due by Friday. So, we will be"
+ },
+ {
+  "start": 1462.24,
+  "duration": 3.56,
+  "text": "very ambitiously monitoring this, and as"
+ },
+ {
+  "start": 1464.68,
+  "duration": 3.24,
+  "text": "soon as it releases, we'll have an"
+ },
+ {
+  "start": 1465.8,
+  "duration": 4.32,
+  "text": "episode ready to go to talk about all"
+ },
+ {
+  "start": 1467.92,
+  "duration": 3.44,
+  "text": "the new investment thesis around the own"
+ },
+ {
+  "start": 1470.12,
+  "duration": 2.72,
+  "text": "situational awareness for the next"
+ },
+ {
+  "start": 1471.36,
+  "duration": 3.16,
+  "text": "quarter. So, stay tuned for that. We are"
+ },
+ {
+  "start": 1472.84,
+  "duration": 3.84,
+  "text": "we are locked in and ready to go as soon"
+ },
+ {
+  "start": 1474.52,
+  "duration": 4.0,
+  "text": "as that one drops. Yep, [music] exactly."
+ },
+ {
+  "start": 1476.68,
+  "duration": 4.2,
+  "text": "Um but aside from that, I think that is"
+ },
+ {
+  "start": 1478.52,
+  "duration": 4.0,
+  "text": "it, and we will leave you guys until the"
+ },
+ {
+  "start": 1480.88,
+  "duration": 4.28,
+  "text": "next episode. [music] Um"
+ },
+ {
+  "start": 1482.52,
+  "duration": 2.64,
+  "text": "but see you then."
+ },
+ {
+  "start": 1486.867,
+  "duration": 2.02,
+  "text": ">> [music]"
+ }
+]
