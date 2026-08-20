@@ -58,3 +58,4 @@ The channel frames two catalysts to watch: a possible Anthropic or OpenAI IPO as
 - [It’s Been 11 Years Since We last Saw This…](/topics/its-been-11-years-since-we-last-saw-this-WNzMMsZsVcI.md) — outcome — subprime stress matures into post-2011-high credit delinquencies
 - [The Craziest Market In The World Just Got Wilder…](/topics/the-craziest-market-in-the-world-just-got-wilder--K_or7zNHDw.md) — follow-up — Burry's Palantir short refreshed with new bearish bets
 - [This Is Starting To Look Worrying...](/topics/this-is-starting-to-look-worrying-_jUxqQB4sVs.md) — outcome — loan delinquencies climb to post-2011 highs by August
+- [The First Signs Of REAL WEAKNESS?](/topics/the-first-signs-of-real-weakness-YGB7vMm4mJ4.md) — direct sequel — the FINRA margin-debt peak reported here prints its first decline days later

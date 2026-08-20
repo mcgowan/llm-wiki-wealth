@@ -62,6 +62,7 @@
 * [The Biggest Trade Of 2026?](the-biggest-trade-of-2026--hWLaq1UCq4.md) - Transcript (en) of the YouTube video “The Biggest Trade Of 2026?”.
 * [THE BIGGEST TRADE WE HAVE EVER SEEN…. IS IT A TRAP?](the-biggest-trade-we-have-ever-seen-is-it-a-trap-soG2TMu7Ef4.md) - Transcript (en) of the YouTube video “THE BIGGEST TRADE WE HAVE EVER SEEN…. IS IT A TRAP?”.
 * [The Craziest Market In The World Just Got Wilder…](the-craziest-market-in-the-world-just-got-wilder--K_or7zNHDw.md) - Transcript (en) of the YouTube video “The Craziest Market In The World Just Got Wilder…”.
+* [The First Signs Of REAL WEAKNESS?](the-first-signs-of-real-weakness-YGB7vMm4mJ4.md) - Transcript (en) of the YouTube video “The First Signs Of REAL WEAKNESS?”.
 * [The Last Time This Happened Markets Crashed...](the-last-time-this-happened-markets-crashed-BX6OMvFnYls.md) - Transcript (en) of the YouTube video “The Last Time This Happened Markets Crashed...”.
 * [The Market Is Betting ON THIS…](the-market-is-betting-on-this-9b74RqtDvHU.md) - Transcript (en) of the YouTube video “The Market Is Betting ON THIS…”.
 * [The Most Important Earnings Of 2026...](the-most-important-earnings-of-2026-_xDdD_8M9yI.md) - Transcript (en) of the YouTube video “The Most Important Earnings Of 2026...”.

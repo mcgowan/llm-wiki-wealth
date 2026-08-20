@@ -1,5 +1,10 @@
 # Wiki Update Log
 
+## 2026-08-17
+* **Update**: Curated [The First Signs Of REAL WEAKNESS?](/topics/the-first-signs-of-real-weakness-YGB7vMm4mJ4.md) to stable (margin-debt first drop, copper backwardation, Nvidia trimming the OpenAI Ohio guarantee) and cross-linked it with three reciprocal edges.
+* **Update**: Channel sync of FX Evolution - Trading Academy (since 2026-08-01): 1 ingested, 13 already present, 0 failed.
+* **Creation**: Downloaded transcript [The First Signs Of REAL WEAKNESS?](/references/the-first-signs-of-real-weakness-YGB7vMm4mJ4.md) and drafted its topic.
+
 ## 2026-08-15
 * **Update**: Added reciprocal links from 25 episodes into the six theses-bundle topics.
 * **Update**: Curated all 113 draft topics from the 2026 channel backfill to stable (synthesized bodies with per-claim footnotes, topical tags) via 12 parallel curation passes.

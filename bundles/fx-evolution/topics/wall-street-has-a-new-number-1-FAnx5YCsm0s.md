@@ -60,3 +60,4 @@ Atkinson leans toward the longer-bull-market camp — potentially into 2027 — 
 - [Wall Street Doesn't Like This...](/topics/wall-street-doesn-t-like-this-cJWA1eGwOuI.md) — counterpoint — June oil freefall versus August record USO accumulation print
 - [The AI Hardware Cycle Top Watch](../../theses/topics/ai-hardware-cycle-2026.md) — synthesis — this episode is a source for the thesis
 - [The Great Rotation of 2026](../../theses/topics/the-great-rotation-2026.md) — synthesis — this episode is a source for the thesis
+- [The First Signs Of REAL WEAKNESS?](/topics/the-first-signs-of-real-weakness-YGB7vMm4mJ4.md) — shared evidence class — a second record USO transaction confirms the institutional energy rotation days later

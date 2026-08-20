@@ -1,0 +1,217 @@
+---
+type: Topic
+title: Watchlist 2026
+description: "The research desk's ranked candidate pool: 196 securities mined from
+  1,402 attributed claims across 420 curated 2026 episodes of FX Evolution,
+  Limitless FM, and David Carbutt — scored by coverage volume and cross-channel
+  corroboration, with stance mix and the load-bearing claims per name."
+tags:
+- watchlist
+- research-desk
+- securities
+- ai-trade
+- cross-channel
+status: stable
+generated:
+  by: llm-wiki-skill/claude
+  at: '2026-08-17T05:30:00Z'
+verified:
+  by: llm-wiki-skill/claude
+  at: '2026-08-17T05:30:00Z'
+sources:
+- id: fx-evolution-topics
+  resource: ../../fx-evolution/topics/index.md
+  title: fx-evolution bundle (139 curated episodes, 2026)
+- id: limitless-topics
+  resource: ../../limitless/topics/index.md
+  title: limitless bundle (115 curated episodes, 2026)
+- id: david-carbutt-topics
+  resource: ../../david-carbutt/topics/index.md
+  title: david-carbutt bundle (166 curated episodes, 2026)
+- id: theses
+  resource: ../../theses/topics/index.md
+  title: theses bundle (ten cross-channel market theses, 2026)
+- id: claims-ledger
+  resource: ../references/raw/security-claims-2026.jsonl
+  title: full mined claims ledger (1,402 records, JSONL)
+---
+
+# Watchlist 2026
+
+The candidate pool for the research desk: every security that the three source
+channels made concrete, attributable claims about during 2026, ranked so we can
+decide which names earn full dossiers. Everything below reports the channels'
+views, attributed to who said it — none of it is advice, and the desk's job is
+to organize the evidence, not to endorse it.[^fx-evolution-topics][^limitless-topics][^david-carbutt-topics]
+
+## Method
+
+Eight mining passes read all 420 non-theses topics (fx-evolution 139, limitless
+115, david-carbutt 166) and emitted one record per (security, episode) pair:
+ticker, venue, date, stance (bullish/bearish/mixed/factual), the named claimant,
+and the claim with its numbers. After dedup: **1,402 records across 196 distinct
+securities**. The full ledger is preserved in
+[references/raw/security-claims-2026.jsonl](../references/raw/security-claims-2026.jsonl)[^claims-ledger]
+so dossiers can pull their evidence without re-mining.
+
+Score = mentions × distinct channels covering the name (max 3). A contested
+stance mix is not a penalty — names the channels fight about are exactly where
+a dossier earns its keep. Indexes and commodities were excluded unless reachable
+through a tradeable ETF; private companies carry a lowercase slug and venue
+`pre-ipo`.
+
+Two names straddle the year's IPOs: **SpaceX** appears as `spacex` (pre-IPO,
+through June 18) and `SPCX` (listed June 12; 83 combined mentions — second only
+to Nvidia), and **Cerebras** as `cerebras`/`CBRS` around its May listing.
+
+## The board
+
+| # | Ticker | Name | Venue | Mentions | Channels | Bull | Bear | Mixed | Window |
+|--:|--------|------|-------|---------:|---------:|-----:|-----:|------:|--------|
+| 1 | NVDA | Nvidia | public | 151 | 3 | 64 | 23 | 35 | 01-02 – 08-13 |
+| 2 | TSLA | Tesla | public | 100 | 3 | 56 | 14 | 11 | 01-02 – 07-24 |
+| 3 | anthropic | Anthropic | pre-ipo | 77 | 3 | 49 | 3 | 18 | 01-02 – 08-04 |
+| 4 | openai | OpenAI | pre-ipo | 64 | 3 | 17 | 12 | 22 | 01-02 – 07-23 |
+| 5 | spacex | SpaceX (pre-IPO) | pre-ipo | 52 | 3 | 36 | 3 | 9 | 01-02 – 06-18 |
+| 6 | GOOGL | Alphabet | public | 50 | 3 | 31 | 9 | 6 | 01-05 – 08-13 |
+| 7 | MU | Micron | public | 49 | 3 | 23 | 10 | 14 | 01-06 – 08-08 |
+| 8 | META | Meta Platforms | public | 41 | 3 | 8 | 15 | 11 | 01-02 – 08-12 |
+| 9 | SNDK | SanDisk | public | 39 | 3 | 9 | 17 | 11 | 02-17 – 07-30 |
+| 10 | AAPL | Apple | public | 35 | 3 | 17 | 5 | 6 | 01-02 – 07-28 |
+| 11 | MSFT | Microsoft | public | 35 | 3 | 17 | 11 | 4 | 01-02 – 08-13 |
+| 12 | SPCX | SpaceX (listed) | public | 31 | 3 | 10 | 11 | 6 | 06-18 – 08-14 |
+| 13 | ORCL | Oracle | public | 24 | 3 | 1 | 21 | 1 | 01-02 – 07-28 |
+| 14 | SKYN | SK Hynix | public | 24 | 3 | 16 | 3 | 2 | 01-06 – 08-08 |
+| 15 | PLTR | Palantir | public | 35 | 2 | 23 | 6 | 5 | 01-17 – 08-12 |
+| 16 | AMZN | Amazon | public | 23 | 3 | 8 | 8 | 1 | 01-02 – 08-13 |
+| 17 | AMD | AMD | public | 21 | 3 | 10 | 6 | 4 | 01-14 – 08-08 |
+| 18 | TSM | TSMC | public | 19 | 3 | 6 | 1 | 5 | 01-05 – 07-18 |
+| 19 | INTC | Intel | public | 15 | 3 | 8 | 4 | 2 | 01-18 – 08-14 |
+| 20 | SSNLF | Samsung Electronics | public | 15 | 3 | 10 | 3 | 2 | 01-02 – 07-31 |
+| 21 | IGV | iShares Expanded Tech-Software ETF | etf | 21 | 2 | 14 | 1 | 5 | 02-03 – 06-02 |
+| 22 | xai | xAI (merged into SpaceX in Feb) | pre-ipo | 21 | 2 | 10 | 0 | 7 | 01-02 – 06-11 |
+| 23 | CRWV | CoreWeave | public | 12 | 3 | 9 | 2 | 1 | 02-17 – 08-14 |
+| 24 | IBIT | iShares Bitcoin Trust | etf | 30 | 1 | 11 | 7 | 5 | 01-02 – 06-23 |
+| 25 | AVGO | Broadcom | public | 9 | 3 | 5 | 3 | 1 | 01-22 – 07-07 |
+| 26 | QQQ | Invesco QQQ | etf | 12 | 2 | 0 | 6 | 3 | 02-24 – 07-08 |
+| 27 | MSTR | Strategy (MicroStrategy) | public | 11 | 2 | 1 | 7 | 2 | 02-02 – 07-08 |
+| 28 | JPM | JPMorgan | public | 10 | 2 | 3 | 5 | 1 | 02-07 – 07-16 |
+| 29 | CRWD | CrowdStrike | public | 9 | 2 | 7 | 2 | 0 | 01-17 – 08-11 |
+| 30 | NBIS | Nebius | public | 6 | 3 | 3 | 1 | 1 | 02-17 – 08-14 |
+| 31 | SMH | VanEck Semiconductor ETF | etf | 8 | 2 | 2 | 1 | 4 | 04-08 – 07-27 |
+| 32 | QCOM | Qualcomm | public | 5 | 3 | 2 | 1 | 0 | 03-11 – 06-30 |
+| 33 | DRAM | Roundhill Memory ETF | etf | 7 | 2 | 2 | 3 | 1 | 05-05 – 06-08 |
+| 34 | MRVL | Marvell | public | 7 | 2 | 3 | 1 | 2 | 06-02 – 07-16 |
+| 35 | ASML | ASML | public | 5 | 2 | 2 | 2 | 0 | 02-04 – 06-17 |
+| 36 | BMNR | BitMine Immersion | public | 5 | 2 | 3 | 1 | 1 | 01-21 – 07-09 |
+| 37 | PANW | Palo Alto Networks | public | 5 | 2 | 4 | 1 | 0 | 02-12 – 08-11 |
+| 38 | UBER | Uber | public | 5 | 2 | 0 | 2 | 2 | 01-13 – 04-14 |
+| 39 | XLE | Energy Select Sector SPDR | etf | 10 | 1 | 3 | 1 | 1 | 03-30 – 07-13 |
+| 40 | cerebras | Cerebras (listed May, ~$60B) | pre-ipo | 5 | 2 | 4 | 0 | 1 | 01-12 – 07-15 |
+
+156 further names sit below the cut in the ledger, most with 1–3 mentions.
+
+## Tier 1 — the names all three channels argue about
+
+**NVDA** — the most-covered security by a wide margin, and genuinely contested.
+Bulls: Gerstner ("terribly undervalued" at 13–14x fully-taxed forward earnings
+with ~$1T of orders), Huang's token-factory framing, Karp naming it one of the
+"four true winners." Bears: Burry short (refreshed in August, citing the $500B
+private-equity-style GPU-financing MOU), Aschenbrenner's ~$9B put book, and
+FX Evolution's standing observation that Nvidia has underperformed the
+semiconductor complex for nearly two years.
+
+**TSLA** — the David Carbutt channel's conviction name (60% of his portfolio):
+robotaxi unit economics (~20–25¢/mile), Optimus scaling, AI5 silicon, and the
+hardware→software margin shift. Counterweights: only ~20 unsupervised robotaxis
+against Waymo's ~3,000, Optimus deployments in the hundreds against Unitree's
+5,500 shipped, and a 14–15% one-day drop after the $200B AI-spend announcement
+in July.
+
+**Memory complex (MU / SKYN / SSNLF / SNDK)** — the year's defining trade in
+all three corpora: supply sold out through 2027–28, ~80%+ gross margins,
+Samsung briefly the world's most profitable company. Micron at ~6–7x forward
+earnings even after a $1T market cap is the bulls' exhibit A (Carbutt, Morgan
+Stanley, UBS buyback math, Karp); the bears' exhibit is the dark-pool record
+prints stacked at every top and the 40–50% drawdowns that followed (FX
+Evolution flagged SanDisk's peak within days). SK Hynix's July Nasdaq listing
+(7x oversubscribed) added a direct US vehicle.
+
+**SPCX** — went public June 12 at ~$2.1T (largest IPO ever), round-tripped
+below the offer through lockup unlocks, then re-rated on its first earnings
+($7.81B, +92%; AI segment +247%). Cathie Wood bought the crash; Grantham
+called the valuation absurd. The desk's cleanest "story vs price" case study.
+
+**Anthropic / OpenAI (pre-IPO)** — Anthropic is the channels' consensus
+quality asset (first profitable lab, ~$45–47B ARR claims, 9 of Fortune 10),
+with the export-control shutdown in June as the demonstrated tail risk. OpenAI
+is the contested one: an SemiAnalysis-cited ~$21B 2025 operating loss and
+serial infrastructure cancellations against ~900M weekly users and the S-1 on
+file. Both matter to public names through the IPO-wave liquidity thesis.
+
+**ORCL** — the corpus's designated canary: 21 of 24 mentions bearish, CDS
+above 210bps (widest since the GFC) while the stock sits ~60–68% off its peak.
+Watched not as a long but as the tripwire for the whole debt-funded capex
+trade.
+
+**Megacap platforms (GOOGL / MSFT / META / AMZN / AAPL)** — all covered, all
+two-sided: Google's $460–514B cloud backlog vs the DeepMind exodus and
+100-year bonds; Microsoft's Azure +43% and $678B RPO vs the February software
+de-rating; Meta's ad-revenue AI proof vs free cash flow down 91%; Amazon's AWS
+reacceleration vs Bezos filing to sell; Apple rewarded precisely for spending
+nothing on AI capex.
+
+**PLTR** — two-channel (Carbutt + FX Evolution): twelve straight quarters of
+accelerating growth and Rule-of-40 at 155 against Burry's refreshed short and
+a >100x multiple. The purest "great company vs impossible price" file.
+
+## Thematic clusters below the board
+
+- **Power layer** — BE (Aschenbrenner's 13F 10x, Oracle 2.4GW deal), GEV
+  ("the TSMC of power," orders booked through 2031), CEG, plus the
+  grid-access neoclouds IREN / APLD / CLSK he rotated into.
+- **Neoclouds** — CRWV (three channels; $104B backlog vs $35B debt and
+  interest eating 26% of revenue), NBIS ("the grown-up neocloud," +454%
+  revenue — with Burry shorting it), cerebras.
+- **Optics & interconnect** — MRVL (Huang's "next trillion-dollar company"),
+  LITE, GLW, ALAB (Gavin Baker's bottleneck thesis), AVGO (Jalapeno ASIC,
+  TPU franchise).
+- **Semicap** — ASML, LRCX, AMAT, KLAC: Carbutt's "safer chip-shortage play,"
+  though ASML also sits in Aschenbrenner's short book.
+- **Cybersecurity** — CRWD and PANW: Ives table-pounders that sold off on
+  every Claude/Mythos capability release, then printed record quarters as AI
+  attacks multiplied. The push-pull is the thesis.
+- **Robotics & space adjacents** — unitree (5,500 humanoids shipped, STAR IPO
+  filed), figure-ai, RKLB, ASTS, LUNR, PL, U (Gavin Baker's world-model bet).
+- **Flow vehicles** — IGV (the software-bottom Wyckoff case), IBIT, DRAM,
+  SMH/SOXL/SOXX, EWY, MAGS, XLE: where FX Evolution's dark-pool record prints
+  concentrated; useful as regime gauges more than positions.
+
+## The bear ledger
+
+Standing shorts and structural warnings the dossiers must answer to: Burry
+(NVDA, PLTR, MU, TSLA, NBIS, semis via SOXS), Aschenbrenner's ~$8–9B short
+book (SMH, NVDA, ASML, ORCL, INTC, AVGO, GLW; MU collared) alongside his longs
+(anthropic, CRWV, BE, SKYN, IREN), Buffett's record ~$397B cash, Grantham on
+SPCX, and FX Evolution's recurring evidence class: record dark-pool prints
+clustering at tops before 20–50% drawdowns in the hardware names.
+
+## Dossier queue
+
+Proposed first dossiers, chosen for coverage depth × open controversy: NVDA,
+TSLA, MU, SKYN, SNDK, SPCX, PLTR, CRWV, BE, ORCL (as the canary file) — with
+GOOGL and NBIS as next-up. Each dossier will carry the claims ledger extract,
+a technicals section, a fundamentals section, and a dated judgment trail.
+
+## Related topics
+
+- [The Debt-Fueled Bull (2026)](../../theses/topics/debt-fueled-bull-mid-2026.md)
+- [The AI Hardware Cycle (2026)](../../theses/topics/ai-hardware-cycle-2026.md)
+- [The AI IPO Wave (2026)](../../theses/topics/ai-ipo-wave-2026.md)
+- [Where AI Value Accrues](../../theses/topics/where-ai-value-accrues.md)
+- [The Capex Waterfall (2026)](../../theses/topics/capex-waterfall-2026.md)
+
+[^fx-evolution-topics]: FX Evolution — 139 curated 2026 episodes, [fx-evolution bundle](../../fx-evolution/topics/index.md).
+[^limitless-topics]: Limitless FM — 115 curated 2026 episodes, [limitless bundle](../../limitless/topics/index.md).
+[^david-carbutt-topics]: David Carbutt — 166 curated 2026 episodes, [david-carbutt bundle](../../david-carbutt/topics/index.md).
+[^claims-ledger]: Machine-readable ledger of all 1,402 mined records: [security-claims-2026.jsonl](../references/raw/security-claims-2026.jsonl).
