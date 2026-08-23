@@ -59,3 +59,5 @@ Both hosts land long-term bullish: SpaceX is taking many high-quality "shots on 
 - [The Market Is Wrong About SpaceX](/topics/the-market-is-wrong-about-spacex-nbt7ZI9bW2o.md) — same-series continuation — first public earnings test the mispricing argument
 - [Elon Just Gave Everyone an AI Agent](/topics/elon-just-gave-everyone-an-ai-agent-0l3vUprzNzg.md) — same-series continuation — SpaceX AI follows earnings with Grok 4.6 and Grok Bot
 - [SpaceX Just Spent Billions to be Your Next Phone Provider](/topics/spacex-just-spent-billions-to-be-your-next-phone-v-xbPN2wIxw.md) — outcome — telecom bet shows up as 12M Starlink subscribers at earnings
+- [Jensen Huang Stuns Elon Musk](../../david-carbutt/topics/jensen-huang-stuns-elon-musk-Ckg1slqbyrA.md) — corroboration — the same first-public-earnings call where Musk pledged to build exclusively on Nvidia's Vera Rubin, priced by Limitless at ~$200B of Nvidia orders at the full 10-gigawatt commitment
+- [SpaceX Makes The Biggest Bet in Industrial History](../../david-carbutt/topics/spacex-makes-the-biggest-bet-in-industrial-histo-VhlXCU4g4NA.md) — corroboration, cross-bundle view on SpaceX AI-compute economics

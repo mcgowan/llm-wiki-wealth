@@ -61,3 +61,4 @@ The hosts conclude there is no permanent winner — "the model you're using toda
 - [OpenAI vs Anthropic: The War That's About to Shock Everyone](/topics/openai-vs-anthropic-the-war-that-s-about-to-shoc-7LfZl0PzUvw.md) — outcome — the Codex turnaround thesis lands as hosts go Codex-pilled
 - [Cursor is Way More than a Wrapper](/topics/cursor-is-way-more-than-a-wrapper-pZyC2gOXsDo.md) — shared-mechanism — the agent harness, not the model, as the coding moat
 - [OpenAI Just Shipped The Best AI In The World (Better Than Mythos)](/topics/openai-just-shipped-the-best-ai-in-the-world-bet-24JSYz44FJY.md) — outcome — GPT 5.5 converts the hosts to Codex weeks later
+- [There's Only One Right Answer](/topics/there-s-only-one-right-answer-tBe0F4wZQ4o.md) — same-series, model/tool-selection decision

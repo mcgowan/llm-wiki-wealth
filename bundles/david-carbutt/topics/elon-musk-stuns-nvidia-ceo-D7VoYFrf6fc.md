@@ -54,3 +54,4 @@ Carbutt's lesson is about acting without external validation: two people looked 
 - [These Billionaires Just Made BONKERS Predictions🚨](/topics/these-billionaires-just-made-bonkers-predictions-6wdTBDW8y2I.md) — shared-mechanism — Nvidia's impossible-to-fund origin story told through DGX-1
 - [Elon Musk Completely STUNS NVIDIA CEO](/topics/elon-musk-completely-stuns-nvidia-ceo-dsFIVEvXFxk.md) — same-series — the Colossus build as the DGX-1 story's modern sequel
 - [Elon Musk Won't FK'IN Give Up!](/topics/elon-musk-won-t-fk-in-give-up-f-1FZb-4g5M.md) — continuation — the nonprofit Musk seeded becomes the charity-theft trial
+- [Elon, Karp & Jenson Made the Biggest Bet in Industrial History](/topics/elon-karp-jenson-made-the-biggest-bet-in-industr-xv9l3aR0E7s.md) — precursor — Huang hand-carrying the first DGX-1 to OpenAI in 2016 with Musk as the only buyer in a room that gave it zero orders, the same positioning-before-the-wave pattern

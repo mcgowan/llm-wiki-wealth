@@ -58,3 +58,4 @@ The channel says everything hinges on Wednesday 2:30pm: the new Fed chair's debu
 - [Wall Street Investors Hate This…](/topics/wall-street-investors-hate-this-Bj0-lW4BpJA.md) — continuation — new Fed chair's FOMC scraps dot plot, spooks markets
 - [This Is Pretty Weird... SP500, Nasdaq, SPCX, TSM](/topics/this-is-pretty-weird-sp500-nasdaq-spcx-tsm-p9hX43795bM.md) — outcome — SpaceX wobble becomes $1 trillion wipeout below IPO price
 - [Wall Street Has A New Number 1...](/topics/wall-street-has-a-new-number-1-FAnx5YCsm0s.md) — counterpoint — June oil freefall versus August record USO accumulation print
+- [Gold Stocks Below the Ratio, With Runway](../../theses/topics/gold-stocks-below-the-ratio.md) — synthesized into — this episode's GDX-at-a-critical-supply-level read and gold seasonality case feed that thesis

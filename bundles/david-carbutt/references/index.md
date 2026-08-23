@@ -50,6 +50,7 @@
 * [Cathie Wood: Tesla Stock’s About to go Vertical](cathie-wood-tesla-stocks-about-to-go-vertical-gfEnOzqzomY.md) - Transcript (en) of the YouTube video “Cathie Wood: Tesla Stock’s About to go Vertical”.
 * [Cathie Wood & Tom Lee Drop MASSIVE Predictions](cathie-wood-tom-lee-drop-massive-predictions-_IhR4F08U5U.md) - Transcript (en) of the YouTube video “Cathie Wood & Tom Lee Drop MASSIVE Predictions”.
 * [Cathie Wood: We're in 1996 and Nobody Sees It](cathie-wood-we-re-in-1996-and-nobody-sees-it-EwRmk1cBcVI.md) - Transcript (en) of the YouTube video “Cathie Wood: We're in 1996 and Nobody Sees It”.
+* [Cathie Wood’s Bet of a Lifetime!](cathie-woods-bet-of-a-lifetime-OlLdCjHNQIY.md) - Transcript (en) of the YouTube video “Cathie Wood’s Bet of a Lifetime!”.
 * [Chamath and Dan Ives Drop a Massive Warning](chamath-and-dan-ives-drop-a-massive-warning-z8a4RCvBH3U.md) - Transcript (en) of the YouTube video “Chamath and Dan Ives Drop a Massive Warning”.
 * [Chamath & Cathie Wood: America’s About to GO OFF](chamath-cathie-wood-americas-about-to-go-off-C5FQrDBGuG4.md) - Transcript (en) of the YouTube video “Chamath & Cathie Wood: America’s About to GO OFF”.
 * [Chamath Goes NUCLEAR on Anthropic's CEO](chamath-goes-nuclear-on-anthropic-s-ceo-pHN5p-3fyh8.md) - Transcript (en) of the YouTube video “Chamath Goes NUCLEAR on Anthropic's CEO”.
@@ -65,6 +66,7 @@
 * [Dan Ives: Most Disconnected Call I've EVER Seen](dan-ives-most-disconnected-call-i-ve-ever-seen-xKTN1kNuAdE.md) - Transcript (en) of the YouTube video “Dan Ives: Most Disconnected Call I've EVER Seen”.
 * [Dan Ives on Tesla: Nobody is Ready for TESLA’s HUGE 2026](dan-ives-on-tesla-nobody-is-ready-for-teslas-hug-7q8-WKKWIck.md) - Transcript (en) of the YouTube video “Dan Ives on Tesla: Nobody is Ready for TESLA’s HUGE 2026”.
 * [Dan Ives: This Stock is a Double Table POUNDER!](dan-ives-this-stock-is-a-double-table-pounder-4TQsx771-yU.md) - Transcript (en) of the YouTube video “Dan Ives: This Stock is a Double Table POUNDER!”.
+* [Elon, Karp & Jenson Made the Biggest Bet in Industrial History](elon-karp-jenson-made-the-biggest-bet-in-industr-xv9l3aR0E7s.md) - Transcript (en) of the YouTube video “Elon, Karp & Jenson Made the Biggest Bet in Industrial History”.
 * [Elon Musk & Alex Karp Make GIGANTIC Predictions!](elon-musk-alex-karp-make-gigantic-predictions-ngbPlzLe2DA.md) - Transcript (en) of the YouTube video “Elon Musk & Alex Karp Make GIGANTIC Predictions!”.
 * [Elon Musk Completely STUNS NVIDIA CEO](elon-musk-completely-stuns-nvidia-ceo-dsFIVEvXFxk.md) - Transcript (en) of the YouTube video “Elon Musk Completely STUNS NVIDIA CEO”.
 * [Elon Musk Did What No Government Ever Could](elon-musk-did-what-no-government-ever-could-rplcmzOjVLk.md) - Transcript (en) of the YouTube video “Elon Musk Did What No Government Ever Could”.
@@ -102,11 +104,13 @@
 * [History is About to be Made (Get Ready!!)](history-is-about-to-be-made-get-ready-Q7-0cFd7lJs.md) - Transcript (en) of the YouTube video “History is About to be Made (Get Ready!!)”.
 * [How Elon Will Make OpenAI Irrelevant Overnight](how-elon-will-make-openai-irrelevant-overnight-TxGn1jFDW3o.md) - Transcript (en) of the YouTube video “How Elon Will Make OpenAI Irrelevant Overnight”.
 * [Humanoid Robot Companies You've Completely Missed](humanoid-robot-companies-you-ve-completely-misse-SdsoM4u6ZrI.md) - Transcript (en) of the YouTube video “Humanoid Robot Companies You've Completely Missed”.
+* [If You're an Nvidia Shareholder… Get Ready](if-you-re-an-nvidia-shareholder-get-ready-un-zPxCpLDk.md) - Transcript (en) of the YouTube video “If You're an Nvidia Shareholder… Get Ready”.
 * [Internet Breaks w/Elon Musk’s Predictions!!!!!](internet-breaks-w-elon-musks-predictions-CMsQEItcoTA.md) - Transcript (en) of the YouTube video “Internet Breaks w/Elon Musk’s Predictions!!!!!”.
 * [Internet BREAKS w/ World’s Most Advanced AI Robot](internet-breaks-w-worlds-most-advanced-ai-robot-cKVkMgAvxu4.md) - Transcript (en) of the YouTube video “Internet BREAKS w/ World’s Most Advanced AI Robot”.
 * [Jason on Elon Musk: Nobody is Ready for What Elon's Building](jason-on-elon-musk-nobody-is-ready-for-what-elon-98vQqh-Sr2Y.md) - Transcript (en) of the YouTube video “Jason on Elon Musk: Nobody is Ready for What Elon's Building”.
 * [Jensen Huang Just Revealed The Next Phase](jensen-huang-just-revealed-the-next-phase-7fk2hUJwVoo.md) - Transcript (en) of the YouTube video “Jensen Huang Just Revealed The Next Phase”.
 * [Jensen Huang SHOCKS The ALL-IN Boys](jensen-huang-shocks-the-all-in-boys-DKhAYhFQneo.md) - Transcript (en) of the YouTube video “Jensen Huang SHOCKS The ALL-IN Boys”.
+* [Jensen Huang Stuns Elon Musk](jensen-huang-stuns-elon-musk-Ckg1slqbyrA.md) - Transcript (en) of the YouTube video “Jensen Huang Stuns Elon Musk”.
 * [Joe Rogan Drops MASSIVE Warning on AI](joe-rogan-drops-massive-warning-on-ai-iUmglaa4zsY.md) - Transcript (en) of the YouTube video “Joe Rogan Drops MASSIVE Warning on AI”.
 * [Karma is really FK'ing Anthropic. HARD.](karma-is-really-fk-ing-anthropic-hard-0aVJ5j48-TI.md) - Transcript (en) of the YouTube video “Karma is really FK'ing Anthropic. HARD.”.
 * [Mark Zuckerberg Stuns Elon Musk](mark-zuckerberg-stuns-elon-musk-EnJt2lldh-w.md) - Transcript (en) of the YouTube video “Mark Zuckerberg Stuns Elon Musk”.
@@ -140,6 +144,7 @@
 * [Palantir & NVIDIA Revealed the Blueprint](palantir-nvidia-revealed-the-blueprint-Ut8PVl7Sqng.md) - Transcript (en) of the YouTube video “Palantir & NVIDIA Revealed the Blueprint”.
 * [Perplexity CEO Exposes What's Really Coming](perplexity-ceo-exposes-what-s-really-coming-n1TdYj-VDrk.md) - Transcript (en) of the YouTube video “Perplexity CEO Exposes What's Really Coming”.
 * [SpaceX Just Made the Biggest Bet in AI History](spacex-just-made-the-biggest-bet-in-ai-history-FxBUX26ko5Q.md) - Transcript (en) of the YouTube video “SpaceX Just Made the Biggest Bet in AI History”.
+* [SpaceX Makes The Biggest Bet in Industrial History](spacex-makes-the-biggest-bet-in-industrial-histo-VhlXCU4g4NA.md) - Transcript (en) of the YouTube video “SpaceX Makes The Biggest Bet in Industrial History”.
 * [Tesla Is About To Humiliate This Company](tesla-is-about-to-humiliate-this-company-KspLAwu528M.md) - Transcript (en) of the YouTube video “Tesla Is About To Humiliate This Company”.
 * [Tesla Just Did What Everyone Said Was Impossible](tesla-just-did-what-everyone-said-was-impossible-EZpYt3zv9qg.md) - Transcript (en) of the YouTube video “Tesla Just Did What Everyone Said Was Impossible”.
 * [Tesla's About to OBLITERATE Everyone.](tesla-s-about-to-obliterate-everyone-_QxcdVefadY.md) - Transcript (en) of the YouTube video “Tesla's About to OBLITERATE Everyone.”.

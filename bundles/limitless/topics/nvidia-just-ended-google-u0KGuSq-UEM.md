@@ -60,3 +60,4 @@ The hosts conclude Nvidia is "running away with it" — Google's TPU counteratta
 - [Nvidia Dominates CES 2026: Tesla in Trouble, Rubin Secrets Revealed](/topics/nvidia-dominates-ces-2026-tesla-in-trouble-rubin-WUL3deO02UA.md) — outcome — Vera Rubin announced at CES becomes operational in July
 - [Jensen Huang's Biggest Reveal at NVIDIA GTC 2026 (Not DLSS 5)](/topics/jensen-huang-s-biggest-reveal-at-nvidia-gtc-2026-CvngxRveOBo.md) — outcome — GTC's Vera Rubin promises delivered as operational 10x efficiency
 - [NVIDIA Just Created the Next Recession](/topics/nvidia-just-created-the-next-recession-zykmJYgTr6A.md) — counterpoint — Nvidia dominance recast as systemic GPU-financing risk
+- [Jensen Huang Stuns Elon Musk](../../david-carbutt/topics/jensen-huang-stuns-elon-musk-Ckg1slqbyrA.md) — shared mechanism — Vera Rubin's claimed 10x tokens-per-watt over Blackwell is the technical basis for Musk calling it the best AI computer you can get

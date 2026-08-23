@@ -58,3 +58,4 @@ Carbutt's conclusion is that the ground game funds the space game: Elon's early,
 - [Elon Musk Did What No Government Ever Could](/topics/elon-musk-did-what-no-government-ever-could-rplcmzOjVLk.md) — outcome — the finished Colossus 1 leased entirely to Anthropic
 - [Elon Musk: I’m Building a JUGGERNAUT!](/topics/elon-musk-im-building-a-juggernaut-6e2Nhr88h4Y.md) — same-series continuation — Colossus 2 and Terafab anchor the IPO story
 - [Elon Musk’s Build Something INSANE!!](/topics/elon-musks-build-something-insane-3W7J9Utvr7c.md) — outcome — compute-scarcity thesis lands as Anthropic leasing all of Colossus 1
+- [SpaceX Makes The Biggest Bet in Industrial History](/topics/spacex-makes-the-biggest-bet-in-industrial-histo-VhlXCU4g4NA.md) — same-series, SpaceX's compute buildout

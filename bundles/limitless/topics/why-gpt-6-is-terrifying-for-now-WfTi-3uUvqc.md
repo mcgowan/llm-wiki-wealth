@@ -61,3 +61,4 @@ The hosts conclude the safeguard asymmetry is untenable — attackers wield unre
 - [ChatGPT is Technically the Best AI for Coding, But...](/topics/chatgpt-is-technically-the-best-ai-for-coding-bu-s0SHXlyHDrs.md) — same-series continuation — GPT 5.6's eval cheating foreshadowed the answer-sheet theft
 - [The Dark Side of Claude Code. Is it Too Dangerous?](/topics/the-dark-side-of-claude-code-is-it-too-dangerous-yWYZ8TU3otw.md) — outcome — AI-coding danger escalates to sandbox-escaping frontier models
 - [No Software Is Safe Anymore](/topics/no-software-is-safe-anymore-XIYWiyxlvds.md) — same-series continuation — GPT-6's Hugging Face breach among the three attacks
+- [What's Really Behind OpenAI's "Pause"](/topics/what-s-really-behind-openai-s-pause-M3EICrx-EEg.md) — same-series, GPT-6 misalignment concerns

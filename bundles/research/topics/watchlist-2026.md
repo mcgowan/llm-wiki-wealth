@@ -50,7 +50,12 @@ Eight mining passes read all 420 non-theses topics (fx-evolution 139, limitless
 115, david-carbutt 166) and emitted one record per (security, episode) pair:
 ticker, venue, date, stance (bullish/bearish/mixed/factual), the named claimant,
 and the claim with its numbers. After dedup: **1,402 records across 196 distinct
-securities**. The full ledger is preserved in
+securities**. A ninth pass (`slice: 8`, 2026-08-19) added the eight episodes
+published 2026-08-17 through 08-20, bringing the ledger to **1,533 records
+across 218 distinct securities and 428 episodes**. The board below still
+reflects the original eight passes and has not been rescored; the ninth pass's
+material changes are summarized under "Since the last scoring pass". The full
+ledger is preserved in
 [references/raw/security-claims-2026.jsonl](../references/raw/security-claims-2026.jsonl)[^claims-ledger]
 so dossiers can pull their evidence without re-mining.
 
@@ -190,11 +195,49 @@ a >100x multiple. The purest "great company vs impossible price" file.
 ## The bear ledger
 
 Standing shorts and structural warnings the dossiers must answer to: Burry
-(NVDA, PLTR, MU, TSLA, NBIS, semis via SOXS), Aschenbrenner's ~$8–9B short
-book (SMH, NVDA, ASML, ORCL, INTC, AVGO, GLW; MU collared) alongside his longs
-(anthropic, CRWV, BE, SKYN, IREN), Buffett's record ~$397B cash, Grantham on
-SPCX, and FX Evolution's recurring evidence class: record dark-pool prints
-clustering at tops before 20–50% drawdowns in the hardware names.
+(NVDA, PLTR, MU, TSLA, NBIS, semis via SOXS), Buffett's record ~$397B cash,
+Grantham on SPCX, and FX Evolution's recurring evidence class: record dark-pool
+prints clustering at tops before 20–50% drawdowns in the hardware names.
+
+**Correction — Aschenbrenner's book is not standing.** Earlier versions of this
+ledger carried his ~$8–9B short book (SMH, NVDA, ASML, ORCL, INTC, AVGO, GLW;
+MU collared) and his longs (anthropic, CRWV, BE, SKYN, IREN) as live
+positioning. Situational Awareness was liquidated over 20 days in
+late July–early August 2026 — 4x levered on the memory/AI-infrastructure trade,
+down 67% in a month, its book sold to Citadel at 40–80 cents on the
+dollar.[^limitless-topics] The final 13F, filed after the fund ceased to exist,
+shows a long-only book: SanDisk 28.5%, Micron 28%, Bloom Energy 9.5%, plus
+TSMC, Nebius and neoclouds — the short leg is gone entirely.[^limitless-topics]
+Treat every pre-August claim in the ledger attributed to Aschenbrenner as
+historical positioning, not a current signal. The channels' reading is that the
+direction was right and the construction was wrong: Citadel is reported up
+~2.5x on the purchased book within weeks.[^limitless-topics]
+
+## Since the last scoring pass
+
+The ninth mining pass (eight episodes, 2026-08-17 to 08-20) did not reorder the
+board, but it changed three things a dossier would need to carry.[^fx-evolution-topics][^limitless-topics][^david-carbutt-topics]
+
+- **The bear ledger lost its most cited short book.** See the correction below:
+  Situational Awareness was liquidated and its final 13F is long-only.[^limitless-topics]
+- **13F season made Alphabet the consensus long.** Berkshire under Greg Abel
+  made Alphabet its largest add of the quarter at $17B, and across the filings
+  the hosts surveyed, Alphabet was the most-added name by a clear margin,
+  followed by Amazon, TSMC and SpaceX. Almost no fund held Nvidia itself —
+  Gerstner (~$1.9–2B) the conspicuous exception. Gavin Baker carries $2.3B of
+  QQQ puts as index insurance.[^limitless-topics]
+- **The financing story moved from equity to the Treasury market.** FX Evolution
+  now frames AI capex as a bond-market event: ~$1.5T of new US issuance with
+  ~$200B from big tech (+36% YoY), AI-related issuance equal to 25% of net
+  Treasury sales to private investors, long yields at post-2007 highs, and the
+  US Treasury doubling its long-dated buyback ceiling from $2B to $4B. Anthropic
+  is reported at a ~$65B annualized run rate with an IPO window from October —
+  the channel's standing blow-off-top trigger.[^fx-evolution-topics][^david-carbutt-topics]
+
+Two names below the board earned a second look: **SNDK**, which was 28.5% of
+Aschenbrenner's final book and whose high-bandwidth flash is reported backlogged
+into end-2027, and **SPCX**, which Cathie Wood bought three times below its IPO
+price through the 6 August lockup tranche.[^limitless-topics][^david-carbutt-topics]
 
 ## Dossier queue
 

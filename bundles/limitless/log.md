@@ -1,5 +1,18 @@
 # Wiki Update Log
 
+## 2026-08-23
+* **Update**: Channel sync of Limitless Podcast (since 2026-08-13): 2 ingested, 5 already present, 0 failed.
+* **Creation**: Downloaded transcript [What's Really Behind OpenAI's "Pause"](/references/what-s-really-behind-openai-s-pause-M3EICrx-EEg.md) and drafted its topic.
+* **Creation**: Downloaded transcript [There's Only One Right Answer](/references/there-s-only-one-right-answer-tBe0F4wZQ4o.md) and drafted its topic.
+* **Curation**: Curated [There's Only One Right Answer](/topics/there-s-only-one-right-answer-tBe0F4wZQ4o.md) to `stable` — a model-selection guide arguing most consumers should pick one subscription (Claude, ChatGPT, Grok, or Gemini) and go deep rather than chase the frontier, as Chinese open-source erodes US labs' token share.
+* **Update**: Curated [What's Really Behind OpenAI's "Pause"](/topics/what-s-really-behind-openai-s-pause-M3EICrx-EEg.md) to `stable` — OpenAI's frontier RL pause over a Hugging Face containment breach and a misaligned "Astra"/GPT-6 model, plus the week's roundup (Moderna's melanoma mRNA breakthrough, Etched's $21B raise, Unitree's IPO pop, Stripe's OpenRouter "singularity" bet, and Nvidia's $100B Ohio commitment).
+* **Linking**: Cross-linking pass added related-topic edges for `there-s-only-one-right-answer` (model-selection landscape: Codex switch, Muse Glimmer open-source, GPT 5.6 comparison, Kimi K2.5) and `what-s-really-behind-openai-s-pause` (Claude Mythos containment-breach precedent, GPT-6 misalignment series, OpenAI-shipped counterpoint, and a cross-bundle Nvidia-Ohio edge to `david-carbutt/if-you-re-an-nvidia-shareholder-get-ready`), symmetrized onto all endpoints.
+
+## 2026-08-20
+* **Update**: Channel sync of Limitless Podcast (since 2026-08-09): 2 ingested, 4 already present, 0 failed.
+* **Creation**: Downloaded transcript [Stripe Just Bought Access to Every AI Model](/references/stripe-just-bought-access-to-every-ai-model-3BqLn1A1kSE.md) and drafted its topic.
+* **Creation**: Downloaded transcript [Leopold's Final Portfolio Just Went Public](/references/leopold-s-final-portfolio-just-went-public-j1DyAWxcC60.md) and drafted its topic.
+
 ## 2026-08-15
 * **Update**: Added reciprocal links from 20 episodes into the four new theses-bundle topics.
 * **Update**: Curated all 115 draft topics from the 2026 channel backfill to stable (synthesized overviews, key points with per-claim footnotes, topical tags) via 12 parallel passes.
@@ -122,3 +135,5 @@
 * **Creation**: Downloaded transcript [AI Has a Memory Problem. But 3 Companies Can Solve It (And Profit)](/references/ai-has-a-memory-problem-but-3-companies-can-solv-51RbL5Bl2IA.md) and drafted its topic.
 * **Creation**: Downloaded transcript [Predicting the Future of AI: 2026 Is Going To Be Wild.](/references/predicting-the-future-of-ai-2026-is-going-to-be-CqDxUUGuGUo.md) and drafted its topic.
 * **Initialization**: Established the limitless bundle.
+* **Curation**: Curated both new drafts to `stable` (Stripe Just Bought Access to Every AI Model, Leopold's Final Portfolio Just Went Public) — the 13F episode itemizes the final Situational Awareness book plus Berkshire, Gerstner, Baker, Ackman, Tepper and Nvidia's own filing.
+* **Linking**: Linking pass added 8 related-topic edges per new topic, symmetrized onto both endpoints — including outcome edges from the earlier Aschenbrenner positioning topics, whose books the final 13F supersedes.

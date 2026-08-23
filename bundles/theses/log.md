@@ -1,5 +1,8 @@
 # Wiki Update Log
 
+## 2026-08-23
+* **Creation**: Drafted and curated topic [Gold Stocks Below the Ratio, With Runway](/topics/gold-stocks-below-the-ratio.md), synthesizing FX Evolution's gold-miners-vs-gold ratio (0.3 objective, GFC precedent) and free-cash-flow evidence into a screening framework, cross-linked to its four fx-evolution source episodes.
+
 ## 2026-08-16
 * **Update**: Integrated the david-carbutt corpus into seven theses as an independent witness (new 'view from the David Carbutt corpus' sections with corroborations and counterpoints — notably Ives' ghost-trade case vs the value-accrual thesis and the Grantham/Wood bubble debate vs the hardware-cycle top watch).
 * **Update**: Received reciprocal related-topic links from the new david-carbutt bundle (capex-waterfall, IPO-wave, value-accrual, hardware-cycle, and agent-economy episodes).

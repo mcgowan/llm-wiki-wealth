@@ -60,3 +60,4 @@ The hosts land bullish on both Cursor and SpaceX: if AI writes most software wit
 - [Elon's Plan to Overthrow Claude & ChatGPT](/topics/elon-s-plan-to-overthrow-claude-chatgpt-qNZiihlPL38.md) — outcome — Cursor acquisition powers Grok 4.5's coding leap
 - [Google Stitch Just Destroyed Figma's Stock in One Update (Here's Why)](/topics/google-stitch-just-destroyed-figma-s-stock-in-on-EA5iG2GSJIQ.md) — follow-up — Cursor's Composer arc matures from chart crime to $60B target
 - [Where AI Value Accrues](../../theses/topics/where-ai-value-accrues.md) — synthesis — this episode is a source for the thesis
+- [Stripe Just Bought Access to Every AI Model](/topics/stripe-just-bought-access-to-every-ai-model-3BqLn1A1kSE.md) — precursor — the harness-is-the-moat argument made for Cursor at $3B ARR is extended here to code hosting: Cursor ships Origin, an agent-throughput GitHub rival claiming 22 commits per second per repo

@@ -50,3 +50,4 @@ The video sketches a path of a possible August rally, then rising volatility int
 - [The World's Biggest Hedge Is Moving Again...](/topics/the-world-s-biggest-hedge-is-moving-again-E9ArWCN7cjk.md) — same-series continuation — next day the central-bank gold bid cited here shows up as China/Korea resuming bullion buying
 - [Michael Burry Doubles Down...](/topics/michael-burry-doubles-down-EsU_v5KW7jg.md) — counterpoint — here the positive-gamma squeeze says not topping yet; a week later Burry doubles down on the shorts anyway
 - [The Debt-Fueled Bull (mid-2026)](../../theses/topics/debt-fueled-bull-mid-2026.md) — synthesized into — this episode feeds the cross-bundle mid-2026 thesis summary
+- [Gold Stocks Below the Ratio, With Runway](../../theses/topics/gold-stocks-below-the-ratio.md) — synthesized into — this episode's central-bank gold buying and miner free-cash-flow data feed that thesis

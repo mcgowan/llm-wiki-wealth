@@ -1,5 +1,19 @@
 # Wiki Update Log
 
+## 2026-08-23
+* **Update**: Channel sync of David Carbutt  (since 2026-08-13): 2 ingested, 6 already present, 0 failed.
+* **Creation**: Downloaded transcript [If You're an Nvidia Shareholder… Get Ready](/references/if-you-re-an-nvidia-shareholder-get-ready-un-zPxCpLDk.md) and drafted its topic.
+* **Creation**: Downloaded transcript [SpaceX Makes The Biggest Bet in Industrial History](/references/spacex-makes-the-biggest-bet-in-industrial-histo-VhlXCU4g4NA.md) and drafted its topic.
+* **Update**: Curated draft [If You're an Nvidia Shareholder… Get Ready](/topics/if-you-re-an-nvidia-shareholder-get-ready-un-zPxCpLDk.md) to `stable` — Nvidia's $500B project-finance pact with six asset managers, the $105B OpenAI Ohio backstop, and the circularity/overbuild bear case.
+* **Update**: Curated [SpaceX Makes The Biggest Bet in Industrial History](/topics/spacex-makes-the-biggest-bet-in-industrial-histo-VhlXCU4g4NA.md) to stable (synthesized overview, key points, and takeaways with per-claim footnotes; topical tags added).
+* **Linking**: Cross-linking pass added related-topic edges for `if-you-re-an-nvidia-shareholder-get-ready` (Nvidia's structural moat, Anthropic's national-scale AI financing, SpaceX's industrial-scale AI financing, plus cross-bundle edges to `fx-evolution/wall-street-is-doing-something-strange-again` and `limitless/what-s-really-behind-openai-s-pause`) and `spacex-makes-the-biggest-bet-in-industrial-history` (same-series SpaceX compute buildout, plus a cross-bundle corroboration edge to `limitless/elon-s-huge-claims-at-spacex-earnings`), symmetrized onto all endpoints.
+
+## 2026-08-20
+* **Update**: Channel sync of David Carbutt  (since 2026-08-09): 3 ingested, 4 already present, 0 failed.
+* **Creation**: Downloaded transcript [Jensen Huang Stuns Elon Musk](/references/jensen-huang-stuns-elon-musk-Ckg1slqbyrA.md) and drafted its topic.
+* **Creation**: Downloaded transcript [Cathie Wood’s Bet of a Lifetime!](/references/cathie-woods-bet-of-a-lifetime-OlLdCjHNQIY.md) and drafted its topic.
+* **Creation**: Downloaded transcript [Elon, Karp & Jenson Made the Biggest Bet in Industrial History](/references/elon-karp-jenson-made-the-biggest-bet-in-industr-xv9l3aR0E7s.md) and drafted its topic.
+
 ## 2026-08-16
 * **Update**: Added reciprocal links from episodes newly cited by the theses bundle.
 * **Update**: Curated all 166 draft topics from the 2026 channel backfill to stable (synthesized overviews, key points with per-claim footnotes, topical tags) via 12 parallel passes.
@@ -173,3 +187,5 @@
 * **Creation**: Downloaded transcript [Tom Lee and Gene Munster: 2026 Stock Markets GOING OFF!](/references/tom-lee-and-gene-munster-2026-stock-markets-goin-RRlRrSetfhA.md) and drafted its topic.
 * **Creation**: Downloaded transcript [Chamath Just Made BILLIONS!!!](/references/chamath-just-made-billions-0rws5efYalk.md) and drafted its topic.
 * **Initialization**: Established the david-carbutt bundle.
+* **Curation**: Curated all 3 new drafts to `stable` (Jensen Huang Stuns Elon Musk, Cathie Wood's Bet of a Lifetime!, Elon, Karp & Jenson Made the Biggest Bet in Industrial History).
+* **Linking**: Linking pass added 7 related-topic edges per new topic, symmetrized onto both endpoints — including cross-bundle edges to `limitless/elon-s-huge-claims-at-spacex-earnings`, `limitless/the-truth-about-spacex-stock`, and `fx-evolution/huge-market-volume-has-arrived`.

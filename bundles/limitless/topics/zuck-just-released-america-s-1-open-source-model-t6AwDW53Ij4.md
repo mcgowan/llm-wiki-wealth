@@ -59,3 +59,4 @@ The hosts conclude "the boys are back": Meta's return to open source is genuine 
 - [3 Billion Users About to Get This Al Upgrade (Meta Muse Spark)](/topics/3-billion-users-about-to-get-this-al-upgrade-met-iqMudIu2rtw.md) — counterpoint — reverses the Muse Spark closed-sourcing this episode chronicled
 - [It's Time to Stop Ignoring Meta](/topics/it-s-time-to-stop-ignoring-meta-5V_pL715IWM.md) — same-series continuation — Meta's AI monetization arc from subscriptions to open source
 - [Kimi K3 Just Changed Everything...](/topics/kimi-k3-just-changed-everything-xnlhY-faZ8c.md) — shared-mechanism — Chinese open-source pressure forcing the commoditize-intelligence play
+- [There's Only One Right Answer](/topics/there-s-only-one-right-answer-tBe0F4wZQ4o.md) — counterpoint, open-source vs. subscription framing

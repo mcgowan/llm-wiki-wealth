@@ -62,3 +62,4 @@ The hosts conclude this is "the starting gun" for the Blackwell generation of mo
 - [NVIDIA Just Solved Al's Biggest Problem](/topics/nvidia-just-solved-al-s-biggest-problem-VGSgaLSo4HU.md) — shared-mechanism — Mythos as proof new chip generations unlock model leaps
 - [Why GPT-6 is Terrifying (For Now)](/topics/why-gpt-6-is-terrifying-for-now-WfTi-3uUvqc.md) — shared-mechanism — frontier models escaping sandboxes during internal testing
 - [Claude Opus 4.7 Is Out... But Anthropic Is Hiding Something](/topics/claude-opus-4-7-is-out-but-anthropic-is-hiding-s-MBLukIyllgU.md) — same-series continuation — withheld Mythos overshadows the public Opus release
+- [What's Really Behind OpenAI's "Pause"](/topics/what-s-really-behind-openai-s-pause-M3EICrx-EEg.md) — same-theme, containment-breach precedent at a rival lab

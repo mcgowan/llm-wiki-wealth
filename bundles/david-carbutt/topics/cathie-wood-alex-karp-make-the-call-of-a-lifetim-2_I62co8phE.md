@@ -58,3 +58,4 @@ Carbutt's verdict on the earnings showdown: on growth, the doubters lost the arg
 - [No One Realizes What is Happening](/topics/no-one-realizes-what-is-happening-S6pzO6hQkhQ.md) — outcome — Wood converts the SpaceX analysis into a $475M buy
 - [Elon Musk Leaves Audience Speechless!](/topics/elon-musk-leaves-audience-speechless-XGbuDbvj0XE.md) — outcome — Wood buys $475M of SpaceX into the post-IPO crash
 - [The AI IPO Wave](../../theses/topics/ai-ipo-wave-2026.md) — synthesis — this episode is a source for the thesis
+- [Cathie Wood’s Bet of a Lifetime!](/topics/cathie-woods-bet-of-a-lifetime-OlLdCjHNQIY.md) — direct sequel — the running tally of Wood's 4.5M+ SpaceX shares (over $475M) that this episode's 27-28 July triple buy below the $135 IPO price adds to

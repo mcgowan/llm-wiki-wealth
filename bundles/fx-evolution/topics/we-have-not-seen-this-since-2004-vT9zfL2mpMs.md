@@ -58,3 +58,4 @@ The decisive question for the week ahead is whether semiconductors can rebuild a
 - [This Is Not Normal… [SP500, Nasdaq]](/topics/this-is-not-normal-sp500-nasdaq-0szBBplN-rk.md) — outcome — currency stress forces joint BOJ-Korea intervention
 - [The Worlds Biggest Bonds Start To Crack...](/topics/the-worlds-biggest-bonds-start-to-crack-phhbbtTEdp4.md) — outcome — JGB stress ends in joint BOJ-Korea currency intervention
 - [This Is Getting Out Of Control…](/topics/this-is-getting-out-of-control-Mxo0_ozEbVc.md) — outcome — Treasury-supply pressure culminates in Treasuries at 2004 lows
+- [Did The US TREASURY Just FREAK OUT...](/topics/did-the-us-treasury-just-freak-out-FFLpGBT2J8U.md) — precursor — both mark Treasuries trading at levels not seen since 2004, with the 30-year pushing higher; that episode's 2004 low is the zone officials defend here

@@ -20,6 +20,7 @@
 * [Could This Really Happen?](could-this-really-happen-hgGZK02YAY4.md) - Transcript (en) of the YouTube video “Could This Really Happen?”.
 * [Could This Really Happen?](could-this-really-happen-lWaei_4JSxU.md) - Transcript (en) of the YouTube video “Could This Really Happen?”.
 * [Debt Markets Are On The Move…](debt-markets-are-on-the-move-eLe2rzUa-DY.md) - Transcript (en) of the YouTube video “Debt Markets Are On The Move…”.
+* [Did The US TREASURY Just FREAK OUT...](did-the-us-treasury-just-freak-out-FFLpGBT2J8U.md) - Transcript (en) of the YouTube video “Did The US TREASURY Just FREAK OUT...”.
 * [Did things just get worse for Investors?](did-things-just-get-worse-for-investors-5_AvwktJIAg.md) - Transcript (en) of the YouTube video “Did things just get worse for Investors?”.
 * [Did Wall Street Just Trap Retail Investors?](did-wall-street-just-trap-retail-investors-Trso7W0ahok.md) - Transcript (en) of the YouTube video “Did Wall Street Just Trap Retail Investors?”.
 * [Did Wall Street Know?](did-wall-street-know-tCWqA9gcm-U.md) - Transcript (en) of the YouTube video “Did Wall Street Know?”.
@@ -71,12 +72,14 @@
 * [The Worlds Biggest Bear Is BACK...](the-worlds-biggest-bear-is-back-vd60nheAJgc.md) - Transcript (en) of the YouTube video “The Worlds Biggest Bear Is BACK...”.
 * [The Worlds Biggest Bonds Start To Crack...](the-worlds-biggest-bonds-start-to-crack-phhbbtTEdp4.md) - Transcript (en) of the YouTube video “The Worlds Biggest Bonds Start To Crack...”.
 * [The Worlds Biggest Debt Markets Are Breaking…](the-worlds-biggest-debt-markets-are-breaking-H1oEUsYpzvU.md) - Transcript (en) of the YouTube video “The Worlds Biggest Debt Markets Are Breaking…”.
+* [The Worlds Biggest Debt Markets Are Worried…](the-worlds-biggest-debt-markets-are-worried-8Y3DaF2A2F0.md) - Transcript (en) of the YouTube video “The Worlds Biggest Debt Markets Are Worried…”.
 * [The Worlds Biggest Hedge Is On The Move…](the-worlds-biggest-hedge-is-on-the-move-8xjYBuGTB4M.md) - Transcript (en) of the YouTube video “The Worlds Biggest Hedge Is On The Move…”.
 * [The Worlds Biggest Hedge Wakes Up...](the-worlds-biggest-hedge-wakes-up-DHOLLarbQxg.md) - Transcript (en) of the YouTube video “The Worlds Biggest Hedge Wakes Up...”.
 * [The Worlds Biggest Trades Are Becoming Volatile...](the-worlds-biggest-trades-are-becoming-volatile-zFTZCLiEqfA.md) - Transcript (en) of the YouTube video “The Worlds Biggest Trades Are Becoming Volatile...”.
 * [The Worlds Most Important Market Is Weakening...](the-worlds-most-important-market-is-weakening-wTBBy0MKJc4.md) - Transcript (en) of the YouTube video “The Worlds Most Important Market Is Weakening...”.
 * [Things Just Got Serious… (SP500, Nasdaq)](things-just-got-serious-sp500-nasdaq-YsDNHDZbemA.md) - Transcript (en) of the YouTube video “Things Just Got Serious… (SP500, Nasdaq)”.
 * [This Changes Everything...](this-changes-everything-8a1yEmH2Fwc.md) - Transcript (en) of the YouTube video “This Changes Everything...”.
+* [This Chart Is Getting Out Of Control...](this-chart-is-getting-out-of-control-dbPEtnBn0-0.md) - Transcript (en) of the YouTube video “This Chart Is Getting Out Of Control...”.
 * [This Has Happened 3 Times Before...](this-has-happened-3-times-before-suuUC4WJZsA.md) - Transcript (en) of the YouTube video “This Has Happened 3 Times Before...”.
 * [This Has Happened Before...](this-has-happened-before-BPp6MGweNdw.md) - Transcript (en) of the YouTube video “This Has Happened Before...”.
 * [This Has Happened Before… ](this-has-happened-before-VD2NvQxPt70.md) - Transcript (en) of the YouTube video “This Has Happened Before… ”.
@@ -97,6 +100,7 @@
 * [This Matters For Markets...](this-matters-for-markets-KzIWaoBfDI4.md) - Transcript (en) of the YouTube video “This Matters For Markets...”.
 * [This May Change 2026...](this-may-change-2026-luqHYB4QmiQ.md) - Transcript (en) of the YouTube video “This May Change 2026...”.
 * [Wall Street Are Back At It Again...](wall-street-are-back-at-it-again-XfhT8pB1RZY.md) - Transcript (en) of the YouTube video “Wall Street Are Back At It Again...”.
+* [Wall Street Are Dumping This...](wall-street-are-dumping-this-anJvx2SRjhs.md) - Transcript (en) of the YouTube video “Wall Street Are Dumping This...”.
 * [Wall Street Doesn't Do This Often...](wall-street-doesn-t-do-this-often-AKkidNgguIM.md) - Transcript (en) of the YouTube video “Wall Street Doesn't Do This Often...”.
 * [Wall Street Doesn't Like This...](wall-street-doesn-t-like-this-cJWA1eGwOuI.md) - Transcript (en) of the YouTube video “Wall Street Doesn't Like This...”.
 * [Wall Street Gets A New Record…](wall-street-gets-a-new-record-bLy7dLtRnSg.md) - Transcript (en) of the YouTube video “Wall Street Gets A New Record…”.
@@ -105,6 +109,7 @@
 * [Wall Street Investors Hate This…](wall-street-investors-hate-this-Bj0-lW4BpJA.md) - Transcript (en) of the YouTube video “Wall Street Investors Hate This…”.
 * [Wall Street Is At It Again... Are YOU Watching This?](wall-street-is-at-it-again-are-you-watching-this-1Ti9qWDdEHg.md) - Transcript (en) of the YouTube video “Wall Street Is At It Again... Are YOU Watching This?”.
 * [Wall Street Is Doing Something Here…](wall-street-is-doing-something-here-HDifPyLbh4o.md) - Transcript (en) of the YouTube video “Wall Street Is Doing Something Here…”.
+* [Wall Street Is Doing Something Strange Again...](wall-street-is-doing-something-strange-again-_mf5zl6ATCw.md) - Transcript (en) of the YouTube video “Wall Street Is Doing Something Strange Again...”.
 * [Wall Street Is Dumping Stocks?](wall-street-is-dumping-stocks-P7urunGQfC0.md) - Transcript (en) of the YouTube video “Wall Street Is Dumping Stocks?”.
 * [Wall Street Is Quietly Doing This...](wall-street-is-quietly-doing-this-o-o14RP-xYk.md) - Transcript (en) of the YouTube video “Wall Street Is Quietly Doing This...”.
 * [Wall Street Just Made Its Biggest Semiconductor Bet in 2 Years...](wall-street-just-made-its-biggest-semiconductor-ygt4zJCJQRM.md) - Transcript (en) of the YouTube video “Wall Street Just Made Its Biggest Semiconductor Bet in 2 Years...”.

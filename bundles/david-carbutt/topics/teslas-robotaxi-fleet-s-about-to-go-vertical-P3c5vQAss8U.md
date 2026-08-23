@@ -60,3 +60,4 @@ Carbutt's most likely path is a steady city-by-city scale-up over the next few y
 - [Elon Musk Just Changed Tesla’s Mission Forever](/topics/elon-musk-just-changed-teslas-mission-forever-W4DYP-NNbZo.md) — outcome — monitor-free Austin robotaxis measured against Waymo reality
 - [Elon Musk’s Making BIGGEST Bet in Industrial History!](/topics/elon-musks-making-biggest-bet-in-industrial-hist-6txojvSOkGg.md) — outcome — Uber-killer math meets 20-car Austin reality
 - [Dan Ives on Tesla: Nobody is Ready for TESLA’s HUGE 2026](/topics/dan-ives-on-tesla-nobody-is-ready-for-teslas-hug-7q8-WKKWIck.md) — outcome — 30-city rollout prediction tested against ~20 Austin cars
+- [Cathie Wood’s Bet of a Lifetime!](/topics/cathie-woods-bet-of-a-lifetime-OlLdCjHNQIY.md) — counterpoint — ~20 unsupervised Teslas in Austin against Waymo's 3,000 vehicles and half a million weekly paid rides is the gap ~90% of ARK's $2,600 target assumes closes

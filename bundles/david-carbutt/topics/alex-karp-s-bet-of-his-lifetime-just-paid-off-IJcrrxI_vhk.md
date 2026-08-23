@@ -56,3 +56,4 @@ Carbutt concludes that Karp's business bet has clearly paid off — record reven
 - [The UNTHINKABLE is About to Happen to Palantir Stock](/topics/the-unthinkable-is-about-to-happen-to-palantir-s-I0VwvpEYjpY.md) — outcome — the halved-stock multiple-compression setup this quarter answers
 - [Alex Karp is Building a FK’in Juggernaut!](/topics/alex-karp-is-building-a-fkin-juggernaut-Iwmu4zdrjis.md) — same-series continuation — the April bull-vs-Burry case this growth vindicates
 - [A Once in a Lifetime Opportunity is Coming](/topics/a-once-in-a-lifetime-opportunity-is-coming-5e6BVYXX1Lw.md) — outcome — Karp names Micron and SK Hynix among AI's true winners
+- [Elon, Karp & Jenson Made the Biggest Bet in Industrial History](/topics/elon-karp-jenson-made-the-biggest-bet-in-industr-xv9l3aR0E7s.md) — corroboration — Karp's near-20-year ontology bet cashing in at 93% revenue growth, 149% US commercial and a Rule of 40 score of 155

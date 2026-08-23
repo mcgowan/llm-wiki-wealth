@@ -59,3 +59,4 @@ Both hosts remain long-term believers: short-term the ride will be bumpy — sup
 - [NASA's Artemis II Should Have Been a SpaceX Mission ($100B Waste)](/topics/nasa-s-artemis-ii-should-have-been-a-spacex-miss-3Me6OihJyrg.md) — shared-mechanism — Starship reusable-launch economics argument carried into valuation debate
 - [Elon's HUGE Claims at SpaceX Earnings](/topics/elon-s-huge-claims-at-spacex-earnings-6N85BAyHSGw.md) — same-series continuation — first public earnings test the mispricing argument
 - [The AI IPO Wave](../../theses/topics/ai-ipo-wave-2026.md) — synthesis — this episode is a source for the thesis
+- [Cathie Wood’s Bet of a Lifetime!](../../david-carbutt/topics/cathie-woods-bet-of-a-lifetime-OlLdCjHNQIY.md) — corroboration — the same late-July slide from a $225 high to a $107 low read as mispricing of a bundled launch, Starlink, GPU-cloud and frontier-AI company

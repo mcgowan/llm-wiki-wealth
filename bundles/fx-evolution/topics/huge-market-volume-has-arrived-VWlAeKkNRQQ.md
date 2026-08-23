@@ -61,3 +61,4 @@ The channel expects the market to keep running on its two storylines — massive
 - [YOU CAN’T UNSEE THIS…](/topics/you-cant-unsee-this-ozxv--dgLmw.md) — outcome — the anticipated mega-IPO arrives with SpaceX at $2.1 trillion
 - [We DON’T Usually See This AT THE TOP…](/topics/we-dont-usually-see-this-at-the-top-_0V_a5XubBk.md) — shared-mechanism — call-option FOMO driving 2021-meme-level gamma extremes
 - [Wall Streets Biggest Bear Is Back…](/topics/wall-streets-biggest-bear-is-back-IMT3ReHmM3g.md) — outcome — Burry's dot-com chart becomes actual shorts on the semis
+- [Jensen Huang Stuns Elon Musk](../../david-carbutt/topics/jensen-huang-stuns-elon-musk-Ckg1slqbyrA.md) — corroboration — FX Evolution names the identical circular flywheel in the Nvidia-Iron 5GW deal, where Nvidia supplies the capital and the customer buys Nvidia chips

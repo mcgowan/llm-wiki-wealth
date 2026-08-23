@@ -60,3 +60,4 @@ The channel frames the rest of the year around two tripwires: Magnificent 7 cred
 - [The Worlds Biggest Bear Is BACK...](/topics/the-worlds-biggest-bear-is-back-vd60nheAJgc.md) — outcome — dollar-yen breaches the 160 Bank of Japan line despite hikes
 - [This Is Absolutely Wild…](/topics/this-is-absolutely-wild-dM6fuV6HLk8.md) — outcome — the BOJ's defended 160 line breaks despite a rate hike
 - [Wall Street Starts To Ask Questions?](/topics/wall-street-starts-to-ask-questions-7XlmaFJQuqI.md) — shared-mechanism — Mag 7 check-writers lagging as AI ROI gets questioned
+- [This Chart Is Getting Out Of Control...](/topics/this-chart-is-getting-out-of-control-dbPEtnBn0-0.md) — shared mechanism — both argue a rising yen forces Japanese capital home and lands the pressure on US Treasuries, that episode via USD/JPY at 160 despite a BoJ hike, this one via the yen's 50% retrace of the intervention move

@@ -59,3 +59,4 @@ The channel frames two catalysts to watch: a possible Anthropic or OpenAI IPO as
 - [The Craziest Market In The World Just Got Wilder…](/topics/the-craziest-market-in-the-world-just-got-wilder--K_or7zNHDw.md) — follow-up — Burry's Palantir short refreshed with new bearish bets
 - [This Is Starting To Look Worrying...](/topics/this-is-starting-to-look-worrying-_jUxqQB4sVs.md) — outcome — loan delinquencies climb to post-2011 highs by August
 - [The First Signs Of REAL WEAKNESS?](/topics/the-first-signs-of-real-weakness-YGB7vMm4mJ4.md) — direct sequel — the FINRA margin-debt peak reported here prints its first decline days later
+- [This Chart Is Getting Out Of Control...](/topics/this-chart-is-getting-out-of-control-dbPEtnBn0-0.md) — follow-up — NBIS printed its fifth-largest trade ever as Burry reshorted it there; here it takes the 11th-largest, the host explicitly tying the print back to Burry's short

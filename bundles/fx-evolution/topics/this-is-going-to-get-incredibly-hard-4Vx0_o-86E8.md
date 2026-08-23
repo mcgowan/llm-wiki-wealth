@@ -59,3 +59,4 @@ The channel expects Q3–Q4 midterm-election-year volatility to intensify, with 
 - [Flash Sells On Wall Street Often Mean This…](/topics/flash-sells-on-wall-street-often-mean-this-zmAgYLkGICA.md) — outcome — margin debt grows to $1.5T as 30-year yields hold 5%
 - [This Is Getting Out Of Control…](/topics/this-is-getting-out-of-control-Mxo0_ozEbVc.md) — outcome — yields sustain above 5% against record $1.5T margin debt
 - [Debt Markets Are On The Move…](/topics/debt-markets-are-on-the-move-eLe2rzUa-DY.md) — outcome — sustained 5% yields meet Wall Street punishing AI capex cash burn
+- [Wall Street Are Dumping This...](/topics/wall-street-are-dumping-this-anJvx2SRjhs.md) — precursor — 30-year yields sustained above 5% for the longest stretch since 2007 there resolves here into long yields at outright post-2007 highs, with the same rising Mag 7 CDS as the credit tell

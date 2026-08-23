@@ -58,3 +58,4 @@ The hosts read Aschenbrenner's filings as a real-time tracker of where the AI ra
 - [Elon’s $1B Bet on the Next AI Bottleneck](/topics/elons-1b-bet-on-the-next-ai-bottleneck-J88wKcEUGqc.md) — shared-mechanism — Aschenbrenner's chips-to-energy rotation prefigures Elon's turbine buy
 - [The Best AI Investor Just Shorted the Entire Market](/topics/the-best-ai-investor-just-shorted-the-entire-mar-ci1OWrEUTvE.md) — same-series continuation — Aschenbrenner arc escalates to $8B semiconductor short
 - [AI Is Running Out of Power](/topics/ai-is-running-out-of-power-E2c-2pukPfo.md) — shared-mechanism — chips-to-energy rotation thesis he pioneered goes mainstream
+- [Leopold's Final Portfolio Just Went Public](/topics/leopold-s-final-portfolio-just-went-public-j1DyAWxcC60.md) — precursor — Bloom Energy was his top position at ~$855M (20% of a $4.5B book) in that March filing; it is still there in the final book at 9.5%, the one power name that outlived the leverage

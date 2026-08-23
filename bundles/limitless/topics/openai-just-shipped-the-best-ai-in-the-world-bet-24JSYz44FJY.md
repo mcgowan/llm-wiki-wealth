@@ -60,3 +60,4 @@ The hosts admit they expected an iterative update and instead got convinced that
 - [Claude Opus 4.7 Is Out... But Anthropic Is Hiding Something](/topics/claude-opus-4-7-is-out-but-anthropic-is-hiding-s-MBLukIyllgU.md) — counterpoint — OpenAI answers gated Mythos with broadly released GPT 5.5
 - [Why We Switched from Claude Code to OpenAI Codex](/topics/why-we-switched-from-claude-code-to-openai-codex-BE_oJD5n-6k.md) — outcome — GPT 5.5 converts the hosts to Codex weeks later
 - [ChatGPT is Technically the Best AI for Coding, But...](/topics/chatgpt-is-technically-the-best-ai-for-coding-bu-s0SHXlyHDrs.md) — same-series continuation — OpenAI frontier line advances to restricted GPT 5.6 trio
+- [What's Really Behind OpenAI's "Pause"](/topics/what-s-really-behind-openai-s-pause-M3EICrx-EEg.md) — counterpoint, OpenAI shipping vs. pausing

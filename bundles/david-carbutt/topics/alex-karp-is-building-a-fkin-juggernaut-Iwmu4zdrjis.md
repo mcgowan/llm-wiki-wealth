@@ -56,3 +56,4 @@ Carbutt's conclusion is that the question is not whether Palantir grows for the 
 - [Alex Karp's Bet of His LIFETIME Just Paid Off!](/topics/alex-karp-s-bet-of-his-lifetime-just-paid-off-IJcrrxI_vhk.md) — same-series continuation — the April bull-vs-Burry case this growth vindicates
 - [Alex Karp Just Made GIGANTIC Predictions!](/topics/alex-karp-just-made-gigantic-predictions-p_LG31talZE.md) — same-series — the ontology-moat argument this bull case is built on
 - [You Don't Understand What Palantir Just Did](/topics/you-don-t-understand-what-palantir-just-did--9qMeRWy_0g.md) — continuation — the blowout quarter validating the AIP bootcamp engine
+- [Elon, Karp & Jenson Made the Biggest Bet in Industrial History](/topics/elon-karp-jenson-made-the-biggest-bet-in-industr-xv9l3aR0E7s.md) — shared mechanism — the ontology-as-moat case in detail, with US commercial revenue accelerating from +71% to +137% across 2025 quarters

@@ -57,3 +57,4 @@ Carbutt concludes that Colossus crossing the coherent-gigawatt line in January 2
 - [Elon Musk Just Make Bonkers Announcement](/topics/elon-musk-just-make-bonkers-announcement-0HqRv0GUtM4.md) — continuation — after conquering power, Terafab attacks the chip-supply constraint
 - [No One Sees What Elon and SpaceX Are Building](/topics/no-one-sees-what-elon-and-spacex-are-building-KtPpmJD4Xb4.md) — outcome — the finished Colossus 1 leased entirely to Anthropic
 - [The Capex Waterfall](../../theses/topics/capex-waterfall-2026.md) — synthesis — this episode is a source for the thesis
+- [Jensen Huang Stuns Elon Musk](/topics/jensen-huang-stuns-elon-musk-Ckg1slqbyrA.md) — precursor — Colossus going from vacant Memphis shell to 1 coherent gigawatt in 122 days is the execution record Carbutt cites as evidence the 10-gigawatt-by-2027 guide is credible

@@ -58,3 +58,4 @@ The hosts conclude Aschenbrenner is running a bidirectional rotation, not a doom
 - [Forget NVIDIA](/topics/forget-nvidia-this-24-year-old-s-4-5b-bet-on-ai-04Kutj1vAiw.md) — same-series continuation — Aschenbrenner arc escalates to $8B semiconductor short
 - [Leopold Aschenbrenner says "No More Stocks!"](/topics/leopold-aschenbrenner-says-no-more-stocks-1uk8eZwOdhI.md) — same-series continuation — short book grows to $9B at $20B AUM
 - [Leopold Was Actually Right (Citadel vs Situational Awareness)](/topics/leopold-was-actually-right-citadel-vs-situationa-mlF-EENdLnA.md) — outcome — right thesis, wrong leverage: fund liquidated to Citadel
+- [Leopold's Final Portfolio Just Went Public](/topics/leopold-s-final-portfolio-just-went-public-j1DyAWxcC60.md) — outcome — the ~$8B short book (Nvidia, AMD, Broadcom, Micron, ASML) never survives to this filing, while the SanDisk NAND position he doubled down on there ends as the fund's largest holding at 28.5%

@@ -54,3 +54,4 @@ Carbutt's conclusion is that the 100x claim should not be dismissed as hyperbole
 - [A Supersonic AI Tsunami’s About to 100X EVERYTHING!!!!!](/topics/a-supersonic-ai-tsunamis-about-to-100x-everythin-fVRJLzv2rUo.md) — same-series — the Hassabis 10x-bigger-10x-faster claim this essay unpacks
 - [Cathie Wood Makes a HUGEEEEE Prediction](/topics/cathie-wood-makes-a-hugeeeee-prediction-jKaFAn-2c9U.md) — continuation — 100x framing translated into 7% GDP math
 - [AI CEO's Making the Same SHOCKING Prediction](/topics/ai-ceo-s-making-the-same-shocking-prediction-d2el6mnA0Es.md) — shared-mechanism — CEO prediction convergence as the signal
+- [Elon, Karp & Jenson Made the Biggest Bet in Industrial History](/topics/elon-karp-jenson-made-the-biggest-bet-in-industr-xv9l3aR0E7s.md) — precursor — the same Hassabis claim that AI will be 10x bigger and 10x faster than the Industrial Revolution, used here as the frame for the three contrarian bets

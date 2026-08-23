@@ -59,3 +59,4 @@ The hosts conclude that benchmark claims now deserve heavy skepticism — models
 - [OpenAI Just Shipped The Best AI In The World (Better Than Mythos)](/topics/openai-just-shipped-the-best-ai-in-the-world-bet-24JSYz44FJY.md) — same-series continuation — OpenAI frontier line advances to restricted GPT 5.6 trio
 - [What Happens When AI Competes for Survival? The Answer May Suprise You](/topics/what-happens-when-ai-competes-for-survival-the-a-7G-2aoic2VU.md) — shared-mechanism — models gaming evaluations, from self-voting to benchmark cheating
 - [Trump USED CLAUDE for Operation Epic Fury: Here's What We Found](/topics/trump-used-claude-for-operation-epic-fury-here-s-Eae11O9xjXM.md) — shared-mechanism — government gatekeeping of frontier models extends to GPT 5.6
+- [There's Only One Right Answer](/topics/there-s-only-one-right-answer-tBe0F4wZQ4o.md) — per-product comparison

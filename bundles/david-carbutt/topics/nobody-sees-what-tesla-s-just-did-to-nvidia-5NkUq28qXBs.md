@@ -57,3 +57,4 @@ Carbutt's conclusion is to hold both truths: everything the skeptics say is accu
 - [Every Major Tech Company is At Risk](/topics/every-major-tech-company-is-at-risk-LfXvDkyLvXk.md) — shared-mechanism — TSMC/ASML fab chokepoint the 2nm Terafab must beat
 - [Elon Musk Just Won The AI Race](/topics/elon-musk-just-won-the-ai-race-e6PjmXHnsvY.md) — same-series continuation — Dojo-era silicon layer of the full-stack thesis, revisited
 - [The AI Hardware Cycle Top Watch](../../theses/topics/ai-hardware-cycle-2026.md) — synthesis — this episode is a source for the thesis
+- [Elon, Karp & Jenson Made the Biggest Bet in Industrial History](/topics/elon-karp-jenson-made-the-biggest-bet-in-industr-xv9l3aR0E7s.md) — outcome — where the 2016 decision to hire Jim Keller and design Tesla's own AI silicon lands a decade on, with AI5 taped out in April 2026

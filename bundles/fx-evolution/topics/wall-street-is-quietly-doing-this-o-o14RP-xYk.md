@@ -60,3 +60,4 @@ The next six months are declared a bonds-watching regime: credit default swap br
 - [What to watch in the bond market](../../theses/topics/what-to-watch-in-the-bond-market.md) — synthesized into — this episode's credit signals feed the bond-market watchlist thesis
 - [Markets Just Made History, Again...](/topics/markets-just-made-history-again-DMANC-Jc5gk.md) — outcome — Alphabet's 100-year AI bond later trades at 90 cents
 - [This Is Starting To Look Worrying...](/topics/this-is-starting-to-look-worrying-_jUxqQB4sVs.md) — outcome — AI data-center debt worry becomes Oracle down 52% repricing
+- [This Chart Is Getting Out Of Control...](/topics/this-chart-is-getting-out-of-control-dbPEtnBn0-0.md) — precursor — Google's 100-year bond at 90 cents on the dollar there becomes the exhibit for hyperscaler paper paying 5%-plus and outbidding the US government for capital

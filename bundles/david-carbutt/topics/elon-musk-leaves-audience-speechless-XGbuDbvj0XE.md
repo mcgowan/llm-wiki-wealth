@@ -56,3 +56,4 @@ The through-line of Musk's remarks is that SpaceX's rocket and satellite enginee
 - [Elon Musk Makes Bet of a LIFETIME](/topics/elon-musk-makes-bet-of-a-lifetime-kSBungpssc4.md) — same-series — the $28.5T IPO filing behind the investor-update projections
 - [Internet Breaks w/Elon Musk’s Predictions!!!!!](/topics/internet-breaks-w-elon-musks-predictions-CMsQEItcoTA.md) — continuation — the SpaceX investor update quantifies the decade plan
 - [Cathie Wood & Alex Karp Make the Call of a LIFETIME](/topics/cathie-wood-alex-karp-make-the-call-of-a-lifetim-2_I62co8phE.md) — outcome — Wood buys $475M of SpaceX into the post-IPO crash
+- [Jensen Huang Stuns Elon Musk](/topics/jensen-huang-stuns-elon-musk-Ckg1slqbyrA.md) — precursor — the 4 August SpaceX investor update where Musk first laid out the exclusive-Nvidia compute plan and $100B+ ARR by December, two weeks before the filing showing Nvidia's $21B stake

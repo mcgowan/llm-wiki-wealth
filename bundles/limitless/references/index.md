@@ -57,6 +57,7 @@
 * [Jensen Huang's Biggest Reveal at NVIDIA GTC 2026 (Not DLSS 5)](jensen-huang-s-biggest-reveal-at-nvidia-gtc-2026-CvngxRveOBo.md) - Transcript (en) of the YouTube video “Jensen Huang's Biggest Reveal at NVIDIA GTC 2026 (Not DLSS 5)”.
 * [Kimi K3 Just Changed Everything...](kimi-k3-just-changed-everything-xnlhY-faZ8c.md) - Transcript (en) of the YouTube video “Kimi K3 Just Changed Everything...”.
 * [Leopold Aschenbrenner says "No More Stocks!"](leopold-aschenbrenner-says-no-more-stocks-1uk8eZwOdhI.md) - Transcript (en) of the YouTube video “Leopold Aschenbrenner says "No More Stocks!"”.
+* [Leopold's Final Portfolio Just Went Public](leopold-s-final-portfolio-just-went-public-j1DyAWxcC60.md) - Transcript (en) of the YouTube video “Leopold's Final Portfolio Just Went Public”.
 * [Leopold Was Actually Right (Citadel vs Situational Awareness)](leopold-was-actually-right-citadel-vs-situationa-mlF-EENdLnA.md) - Transcript (en) of the YouTube video “Leopold Was Actually Right (Citadel vs Situational Awareness)”.
 * [Moltbook: AI Social Media is Actually REALLY Dangerous](moltbook-ai-social-media-is-actually-really-dang-n-txfB_1XUo.md) - Transcript (en) of the YouTube video “Moltbook: AI Social Media is Actually REALLY Dangerous”.
 * [Money is Running Out for the Biggest IPOs in History](money-is-running-out-for-the-biggest-ipos-in-his-uK0jLm1P46M.md) - Transcript (en) of the YouTube video “Money is Running Out for the Biggest IPOs in History”.
@@ -79,6 +80,7 @@
 * [Qwen AI Just Showed Why The US Can't Ignore China Anymore](qwen-ai-just-showed-why-the-us-can-t-ignore-chin-W1Mws_qxCRU.md) - Transcript (en) of the YouTube video “Qwen AI Just Showed Why The US Can't Ignore China Anymore”.
 * [Something is... Different About Google's Genie 3](something-is-different-about-google-s-genie-3-7FiN-pTgPzs.md) - Transcript (en) of the YouTube video “Something is... Different About Google's Genie 3”.
 * [SpaceX Just Spent Billions to be Your Next Phone Provider](spacex-just-spent-billions-to-be-your-next-phone-v-xbPN2wIxw.md) - Transcript (en) of the YouTube video “SpaceX Just Spent Billions to be Your Next Phone Provider”.
+* [Stripe Just Bought Access to Every AI Model](stripe-just-bought-access-to-every-ai-model-3BqLn1A1kSE.md) - Transcript (en) of the YouTube video “Stripe Just Bought Access to Every AI Model”.
 * [Tesla, SpaceX, and xAI Just Announced Something Impossible](tesla-spacex-and-xai-just-announced-something-im-8pCJGh0EjsI.md) - Transcript (en) of the YouTube video “Tesla, SpaceX, and xAI Just Announced Something Impossible”.
 * [The $500 Fund That Gives You Access to OpenAl, SpaceX And Anthropic](the-500-fund-that-gives-you-access-to-openal-spa-MPgacg-0TWA.md) - Transcript (en) of the YouTube video “The $500 Fund That Gives You Access to OpenAl, SpaceX And Anthropic”.
 * [The AGI Moment: Davos Insiders Reveal What's Coming](the-agi-moment-davos-insiders-reveal-what-s-comi-_aQgP2tFoCU.md) - Transcript (en) of the YouTube video “The AGI Moment: Davos Insiders Reveal What's Coming”.
@@ -98,6 +100,7 @@
 * [The Stock Market Is Totally Wrong About AI Stocks](the-stock-market-is-totally-wrong-about-ai-stock-Bm2wPy57Lms.md) - Transcript (en) of the YouTube video “The Stock Market Is Totally Wrong About AI Stocks”.
 * [The Truth About SpaceX Stock](the-truth-about-spacex-stock-jFuOHEsXC-E.md) - Transcript (en) of the YouTube video “The Truth About SpaceX Stock”.
 * [The World's Best AI Investor Just Got Wiped Out](the-world-s-best-ai-investor-just-got-wiped-out-XdEXZ5CY9f4.md) - Transcript (en) of the YouTube video “The World's Best AI Investor Just Got Wiped Out”.
+* [There's Only One Right Answer](there-s-only-one-right-answer-tBe0F4wZQ4o.md) - Transcript (en) of the YouTube video “There's Only One Right Answer”.
 * [This is Microsoft's Last Chance for AI](this-is-microsoft-s-last-chance-for-ai-uELKBXNMrmk.md) - Transcript (en) of the YouTube video “This is Microsoft's Last Chance for AI”.
 * [This is Not as Bad as it Looks](this-is-not-as-bad-as-it-looks-FXCdRhkuiSE.md) - Transcript (en) of the YouTube video “This is Not as Bad as it Looks”.
 * [This is the Only Way to Use AI](this-is-the-only-way-to-use-ai-JZ2snILxAu0.md) - Transcript (en) of the YouTube video “This is the Only Way to Use AI”.
@@ -109,6 +112,7 @@
 * [We've Never Seen Anything like the OpenAI Phone](we-ve-never-seen-anything-like-the-openai-phone-u4G4L9PvozY.md) - Transcript (en) of the YouTube video “We've Never Seen Anything like the OpenAI Phone”.
 * [What Happens When AI Competes for Survival? The Answer May Suprise You](what-happens-when-ai-competes-for-survival-the-a-7G-2aoic2VU.md) - Transcript (en) of the YouTube video “What Happens When AI Competes for Survival? The Answer May Suprise You”.
 * [What's Actually Different About Google's $250 AI Laptop?](what-s-actually-different-about-google-s-250-ai-N3oqUmSBmIc.md) - Transcript (en) of the YouTube video “What's Actually Different About Google's $250 AI Laptop?”.
+* [What's Really Behind OpenAI's "Pause"](what-s-really-behind-openai-s-pause-M3EICrx-EEg.md) - Transcript (en) of the YouTube video “What's Really Behind OpenAI's "Pause"”.
 * [What The Best AI Investors Are Buying Right Now](what-the-best-ai-investors-are-buying-right-now-yosv2UDCm9M.md) - Transcript (en) of the YouTube video “What The Best AI Investors Are Buying Right Now”.
 * [Where is AI Going Next?](where-is-ai-going-next-_6O19bEZgMc.md) - Transcript (en) of the YouTube video “Where is AI Going Next?”.
 * [Who Needs Claude When You Can Build It With Kimi K2.5?](who-needs-claude-when-you-can-build-it-with-kimi-fCOcHFnEqLU.md) - Transcript (en) of the YouTube video “Who Needs Claude When You Can Build It With Kimi K2.5?”.

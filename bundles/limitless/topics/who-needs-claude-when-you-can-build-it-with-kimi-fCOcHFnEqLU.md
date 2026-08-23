@@ -60,3 +60,4 @@ The hosts conclude the clear winner is the user: frontier-adjacent capability is
 - [China Just Built a Claude Mythos You Can Download (GLM 5.2)](/topics/china-just-built-a-claude-mythos-you-can-downloa-uxtjkT6bZqU.md) — same-series continuation — China open-source arc from Kimi K2.5 onward
 - [You Don't Need the Smartest AI Anymore](/topics/you-don-t-need-the-smartest-ai-anymore-mkxXbRSgdzs.md) — same-series continuation — cheap-model-over-frontier thesis started with Kimi K2.5
 - [America's AI Lead Just Disappeared (Kimi K3)](/topics/america-s-ai-lead-just-disappeared-kimi-k3-n7nMmUlACkQ.md) — same-series continuation — Moonshot's Kimi arc from K2.5 to frontier K3
+- [There's Only One Right Answer](/topics/there-s-only-one-right-answer-tBe0F4wZQ4o.md) — shared-mechanism, local/open-weight models angle

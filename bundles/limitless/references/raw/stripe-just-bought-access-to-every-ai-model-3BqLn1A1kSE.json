@@ -1,0 +1,4002 @@
+[
+ {
+  "start": 0.0,
+  "duration": 4.2,
+  "text": "Just 3 months ago, investors valued"
+ },
+ {
+  "start": 1.84,
+  "duration": 3.88,
+  "text": "OpenRouter at $1.3 billion. [music]"
+ },
+ {
+  "start": 4.2,
+  "duration": 4.08,
+  "text": "And this weekend, Stripe agreed to buy"
+ },
+ {
+  "start": 5.72,
+  "duration": 4.32,
+  "text": "it for more than 7 billion. That's a"
+ },
+ {
+  "start": 8.28,
+  "duration": 3.8,
+  "text": "five [music] times markup in just 90"
+ },
+ {
+  "start": 10.04,
+  "duration": 3.06,
+  "text": "days for a company doing roughly $140"
+ },
+ {
+  "start": 12.08,
+  "duration": 1.2,
+  "text": "million in revenue. That's"
+ },
+ {
+  "start": 13.1,
+  "duration": 1.82,
+  "text": ">> [music]"
+ },
+ {
+  "start": 13.28,
+  "duration": 3.08,
+  "text": ">> 50 times their revenue, which is"
+ },
+ {
+  "start": 14.92,
+  "duration": 2.72,
+  "text": "outrageous when you look at what other"
+ },
+ {
+  "start": 16.36,
+  "duration": 2.8,
+  "text": "companies in this industry are trading"
+ },
+ {
+  "start": 17.64,
+  "duration": 3.48,
+  "text": "at. [music] It seems like a top signal"
+ },
+ {
+  "start": 19.16,
+  "duration": 4.24,
+  "text": "until you realize that Stripe processed"
+ },
+ {
+  "start": 21.12,
+  "duration": 5.76,
+  "text": "$1.9 trillion"
+ },
+ {
+  "start": 23.4,
+  "duration": 6.08,
+  "text": "of volume last year and only kept 0.36%"
+ },
+ {
+  "start": 26.88,
+  "duration": 3.68,
+  "text": "of it. OpenRouter charges 5 and 1/2% on"
+ },
+ {
+  "start": 29.48,
+  "duration": 3.56,
+  "text": "everything that flows through it. So,"
+ },
+ {
+  "start": 30.56,
+  "duration": 4.08,
+  "text": "Stripe just bought this take rate of 15"
+ },
+ {
+  "start": 33.04,
+  "duration": 3.36,
+  "text": "times higher than what it's used to in"
+ },
+ {
+  "start": 34.64,
+  "duration": 3.36,
+  "text": "the fastest growing industry on Earth."
+ },
+ {
+  "start": 36.4,
+  "duration": 3.0,
+  "text": "And this would seem like a one-off"
+ },
+ {
+  "start": 38.0,
+  "duration": 3.72,
+  "text": "pattern if we didn't also get"
+ },
+ {
+  "start": 39.4,
+  "duration": 3.92,
+  "text": "information from SpaceX, also known as"
+ },
+ {
+  "start": 41.72,
+  "duration": 3.32,
+  "text": "Cursor, who just launched a GitHub"
+ },
+ {
+  "start": 43.32,
+  "duration": 4.4,
+  "text": "competitor yesterday while the GitHub"
+ },
+ {
+  "start": 45.04,
+  "duration": 4.24,
+  "text": "platform was down. In AI, the attention"
+ },
+ {
+  "start": 47.72,
+  "duration": 3.16,
+  "text": "is kind of moving from the model layer"
+ },
+ {
+  "start": 49.28,
+  "duration": 2.8,
+  "text": "to the middlemen, and we have some proof"
+ },
+ {
+  "start": 50.88,
+  "duration": 2.64,
+  "text": "that we're going to walk through today"
+ },
+ {
+  "start": 52.08,
+  "duration": 3.64,
+  "text": "going through this OpenRouter"
+ },
+ {
+  "start": 53.52,
+  "duration": 4.0,
+  "text": "acquisition and the SpaceX alternative"
+ },
+ {
+  "start": 55.72,
+  "duration": 3.48,
+  "text": "to GitHub. These are pretty big deals."
+ },
+ {
+  "start": 57.52,
+  "duration": 3.36,
+  "text": "So, the number one question I think if"
+ },
+ {
+  "start": 59.2,
+  "duration": 3.56,
+  "text": "you're listening to this episode is why"
+ },
+ {
+  "start": 60.88,
+  "duration": 4.48,
+  "text": "on Earth should I care? And why do I"
+ },
+ {
+  "start": 62.76,
+  "duration": 4.6,
+  "text": "care about some trad-fi Stripe finance"
+ },
+ {
+  "start": 65.36,
+  "duration": 3.2,
+  "text": "company buying this other random company"
+ },
+ {
+  "start": 67.36,
+  "duration": 2.08,
+  "text": "that I don't really care about, right? I"
+ },
+ {
+  "start": 68.56,
+  "duration": 2.2,
+  "text": "only want to hear about Anthropic. I"
+ },
+ {
+  "start": 69.44,
+  "duration": 3.84,
+  "text": "only want to hear about OpenAI. Well,"
+ },
+ {
+  "start": 70.76,
+  "duration": 4.36,
+  "text": "firstly, what is OpenRouter? OpenRouter"
+ },
+ {
+  "start": 73.28,
+  "duration": 3.92,
+  "text": "is basically a platform that you can go"
+ },
+ {
+  "start": 75.12,
+  "duration": 6.48,
+  "text": "to and you pay one subscription and you"
+ },
+ {
+  "start": 77.2,
+  "duration": 6.6,
+  "text": "pay once and you get access to 400 plus"
+ },
+ {
+  "start": 81.6,
+  "duration": 3.84,
+  "text": "AI models. This could be open models."
+ },
+ {
+  "start": 83.8,
+  "duration": 2.92,
+  "text": "This could be closed models like from"
+ },
+ {
+  "start": 85.44,
+  "duration": 2.8,
+  "text": "Anthropic, from OpenAI, but they could"
+ },
+ {
+  "start": 86.72,
+  "duration": 3.72,
+  "text": "also be the Chinese LLM open source"
+ },
+ {
+  "start": 88.24,
+  "duration": 4.8,
+  "text": "models. And the idea behind OpenRouter"
+ },
+ {
+  "start": 90.44,
+  "duration": 5.0,
+  "text": "is as follows. If you are someone that"
+ },
+ {
+  "start": 93.04,
+  "duration": 4.08,
+  "text": "has a task or a project or a business"
+ },
+ {
+  "start": 95.44,
+  "duration": 4.4,
+  "text": "that you want to build, or largely"
+ },
+ {
+  "start": 97.12,
+  "duration": 4.16,
+  "text": "anything, you want to figure out the"
+ },
+ {
+  "start": 99.84,
+  "duration": 3.56,
+  "text": "cheapest way to do it, the most"
+ },
+ {
+  "start": 101.28,
+  "duration": 4.28,
+  "text": "cost-efficient way to do it, but also"
+ },
+ {
+  "start": 103.4,
+  "duration": 4.16,
+  "text": "using the smartest models when and where"
+ },
+ {
+  "start": 105.56,
+  "duration": 3.88,
+  "text": "it makes sense. But that's sort of"
+ },
+ {
+  "start": 107.56,
+  "duration": 3.64,
+  "text": "confusing. You would need to get"
+ },
+ {
+  "start": 109.44,
+  "duration": 2.96,
+  "text": "manually many different subscriptions."
+ },
+ {
+  "start": 111.2,
+  "duration": 3.2,
+  "text": "You would need to kind of know which"
+ },
+ {
+  "start": 112.4,
+  "duration": 3.44,
+  "text": "model to use at which different time."
+ },
+ {
+  "start": 114.4,
+  "duration": 2.68,
+  "text": "And then the models get upgraded and"
+ },
+ {
+  "start": 115.84,
+  "duration": 3.44,
+  "text": "then you don't know which one to choose."
+ },
+ {
+  "start": 117.08,
+  "duration": 4.04,
+  "text": "Like, are using Grok, am I using Cur as"
+ },
+ {
+  "start": 119.28,
+  "duration": 3.64,
+  "text": "a model, am I using ChatGPT, am I using"
+ },
+ {
+  "start": 121.12,
+  "duration": 3.72,
+  "text": "Claude? I don't know. OpenRouter"
+ },
+ {
+  "start": 122.92,
+  "duration": 3.16,
+  "text": "basically solves all of that problem for"
+ },
+ {
+  "start": 124.84,
+  "duration": 3.199,
+  "text": "you. So, you type in a prompt into a"
+ },
+ {
+  "start": 126.08,
+  "duration": 4.76,
+  "text": "simple chat box in the same way that you"
+ },
+ {
+  "start": 128.039,
+  "duration": 4.481,
+  "text": "would in ChatGPT and it has a smart"
+ },
+ {
+  "start": 130.84,
+  "duration": 3.56,
+  "text": "router on the back end that determines"
+ },
+ {
+  "start": 132.52,
+  "duration": 4.64,
+  "text": "which model to use at which specific"
+ },
+ {
+  "start": 134.4,
+  "duration": 5.24,
+  "text": "time. And it's saved people so much"
+ },
+ {
+  "start": 137.16,
+  "duration": 4.24,
+  "text": "money and it's given much better answers"
+ },
+ {
+  "start": 139.64,
+  "duration": 3.92,
+  "text": "on average. Now, you mentioned they're"
+ },
+ {
+  "start": 141.4,
+  "duration": 4.4,
+  "text": "using or they're processing around 30"
+ },
+ {
+  "start": 143.56,
+  "duration": 4.6,
+  "text": "trillion tokens a week point, 100"
+ },
+ {
+  "start": 145.8,
+  "duration": 6.72,
+  "text": "trillion tokens per month. This is up, I"
+ },
+ {
+  "start": 148.16,
+  "duration": 7.08,
+  "text": "think, 15x from last year and it's up 5x"
+ },
+ {
+  "start": 152.52,
+  "duration": 4.2,
+  "text": "or 6x in the last 6 months alone. These"
+ },
+ {
+  "start": 155.24,
+  "duration": 4.32,
+  "text": "guys are like absolutely churning out"
+ },
+ {
+  "start": 156.72,
+  "duration": 5.56,
+  "text": "money, $50 million ARR every single"
+ },
+ {
+  "start": 159.56,
+  "duration": 5.04,
+  "text": "year. And so, the idea here is why would"
+ },
+ {
+  "start": 162.28,
+  "duration": 3.6,
+  "text": "Stripe buy a company like this? Well,"
+ },
+ {
+  "start": 164.6,
+  "duration": 3.2,
+  "text": "the answer is pretty simple. When you"
+ },
+ {
+  "start": 165.88,
+  "duration": 3.4,
+  "text": "look at what Stripe does, they basically"
+ },
+ {
+  "start": 167.8,
+  "duration": 2.6,
+  "text": "looked at the financial system. They"
+ },
+ {
+  "start": 169.28,
+  "duration": 3.08,
+  "text": "looked at banks. They looked at how"
+ },
+ {
+  "start": 170.4,
+  "duration": 3.88,
+  "text": "people transact money and they thought,"
+ },
+ {
+  "start": 172.36,
+  "duration": 3.76,
+  "text": "\"Hmm, this is really clunky. This is"
+ },
+ {
+  "start": 174.28,
+  "duration": 3.48,
+  "text": "really siloed. We are going to build on"
+ },
+ {
+  "start": 176.12,
+  "duration": 4.399,
+  "text": "top of this and make it a really smooth"
+ },
+ {
+  "start": 177.76,
+  "duration": 4.52,
+  "text": "process to create a transaction, to pay"
+ },
+ {
+  "start": 180.519,
+  "duration": 4.241,
+  "text": "for something, to sell your goods or"
+ },
+ {
+  "start": 182.28,
+  "duration": 4.48,
+  "text": "service.\" They then looked at AI and"
+ },
+ {
+  "start": 184.76,
+  "duration": 4.12,
+  "text": "they thought, \"Huh, AI is going to eat"
+ },
+ {
+  "start": 186.76,
+  "duration": 4.16,
+  "text": "our entire business up.\" And these"
+ },
+ {
+  "start": 188.88,
+  "duration": 4.28,
+  "text": "tokens, these AI tokens that people are"
+ },
+ {
+  "start": 190.92,
+  "duration": 4.44,
+  "text": "like prompting and using, look very"
+ },
+ {
+  "start": 193.16,
+  "duration": 4.16,
+  "text": "similar to money and I see that"
+ },
+ {
+  "start": 195.36,
+  "duration": 3.92,
+  "text": "OpenRouter has pretty much the same"
+ },
+ {
+  "start": 197.32,
+  "duration": 3.96,
+  "text": "business model that we have. How do we"
+ },
+ {
+  "start": 199.28,
+  "duration": 3.72,
+  "text": "get access to this AI world? We should"
+ },
+ {
+  "start": 201.28,
+  "duration": 3.36,
+  "text": "just buy OpenRouter. And that's pretty"
+ },
+ {
+  "start": 203.0,
+  "duration": 3.4,
+  "text": "much what they did. Even in their own"
+ },
+ {
+  "start": 204.64,
+  "duration": 3.44,
+  "text": "words, their stated thesis is to be the"
+ },
+ {
+  "start": 206.4,
+  "duration": 4.32,
+  "text": "economic infrastructure for AI."
+ },
+ {
+  "start": 208.08,
+  "duration": 4.08,
+  "text": "Traditionally, when you are an AI agent"
+ },
+ {
+  "start": 210.72,
+  "duration": 3.68,
+  "text": "going to make payments, you're subject"
+ },
+ {
+  "start": 212.16,
+  "duration": 4.92,
+  "text": "to the traditional rails of a human"
+ },
+ {
+  "start": 214.4,
+  "duration": 4.28,
+  "text": "being, which is 30 cents and 2.9% fees."
+ },
+ {
+  "start": 217.08,
+  "duration": 3.159,
+  "text": "So, anytime you want to pay online with"
+ },
+ {
+  "start": 218.68,
+  "duration": 3.12,
+  "text": "a credit card, that's what you're paying"
+ },
+ {
+  "start": 220.239,
+  "duration": 3.401,
+  "text": "when you pay through Stripe. It's a"
+ },
+ {
+  "start": 221.8,
+  "duration": 3.56,
+  "text": "serious amount of money when it's done"
+ },
+ {
+  "start": 223.64,
+  "duration": 4.2,
+  "text": "at the scale that they're dealing with,"
+ },
+ {
+  "start": 225.36,
+  "duration": 3.96,
+  "text": "which is $3 trillion of of money per"
+ },
+ {
+  "start": 227.84,
+  "duration": 2.92,
+  "text": "year. So, how do you get around that?"
+ },
+ {
+  "start": 229.32,
+  "duration": 2.96,
+  "text": "You have to build this infrastructure"
+ },
+ {
+  "start": 230.76,
+  "duration": 2.72,
+  "text": "layer. And when Stripe's building the"
+ },
+ {
+  "start": 232.28,
+  "duration": 2.72,
+  "text": "infrastructure layer, you could view it"
+ },
+ {
+  "start": 233.48,
+  "duration": 3.28,
+  "text": "as small different parts of it. So, they"
+ },
+ {
+  "start": 235.0,
+  "duration": 3.0,
+  "text": "have Bridge, it's stablecoin"
+ },
+ {
+  "start": 236.76,
+  "duration": 4.8,
+  "text": "infrastructure, it's crypto, there's"
+ },
+ {
+  "start": 238.0,
+  "duration": 6.08,
+  "text": "much lower fees. Then, in June of 2025,"
+ },
+ {
+  "start": 241.56,
+  "duration": 5.04,
+  "text": "they acquire Privy, which is a embedded"
+ },
+ {
+  "start": 244.08,
+  "duration": 5.16,
+  "text": "wallet specific for agents. Then, in"
+ },
+ {
+  "start": 246.6,
+  "duration": 4.56,
+  "text": "September, they acquire Agenc Commerce,"
+ },
+ {
+  "start": 249.24,
+  "duration": 3.52,
+  "text": "and they start to build this agentic"
+ },
+ {
+  "start": 251.16,
+  "duration": 4.2,
+  "text": "layer on top of it. Then, they build"
+ },
+ {
+  "start": 252.76,
+  "duration": 4.599,
+  "text": "their own blockchain in March 2026, and"
+ },
+ {
+  "start": 255.36,
+  "duration": 4.64,
+  "text": "now they are making a bid for Open"
+ },
+ {
+  "start": 257.359,
+  "duration": 4.721,
+  "text": "Router. And the number is not final. We"
+ },
+ {
+  "start": 260.0,
+  "duration": 3.64,
+  "text": "believe it's $7 billion. No one has"
+ },
+ {
+  "start": 262.08,
+  "duration": 2.32,
+  "text": "confirmed. Stripe hasn't wanted to come"
+ },
+ {
+  "start": 263.64,
+  "duration": 2.4,
+  "text": "out and say"
+ },
+ {
+  "start": 264.4,
+  "duration": 2.36,
+  "text": ">> to be 10 a few weeks ago. Like a few"
+ },
+ {
+  "start": 266.04,
+  "duration": 2.48,
+  "text": "weeks ago."
+ },
+ {
+  "start": 266.76,
+  "duration": 3.92,
+  "text": ">> rumored to be 10."
+ },
+ {
+  "start": 268.52,
+  "duration": 3.6,
+  "text": "Now, the current consensus is seven."
+ },
+ {
+  "start": 270.68,
+  "duration": 3.2,
+  "text": "There's a chance it may have been eight,"
+ },
+ {
+  "start": 272.12,
+  "duration": 3.28,
+  "text": "but regardless, it is a huge amount of"
+ },
+ {
+  "start": 273.88,
+  "duration": 3.6,
+  "text": "money that they're paying for this, and"
+ },
+ {
+  "start": 275.4,
+  "duration": 3.92,
+  "text": "it seems to be like the next layer, the"
+ },
+ {
+  "start": 277.48,
+  "duration": 3.88,
+  "text": "next step in building this agentic"
+ },
+ {
+  "start": 279.32,
+  "duration": 3.56,
+  "text": "infrastructure situation that they have."
+ },
+ {
+  "start": 281.36,
+  "duration": 2.68,
+  "text": "Because when you believe in that thesis"
+ },
+ {
+  "start": 282.88,
+  "duration": 3.039,
+  "text": "that agents are going to get more"
+ },
+ {
+  "start": 284.04,
+  "duration": 3.56,
+  "text": "capable, that implies that the spending"
+ },
+ {
+  "start": 285.919,
+  "duration": 3.401,
+  "text": "that they're going to be doing is much"
+ },
+ {
+  "start": 287.6,
+  "duration": 3.36,
+  "text": "higher. And not only is it much higher,"
+ },
+ {
+  "start": 289.32,
+  "duration": 3.72,
+  "text": "but it could be much smaller. Perhaps"
+ },
+ {
+  "start": 290.96,
+  "duration": 4.04,
+  "text": "you're trying to pay for sub agents to"
+ },
+ {
+  "start": 293.04,
+  "duration": 3.28,
+  "text": "use um to do this really complex"
+ },
+ {
+  "start": 295.0,
+  "duration": 3.52,
+  "text": "project, and you just need to pay a"
+ },
+ {
+  "start": 296.32,
+  "duration": 3.36,
+  "text": "couple cents for server hours. It"
+ },
+ {
+  "start": 298.52,
+  "duration": 2.72,
+  "text": "doesn't make sense to do that with a"
+ },
+ {
+  "start": 299.68,
+  "duration": 4.52,
+  "text": "credit card. There's no infrastructure"
+ },
+ {
+  "start": 301.24,
+  "duration": 4.4,
+  "text": "built in place yet to have these micro"
+ },
+ {
+  "start": 304.2,
+  "duration": 3.6,
+  "text": "transactions that agents may want to"
+ },
+ {
+  "start": 305.64,
+  "duration": 4.32,
+  "text": "use. And also, it's kind of clunky"
+ },
+ {
+  "start": 307.8,
+  "duration": 3.44,
+  "text": "infrastructure for agents to send money"
+ },
+ {
+  "start": 309.96,
+  "duration": 3.12,
+  "text": "in large quantities. Like when you think"
+ },
+ {
+  "start": 311.24,
+  "duration": 3.76,
+  "text": "about sending a wire transfer, an ACH"
+ },
+ {
+  "start": 313.08,
+  "duration": 3.16,
+  "text": "transfer, sometimes it takes days,"
+ },
+ {
+  "start": 315.0,
+  "duration": 3.08,
+  "text": "sometimes you're limited in the amount"
+ },
+ {
+  "start": 316.24,
+  "duration": 3.56,
+  "text": "you could send. That doesn't really work"
+ },
+ {
+  "start": 318.08,
+  "duration": 3.04,
+  "text": "for agents, and you kind of want"
+ },
+ {
+  "start": 319.8,
+  "duration": 2.88,
+  "text": "something separate for these AI"
+ },
+ {
+  "start": 321.12,
+  "duration": 3.2,
+  "text": "entities. So, that feels like this is"
+ },
+ {
+  "start": 322.68,
+  "duration": 3.84,
+  "text": "kind of what that is building towards."
+ },
+ {
+  "start": 324.32,
+  "duration": 4.48,
+  "text": "But, the difference is that Open Router"
+ },
+ {
+  "start": 326.52,
+  "duration": 3.76,
+  "text": "is a different piece of the stack. Open"
+ },
+ {
+  "start": 328.8,
+  "duration": 3.08,
+  "text": "Router serves kind of like the meter."
+ },
+ {
+  "start": 330.28,
+  "duration": 3.68,
+  "text": "It's the point where the intelligence"
+ },
+ {
+  "start": 331.88,
+  "duration": 5.0,
+  "text": "gets consumed and gets priced. So,"
+ },
+ {
+  "start": 333.96,
+  "duration": 4.12,
+  "text": "they've bought this middle layer that on"
+ },
+ {
+  "start": 336.88,
+  "duration": 2.6,
+  "text": "the surface appears pretty lame. It's"
+ },
+ {
+  "start": 338.08,
+  "duration": 4.24,
+  "text": "like, \"Oh, they just paid $7 billion for"
+ },
+ {
+  "start": 339.48,
+  "duration": 6.439,
+  "text": "a wrapper.\" But, in reality, they just"
+ },
+ {
+  "start": 342.32,
+  "duration": 4.88,
+  "text": "got the middleware that tends to soon,"
+ },
+ {
+  "start": 345.919,
+  "duration": 2.761,
+  "text": "I'm sure, hundreds of trillions of"
+ },
+ {
+  "start": 347.2,
+  "duration": 3.24,
+  "text": "tokens are going to get routed through."
+ },
+ {
+  "start": 348.68,
+  "duration": 3.56,
+  "text": "And the amount of data that comes"
+ },
+ {
+  "start": 350.44,
+  "duration": 3.88,
+  "text": "through that on top of everything is"
+ },
+ {
+  "start": 352.24,
+  "duration": 3.84,
+  "text": "huge. So, this feels like they the"
+ },
+ {
+  "start": 354.32,
+  "duration": 3.36,
+  "text": "reason they spent 50 times earnings,"
+ },
+ {
+  "start": 356.08,
+  "duration": 3.56,
+  "text": "they paid such a huge multiple on this"
+ },
+ {
+  "start": 357.68,
+  "duration": 4.32,
+  "text": "company, is for that reason alone. It's"
+ },
+ {
+  "start": 359.64,
+  "duration": 4.84,
+  "text": "for having the right to be the middle"
+ },
+ {
+  "start": 362.0,
+  "duration": 4.64,
+  "text": "layer of this new infrastructure tidal"
+ },
+ {
+  "start": 364.48,
+  "duration": 4.4,
+  "text": "wave that's happening as it relates to"
+ },
+ {
+  "start": 366.64,
+  "duration": 5.08,
+  "text": "AI agents and tokens. I've been trying"
+ },
+ {
+  "start": 368.88,
+  "duration": 5.24,
+  "text": "to wrap my head around the $7 billion"
+ },
+ {
+  "start": 371.72,
+  "duration": 4.36,
+  "text": "price tag because it just seems like"
+ },
+ {
+  "start": 374.12,
+  "duration": 3.44,
+  "text": "they're overpaying massively for what is"
+ },
+ {
+  "start": 376.08,
+  "duration": 3.28,
+  "text": "essentially a company that makes $50"
+ },
+ {
+  "start": 377.56,
+  "duration": 4.6,
+  "text": "million a year. You don't typically pay"
+ },
+ {
+  "start": 379.36,
+  "duration": 5.24,
+  "text": "like 120x earnings for something like"
+ },
+ {
+  "start": 382.16,
+  "duration": 4.16,
+  "text": "that. But, as I start to unpack it in my"
+ },
+ {
+  "start": 384.6,
+  "duration": 3.2,
+  "text": "head, I think there's a few things going"
+ },
+ {
+  "start": 386.32,
+  "duration": 4.08,
+  "text": "on here. Now, one of them you mentioned"
+ },
+ {
+  "start": 387.8,
+  "duration": 4.56,
+  "text": "is agentic payments. I think Stripe is"
+ },
+ {
+  "start": 390.4,
+  "duration": 3.96,
+  "text": "basically making a big bet that the"
+ },
+ {
+  "start": 392.36,
+  "duration": 4.04,
+  "text": "future of payments isn't going to be"
+ },
+ {
+  "start": 394.36,
+  "duration": 5.08,
+  "text": "human at all. In fact, it'll probably"
+ },
+ {
+  "start": 396.4,
+  "duration": 5.16,
+  "text": "probably be 10:1 human agents to humans."
+ },
+ {
+  "start": 399.44,
+  "duration": 4.88,
+  "text": "So, what a world looks like in that"
+ },
+ {
+  "start": 401.56,
+  "duration": 4.359,
+  "text": "sense is you're never selling to a human"
+ },
+ {
+  "start": 404.32,
+  "duration": 3.16,
+  "text": "in the future. You're selling mostly to"
+ },
+ {
+  "start": 405.919,
+  "duration": 3.201,
+  "text": "AI agents. AI agents aren't going to"
+ },
+ {
+  "start": 407.48,
+  "duration": 3.2,
+  "text": "have big wallets or big budgets. They're"
+ },
+ {
+  "start": 409.12,
+  "duration": 3.96,
+  "text": "going to be making microtransactions."
+ },
+ {
+  "start": 410.68,
+  "duration": 5.04,
+  "text": "Now, right now, the financial system"
+ },
+ {
+  "start": 413.08,
+  "duration": 4.32,
+  "text": "sucks for microtransactions. If you go"
+ },
+ {
+  "start": 415.72,
+  "duration": 3.08,
+  "text": "onto like Bloomberg, for example, right?"
+ },
+ {
+  "start": 417.4,
+  "duration": 2.64,
+  "text": "Let's say I want to read an article. I"
+ },
+ {
+  "start": 418.8,
+  "duration": 2.92,
+  "text": "don't have a Bloomberg subscription"
+ },
+ {
+  "start": 420.04,
+  "duration": 3.08,
+  "text": "right now, but I would love to read one"
+ },
+ {
+  "start": 421.72,
+  "duration": 3.16,
+  "text": "specific article. I would love to just"
+ },
+ {
+  "start": 423.12,
+  "duration": 3.48,
+  "text": "pay five bucks to read that specific"
+ },
+ {
+  "start": 424.88,
+  "duration": 3.68,
+  "text": "article. I can't do that right now. And"
+ },
+ {
+  "start": 426.6,
+  "duration": 4.56,
+  "text": "Bloomberg probably just wants to charge"
+ },
+ {
+  "start": 428.56,
+  "duration": 4.28,
+  "text": "massive subscription fees annual, right?"
+ },
+ {
+  "start": 431.16,
+  "duration": 4.36,
+  "text": "But, they're not able to do that. With"
+ },
+ {
+  "start": 432.84,
+  "duration": 4.24,
+  "text": "this new purchase, Stripe is one step"
+ },
+ {
+  "start": 435.52,
+  "duration": 2.52,
+  "text": "closer to be able to enable this. You"
+ },
+ {
+  "start": 437.08,
+  "duration": 2.8,
+  "text": "mentioned they have their own"
+ },
+ {
+  "start": 438.04,
+  "duration": 3.2,
+  "text": "blockchain. This is this kind of like a"
+ },
+ {
+  "start": 439.88,
+  "duration": 3.2,
+  "text": "stablecoin thing. This is like digital"
+ },
+ {
+  "start": 441.24,
+  "duration": 3.48,
+  "text": "money. If you combine both of these"
+ },
+ {
+  "start": 443.08,
+  "duration": 3.44,
+  "text": "things together, you suddenly unlock"
+ },
+ {
+  "start": 444.72,
+  "duration": 3.76,
+  "text": "agentic payments. And that's is is"
+ },
+ {
+  "start": 446.52,
+  "duration": 3.8,
+  "text": "basically Stripe's main vision. The"
+ },
+ {
+  "start": 448.48,
+  "duration": 3.6,
+  "text": "second thing, and I think the real"
+ },
+ {
+  "start": 450.32,
+  "duration": 4.4,
+  "text": "reason why they're paying $7 million for"
+ },
+ {
+  "start": 452.08,
+  "duration": 5.04,
+  "text": "Open Router, is inference specifically."
+ },
+ {
+  "start": 454.72,
+  "duration": 5.88,
+  "text": "Now, inference is basically the cost or"
+ },
+ {
+  "start": 457.12,
+  "duration": 5.32,
+  "text": "the ability to serve customers' requests"
+ },
+ {
+  "start": 460.6,
+  "duration": 3.44,
+  "text": "or prompts for their AI models. So, you"
+ },
+ {
+  "start": 462.44,
+  "duration": 3.52,
+  "text": "route it an AI model, you get the answer"
+ },
+ {
+  "start": 464.04,
+  "duration": 3.96,
+  "text": "back, and you serve it to them. Now,"
+ },
+ {
+  "start": 465.96,
+  "duration": 4.96,
+  "text": "inference over the last, I think, year"
+ },
+ {
+  "start": 468.0,
+  "duration": 5.4,
+  "text": "and a half has basically 10 to 20x. It's"
+ },
+ {
+  "start": 470.92,
+  "duration": 4.44,
+  "text": "become a more valuable moat than"
+ },
+ {
+  "start": 473.4,
+  "duration": 3.6,
+  "text": "training your own AI model. And this has"
+ },
+ {
+  "start": 475.36,
+  "duration": 2.72,
+  "text": "been the case for like all frontier labs"
+ },
+ {
+  "start": 477.0,
+  "duration": 3.12,
+  "text": "as well. They realized that"
+ },
+ {
+  "start": 478.08,
+  "duration": 4.44,
+  "text": "post-training is way more valuable. So,"
+ },
+ {
+  "start": 480.12,
+  "duration": 5.12,
+  "text": "in a world where anyone and everyone is"
+ },
+ {
+  "start": 482.52,
+  "duration": 5.16,
+  "text": "using AI for pretty much anything, any"
+ },
+ {
+  "start": 485.24,
+  "duration": 5.28,
+  "text": "conceivable kind of like task, you can"
+ },
+ {
+  "start": 487.68,
+  "duration": 4.48,
+  "text": "expect to be able to have high volume"
+ },
+ {
+  "start": 490.52,
+  "duration": 3.0,
+  "text": "transactions. Like, money basically just"
+ },
+ {
+  "start": 492.16,
+  "duration": 2.8,
+  "text": "flows through this entire thing."
+ },
+ {
+  "start": 493.52,
+  "duration": 4.0,
+  "text": "Everyone's doing every single bit of"
+ },
+ {
+  "start": 494.96,
+  "duration": 4.32,
+  "text": "work through inference. And Stripe wants"
+ },
+ {
+  "start": 497.52,
+  "duration": 3.32,
+  "text": "to be the rails that owns all of that. I"
+ },
+ {
+  "start": 499.28,
+  "duration": 3.92,
+  "text": "was reading this really interesting case"
+ },
+ {
+  "start": 500.84,
+  "duration": 4.28,
+  "text": "study. Um George, do you know where Visa"
+ },
+ {
+  "start": 503.2,
+  "duration": 2.2,
+  "text": "came from or like how Visa came to be?"
+ },
+ {
+  "start": 505.12,
+  "duration": 1.08,
+  "text": "Like"
+ },
+ {
+  "start": 505.4,
+  "duration": 3.04,
+  "text": ">> Not a clue."
+ },
+ {
+  "start": 506.2,
+  "duration": 4.76,
+  "text": ">> It was in 1958. They came out of Bank of"
+ },
+ {
+  "start": 508.44,
+  "duration": 4.0,
+  "text": "America. They were a pet project inside"
+ },
+ {
+  "start": 510.96,
+  "duration": 3.8,
+  "text": "Bank of America. They were incubated"
+ },
+ {
+  "start": 512.44,
+  "duration": 4.64,
+  "text": "inside another bank. And they built"
+ },
+ {
+  "start": 514.76,
+  "duration": 4.0,
+  "text": "basically this network to make Bank of"
+ },
+ {
+  "start": 517.08,
+  "duration": 3.68,
+  "text": "America more compatible with other"
+ },
+ {
+  "start": 518.76,
+  "duration": 3.64,
+  "text": "different banks. Except, no other bank"
+ },
+ {
+  "start": 520.76,
+  "duration": 3.64,
+  "text": "wanted to use this thing because it came"
+ },
+ {
+  "start": 522.4,
+  "duration": 4.28,
+  "text": "from a competitor. So, what did they do?"
+ },
+ {
+  "start": 524.4,
+  "duration": 4.4,
+  "text": "They spun out this thing called the Visa"
+ },
+ {
+  "start": 526.68,
+  "duration": 3.92,
+  "text": "network, and it became super popular"
+ },
+ {
+  "start": 528.8,
+  "duration": 3.68,
+  "text": "because it was like a neutral platform."
+ },
+ {
+  "start": 530.6,
+  "duration": 3.92,
+  "text": "And then everyone started using it, and"
+ },
+ {
+  "start": 532.48,
+  "duration": 3.88,
+  "text": "Visa itself became a bank. Now, we see"
+ },
+ {
+  "start": 534.52,
+  "duration": 3.96,
+  "text": "the opposite thing happening here, where"
+ },
+ {
+  "start": 536.36,
+  "duration": 3.68,
+  "text": "Stripe has basically acquired Open"
+ },
+ {
+  "start": 538.48,
+  "duration": 3.64,
+  "text": "Markets. And so, the question is,"
+ },
+ {
+  "start": 540.04,
+  "duration": 3.76,
+  "text": "allegedly, if it's true, will they keep"
+ },
+ {
+  "start": 542.12,
+  "duration": 3.16,
+  "text": "it separate to their current business,"
+ },
+ {
+  "start": 543.8,
+  "duration": 2.28,
+  "text": "or will they kind of keep it as like a a"
+ },
+ {
+  "start": 545.28,
+  "duration": 1.84,
+  "text": "neutral good?"
+ },
+ {
+  "start": 546.08,
+  "duration": 2.68,
+  "text": ">> Yeah, I don't know. Well, you could you"
+ },
+ {
+  "start": 547.12,
+  "duration": 3.28,
+  "text": "could tell Bill Ackman about that Visa"
+ },
+ {
+  "start": 548.76,
+  "duration": 2.76,
+  "text": "story. I'm sure he'd be stoked. That's a"
+ },
+ {
+  "start": 550.4,
+  "duration": 2.52,
+  "text": "nod to yesterday's episode. If you"
+ },
+ {
+  "start": 551.52,
+  "duration": 2.8,
+  "text": "haven't watched, go check it out. I do"
+ },
+ {
+  "start": 552.92,
+  "duration": 2.64,
+  "text": "have to ask you a question, which is,"
+ },
+ {
+  "start": 554.32,
+  "duration": 3.56,
+  "text": "have you ever heard of OpenSea? Like,"
+ },
+ {
+  "start": 555.56,
+  "duration": 3.24,
+  "text": "remember OpenSea? That That one comes"
+ },
+ {
+  "start": 557.88,
+  "duration": 2.8,
+  "text": "back to today."
+ },
+ {
+  "start": 558.8,
+  "duration": 3.28,
+  "text": "For those that aren't familiar, OpenSea"
+ },
+ {
+  "start": 560.68,
+  "duration": 3.159,
+  "text": "and we'll get to the reason why I'm"
+ },
+ {
+  "start": 562.08,
+  "duration": 3.759,
+  "text": "mentioning this, but OpenSea was the"
+ },
+ {
+  "start": 563.839,
+  "duration": 4.241,
+  "text": "largest NFT marketplace in the world."
+ },
+ {
+  "start": 565.839,
+  "duration": 3.841,
+  "text": "And for those who were participating in"
+ },
+ {
+  "start": 568.08,
+  "duration": 3.52,
+  "text": "the crypto space, if you ever bought an"
+ },
+ {
+  "start": 569.68,
+  "duration": 4.6,
+  "text": "NFT, chances are it went through"
+ },
+ {
+  "start": 571.6,
+  "duration": 5.08,
+  "text": "OpenSea. Now, it had a meteoric rise and"
+ },
+ {
+  "start": 574.28,
+  "duration": 3.68,
+  "text": "then unfortunate fall because, you know,"
+ },
+ {
+  "start": 576.68,
+  "duration": 3.12,
+  "text": "the attention just kind of faded away"
+ },
+ {
+  "start": 577.96,
+  "duration": 3.8,
+  "text": "from the space. But the reason why I"
+ },
+ {
+  "start": 579.8,
+  "duration": 5.0,
+  "text": "mentioned that is because the founder of"
+ },
+ {
+  "start": 581.76,
+  "duration": 4.56,
+  "text": "OpenSea is named Alex Atallah and he"
+ },
+ {
+  "start": 584.8,
+  "duration": 3.08,
+  "text": "just so happens to also be the founder"
+ },
+ {
+  "start": 586.32,
+  "duration": 3.96,
+  "text": "of Open Router, the company that just"
+ },
+ {
+  "start": 587.88,
+  "duration": 5.32,
+  "text": "got acquired by Stripe. And yeah, we"
+ },
+ {
+  "start": 590.28,
+  "duration": 5.28,
+  "text": "have his his LinkedIn here open on"
+ },
+ {
+  "start": 593.2,
+  "duration": 3.84,
+  "text": "screen and like wow, what a run. Dude,"
+ },
+ {
+  "start": 595.56,
+  "duration": 4.08,
+  "text": "he was a forward deployed engineer"
+ },
+ {
+  "start": 597.04,
+  "duration": 4.4,
+  "text": "before it was cool. Back in 2012."
+ },
+ {
+  "start": 599.64,
+  "duration": 3.6,
+  "text": "Between 2012 to 2014, which means he"
+ },
+ {
+  "start": 601.44,
+  "duration": 4.24,
+  "text": "probably got equity and that equity is"
+ },
+ {
+  "start": 603.24,
+  "duration": 3.8,
+  "text": "probably up a tremendous amount. Then he"
+ },
+ {
+  "start": 605.68,
+  "duration": 3.04,
+  "text": "was a lead front-end engineer, chief"
+ },
+ {
+  "start": 607.04,
+  "duration": 4.24,
+  "text": "technology officer and then co-founder"
+ },
+ {
+  "start": 608.72,
+  "duration": 4.76,
+  "text": "of OpenSea for 4 years and 7 months. And"
+ },
+ {
+  "start": 611.28,
+  "duration": 5.16,
+  "text": "now co-founder and CEO of Open Router."
+ },
+ {
+  "start": 613.48,
+  "duration": 4.72,
+  "text": "So two multi-billion dollar businesses"
+ },
+ {
+  "start": 616.44,
+  "duration": 3.2,
+  "text": "and it's about time he got his exit cuz"
+ },
+ {
+  "start": 618.2,
+  "duration": 3.96,
+  "text": "man, what a generational run he's been"
+ },
+ {
+  "start": 619.64,
+  "duration": 4.56,
+  "text": "on. And if you are not familiar with"
+ },
+ {
+  "start": 622.16,
+  "duration": 3.56,
+  "text": "Alex Atallah, we actually had him on"
+ },
+ {
+  "start": 624.2,
+  "duration": 3.88,
+  "text": "this show. We interviewed him on"
+ },
+ {
+  "start": 625.72,
+  "duration": 4.6,
+  "text": "Limitless a while ago. This was back"
+ },
+ {
+  "start": 628.08,
+  "duration": 5.04,
+  "text": "from when did we do this? August 4th,"
+ },
+ {
+  "start": 630.32,
+  "duration": 4.4,
+  "text": "2025. So just over a year ago we had"
+ },
+ {
+  "start": 633.12,
+  "duration": 3.24,
+  "text": "Alex on. At that time"
+ },
+ {
+  "start": 634.72,
+  "duration": 3.92,
+  "text": ">> what was Open Router valued at? It must"
+ },
+ {
+  "start": 636.36,
+  "duration": 3.52,
+  "text": "have been like what? 1/10 or less of"
+ },
+ {
+  "start": 638.64,
+  "duration": 3.16,
+  "text": "what it's valued at today."
+ },
+ {
+  "start": 639.88,
+  "duration": 3.48,
+  "text": ">> it was a I think it was max like a 100"
+ },
+ {
+  "start": 641.8,
+  "duration": 2.8,
+  "text": "mil. I think he had just raised, which"
+ },
+ {
+  "start": 643.36,
+  "duration": 3.479,
+  "text": "is why we got him on."
+ },
+ {
+  "start": 644.6,
+  "duration": 4.0,
+  "text": ">> Oh my god. And and even just in the last"
+ },
+ {
+  "start": 646.839,
+  "duration": 3.481,
+  "text": "3 months I was Why didn't we raise with"
+ },
+ {
+  "start": 648.6,
+  "duration": 3.32,
+  "text": ">> have invested. We should have invested."
+ },
+ {
+  "start": 650.32,
+  "duration": 2.8,
+  "text": ">> We need the Limitless fund. Someone give"
+ },
+ {
+  "start": 651.92,
+  "duration": 2.76,
+  "text": "us a Limitless fund. That would have"
+ },
+ {
+  "start": 653.12,
+  "duration": 1.96,
+  "text": "been our biggest exit to date"
+ },
+ {
+  "start": 654.68,
+  "duration": 2.08,
+  "text": ">> I know."
+ },
+ {
+  "start": 655.08,
+  "duration": 3.16,
+  "text": ">> with this guy. But that's the the story"
+ },
+ {
+  "start": 656.76,
+  "duration": 2.96,
+  "text": "of Alex Atallah. So clearly this guy is"
+ },
+ {
+  "start": 658.24,
+  "duration": 2.92,
+  "text": "a pretty focused founder. He's pretty"
+ },
+ {
+  "start": 659.72,
+  "duration": 3.52,
+  "text": "cracked. He This dude understands where"
+ },
+ {
+  "start": 661.16,
+  "duration": 3.72,
+  "text": "the puck is going. I'm really curious to"
+ },
+ {
+  "start": 663.24,
+  "duration": 3.08,
+  "text": "see what he builds next. But I found"
+ },
+ {
+  "start": 664.88,
+  "duration": 2.56,
+  "text": "that to be a really interesting story."
+ },
+ {
+  "start": 666.32,
+  "duration": 2.8,
+  "text": "And not only is he following trends, but"
+ },
+ {
+  "start": 667.44,
+  "duration": 3.64,
+  "text": "he has like some pretty interesting DC"
+ },
+ {
+  "start": 669.12,
+  "duration": 3.88,
+  "text": "standard behind these companies. The one"
+ },
+ {
+  "start": 671.08,
+  "duration": 3.04,
+  "text": "with Open Router in particular is it's"
+ },
+ {
+  "start": 673.0,
+  "duration": 2.28,
+  "text": "kind of there's there's another plane"
+ },
+ {
+  "start": 674.12,
+  "duration": 3.76,
+  "text": "analogy. I've been liking these plane"
+ },
+ {
+  "start": 675.28,
+  "duration": 3.88,
+  "text": "analogies where nobody really holds"
+ },
+ {
+  "start": 677.88,
+  "duration": 3.4,
+  "text": "loyalty accounts with 10 different"
+ },
+ {
+  "start": 679.16,
+  "duration": 4.28,
+  "text": "airlines. You normally"
+ },
+ {
+  "start": 681.28,
+  "duration": 4.68,
+  "text": "either have one or you search by the"
+ },
+ {
+  "start": 683.44,
+  "duration": 4.16,
+  "text": "cheapest flight. So for me, I like"
+ },
+ {
+  "start": 685.96,
+  "duration": 3.68,
+  "text": "flying Delta a lot. I have a Delta"
+ },
+ {
+  "start": 687.6,
+  "duration": 3.88,
+  "text": "membership. If I'm not flying with Delta"
+ },
+ {
+  "start": 689.64,
+  "duration": 3.76,
+  "text": "to increase my membership status or to"
+ },
+ {
+  "start": 691.48,
+  "duration": 3.48,
+  "text": "really use their product suite, I will"
+ },
+ {
+  "start": 693.4,
+  "duration": 3.52,
+  "text": "go to Google Flights and I'll buy the"
+ },
+ {
+  "start": 694.96,
+  "duration": 3.16,
+  "text": "cheapest possible flight. And that's all"
+ },
+ {
+  "start": 696.92,
+  "duration": 4.0,
+  "text": "I want. I just want to get from point A"
+ },
+ {
+  "start": 698.12,
+  "duration": 4.88,
+  "text": "to point B. Open router serves as that"
+ },
+ {
+  "start": 700.92,
+  "duration": 4.56,
+  "text": "layer. Open router is the company that"
+ },
+ {
+  "start": 703.0,
+  "duration": 4.44,
+  "text": "will sift through 400 different AI"
+ },
+ {
+  "start": 705.48,
+  "duration": 3.56,
+  "text": "models and ingest your query and tell"
+ },
+ {
+  "start": 707.44,
+  "duration": 3.4,
+  "text": "you exactly where you can go to get the"
+ },
+ {
+  "start": 709.04,
+  "duration": 3.52,
+  "text": "best outcome for the cheapest price. And"
+ },
+ {
+  "start": 710.84,
+  "duration": 3.8,
+  "text": "that was the thesis that peeled really"
+ },
+ {
+  "start": 712.56,
+  "duration": 3.44,
+  "text": "resonated and that's what worked. So, I"
+ },
+ {
+  "start": 714.64,
+  "duration": 4.6,
+  "text": "mean, congratulations to Alex. This is a"
+ },
+ {
+  "start": 716.0,
+  "duration": 5.0,
+  "text": "pretty amazing exit uh by any means. And"
+ },
+ {
+  "start": 719.24,
+  "duration": 3.44,
+  "text": "to exit to Stripe, again, who still is"
+ },
+ {
+  "start": 721.0,
+  "duration": 3.52,
+  "text": "not public for some reason. Stripe seems"
+ },
+ {
+  "start": 722.68,
+  "duration": 3.36,
+  "text": "to be like the last large company that"
+ },
+ {
+  "start": 724.52,
+  "duration": 2.6,
+  "text": "needs to file their S1. Hopefully,"
+ },
+ {
+  "start": 726.04,
+  "duration": 2.68,
+  "text": "they'll get that soon, but pretty"
+ },
+ {
+  "start": 727.12,
+  "duration": 3.24,
+  "text": "amazing run by by Open Router and the"
+ },
+ {
+  "start": 728.72,
+  "duration": 3.08,
+  "text": "company. And I'm like really stoked to"
+ },
+ {
+  "start": 730.36,
+  "duration": 3.32,
+  "text": "see where Stripe takes this next."
+ },
+ {
+  "start": 731.8,
+  "duration": 4.28,
+  "text": ">> I think it's also worth pointing out"
+ },
+ {
+  "start": 733.68,
+  "duration": 4.28,
+  "text": "that Open Router isn't operating in like"
+ },
+ {
+  "start": 736.08,
+  "duration": 3.52,
+  "text": "the silo. There are many other companies"
+ },
+ {
+  "start": 737.96,
+  "duration": 3.56,
+  "text": "that are rumored to be building their"
+ },
+ {
+  "start": 739.6,
+  "duration": 3.64,
+  "text": "own routing platform. Look no further"
+ },
+ {
+  "start": 741.52,
+  "duration": 3.56,
+  "text": "than Open AI. So, Open AI has a bunch of"
+ },
+ {
+  "start": 743.24,
+  "duration": 3.52,
+  "text": "different models. Their most recent"
+ },
+ {
+  "start": 745.08,
+  "duration": 3.96,
+  "text": "model release has about like three"
+ },
+ {
+  "start": 746.76,
+  "duration": 4.28,
+  "text": "different versions. They have a routing"
+ },
+ {
+  "start": 749.04,
+  "duration": 3.92,
+  "text": "feature that enables your prompt to go"
+ },
+ {
+  "start": 751.04,
+  "duration": 4.04,
+  "text": "to the right model at the right time for"
+ },
+ {
+  "start": 752.96,
+  "duration": 4.76,
+  "text": "the cheapest possible way. And then if"
+ },
+ {
+  "start": 755.08,
+  "duration": 4.08,
+  "text": "you look at Meta, Zuck saw the rumors"
+ },
+ {
+  "start": 757.72,
+  "duration": 3.8,
+  "text": "about Open Router potentially being"
+ },
+ {
+  "start": 759.16,
+  "duration": 4.52,
+  "text": "acquired and launched a project"
+ },
+ {
+  "start": 761.52,
+  "duration": 3.88,
+  "text": "code-named, I believe it's Switchboard,"
+ },
+ {
+  "start": 763.68,
+  "duration": 3.32,
+  "text": "which aims to do the exact same things"
+ },
+ {
+  "start": 765.4,
+  "duration": 3.92,
+  "text": "with Meta's own models as well as a"
+ },
+ {
+  "start": 767.0,
+  "duration": 4.24,
+  "text": "bunch of new open-hosted models. And"
+ },
+ {
+  "start": 769.32,
+  "duration": 4.08,
+  "text": "then if you look at the financial system"
+ },
+ {
+  "start": 771.24,
+  "duration": 3.24,
+  "text": "itself, Ramp, which basically does"
+ },
+ {
+  "start": 773.4,
+  "duration": 3.04,
+  "text": "something similar to Stripe and"
+ },
+ {
+  "start": 774.48,
+  "duration": 4.4,
+  "text": "processes a lot of transaction volume,"
+ },
+ {
+  "start": 776.44,
+  "duration": 5.12,
+  "text": "they they created an internal routing"
+ },
+ {
+  "start": 778.88,
+  "duration": 6.28,
+  "text": "platform that saved them, I think it was"
+ },
+ {
+  "start": 781.56,
+  "duration": 5.68,
+  "text": "40% of their annual spend. Not AI spend,"
+ },
+ {
+  "start": 785.16,
+  "duration": 4.36,
+  "text": "but annual spend in general. And they're"
+ },
+ {
+  "start": 787.24,
+  "duration": 3.88,
+  "text": "now creating that externalizing that as"
+ },
+ {
+  "start": 789.52,
+  "duration": 4.12,
+  "text": "a product for anyone to get access to."
+ },
+ {
+  "start": 791.12,
+  "duration": 4.0,
+  "text": "So, we're seeing this growing trend of"
+ },
+ {
+  "start": 793.64,
+  "duration": 3.12,
+  "text": "people realizing that there's not just"
+ },
+ {
+  "start": 795.12,
+  "duration": 2.96,
+  "text": "going to be one or two models that"
+ },
+ {
+  "start": 796.76,
+  "duration": 3.04,
+  "text": "you're going to be using every single"
+ },
+ {
+  "start": 798.08,
+  "duration": 3.12,
+  "text": "day. You're going to be using multiple"
+ },
+ {
+  "start": 799.8,
+  "duration": 2.84,
+  "text": "and you don't need to pick and choose"
+ },
+ {
+  "start": 801.2,
+  "duration": 3.2,
+  "text": "which ones. There going to be hundreds."
+ },
+ {
+  "start": 802.64,
+  "duration": 3.52,
+  "text": "So, just get a routing or aggregator"
+ },
+ {
+  "start": 804.4,
+  "duration": 3.56,
+  "text": "platform to do it. And again, Alex"
+ },
+ {
+  "start": 806.16,
+  "duration": 3.92,
+  "text": "Atallah has a history in building"
+ },
+ {
+  "start": 807.96,
+  "duration": 3.92,
+  "text": "aggregator platforms. OpenSea was a is"
+ },
+ {
+  "start": 810.08,
+  "duration": 3.24,
+  "text": "exactly that for NFTs."
+ },
+ {
+  "start": 811.88,
+  "duration": 3.08,
+  "text": ">> You have to imagine that companies like"
+ },
+ {
+  "start": 813.32,
+  "duration": 2.64,
+  "text": "Anthropic and OpenAI are seeing this and"
+ },
+ {
+  "start": 814.96,
+  "duration": 2.84,
+  "text": "they're thinking to themselves, well,"
+ },
+ {
+  "start": 815.96,
+  "duration": 4.0,
+  "text": "hey, wait, we we just have like a suite"
+ },
+ {
+  "start": 817.8,
+  "duration": 3.28,
+  "text": "of models from high to low, uh very"
+ },
+ {
+  "start": 819.96,
+  "duration": 3.04,
+  "text": "cheap ones, very high-end ones. Why"
+ },
+ {
+  "start": 821.08,
+  "duration": 3.28,
+  "text": "can't we create our router ourselves?"
+ },
+ {
+  "start": 823.0,
+  "duration": 2.48,
+  "text": "So, I imagine, like you just mentioned"
+ },
+ {
+  "start": 824.36,
+  "duration": 3.28,
+  "text": "with Zuck, we're going to see a lot of"
+ },
+ {
+  "start": 825.48,
+  "duration": 3.56,
+  "text": "that. Uh mostly just due to the nature"
+ },
+ {
+  "start": 827.64,
+  "duration": 2.96,
+  "text": "of agents and how these agents are"
+ },
+ {
+  "start": 829.04,
+  "duration": 3.36,
+  "text": "working. Not all of them need frontier"
+ },
+ {
+  "start": 830.6,
+  "duration": 3.68,
+  "text": "tokens. But for the ones that do, we"
+ },
+ {
+  "start": 832.4,
+  "duration": 3.2,
+  "text": "have a company for you, and it is called"
+ },
+ {
+  "start": 834.28,
+  "duration": 2.64,
+  "text": "Ledger, the sponsor of this episode."
+ },
+ {
+  "start": 835.6,
+  "duration": 2.6,
+  "text": "Thank you, Ledger, for sponsoring this"
+ },
+ {
+  "start": 836.92,
+  "duration": 2.8,
+  "text": "episode. If you are building with AI"
+ },
+ {
+  "start": 838.2,
+  "duration": 3.24,
+  "text": "agents, chances are you're worried about"
+ },
+ {
+  "start": 839.72,
+  "duration": 4.16,
+  "text": "security. There are break-ins all the"
+ },
+ {
+  "start": 841.44,
+  "duration": 3.84,
+  "text": "time and increasingly happening. Ledger"
+ },
+ {
+  "start": 843.88,
+  "duration": 2.88,
+  "text": "has a three-step process where the agent"
+ },
+ {
+  "start": 845.28,
+  "duration": 4.16,
+  "text": "proposes, the humans approve, and then"
+ },
+ {
+  "start": 846.76,
+  "duration": 4.24,
+  "text": "the Ledger Signer enforces. There comes"
+ },
+ {
+  "start": 849.44,
+  "duration": 3.28,
+  "text": "equipped with Ledger Stack, which is an"
+ },
+ {
+  "start": 851.0,
+  "duration": 3.12,
+  "text": "open-source framework filled with tools"
+ },
+ {
+  "start": 852.72,
+  "duration": 3.08,
+  "text": "that you could use to help you navigate"
+ },
+ {
+  "start": 854.12,
+  "duration": 3.24,
+  "text": "the way that you use your agents. It"
+ },
+ {
+  "start": 855.8,
+  "duration": 3.24,
+  "text": "works with Cloud Code, CodeX, and"
+ },
+ {
+  "start": 857.36,
+  "duration": 3.4,
+  "text": "Cursor. It is open-source and available"
+ },
+ {
+  "start": 859.04,
+  "duration": 3.08,
+  "text": "today, linked down in the description."
+ },
+ {
+  "start": 860.76,
+  "duration": 3.04,
+  "text": "Thank you to Ledger for sponsoring this"
+ },
+ {
+  "start": 862.12,
+  "duration": 3.72,
+  "text": "part of the episode. Now, we did mention"
+ },
+ {
+  "start": 863.8,
+  "duration": 4.48,
+  "text": "in the intro, I uttered the name of this"
+ },
+ {
+  "start": 865.84,
+  "duration": 4.2,
+  "text": "company named SpaceX or Cursor. SpaceX"
+ },
+ {
+  "start": 868.28,
+  "duration": 3.4,
+  "text": "just bought Cursor for $60 billion. And"
+ },
+ {
+  "start": 870.04,
+  "duration": 3.6,
+  "text": "Cursor has been on this generational run"
+ },
+ {
+  "start": 871.68,
+  "duration": 3.48,
+  "text": "so far, where they released Grok Bot,"
+ },
+ {
+  "start": 873.64,
+  "duration": 3.68,
+  "text": "which was a Cursor product now under the"
+ },
+ {
+  "start": 875.16,
+  "duration": 3.76,
+  "text": "SpaceX category. And just yesterday"
+ },
+ {
+  "start": 877.32,
+  "duration": 3.48,
+  "text": "something funny happened because GitHub"
+ },
+ {
+  "start": 878.92,
+  "duration": 3.0,
+  "text": "was down, and for those of you who don't"
+ },
+ {
+  "start": 880.8,
+  "duration": 3.8,
+  "text": "know, GitHub is basically where the"
+ },
+ {
+  "start": 881.92,
+  "duration": 3.88,
+  "text": "world's code base is hosted. And there"
+ },
+ {
+  "start": 884.6,
+  "duration": 2.64,
+  "text": "were a few hours during the day in which"
+ },
+ {
+  "start": 885.8,
+  "duration": 3.12,
+  "text": "GitHub was having some outages, and"
+ },
+ {
+  "start": 887.24,
+  "duration": 3.36,
+  "text": "during that time"
+ },
+ {
+  "start": 888.92,
+  "duration": 3.8,
+  "text": "Cursor, that small little company that"
+ },
+ {
+  "start": 890.6,
+  "duration": 3.96,
+  "text": "SpaceX acquired for $60 billion, the"
+ },
+ {
+  "start": 892.72,
+  "duration": 3.56,
+  "text": "fastest growing company on the world,"
+ },
+ {
+  "start": 894.56,
+  "duration": 4.44,
+  "text": "um they released their own alternative"
+ },
+ {
+  "start": 896.28,
+  "duration": 4.12,
+  "text": "called Origin. And Origin is basically"
+ },
+ {
+  "start": 899.0,
+  "duration": 3.2,
+  "text": "the GitHub alternative. Now, why are we"
+ },
+ {
+  "start": 900.4,
+  "duration": 3.28,
+  "text": "talking about this now in this episode?"
+ },
+ {
+  "start": 902.2,
+  "duration": 2.6,
+  "text": "It's because the thesis is very similar"
+ },
+ {
+  "start": 903.68,
+  "duration": 3.28,
+  "text": "to what we just talked about with the"
+ },
+ {
+  "start": 904.8,
+  "duration": 4.2,
+  "text": "Stripe acquisition. A lot of the value"
+ },
+ {
+  "start": 906.96,
+  "duration": 3.56,
+  "text": "is moving to being the middle layer, the"
+ },
+ {
+  "start": 909.0,
+  "duration": 4.2,
+  "text": "middle man. You want to be the"
+ },
+ {
+  "start": 910.52,
+  "duration": 4.28,
+  "text": "infrastructure provider for where all of"
+ },
+ {
+  "start": 913.2,
+  "duration": 3.2,
+  "text": "the tokens get generated. So, these"
+ },
+ {
+  "start": 914.8,
+  "duration": 2.72,
+  "text": "companies aren't necessarily racing to"
+ },
+ {
+  "start": 916.4,
+  "duration": 2.8,
+  "text": "generate the tokens, although in the"
+ },
+ {
+  "start": 917.52,
+  "duration": 2.72,
+  "text": "case of SpaceX they are, but instead"
+ },
+ {
+  "start": 919.2,
+  "duration": 3.36,
+  "text": "they're working towards this middle"
+ },
+ {
+  "start": 920.24,
+  "duration": 4.24,
+  "text": "layer, and this Cursor Origin deployment"
+ },
+ {
+  "start": 922.56,
+  "duration": 3.16,
+  "text": "is another example of how people just"
+ },
+ {
+  "start": 924.48,
+  "duration": 2.28,
+  "text": "really want to be the tollbooths."
+ },
+ {
+  "start": 925.72,
+  "duration": 2.88,
+  "text": "They're building the place in which you"
+ },
+ {
+  "start": 926.76,
+  "duration": 3.64,
+  "text": "have to pass in order to build with"
+ },
+ {
+  "start": 928.6,
+  "duration": 3.56,
+  "text": "these AI agentic systems."
+ },
+ {
+  "start": 930.4,
+  "duration": 3.48,
+  "text": ">> And the best part about this is you can"
+ },
+ {
+  "start": 932.16,
+  "duration": 3.24,
+  "text": "get public exposure to this thing by"
+ },
+ {
+  "start": 933.88,
+  "duration": 3.44,
+  "text": "just buying one single stock which"
+ },
+ {
+  "start": 935.4,
+  "duration": 3.92,
+  "text": "happens to also own a rocket company as"
+ },
+ {
+  "start": 937.32,
+  "duration": 3.76,
+  "text": "well, SpaceX. Isn't that crazy?"
+ },
+ {
+  "start": 939.32,
+  "duration": 3.2,
+  "text": ">> Yeah, you know, unlike Stripe, unlike"
+ },
+ {
+  "start": 941.08,
+  "duration": 3.88,
+  "text": "Open AI data who are still private"
+ },
+ {
+  "start": 942.52,
+  "duration": 4.0,
+  "text": "companies, SpaceX I I I still don't"
+ },
+ {
+  "start": 944.96,
+  "duration": 4.52,
+  "text": "think a lot of people realize that they"
+ },
+ {
+  "start": 946.52,
+  "duration": 4.24,
+  "text": "are very much so a frontier AI lab and"
+ },
+ {
+  "start": 949.48,
+  "duration": 3.16,
+  "text": "the acquisition of Cursor will go down"
+ },
+ {
+  "start": 950.76,
+  "duration": 4.08,
+  "text": "as one of the best acquisitions ever in"
+ },
+ {
+  "start": 952.64,
+  "duration": 4.68,
+  "text": "my opinion. But yeah, like focusing on"
+ },
+ {
+  "start": 954.84,
+  "duration": 4.68,
+  "text": "this this particular launch and why it's"
+ },
+ {
+  "start": 957.32,
+  "duration": 4.44,
+  "text": "actually useful, code hosting platforms"
+ },
+ {
+  "start": 959.52,
+  "duration": 5.0,
+  "text": "are used by pretty much any and every"
+ },
+ {
+  "start": 961.76,
+  "duration": 4.68,
+  "text": "software engineer in in in the world. So"
+ },
+ {
+  "start": 964.52,
+  "duration": 4.4,
+  "text": "basically allows you to upload your code"
+ },
+ {
+  "start": 966.44,
+  "duration": 4.08,
+  "text": "repository and collaborate across"
+ },
+ {
+  "start": 968.92,
+  "duration": 3.2,
+  "text": "various different engineers to kind of"
+ },
+ {
+  "start": 970.52,
+  "duration": 3.32,
+  "text": "update the code base, submit kind of"
+ },
+ {
+  "start": 972.12,
+  "duration": 3.52,
+  "text": "changes that you want to make, and you"
+ },
+ {
+  "start": 973.84,
+  "duration": 3.08,
+  "text": "can do so collaboratively online,"
+ },
+ {
+  "start": 975.64,
+  "duration": 4.32,
+  "text": "securely, privately if you want, or"
+ },
+ {
+  "start": 976.92,
+  "duration": 4.72,
+  "text": "publicly if needed. And so GitHub had"
+ },
+ {
+  "start": 979.96,
+  "duration": 3.6,
+  "text": "the moat on this entire thing and"
+ },
+ {
+  "start": 981.64,
+  "duration": 4.0,
+  "text": "Microsoft did the small thing years ago"
+ },
+ {
+  "start": 983.56,
+  "duration": 4.6,
+  "text": "and they acquired GitHub except they"
+ },
+ {
+  "start": 985.64,
+  "duration": 4.68,
+  "text": "didn't leverage that at all for any of"
+ },
+ {
+  "start": 988.16,
+  "duration": 5.56,
+  "text": "their AI products. So now what"
+ },
+ {
+  "start": 990.32,
+  "duration": 5.32,
+  "text": "Cursor/SpaceX have is a fully integrated"
+ },
+ {
+  "start": 993.72,
+  "duration": 4.119,
+  "text": "software stack where they're building"
+ },
+ {
+  "start": 995.64,
+  "duration": 4.52,
+  "text": "the models, they now have the routing"
+ },
+ {
+  "start": 997.839,
+  "duration": 4.481,
+  "text": "platform which is basically Cursor for"
+ },
+ {
+  "start": 1000.16,
+  "duration": 4.12,
+  "text": "coding specifically, and now they have"
+ },
+ {
+  "start": 1002.32,
+  "duration": 4.92,
+  "text": "the code hosting platform. So what does"
+ },
+ {
+  "start": 1004.28,
+  "duration": 5.52,
+  "text": "this mean? Any future coding model that"
+ },
+ {
+  "start": 1007.24,
+  "duration": 4.76,
+  "text": "Elon Musk creates, so Grok Code, Grok"
+ },
+ {
+  "start": 1009.8,
+  "duration": 4.6,
+  "text": "Build, will essentially have a really"
+ },
+ {
+  "start": 1012.0,
+  "duration": 3.76,
+  "text": "tightly integrated product loop and"
+ },
+ {
+  "start": 1014.4,
+  "duration": 2.84,
+  "text": "they'll be able to see what developers"
+ },
+ {
+  "start": 1015.76,
+  "duration": 3.44,
+  "text": "and engineers are building, how they're"
+ },
+ {
+  "start": 1017.24,
+  "duration": 4.4,
+  "text": "behaving, and be able to iterate and"
+ },
+ {
+  "start": 1019.2,
+  "duration": 3.76,
+  "text": "build much better frontier coding models"
+ },
+ {
+  "start": 1021.64,
+  "duration": 2.96,
+  "text": "which makes me basically I don't want to"
+ },
+ {
+  "start": 1022.96,
+  "duration": 3.32,
+  "text": "turn this into a SpaceX bull episode but"
+ },
+ {
+  "start": 1024.6,
+  "duration": 3.64,
+  "text": "makes me incredibly bullish about the"
+ },
+ {
+  "start": 1026.28,
+  "duration": 3.64,
+  "text": "entire thing. But the second really cool"
+ },
+ {
+  "start": 1028.24,
+  "duration": 3.56,
+  "text": "thing about this which separates it from"
+ },
+ {
+  "start": 1029.92,
+  "duration": 4.44,
+  "text": "GitHub, in my opinion, they've"
+ },
+ {
+  "start": 1031.8,
+  "duration": 5.44,
+  "text": "specifically engineered Origin, this new"
+ },
+ {
+  "start": 1034.36,
+  "duration": 5.36,
+  "text": "code hosting platform, to be extremely"
+ },
+ {
+  "start": 1037.24,
+  "duration": 5.16,
+  "text": "high throughput. And that's specifically"
+ },
+ {
+  "start": 1039.72,
+  "duration": 3.92,
+  "text": "not for humans, it's for agents. So,"
+ },
+ {
+  "start": 1042.4,
+  "duration": 2.559,
+  "text": "what I really like about this demo I"
+ },
+ {
+  "start": 1043.64,
+  "duration": 3.4,
+  "text": "don't I can't remember if it's this demo"
+ },
+ {
+  "start": 1044.959,
+  "duration": 4.641,
+  "text": "or another demo I watched, they had"
+ },
+ {
+  "start": 1047.04,
+  "duration": 5.64,
+  "text": "about a couple I think it was like 50"
+ },
+ {
+  "start": 1049.6,
+  "duration": 4.92,
+  "text": "GitHub commits per second. So, they"
+ },
+ {
+  "start": 1052.68,
+  "duration": 3.88,
+  "text": "ended up having multiple agents. I think"
+ },
+ {
+  "start": 1054.52,
+  "duration": 4.76,
+  "text": "they had like 100 agents at one point"
+ },
+ {
+  "start": 1056.56,
+  "duration": 5.72,
+  "text": "pushing commits to this new Cursor"
+ },
+ {
+  "start": 1059.28,
+  "duration": 4.68,
+  "text": "Origin platform, which basically I think"
+ },
+ {
+  "start": 1062.28,
+  "duration": 3.96,
+  "text": "probably like 10x is the speed or"
+ },
+ {
+  "start": 1063.96,
+  "duration": 3.84,
+  "text": "minimum 10x the speed at which humans"
+ },
+ {
+  "start": 1066.24,
+  "duration": 3.72,
+  "text": "are able or the best engineers are able"
+ },
+ {
+  "start": 1067.8,
+  "duration": 4.68,
+  "text": "to push code. So, the point is they've"
+ },
+ {
+  "start": 1069.96,
+  "duration": 4.6,
+  "text": "engineered an entire platform around AI"
+ },
+ {
+  "start": 1072.48,
+  "duration": 4.8,
+  "text": "agents doing the bulk of coding in the"
+ },
+ {
+  "start": 1074.56,
+  "duration": 5.08,
+  "text": "future. So, that means testing the code,"
+ },
+ {
+  "start": 1077.28,
+  "duration": 4.32,
+  "text": "reviewing the code, submitting the code,"
+ },
+ {
+  "start": 1079.64,
+  "duration": 3.92,
+  "text": "making sure other agents can help review"
+ },
+ {
+  "start": 1081.6,
+  "duration": 3.2,
+  "text": "the said code. And so, humans at the end"
+ },
+ {
+  "start": 1083.56,
+  "duration": 4.04,
+  "text": "of the day will just kind of sit back"
+ },
+ {
+  "start": 1084.8,
+  "duration": 4.36,
+  "text": "and manage a fleet of these agents as"
+ },
+ {
+  "start": 1087.6,
+  "duration": 3.48,
+  "text": "they code. GitHub currently isn't"
+ },
+ {
+  "start": 1089.16,
+  "duration": 3.4,
+  "text": "oriented to do that, but this platform"
+ },
+ {
+  "start": 1091.08,
+  "duration": 3.08,
+  "text": "is and I think that gives them a major"
+ },
+ {
+  "start": 1092.56,
+  "duration": 4.32,
+  "text": "advantage going forward."
+ },
+ {
+  "start": 1094.16,
+  "duration": 5.04,
+  "text": ">> Yeah, some of the launch claims. 296,000"
+ },
+ {
+  "start": 1096.88,
+  "duration": 4.16,
+  "text": "clones per hour, 22 commits per second"
+ },
+ {
+  "start": 1099.2,
+  "duration": 3.44,
+  "text": "per repo. For those who don't know,"
+ },
+ {
+  "start": 1101.04,
+  "duration": 3.52,
+  "text": "that's just a tremendous amount of code"
+ },
+ {
+  "start": 1102.64,
+  "duration": 3.56,
+  "text": "being pushed. This is superhuman. This"
+ },
+ {
+  "start": 1104.56,
+  "duration": 3.28,
+  "text": "is not something that GitHub ever built"
+ },
+ {
+  "start": 1106.2,
+  "duration": 3.68,
+  "text": "itself for because it was never expected"
+ },
+ {
+  "start": 1107.84,
+  "duration": 4.24,
+  "text": "that humans would ever do something at a"
+ },
+ {
+  "start": 1109.88,
+  "duration": 4.12,
+  "text": "rate this fast. So, this is basically if"
+ },
+ {
+  "start": 1112.08,
+  "duration": 4.2,
+  "text": "you were to redesign GitHub from first"
+ },
+ {
+  "start": 1114.0,
+  "duration": 3.96,
+  "text": "principles in the year 2026, this is"
+ },
+ {
+  "start": 1116.28,
+  "duration": 3.44,
+  "text": "what you get. It's just a tremendous"
+ },
+ {
+  "start": 1117.96,
+  "duration": 3.24,
+  "text": "amount of throughput. And this is coming"
+ },
+ {
+  "start": 1119.72,
+  "duration": 3.76,
+  "text": "at a time in which GitHub is really"
+ },
+ {
+  "start": 1121.2,
+  "duration": 4.0,
+  "text": "stressed. We showed a chart on the show"
+ },
+ {
+  "start": 1123.48,
+  "duration": 3.32,
+  "text": "a few weeks ago that shows the amount of"
+ },
+ {
+  "start": 1125.2,
+  "duration": 3.12,
+  "text": "commits to GitHub going basically in a"
+ },
+ {
+  "start": 1126.8,
+  "duration": 2.6,
+  "text": "vertical line. It's a hockey stick."
+ },
+ {
+  "start": 1128.32,
+  "duration": 2.68,
+  "text": "They've never dealt with this much"
+ },
+ {
+  "start": 1129.4,
+  "duration": 4.0,
+  "text": "volume before and as a result, they're"
+ },
+ {
+  "start": 1131.0,
+  "duration": 3.84,
+  "text": "starting to deal with some issues. One"
+ },
+ {
+  "start": 1133.4,
+  "duration": 3.72,
+  "text": "of which was the outage that happened"
+ },
+ {
+  "start": 1134.84,
+  "duration": 4.52,
+  "text": "yesterday. It was a global outage for 6"
+ },
+ {
+  "start": 1137.12,
+  "duration": 3.52,
+  "text": "hours and 42 minutes. That is a"
+ },
+ {
+  "start": 1139.36,
+  "duration": 3.92,
+  "text": "tremendous amount of time for a company"
+ },
+ {
+  "start": 1140.64,
+  "duration": 4.12,
+  "text": "that hosts the globe's code, which meant"
+ },
+ {
+  "start": 1143.28,
+  "duration": 3.32,
+  "text": "that a lot of people couldn't push or"
+ },
+ {
+  "start": 1144.76,
+  "duration": 4.0,
+  "text": "deploy. During that time, ironically is"
+ },
+ {
+  "start": 1146.6,
+  "duration": 4.2,
+  "text": "when this launch video came out and it's"
+ },
+ {
+  "start": 1148.76,
+  "duration": 3.48,
+  "text": "funny, you know the the timing was a"
+ },
+ {
+  "start": 1150.8,
+  "duration": 3.88,
+  "text": "little bit rushed because there's not"
+ },
+ {
+  "start": 1152.24,
+  "duration": 3.56,
+  "text": "even audio in the launch video."
+ },
+ {
+  "start": 1154.68,
+  "duration": 3.32,
+  "text": "You [laughter] know, I saw this great"
+ },
+ {
+  "start": 1155.8,
+  "duration": 3.64,
+  "text": "post online that said like if your video"
+ },
+ {
+  "start": 1158.0,
+  "duration": 3.12,
+  "text": "if your launch video has audio behind"
+ },
+ {
+  "start": 1159.44,
+  "duration": 3.44,
+  "text": "it, you've shipped too late. They didn't"
+ },
+ {
+  "start": 1161.12,
+  "duration": 2.84,
+  "text": "even get to processing audio. They"
+ },
+ {
+  "start": 1162.88,
+  "duration": 2.76,
+  "text": "didn't even put a song behind it. They"
+ },
+ {
+  "start": 1163.96,
+  "duration": 3.84,
+  "text": "just shipped it. They said here, we're"
+ },
+ {
+  "start": 1165.64,
+  "duration": 3.88,
+  "text": "live, go try it out. I have to I can't"
+ },
+ {
+  "start": 1167.8,
+  "duration": 4.2,
+  "text": "help but think about Microsoft in this"
+ },
+ {
+  "start": 1169.52,
+  "duration": 3.76,
+  "text": "situation because Microsoft"
+ },
+ {
+  "start": 1172.0,
+  "duration": 2.44,
+  "text": "we know they've been struggling. They've"
+ },
+ {
+  "start": 1173.28,
+  "duration": 2.52,
+  "text": "been having a tough time. They haven't"
+ },
+ {
+  "start": 1174.44,
+  "duration": 3.16,
+  "text": "been able to produce really anything of"
+ },
+ {
+  "start": 1175.8,
+  "duration": 3.56,
+  "text": "value in the world of AI. They have all"
+ },
+ {
+  "start": 1177.6,
+  "duration": 3.72,
+  "text": "this open AI IP. They haven't really"
+ },
+ {
+  "start": 1179.36,
+  "duration": 3.52,
+  "text": "done much with it. Their flagship"
+ },
+ {
+  "start": 1181.32,
+  "duration": 3.4,
+  "text": "product, I guess, is still Copilot,"
+ },
+ {
+  "start": 1182.88,
+  "duration": 3.84,
+  "text": "which no one uses unless you are forced"
+ },
+ {
+  "start": 1184.72,
+  "duration": 4.12,
+  "text": "to through your employer. Now, their"
+ },
+ {
+  "start": 1186.72,
+  "duration": 4.84,
+  "text": "crown jewel, GitHub, has a pretty"
+ },
+ {
+  "start": 1188.84,
+  "duration": 5.4,
+  "text": "serious contender in Cursor, or I should"
+ },
+ {
+  "start": 1191.56,
+  "duration": 4.68,
+  "text": "say SpaceX AI, the one of the soon-to-be"
+ },
+ {
+  "start": 1194.24,
+  "duration": 3.48,
+  "text": "the largest AI company, or one of the"
+ },
+ {
+  "start": 1196.24,
+  "duration": 2.8,
+  "text": "largest AI companies in the world. So,"
+ },
+ {
+  "start": 1197.72,
+  "duration": 3.2,
+  "text": "when I think about Microsoft, I'm like,"
+ },
+ {
+  "start": 1199.04,
+  "duration": 3.48,
+  "text": "man, what do they have going for them?"
+ },
+ {
+  "start": 1200.92,
+  "duration": 2.84,
+  "text": ">> Dude, don't worry. They've only been"
+ },
+ {
+  "start": 1202.52,
+  "duration": 2.36,
+  "text": "flat year-to-date."
+ },
+ {
+  "start": 1203.76,
+  "duration": 2.64,
+  "text": ">> Yeah, wow."
+ },
+ {
+  "start": 1204.88,
+  "duration": 3.76,
+  "text": ">> I mean, let's see it like let's see on"
+ },
+ {
+  "start": 1206.4,
+  "duration": 3.92,
+  "text": "the day. On the day, we're looking at"
+ },
+ {
+  "start": 1208.64,
+  "duration": 3.24,
+  "text": "Yeah, okay. Seems to be on board. I"
+ },
+ {
+  "start": 1210.32,
+  "duration": 3.24,
+  "text": "mean, they did have a breakthrough"
+ },
+ {
+  "start": 1211.88,
+  "duration": 3.88,
+  "text": "earnings, quarterly earnings, recently,"
+ },
+ {
+  "start": 1213.56,
+  "duration": 4.48,
+  "text": "which their cloud revenue basically went"
+ },
+ {
+  "start": 1215.76,
+  "duration": 3.72,
+  "text": "vertical. But again, if you just end up"
+ },
+ {
+  "start": 1218.04,
+  "duration": 3.2,
+  "text": "becoming a cloud provider in the world"
+ },
+ {
+  "start": 1219.48,
+  "duration": 3.64,
+  "text": "where you could have owned the AI or"
+ },
+ {
+  "start": 1221.24,
+  "duration": 3.12,
+  "text": "frontier AI model lab, you've fumbled"
+ },
+ {
+  "start": 1223.12,
+  "duration": 2.92,
+  "text": "the bag drastically."
+ },
+ {
+  "start": 1224.36,
+  "duration": 2.64,
+  "text": ">> What does the 5-year look like on that?"
+ },
+ {
+  "start": 1226.04,
+  "duration": 4.64,
+  "text": ">> Oh, don't even get me started."
+ },
+ {
+  "start": 1227.0,
+  "duration": 5.36,
+  "text": ">> been doing for the last whole 65%? Not"
+ },
+ {
+  "start": 1230.68,
+  "duration": 3.48,
+  "text": "great for 5 years being one of the"
+ },
+ {
+  "start": 1232.36,
+  "duration": 3.56,
+  "text": "leading AI companies. Like that's that's"
+ },
+ {
+  "start": 1234.16,
+  "duration": 3.12,
+  "text": "tough. And like you mentioned, it's it's"
+ },
+ {
+  "start": 1235.92,
+  "duration": 2.72,
+  "text": "like, okay, they the company will"
+ },
+ {
+  "start": 1237.28,
+  "duration": 3.28,
+  "text": "continue to do great, right? They have"
+ },
+ {
+  "start": 1238.64,
+  "duration": 3.48,
+  "text": "the infrastructure. They have uh"
+ },
+ {
+  "start": 1240.56,
+  "duration": 3.24,
+  "text": "Microsoft Azure, their huge cloud"
+ },
+ {
+  "start": 1242.12,
+  "duration": 3.0,
+  "text": "service provider. It has incredible"
+ },
+ {
+  "start": 1243.8,
+  "duration": 3.2,
+  "text": "margins. It's growing very fast."
+ },
+ {
+  "start": 1245.12,
+  "duration": 4.0,
+  "text": "Everyone needs cloud. Everyone needs"
+ },
+ {
+  "start": 1247.0,
+  "duration": 3.8,
+  "text": "these access to compute. But other than"
+ },
+ {
+  "start": 1249.12,
+  "duration": 3.72,
+  "text": "that, like what what do they have? Are"
+ },
+ {
+  "start": 1250.8,
+  "duration": 3.72,
+  "text": "they going to become a cloud infra"
+ },
+ {
+  "start": 1252.84,
+  "duration": 3.12,
+  "text": "provider? Is that the end state of"
+ },
+ {
+  "start": 1254.52,
+  "duration": 3.88,
+  "text": "Microsoft after all these years?"
+ },
+ {
+  "start": 1255.96,
+  "duration": 4.0,
+  "text": ">> Well, there there is a a counterpoint to"
+ },
+ {
+  "start": 1258.4,
+  "duration": 4.52,
+  "text": "this, which is"
+ },
+ {
+  "start": 1259.96,
+  "duration": 5.4,
+  "text": "pretty much any company that isn't a"
+ },
+ {
+  "start": 1262.92,
+  "duration": 5.4,
+  "text": "tech company in literally any industry"
+ },
+ {
+  "start": 1265.36,
+  "duration": 5.2,
+  "text": "uses Microsoft's suite of services. I"
+ },
+ {
+  "start": 1268.32,
+  "duration": 3.72,
+  "text": "cannot like tell you the number of"
+ },
+ {
+  "start": 1270.56,
+  "duration": 2.48,
+  "text": "business meetings I've been on over the"
+ },
+ {
+  "start": 1272.04,
+  "duration": 2.76,
+  "text": "last 6 months that have been on"
+ },
+ {
+  "start": 1273.04,
+  "duration": 4.72,
+  "text": "Microsoft Teams and it makes me cringe,"
+ },
+ {
+  "start": 1274.8,
+  "duration": 5.16,
+  "text": "but listen, it works. And that just"
+ },
+ {
+  "start": 1277.76,
+  "duration": 4.04,
+  "text": "shows the deep embedding that their"
+ },
+ {
+  "start": 1279.96,
+  "duration": 3.84,
+  "text": "software infrastructure has for the"
+ },
+ {
+  "start": 1281.8,
+  "duration": 3.88,
+  "text": "majority of companies in the world. Now,"
+ },
+ {
+  "start": 1283.8,
+  "duration": 5.2,
+  "text": "that is a very sticky moat. Now, on"
+ },
+ {
+  "start": 1285.68,
+  "duration": 4.84,
+  "text": "topic, OpenAI are trying to chip away at"
+ },
+ {
+  "start": 1289.0,
+  "duration": 3.32,
+  "text": "that moat, right? Saying, \"Hey, use our"
+ },
+ {
+  "start": 1290.52,
+  "duration": 3.52,
+  "text": "models, we'll deploy, we'll give you"
+ },
+ {
+  "start": 1292.32,
+  "duration": 3.12,
+  "text": "forward deployed engineers.\" And and try"
+ },
+ {
+  "start": 1294.04,
+  "duration": 2.72,
+  "text": "and figure out how to how best to"
+ },
+ {
+  "start": 1295.44,
+  "duration": 2.96,
+  "text": "integrate AI because they they can't"
+ },
+ {
+  "start": 1296.76,
+  "duration": 3.68,
+  "text": "really get into the clients' computer"
+ },
+ {
+  "start": 1298.4,
+  "duration": 3.68,
+  "text": "systems other than that way. Microsoft"
+ },
+ {
+  "start": 1300.44,
+  "duration": 3.8,
+  "text": "knows that they have this moat. Satya"
+ },
+ {
+  "start": 1302.08,
+  "duration": 4.2,
+  "text": "Nadella wrote this really long essay"
+ },
+ {
+  "start": 1304.24,
+  "duration": 3.2,
+  "text": "basically saying, \"Hey guys, I know that"
+ },
+ {
+  "start": 1306.28,
+  "duration": 2.6,
+  "text": "you're trying to get into our data moat"
+ },
+ {
+  "start": 1307.44,
+  "duration": 3.92,
+  "text": "and we're going to do everything that we"
+ },
+ {
+  "start": 1308.88,
+  "duration": 3.68,
+  "text": "can to protect it, but I don't see how"
+ },
+ {
+  "start": 1311.36,
+  "duration": 2.88,
+  "text": "they can. They're going to have to"
+ },
+ {
+  "start": 1312.56,
+  "duration": 3.36,
+  "text": "eventually hand over the reins if they"
+ },
+ {
+  "start": 1314.24,
+  "duration": 3.88,
+  "text": "can't come up with a competitive AI"
+ },
+ {
+  "start": 1315.92,
+  "duration": 4.24,
+  "text": "offering.\" Copilot right now is that"
+ },
+ {
+  "start": 1318.12,
+  "duration": 3.28,
+  "text": "premium offering and I don't like to"
+ },
+ {
+  "start": 1320.16,
+  "duration": 2.56,
+  "text": "call it a premium offering because it's"
+ },
+ {
+  "start": 1321.4,
+  "duration": 3.68,
+  "text": "not that at all. It can't can't even do"
+ },
+ {
+  "start": 1322.72,
+  "duration": 4.0,
+  "text": "the basics of like a GLM 5.2 trying"
+ },
+ {
+  "start": 1325.08,
+  "duration": 3.32,
+  "text": "these open source models. So, again,"
+ },
+ {
+  "start": 1326.72,
+  "duration": 4.16,
+  "text": "it's hard for me to try and figure out"
+ },
+ {
+  "start": 1328.4,
+  "duration": 3.96,
+  "text": "how Microsoft improves from here, but"
+ },
+ {
+  "start": 1330.88,
+  "duration": 3.04,
+  "text": "they do have the time. They do have the"
+ },
+ {
+  "start": 1332.36,
+  "duration": 2.92,
+  "text": "data moat and as long as they protect"
+ },
+ {
+  "start": 1333.92,
+  "duration": 2.64,
+  "text": "that, they have a shot. They have the"
+ },
+ {
+  "start": 1335.28,
+  "duration": 2.6,
+  "text": "cash balance. So, we'll see."
+ },
+ {
+  "start": 1336.56,
+  "duration": 3.16,
+  "text": ">> We'll see. We'll see what happens with"
+ },
+ {
+  "start": 1337.88,
+  "duration": 3.8,
+  "text": "all of these as the thesis play out. I"
+ },
+ {
+  "start": 1339.72,
+  "duration": 3.76,
+  "text": "mean, we have now it's clear like that"
+ },
+ {
+  "start": 1341.68,
+  "duration": 3.88,
+  "text": "there is a shift upon us where the last"
+ },
+ {
+  "start": 1343.48,
+  "duration": 3.48,
+  "text": "2 years were very much focused on like"
+ },
+ {
+  "start": 1345.56,
+  "duration": 2.8,
+  "text": "who is able to build the smartest model."
+ },
+ {
+  "start": 1346.96,
+  "duration": 3.6,
+  "text": "All of the value's accruing to that."
+ },
+ {
+  "start": 1348.36,
+  "duration": 4.44,
+  "text": "Now, people are looking further out that"
+ },
+ {
+  "start": 1350.56,
+  "duration": 3.52,
+  "text": "risk curve. Like where where is next? We"
+ },
+ {
+  "start": 1352.8,
+  "duration": 2.8,
+  "text": "know that infrastructure is one of them,"
+ },
+ {
+  "start": 1354.08,
+  "duration": 4.28,
+  "text": "building data centers, but we also know"
+ },
+ {
+  "start": 1355.6,
+  "duration": 4.68,
+  "text": "that the middle men, that middle infra"
+ },
+ {
+  "start": 1358.36,
+  "duration": 3.6,
+  "text": "layer is like a pretty good place to be."
+ },
+ {
+  "start": 1360.28,
+  "duration": 3.36,
+  "text": "Stripe purchased the toll booth. We have"
+ },
+ {
+  "start": 1361.96,
+  "duration": 3.4,
+  "text": "Cursor. I guess you could imagine as if"
+ },
+ {
+  "start": 1363.64,
+  "duration": 2.96,
+  "text": "they're like paving these new highways."
+ },
+ {
+  "start": 1365.36,
+  "duration": 2.36,
+  "text": "And the labs are are the ones who are"
+ },
+ {
+  "start": 1366.6,
+  "duration": 2.72,
+  "text": "actually building intelligence. So, it's"
+ },
+ {
+  "start": 1367.72,
+  "duration": 3.92,
+  "text": "becoming more clear. Everyone's starting"
+ },
+ {
+  "start": 1369.32,
+  "duration": 4.28,
+  "text": "to learn their role in this stack and"
+ },
+ {
+  "start": 1371.64,
+  "duration": 3.68,
+  "text": "they're accelerating because not one"
+ },
+ {
+  "start": 1373.6,
+  "duration": 3.84,
+  "text": "company is is able to do it all just"
+ },
+ {
+  "start": 1375.32,
+  "duration": 4.44,
+  "text": "yet. So, that's where we stand on Stripe"
+ },
+ {
+  "start": 1377.44,
+  "duration": 5.24,
+  "text": "and on Cursor. And I think these are two"
+ },
+ {
+  "start": 1379.76,
+  "duration": 4.8,
+  "text": "really cool, really impressive exits on"
+ },
+ {
+  "start": 1382.68,
+  "duration": 3.32,
+  "text": "the Stripe front with OpenRouter. Like,"
+ },
+ {
+  "start": 1384.56,
+  "duration": 2.44,
+  "text": "congratulations. What an exit. We're"
+ },
+ {
+  "start": 1386.0,
+  "duration": 2.32,
+  "text": "going to see how that plays off."
+ },
+ {
+  "start": 1387.0,
+  "duration": 3.36,
+  "text": "Clearly, they're very bullish if they"
+ },
+ {
+  "start": 1388.32,
+  "duration": 3.64,
+  "text": "had $7 billion to spend. And like, man,"
+ },
+ {
+  "start": 1390.36,
+  "duration": 3.64,
+  "text": "I hope one day Stripe decides to go"
+ },
+ {
+  "start": 1391.96,
+  "duration": 4.2,
+  "text": "public. They feel like the the final one"
+ },
+ {
+  "start": 1394.0,
+  "duration": 2.84,
+  "text": "to publish publish an S-1. So, hopefully"
+ },
+ {
+  "start": 1396.16,
+  "duration": 4.0,
+  "text": "we'll get that soon."
+ },
+ {
+  "start": 1396.84,
+  "duration": 5.8,
+  "text": ">> love to own part of the number one AI"
+ },
+ {
+  "start": 1400.16,
+  "duration": 4.24,
+  "text": "finance lab. And Stripe has all the"
+ },
+ {
+  "start": 1402.64,
+  "duration": 3.4,
+  "text": "potential to do that. Maybe some of"
+ },
+ {
+  "start": 1404.4,
+  "duration": 2.96,
+  "text": "these funds do. Maybe Leo Pols owns just"
+ },
+ {
+  "start": 1406.04,
+  "duration": 2.64,
+  "text": "one in the future. God knows."
+ },
+ {
+  "start": 1407.36,
+  "duration": 2.68,
+  "text": ">> Yeah, I would love to get access to"
+ },
+ {
+  "start": 1408.68,
+  "duration": 3.16,
+  "text": "different sectors that aren't just"
+ },
+ {
+  "start": 1410.04,
+  "duration": 3.48,
+  "text": "generalized LLMs. And I think finance is"
+ },
+ {
+  "start": 1411.84,
+  "duration": 2.2,
+  "text": "a big one. And Stripe's acquisition is"
+ },
+ {
+  "start": 1413.52,
+  "duration": 1.52,
+  "text": "huge."
+ },
+ {
+  "start": 1414.04,
+  "duration": 3.32,
+  "text": ">> So, I'm going to say that."
+ },
+ {
+  "start": 1415.04,
+  "duration": 5.2,
+  "text": ">> like this unbelievable team of builders"
+ },
+ {
+  "start": 1417.36,
+  "duration": 4.56,
+  "text": "who are just so talented and so good at"
+ },
+ {
+  "start": 1420.24,
+  "duration": 4.0,
+  "text": "what they do. And if I were to place a"
+ },
+ {
+  "start": 1421.92,
+  "duration": 3.68,
+  "text": "bet on anyone actually winning this next"
+ },
+ {
+  "start": 1424.24,
+  "duration": 3.92,
+  "text": "frontier of finance and what that looks"
+ },
+ {
+  "start": 1425.6,
+  "duration": 4.08,
+  "text": "like, I would certainly pick Stripe. So,"
+ },
+ {
+  "start": 1428.16,
+  "duration": 3.72,
+  "text": "very bullish on the future of Stripe as"
+ },
+ {
+  "start": 1429.68,
+  "duration": 3.24,
+  "text": "it relates to the future of payments."
+ },
+ {
+  "start": 1431.88,
+  "duration": 2.76,
+  "text": "And I think they're a company to look"
+ },
+ {
+  "start": 1432.92,
+  "duration": 4.2,
+  "text": "out for. OpenRouter is just fuel on that"
+ },
+ {
+  "start": 1434.64,
+  "duration": 3.6,
+  "text": "fire. And that is the update. So, thank"
+ },
+ {
+  "start": 1437.12,
+  "duration": 2.92,
+  "text": "you all so much for watching. If you"
+ },
+ {
+  "start": 1438.24,
+  "duration": 3.28,
+  "text": "made it to the end, you are a real one."
+ },
+ {
+  "start": 1440.04,
+  "duration": 2.88,
+  "text": "Appreciate you sticking along for the"
+ },
+ {
+  "start": 1441.52,
+  "duration": 2.64,
+  "text": "journey. If you enjoy this episode,"
+ },
+ {
+  "start": 1442.92,
+  "duration": 2.96,
+  "text": "don't forget to share it with a friend."
+ },
+ {
+  "start": 1444.16,
+  "duration": 3.64,
+  "text": "That's how we grow, which we've been"
+ },
+ {
+  "start": 1445.88,
+  "duration": 3.08,
+  "text": "doing so fast. And the comments have"
+ },
+ {
+  "start": 1447.8,
+  "duration": 3.2,
+  "text": "been so sweet. So, thank you to everyone"
+ },
+ {
+  "start": 1448.96,
+  "duration": 3.56,
+  "text": "who has left a nice comment. We read"
+ },
+ {
+  "start": 1451.0,
+  "duration": 2.72,
+  "text": "pretty much all of them. I I wake up in"
+ },
+ {
+  "start": 1452.52,
+  "duration": 3.16,
+  "text": "the morning and like I kind of scroll"
+ },
+ {
+  "start": 1453.72,
+  "duration": 3.56,
+  "text": "first thing and just see all of the nice"
+ },
+ {
+  "start": 1455.68,
+  "duration": 2.96,
+  "text": "and sometimes not so nice things. But, I"
+ },
+ {
+  "start": 1457.28,
+  "duration": 3.0,
+  "text": "appreciate the feedback both ways. It's"
+ },
+ {
+  "start": 1458.64,
+  "duration": 2.72,
+  "text": "important to keep us humble. Um, do you"
+ },
+ {
+  "start": 1460.28,
+  "duration": 1.88,
+  "text": "have any final parting thoughts before"
+ },
+ {
+  "start": 1461.36,
+  "duration": 3.16,
+  "text": "we head out of here?"
+ },
+ {
+  "start": 1462.16,
+  "duration": 4.92,
+  "text": ">> Uh, no. I think that's pretty much it."
+ },
+ {
+  "start": 1464.52,
+  "duration": 3.92,
+  "text": "I'm curious what people's thoughts are"
+ },
+ {
+  "start": 1467.08,
+  "duration": 2.28,
+  "text": "on an episode like this. Is this"
+ },
+ {
+  "start": 1468.44,
+  "duration": 2.12,
+  "text": "something that's interesting? Is this"
+ },
+ {
+  "start": 1469.36,
+  "duration": 2.28,
+  "text": "something that's just boring for you? Do"
+ },
+ {
+  "start": 1470.56,
+  "duration": 3.48,
+  "text": "you want to just hear about model"
+ },
+ {
+  "start": 1471.64,
+  "duration": 4.24,
+  "text": "updates in general? Or is talking about"
+ },
+ {
+  "start": 1474.04,
+  "duration": 3.52,
+  "text": "different sectors and applications of AI"
+ },
+ {
+  "start": 1475.88,
+  "duration": 3.24,
+  "text": "in different sectors useful to you? Let"
+ },
+ {
+  "start": 1477.56,
+  "duration": 2.76,
+  "text": "us know in the comments. DM us. We're"
+ },
+ {
+  "start": 1479.12,
+  "duration": 3.04,
+  "text": "available on X. Share this with [music]"
+ },
+ {
+  "start": 1480.32,
+  "duration": 2.64,
+  "text": "a friend. And yeah, wherever you're"
+ },
+ {
+  "start": 1482.16,
+  "duration": 1.96,
+  "text": "listening to us, if you aren't"
+ },
+ {
+  "start": 1482.96,
+  "duration": 2.8,
+  "text": "subscribed, if you haven't given us a"
+ },
+ {
+  "start": 1484.12,
+  "duration": 3.84,
+  "text": "rating, please do so. It helps [music]"
+ },
+ {
+  "start": 1485.76,
+  "duration": 4.76,
+  "text": "us out massively. And we will see you on"
+ },
+ {
+  "start": 1487.96,
+  "duration": 2.56,
+  "text": "the next one."
+ },
+ {
+  "start": 1494.072,
+  "duration": 2.02,
+  "text": ">> [music]"
+ }
+]

@@ -61,3 +61,5 @@ The hosts come down bullish-with-caveats: they struggle to imagine a world where
 - [Big Tech is Crushing It. What's the Catch?](/topics/big-tech-is-crushing-it-what-s-the-catch-RKj7Jwk2BjA.md) — counterpoint — the catch arrives as capex shifts onto private credit
 - [Money is Running Out for the Biggest IPOs in History](/topics/money-is-running-out-for-the-biggest-ipos-in-his-uK0jLm1P46M.md) — same-series continuation — private capital exhaustion answered by GPU securitization
 - [NVIDIA Just Ended Google](/topics/nvidia-just-ended-google-u0KGuSq-UEM.md) — counterpoint — Nvidia dominance recast as systemic GPU-financing risk
+- [Wall Street Are Dumping This...](../../fx-evolution/topics/wall-street-are-dumping-this-anJvx2SRjhs.md) — shared mechanism — both describe hyperscalers going cash-flow negative and funding AI build-out through Wall Street credit, here as ~$200B of big-tech issuance equal to 25% of net Treasury sales to private investors
+- [Wall Street Is Doing Something Strange Again...](../../fx-evolution/topics/wall-street-is-doing-something-strange-again-_mf5zl6ATCw.md) — corroboration, AI corporate debt risk crowding out treasuries

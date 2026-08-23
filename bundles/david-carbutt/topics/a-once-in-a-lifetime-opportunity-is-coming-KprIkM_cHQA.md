@@ -57,3 +57,5 @@ Carbutt's conclusion is that owning the bottleneck is "the entire game": Musk di
 - [WTF Is Happening At xAI](/topics/wtf-is-happening-at-xai-3I-qw3TdrCg.md) — counterpoint — Colossus built to win AGI, yet Grok lags
 - [No One Sees What Elon & Palantir Are Building](/topics/no-one-sees-what-elon-palantir-are-building-J_ZRb67CPo8.md) — shared-mechanism — SpaceX's AI-compute segment as the physical layer
 - [How Elon Will Make OpenAI Irrelevant Overnight](/topics/how-elon-will-make-openai-irrelevant-overnight-TxGn1jFDW3o.md) — counterpoint — Grok lags the race even as Musk's compute empire prints money
+- [Jensen Huang Stuns Elon Musk](/topics/jensen-huang-stuns-elon-musk-Ckg1slqbyrA.md) — shared mechanism — the outside demand Carbutt uses to rebut the circularity charge: Anthropic renting all of Colossus 1 at ~$1.25B a month and Google's ~$30B Colossus 2 deal
+- [Cathie Wood’s Bet of a Lifetime!](/topics/cathie-woods-bet-of-a-lifetime-OlLdCjHNQIY.md) — shared mechanism — the compute-rental leg of Wood's thesis in detail: Anthropic taking all of Colossus 1 at ~$1.25B a month and Google at $920M a month on Colossus 2

@@ -1,5 +1,21 @@
 # Wiki Update Log
 
+## 2026-08-23
+* **Update**: Channel sync of FX Evolution - Trading Academy (since 2026-08-13): 1 ingested, 8 already present, 0 failed.
+* **Creation**: Downloaded transcript [Wall Street Is Doing Something Strange Again...](/references/wall-street-is-doing-something-strange-again-_mf5zl6ATCw.md) and drafted its topic.
+* **Linking**: Cross-linking pass added `Wall Street Is Doing Something Strange Again...` to the Treasury-buyback/bond-market chain (`the-worlds-biggest-debt-markets-are-worried`) and to cross-bundle AI-corporate-debt edges in `limitless/nvidia-just-created-the-next-recession` and `david-carbutt/if-you-re-an-nvidia-shareholder-get-ready`, symmetrized onto both endpoints.
+* **Linking**: Four episodes (`the-worlds-biggest-debt-markets-are-worried`, `wall-street-doesn-t-like-this`, `wall-streets-biggest-bear-has-a-warning`, `we-need-to-talk-about-this-sp500-nasdaq-tlt`) received reciprocal edges from the new `theses/gold-stocks-below-the-ratio` synthesis.
+
+## 2026-08-21
+* **Update**: Channel sync of FX Evolution - Trading Academy (since 2026-08-13): 1 ingested, 6 already present, 0 failed.
+* **Creation**: Downloaded transcript [The Worlds Biggest Debt Markets Are Worried…](/references/the-worlds-biggest-debt-markets-are-worried-8Y3DaF2A2F0.md) and drafted its topic.
+
+## 2026-08-20
+* **Update**: Channel sync of FX Evolution - Trading Academy (since 2026-08-09): 3 ingested, 6 already present, 0 failed.
+* **Creation**: Downloaded transcript [Did The US TREASURY Just FREAK OUT...](/references/did-the-us-treasury-just-freak-out-FFLpGBT2J8U.md) and drafted its topic.
+* **Creation**: Downloaded transcript [This Chart Is Getting Out Of Control...](/references/this-chart-is-getting-out-of-control-dbPEtnBn0-0.md) and drafted its topic.
+* **Creation**: Downloaded transcript [Wall Street Are Dumping This...](/references/wall-street-are-dumping-this-anJvx2SRjhs.md) and drafted its topic.
+
 ## 2026-08-17
 * **Update**: Curated [The First Signs Of REAL WEAKNESS?](/topics/the-first-signs-of-real-weakness-YGB7vMm4mJ4.md) to stable (margin-debt first drop, copper backwardation, Nvidia trimming the OpenAI Ohio guarantee) and cross-linked it with three reciprocal edges.
 * **Update**: Channel sync of FX Evolution - Trading Academy (since 2026-08-01): 1 ingested, 13 already present, 0 failed.
@@ -166,3 +182,14 @@
 * **Creation**: Downloaded transcript [Wall Streets Biggest Test…](/references/wall-streets-biggest-test-TGOXR7fiEQo.md) and drafted its topic.
 * **Creation**: Downloaded transcript [Wall Street Insiders Are Selling?](/references/wall-street-insiders-are-selling-neFIvq7Wwb0.md) and drafted its topic.
 * **Initialization**: Established the fx-evolution bundle.
+* **Curation**: Curated all 3 new drafts to `stable` (Did The US TREASURY Just FREAK OUT..., This Chart Is Getting Out Of Control..., Wall Street Are Dumping This...) — synthesized Overview / Key signals / Outlook with per-claim footnotes.
+* **Linking**: Linking pass added 7 related-topic edges per new topic, symmetrized onto both endpoints — including cross-bundle edges to `limitless/nvidia-just-created-the-next-recession`, `david-carbutt/anthropics-making-the-biggest-bet-in-us-history`, and the `theses` bundle (leverage-flush-mechanics, what-to-watch-in-the-bond-market, the-great-rotation-2026).
+
+## 2026-08-21
+* **Update**: Channel sync of FX Evolution - Trading Academy (since 2026-08-13): 1 ingested, 6 already present, 0 failed.
+* **Curation**: Curated `the-worlds-biggest-debt-markets-are-worried-8Y3DaF2A2F0` to `stable` — Bessent's $2B-to-$4B buyback in his own words plus the "we've got a lot of tools" follow-up, the 10-year back near 4.75%, treasuries rejected from resistance at 83 (sub-80 still unbroken), and the alt-asset bid that followed.
+* **Linking**: 6 related-topic edges applied symmetrically, extending the fx-evolution bond-market chain (08-18 -> 08-19 -> 08-20 -> 08-21) and anchoring to `theses/what-to-watch-in-the-bond-market`.
+
+## 2026-08-23
+* **Update**: Curated `wall-street-is-doing-something-strange-again-_mf5zl6ATCw` to `stable` — government bonds competing with AI corporate debt for yield, Bessent's $2B-to-$4B buyback reversing by Friday, financials/regional banks losing momentum, and Bitcoin's 24% weekly thrust into the 77-78K volume node ahead of Nvidia earnings and Jackson Hole.
+

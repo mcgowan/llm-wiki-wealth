@@ -58,3 +58,5 @@ Carbutt's own verdict is that nobody honestly knows whether Anthropic is worth $
 - [No One Sees What Elon and SpaceX Are Building](/topics/no-one-sees-what-elon-and-spacex-are-building-KtPpmJD4Xb4.md) — shared-mechanism — Anthropic's Colossus lease as the compute constraint in its filing
 - [The AI IPO Wave](../../theses/topics/ai-ipo-wave-2026.md) — same-series — Anthropic's confidential filing inside the 2026 AI IPO wave
 - [NVIDIA CEO: This Changes EVERYTHING](/topics/nvidia-ceo-this-changes-everything-_-7ZE95Mr74.md) — continuation — the AI-lab IPO filings wave OpenAI's S-1 opened
+- [Wall Street Are Dumping This...](../../fx-evolution/topics/wall-street-are-dumping-this-anJvx2SRjhs.md) — follow-up — the $47B May run rate and confidential filing reconstructed there update to a reported ~$65B July run rate and an October-onwards IPO window
+- [If You're an Nvidia Shareholder… Get Ready](/topics/if-you-re-an-nvidia-shareholder-get-ready-un-zPxCpLDk.md) — shared-mechanism, AI infrastructure financing at national scale

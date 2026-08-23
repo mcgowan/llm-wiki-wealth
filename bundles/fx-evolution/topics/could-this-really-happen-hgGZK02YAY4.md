@@ -61,3 +61,4 @@ The channel expects a volatile stretch ahead — a midterm election year plus To
 - [This Has Only Happened 4 Times….](/topics/this-has-only-happened-4-times-DfUkHAOqUb8.md) — outcome — Berkshire's record cash finally deploys, $23.5B under Abel
 - [Warren Buffett Just Said This About Markets…](/topics/warren-buffett-just-said-this-about-markets-QpEaOlfae_w.md) — outcome — gambling-mood caution flips to $23.5B Berkshire buying under Abel
 - [Markets Only Do This A Few Times A Year…](/topics/markets-only-do-this-a-few-times-a-year-NASEyRBQzbw.md) — follow-up — the Burry-Buffett-Lee three-way split collides again in August
+- [Leopold's Final Portfolio Just Went Public](../../limitless/topics/leopold-s-final-portfolio-just-went-public-j1DyAWxcC60.md) — corroboration — FX Evolution flagged Berkshire's surprise $23.5B buying quarter under Greg Abel; this 13F itemises it, with a $17B Alphabet add as the single biggest position of the quarter

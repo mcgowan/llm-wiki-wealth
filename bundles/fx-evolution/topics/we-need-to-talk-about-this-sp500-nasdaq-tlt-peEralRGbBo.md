@@ -54,3 +54,5 @@ CPI (Wednesday) and PPI (Thursday) are the week's catalysts: with the bond marke
 - [The World's Biggest Hedge Is Moving Again...](/topics/the-world-s-biggest-hedge-is-moving-again-E9ArWCN7cjk.md) — agreement — same late-cycle rotation into gold, argued from Treasury/SPR lows here and central-bank flows there
 - [Wall Street Has A New Number 1...](/topics/wall-street-has-a-new-number-1-FAnx5YCsm0s.md) — same-series continuation — next day the pivotal-CPI-week setup produces the record USO dark-pool print ahead of the number
 - [The Debt-Fueled Bull (mid-2026)](../../theses/topics/debt-fueled-bull-mid-2026.md) — synthesized into — this episode feeds the cross-bundle mid-2026 thesis summary
+- [Did The US TREASURY Just FREAK OUT...](/topics/did-the-us-treasury-just-freak-out-FFLpGBT2J8U.md) — outcome — the 4,550-4,700 gold objective set there off the 4200 break is reached as gold closes ~4.5% higher into its 4,530 volume node on the buyback headline
+- [Gold Stocks Below the Ratio, With Runway](../../theses/topics/gold-stocks-below-the-ratio.md) — synthesized into — this episode's miner free-cash-flow read and South Korea/China gold demand feed that thesis

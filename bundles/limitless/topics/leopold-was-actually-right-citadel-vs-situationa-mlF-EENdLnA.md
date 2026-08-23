@@ -65,3 +65,4 @@ The hosts' verdict is in the title: Leopold was actually right — the day his b
 - [The World's Best AI Investor Just Got Wiped Out](/topics/the-world-s-best-ai-investor-just-got-wiped-out-XdEXZ5CY9f4.md) — outcome — rumors confirmed: fund liquidated to Citadel at steep discount
 - [Leverage Flush Mechanics](../../theses/topics/leverage-flush-mechanics.md) — shared-mechanism — leverage killing a correct thesis via forced liquidation
 - [The Capex Waterfall](../../theses/topics/capex-waterfall-2026.md) — synthesis — this episode is a source for the thesis
+- [Leopold's Final Portfolio Just Went Public](/topics/leopold-s-final-portfolio-just-went-public-j1DyAWxcC60.md) — direct sequel — this 13F is the itemised contents of the very book Citadel bought in one July 30 block at 40-80 cents on the dollar; the filing shows it was 28.5% SanDisk and 28% Micron, and the hosts now say Citadel is up ~2.5x on that purchase
