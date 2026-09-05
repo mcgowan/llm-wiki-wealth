@@ -17,6 +17,11 @@
   split hardware verdict (SMH/SPY flip confirmed vs Nvidia's ex-China
   blowout). New looks: AVGO, XSW/CRM, stripe, unitree; Burry's book noted as
   gone dark (personal puts, no 13F visibility). Board still not rescored.
+* **Board rescore**: Re-ran the scored board against the full 1,741-record
+  ledger (all ten passes). Alphabet took #5 from pre-IPO SpaceX; CRM, GLD,
+  SPY, BRK.B, and TLT entered the top 40 (TLT on the August Treasury arc
+  alone, 11/13 bearish); QQQ and SMH now read as the channels' short book;
+  ASML, BMNR, PANW, XLE, and cerebras slipped just below the cut.
 
 ## 2026-08-17
 * **Initialization**: Established the research bundle.

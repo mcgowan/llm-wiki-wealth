@@ -54,9 +54,10 @@ securities**. A ninth pass (`slice: 8`, 2026-08-19) added the eight episodes
 published 2026-08-17 through 08-20; a tenth pass (`slice: 10`, 2026-09-05)
 added the 26 episodes published 2026-08-16 through 09-04 across all three
 channels, bringing the ledger to **1,741 records across 234 distinct
-securities and 430 episodes**. The board below still reflects the original
-eight passes and has not been rescored; later passes' material changes are
-summarized under "Since the last scoring pass". The full ledger is preserved in
+securities and 430 episodes**. The board below was **rescored on 2026-09-05
+against the full ledger** (all ten passes); the dated sections under "Since
+the last scoring pass" summarize what each later pass changed and are kept as
+the judgment trail. The full ledger is preserved in
 [references/raw/security-claims-2026.jsonl](../references/raw/security-claims-2026.jsonl)[^claims-ledger]
 so dossiers can pull their evidence without re-mining.
 
@@ -74,48 +75,60 @@ to Nvidia), and **Cerebras** as `cerebras`/`CBRS` around its May listing.
 
 | # | Ticker | Name | Venue | Mentions | Channels | Bull | Bear | Mixed | Window |
 |--:|--------|------|-------|---------:|---------:|-----:|-----:|------:|--------|
-| 1 | NVDA | Nvidia | public | 151 | 3 | 64 | 23 | 35 | 01-02 – 08-13 |
-| 2 | TSLA | Tesla | public | 100 | 3 | 56 | 14 | 11 | 01-02 – 07-24 |
-| 3 | anthropic | Anthropic | pre-ipo | 77 | 3 | 49 | 3 | 18 | 01-02 – 08-04 |
-| 4 | openai | OpenAI | pre-ipo | 64 | 3 | 17 | 12 | 22 | 01-02 – 07-23 |
-| 5 | spacex | SpaceX (pre-IPO) | pre-ipo | 52 | 3 | 36 | 3 | 9 | 01-02 – 06-18 |
-| 6 | GOOGL | Alphabet | public | 50 | 3 | 31 | 9 | 6 | 01-05 – 08-13 |
-| 7 | MU | Micron | public | 49 | 3 | 23 | 10 | 14 | 01-06 – 08-08 |
-| 8 | META | Meta Platforms | public | 41 | 3 | 8 | 15 | 11 | 01-02 – 08-12 |
-| 9 | SNDK | SanDisk | public | 39 | 3 | 9 | 17 | 11 | 02-17 – 07-30 |
-| 10 | AAPL | Apple | public | 35 | 3 | 17 | 5 | 6 | 01-02 – 07-28 |
-| 11 | MSFT | Microsoft | public | 35 | 3 | 17 | 11 | 4 | 01-02 – 08-13 |
-| 12 | SPCX | SpaceX (listed) | public | 31 | 3 | 10 | 11 | 6 | 06-18 – 08-14 |
-| 13 | ORCL | Oracle | public | 24 | 3 | 1 | 21 | 1 | 01-02 – 07-28 |
-| 14 | SKYN | SK Hynix | public | 24 | 3 | 16 | 3 | 2 | 01-06 – 08-08 |
-| 15 | PLTR | Palantir | public | 35 | 2 | 23 | 6 | 5 | 01-17 – 08-12 |
-| 16 | AMZN | Amazon | public | 23 | 3 | 8 | 8 | 1 | 01-02 – 08-13 |
-| 17 | AMD | AMD | public | 21 | 3 | 10 | 6 | 4 | 01-14 – 08-08 |
-| 18 | TSM | TSMC | public | 19 | 3 | 6 | 1 | 5 | 01-05 – 07-18 |
-| 19 | INTC | Intel | public | 15 | 3 | 8 | 4 | 2 | 01-18 – 08-14 |
-| 20 | SSNLF | Samsung Electronics | public | 15 | 3 | 10 | 3 | 2 | 01-02 – 07-31 |
-| 21 | IGV | iShares Expanded Tech-Software ETF | etf | 21 | 2 | 14 | 1 | 5 | 02-03 – 06-02 |
-| 22 | xai | xAI (merged into SpaceX in Feb) | pre-ipo | 21 | 2 | 10 | 0 | 7 | 01-02 – 06-11 |
-| 23 | CRWV | CoreWeave | public | 12 | 3 | 9 | 2 | 1 | 02-17 – 08-14 |
-| 24 | IBIT | iShares Bitcoin Trust | etf | 30 | 1 | 11 | 7 | 5 | 01-02 – 06-23 |
-| 25 | AVGO | Broadcom | public | 9 | 3 | 5 | 3 | 1 | 01-22 – 07-07 |
-| 26 | QQQ | Invesco QQQ | etf | 12 | 2 | 0 | 6 | 3 | 02-24 – 07-08 |
-| 27 | MSTR | Strategy (MicroStrategy) | public | 11 | 2 | 1 | 7 | 2 | 02-02 – 07-08 |
-| 28 | JPM | JPMorgan | public | 10 | 2 | 3 | 5 | 1 | 02-07 – 07-16 |
-| 29 | CRWD | CrowdStrike | public | 9 | 2 | 7 | 2 | 0 | 01-17 – 08-11 |
-| 30 | NBIS | Nebius | public | 6 | 3 | 3 | 1 | 1 | 02-17 – 08-14 |
-| 31 | SMH | VanEck Semiconductor ETF | etf | 8 | 2 | 2 | 1 | 4 | 04-08 – 07-27 |
-| 32 | QCOM | Qualcomm | public | 5 | 3 | 2 | 1 | 0 | 03-11 – 06-30 |
-| 33 | DRAM | Roundhill Memory ETF | etf | 7 | 2 | 2 | 3 | 1 | 05-05 – 06-08 |
-| 34 | MRVL | Marvell | public | 7 | 2 | 3 | 1 | 2 | 06-02 – 07-16 |
-| 35 | ASML | ASML | public | 5 | 2 | 2 | 2 | 0 | 02-04 – 06-17 |
-| 36 | BMNR | BitMine Immersion | public | 5 | 2 | 3 | 1 | 1 | 01-21 – 07-09 |
-| 37 | PANW | Palo Alto Networks | public | 5 | 2 | 4 | 1 | 0 | 02-12 – 08-11 |
-| 38 | UBER | Uber | public | 5 | 2 | 0 | 2 | 2 | 01-13 – 04-14 |
-| 39 | XLE | Energy Select Sector SPDR | etf | 10 | 1 | 3 | 1 | 1 | 03-30 – 07-13 |
-| 40 | cerebras | Cerebras (listed May, ~$60B) | pre-ipo | 5 | 2 | 4 | 0 | 1 | 01-12 – 07-15 |
+| 1 | NVDA | Nvidia | public | 174 | 3 | 72 | 24 | 41 | 01-02 – 09-04 |
+| 2 | TSLA | Tesla | public | 109 | 3 | 58 | 15 | 14 | 01-02 – 09-04 |
+| 3 | anthropic | Anthropic | pre-ipo | 97 | 3 | 55 | 4 | 23 | 01-02 – 09-04 |
+| 4 | openai | OpenAI | pre-ipo | 75 | 3 | 17 | 13 | 29 | 01-02 – 09-04 |
+| 5 | GOOGL | Alphabet | public | 62 | 3 | 36 | 11 | 8 | 01-05 – 09-04 |
+| 6 | MU | Micron | public | 53 | 3 | 27 | 10 | 14 | 01-06 – 08-28 |
+| 7 | spacex | SpaceX (pre-IPO) | pre-ipo | 53 | 3 | 36 | 3 | 9 | 01-02 – 08-16 |
+| 8 | META | Meta Platforms | public | 46 | 3 | 9 | 16 | 12 | 01-02 – 09-04 |
+| 9 | SNDK | SanDisk | public | 42 | 3 | 11 | 18 | 11 | 02-17 – 08-19 |
+| 10 | AAPL | Apple | public | 40 | 3 | 17 | 6 | 7 | 01-02 – 09-04 |
+| 11 | MSFT | Microsoft | public | 40 | 3 | 18 | 13 | 4 | 01-02 – 08-25 |
+| 12 | SPCX | SpaceX (listed) | public | 39 | 3 | 17 | 11 | 6 | 06-18 – 08-25 |
+| 13 | AMZN | Amazon | public | 26 | 3 | 10 | 8 | 1 | 01-02 – 08-28 |
+| 14 | SKYN | SK Hynix | public | 26 | 3 | 18 | 3 | 2 | 01-06 – 08-25 |
+| 15 | ORCL | Oracle | public | 25 | 3 | 1 | 22 | 1 | 01-02 – 08-25 |
+| 16 | PLTR | Palantir | public | 37 | 2 | 24 | 7 | 5 | 01-17 – 08-27 |
+| 17 | AMD | AMD | public | 24 | 3 | 11 | 7 | 4 | 01-14 – 09-01 |
+| 18 | TSM | TSMC | public | 20 | 3 | 7 | 1 | 5 | 01-05 – 08-18 |
+| 19 | INTC | Intel | public | 17 | 3 | 9 | 4 | 2 | 01-18 – 08-19 |
+| 20 | xai | xAI (merged into SpaceX in Feb) | pre-ipo | 24 | 2 | 11 | 0 | 8 | 01-02 – 08-20 |
+| 21 | SSNLF | Samsung Electronics | public | 16 | 3 | 11 | 3 | 2 | 01-02 – 08-25 |
+| 22 | IGV | iShares Expanded Tech-Software ETF | etf | 23 | 2 | 14 | 3 | 5 | 02-03 – 08-19 |
+| 23 | IBIT | iShares Bitcoin Trust | etf | 45 | 1 | 16 | 7 | 12 | 01-02 – 09-04 |
+| 24 | QQQ | Invesco QQQ | etf | 22 | 2 | 0 | 8 | 8 | 02-24 – 09-03 |
+| 25 | CRWV | CoreWeave | public | 13 | 3 | 10 | 2 | 1 | 02-17 – 08-18 |
+| 26 | SMH | VanEck Semiconductor ETF | etf | 19 | 2 | 2 | 11 | 5 | 04-08 – 09-03 |
+| 27 | AVGO | Broadcom | public | 11 | 3 | 5 | 4 | 1 | 01-22 – 09-03 |
+| 28 | CRM | Salesforce | public | 12 | 2 | 7 | 2 | 3 | 01-29 – 08-30 |
+| 29 | MRVL | Marvell | public | 8 | 3 | 4 | 1 | 2 | 06-02 – 09-03 |
+| 30 | NBIS | Nebius | public | 8 | 3 | 4 | 2 | 1 | 02-17 – 08-19 |
+| 31 | MSTR | Strategy (MicroStrategy) | public | 11 | 2 | 1 | 7 | 2 | 02-02 – 07-08 |
+| 32 | JPM | JPMorgan | public | 10 | 2 | 3 | 5 | 1 | 02-07 – 07-16 |
+| 33 | CRWD | CrowdStrike | public | 9 | 2 | 7 | 2 | 0 | 01-17 – 08-11 |
+| 34 | UBER | Uber | public | 6 | 3 | 0 | 2 | 2 | 01-13 – 09-03 |
+| 35 | GLD | SPDR Gold Shares | etf | 17 | 1 | 10 | 3 | 3 | 02-02 – 09-04 |
+| 36 | SPY | SPDR S&P 500 ETF | etf | 16 | 1 | 1 | 7 | 4 | 06-09 – 09-04 |
+| 37 | BRK.B | Berkshire Hathaway | public | 8 | 2 | 1 | 0 | 3 | 04-14 – 08-18 |
+| 38 | QCOM | Qualcomm | public | 5 | 3 | 2 | 1 | 0 | 03-11 – 06-30 |
+| 39 | DRAM | Roundhill Memory ETF | etf | 7 | 2 | 2 | 3 | 1 | 05-05 – 06-08 |
+| 40 | TLT | iShares 20+ Year Treasury Bond ETF | etf | 13 | 1 | 0 | 11 | 2 | 08-16 – 09-02 |
 
-156 further names sit below the cut in the ledger, most with 1–3 mentions.
+193 further names sit below the cut in the ledger, most with 1–3 mentions —
+just below it: XLE, XLF, NFLX, cerebras/CBRS, ASML, BMNR, and PANW.
+
+**What the 2026-09-05 rescore moved.** Alphabet overtook pre-IPO SpaceX for
+the #5 slot (62 mentions, the most-added name of 13F season). Five names
+entered the board, all of them macro tells rather than stock picks: **CRM**
+(the software-rotation winner, +22.5% on the Claude integration), **GLD**,
+**SPY**, **BRK.B**, and **TLT** — the Treasury ETF arriving at #40 on three
+weeks of coverage alone, 11 of 13 mentions bearish, pure product of the
+August intervention arc. The hedging tone is visible in the index rows: QQQ
+(0 bull / 8 bear) and SMH (2 bull / 11 bear) read as the channels' short
+book. ASML, BMNR, PANW, XLE, and cerebras slipped just below the cut;
+nothing else left the board.[^claims-ledger]
 
 ## Tier 1 — the names all three channels argue about
 
