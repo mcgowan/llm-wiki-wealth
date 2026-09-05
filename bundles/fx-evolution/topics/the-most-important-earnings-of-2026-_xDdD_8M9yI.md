@@ -59,3 +59,4 @@ Everything hangs on how Wall Street interprets Nvidia's forward guidance after t
 - [Have Wall Street Just Activated The Trap?](/topics/have-wall-street-just-activated-the-trap-7qYkoWYg4CM.md) — shared-mechanism — pre-Nvidia-earnings gamma walls and dark-pool positioning, May edition
 - [We’ve Seen This Before…](/topics/weve-seen-this-before-Dvcsbz04B8Y.md) — continuation — the Nvidia make-or-break catalyst reaches its earnings-eve setup
 - [The Worlds Biggest Debt Markets Are Breaking…](/topics/the-worlds-biggest-debt-markets-are-breaking-H1oEUsYpzvU.md) — outcome — the flagged financials breakdown becomes the worst major sector
+- [This Doesn't Happen Often...](/topics/this-doesn-t-happen-often-q8pyyW-yteg.md) — shared-mechanism — the same pre-Nvidia-earnings-week setup recurs six months later ahead of the August print

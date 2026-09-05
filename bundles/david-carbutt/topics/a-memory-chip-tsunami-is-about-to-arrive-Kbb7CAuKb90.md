@@ -59,3 +59,4 @@ Carbutt's conclusion is that memory has been transformed from a background commo
 - [Chamath and Dan Ives Drop a Massive Warning](/topics/chamath-and-dan-ives-drop-a-massive-warning-z8a4RCvBH3U.md) — continuation — memory named a derivative beneficiary, then argued as strategic infrastructure
 - [A Once in a Lifetime Opportunity is Coming](/topics/a-once-in-a-lifetime-opportunity-is-coming-5e6BVYXX1Lw.md) — outcome — Morgan Stanley quantifies memory at 26% of the Vera Rubin rack
 - [Elon Musk Just Make Bonkers Announcement](/topics/elon-musk-just-make-bonkers-announcement-0HqRv0GUtM4.md) — shared-mechanism — Terafab as a driver of the memory-supply squeeze
+- [A Once in a Lifetime Opportunity is Coming](/topics/a-once-in-a-lifetime-opportunity-is-coming-_0XAJUI33VQ.md) — same-series continuation — the memory-bottleneck thesis restated, paired with a compute-landlord leverage argument

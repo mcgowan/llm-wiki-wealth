@@ -59,3 +59,4 @@ The hosts' summary claim: world models are the missing bridge from digital AI to
 - [Google's Next Big Thing Is Finally Here](/topics/google-s-next-big-thing-is-finally-here-RuEAGOuvc1c.md) — same-series continuation — Genie 3 world models evolve into Gemini Omni
 - [Predicting the Future of AI: 2026 Is Going To Be Wild.](/topics/predicting-the-future-of-ai-2026-is-going-to-be-CqDxUUGuGUo.md) — outcome — January's world-models prediction lands with Genie 3
 - [NVIDIA Announces the End of OpenClaw (NemoClaw)](/topics/nvidia-announces-the-end-of-openclaw-nemoclaw-fL2lMpLjxWA.md) — shared-mechanism — world-model race widens as LeCun launches dedicated lab
+- [This Begins a New Era of AI](/topics/this-begins-a-new-era-of-ai--PnYM22xMRY.md) — shared theme — World Labs' single-photo-to-navigable-3D-world approach joins the world-model race

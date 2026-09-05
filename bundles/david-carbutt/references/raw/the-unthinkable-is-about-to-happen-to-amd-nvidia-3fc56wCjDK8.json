@@ -1,0 +1,2667 @@
+[
+ {
+  "start": 0.0,
+  "duration": 6.24,
+  "text": "So, something unthinkable is about to"
+ },
+ {
+  "start": 2.96,
+  "duration": 5.68,
+  "text": "happen to Nvidia and AMD. The thing"
+ },
+ {
+  "start": 6.24,
+  "duration": 5.12,
+  "text": "everybody thought would destroy them is"
+ },
+ {
+  "start": 8.64,
+  "duration": 4.56,
+  "text": "about to make them bigger. Free Chinese"
+ },
+ {
+  "start": 11.36,
+  "duration": 4.52,
+  "text": "models are now catching the best paid"
+ },
+ {
+  "start": 13.2,
+  "duration": 4.72,
+  "text": "ones in under 5 months. And the last"
+ },
+ {
+  "start": 15.88,
+  "duration": 4.96,
+  "text": "time the market believed something like"
+ },
+ {
+  "start": 17.92,
+  "duration": 3.76,
+  "text": "that, it took $589"
+ },
+ {
+  "start": 20.84,
+  "duration": 4.0,
+  "text": "billion"
+ },
+ {
+  "start": 21.68,
+  "duration": 6.08,
+  "text": "off of Nvidia's market cap in a single"
+ },
+ {
+  "start": 24.84,
+  "duration": 5.0,
+  "text": "day. And 18 months on, a company you've"
+ },
+ {
+  "start": 27.76,
+  "duration": 5.44,
+  "text": "never heard of is running double"
+ },
+ {
+  "start": 29.84,
+  "duration": 6.0,
+  "text": "OpenAI's whole API volume. So, back in"
+ },
+ {
+  "start": 33.2,
+  "duration": 5.36,
+  "text": "January last year, a Chinese lab put out"
+ },
+ {
+  "start": 35.84,
+  "duration": 4.4,
+  "text": "a free model called DeepSeek-1, and the"
+ },
+ {
+  "start": 38.56,
+  "duration": 5.08,
+  "text": "American stock market had something"
+ },
+ {
+  "start": 40.24,
+  "duration": 7.16,
+  "text": "close to a panic attack. On the 27th of"
+ },
+ {
+  "start": 43.64,
+  "duration": 7.56,
+  "text": "January, Nvidia fell 17% in a single"
+ },
+ {
+  "start": 47.4,
+  "duration": 6.52,
+  "text": "session, and that's $589 billion is the"
+ },
+ {
+  "start": 51.2,
+  "duration": 5.36,
+  "text": "biggest one-day loss any company has"
+ },
+ {
+  "start": 53.92,
+  "duration": 5.44,
+  "text": "ever recorded. In fact, it's more than"
+ },
+ {
+  "start": 56.56,
+  "duration": 4.84,
+  "text": "double the old record, which Nvidia set"
+ },
+ {
+  "start": 59.36,
+  "duration": 4.2,
+  "text": "just 4 months earlier. The thinking"
+ },
+ {
+  "start": 61.4,
+  "duration": 4.52,
+  "text": "behind it was simple. If a free model"
+ },
+ {
+  "start": 63.56,
+  "duration": 4.56,
+  "text": "could match the expensive ones, then all"
+ },
+ {
+  "start": 65.92,
+  "duration": 3.88,
+  "text": "that chip spending was wasted, and the"
+ },
+ {
+  "start": 68.12,
+  "duration": 3.36,
+  "text": "companies selling those chips were in"
+ },
+ {
+  "start": 69.8,
+  "duration": 4.16,
+  "text": "trouble. And it wasn't only Nvidia"
+ },
+ {
+  "start": 71.48,
+  "duration": 5.4,
+  "text": "getting hit, the whole chip index had"
+ },
+ {
+  "start": 73.96,
+  "duration": 4.92,
+  "text": "its worst day since March 2020. They"
+ },
+ {
+  "start": 76.88,
+  "duration": 4.56,
+  "text": "called DeepSeek an excellent AI"
+ },
+ {
+  "start": 78.88,
+  "duration": 5.08,
+  "text": "advancement, then they also added one"
+ },
+ {
+  "start": 81.44,
+  "duration": 5.48,
+  "text": "important caveat, inference requires"
+ },
+ {
+  "start": 83.96,
+  "duration": 4.68,
+  "text": "significant numbers of Nvidia GPUs and"
+ },
+ {
+  "start": 86.92,
+  "duration": 4.04,
+  "text": "high-performance networking. So,"
+ },
+ {
+  "start": 88.64,
+  "duration": 3.96,
+  "text": "inference just means the model actually"
+ },
+ {
+  "start": 90.96,
+  "duration": 3.16,
+  "text": "running and answering your questions."
+ },
+ {
+  "start": 92.6,
+  "duration": 4.64,
+  "text": "So, Nvidia was saying the people"
+ },
+ {
+  "start": 94.12,
+  "duration": 5.44,
+  "text": "panicking had it backwards. Since then,"
+ },
+ {
+  "start": 97.24,
+  "duration": 4.56,
+  "text": "the models did get cheaper, they did"
+ },
+ {
+  "start": 99.56,
+  "duration": 4.92,
+  "text": "catch up, and demand for the hardware"
+ },
+ {
+  "start": 101.8,
+  "duration": 4.8,
+  "text": "went up instead of down. So, if the free"
+ },
+ {
+  "start": 104.48,
+  "duration": 5.0,
+  "text": "models really are catching up, why would"
+ },
+ {
+  "start": 106.6,
+  "duration": 5.28,
+  "text": "anyone bet harder on the chips? Well,"
+ },
+ {
+  "start": 109.48,
+  "duration": 4.84,
+  "text": "semi-analyses have gone and measured"
+ },
+ {
+  "start": 111.88,
+  "duration": 4.64,
+  "text": "that properly. Most comparisons use the"
+ },
+ {
+  "start": 114.32,
+  "duration": 4.04,
+  "text": "scores the labs published themselves,"
+ },
+ {
+  "start": 116.52,
+  "duration": 3.84,
+  "text": "which would be a bit like writing your"
+ },
+ {
+  "start": 118.36,
+  "duration": 4.32,
+  "text": "own school report. I wish I could have"
+ },
+ {
+  "start": 120.36,
+  "duration": 4.32,
+  "text": "done that back in the day. SemiAnalysis"
+ },
+ {
+  "start": 122.68,
+  "duration": 4.04,
+  "text": "ran the test themselves, so their"
+ },
+ {
+  "start": 124.68,
+  "duration": 3.999,
+  "text": "numbers are worth a lot more as far as"
+ },
+ {
+  "start": 126.72,
+  "duration": 4.24,
+  "text": "I'm concerned. They tested the open"
+ },
+ {
+  "start": 128.679,
+  "duration": 4.041,
+  "text": "models against the closed ones across a"
+ },
+ {
+  "start": 130.96,
+  "duration": 4.2,
+  "text": "few different generations. And what they"
+ },
+ {
+  "start": 132.72,
+  "duration": 4.48,
+  "text": "were measuring was open source on"
+ },
+ {
+  "start": 135.16,
+  "duration": 4.04,
+  "text": "catch-up. So, how long does a free model"
+ },
+ {
+  "start": 137.2,
+  "duration": 5.4,
+  "text": "take to catch the best ones? In the"
+ },
+ {
+  "start": 139.2,
+  "duration": 5.88,
+  "text": "scaling generation, Llama 2 70B took"
+ },
+ {
+  "start": 142.6,
+  "duration": 5.8,
+  "text": "roughly 14 months to catch GPT-3.5"
+ },
+ {
+  "start": 145.08,
+  "duration": 5.72,
+  "text": "Turbo, and it started from a very long"
+ },
+ {
+  "start": 148.4,
+  "duration": 4.52,
+  "text": "way behind. In the reasoning generation,"
+ },
+ {
+  "start": 150.8,
+  "duration": 5.08,
+  "text": "that starting gap was much smaller."
+ },
+ {
+  "start": 152.92,
+  "duration": 4.8,
+  "text": "DeepSeek R1 closed that gap in 8 and 1/2"
+ },
+ {
+  "start": 155.88,
+  "duration": 4.2,
+  "text": "months. Then, things were really"
+ },
+ {
+  "start": 157.72,
+  "duration": 4.4,
+  "text": "speeding up. You get to the agentic"
+ },
+ {
+  "start": 160.08,
+  "duration": 3.92,
+  "text": "generation, and agentic just means the"
+ },
+ {
+  "start": 162.12,
+  "duration": 6.36,
+  "text": "model goes off and does a sequence of"
+ },
+ {
+  "start": 164.0,
+  "duration": 7.8,
+  "text": "jobs itself. Kimmy K2.6 passed Opus 4.5"
+ },
+ {
+  "start": 168.48,
+  "duration": 5.96,
+  "text": "in 4 and 1/2 months. So, the gap was 14"
+ },
+ {
+  "start": 171.8,
+  "duration": 5.159,
+  "text": "months, then 8 and 1/2, and then under"
+ },
+ {
+  "start": 174.44,
+  "duration": 4.96,
+  "text": "five. The catch-up time is halving with"
+ },
+ {
+  "start": 176.959,
+  "duration": 4.601,
+  "text": "every single era we work through. Now,"
+ },
+ {
+  "start": 179.4,
+  "duration": 4.64,
+  "text": "that was just three data points, but I"
+ },
+ {
+  "start": 181.56,
+  "duration": 3.959,
+  "text": "think the direction is clear enough. And"
+ },
+ {
+  "start": 184.04,
+  "duration": 3.44,
+  "text": "the reason behind it, as far as I'm"
+ },
+ {
+  "start": 185.519,
+  "duration": 3.841,
+  "text": "concerned, is actually dead simple."
+ },
+ {
+  "start": 187.48,
+  "duration": 4.64,
+  "text": "Every new pioneering technique that"
+ },
+ {
+  "start": 189.36,
+  "duration": 4.599,
+  "text": "works gets published, copied, or picked"
+ },
+ {
+  "start": 192.12,
+  "duration": 4.399,
+  "text": "apart. So, the cost of training falls"
+ },
+ {
+  "start": 193.959,
+  "duration": 5.961,
+  "text": "for everyone who comes next, and they're"
+ },
+ {
+  "start": 196.519,
+  "duration": 5.0,
+  "text": "starting from much closer, too. Epoch AI"
+ },
+ {
+  "start": 199.92,
+  "duration": 4.24,
+  "text": "put the average lag between the best"
+ },
+ {
+  "start": 201.519,
+  "duration": 4.681,
+  "text": "open models and the state of the art at"
+ },
+ {
+  "start": 204.16,
+  "duration": 3.799,
+  "text": "around 3 months. Now, there's a really"
+ },
+ {
+  "start": 206.2,
+  "duration": 4.0,
+  "text": "important point to be made, and"
+ },
+ {
+  "start": 207.959,
+  "duration": 4.0,
+  "text": "SemiAnalysis makes this point clearly."
+ },
+ {
+  "start": 210.2,
+  "duration": 3.759,
+  "text": "Open models have never actually taken"
+ },
+ {
+  "start": 211.959,
+  "duration": 3.801,
+  "text": "the lead. The step changes, they'll come"
+ },
+ {
+  "start": 213.959,
+  "duration": 4.041,
+  "text": "from the closed labs, and so do the"
+ },
+ {
+  "start": 215.76,
+  "duration": 4.16,
+  "text": "first models trained on the new chips."
+ },
+ {
+  "start": 218.0,
+  "duration": 3.959,
+  "text": "And for me, open source is brilliant at"
+ },
+ {
+  "start": 219.92,
+  "duration": 3.68,
+  "text": "closing gaps, but it has never once"
+ },
+ {
+  "start": 221.959,
+  "duration": 3.041,
+  "text": "opened a lead. But, something to"
+ },
+ {
+  "start": 223.6,
+  "duration": 3.639,
+  "text": "remember is what these models are"
+ },
+ {
+  "start": 225.0,
+  "duration": 5.04,
+  "text": "actually being used for. When DeepSeek"
+ },
+ {
+  "start": 227.239,
+  "duration": 4.761,
+  "text": "R1 first arrived, SemiAnalysis were"
+ },
+ {
+  "start": 230.04,
+  "duration": 4.52,
+  "text": "pretty blunt about it. Nobody was using"
+ },
+ {
+  "start": 232.0,
+  "duration": 4.8,
+  "text": "it to do work that actually made money."
+ },
+ {
+  "start": 234.56,
+  "duration": 4.4,
+  "text": "It was a benchmark win that impressed"
+ },
+ {
+  "start": 236.8,
+  "duration": 3.96,
+  "text": "engineers and nerds, but actually"
+ },
+ {
+  "start": 238.96,
+  "duration": 4.28,
+  "text": "changed almost nothing. So, before I"
+ },
+ {
+  "start": 240.76,
+  "duration": 4.4,
+  "text": "show you what changed, subscribing is"
+ },
+ {
+  "start": 243.24,
+  "duration": 3.44,
+  "text": "free and it's the most useful thing you"
+ },
+ {
+  "start": 245.16,
+  "duration": 3.48,
+  "text": "can do for this channel. But, the big"
+ },
+ {
+  "start": 246.68,
+  "duration": 4.6,
+  "text": "thing here is that this has all"
+ },
+ {
+  "start": 248.64,
+  "duration": 7.24,
+  "text": "completely changed and SemiAnalysis"
+ },
+ {
+  "start": 251.28,
+  "duration": 7.12,
+  "text": "reckons GLM 5.3 and Kimiko 3 now do real"
+ },
+ {
+  "start": 255.88,
+  "duration": 4.44,
+  "text": "jobs. So, by that they mean coding and"
+ },
+ {
+  "start": 258.4,
+  "duration": 4.76,
+  "text": "agentive work, the kind of stuff that"
+ },
+ {
+  "start": 260.32,
+  "duration": 4.52,
+  "text": "got Anthropic past 65 billion dollars in"
+ },
+ {
+  "start": 263.16,
+  "duration": 3.48,
+  "text": "annual recurring revenue. That's"
+ },
+ {
+  "start": 264.84,
+  "duration": 4.16,
+  "text": "basically the money which is coming in"
+ },
+ {
+  "start": 266.64,
+  "duration": 4.68,
+  "text": "every year in the form of subscriptions."
+ },
+ {
+  "start": 269.0,
+  "duration": 4.72,
+  "text": "And Moonshot shipped Kimiko 3 back in"
+ },
+ {
+  "start": 271.32,
+  "duration": 4.2,
+  "text": "July and that one's open weight. Open"
+ },
+ {
+  "start": 273.72,
+  "duration": 3.84,
+  "text": "weight just means anyone can download it"
+ },
+ {
+  "start": 275.52,
+  "duration": 3.72,
+  "text": "and run it themselves because that's"
+ },
+ {
+  "start": 277.56,
+  "duration": 3.4,
+  "text": "actually the change that really matters"
+ },
+ {
+  "start": 279.24,
+  "duration": 3.72,
+  "text": "from what I'm seeing because a benchmark"
+ },
+ {
+  "start": 280.96,
+  "duration": 3.959,
+  "text": "score in its own is just interesting to"
+ },
+ {
+  "start": 282.96,
+  "duration": 4.64,
+  "text": "AI nerds. But, a model that can run a"
+ },
+ {
+  "start": 284.919,
+  "duration": 4.321,
+  "text": "full coding job is a substitute for the"
+ },
+ {
+  "start": 287.6,
+  "duration": 3.68,
+  "text": "thing people are currently paying a lot"
+ },
+ {
+  "start": 289.24,
+  "duration": 4.84,
+  "text": "of money for. For example, it could"
+ },
+ {
+  "start": 291.28,
+  "duration": 4.92,
+  "text": "substitute Anthropic and that's exactly"
+ },
+ {
+  "start": 294.08,
+  "duration": 4.32,
+  "text": "what has made the market panic. Now,"
+ },
+ {
+  "start": 296.2,
+  "duration": 3.56,
+  "text": "here though is the mad bit. The reason"
+ },
+ {
+  "start": 298.4,
+  "duration": 3.36,
+  "text": "that panic happened was actually"
+ },
+ {
+  "start": 299.76,
+  "duration": 5.04,
+  "text": "completely backwards and we've had this"
+ },
+ {
+  "start": 301.76,
+  "duration": 5.6,
+  "text": "stuff worked out since 1865,"
+ },
+ {
+  "start": 304.8,
+  "duration": 5.04,
+  "text": "not by a trader, not by a chip company,"
+ },
+ {
+  "start": 307.36,
+  "duration": 4.6,
+  "text": "by a Victorian economist who was staring"
+ },
+ {
+  "start": 309.84,
+  "duration": 5.32,
+  "text": "at coal. And what he saw explains why"
+ },
+ {
+  "start": 311.96,
+  "duration": 4.52,
+  "text": "cheaper AI means more chips, not fewer"
+ },
+ {
+  "start": 315.16,
+  "duration": 4.04,
+  "text": "and there'll be more on that in just a"
+ },
+ {
+  "start": 316.48,
+  "duration": 5.24,
+  "text": "moment. So, right now my life is a bit"
+ },
+ {
+  "start": 319.2,
+  "duration": 4.52,
+  "text": "of a mess in the best way possible. I've"
+ },
+ {
+  "start": 321.72,
+  "duration": 3.68,
+  "text": "just had a baby, I'm planning a wedding,"
+ },
+ {
+  "start": 323.72,
+  "duration": 3.88,
+  "text": "I'm running a business and I've got a"
+ },
+ {
+  "start": 325.4,
+  "duration": 3.76,
+  "text": "bunch of investments in the stock market"
+ },
+ {
+  "start": 327.6,
+  "duration": 4.12,
+  "text": "which I'm keeping an eye on. That's a"
+ },
+ {
+  "start": 329.16,
+  "duration": 4.32,
+  "text": "lot of money moving in a lot of places"
+ },
+ {
+  "start": 331.72,
+  "duration": 3.4,
+  "text": "and Monarch's what keeps it all in one"
+ },
+ {
+  "start": 333.48,
+  "duration": 3.92,
+  "text": "place. Monarch pulls all of your"
+ },
+ {
+  "start": 335.12,
+  "duration": 4.799,
+  "text": "accounts, cards, loans and investments"
+ },
+ {
+  "start": 337.4,
+  "duration": 5.2,
+  "text": "into one clean dashboard. It syncs with"
+ },
+ {
+  "start": 339.919,
+  "duration": 4.321,
+  "text": "over 13,000 institutions, so instead of"
+ },
+ {
+  "start": 342.6,
+  "duration": 3.16,
+  "text": "hopping between five different apps to"
+ },
+ {
+  "start": 344.24,
+  "duration": 3.6,
+  "text": "see where I I"
+ },
+ {
+  "start": 345.76,
+  "duration": 4.72,
+  "text": "it's all in one place. it splits my"
+ },
+ {
+  "start": 347.84,
+  "duration": 4.52,
+  "text": "fixed costs from my flexible spending,"
+ },
+ {
+  "start": 350.48,
+  "duration": 3.76,
+  "text": "and it's powered by AI, so instead of"
+ },
+ {
+  "start": 352.36,
+  "duration": 3.24,
+  "text": "staring at numbers wondering what"
+ },
+ {
+  "start": 354.24,
+  "duration": 3.68,
+  "text": "happened to all my money that month, it"
+ },
+ {
+  "start": 355.6,
+  "duration": 5.12,
+  "text": "explains where it's all gone in plain"
+ },
+ {
+  "start": 357.92,
+  "duration": 5.24,
+  "text": "English, so I can watch, hopefully, my"
+ },
+ {
+  "start": 360.72,
+  "duration": 3.88,
+  "text": "net worth moving in the right direction,"
+ },
+ {
+  "start": 363.16,
+  "duration": 3.48,
+  "text": "and I say hopefully because that all"
+ },
+ {
+  "start": 364.6,
+  "duration": 3.76,
+  "text": "depends on how much my fiance is"
+ },
+ {
+  "start": 366.64,
+  "duration": 4.32,
+  "text": "spending on the wedding without me"
+ },
+ {
+  "start": 368.36,
+  "duration": 4.16,
+  "text": "having to check it 20 times a day. And"
+ },
+ {
+  "start": 370.96,
+  "duration": 3.64,
+  "text": "to make it even better, it's the same"
+ },
+ {
+  "start": 372.52,
+  "duration": 3.0,
+  "text": "simple dashboard on my laptop as it is"
+ },
+ {
+  "start": 374.6,
+  "duration": 2.6,
+  "text": "on my phone,"
+ },
+ {
+  "start": 375.52,
+  "duration": 3.64,
+  "text": "so I can do a proper review at my desk"
+ },
+ {
+  "start": 377.2,
+  "duration": 4.28,
+  "text": "or just glance at it while I'm out and"
+ },
+ {
+  "start": 379.16,
+  "duration": 4.44,
+  "text": "about on my phone. Plus, it's private"
+ },
+ {
+  "start": 381.48,
+  "duration": 4.12,
+  "text": "and ad-free, so they're not going to be"
+ },
+ {
+  "start": 383.6,
+  "duration": 4.56,
+  "text": "selling your data. So, if your money"
+ },
+ {
+  "start": 385.6,
+  "duration": 4.4,
+  "text": "feels all over the place like mine, go"
+ },
+ {
+  "start": 388.16,
+  "duration": 4.16,
+  "text": "and give Monarch a go. Start your free"
+ },
+ {
+  "start": 390.0,
+  "duration": 5.16,
+  "text": "trial and get 50% off your entire first"
+ },
+ {
+  "start": 392.32,
+  "duration": 5.36,
+  "text": "year of Monarch using my promo code on"
+ },
+ {
+  "start": 395.16,
+  "duration": 5.92,
+  "text": "the screen or click the link below."
+ },
+ {
+  "start": 397.68,
+  "duration": 5.48,
+  "text": "Right, so in 1865, William Jevons"
+ },
+ {
+  "start": 401.08,
+  "duration": 4.8,
+  "text": "noticed something odd about coal. Steam"
+ },
+ {
+  "start": 403.16,
+  "duration": 4.8,
+  "text": "engines had got a lot better on fuel, so"
+ },
+ {
+  "start": 405.88,
+  "duration": 4.36,
+  "text": "each engine burned far less coal to do"
+ },
+ {
+  "start": 407.96,
+  "duration": 5.08,
+  "text": "the same work, and everyone expected"
+ },
+ {
+  "start": 410.24,
+  "duration": 5.32,
+  "text": "Britain to burn less coal in total. But,"
+ },
+ {
+  "start": 413.04,
+  "duration": 4.56,
+  "text": "consumption went up, and it went up by a"
+ },
+ {
+  "start": 415.56,
+  "duration": 4.32,
+  "text": "lot because when coal-powered machinery"
+ },
+ {
+  "start": 417.6,
+  "duration": 4.48,
+  "text": "got cheaper to run, it started making"
+ },
+ {
+  "start": 419.88,
+  "duration": 3.72,
+  "text": "sense in places it never had before."
+ },
+ {
+  "start": 422.08,
+  "duration": 3.56,
+  "text": "Factories that could never justify a"
+ },
+ {
+  "start": 423.6,
+  "duration": 4.48,
+  "text": "steam engine suddenly could, so the"
+ },
+ {
+  "start": 425.64,
+  "duration": 4.68,
+  "text": "saving didn't cut the demand for coal at"
+ },
+ {
+  "start": 428.08,
+  "duration": 4.6,
+  "text": "all. It grew the number of things worth"
+ },
+ {
+  "start": 430.32,
+  "duration": 5.16,
+  "text": "doing with coal, and the total burnt"
+ },
+ {
+  "start": 432.68,
+  "duration": 4.56,
+  "text": "coal rose. And Jevons put it plainly,"
+ },
+ {
+  "start": 435.48,
+  "duration": 5.08,
+  "text": "and he was English, so I'll do it in my"
+ },
+ {
+  "start": 437.24,
+  "duration": 5.679,
+  "text": "best English accent. \"It is a wholly and"
+ },
+ {
+  "start": 440.56,
+  "duration": 4.8,
+  "text": "confusion of ideas,\" he wrote, \"to"
+ },
+ {
+  "start": 442.919,
+  "duration": 4.041,
+  "text": "suppose that the economical use of fuel"
+ },
+ {
+  "start": 445.36,
+  "duration": 4.36,
+  "text": "is equivalent to a diminished"
+ },
+ {
+  "start": 446.96,
+  "duration": 4.8,
+  "text": "consumption. The very contrary is the"
+ },
+ {
+  "start": 449.72,
+  "duration": 4.32,
+  "text": "truth.\" So, in plain English, cheaper"
+ },
+ {
+  "start": 451.76,
+  "duration": 4.96,
+  "text": "fuel doesn't mean you burn less of it,"
+ },
+ {
+  "start": 454.04,
+  "duration": 5.16,
+  "text": "it means you burn a whole lot more."
+ },
+ {
+  "start": 456.72,
+  "duration": 4.88,
+  "text": "That's Jevons paradox, and it maps out"
+ },
+ {
+  "start": 459.2,
+  "duration": 4.64,
+  "text": "exactly onto what's happening now with"
+ },
+ {
+  "start": 461.6,
+  "duration": 4.2,
+  "text": "AI. So, open weight models are cheaper"
+ },
+ {
+  "start": 463.84,
+  "duration": 3.72,
+  "text": "to run than the frontier ones, and"
+ },
+ {
+  "start": 465.8,
+  "duration": 4.28,
+  "text": "frontier just means the best paid models"
+ },
+ {
+  "start": 467.56,
+  "duration": 4.4,
+  "text": "money can buy. That's the entire point"
+ },
+ {
+  "start": 470.08,
+  "duration": 3.8,
+  "text": "of them. And when running model gets"
+ },
+ {
+  "start": 471.96,
+  "duration": 3.88,
+  "text": "cheaper, jobs that were impossible"
+ },
+ {
+  "start": 473.88,
+  "duration": 4.52,
+  "text": "suddenly become possible. At frontier"
+ },
+ {
+  "start": 475.84,
+  "duration": 5.0,
+  "text": "prices, you can only justify AI for the"
+ },
+ {
+  "start": 478.4,
+  "duration": 4.96,
+  "text": "expensive stuff. So, that might be legal"
+ },
+ {
+  "start": 480.84,
+  "duration": 4.6,
+  "text": "analysis, financial modeling, complex"
+ },
+ {
+  "start": 483.36,
+  "duration": 4.6,
+  "text": "software engineering. The output is"
+ },
+ {
+  "start": 485.44,
+  "duration": 4.64,
+  "text": "worth enough to cover the cost of that."
+ },
+ {
+  "start": 487.96,
+  "duration": 4.64,
+  "text": "Now, drop that cost by, let's say, 10"
+ },
+ {
+  "start": 490.08,
+  "duration": 4.04,
+  "text": "times, and the math completely changes."
+ },
+ {
+  "start": 492.6,
+  "duration": 3.36,
+  "text": "So, for example, there are four kind of"
+ },
+ {
+  "start": 494.12,
+  "duration": 5.2,
+  "text": "jobs which may not work at frontier"
+ },
+ {
+  "start": 495.96,
+  "duration": 5.08,
+  "text": "prices, but do work at open model ones."
+ },
+ {
+  "start": 499.32,
+  "duration": 3.599,
+  "text": "You can run customer service on"
+ },
+ {
+  "start": 501.04,
+  "duration": 3.48,
+  "text": "low-margin products. You can push"
+ },
+ {
+  "start": 502.919,
+  "duration": 3.601,
+  "text": "routine paperwork through a small"
+ },
+ {
+  "start": 504.52,
+  "duration": 4.28,
+  "text": "business. You can leave an agent running"
+ },
+ {
+  "start": 506.52,
+  "duration": 4.24,
+  "text": "in the background all day instead of now"
+ },
+ {
+  "start": 508.8,
+  "duration": 4.799,
+  "text": "and again. And you can put a model"
+ },
+ {
+  "start": 510.76,
+  "duration": 4.839,
+  "text": "inside a device that can't phone home to"
+ },
+ {
+  "start": 513.599,
+  "duration": 4.241,
+  "text": "a data center. And that last one is the"
+ },
+ {
+  "start": 515.599,
+  "duration": 4.56,
+  "text": "one I'd watch because it puts AI in"
+ },
+ {
+  "start": 517.84,
+  "duration": 3.84,
+  "text": "places wires don't reach. And I love the"
+ },
+ {
+  "start": 520.159,
+  "duration": 3.481,
+  "text": "comparison with what happened to"
+ },
+ {
+  "start": 521.68,
+  "duration": 3.48,
+  "text": "computing. Mainframes were priced so"
+ },
+ {
+  "start": 523.64,
+  "duration": 3.4,
+  "text": "only governments and huge companies"
+ },
+ {
+  "start": 525.16,
+  "duration": 4.2,
+  "text": "could justify one. Then the cost per"
+ },
+ {
+  "start": 527.04,
+  "duration": 5.16,
+  "text": "unit collapsed, and chips ended up in"
+ },
+ {
+  "start": 529.36,
+  "duration": 4.8,
+  "text": "every phone, car, appliance, and watch."
+ },
+ {
+  "start": 532.2,
+  "duration": 4.48,
+  "text": "And the industry got vastly bigger than"
+ },
+ {
+  "start": 534.16,
+  "duration": 4.52,
+  "text": "it was when each unit was expensive. And"
+ },
+ {
+  "start": 536.68,
+  "duration": 4.36,
+  "text": "every one of those newly possible jobs"
+ },
+ {
+  "start": 538.68,
+  "duration": 5.159,
+  "text": "eats compute. So, more apps running more"
+ },
+ {
+  "start": 541.04,
+  "duration": 5.36,
+  "text": "often across more of the economy. That"
+ },
+ {
+  "start": 543.839,
+  "duration": 4.761,
+  "text": "means more total tokens processed, and"
+ },
+ {
+  "start": 546.4,
+  "duration": 4.6,
+  "text": "tokens are just chunks of text a model"
+ },
+ {
+  "start": 548.6,
+  "duration": 4.84,
+  "text": "reads and writes. And more tokens means"
+ },
+ {
+  "start": 551.0,
+  "duration": 4.56,
+  "text": "more chips, more memory, and more data"
+ },
+ {
+  "start": 553.44,
+  "duration": 4.72,
+  "text": "centers. And the token volumes already"
+ },
+ {
+  "start": 555.56,
+  "duration": 4.6,
+  "text": "show it happening. Fireworks is one"
+ },
+ {
+  "start": 558.16,
+  "duration": 4.76,
+  "text": "inference provider among many, and it's"
+ },
+ {
+  "start": 560.16,
+  "duration": 4.96,
+  "text": "now processing over 40 trillion tokens a"
+ },
+ {
+  "start": 562.92,
+  "duration": 5.28,
+  "text": "day. SemiAnalysis says that's roughly"
+ },
+ {
+  "start": 565.12,
+  "duration": 5.68,
+  "text": "twice OpenAI's volume at the end of"
+ },
+ {
+  "start": 568.2,
+  "duration": 4.639,
+  "text": "March. So, one company serving mostly"
+ },
+ {
+  "start": 570.8,
+  "duration": 4.84,
+  "text": "open models is running double the"
+ },
+ {
+  "start": 572.839,
+  "duration": 4.761,
+  "text": "biggest API in the business. Demand"
+ },
+ {
+  "start": 575.64,
+  "duration": 4.28,
+  "text": "didn't get destroyed there. It moves"
+ },
+ {
+  "start": 577.6,
+  "duration": 4.68,
+  "text": "somewhere cheaper and got enormous. And"
+ },
+ {
+  "start": 579.92,
+  "duration": 4.08,
+  "text": "Fireworks is one provider inside a whole"
+ },
+ {
+  "start": 582.28,
+  "duration": 3.88,
+  "text": "ecosystem. Before you count every"
+ },
+ {
+  "start": 584.0,
+  "duration": 4.88,
+  "text": "company running open weights on its"
+ },
+ {
+  "start": 586.16,
+  "duration": 4.84,
+  "text": "hardware, which shows up in nobody's"
+ },
+ {
+  "start": 588.88,
+  "duration": 4.2,
+  "text": "statistic at all. So, that leaves you"
+ },
+ {
+  "start": 591.0,
+  "duration": 3.44,
+  "text": "with a conclusion. Open source exceeding"
+ },
+ {
+  "start": 593.08,
+  "duration": 3.32,
+  "text": "is good for companies selling the"
+ },
+ {
+  "start": 594.44,
+  "duration": 4.36,
+  "text": "hardware because they don't care which"
+ },
+ {
+  "start": 596.4,
+  "duration": 4.48,
+  "text": "model wins, they care how much computing"
+ },
+ {
+  "start": 598.8,
+  "duration": 3.88,
+  "text": "the world does. So, let's look at the"
+ },
+ {
+  "start": 600.88,
+  "duration": 4.04,
+  "text": "company that's already put its own"
+ },
+ {
+  "start": 602.68,
+  "duration": 4.68,
+  "text": "numbers behind that. Now, over on the"
+ },
+ {
+  "start": 604.92,
+  "duration": 4.16,
+  "text": "AMD side, Lisa Su stood up at the"
+ },
+ {
+  "start": 607.36,
+  "duration": 4.08,
+  "text": "company's analyst day and said the"
+ },
+ {
+  "start": 609.08,
+  "duration": 5.12,
+  "text": "market for its data center chips could"
+ },
+ {
+  "start": 611.44,
+  "duration": 5.6,
+  "text": "reach 1 trillion by 2030. But, the part"
+ },
+ {
+  "start": 614.2,
+  "duration": 5.0,
+  "text": "that got me came 7 months earlier. AMD's"
+ },
+ {
+  "start": 617.04,
+  "duration": 5.2,
+  "text": "own estimates for the server processor"
+ },
+ {
+  "start": 619.2,
+  "duration": 5.84,
+  "text": "market assumed 18% growth a year. That"
+ },
+ {
+  "start": 622.24,
+  "duration": 5.56,
+  "text": "assumption is now 35% and the market"
+ },
+ {
+  "start": 625.04,
+  "duration": 6.76,
+  "text": "itself is now over 120 billion dollars"
+ },
+ {
+  "start": 627.8,
+  "duration": 6.68,
+  "text": "by 2030. So, AMD added 60 billion to its"
+ },
+ {
+  "start": 631.8,
+  "duration": 4.84,
+  "text": "own forecast in 7 months. And it did"
+ },
+ {
+  "start": 634.48,
+  "duration": 3.8,
+  "text": "that in the exact stretch where free"
+ },
+ {
+  "start": 636.64,
+  "duration": 3.84,
+  "text": "models were supposedly killing the"
+ },
+ {
+  "start": 638.28,
+  "duration": 5.08,
+  "text": "demand. Now, nobody doubles their own"
+ },
+ {
+  "start": 640.48,
+  "duration": 5.96,
+  "text": "forecast because demand is going quiet."
+ },
+ {
+  "start": 643.36,
+  "duration": 5.96,
+  "text": "And AMD's case rests on taking real"
+ },
+ {
+  "start": 646.44,
+  "duration": 6.36,
+  "text": "share off a company, Nvidia, that owns"
+ },
+ {
+  "start": 649.32,
+  "duration": 5.48,
+  "text": "roughly 80% of this market with 3 to 5"
+ },
+ {
+  "start": 652.8,
+  "duration": 3.8,
+  "text": "years to prove it. And the thinking"
+ },
+ {
+  "start": 654.8,
+  "duration": 4.32,
+  "text": "behind that change is actually worth"
+ },
+ {
+  "start": 656.6,
+  "duration": 4.84,
+  "text": "running through because it's the agentic"
+ },
+ {
+  "start": 659.12,
+  "duration": 4.68,
+  "text": "point again. So, a chatbot answers your"
+ },
+ {
+  "start": 661.44,
+  "duration": 4.08,
+  "text": "question and then it stops. An agent"
+ },
+ {
+  "start": 663.8,
+  "duration": 4.08,
+  "text": "works through a long task over many"
+ },
+ {
+  "start": 665.52,
+  "duration": 4.84,
+  "text": "steps. It can call on tools, checks its"
+ },
+ {
+  "start": 667.88,
+  "duration": 4.92,
+  "text": "own work, and reasons across a big"
+ },
+ {
+  "start": 670.36,
+  "duration": 4.56,
+  "text": "context field. So, to put it simply, one"
+ },
+ {
+  "start": 672.8,
+  "duration": 5.0,
+  "text": "person asking one question might use a"
+ },
+ {
+  "start": 674.92,
+  "duration": 4.96,
+  "text": "few thousand tokens. One agent working"
+ },
+ {
+  "start": 677.8,
+  "duration": 4.4,
+  "text": "through a code base for an afternoon"
+ },
+ {
+  "start": 679.88,
+  "duration": 5.2,
+  "text": "could use millions. And that's where the"
+ },
+ {
+  "start": 682.2,
+  "duration": 6.16,
+  "text": "entire industry is heading. So, AMD's"
+ },
+ {
+  "start": 685.08,
+  "duration": 5.72,
+  "text": "case goes a bit like this. The ratio of"
+ },
+ {
+  "start": 688.36,
+  "duration": 4.8,
+  "text": "processors to accelerators inside a data"
+ },
+ {
+  "start": 690.8,
+  "duration": 4.8,
+  "text": "center is changing. It's moving from"
+ },
+ {
+  "start": 693.16,
+  "duration": 4.36,
+  "text": "roughly 1 to 8 towards something closer"
+ },
+ {
+  "start": 695.6,
+  "duration": 4.36,
+  "text": "to 1 to 1. And that's because a Gen AI"
+ },
+ {
+  "start": 697.52,
+  "duration": 4.52,
+  "text": "work needs far more orchestration, and"
+ },
+ {
+  "start": 699.96,
+  "duration": 4.6,
+  "text": "orchestration is just basically telling"
+ },
+ {
+  "start": 702.04,
+  "duration": 4.8,
+  "text": "what the different AI agents to do. And"
+ },
+ {
+  "start": 704.56,
+  "duration": 4.96,
+  "text": "Jensen Huang got asked this directly, do"
+ },
+ {
+  "start": 706.84,
+  "duration": 4.92,
+  "text": "processors eat into accelerator demand?"
+ },
+ {
+  "start": 709.52,
+  "duration": 4.12,
+  "text": "Well, Jensen said they're additive,"
+ },
+ {
+  "start": 711.76,
+  "duration": 3.6,
+  "text": "which means more agents need more"
+ },
+ {
+  "start": 713.64,
+  "duration": 3.84,
+  "text": "orchestration, which need more"
+ },
+ {
+  "start": 715.36,
+  "duration": 3.72,
+  "text": "processors, and more agents need more"
+ },
+ {
+  "start": 717.48,
+  "duration": 3.8,
+  "text": "inference, which needs more"
+ },
+ {
+  "start": 719.08,
+  "duration": 4.28,
+  "text": "accelerators. So, the two of them"
+ },
+ {
+  "start": 721.28,
+  "duration": 4.0,
+  "text": "basically go up together, and Nvidia"
+ },
+ {
+  "start": 723.36,
+  "duration": 5.0,
+  "text": "says their new rack design opens up a"
+ },
+ {
+  "start": 725.28,
+  "duration": 5.12,
+  "text": "$200 billion processor market they"
+ },
+ {
+  "start": 728.36,
+  "duration": 4.12,
+  "text": "weren't even in before. And they can"
+ },
+ {
+  "start": 730.4,
+  "duration": 5.0,
+  "text": "already see roughly $20 billion"
+ },
+ {
+  "start": 732.48,
+  "duration": 4.48,
+  "text": "worth of revenue from it this year. But"
+ },
+ {
+  "start": 735.4,
+  "duration": 3.84,
+  "text": "one of the thing that really struck me"
+ },
+ {
+  "start": 736.96,
+  "duration": 4.96,
+  "text": "in Nvidia's recent results isn't"
+ },
+ {
+  "start": 739.24,
+  "duration": 4.6,
+  "text": "actually even in them. Revenue grew 106%"
+ },
+ {
+  "start": 741.92,
+  "duration": 4.08,
+  "text": "in a single quarter, and almost none of"
+ },
+ {
+  "start": 743.84,
+  "duration": 4.2,
+  "text": "that came from China. So, the largest"
+ },
+ {
+  "start": 746.0,
+  "duration": 4.36,
+  "text": "single market for computing hardware on"
+ },
+ {
+  "start": 748.04,
+  "duration": 4.88,
+  "text": "the planet is shut to them, and they"
+ },
+ {
+  "start": 750.36,
+  "duration": 5.08,
+  "text": "grew like that anyway. So, demand"
+ },
+ {
+  "start": 752.92,
+  "duration": 5.04,
+  "text": "everywhere else has been able to absorb"
+ },
+ {
+  "start": 755.44,
+  "duration": 4.08,
+  "text": "everything Nvidia can produce. Now, that"
+ },
+ {
+  "start": 757.96,
+  "duration": 4.2,
+  "text": "is interesting because it means losing"
+ },
+ {
+  "start": 759.52,
+  "duration": 4.96,
+  "text": "China hasn't impacted the amount of"
+ },
+ {
+  "start": 762.16,
+  "duration": 4.6,
+  "text": "chips Nvidia has been able to sell, but"
+ },
+ {
+  "start": 764.48,
+  "duration": 3.76,
+  "text": "it is a lost opportunity to grow because"
+ },
+ {
+  "start": 766.76,
+  "duration": 3.92,
+  "text": "that would have created even more"
+ },
+ {
+  "start": 768.24,
+  "duration": 4.52,
+  "text": "demand, which may have had an impact on"
+ },
+ {
+  "start": 770.68,
+  "duration": 4.44,
+  "text": "pricing. The memory picture is also"
+ },
+ {
+  "start": 772.76,
+  "duration": 4.52,
+  "text": "moving in a similar direction. The"
+ },
+ {
+  "start": 775.12,
+  "duration": 4.0,
+  "text": "supply of advanced memory is the thing"
+ },
+ {
+  "start": 777.28,
+  "duration": 3.88,
+  "text": "holding this whole industry back at the"
+ },
+ {
+  "start": 779.12,
+  "duration": 4.44,
+  "text": "moment, and all three major producers"
+ },
+ {
+  "start": 781.16,
+  "duration": 4.6,
+  "text": "are sold out. So, any drop in Chinese"
+ },
+ {
+  "start": 783.56,
+  "duration": 3.88,
+  "text": "buying frees up that memory for everyone"
+ },
+ {
+  "start": 785.76,
+  "duration": 4.16,
+  "text": "else, especially these American"
+ },
+ {
+  "start": 787.44,
+  "duration": 5.0,
+  "text": "companies, and supply is the only thing"
+ },
+ {
+  "start": 789.92,
+  "duration": 4.44,
+  "text": "between the giant cloud companies and"
+ },
+ {
+  "start": 792.44,
+  "duration": 4.36,
+  "text": "more capacity, which equals more"
+ },
+ {
+  "start": 794.36,
+  "duration": 4.24,
+  "text": "revenue. Meanwhile, most of the open"
+ },
+ {
+  "start": 796.8,
+  "duration": 4.24,
+  "text": "models doing all this catching up are"
+ },
+ {
+  "start": 798.6,
+  "duration": 6.08,
+  "text": "actually Chinese. You've got Deep Seek,"
+ },
+ {
+  "start": 801.04,
+  "duration": 6.08,
+  "text": "Kimi from Moon So and GLM from ZAI. So,"
+ },
+ {
+  "start": 804.68,
+  "duration": 4.72,
+  "text": "the country that's short of hardware is"
+ },
+ {
+  "start": 807.12,
+  "duration": 4.4,
+  "text": "the one driving hardware demand up,"
+ },
+ {
+  "start": 809.4,
+  "duration": 3.96,
+  "text": "which I actually find pretty ironic, to"
+ },
+ {
+  "start": 811.52,
+  "duration": 3.8,
+  "text": "be honest. That is because export"
+ },
+ {
+  "start": 813.36,
+  "duration": 4.16,
+  "text": "controls were meant to slow China's AI"
+ },
+ {
+  "start": 815.32,
+  "duration": 4.52,
+  "text": "progress down. What they've built"
+ },
+ {
+  "start": 817.52,
+  "duration": 4.68,
+  "text": "instead is a place that chases every"
+ },
+ {
+  "start": 819.84,
+  "duration": 5.68,
+  "text": "saving it can find and then publishes"
+ },
+ {
+  "start": 822.2,
+  "duration": 5.48,
+  "text": "the results for anyone to copy. So, it"
+ },
+ {
+  "start": 825.52,
+  "duration": 4.0,
+  "text": "lowers the cost of AI for everyone and"
+ },
+ {
+  "start": 827.68,
+  "duration": 4.6,
+  "text": "that includes American companies buying"
+ },
+ {
+  "start": 829.52,
+  "duration": 4.24,
+  "text": "American chips to run Chinese models."
+ },
+ {
+  "start": 832.28,
+  "duration": 4.92,
+  "text": "So, how would you ever tell from the"
+ },
+ {
+  "start": 833.76,
+  "duration": 5.68,
+  "text": "outside if all of this starts being true"
+ },
+ {
+  "start": 837.2,
+  "duration": 3.92,
+  "text": "and potentially there is a canary in the"
+ },
+ {
+  "start": 839.44,
+  "duration": 3.84,
+  "text": "coal mine for some warning signs"
+ },
+ {
+  "start": 841.12,
+  "duration": 3.96,
+  "text": "knocking around. Well, Jensen Huang has"
+ },
+ {
+  "start": 843.28,
+  "duration": 4.24,
+  "text": "told investors the same thing"
+ },
+ {
+  "start": 845.08,
+  "duration": 4.2,
+  "text": "repeatedly. Annual global data center"
+ },
+ {
+  "start": 847.52,
+  "duration": 4.08,
+  "text": "spending could reach three to four"
+ },
+ {
+  "start": 849.28,
+  "duration": 4.04,
+  "text": "trillion dollars by 2030 and current"
+ },
+ {
+  "start": 851.6,
+  "duration": 3.96,
+  "text": "annual spending is somewhere around 800"
+ },
+ {
+  "start": 853.32,
+  "duration": 5.24,
+  "text": "billion dollars. So, that's roughly a"
+ },
+ {
+  "start": 855.56,
+  "duration": 5.2,
+  "text": "five-fold increase and Bank of America's"
+ },
+ {
+  "start": 858.56,
+  "duration": 4.08,
+  "text": "chip analyst has just raised his number,"
+ },
+ {
+  "start": 860.76,
+  "duration": 6.4,
+  "text": "too. He now puts the AI data center"
+ },
+ {
+  "start": 862.64,
+  "duration": 7.8,
+  "text": "systems near 1.7 trillion by 2030, up"
+ },
+ {
+  "start": 867.16,
+  "duration": 6.64,
+  "text": "from 1.4 trillion. So, that's a 21% jump"
+ },
+ {
+  "start": 870.44,
+  "duration": 5.76,
+  "text": "in a single revision and that, to me,"
+ },
+ {
+  "start": 873.8,
+  "duration": 4.92,
+  "text": "tells you how fast this stuff is moving."
+ },
+ {
+  "start": 876.2,
+  "duration": 5.56,
+  "text": "And I think Jensen all encompass this"
+ },
+ {
+  "start": 878.72,
+  "duration": 5.64,
+  "text": "into a single line recently. AI has"
+ },
+ {
+  "start": 881.76,
+  "duration": 4.92,
+  "text": "reached its inflection point. Now,"
+ },
+ {
+  "start": 884.36,
+  "duration": 3.52,
+  "text": "compute is revenue. Now, let me be"
+ },
+ {
+  "start": 886.68,
+  "duration": 3.32,
+  "text": "straight with you because there is"
+ },
+ {
+  "start": 887.88,
+  "duration": 4.959,
+  "text": "arguably another side of all this, which"
+ },
+ {
+  "start": 890.0,
+  "duration": 4.08,
+  "text": "could be a case for some real weakness."
+ },
+ {
+  "start": 892.839,
+  "duration": 3.201,
+  "text": "There's four points I want to run"
+ },
+ {
+  "start": 894.08,
+  "duration": 4.4,
+  "text": "through with you guys. So, the first one"
+ },
+ {
+  "start": 896.04,
+  "duration": 4.08,
+  "text": "is from my English friend. Jevons"
+ },
+ {
+  "start": 898.48,
+  "duration": 3.32,
+  "text": "paradox isn't a law. It doesn't"
+ },
+ {
+  "start": 900.12,
+  "duration": 3.76,
+  "text": "necessarily have to be stuck to. Now, it"
+ },
+ {
+  "start": 901.8,
+  "duration": 4.08,
+  "text": "is a pattern which is held when demand"
+ },
+ {
+  "start": 903.88,
+  "duration": 5.04,
+  "text": "is elastic and elastic just means demand"
+ },
+ {
+  "start": 905.88,
+  "duration": 4.36,
+  "text": "grows quickly when the price falls. So,"
+ },
+ {
+  "start": 908.92,
+  "duration": 3.36,
+  "text": "who knows, there might be a natural"
+ },
+ {
+  "start": 910.24,
+  "duration": 4.72,
+  "text": "ceiling on how much AI the world"
+ },
+ {
+  "start": 912.28,
+  "duration": 4.68,
+  "text": "actually wants and if that's true,"
+ },
+ {
+  "start": 914.96,
+  "duration": 4.56,
+  "text": "cheaper models cut total spending"
+ },
+ {
+  "start": 916.96,
+  "duration": 4.4,
+  "text": "instead of growing it. And hands up,"
+ },
+ {
+  "start": 919.52,
+  "duration": 3.68,
+  "text": "nobody knows exactly where that ceiling"
+ },
+ {
+  "start": 921.36,
+  "duration": 4.32,
+  "text": "sits, although I expect there to be way"
+ },
+ {
+  "start": 923.2,
+  "duration": 3.68,
+  "text": "more demand, but we don't actually know"
+ },
+ {
+  "start": 925.68,
+  "duration": 3.72,
+  "text": "at this stage whether that ceiling"
+ },
+ {
+  "start": 926.88,
+  "duration": 4.72,
+  "text": "exists at all. Second is the margin"
+ },
+ {
+  "start": 929.4,
+  "duration": 4.56,
+  "text": "question. Even if total computer demand"
+ },
+ {
+  "start": 931.6,
+  "duration": 4.56,
+  "text": "rises, that tells you nothing about who"
+ },
+ {
+  "start": 933.96,
+  "duration": 4.2,
+  "text": "keeps the value or at what price. Open"
+ },
+ {
+  "start": 936.16,
+  "duration": 4.48,
+  "text": "models on cheap hardware are exactly the"
+ },
+ {
+  "start": 938.16,
+  "duration": 5.12,
+  "text": "work most likely to walk away from"
+ },
+ {
+  "start": 940.64,
+  "duration": 5.2,
+  "text": "expensive chips, and more total demand"
+ },
+ {
+  "start": 943.28,
+  "duration": 4.48,
+  "text": "at much lower margins is a worse outcome"
+ },
+ {
+  "start": 945.84,
+  "duration": 4.2,
+  "text": "than it might sound. Nvidia's margins"
+ },
+ {
+  "start": 947.76,
+  "duration": 4.36,
+  "text": "exist because its customers have limited"
+ },
+ {
+  "start": 950.04,
+  "duration": 4.52,
+  "text": "alternatives, and more inference on open"
+ },
+ {
+  "start": 952.12,
+  "duration": 5.4,
+  "text": "weights means more of those alternatives"
+ },
+ {
+  "start": 954.56,
+  "duration": 4.96,
+  "text": "actually work. Third, importantly, these"
+ },
+ {
+  "start": 957.52,
+  "duration": 3.48,
+  "text": "big forecasts come from people selling"
+ },
+ {
+  "start": 959.52,
+  "duration": 3.04,
+  "text": "the products. Now, that doesn't make"
+ },
+ {
+  "start": 961.0,
+  "duration": 3.92,
+  "text": "them wrong, of course, but it should be"
+ },
+ {
+  "start": 962.56,
+  "duration": 4.36,
+  "text": "something you consider. A three to four"
+ },
+ {
+  "start": 964.92,
+  "duration": 4.28,
+  "text": "trillion-dollar projection is basically"
+ },
+ {
+  "start": 966.92,
+  "duration": 5.04,
+  "text": "a sales pitch as much as it is Nvidia's"
+ },
+ {
+  "start": 969.2,
+  "duration": 5.04,
+  "text": "analysis, and it comes from the company"
+ },
+ {
+  "start": 971.96,
+  "duration": 4.24,
+  "text": "which is supplying the world with this"
+ },
+ {
+  "start": 974.24,
+  "duration": 4.4,
+  "text": "kit. The same, of course, goes for AMD's"
+ },
+ {
+  "start": 976.2,
+  "duration": 5.72,
+  "text": "trillion-dollar number, and for a market"
+ },
+ {
+  "start": 978.64,
+  "duration": 5.92,
+  "text": "estimate that jumped 21% in one single"
+ },
+ {
+  "start": 981.92,
+  "duration": 5.2,
+  "text": "revision. And the fourth one is specific"
+ },
+ {
+  "start": 984.56,
+  "duration": 4.96,
+  "text": "to AMD, and it's the one that decides"
+ },
+ {
+  "start": 987.12,
+  "duration": 4.44,
+  "text": "the most. Nvidia's software has close to"
+ },
+ {
+  "start": 989.52,
+  "duration": 4.2,
+  "text": "two decades of work behind it. That's"
+ },
+ {
+  "start": 991.56,
+  "duration": 4.8,
+  "text": "their CUDA software. AMD's numbers"
+ },
+ {
+  "start": 993.72,
+  "duration": 4.92,
+  "text": "assumes it will take real share from"
+ },
+ {
+  "start": 996.36,
+  "duration": 4.68,
+  "text": "Nvidia, but that software lead might"
+ },
+ {
+  "start": 998.64,
+  "duration": 4.36,
+  "text": "just hold and keep the rivals out. And"
+ },
+ {
+  "start": 1001.04,
+  "duration": 5.04,
+  "text": "the processor ratio might also not"
+ },
+ {
+  "start": 1003.0,
+  "duration": 4.16,
+  "text": "compress the way AMD expects. So, if"
+ },
+ {
+  "start": 1006.08,
+  "duration": 4.16,
+  "text": "both of those things happen, for"
+ },
+ {
+  "start": 1007.16,
+  "duration": 5.72,
+  "text": "example, the two halves of AMD's case"
+ },
+ {
+  "start": 1010.24,
+  "duration": 5.0,
+  "text": "are then shrinking at once. Also, heads"
+ },
+ {
+  "start": 1012.88,
+  "duration": 5.16,
+  "text": "up, I own a reasonable amount of AMD"
+ },
+ {
+  "start": 1015.24,
+  "duration": 5.04,
+  "text": "shares, and also a small slice of Nvidia"
+ },
+ {
+  "start": 1018.04,
+  "duration": 4.32,
+  "text": "stock as well. But this is the biggest"
+ },
+ {
+  "start": 1020.28,
+  "duration": 4.36,
+  "text": "thing that sits underneath everything."
+ },
+ {
+  "start": 1022.36,
+  "duration": 5.28,
+  "text": "Because the whole structure assumes AI"
+ },
+ {
+  "start": 1024.64,
+  "duration": 5.6,
+  "text": "usage keeps compounding. Chips, memory,"
+ },
+ {
+  "start": 1027.64,
+  "duration": 5.24,
+  "text": "data centers, power, all of it is built"
+ },
+ {
+  "start": 1030.24,
+  "duration": 5.88,
+  "text": "on that assumption, and all of it is"
+ },
+ {
+  "start": 1032.88,
+  "duration": 5.84,
+  "text": "ordered years ahead of time. So, if"
+ },
+ {
+  "start": 1036.12,
+  "duration": 5.16,
+  "text": "hypothetically adoption flattens out,"
+ },
+ {
+  "start": 1038.72,
+  "duration": 4.52,
+  "text": "the industry is left holding a gigantic"
+ },
+ {
+  "start": 1041.28,
+  "duration": 3.44,
+  "text": "amount of kit, which it's not going to"
+ },
+ {
+  "start": 1043.24,
+  "duration": 3.36,
+  "text": "be able to get rid of quickly, and to be"
+ },
+ {
+  "start": 1044.72,
+  "duration": 5.08,
+  "text": "honest, its price will just completely"
+ },
+ {
+  "start": 1046.6,
+  "duration": 4.76,
+  "text": "tumble. So, why would anyone bet hard on"
+ },
+ {
+  "start": 1049.8,
+  "duration": 4.08,
+  "text": "the chips at this moment in time then?"
+ },
+ {
+  "start": 1051.36,
+  "duration": 4.2,
+  "text": "Well, AMD already answered that with its"
+ },
+ {
+  "start": 1053.88,
+  "duration": 5.04,
+  "text": "own earnings. Because that same analyst"
+ },
+ {
+  "start": 1055.56,
+  "duration": 4.84,
+  "text": "day came with one more number. AMD told"
+ },
+ {
+  "start": 1058.92,
+  "duration": 5.44,
+  "text": "everyone it expects earnings per share"
+ },
+ {
+  "start": 1060.4,
+  "duration": 6.68,
+  "text": "to rise to $20 per share, and in 2025"
+ },
+ {
+  "start": 1064.36,
+  "duration": 4.64,
+  "text": "that figure was around $2.68."
+ },
+ {
+  "start": 1067.08,
+  "duration": 4.84,
+  "text": "So, that's a company telling the people"
+ },
+ {
+  "start": 1069.0,
+  "duration": 5.44,
+  "text": "who own it its profits should, in their"
+ },
+ {
+  "start": 1071.92,
+  "duration": 5.12,
+  "text": "estimations, go up roughly sevenfold in"
+ },
+ {
+  "start": 1074.44,
+  "duration": 4.56,
+  "text": "3 to 5 years, and Lisa Su usually"
+ },
+ {
+  "start": 1077.04,
+  "duration": 3.12,
+  "text": "sandbags these kind of things. So, I"
+ },
+ {
+  "start": 1079.0,
+  "duration": 3.52,
+  "text": "don't think she'd be putting that kind"
+ },
+ {
+  "start": 1080.16,
+  "duration": 4.92,
+  "text": "of thing on record if she didn't think"
+ },
+ {
+  "start": 1082.52,
+  "duration": 4.36,
+  "text": "the market is favorable for her hitting"
+ },
+ {
+  "start": 1085.08,
+  "duration": 3.92,
+  "text": "that earnings target. She's put it on"
+ },
+ {
+  "start": 1086.88,
+  "duration": 4.28,
+  "text": "the record when the falling prices out"
+ },
+ {
+  "start": 1089.0,
+  "duration": 4.84,
+  "text": "there is the thing building the size of"
+ },
+ {
+  "start": 1091.16,
+  "duration": 5.2,
+  "text": "the market. So, Lisa Su isn't betting"
+ },
+ {
+  "start": 1093.84,
+  "duration": 4.4,
+  "text": "that AMD wins the model race. She's"
+ },
+ {
+  "start": 1096.36,
+  "duration": 3.76,
+  "text": "betting that nobody has to win the race"
+ },
+ {
+  "start": 1098.24,
+  "duration": 4.12,
+  "text": "for her to win. So, how would you tell"
+ },
+ {
+  "start": 1100.12,
+  "duration": 4.76,
+  "text": "from the outside if the tide were to"
+ },
+ {
+  "start": 1102.36,
+  "duration": 4.12,
+  "text": "turn? Well, if I were you, here's two of"
+ },
+ {
+  "start": 1104.88,
+  "duration": 4.24,
+  "text": "the things that I'd be watching. The"
+ },
+ {
+  "start": 1106.48,
+  "duration": 5.12,
+  "text": "first is token volumes, because that's"
+ },
+ {
+  "start": 1109.12,
+  "duration": 5.08,
+  "text": "the number that puts that January panic"
+ },
+ {
+  "start": 1111.6,
+  "duration": 4.32,
+  "text": "to the test, and the second is what"
+ },
+ {
+  "start": 1114.2,
+  "duration": 3.44,
+  "text": "those chips are actually selling for,"
+ },
+ {
+  "start": 1115.92,
+  "duration": 4.32,
+  "text": "because that's where more demand can"
+ },
+ {
+  "start": 1117.64,
+  "duration": 4.36,
+  "text": "still turn into less money. So, Nvidia"
+ },
+ {
+  "start": 1120.24,
+  "duration": 3.96,
+  "text": "doesn't need to win the model race, and"
+ },
+ {
+  "start": 1122.0,
+  "duration": 4.24,
+  "text": "neither does AMD. Every model that gets"
+ },
+ {
+  "start": 1124.2,
+  "duration": 4.24,
+  "text": "cheaper makes more of the world's work"
+ },
+ {
+  "start": 1126.24,
+  "duration": 4.8,
+  "text": "worth automating, and all of that work"
+ },
+ {
+  "start": 1128.44,
+  "duration": 4.88,
+  "text": "runs on silicon. So, if you've made it"
+ },
+ {
+  "start": 1131.04,
+  "duration": 4.087,
+  "text": "this far into the video, that means you"
+ },
+ {
+  "start": 1133.32,
+  "duration": 2.36,
+  "text": "probably quite like the content we make."
+ },
+ {
+  "start": 1135.127,
+  "duration": 2.753,
+  "text": "[music]"
+ },
+ {
+  "start": 1135.68,
+  "duration": 4.28,
+  "text": "I've spent almost a decade making social"
+ },
+ {
+  "start": 1137.88,
+  "duration": 3.68,
+  "text": "media content, including helping"
+ },
+ {
+  "start": 1139.96,
+  "duration": 4.12,
+  "text": "founders, creators, [music]"
+ },
+ {
+  "start": 1141.56,
+  "duration": 4.68,
+  "text": "and businesses grow and make money on"
+ },
+ {
+  "start": 1144.08,
+  "duration": 4.28,
+  "text": "YouTube. So, take Jeremy. [music]"
+ },
+ {
+  "start": 1146.24,
+  "duration": 5.04,
+  "text": "He's got nearly a million subscribers."
+ },
+ {
+  "start": 1148.36,
+  "duration": 5.92,
+  "text": "Here's what he had to say about us. So,"
+ },
+ {
+  "start": 1151.28,
+  "duration": 5.04,
+  "text": "it's a huge help. Um it drives revenue,"
+ },
+ {
+  "start": 1154.28,
+  "duration": 4.24,
+  "text": "obviously, as well, and uh David's done"
+ },
+ {
+  "start": 1156.32,
+  "duration": 3.08,
+  "text": "an amazing job helping me run that"
+ },
+ {
+  "start": 1158.52,
+  "duration": 3.0,
+  "text": "channel overall."
+ },
+ {
+  "start": 1159.4,
+  "duration": 3.88,
+  "text": ">> And loads of other creators had the same"
+ },
+ {
+  "start": 1161.52,
+  "duration": 4.48,
+  "text": "thing to say. [music] And then there's"
+ },
+ {
+  "start": 1163.28,
+  "duration": 6.64,
+  "text": "Farzad. We helped take his channel from"
+ },
+ {
+  "start": 1166.0,
+  "duration": 6.52,
+  "text": "40,000 subscribers to over 400,000."
+ },
+ {
+  "start": 1169.92,
+  "duration": 5.44,
+  "text": ">> Behind the scenes going from 40,000 to"
+ },
+ {
+  "start": 1172.52,
+  "duration": 5.4,
+  "text": "400,000 subs has been down to David"
+ },
+ {
+  "start": 1175.36,
+  "duration": 4.36,
+  "text": "Carbon and his team, my wonderful"
+ },
+ {
+  "start": 1177.92,
+  "duration": 4.32,
+  "text": "editor. Without him, this channel would"
+ },
+ {
+  "start": 1179.72,
+  "duration": 5.843,
+  "text": "have been a shadow of its former self."
+ },
+ {
+  "start": 1182.24,
+  "duration": 3.36,
+  "text": ">> And even Elon Musk has shared our work,"
+ },
+ {
+  "start": 1185.563,
+  "duration": 3.157,
+  "text": ">> [music]"
+ },
+ {
+  "start": 1185.6,
+  "duration": 4.88,
+  "text": ">> mentioned me, and follows me on X. We"
+ },
+ {
+  "start": 1188.72,
+  "duration": 3.56,
+  "text": "help people grow on YouTube from"
+ },
+ {
+  "start": 1190.48,
+  "duration": 3.56,
+  "text": "creators who haven't started yet to"
+ },
+ {
+  "start": 1192.28,
+  "duration": 3.64,
+  "text": "businesses looking to [music] grow."
+ },
+ {
+  "start": 1194.04,
+  "duration": 4.84,
+  "text": "Check out the link below for more info"
+ },
+ {
+  "start": 1195.92,
+  "duration": 5.0,
+  "text": "or to book a call. And also, if you want"
+ },
+ {
+  "start": 1198.88,
+  "duration": 4.6,
+  "text": "to purchase a course on either AI or"
+ },
+ {
+  "start": 1200.92,
+  "duration": 4.28,
+  "text": "Palantir, links are below for that, too."
+ },
+ {
+  "start": 1203.48,
+  "duration": 3.32,
+  "text": "Thanks to all the members who helped"
+ },
+ {
+  "start": 1205.2,
+  "duration": 3.92,
+  "text": "support the channel. They get"
+ },
+ {
+  "start": 1206.8,
+  "duration": 4.28,
+  "text": "member-only videos and early access to"
+ },
+ {
+  "start": 1209.12,
+  "duration": 3.3,
+  "text": "content. If you haven't already, hit"
+ },
+ {
+  "start": 1211.08,
+  "duration": 4.72,
+  "text": "subscribe, and I'll see you in the"
+ },
+ {
+  "start": 1212.42,
+  "duration": 3.38,
+  "text": "[music] next one. Cheers."
+ }
+]

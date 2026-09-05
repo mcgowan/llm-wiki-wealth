@@ -59,3 +59,4 @@ The channel's summary tell is the bond market: the MOVE index and credit "still 
 - [Wall Street Is Doing Something Here…](/topics/wall-street-is-doing-something-here-HDifPyLbh4o.md) — continuation — SanDisk's record dark-pool cluster precedes the distribution read
 - [We Have Never Seen This Before…](/topics/we-have-never-seen-this-before-NfCD3UF74ew.md) — counterpoint — semis answer the distribution call with 17 straight up days
 - [This Market Is Disconnected...](/topics/this-market-is-disconnected-wvgNdHglQLY.md) — outcome — diesel-price supply-shock inflation warning resurfaces at August highs
+- [Something Strange Is Happening To Markets...](/topics/something-strange-is-happening-to-markets-bkCVxiIRyk4.md) — shared mechanism — the diesel-price inflation-supply-shock thread continues, now pressuring airlines and agricultural costs directly

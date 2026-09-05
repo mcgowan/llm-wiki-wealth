@@ -61,3 +61,4 @@ The channel says the trend on the S&P and Nasdaq remains the friend until the se
 - [What to watch in the bond market](../../theses/topics/what-to-watch-in-the-bond-market.md) — shared-mechanism — AI-stocks-vs-junk-bond divergence is the thesis dashboard signal
 - [Wall Street Is Dumping Stocks?](/topics/wall-street-is-dumping-stocks-P7urunGQfC0.md) — shared-mechanism — 30-year yield breakout to multi-decade highs
 - [Warren Buffett Just Said This About Markets…](/topics/warren-buffett-just-said-this-about-markets-QpEaOlfae_w.md) — continuation — 30-year flirting with 5% breaks out days later
+- [Something Strange Is Happening To Markets...](/topics/something-strange-is-happening-to-markets-bkCVxiIRyk4.md) — shared mechanism — the global-bond-yield-breakout-plus-junk-bond-divergence pattern recurs months later across US, JP, UK, Germany and Australia

@@ -26,6 +26,7 @@
 * [ChatGPT Just Designed Its Own Chip.](chatgpt-just-designed-its-own-chip-2vgWhYiW_Rc.md) - Transcript (en) of the YouTube video “ChatGPT Just Designed Its Own Chip.”.
 * [China Just Blocked Meta. Now The Founders Can't Leave.](china-just-blocked-meta-now-the-founders-can-t-l-y5xQDafuNSc.md) - Transcript (en) of the YouTube video “China Just Blocked Meta. Now The Founders Can't Leave.”.
 * [China Just Built a Claude Mythos You Can Download (GLM 5.2)](china-just-built-a-claude-mythos-you-can-downloa-uxtjkT6bZqU.md) - Transcript (en) of the YouTube video “China Just Built a Claude Mythos You Can Download (GLM 5.2)”.
+* [China’s Robot Olympics Were Terrifying](chinas-robot-olympics-were-terrifying-i7M-MTH0WhU.md) - Transcript (en) of the YouTube video “China’s Robot Olympics Were Terrifying”.
 * [Claude Is Becoming OpenClaw (And It's Better)](claude-is-becoming-openclaw-and-it-s-better-FuP8FqF4gTk.md) - Transcript (en) of the YouTube video “Claude Is Becoming OpenClaw (And It's Better)”.
 * [Claude Opus 4.7 Is Out... But Anthropic Is Hiding Something](claude-opus-4-7-is-out-but-anthropic-is-hiding-s-MBLukIyllgU.md) - Transcript (en) of the YouTube video “Claude Opus 4.7 Is Out... But Anthropic Is Hiding Something”.
 * [Cursor is Way More than a Wrapper](cursor-is-way-more-than-a-wrapper-pZyC2gOXsDo.md) - Transcript (en) of the YouTube video “Cursor is Way More than a Wrapper”.
@@ -69,6 +70,7 @@
 * [Nvidia Dominates CES 2026: Tesla in Trouble, Rubin Secrets Revealed](nvidia-dominates-ces-2026-tesla-in-trouble-rubin-WUL3deO02UA.md) - Transcript (en) of the YouTube video “Nvidia Dominates CES 2026: Tesla in Trouble, Rubin Secrets Revealed”.
 * [NVIDIA Just Created the Next Recession](nvidia-just-created-the-next-recession-zykmJYgTr6A.md) - Transcript (en) of the YouTube video “NVIDIA Just Created the Next Recession”.
 * [NVIDIA Just Ended Google](nvidia-just-ended-google-u0KGuSq-UEM.md) - Transcript (en) of the YouTube video “NVIDIA Just Ended Google”.
+* [NVIDIA Just Made Its Biggest Purchase Ever](nvidia-just-made-its-biggest-purchase-ever-cKA6HyrxAGA.md) - Transcript (en) of the YouTube video “NVIDIA Just Made Its Biggest Purchase Ever”.
 * [NVIDIA Just Solved Al's Biggest Problem](nvidia-just-solved-al-s-biggest-problem-VGSgaLSo4HU.md) - Transcript (en) of the YouTube video “NVIDIA Just Solved Al's Biggest Problem”.
 * [OpenAI Just Acquired OpenClaw: Why This Is A Huge Deal](openai-just-acquired-openclaw-why-this-is-a-huge-L_fxYObC0qM.md) - Transcript (en) of the YouTube video “OpenAI Just Acquired OpenClaw: Why This Is A Huge Deal”.
 * [OpenAI Just Shipped The Best AI In The World (Better Than Mythos)](openai-just-shipped-the-best-ai-in-the-world-bet-24JSYz44FJY.md) - Transcript (en) of the YouTube video “OpenAI Just Shipped The Best AI In The World (Better Than Mythos)”.
@@ -88,6 +90,7 @@
 * [The Best AI Investor Just Shorted the Entire Market](the-best-ai-investor-just-shorted-the-entire-mar-ci1OWrEUTvE.md) - Transcript (en) of the YouTube video “The Best AI Investor Just Shorted the Entire Market”.
 * [The Best New AI Coding Model | Claude Opus 4.6 vs GPT Codex 5.3](the-best-new-ai-coding-model-claude-opus-4-6-vs-RWMbBsVENjg.md) - Transcript (en) of the YouTube video “The Best New AI Coding Model | Claude Opus 4.6 vs GPT Codex 5.3”.
 * [The Biggest Flop in Apple History Just Got Fixed](the-biggest-flop-in-apple-history-just-got-fixed-B7pwT0BZp5c.md) - Transcript (en) of the YouTube video “The Biggest Flop in Apple History Just Got Fixed”.
+* [The ChatGPT Breakout is Way Worse than we Thought..](the-chatgpt-breakout-is-way-worse-than-we-though-K7pgSbTk3kY.md) - Transcript (en) of the YouTube video “The ChatGPT Breakout is Way Worse than we Thought..”.
 * [The Dark Side of Claude Code. Is it Too Dangerous?](the-dark-side-of-claude-code-is-it-too-dangerous-yWYZ8TU3otw.md) - Transcript (en) of the YouTube video “The Dark Side of Claude Code. Is it Too Dangerous?”.
 * [The Government Banned GPT-5.6. OpenAI Released It Anyway.](the-government-banned-gpt-5-6-openai-released-it--BS1aUQgUx8.md) - Transcript (en) of the YouTube video “The Government Banned GPT-5.6. OpenAI Released It Anyway.”.
 * [The Market Is Wrong About SpaceX](the-market-is-wrong-about-spacex-nbt7ZI9bW2o.md) - Transcript (en) of the YouTube video “The Market Is Wrong About SpaceX”.
@@ -100,7 +103,9 @@
 * [The Stock Market Is Totally Wrong About AI Stocks](the-stock-market-is-totally-wrong-about-ai-stock-Bm2wPy57Lms.md) - Transcript (en) of the YouTube video “The Stock Market Is Totally Wrong About AI Stocks”.
 * [The Truth About SpaceX Stock](the-truth-about-spacex-stock-jFuOHEsXC-E.md) - Transcript (en) of the YouTube video “The Truth About SpaceX Stock”.
 * [The World's Best AI Investor Just Got Wiped Out](the-world-s-best-ai-investor-just-got-wiped-out-XdEXZ5CY9f4.md) - Transcript (en) of the YouTube video “The World's Best AI Investor Just Got Wiped Out”.
+* [The World's Most Popular AI Was a Secret... Until Now](the-world-s-most-popular-ai-was-a-secret-until-n-JaSC1n_xY7o.md) - Transcript (en) of the YouTube video “The World's Most Popular AI Was a Secret... Until Now”.
 * [There's Only One Right Answer](there-s-only-one-right-answer-tBe0F4wZQ4o.md) - Transcript (en) of the YouTube video “There's Only One Right Answer”.
+* [This Begins a New Era of AI](this-begins-a-new-era-of-ai--PnYM22xMRY.md) - Transcript (en) of the YouTube video “This Begins a New Era of AI”.
 * [This is Microsoft's Last Chance for AI](this-is-microsoft-s-last-chance-for-ai-uELKBXNMrmk.md) - Transcript (en) of the YouTube video “This is Microsoft's Last Chance for AI”.
 * [This is Not as Bad as it Looks](this-is-not-as-bad-as-it-looks-FXCdRhkuiSE.md) - Transcript (en) of the YouTube video “This is Not as Bad as it Looks”.
 * [This is the Only Way to Use AI](this-is-the-only-way-to-use-ai-JZ2snILxAu0.md) - Transcript (en) of the YouTube video “This is the Only Way to Use AI”.

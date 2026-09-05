@@ -1,5 +1,40 @@
 # Wiki Update Log
 
+## 2026-09-05
+* **Update**: Channel sync of FX Evolution - Trading Academy (since 2026-08-30): 1 ingested, 4 already present, 0 failed.
+* **Creation**: Downloaded transcript [Are Central Banks Starting To Panic? (SP500, Nasdaq, Bitcoin, Gold)](/references/are-central-banks-starting-to-panic-sp500-nasdaq-MmZsLnr0HnM.md) and drafted its topic.
+* **Curation**: Curated [Are Central Banks Starting To Panic? (SP500, Nasdaq, Bitcoin, Gold)](/topics/are-central-banks-starting-to-panic-sp500-nasdaq-MmZsLnr0HnM.md) to `stable` — a Japanese yen/yield spike forcing BoJ action, Fed hike odds down to a coin flip, a week-long sentiment whipsaw from 44% bearish to 40% bullish, Blackstone capping a redemption program, and BofA's high-yield spread at 1997/pre-GFC/pre-tariff complacency levels.
+* **Linking**: Linked as direct sequel to `this-market-is-going-crazy`, and by shared mechanism to `wall-street-sets-the-trap` (high-yield spread complacency), symmetrized onto all endpoints.
+
+## 2026-09-03
+* **Update**: Channel sync of FX Evolution - Trading Academy (since 2026-08-30): 1 ingested, 3 already present, 0 failed.
+* **Creation**: Downloaded transcript [This Market Is Going Crazy...](/references/this-market-is-going-crazy-P-xYscWEHyk.md) and drafted its topic.
+* **Curation**: Curated [This Market Is Going Crazy...](/topics/this-market-is-going-crazy-P-xYscWEHyk.md) to `stable` — breadth eroding under a headline S&P near highs (sub-40% above the 20-day MA, an MLEN cross below 50 last seen in 2018/dot-com/2021), record short interest, extreme high-yield-spread complacency, and AI enterprise-revenue concentration risk.
+* **Linking**: Linked as direct sequel to `something-strange-is-happening-to-markets`, and by shared mechanism to `we-dont-usually-see-this-at-the-top` (rare late-cycle signal reads) and `wall-street-sets-the-trap` (high-yield spread complacency), symmetrized onto all endpoints.
+* **Update**: Channel sync of FX Evolution - Trading Academy (since 2026-08-27): 1 ingested, 5 already present, 0 failed.
+* **Creation**: Downloaded transcript [Something Strange Is Happening To Markets...](/references/something-strange-is-happening-to-markets-bkCVxiIRyk4.md) and drafted its topic.
+* **Curation**: Curated [Something Strange Is Happening To Markets...](/topics/something-strange-is-happening-to-markets-bkCVxiIRyk4.md) to `stable` — a weakening advance/decline line beneath a range-bound S&P, global bond yields (US, JP, UK, Germany, Australia) breaking to new highs together, worldwide property softness, gold breaking below demand, and the SEC weighing retail access to $28T of private markets.
+* **Linking**: Linked as direct sequel to `the-biggest-trade-ever-seen`, and by shared mechanism to `are-the-worlds-debt-markets-breaking` (global bond-yield breakout) and `the-worlds-most-important-market-is-weakening` (diesel-price inflation thread), symmetrized onto all endpoints.
+
+## 2026-09-01
+* **Update**: Channel sync of FX Evolution - Trading Academy (since 2026-08-27): 1 ingested, 4 already present, 0 failed.
+* **Creation**: Downloaded transcript [The Biggest Trade Ever Seen…](/references/the-biggest-trade-ever-seen-7GRSCOzFWgw.md) and drafted its topic.
+* **Curation**: Curated [The Biggest Trade Ever Seen…](/topics/the-biggest-trade-ever-seen-7GRSCOzFWgw.md) to `stable` — the largest-ever QQQ transaction, the S&P 500's lowest monthly volume since 2004, US 10-year/JGB yields breaking out under Kevin Walsh, a record NAAIM exposure reading of 102, and building risk-off tells (small-caps, regional banks, home builders).
+* **Linking**: Linked into the same-series weekend-edition chain (`something-has-changed-in-this-market`), the cross-asset-resistance thread (`we-havent-seen-this-for-40-years`), and the extreme-positioning thread (`we-dont-usually-see-this-at-the-top`), symmetrized onto all endpoints.
+
+## 2026-08-30
+* **Update**: Channel sync of FX Evolution - Trading Academy (since 2026-08-27): 1 ingested, 3 already present, 0 failed.
+* **Creation**: Downloaded transcript [Something Has Changed In This Market...](/references/something-has-changed-in-this-market-pKgZE8zCvwk.md) and drafted its topic.
+* **Curation**: Curated [Something Has Changed In This Market...](/topics/something-has-changed-in-this-market-pKgZE8zCvwk.md) to `stable` — South Korea's leveraged-ETF volume collapse, new Fed Chair Kevin Walsh's hawkish first Jackson Hole address, cross-asset (gold/silver/Bitcoin) resistance rejections, and software's continued rotation out of semiconductors.
+* **Linking**: Linked into the same-series weekend-edition chain (`wall-street-is-doing-something-strange-again`, `you-won-t-believe-what-wall-street-are-doing-now`) and the cross-asset-resistance thread (`we-havent-seen-this-for-40-years`), symmetrized onto all endpoints.
+* **Update**: Channel sync of FX Evolution - Trading Academy (since 2026-08-20): 4 ingested, 4 already present, 0 failed.
+* **Creation**: Downloaded transcript [YOU Won't Believe What Wall Street Are Doing Now...](/references/you-won-t-believe-what-wall-street-are-doing-now-_59VxR1IgrY.md) and drafted its topic.
+* **Creation**: Downloaded transcript [Wall Street Does It Again...](/references/wall-street-does-it-again-ZJjuYLZ25ak.md) and drafted its topic.
+* **Creation**: Downloaded transcript [This Doesn't Happen Often...](/references/this-doesn-t-happen-often-q8pyyW-yteg.md) and drafted its topic.
+* **Creation**: Downloaded transcript [We Haven’t Seen This For 40 Years…](/references/we-havent-seen-this-for-40-years-maNA8enBVgI.md) and drafted its topic.
+* **Curation**: Curated all 4 new drafts to `stable` (We Haven't Seen This For 40 Years…, This Doesn't Happen Often..., Wall Street Does It Again..., YOU Won't Believe What Wall Street Are Doing Now...) — synthesized Overview / Key signals / Outlook with per-claim footnotes covering the Nvidia earnings beat, the $30T Anthropic addressable-market claim, gold-stocks-vs-gold breakout, Bitcoin's multi-day inflow thrust, and the JGB/Treasury-carry-trade thread into Jackson Hole.
+* **Linking**: Cross-bundle linking pass chained the 4 new episodes into the existing Nvidia-earnings-week and Treasury/AI-debt-CDS threads, with reciprocal edges to `theses/gold-stocks-below-the-ratio`, `limitless/nvidia-just-made-its-biggest-purchase-ever`, `david-carbutt/what-michael-burry-s-bet-proves-about-palantir`, and `david-carbutt/a-once-in-a-lifetime-opportunity-is-coming-_0XAJUI33VQ`, symmetrized onto both endpoints.
+
 ## 2026-08-23
 * **Update**: Channel sync of FX Evolution - Trading Academy (since 2026-08-13): 1 ingested, 8 already present, 0 failed.
 * **Creation**: Downloaded transcript [Wall Street Is Doing Something Strange Again...](/references/wall-street-is-doing-something-strange-again-_mf5zl6ATCw.md) and drafted its topic.

@@ -57,3 +57,4 @@ Carbutt's conclusion is that the magnet stopped being a parts problem and became
 - [Elon Musk Just Named Tesla's Biggest Threat](/topics/elon-musk-just-named-tesla-s-biggest-threat-YRaB7EfRm2c.md) — same-series continuation — China's rare-earth chokehold behind its humanoid lead
 - [Every Major Tech Company is At Risk](/topics/every-major-tech-company-is-at-risk-LfXvDkyLvXk.md) — shared-mechanism — TSMC/ASML as the parallel concentrated-supply choke point
 - [Humanoid Robot Companies You've Completely Missed](/topics/humanoid-robot-companies-you-ve-completely-misse-SdsoM4u6ZrI.md) — shared-mechanism — rare-earth supply chain constrains every humanoid player
+- [History is About to be Made (Get Ready!!)](/topics/history-is-about-to-be-made-get-ready-ARQ80zO8SVo.md) — shared-mechanism — whether Tesla's Optimus timeline survives this same supply bottleneck

@@ -1,0 +1,2007 @@
+[
+ {
+  "start": 0.08,
+  "duration": 5.199,
+  "text": "A once-in-a-lifetime opportunity is"
+ },
+ {
+  "start": 2.96,
+  "duration": 5.679,
+  "text": "coming and it's building in the most"
+ },
+ {
+  "start": 5.279,
+  "duration": 5.44,
+  "text": "boring corner of the entire AI trade."
+ },
+ {
+  "start": 8.639,
+  "duration": 5.04,
+  "text": "It's memory, the bit nobody has cared"
+ },
+ {
+  "start": 10.719,
+  "duration": 4.88,
+  "text": "about for 40 years. And right now it's"
+ },
+ {
+  "start": 13.679,
+  "duration": 4.321,
+  "text": "standing between the AI companies and"
+ },
+ {
+  "start": 15.599,
+  "duration": 4.801,
+  "text": "everything they want to build. So the"
+ },
+ {
+  "start": 18.0,
+  "duration": 4.72,
+  "text": "question is who is going to end up"
+ },
+ {
+  "start": 20.4,
+  "duration": 4.56,
+  "text": "holding the power here? So memory is"
+ },
+ {
+  "start": 22.72,
+  "duration": 5.68,
+  "text": "just a boring bit that holds the data"
+ },
+ {
+  "start": 24.96,
+  "duration": 6.399,
+  "text": "the chip works on in AI hardware. It's"
+ },
+ {
+  "start": 28.4,
+  "duration": 4.72,
+  "text": "stacked right next to the GPU die in a"
+ },
+ {
+  "start": 31.359,
+  "duration": 3.921,
+  "text": "normal computer. It sits on the"
+ },
+ {
+  "start": 33.12,
+  "duration": 4.48,
+  "text": "motherboard. So, it's off to the side"
+ },
+ {
+  "start": 35.28,
+  "duration": 4.72,
+  "text": "away from the processor. So, there are"
+ },
+ {
+  "start": 37.6,
+  "duration": 4.479,
+  "text": "three things I want to walk you through."
+ },
+ {
+  "start": 40.0,
+  "duration": 4.719,
+  "text": "Firstly, why this industry was always"
+ },
+ {
+  "start": 42.079,
+  "duration": 5.521,
+  "text": "seen as a bad one because you can't see"
+ },
+ {
+  "start": 44.719,
+  "duration": 4.801,
+  "text": "the opportunity without that. Then,"
+ },
+ {
+  "start": 47.6,
+  "duration": 4.959,
+  "text": "what's actually happening inside of it"
+ },
+ {
+  "start": 49.52,
+  "duration": 4.719,
+  "text": "right now and then who ends up with all"
+ },
+ {
+  "start": 52.559,
+  "duration": 3.68,
+  "text": "of the leverage at the end of it?"
+ },
+ {
+  "start": 54.239,
+  "duration": 4.32,
+  "text": "Because that's the part I find most"
+ },
+ {
+  "start": 56.239,
+  "duration": 5.681,
+  "text": "interesting. So, let me take you back to"
+ },
+ {
+  "start": 58.559,
+  "duration": 5.6,
+  "text": "the 4th of August. SpaceX is sat on its"
+ },
+ {
+  "start": 61.92,
+  "duration": 4.72,
+  "text": "earnings call and somebody asks Elon"
+ },
+ {
+  "start": 64.159,
+  "duration": 4.401,
+  "text": "Musk a question. They ask him, \"What's"
+ },
+ {
+  "start": 66.64,
+  "duration": 4.64,
+  "text": "actually slowing down the compute"
+ },
+ {
+  "start": 68.56,
+  "duration": 5.2,
+  "text": "buildout?\" Now, everyone on that call is"
+ },
+ {
+  "start": 71.28,
+  "duration": 4.4,
+  "text": "likely expecting one of two answers."
+ },
+ {
+  "start": 73.76,
+  "duration": 4.24,
+  "text": "It's either chips because that's been"
+ },
+ {
+  "start": 75.68,
+  "duration": 4.799,
+  "text": "the answer for three solid years, or"
+ },
+ {
+  "start": 78.0,
+  "duration": 4.64,
+  "text": "it's power, which is where everyone"
+ },
+ {
+  "start": 80.479,
+  "duration": 5.041,
+  "text": "moved to after. So, that's land,"
+ },
+ {
+  "start": 82.64,
+  "duration": 5.92,
+  "text": "permits, turbines, and that whole list."
+ },
+ {
+  "start": 85.52,
+  "duration": 5.919,
+  "text": "But Elon doesn't give them any of that."
+ },
+ {
+  "start": 88.56,
+  "duration": 5.36,
+  "text": "He gives them five words. Limiting"
+ },
+ {
+  "start": 91.439,
+  "duration": 4.081,
+  "text": "factor currently is memory. Most people"
+ },
+ {
+  "start": 93.92,
+  "duration": 4.32,
+  "text": "in the room were probably expecting"
+ },
+ {
+  "start": 95.52,
+  "duration": 5.68,
+  "text": "graphics processors or they expected"
+ },
+ {
+  "start": 98.24,
+  "duration": 5.36,
+  "text": "power, land permits or turbines, but he"
+ },
+ {
+  "start": 101.2,
+  "duration": 5.199,
+  "text": "gave them memory. And Elon isn't a"
+ },
+ {
+  "start": 103.6,
+  "duration": 5.28,
+  "text": "memory man. Elon does rockets, cars, and"
+ },
+ {
+  "start": 106.399,
+  "duration": 4.561,
+  "text": "data centers. But Elon is also one of"
+ },
+ {
+  "start": 108.88,
+  "duration": 4.72,
+  "text": "the biggest buyers of this stuff on the"
+ },
+ {
+  "start": 110.96,
+  "duration": 4.88,
+  "text": "planet. So he'd know which bit is"
+ },
+ {
+  "start": 113.6,
+  "duration": 3.839,
+  "text": "running out first. Memory investors have"
+ },
+ {
+  "start": 115.84,
+  "duration": 4.48,
+  "text": "been banging the drum on this bottleneck"
+ },
+ {
+  "start": 117.439,
+  "duration": 5.36,
+  "text": "for a little while and this was more"
+ },
+ {
+  "start": 120.32,
+  "duration": 4.96,
+  "text": "music to their ears because if Elon is"
+ },
+ {
+  "start": 122.799,
+  "duration": 4.481,
+  "text": "right, it changes which companies"
+ },
+ {
+  "start": 125.28,
+  "duration": 4.479,
+  "text": "actually matter in AI at the moment. And"
+ },
+ {
+  "start": 127.28,
+  "duration": 5.52,
+  "text": "of course, for 40 years, memory has been"
+ },
+ {
+  "start": 129.759,
+  "duration": 5.521,
+  "text": "the least respected business in tech."
+ },
+ {
+  "start": 132.8,
+  "duration": 4.4,
+  "text": "And why is that? Why has everyone hated"
+ },
+ {
+  "start": 135.28,
+  "duration": 3.44,
+  "text": "this industry? Well, again, you can't"
+ },
+ {
+  "start": 137.2,
+  "duration": 3.759,
+  "text": "see the opportunity here without knowing"
+ },
+ {
+  "start": 138.72,
+  "duration": 4.4,
+  "text": "that memory has always been a boom and"
+ },
+ {
+  "start": 140.959,
+  "duration": 4.721,
+  "text": "bust business. And the pattern repeats"
+ },
+ {
+  "start": 143.12,
+  "duration": 5.759,
+  "text": "like clockwork. This is basically how it"
+ },
+ {
+  "start": 145.68,
+  "duration": 5.6,
+  "text": "goes. Demand rises, then price rises,"
+ },
+ {
+  "start": 148.879,
+  "duration": 3.921,
+  "text": "too. And three firms that make memory"
+ },
+ {
+  "start": 151.28,
+  "duration": 3.52,
+  "text": "look at those prices and they all decide"
+ },
+ {
+  "start": 152.8,
+  "duration": 4.24,
+  "text": "to build more factories at roughly the"
+ },
+ {
+  "start": 154.8,
+  "duration": 4.24,
+  "text": "same time. Those factories take 3 to 4"
+ },
+ {
+  "start": 157.04,
+  "duration": 4.72,
+  "text": "years. So, they all switch on roughly"
+ },
+ {
+  "start": 159.04,
+  "duration": 5.04,
+  "text": "the same time as each other. And that's"
+ },
+ {
+  "start": 161.76,
+  "duration": 4.479,
+  "text": "just when demand has cooled. Now,"
+ },
+ {
+  "start": 164.08,
+  "duration": 4.08,
+  "text": "there's too much supply and prices"
+ },
+ {
+  "start": 166.239,
+  "duration": 4.64,
+  "text": "collapse. Then, everyone basically loses"
+ },
+ {
+  "start": 168.16,
+  "duration": 4.56,
+  "text": "money and nobody invests. Then, you know"
+ },
+ {
+  "start": 170.879,
+  "duration": 4.64,
+  "text": "what happens next? supply starts to"
+ },
+ {
+  "start": 172.72,
+  "duration": 5.12,
+  "text": "tighten up again and the cycle repeats."
+ },
+ {
+  "start": 175.519,
+  "duration": 4.881,
+  "text": "Investors have watched that cycle for"
+ },
+ {
+  "start": 177.84,
+  "duration": 5.92,
+  "text": "decades. So, memory firms have always"
+ },
+ {
+  "start": 180.4,
+  "duration": 5.119,
+  "text": "traded at a cheap valuation even during"
+ },
+ {
+  "start": 183.76,
+  "duration": 4.72,
+  "text": "some of their better years. The market"
+ },
+ {
+  "start": 185.519,
+  "duration": 4.481,
+  "text": "assumes the good years end. And it's"
+ },
+ {
+  "start": 188.48,
+  "duration": 3.92,
+  "text": "always been right to assume that. So,"
+ },
+ {
+  "start": 190.0,
+  "duration": 4.4,
+  "text": "that's why memory was a bad business"
+ },
+ {
+  "start": 192.4,
+  "duration": 4.08,
+  "text": "even though everyone needs it because"
+ },
+ {
+  "start": 194.4,
+  "duration": 4.16,
+  "text": "being needed doesn't necessarily make"
+ },
+ {
+  "start": 196.48,
+  "duration": 5.2,
+  "text": "you profitable. Not when everyone can"
+ },
+ {
+  "start": 198.56,
+  "duration": 5.2,
+  "text": "end up making the same thing. And when"
+ },
+ {
+  "start": 201.68,
+  "duration": 5.04,
+  "text": "the only lever you've really got left is"
+ },
+ {
+  "start": 203.76,
+  "duration": 5.44,
+  "text": "price. So Micron is the American company"
+ },
+ {
+  "start": 206.72,
+  "duration": 6.0,
+  "text": "at the center of this along with Samsung"
+ },
+ {
+  "start": 209.2,
+  "duration": 6.24,
+  "text": "and SKH Highix. Those three run DRAM."
+ },
+ {
+  "start": 212.72,
+  "duration": 5.519,
+  "text": "That's around 90% of the world's DRAM"
+ },
+ {
+  "start": 215.44,
+  "duration": 4.64,
+  "text": "supply. But then there's NAND Flash as"
+ },
+ {
+  "start": 218.239,
+  "duration": 5.28,
+  "text": "well. And Kioxa, I hope I pronounced"
+ },
+ {
+  "start": 220.08,
+  "duration": 6.32,
+  "text": "that right, SanDesk, and China's YMTC"
+ },
+ {
+  "start": 223.519,
+  "duration": 5.44,
+  "text": "all hold a serious percentage there. So"
+ },
+ {
+  "start": 226.4,
+  "duration": 5.28,
+  "text": "what's going on in this industry right"
+ },
+ {
+  "start": 228.959,
+  "duration": 4.881,
+  "text": "now? And I find these numbers actually,"
+ },
+ {
+  "start": 231.68,
+  "duration": 5.04,
+  "text": "to be honest, pretty hard to believe."
+ },
+ {
+  "start": 233.84,
+  "duration": 5.679,
+  "text": "Elon said memory supply grows around 20%"
+ },
+ {
+  "start": 236.72,
+  "duration": 5.04,
+  "text": "a year. That comes from new fab capacity"
+ },
+ {
+  "start": 239.519,
+  "duration": 4.0,
+  "text": "and better processed nodes. The fabs are"
+ },
+ {
+  "start": 241.76,
+  "duration": 3.92,
+  "text": "the factories where the chips get made."
+ },
+ {
+  "start": 243.519,
+  "duration": 4.72,
+  "text": "And a better process node just means"
+ },
+ {
+  "start": 245.68,
+  "duration": 5.199,
+  "text": "squeezing more onto the same bit of"
+ },
+ {
+  "start": 248.239,
+  "duration": 4.481,
+  "text": "silicon. And in a normal industry, 20% a"
+ },
+ {
+  "start": 250.879,
+  "duration": 3.841,
+  "text": "year would be massive. Industry bit"
+ },
+ {
+  "start": 252.72,
+  "duration": 4.72,
+  "text": "supply this year is tight. So that's the"
+ },
+ {
+  "start": 254.72,
+  "duration": 4.16,
+  "text": "bits the industry can actually make. New"
+ },
+ {
+  "start": 257.44,
+  "duration": 3.6,
+  "text": "clean rooms aren't expected to be"
+ },
+ {
+  "start": 258.88,
+  "duration": 6.0,
+  "text": "turning on and having much of an impact"
+ },
+ {
+  "start": 261.04,
+  "duration": 7.76,
+  "text": "until 2027. But Elon has said demand is"
+ },
+ {
+  "start": 264.88,
+  "duration": 6.08,
+  "text": "growing 200% a year, maybe even higher."
+ },
+ {
+  "start": 268.8,
+  "duration": 5.04,
+  "text": "So what gives when demand grows that"
+ },
+ {
+  "start": 270.96,
+  "duration": 5.519,
+  "text": "much faster than supply? Well, only one"
+ },
+ {
+  "start": 273.84,
+  "duration": 5.44,
+  "text": "thing can move, and that's price. Spot"
+ },
+ {
+  "start": 276.479,
+  "duration": 4.561,
+  "text": "prices are up nearly nine times over the"
+ },
+ {
+  "start": 279.28,
+  "duration": 4.479,
+  "text": "past year. The spot price is just what"
+ },
+ {
+  "start": 281.04,
+  "duration": 5.599,
+  "text": "you'd pay buying it today of the shelf."
+ },
+ {
+  "start": 283.759,
+  "duration": 6.961,
+  "text": "and NAND contract prices jumped 70 to"
+ },
+ {
+  "start": 286.639,
+  "duration": 6.401,
+  "text": "75% in one quarter. Right, hit subscribe"
+ },
+ {
+  "start": 290.72,
+  "duration": 4.08,
+  "text": "if you're enjoying these videos. Then"
+ },
+ {
+  "start": 293.04,
+  "duration": 4.0,
+  "text": "I'll show you what these numbers are"
+ },
+ {
+  "start": 294.8,
+  "duration": 4.48,
+  "text": "doing to Micron's business. So, what"
+ },
+ {
+  "start": 297.04,
+  "duration": 5.52,
+  "text": "does all this look like in a business?"
+ },
+ {
+  "start": 299.28,
+  "duration": 6.24,
+  "text": "Micron reported 41.5 billion of revenue"
+ },
+ {
+  "start": 302.56,
+  "duration": 6.16,
+  "text": "in its third fiscal quarter and it"
+ },
+ {
+  "start": 305.52,
+  "duration": 6.32,
+  "text": "guided to 50 billion in its fourth and"
+ },
+ {
+  "start": 308.72,
+  "duration": 5.199,
+  "text": "the stock is up around 240% this year."
+ },
+ {
+  "start": 311.84,
+  "duration": 5.52,
+  "text": "Now, the special memory that sits beside"
+ },
+ {
+  "start": 313.919,
+  "duration": 5.441,
+  "text": "AI chips is worse. It's called HBM, high"
+ },
+ {
+  "start": 317.36,
+  "duration": 3.76,
+  "text": "bandwidth memory. And that's memory"
+ },
+ {
+  "start": 319.36,
+  "duration": 3.6,
+  "text": "which is stacked right up against the"
+ },
+ {
+  "start": 321.12,
+  "duration": 4.4,
+  "text": "chip. And it's there so the data hasn't"
+ },
+ {
+  "start": 322.96,
+  "duration": 6.959,
+  "text": "got far to travel. Micron's HBM was sold"
+ },
+ {
+  "start": 325.52,
+  "duration": 7.36,
+  "text": "out for 2026. SKH Highix said 2026 was"
+ },
+ {
+  "start": 329.919,
+  "duration": 6.641,
+  "text": "sold out back on the 29th of October"
+ },
+ {
+  "start": 332.88,
+  "duration": 5.92,
+  "text": "2025. And that's for DRAM, NAND, and HBM"
+ },
+ {
+  "start": 336.56,
+  "duration": 4.32,
+  "text": "as well. So, these huge shortages are"
+ },
+ {
+  "start": 338.8,
+  "duration": 3.839,
+  "text": "showing up in the price. Nvidia's"
+ },
+ {
+  "start": 340.88,
+  "duration": 5.039,
+  "text": "biggest customers were told the price of"
+ },
+ {
+  "start": 342.639,
+  "duration": 6.161,
+  "text": "AI servers was going up. Bloomberg"
+ },
+ {
+  "start": 345.919,
+  "duration": 4.72,
+  "text": "reported this on the 22nd of August. In"
+ },
+ {
+  "start": 348.8,
+  "duration": 5.119,
+  "text": "many cases, those server prices are"
+ },
+ {
+  "start": 350.639,
+  "duration": 5.441,
+  "text": "rising more than 15%. The reason given"
+ },
+ {
+  "start": 353.919,
+  "duration": 5.28,
+  "text": "is soaring memory costs at Samsung,"
+ },
+ {
+  "start": 356.08,
+  "duration": 5.76,
+  "text": "SKHix and Micron that take effect on"
+ },
+ {
+  "start": 359.199,
+  "duration": 5.361,
+  "text": "system ships in early 2027. That"
+ },
+ {
+  "start": 361.84,
+  "duration": 5.04,
+  "text": "includes Vera Rubin and Grace Blackwell."
+ },
+ {
+  "start": 364.56,
+  "duration": 4.079,
+  "text": "So, what's driving that? Well, two"
+ },
+ {
+  "start": 366.88,
+  "duration": 3.759,
+  "text": "things and neither of them will be going"
+ },
+ {
+  "start": 368.639,
+  "duration": 4.641,
+  "text": "away. So, here is the first one. Each"
+ },
+ {
+  "start": 370.639,
+  "duration": 4.481,
+  "text": "new AI chip needs way more memory than"
+ },
+ {
+  "start": 373.28,
+  "duration": 4.16,
+  "text": "the last one. Just look at the memory"
+ },
+ {
+  "start": 375.12,
+  "duration": 4.56,
+  "text": "attached to a single Nvidia accelerator."
+ },
+ {
+  "start": 377.44,
+  "duration": 4.879,
+  "text": "It's grown roughly two and a/4 times in"
+ },
+ {
+  "start": 379.68,
+  "duration": 4.799,
+  "text": "one generation and roughly 3 and 1/2"
+ },
+ {
+  "start": 382.319,
+  "duration": 4.481,
+  "text": "times across two. So, even if chip"
+ },
+ {
+  "start": 384.479,
+  "duration": 4.0,
+  "text": "numbers stayed flat, memory demand would"
+ },
+ {
+  "start": 386.8,
+  "duration": 3.76,
+  "text": "keep climbing. And the second one is"
+ },
+ {
+  "start": 388.479,
+  "duration": 6.241,
+  "text": "what we're actually asking these models"
+ },
+ {
+  "start": 390.56,
+  "duration": 7.44,
+  "text": "to do. GPT4 ran in March 2023 and held"
+ },
+ {
+  "start": 394.72,
+  "duration": 5.919,
+  "text": "somewhere between 8 to 32,000 tokens."
+ },
+ {
+  "start": 398.0,
+  "duration": 5.36,
+  "text": "2026 and flagship models are typically"
+ },
+ {
+  "start": 400.639,
+  "duration": 4.881,
+  "text": "advertising around a million tokens"
+ },
+ {
+  "start": 403.36,
+  "duration": 4.16,
+  "text": "worth of context. Context is just how"
+ },
+ {
+  "start": 405.52,
+  "duration": 4.239,
+  "text": "much the model holds in its head at"
+ },
+ {
+  "start": 407.52,
+  "duration": 4.72,
+  "text": "once. So longer context means more"
+ },
+ {
+  "start": 409.759,
+  "duration": 5.201,
+  "text": "memory directly. And then there's the"
+ },
+ {
+  "start": 412.24,
+  "duration": 5.36,
+  "text": "agentic AI in fact where a model works"
+ },
+ {
+  "start": 414.96,
+  "duration": 4.72,
+  "text": "through a longer list of jobs. It takes"
+ },
+ {
+  "start": 417.6,
+  "duration": 3.28,
+  "text": "many steps instead of just answering one"
+ },
+ {
+  "start": 419.68,
+  "duration": 3.84,
+  "text": "question. And that's the most"
+ },
+ {
+  "start": 420.88,
+  "duration": 4.8,
+  "text": "memoryhungry thing anyone has built yet."
+ },
+ {
+  "start": 423.52,
+  "duration": 3.84,
+  "text": "But the thing is a genic work is where"
+ },
+ {
+  "start": 425.68,
+  "duration": 3.44,
+  "text": "the whole industry is heading. A model"
+ },
+ {
+  "start": 427.36,
+  "duration": 3.44,
+  "text": "answering a question just has to hold"
+ },
+ {
+  "start": 429.12,
+  "duration": 3.84,
+  "text": "that question. But say a model that"
+ },
+ {
+  "start": 430.8,
+  "duration": 4.56,
+  "text": "spends 4 hours working through a code"
+ },
+ {
+  "start": 432.96,
+  "duration": 4.799,
+  "text": "base. It tracks every file it's touched"
+ },
+ {
+  "start": 435.36,
+  "duration": 3.92,
+  "text": "and every decision it's made and it has"
+ },
+ {
+  "start": 437.759,
+  "duration": 3.921,
+  "text": "to hold all of that at once. Now"
+ },
+ {
+  "start": 439.28,
+  "duration": 4.8,
+  "text": "multiply that by every coder moving to"
+ },
+ {
+  "start": 441.68,
+  "duration": 4.72,
+  "text": "agents and every big company is doing"
+ },
+ {
+  "start": 444.08,
+  "duration": 4.559,
+  "text": "the same thing. So the memory need grows"
+ },
+ {
+  "start": 446.4,
+  "duration": 4.239,
+  "text": "way faster than the work does because"
+ },
+ {
+  "start": 448.639,
+  "duration": 4.641,
+  "text": "it's compounding. Now there's a second"
+ },
+ {
+  "start": 450.639,
+  "duration": 4.56,
+  "text": "wave of demand behind this one and I"
+ },
+ {
+  "start": 453.28,
+  "duration": 3.84,
+  "text": "don't think the market has priced it in"
+ },
+ {
+  "start": 455.199,
+  "duration": 4.241,
+  "text": "at all. And that second wave is"
+ },
+ {
+  "start": 457.12,
+  "duration": 4.88,
+  "text": "robotics. Every humanoid robot and every"
+ },
+ {
+  "start": 459.44,
+  "duration": 4.879,
+  "text": "self-driving car is really a computer"
+ },
+ {
+  "start": 462.0,
+  "duration": 4.72,
+  "text": "and it has to run models locally with no"
+ },
+ {
+  "start": 464.319,
+  "duration": 4.72,
+  "text": "data center to lean on. Elon is aspiring"
+ },
+ {
+  "start": 466.72,
+  "duration": 5.199,
+  "text": "to build a million humanoid robots a"
+ },
+ {
+  "start": 469.039,
+  "duration": 5.44,
+  "text": "year as soon as possible. JP Morgan has"
+ },
+ {
+  "start": 471.919,
+  "duration": 4.641,
+  "text": "external sales predicted as early as the"
+ },
+ {
+  "start": 474.479,
+  "duration": 4.16,
+  "text": "second half of 2027. Each of those"
+ },
+ {
+  "start": 476.56,
+  "duration": 3.759,
+  "text": "devices needs memory and that's in a"
+ },
+ {
+  "start": 478.639,
+  "duration": 3.601,
+  "text": "market that already can't supply the"
+ },
+ {
+  "start": 480.319,
+  "duration": 4.481,
+  "text": "data centers. So why might this cycle"
+ },
+ {
+  "start": 482.24,
+  "duration": 5.519,
+  "text": "behave differently to other ones? Well,"
+ },
+ {
+  "start": 484.8,
+  "duration": 5.36,
+  "text": "the bull case rests on maths that's hard"
+ },
+ {
+  "start": 487.759,
+  "duration": 4.72,
+  "text": "to ignore. Roughly 100 GW of new data"
+ },
+ {
+  "start": 490.16,
+  "duration": 5.28,
+  "text": "center facility capacity is coming"
+ },
+ {
+  "start": 492.479,
+  "duration": 6.16,
+  "text": "online globally. That's between 2026 and"
+ },
+ {
+  "start": 495.44,
+  "duration": 4.96,
+  "text": "2030. So about 5 years. So that's a huge"
+ },
+ {
+  "start": 498.639,
+  "duration": 4.0,
+  "text": "amount of memory chips which will be"
+ },
+ {
+  "start": 500.4,
+  "duration": 5.04,
+  "text": "required. And building a high bandwidth"
+ },
+ {
+  "start": 502.639,
+  "duration": 4.24,
+  "text": "memory fab takes at least 3 years. And"
+ },
+ {
+  "start": 505.44,
+  "duration": 3.68,
+  "text": "to be honest, that's from a site you've"
+ },
+ {
+  "start": 506.879,
+  "duration": 4.961,
+  "text": "already got. A brand new facility can"
+ },
+ {
+  "start": 509.12,
+  "duration": 6.399,
+  "text": "take as much as five. Samsung said this"
+ },
+ {
+  "start": 511.84,
+  "duration": 6.8,
+  "text": "on the 13th of July 2026. Building a new"
+ },
+ {
+  "start": 515.519,
+  "duration": 5.041,
+  "text": "fab to getting your first wafers is more"
+ },
+ {
+  "start": 518.64,
+  "duration": 3.92,
+  "text": "than three and a half year weight. And"
+ },
+ {
+  "start": 520.56,
+  "duration": 4.8,
+  "text": "Samsung sees no meaningful extra"
+ },
+ {
+  "start": 522.56,
+  "duration": 5.36,
+  "text": "industry supply through 2028. And the"
+ },
+ {
+  "start": 525.36,
+  "duration": 5.919,
+  "text": "manufacturing footprint memory requires"
+ },
+ {
+  "start": 527.92,
+  "duration": 5.359,
+  "text": "is around three times the space of other"
+ },
+ {
+  "start": 531.279,
+  "duration": 4.081,
+  "text": "chips. So that's what's been happening"
+ },
+ {
+  "start": 533.279,
+  "duration": 4.801,
+  "text": "so far. The three makers have shifted"
+ },
+ {
+  "start": 535.36,
+  "duration": 4.56,
+  "text": "capacity towards AI memory which has"
+ },
+ {
+  "start": 538.08,
+  "duration": 4.96,
+  "text": "left normal memory really short."
+ },
+ {
+  "start": 539.92,
+  "duration": 6.64,
+  "text": "Trendforce has HBM at about 9% of DRAM"
+ },
+ {
+  "start": 543.04,
+  "duration": 6.479,
+  "text": "bits in 2026 and that's about 22% of"
+ },
+ {
+  "start": 546.56,
+  "duration": 4.64,
+  "text": "DRAM wafers and a few years ago that was"
+ },
+ {
+  "start": 549.519,
+  "duration": 4.0,
+  "text": "basically nothing. So smartphone"
+ },
+ {
+  "start": 551.2,
+  "duration": 4.8,
+  "text": "shipments are forecast to fall around"
+ },
+ {
+  "start": 553.519,
+  "duration": 5.041,
+  "text": "14% this year. Phones and laptops are"
+ },
+ {
+  "start": 556.0,
+  "duration": 4.64,
+  "text": "being starved so the data centers can be"
+ },
+ {
+  "start": 558.56,
+  "duration": 5.279,
+  "text": "fed and SKH Highix has warned the"
+ },
+ {
+  "start": 560.64,
+  "duration": 5.36,
+  "text": "shortage could last past 2030. Now, the"
+ },
+ {
+  "start": 563.839,
+  "duration": 4.721,
+  "text": "pressure has reached firms who never"
+ },
+ {
+  "start": 566.0,
+  "duration": 5.519,
+  "text": "talk about memory prices. Tim Cook on"
+ },
+ {
+  "start": 568.56,
+  "duration": 5.44,
+  "text": "the 13th of July called it a 100red-year"
+ },
+ {
+  "start": 571.519,
+  "duration": 5.201,
+  "text": "flood on the memory pricing. Tim Cook"
+ },
+ {
+  "start": 574.0,
+  "duration": 5.44,
+  "text": "also raised Mac and iPad prices. And"
+ },
+ {
+  "start": 576.72,
+  "duration": 5.119,
+  "text": "back in January, Elon said his main"
+ },
+ {
+  "start": 579.44,
+  "duration": 5.76,
+  "text": "limiting factor was chip production. So,"
+ },
+ {
+  "start": 581.839,
+  "duration": 6.0,
+  "text": "Tesla needs Terraab or it stays limited"
+ },
+ {
+  "start": 585.2,
+  "duration": 5.28,
+  "text": "by supplier output. So, what did Tesla"
+ },
+ {
+  "start": 587.839,
+  "duration": 4.961,
+  "text": "do? Well, it chose to make a fab. That's"
+ },
+ {
+  "start": 590.48,
+  "duration": 5.2,
+  "text": "the project called Terapab. The official"
+ },
+ {
+  "start": 592.8,
+  "duration": 5.84,
+  "text": "first phase is an investment of $16.8"
+ },
+ {
+  "start": 595.68,
+  "duration": 5.36,
+  "text": "billion. But scaled, Terrafab can't"
+ },
+ {
+  "start": 598.64,
+  "duration": 6.16,
+  "text": "meaningfully fix Tesla's chip supply"
+ },
+ {
+  "start": 601.04,
+  "duration": 5.76,
+  "text": "before 2030. So this crisis is so big, a"
+ },
+ {
+  "start": 604.8,
+  "duration": 4.479,
+  "text": "company is spending billions this decade"
+ },
+ {
+  "start": 606.8,
+  "duration": 3.92,
+  "text": "on a problem it won't solve until next."
+ },
+ {
+  "start": 609.279,
+  "duration": 3.441,
+  "text": "And that's just how long physical"
+ },
+ {
+  "start": 610.72,
+  "duration": 4.0,
+  "text": "capacity takes, which I still find"
+ },
+ {
+  "start": 612.72,
+  "duration": 4.48,
+  "text": "bonkers to be honest. So the fastest"
+ },
+ {
+  "start": 614.72,
+  "duration": 4.88,
+  "text": "builder in the world, Elon Musk, decided"
+ },
+ {
+  "start": 617.2,
+  "duration": 4.72,
+  "text": "to build his own supply and even Elon"
+ },
+ {
+  "start": 619.6,
+  "duration": 4.96,
+  "text": "can't get it done this decade. Now, how"
+ },
+ {
+  "start": 621.92,
+  "duration": 4.88,
+  "text": "bad is this one layer up? Well, the same"
+ },
+ {
+  "start": 624.56,
+  "duration": 4.32,
+  "text": "shortage looks a bit different because"
+ },
+ {
+  "start": 626.8,
+  "duration": 4.08,
+  "text": "data centers keep getting bigger. And"
+ },
+ {
+  "start": 628.88,
+  "duration": 3.68,
+  "text": "demand for the AI chips has done nothing"
+ },
+ {
+  "start": 630.88,
+  "duration": 4.16,
+  "text": "but climb. So, the demand question for"
+ },
+ {
+  "start": 632.56,
+  "duration": 4.719,
+  "text": "AI hardware used to be a bit of a guess,"
+ },
+ {
+  "start": 635.04,
+  "duration": 4.16,
+  "text": "but it isn't anymore because the cloud"
+ },
+ {
+  "start": 637.279,
+  "duration": 3.521,
+  "text": "companies are publishing it. So, look at"
+ },
+ {
+  "start": 639.2,
+  "duration": 4.079,
+  "text": "work that's been signed but not"
+ },
+ {
+  "start": 640.8,
+  "duration": 6.24,
+  "text": "delivered. Money buyers have already"
+ },
+ {
+  "start": 643.279,
+  "duration": 6.321,
+  "text": "promised. Microsoft sits at $678"
+ },
+ {
+  "start": 647.04,
+  "duration": 6.96,
+  "text": "billion. Amazon's cloud arm sat at"
+ },
+ {
+  "start": 649.6,
+  "duration": 6.72,
+  "text": "around 164 billion which jumped to 496"
+ },
+ {
+  "start": 654.0,
+  "duration": 4.32,
+  "text": "billion in a single quarter in their"
+ },
+ {
+  "start": 656.32,
+  "duration": 6.16,
+  "text": "last quarter. And Google Cloud remaining"
+ },
+ {
+  "start": 658.32,
+  "duration": 6.32,
+  "text": "performance obligations are $513.9"
+ },
+ {
+  "start": 662.48,
+  "duration": 4.0,
+  "text": "billion. So that's signed work they"
+ },
+ {
+  "start": 664.64,
+  "duration": 3.439,
+  "text": "haven't delivered yet. So add those"
+ },
+ {
+  "start": 666.48,
+  "duration": 3.84,
+  "text": "three together and you're over a"
+ },
+ {
+  "start": 668.079,
+  "duration": 5.041,
+  "text": "trillion half dollars. That's signed"
+ },
+ {
+  "start": 670.32,
+  "duration": 4.4,
+  "text": "cloud work sitting in order books and"
+ },
+ {
+  "start": 673.12,
+  "duration": 3.6,
+  "text": "it's all waiting on infrastructure that"
+ },
+ {
+  "start": 674.72,
+  "duration": 3.52,
+  "text": "hasn't been built. So that's pretty much"
+ },
+ {
+  "start": 676.72,
+  "duration": 4.16,
+  "text": "the entire argument for the"
+ },
+ {
+  "start": 678.24,
+  "duration": 4.56,
+  "text": "infrastructure layer in one statistic."
+ },
+ {
+  "start": 680.88,
+  "duration": 4.88,
+  "text": "And you got to remember those aren't"
+ },
+ {
+  "start": 682.8,
+  "duration": 4.719,
+  "text": "forecasts. They're signed contracts. And"
+ },
+ {
+  "start": 685.76,
+  "duration": 3.519,
+  "text": "every single one of those dollars is"
+ },
+ {
+  "start": 687.519,
+  "duration": 3.841,
+  "text": "ending up in physical infrastructure."
+ },
+ {
+  "start": 689.279,
+  "duration": 4.881,
+  "text": "That's AI chips, memory, networking,"
+ },
+ {
+  "start": 691.36,
+  "duration": 4.719,
+  "text": "power gear, and cooling. Software often"
+ },
+ {
+  "start": 694.16,
+  "duration": 4.32,
+  "text": "gets all the attention and the big price"
+ },
+ {
+  "start": 696.079,
+  "duration": 5.281,
+  "text": "tags. But the real constraint is a"
+ },
+ {
+  "start": 698.48,
+  "duration": 4.96,
+  "text": "supply chain of physical things. And"
+ },
+ {
+  "start": 701.36,
+  "duration": 3.919,
+  "text": "those things have lead times measured in"
+ },
+ {
+  "start": 703.44,
+  "duration": 3.68,
+  "text": "years. And to be honest, all of this"
+ },
+ {
+  "start": 705.279,
+  "duration": 4.56,
+  "text": "stacks up. Nvidia's last reported"
+ },
+ {
+  "start": 707.12,
+  "duration": 6.8,
+  "text": "quarter in April printed revenue at"
+ },
+ {
+  "start": 709.839,
+  "duration": 6.321,
+  "text": "$81.6 billion. And 75 billion of that"
+ },
+ {
+  "start": 713.92,
+  "duration": 4.72,
+  "text": "was data centers alone. And every one of"
+ },
+ {
+  "start": 716.16,
+  "duration": 4.239,
+  "text": "those systems needs memory around it. So"
+ },
+ {
+  "start": 718.64,
+  "duration": 4.4,
+  "text": "the chip demand and the memory demand"
+ },
+ {
+  "start": 720.399,
+  "duration": 4.721,
+  "text": "are really the same story twice. Right"
+ },
+ {
+  "start": 723.04,
+  "duration": 4.16,
+  "text": "before I show you the most interesting"
+ },
+ {
+  "start": 725.12,
+  "duration": 3.68,
+  "text": "part of this whole thing, if you want to"
+ },
+ {
+  "start": 727.2,
+  "duration": 3.439,
+  "text": "get your head around who all these"
+ },
+ {
+  "start": 728.8,
+  "duration": 4.8,
+  "text": "players actually are, that's what the AI"
+ },
+ {
+  "start": 730.639,
+  "duration": 5.121,
+  "text": "landscape course is for. It's a 0 to1 on"
+ },
+ {
+  "start": 733.6,
+  "duration": 4.239,
+  "text": "the key companies in AI. We're working"
+ },
+ {
+  "start": 735.76,
+  "duration": 4.56,
+  "text": "on a big update to it now. It's"
+ },
+ {
+  "start": 737.839,
+  "duration": 4.321,
+  "text": "currently 50% off until midnight on"
+ },
+ {
+  "start": 740.32,
+  "duration": 4.24,
+  "text": "Wednesday, and that's the cheapest it'll"
+ },
+ {
+  "start": 742.16,
+  "duration": 4.64,
+  "text": "ever be. Buy before then, and you'll get"
+ },
+ {
+  "start": 744.56,
+  "duration": 5.12,
+  "text": "the big update when it lands. Link is"
+ },
+ {
+  "start": 746.8,
+  "duration": 4.479,
+  "text": "below. Right, let's get to SpaceX"
+ },
+ {
+  "start": 749.68,
+  "duration": 3.92,
+  "text": "because SpaceX has become one of the"
+ },
+ {
+  "start": 751.279,
+  "duration": 4.401,
+  "text": "biggest buyers of compute on the planet"
+ },
+ {
+  "start": 753.6,
+  "duration": 4.799,
+  "text": "and one of the biggest sellers, too. And"
+ },
+ {
+  "start": 755.68,
+  "duration": 5.12,
+  "text": "that spot creates a really odd setup."
+ },
+ {
+  "start": 758.399,
+  "duration": 5.12,
+  "text": "SpaceX's AI division did two and a half"
+ },
+ {
+  "start": 760.8,
+  "duration": 6.159,
+  "text": "billion in the second quarter of 2026,"
+ },
+ {
+  "start": 763.519,
+  "duration": 5.601,
+  "text": "and that's up from just $737 million a"
+ },
+ {
+  "start": 766.959,
+  "duration": 4.961,
+  "text": "year before. Its cloud deals with"
+ },
+ {
+  "start": 769.12,
+  "duration": 6.159,
+  "text": "Google, Anthropic, and Reflection AI"
+ },
+ {
+  "start": 771.92,
+  "duration": 6.4,
+  "text": "could top 76 billion, and they run"
+ },
+ {
+  "start": 775.279,
+  "duration": 5.281,
+  "text": "through to 2029 if none of them get"
+ },
+ {
+  "start": 778.32,
+  "duration": 4.4,
+  "text": "cancelled. But this is where it gets"
+ },
+ {
+  "start": 780.56,
+  "duration": 4.24,
+  "text": "pretty interesting for me. On the 6th of"
+ },
+ {
+  "start": 782.72,
+  "duration": 5.119,
+  "text": "May, Anthropic rented basically all the"
+ },
+ {
+  "start": 784.8,
+  "duration": 5.2,
+  "text": "compute at SpaceX's Colossus 1. at its"
+ },
+ {
+  "start": 787.839,
+  "duration": 5.761,
+  "text": "site over in Memphis, Tennessee. So that"
+ },
+ {
+  "start": 790.0,
+  "duration": 6.72,
+  "text": "cashes in at $1.25 billion a month and"
+ },
+ {
+  "start": 793.6,
+  "duration": 5.359,
+  "text": "that rent runs through to May 2029. So"
+ },
+ {
+  "start": 796.72,
+  "duration": 3.919,
+  "text": "that's about a $15 billion a year run"
+ },
+ {
+  "start": 798.959,
+  "duration": 3.921,
+  "text": "rate. And it's rather funny because"
+ },
+ {
+  "start": 800.639,
+  "duration": 4.801,
+  "text": "SpaceX sells products that compete"
+ },
+ {
+  "start": 802.88,
+  "duration": 4.88,
+  "text": "directly with Anthropic's own. In May,"
+ },
+ {
+  "start": 805.44,
+  "duration": 4.8,
+  "text": "XAI launched Grock Build, a"
+ },
+ {
+  "start": 807.76,
+  "duration": 4.72,
+  "text": "terminalbased coding agent. So that's"
+ },
+ {
+  "start": 810.24,
+  "duration": 5.039,
+  "text": "basically aimed straight at Claude Code."
+ },
+ {
+  "start": 812.48,
+  "duration": 5.44,
+  "text": "Then in August, now called SpaceX AI"
+ },
+ {
+  "start": 815.279,
+  "duration": 4.161,
+  "text": "after the merger launched Grobot. And to"
+ },
+ {
+  "start": 817.92,
+  "duration": 3.599,
+  "text": "be honest, I've been completely addicted"
+ },
+ {
+  "start": 819.44,
+  "duration": 3.839,
+  "text": "to it. It's an agent platform built"
+ },
+ {
+  "start": 821.519,
+  "duration": 4.0,
+  "text": "around AI teammates, and this is"
+ },
+ {
+  "start": 823.279,
+  "duration": 4.641,
+  "text": "basically a competitor with OpenClaw,"
+ },
+ {
+  "start": 825.519,
+  "duration": 5.12,
+  "text": "Hermes, and Claw Cowwork. So Anthropic"
+ },
+ {
+  "start": 827.92,
+  "duration": 5.2,
+  "text": "pays SpaceX billions a year for the"
+ },
+ {
+  "start": 830.639,
+  "duration": 4.64,
+  "text": "computer power it needs. SpaceX uses"
+ },
+ {
+  "start": 833.12,
+  "duration": 4.24,
+  "text": "hardware to build products that compete"
+ },
+ {
+  "start": 835.279,
+  "duration": 4.0,
+  "text": "with Anthropic, and SpaceX owns the"
+ },
+ {
+  "start": 837.36,
+  "duration": 4.64,
+  "text": "buildings, and SpaceX built them faster"
+ },
+ {
+  "start": 839.279,
+  "duration": 5.201,
+  "text": "than anyone else. Plus, Elon said on the"
+ },
+ {
+  "start": 842.0,
+  "duration": 4.72,
+  "text": "4th of August, it's exclusive to Nvidia."
+ },
+ {
+  "start": 844.48,
+  "duration": 4.56,
+  "text": "Now, that's an awkward spot to be in for"
+ },
+ {
+  "start": 846.72,
+  "duration": 4.239,
+  "text": "a buyer. In this game, I think whoever"
+ },
+ {
+  "start": 849.04,
+  "duration": 4.239,
+  "text": "owns the physical space has all the"
+ },
+ {
+  "start": 850.959,
+  "duration": 4.32,
+  "text": "leverage, far more of it than whoever"
+ },
+ {
+  "start": 853.279,
+  "duration": 4.0,
+  "text": "owns the model, because a model can be"
+ },
+ {
+  "start": 855.279,
+  "duration": 4.24,
+  "text": "rebuilt, whereas you can't just click"
+ },
+ {
+  "start": 857.279,
+  "duration": 4.721,
+  "text": "your fingers and have a data center. And"
+ },
+ {
+  "start": 859.519,
+  "duration": 4.32,
+  "text": "look at how the money moves. Anthropic"
+ },
+ {
+  "start": 862.0,
+  "duration": 4.399,
+  "text": "sends billions a year to SpaceX for"
+ },
+ {
+  "start": 863.839,
+  "duration": 5.201,
+  "text": "compute. SpaceX uses that money to build"
+ },
+ {
+  "start": 866.399,
+  "duration": 5.44,
+  "text": "more sites. Then SpaceX rents those out"
+ },
+ {
+  "start": 869.04,
+  "duration": 4.88,
+  "text": "to even more renters and SpaceX is also"
+ },
+ {
+  "start": 871.839,
+  "duration": 4.721,
+  "text": "building products aimed at anthropics"
+ },
+ {
+  "start": 873.92,
+  "duration": 4.8,
+  "text": "market. So the buyer is helping fund a"
+ },
+ {
+  "start": 876.56,
+  "duration": 4.24,
+  "text": "rival. So to me, owning the building"
+ },
+ {
+  "start": 878.72,
+  "duration": 4.4,
+  "text": "looks like everything. So if you've made"
+ },
+ {
+  "start": 880.8,
+  "duration": 4.115,
+  "text": "it this far into the video, that means"
+ },
+ {
+  "start": 883.12,
+  "duration": 4.0,
+  "text": "you probably quite like the content we"
+ },
+ {
+  "start": 884.915,
+  "duration": 4.685,
+  "text": "[music] make. I've spent almost a decade"
+ },
+ {
+  "start": 887.12,
+  "duration": 4.399,
+  "text": "making social media content, including"
+ },
+ {
+  "start": 889.6,
+  "duration": 4.4,
+  "text": "helping founders, creators, [music]"
+ },
+ {
+  "start": 891.519,
+  "duration": 5.281,
+  "text": "and businesses grow and make money on"
+ },
+ {
+  "start": 894.0,
+  "duration": 5.12,
+  "text": "YouTube. So take Jeremy. He's got nearly"
+ },
+ {
+  "start": 896.8,
+  "duration": 4.24,
+  "text": "a million subscribers. Here's what he"
+ },
+ {
+  "start": 899.12,
+  "duration": 4.32,
+  "text": "had to say about us."
+ },
+ {
+  "start": 901.04,
+  "duration": 4.56,
+  "text": ">> So, it's a huge help. Um, it drives"
+ },
+ {
+  "start": 903.44,
+  "duration": 4.48,
+  "text": "revenue obviously as well. And, uh,"
+ },
+ {
+  "start": 905.6,
+  "duration": 3.599,
+  "text": "David's done an amazing job helping me"
+ },
+ {
+  "start": 907.92,
+  "duration": 3.195,
+  "text": "run that channel overall."
+ },
+ {
+  "start": 909.199,
+  "duration": 3.681,
+  "text": ">> And loads of other creators had the"
+ },
+ {
+  "start": 911.115,
+  "duration": 4.084,
+  "text": "[music] same thing to say. And then"
+ },
+ {
+  "start": 912.88,
+  "duration": 5.199,
+  "text": "there's Farad. We helped take his"
+ },
+ {
+  "start": 915.199,
+  "duration": 4.561,
+  "text": "channel from 40,000 subscribers to over"
+ },
+ {
+  "start": 918.079,
+  "duration": 4.401,
+  "text": "400,000. [music]"
+ },
+ {
+  "start": 919.76,
+  "duration": 5.519,
+  "text": "behind the scenes going from 40,000 to"
+ },
+ {
+  "start": 922.48,
+  "duration": 5.28,
+  "text": "400,000 subs has been down to David"
+ },
+ {
+  "start": 925.279,
+  "duration": 4.401,
+  "text": "Carbot and his team, my wonderful"
+ },
+ {
+  "start": 927.76,
+  "duration": 4.48,
+  "text": "editor. Without him, this channel would"
+ },
+ {
+  "start": 929.68,
+  "duration": 5.67,
+  "text": "have been a shadow of its former self."
+ },
+ {
+  "start": 932.24,
+  "duration": 5.68,
+  "text": "And even Elon Musk has shared our work,"
+ },
+ {
+  "start": 935.35,
+  "duration": 5.13,
+  "text": "[music] mentioned me, and follows me on"
+ },
+ {
+  "start": 937.92,
+  "duration": 4.32,
+  "text": "X. We help people grow on YouTube, from"
+ },
+ {
+  "start": 940.48,
+  "duration": 3.76,
+  "text": "creators who haven't started yet to"
+ },
+ {
+  "start": 942.24,
+  "duration": 4.48,
+  "text": "businesses looking to grow. Check out"
+ },
+ {
+  "start": 944.24,
+  "duration": 4.719,
+  "text": "the link below for more info or to book"
+ },
+ {
+  "start": 946.72,
+  "duration": 4.16,
+  "text": "a call. [music] And also, if you want to"
+ },
+ {
+  "start": 948.959,
+  "duration": 4.081,
+  "text": "purchase a course on either AI or"
+ },
+ {
+  "start": 950.88,
+  "duration": 4.24,
+  "text": "Palanteer, links are below for that,"
+ },
+ {
+  "start": 953.04,
+  "duration": 4.0,
+  "text": "too. Thanks to all the members who help"
+ },
+ {
+  "start": 955.12,
+  "duration": 4.56,
+  "text": "support the channel. They get member"
+ },
+ {
+  "start": 957.04,
+  "duration": 4.56,
+  "text": "only videos and early access to content."
+ },
+ {
+  "start": 959.68,
+  "duration": 3.04,
+  "text": "If you haven't already, hit subscribe,"
+ },
+ {
+  "start": 961.6,
+  "duration": 4.08,
+  "text": "and I'll see you [music] in the next"
+ },
+ {
+  "start": 962.72,
+  "duration": 2.96,
+  "text": "one. Cheers."
+ }
+]

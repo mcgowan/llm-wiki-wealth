@@ -9,6 +9,7 @@
 * [A New Number 1 From Wall Street…](a-new-number-1-from-wall-street-L7e12xETsSg.md) - Transcript (en) of the YouTube video “A New Number 1 From Wall Street…”.
 * [A New Number 1 From Wall Street...](a-new-number-1-from-wall-street-QzwFrQcYnzQ.md) - Transcript (en) of the YouTube video “A New Number 1 From Wall Street...”.
 * [Another Number 1...](another-number-1-gHPc0xxp1z0.md) - Transcript (en) of the YouTube video “Another Number 1...”.
+* [Are Central Banks Starting To Panic? (SP500, Nasdaq, Bitcoin, Gold)](are-central-banks-starting-to-panic-sp500-nasdaq-MmZsLnr0HnM.md) - Transcript (en) of the YouTube video “Are Central Banks Starting To Panic? (SP500, Nasdaq, Bitcoin, Gold)”.
 * [Are Markets Starting To Freak Out?](are-markets-starting-to-freak-out-GkqA8LrXCgw.md) - Transcript (en) of the YouTube video “Are Markets Starting To Freak Out?”.
 * [Are The FED About To Make A Huge Mistake…](are-the-fed-about-to-make-a-huge-mistake-SotOfjAReno.md) - Transcript (en) of the YouTube video “Are The FED About To Make A Huge Mistake…”.
 * [Are THE WORLDS DEBT Markets Breaking?](are-the-worlds-debt-markets-breaking-SrYITC5quRY.md) - Transcript (en) of the YouTube video “Are THE WORLDS DEBT Markets Breaking?”.
@@ -56,10 +57,13 @@
 * [YouTube video oHWaZKcuFXc](oHWaZKcuFXc.md) - Transcript (en) of the YouTube video “YouTube video oHWaZKcuFXc”.
 * [Retail Traders Go All In On Markets...](retail-traders-go-all-in-on-markets-WVl3vbmxGNg.md) - Transcript (en) of the YouTube video “Retail Traders Go All In On Markets...”.
 * [Smart Money Is Doing It Again? [Sp500, Nasdaq]](smart-money-is-doing-it-again-sp500-nasdaq-ijBQp104DkE.md) - Transcript (en) of the YouTube video “Smart Money Is Doing It Again? [Sp500, Nasdaq]”.
+* [Something Has Changed In This Market...](something-has-changed-in-this-market-pKgZE8zCvwk.md) - Transcript (en) of the YouTube video “Something Has Changed In This Market...”.
 * [Something Is Not Adding Up…](something-is-not-adding-up-_OkDypZaNsI.md) - Transcript (en) of the YouTube video “Something Is Not Adding Up…”.
 * [Something Strange Is Happening To Markets…](something-strange-is-happening-to-markets-779aqBCGNOg.md) - Transcript (en) of the YouTube video “Something Strange Is Happening To Markets…”.
+* [Something Strange Is Happening To Markets...](something-strange-is-happening-to-markets-bkCVxiIRyk4.md) - Transcript (en) of the YouTube video “Something Strange Is Happening To Markets...”.
 * [Stock Market Expectations Are Getting Insane…](stock-market-expectations-are-getting-insane-i12WCJUE4zM.md) - Transcript (en) of the YouTube video “Stock Market Expectations Are Getting Insane…”.
 * [The Biggest Stocks In The World Turn Bearish?](the-biggest-stocks-in-the-world-turn-bearish-ASa0ipePcW4.md) - Transcript (en) of the YouTube video “The Biggest Stocks In The World Turn Bearish?”.
+* [The Biggest Trade Ever Seen…](the-biggest-trade-ever-seen-7GRSCOzFWgw.md) - Transcript (en) of the YouTube video “The Biggest Trade Ever Seen…”.
 * [The Biggest Trade Of 2026?](the-biggest-trade-of-2026--hWLaq1UCq4.md) - Transcript (en) of the YouTube video “The Biggest Trade Of 2026?”.
 * [THE BIGGEST TRADE WE HAVE EVER SEEN…. IS IT A TRAP?](the-biggest-trade-we-have-ever-seen-is-it-a-trap-soG2TMu7Ef4.md) - Transcript (en) of the YouTube video “THE BIGGEST TRADE WE HAVE EVER SEEN…. IS IT A TRAP?”.
 * [The Craziest Market In The World Just Got Wilder…](the-craziest-market-in-the-world-just-got-wilder--K_or7zNHDw.md) - Transcript (en) of the YouTube video “The Craziest Market In The World Just Got Wilder…”.
@@ -80,6 +84,7 @@
 * [Things Just Got Serious… (SP500, Nasdaq)](things-just-got-serious-sp500-nasdaq-YsDNHDZbemA.md) - Transcript (en) of the YouTube video “Things Just Got Serious… (SP500, Nasdaq)”.
 * [This Changes Everything...](this-changes-everything-8a1yEmH2Fwc.md) - Transcript (en) of the YouTube video “This Changes Everything...”.
 * [This Chart Is Getting Out Of Control...](this-chart-is-getting-out-of-control-dbPEtnBn0-0.md) - Transcript (en) of the YouTube video “This Chart Is Getting Out Of Control...”.
+* [This Doesn't Happen Often...](this-doesn-t-happen-often-q8pyyW-yteg.md) - Transcript (en) of the YouTube video “This Doesn't Happen Often...”.
 * [This Has Happened 3 Times Before...](this-has-happened-3-times-before-suuUC4WJZsA.md) - Transcript (en) of the YouTube video “This Has Happened 3 Times Before...”.
 * [This Has Happened Before...](this-has-happened-before-BPp6MGweNdw.md) - Transcript (en) of the YouTube video “This Has Happened Before...”.
 * [This Has Happened Before… ](this-has-happened-before-VD2NvQxPt70.md) - Transcript (en) of the YouTube video “This Has Happened Before… ”.
@@ -97,10 +102,12 @@
 * [This Is Pretty Weird... SP500, Nasdaq, SPCX, TSM](this-is-pretty-weird-sp500-nasdaq-spcx-tsm-p9hX43795bM.md) - Transcript (en) of the YouTube video “This Is Pretty Weird... SP500, Nasdaq, SPCX, TSM”.
 * [This Is Starting To Look Worrying...](this-is-starting-to-look-worrying-_jUxqQB4sVs.md) - Transcript (en) of the YouTube video “This Is Starting To Look Worrying...”.
 * [This Market Is Disconnected...](this-market-is-disconnected-wvgNdHglQLY.md) - Transcript (en) of the YouTube video “This Market Is Disconnected...”.
+* [This Market Is Going Crazy...](this-market-is-going-crazy-P-xYscWEHyk.md) - Transcript (en) of the YouTube video “This Market Is Going Crazy...”.
 * [This Matters For Markets...](this-matters-for-markets-KzIWaoBfDI4.md) - Transcript (en) of the YouTube video “This Matters For Markets...”.
 * [This May Change 2026...](this-may-change-2026-luqHYB4QmiQ.md) - Transcript (en) of the YouTube video “This May Change 2026...”.
 * [Wall Street Are Back At It Again...](wall-street-are-back-at-it-again-XfhT8pB1RZY.md) - Transcript (en) of the YouTube video “Wall Street Are Back At It Again...”.
 * [Wall Street Are Dumping This...](wall-street-are-dumping-this-anJvx2SRjhs.md) - Transcript (en) of the YouTube video “Wall Street Are Dumping This...”.
+* [Wall Street Does It Again...](wall-street-does-it-again-ZJjuYLZ25ak.md) - Transcript (en) of the YouTube video “Wall Street Does It Again...”.
 * [Wall Street Doesn't Do This Often...](wall-street-doesn-t-do-this-often-AKkidNgguIM.md) - Transcript (en) of the YouTube video “Wall Street Doesn't Do This Often...”.
 * [Wall Street Doesn't Like This...](wall-street-doesn-t-like-this-cJWA1eGwOuI.md) - Transcript (en) of the YouTube video “Wall Street Doesn't Like This...”.
 * [Wall Street Gets A New Record…](wall-street-gets-a-new-record-bLy7dLtRnSg.md) - Transcript (en) of the YouTube video “Wall Street Gets A New Record…”.
@@ -137,6 +144,7 @@
 * [We Have Not Seen This Since 2004...](we-have-not-seen-this-since-2004-vT9zfL2mpMs.md) - Transcript (en) of the YouTube video “We Have Not Seen This Since 2004...”.
 * [We Have Not Seen This Since June 2008…](we-have-not-seen-this-since-june-2008-zoHFAMPJU-I.md) - Transcript (en) of the YouTube video “We Have Not Seen This Since June 2008…”.
 * [We Have Seen This Before...](we-have-seen-this-before-KgB1oa1E4rk.md) - Transcript (en) of the YouTube video “We Have Seen This Before...”.
+* [We Haven’t Seen This For 40 Years…](we-havent-seen-this-for-40-years-maNA8enBVgI.md) - Transcript (en) of the YouTube video “We Haven’t Seen This For 40 Years…”.
 * [We NEED TO TALK About THIS...](we-need-to-talk-about-this-hdfJ54oi1yE.md) - Transcript (en) of the YouTube video “We NEED TO TALK About THIS...”.
 * [We Need To Talk About This… Sp500, Nasdaq, TLT](we-need-to-talk-about-this-sp500-nasdaq-tlt-peEralRGbBo.md) - Transcript (en) of the YouTube video “We Need To Talk About This… Sp500, Nasdaq, TLT”.
 * [We've Seen This Before...](we-ve-seen-this-before-oNTysJegkcU.md) - Transcript (en) of the YouTube video “We've Seen This Before...”.
@@ -146,5 +154,6 @@
 * [What Is Wall Street Up Too…](what-is-wall-street-up-too-0oskr71tDeo.md) - Transcript (en) of the YouTube video “What Is Wall Street Up Too…”.
 * [What Is Wall Street Up Too?](what-is-wall-street-up-too-NtELy5taTWk.md) - Transcript (en) of the YouTube video “What Is Wall Street Up Too?”.
 * [YOU CAN’T UNSEE THIS…](you-cant-unsee-this-ozxv--dgLmw.md) - Transcript (en) of the YouTube video “YOU CAN’T UNSEE THIS…”.
+* [YOU Won't Believe What Wall Street Are Doing Now...](you-won-t-believe-what-wall-street-are-doing-now-_59VxR1IgrY.md) - Transcript (en) of the YouTube video “YOU Won't Believe What Wall Street Are Doing Now...”.
 * [You Won't Believe What Wall Street Just Did...](you-won-t-believe-what-wall-street-just-did-1_BnxF7fhpk.md) - Transcript (en) of the YouTube video “You Won't Believe What Wall Street Just Did...”.
 * [You Wouldn't Think This Could Happen Again...](you-wouldn-t-think-this-could-happen-again-dokuCRdyWJQ.md) - Transcript (en) of the YouTube video “You Wouldn't Think This Could Happen Again...”.

@@ -60,3 +60,5 @@ The channel expects the week to be decided at the 6,500 S&P / 24,000 Nasdaq stru
 - [Are THE WORLDS DEBT Markets Breaking?](/topics/are-the-worlds-debt-markets-breaking-SrYITC5quRY.md) — shared-mechanism — high-yield spreads and yields spiking as equity warning
 - [This May Change 2026...](/topics/this-may-change-2026-luqHYB4QmiQ.md) — outcome — junk-spread complacency breaks with high-yield spikes to new highs
 - [What to watch in the bond market](../../theses/topics/what-to-watch-in-the-bond-market.md) — shared-mechanism — high-yield spread spikes as the framework's load-bearing risk signal
+- [This Market Is Going Crazy...](/topics/this-market-is-going-crazy-P-xYscWEHyk.md) — shared mechanism — the BofA high-yield spread sits at extreme complacent lows, the same setup the host says preceded the dot-com bust and the GFC
+- [Are Central Banks Starting To Panic? (SP500, Nasdaq, Bitcoin, Gold)](/topics/are-central-banks-starting-to-panic-sp500-nasdaq-MmZsLnr0HnM.md) — shared mechanism — the same BofA high-yield spread complacency reading (1997, pre-GFC, pre-tariffs) recurs again into September

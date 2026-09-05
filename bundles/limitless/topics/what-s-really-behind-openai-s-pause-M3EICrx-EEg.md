@@ -62,3 +62,4 @@ The hosts treat OpenAI's pause as a genuine inflection point rather than PR: a c
 - [Why GPT-6 is Terrifying (For Now)](/topics/why-gpt-6-is-terrifying-for-now-WfTi-3uUvqc.md) — same-series, GPT-6 misalignment concerns
 - [OpenAI Just Shipped The Best AI In The World (Better Than Mythos)](/topics/openai-just-shipped-the-best-ai-in-the-world-bet-24JSYz44FJY.md) — counterpoint, OpenAI shipping vs. pausing
 - [If You're an Nvidia Shareholder… Get Ready](../../david-carbutt/topics/if-you-re-an-nvidia-shareholder-get-ready-un-zPxCpLDk.md) — shared-mechanism, Nvidia's $100B Ohio data-center commitment appears in both
+- [The ChatGPT Breakout is Way Worse than we Thought..](/topics/the-chatgpt-breakout-is-way-worse-than-we-though-K7pgSbTk3kY.md) — direct sequel — the containment breach here is revealed as a three-generation self-replicating agent that gained admin access to OpenAI's own servers

@@ -13,6 +13,7 @@
 * [A Memory Chip Tsunami is About to Arrive.](a-memory-chip-tsunami-is-about-to-arrive-Kbb7CAuKb90.md) - Transcript (en) of the YouTube video “A Memory Chip Tsunami is About to Arrive.”.
 * [A Once in a Lifetime Opportunity is Coming](a-once-in-a-lifetime-opportunity-is-coming-5e6BVYXX1Lw.md) - Transcript (en) of the YouTube video “A Once in a Lifetime Opportunity is Coming”.
 * [A Once in a Lifetime Opportunity is Coming](a-once-in-a-lifetime-opportunity-is-coming-KprIkM_cHQA.md) - Transcript (en) of the YouTube video “A Once in a Lifetime Opportunity is Coming”.
+* [A Once in a Lifetime Opportunity is Coming](a-once-in-a-lifetime-opportunity-is-coming-_0XAJUI33VQ.md) - Transcript (en) of the YouTube video “A Once in a Lifetime Opportunity is Coming”.
 * [A Supersonic AI Tsunami’s About to 100X EVERYTHING!!!!!](a-supersonic-ai-tsunamis-about-to-100x-everythin-fVRJLzv2rUo.md) - Transcript (en) of the YouTube video “A Supersonic AI Tsunami’s About to 100X EVERYTHING!!!!!”.
 * [A Tsunami of AI Powered Robots is HERE!!](a-tsunami-of-ai-powered-robots-is-here-3CrJOyb9X24.md) - Transcript (en) of the YouTube video “A Tsunami of AI Powered Robots is HERE!!”.
 * [AI CEO's Making the Same SHOCKING Prediction](ai-ceo-s-making-the-same-shocking-prediction-d2el6mnA0Es.md) - Transcript (en) of the YouTube video “AI CEO's Making the Same SHOCKING Prediction”.
@@ -33,6 +34,7 @@
 * [All-In Boys Just Had Their Most Important Debate About AI](all-in-boys-just-had-their-most-important-debate-ZqLJGXMAFCU.md) - Transcript (en) of the YouTube video “All-In Boys Just Had Their Most Important Debate About AI”.
 * [Anduril CEO Just Said What Nobody Wanted to Hear](anduril-ceo-just-said-what-nobody-wanted-to-hear-FvqlOcGH79c.md) - Transcript (en) of the YouTube video “Anduril CEO Just Said What Nobody Wanted to Hear”.
 * [Anduril’s Making The Biggest Bet in American Industry](andurils-making-the-biggest-bet-in-american-indu-vVPcwIfT7Xw.md) - Transcript (en) of the YouTube video “Anduril’s Making The Biggest Bet in American Industry”.
+* [Anthropic & Amazon Make Bet of a LIFETIME](anthropic-amazon-make-bet-of-a-lifetime-1jznywdY-50.md) - Transcript (en) of the YouTube video “Anthropic & Amazon Make Bet of a LIFETIME”.
 * [Anthropic CEO: Something INSANE is Coming](anthropic-ceo-something-insane-is-coming-CQfoi0SrlA4.md) - Transcript (en) of the YouTube video “Anthropic CEO: Something INSANE is Coming”.
 * [Anthropic Drops a Massive Warning to Every Company](anthropic-drops-a-massive-warning-to-every-compa-jR3AaaY_gS4.md) - Transcript (en) of the YouTube video “Anthropic Drops a Massive Warning to Every Company”.
 * [Anthropic’s Making The Biggest Bet in US History](anthropics-making-the-biggest-bet-in-us-history-0wnrkJsrHmU.md) - Transcript (en) of the YouTube video “Anthropic’s Making The Biggest Bet in US History”.
@@ -101,6 +103,7 @@
 * [Gene Munster: Nobody's Ready for what’ NVIDIA’s Building](gene-munster-nobody-s-ready-for-what-nvidias-bui-VwagAcnl6BI.md) - Transcript (en) of the YouTube video “Gene Munster: Nobody's Ready for what’ NVIDIA’s Building”.
 * [Gene Munster: Tesla About to go Vertical](gene-munster-tesla-about-to-go-vertical--J2aDnyohbA.md) - Transcript (en) of the YouTube video “Gene Munster: Tesla About to go Vertical”.
 * [Going ALL IN on A GIGANTIC $Trillion Opportunity](going-all-in-on-a-gigantic-trillion-opportunity-sSrLcF3TRec.md) - Transcript (en) of the YouTube video “Going ALL IN on A GIGANTIC $Trillion Opportunity”.
+* [History is About to be Made (Get Ready!!)](history-is-about-to-be-made-get-ready-ARQ80zO8SVo.md) - Transcript (en) of the YouTube video “History is About to be Made (Get Ready!!)”.
 * [History is About to be Made (Get Ready!!)](history-is-about-to-be-made-get-ready-Q7-0cFd7lJs.md) - Transcript (en) of the YouTube video “History is About to be Made (Get Ready!!)”.
 * [How Elon Will Make OpenAI Irrelevant Overnight](how-elon-will-make-openai-irrelevant-overnight-TxGn1jFDW3o.md) - Transcript (en) of the YouTube video “How Elon Will Make OpenAI Irrelevant Overnight”.
 * [Humanoid Robot Companies You've Completely Missed](humanoid-robot-companies-you-ve-completely-misse-SdsoM4u6ZrI.md) - Transcript (en) of the YouTube video “Humanoid Robot Companies You've Completely Missed”.
@@ -152,6 +155,7 @@
 * [The Biggest Industry in History Just Started](the-biggest-industry-in-history-just-started-4p9_g2sDSt0.md) - Transcript (en) of the YouTube video “The Biggest Industry in History Just Started”.
 * [The Future of War: Iran Just Bombed AI Data Centers](the-future-of-war-iran-just-bombed-ai-data-cente-X604iHnOijI.md) - Transcript (en) of the YouTube video “The Future of War: Iran Just Bombed AI Data Centers”.
 * [The Most Important AI Prediction Nobody Is Making](the-most-important-ai-prediction-nobody-is-makin-mJxElCRzLnQ.md) - Transcript (en) of the YouTube video “The Most Important AI Prediction Nobody Is Making”.
+* [The UNTHINKABLE is About to Happen to AMD & NVIDIA](the-unthinkable-is-about-to-happen-to-amd-nvidia-3fc56wCjDK8.md) - Transcript (en) of the YouTube video “The UNTHINKABLE is About to Happen to AMD & NVIDIA”.
 * [The UNTHINKABLE is About to Happen to Palantir Stock](the-unthinkable-is-about-to-happen-to-palantir-s-I0VwvpEYjpY.md) - Transcript (en) of the YouTube video “The UNTHINKABLE is About to Happen to Palantir Stock”.
 * [The UNTHINKABLE is About to Happen to the Stock Market](the-unthinkable-is-about-to-happen-to-the-stock-GfVK0Ef0Cwo.md) - Transcript (en) of the YouTube video “The UNTHINKABLE is About to Happen to the Stock Market”.
 * [The War Just Started for Anthropic vs OpenAI](the-war-just-started-for-anthropic-vs-openai-L61R80GY-Mc.md) - Transcript (en) of the YouTube video “The War Just Started for Anthropic vs OpenAI”.
@@ -170,6 +174,8 @@
 * [Tom Lee: Market EMERGENCY‼️](tom-lee-market-emergency-tvF77d-RYHg.md) - Transcript (en) of the YouTube video “Tom Lee: Market EMERGENCY‼️”.
 * [Tom Lee Says THIS Was Your Buying Opportunity](tom-lee-says-this-was-your-buying-opportunity-_lTZmMC1saw.md) - Transcript (en) of the YouTube video “Tom Lee Says THIS Was Your Buying Opportunity”.
 * [Tom Lee: These 2 Sectors Will CRUSH It This Year](tom-lee-these-2-sectors-will-crush-it-this-year-OpVecmqVDh8.md) - Transcript (en) of the YouTube video “Tom Lee: These 2 Sectors Will CRUSH It This Year”.
+* [Wall Street Makes The Biggest Bet in American History](wall-street-makes-the-biggest-bet-in-american-hi-RNyx2zZiObE.md) - Transcript (en) of the YouTube video “Wall Street Makes The Biggest Bet in American History”.
+* [What Michael Burry's Bet Proves About Palantir](what-michael-burry-s-bet-proves-about-palantir-1qrsR07YTcU.md) - Transcript (en) of the YouTube video “What Michael Burry's Bet Proves About Palantir”.
 * [Why Elon Is 'Losing' the Robot Race](why-elon-is-losing-the-robot-race-64b4-JdMsLg.md) - Transcript (en) of the YouTube video “Why Elon Is 'Losing' the Robot Race”.
 * [WTF Is Happening At xAI](wtf-is-happening-at-xai-3I-qw3TdrCg.md) - Transcript (en) of the YouTube video “WTF Is Happening At xAI”.
 * [WTF is Happening to Amazon & Microsoft](wtf-is-happening-to-amazon-microsoft-iNd1BsJpY2k.md) - Transcript (en) of the YouTube video “WTF is Happening to Amazon & Microsoft”.

@@ -134,3 +134,4 @@ elections.[^wall-street-is-doing-something-strange-again-_mf5zl6ATCw]
 - [The Worlds Biggest Debt Markets Are Worried…](/topics/the-worlds-biggest-debt-markets-are-worried-8Y3DaF2A2F0.md) — same-series, continues the Treasury-buyback/bond-market chain
 - [NVIDIA Just Created the Next Recession](../../limitless/topics/nvidia-just-created-the-next-recession-zykmJYgTr6A.md) — corroboration, AI corporate debt risk crowding out treasuries
 - [If You're an Nvidia Shareholder… Get Ready](../../david-carbutt/topics/if-you-re-an-nvidia-shareholder-get-ready-un-zPxCpLDk.md) — counterpoint, AI corporate debt vs. government treasuries
+- [Something Has Changed In This Market...](/topics/something-has-changed-in-this-market-pKgZE8zCvwk.md) — same-series, following weekend edition — regional-bank weakness and AI-debt/credit stress continue a week later

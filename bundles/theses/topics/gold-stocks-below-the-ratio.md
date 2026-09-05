@@ -127,3 +127,4 @@ TLT](../../fx-evolution/topics/we-need-to-talk-about-this-sp500-nasdaq-tlt-peEra
 - [Wall Street Doesn't Like This...](../../fx-evolution/topics/wall-street-doesn-t-like-this-cJWA1eGwOuI.md) — source episode — GDX at a critical supply level plus the seasonality case
 - [Wall Streets Biggest Bear Has A Warning...](../../fx-evolution/topics/wall-streets-biggest-bear-has-a-warning-onXJ5Pn6w4g.md) — source episode — central-bank gold buying and miner free-cash-flow evidence
 - [We Need To Talk About This… Sp500, Nasdaq, TLT](../../fx-evolution/topics/we-need-to-talk-about-this-sp500-nasdaq-tlt-peEralRGbBo.md) — source episode — miner free cash flow alongside South Korea/China gold demand
+- [We Haven't Seen This For 40 Years…](../../fx-evolution/topics/we-havent-seen-this-for-40-years-maNA8enBVgI.md) — corroborating episode — gold stocks outperforming gold itself for the first time in over a decade, with $7B added into gold funds over five weeks

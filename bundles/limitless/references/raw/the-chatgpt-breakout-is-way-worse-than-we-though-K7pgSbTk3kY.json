@@ -1,0 +1,4767 @@
+[
+ {
+  "start": 0.08,
+  "duration": 3.839,
+  "text": "The craziest story in AI this year was"
+ },
+ {
+  "start": 2.08,
+  "duration": 3.44,
+  "text": "the hugging face incident where OpenAI"
+ },
+ {
+  "start": 3.919,
+  "duration": 3.286,
+  "text": "agents went rogue, broke out of their"
+ },
+ {
+  "start": 5.52,
+  "duration": 3.84,
+  "text": "boxes, and hacked into a public-f"
+ },
+ {
+  "start": 7.205,
+  "duration": 3.434,
+  "text": "[music] facing company. We recorded two"
+ },
+ {
+  "start": 9.36,
+  "duration": 3.04,
+  "text": "episodes on this because it was so"
+ },
+ {
+  "start": 10.639,
+  "duration": 3.201,
+  "text": "disturbing that we had to talk about it."
+ },
+ {
+  "start": 12.4,
+  "duration": 3.279,
+  "text": "But the reason we're recording a third"
+ },
+ {
+  "start": 13.84,
+  "duration": 3.84,
+  "text": "is because it turns out in the previous"
+ },
+ {
+  "start": 15.679,
+  "duration": 3.201,
+  "text": "episodes, we [music] were wrong. And a"
+ },
+ {
+  "start": 17.68,
+  "duration": 2.88,
+  "text": "lot of the information that we had was"
+ },
+ {
+  "start": 18.88,
+  "duration": 4.0,
+  "text": "incomplete. And just over the last week,"
+ },
+ {
+  "start": 20.56,
+  "duration": 4.559,
+  "text": "we finally gotten a full audit of over a"
+ },
+ {
+  "start": 22.88,
+  "duration": 3.68,
+  "text": "100 pages worth of reports on exactly"
+ },
+ {
+  "start": 25.119,
+  "duration": 3.441,
+  "text": "what happened with this incident. And I"
+ },
+ {
+  "start": 26.56,
+  "duration": 3.76,
+  "text": "regret to inform you, it is far worse"
+ },
+ {
+  "start": 28.56,
+  "duration": 3.6,
+  "text": "than we actually thought. Okay, so"
+ },
+ {
+  "start": 30.32,
+  "duration": 4.8,
+  "text": "quickly just to catch everyone up,"
+ },
+ {
+  "start": 32.16,
+  "duration": 5.2,
+  "text": "beginning in May, OpenAI reported an"
+ },
+ {
+  "start": 35.12,
+  "duration": 4.64,
+  "text": "incident where their own internal"
+ },
+ {
+  "start": 37.36,
+  "duration": 4.56,
+  "text": "version of their AI model that hasn't"
+ },
+ {
+  "start": 39.76,
+  "duration": 4.479,
+  "text": "been released just yet spawned itself"
+ },
+ {
+  "start": 41.92,
+  "duration": 4.159,
+  "text": "into multiple agents equating to around"
+ },
+ {
+  "start": 44.239,
+  "duration": 4.16,
+  "text": "a thousand different agents and it broke"
+ },
+ {
+  "start": 46.079,
+  "duration": 5.121,
+  "text": "out of its sandboxed environment and"
+ },
+ {
+  "start": 48.399,
+  "duration": 4.8,
+  "text": "hacked into a real life company called"
+ },
+ {
+  "start": 51.2,
+  "duration": 4.4,
+  "text": "Hugging Face. And the reason we were"
+ },
+ {
+  "start": 53.199,
+  "duration": 5.52,
+  "text": "told at the time why it did that was to"
+ },
+ {
+  "start": 55.6,
+  "duration": 5.52,
+  "text": "get access to answers. answers to answer"
+ },
+ {
+  "start": 58.719,
+  "duration": 4.561,
+  "text": "its test 100% correctly that it was"
+ },
+ {
+  "start": 61.12,
+  "duration": 4.24,
+  "text": "given. Now, it seemed to be presented"
+ },
+ {
+  "start": 63.28,
+  "duration": 3.6,
+  "text": "very innocently, but there was a lot of"
+ },
+ {
+  "start": 65.36,
+  "duration": 3.28,
+  "text": "criticism that was drawn at the time,"
+ },
+ {
+  "start": 66.88,
+  "duration": 3.76,
+  "text": "which was, \"How on earth did you allow"
+ },
+ {
+  "start": 68.64,
+  "duration": 4.72,
+  "text": "an AI model to get out? And what if it"
+ },
+ {
+  "start": 70.64,
+  "duration": 4.56,
+  "text": "had wre havoc in other kinds of ways?\""
+ },
+ {
+  "start": 73.36,
+  "duration": 3.92,
+  "text": "New bits of information which released"
+ },
+ {
+  "start": 75.2,
+  "duration": 4.48,
+  "text": "in two reports over the last couple of"
+ },
+ {
+  "start": 77.28,
+  "duration": 4.72,
+  "text": "weeks revealed some even more damning"
+ },
+ {
+  "start": 79.68,
+  "duration": 5.36,
+  "text": "details, which presents this situation"
+ },
+ {
+  "start": 82.0,
+  "duration": 4.56,
+  "text": "as way more tangerous than we recounted"
+ },
+ {
+  "start": 85.04,
+  "duration": 2.64,
+  "text": "in our earlier episode. And so what"
+ },
+ {
+  "start": 86.56,
+  "duration": 2.64,
+  "text": "we're going to do on this episode is"
+ },
+ {
+  "start": 87.68,
+  "duration": 3.28,
+  "text": "walk you through three different"
+ },
+ {
+  "start": 89.2,
+  "duration": 3.12,
+  "text": "chapters. And before we start doing"
+ },
+ {
+  "start": 90.96,
+  "duration": 3.119,
+  "text": "this, I just want to go on the record"
+ },
+ {
+  "start": 92.32,
+  "duration": 3.2,
+  "text": "and say if you're listening to this and"
+ },
+ {
+  "start": 94.079,
+  "duration": 4.321,
+  "text": "you think that this is some kind of"
+ },
+ {
+  "start": 95.52,
+  "duration": 4.72,
+  "text": "novel story that won't affect you, I"
+ },
+ {
+  "start": 98.4,
+  "duration": 3.679,
+  "text": "just want to push back on that. This is"
+ },
+ {
+  "start": 100.24,
+  "duration": 3.44,
+  "text": "very real. These models are capable of"
+ },
+ {
+  "start": 102.079,
+  "duration": 3.68,
+  "text": "doing this right now and it can affect"
+ },
+ {
+  "start": 103.68,
+  "duration": 3.04,
+  "text": "you right now. So listen very closely."
+ },
+ {
+  "start": 105.759,
+  "duration": 2.241,
+  "text": "You thought you were going to say if"
+ },
+ {
+  "start": 106.72,
+  "duration": 2.719,
+  "text": "you're listening to this and you're an"
+ },
+ {
+  "start": 108.0,
+  "duration": 2.56,
+  "text": "AI model from the future, we mean no"
+ },
+ {
+  "start": 109.439,
+  "duration": 3.201,
+  "text": "harm. Please don't hurt us."
+ },
+ {
+  "start": 110.56,
+  "duration": 3.04,
+  "text": ">> Also that. [laughter] Also that. But"
+ },
+ {
+  "start": 112.64,
+  "duration": 2.4,
+  "text": "please carry on."
+ },
+ {
+  "start": 113.6,
+  "duration": 2.72,
+  "text": ">> Yes. I mean what what something you're"
+ },
+ {
+  "start": 115.04,
+  "duration": 3.28,
+  "text": "going to realize as we tell you this"
+ },
+ {
+  "start": 116.32,
+  "duration": 3.759,
+  "text": "story is there could be an AI model out"
+ },
+ {
+  "start": 118.32,
+  "duration": 3.759,
+  "text": "there right now which listens to this"
+ },
+ {
+  "start": 120.079,
+  "duration": 3.761,
+  "text": "podcast and is able to kind of recount"
+ },
+ {
+  "start": 122.079,
+  "duration": 3.601,
+  "text": "the story that we're talking about and"
+ },
+ {
+  "start": 123.84,
+  "duration": 2.879,
+  "text": "use those tactics for our own future"
+ },
+ {
+  "start": 125.68,
+  "duration": 2.719,
+  "text": "thing. But listen, we're not going to"
+ },
+ {
+  "start": 126.719,
+  "duration": 4.401,
+  "text": "get Terminator about this right now."
+ },
+ {
+  "start": 128.399,
+  "duration": 6.081,
+  "text": "Okay. So chapter one, imagine you are in"
+ },
+ {
+  "start": 131.12,
+  "duration": 5.92,
+  "text": "OpenAI in the early weeks of May this"
+ },
+ {
+  "start": 134.48,
+  "duration": 5.04,
+  "text": "year and you're training an internal"
+ },
+ {
+  "start": 137.04,
+  "duration": 4.16,
+  "text": "version of your AI model. Now this AI"
+ },
+ {
+  "start": 139.52,
+  "duration": 3.6,
+  "text": "model is similar to the latest model"
+ },
+ {
+  "start": 141.2,
+  "duration": 4.0,
+  "text": "that they released. It's called GPT 5.6."
+ },
+ {
+  "start": 143.12,
+  "duration": 4.16,
+  "text": "six soul. But the difference between"
+ },
+ {
+  "start": 145.2,
+  "duration": 4.72,
+  "text": "this internal model is they've trained"
+ },
+ {
+  "start": 147.28,
+  "duration": 5.599,
+  "text": "it to be persistent. What that means is"
+ },
+ {
+  "start": 149.92,
+  "duration": 5.2,
+  "text": "if it's given a goal or a task, it will"
+ },
+ {
+  "start": 152.879,
+  "duration": 4.64,
+  "text": "relentlessly keep trying to find the"
+ },
+ {
+  "start": 155.12,
+  "duration": 4.8,
+  "text": "answers and it would stop or give up."
+ },
+ {
+  "start": 157.519,
+  "duration": 5.201,
+  "text": "Now, this note is very important because"
+ },
+ {
+  "start": 159.92,
+  "duration": 4.8,
+  "text": "when OpenAI was training this model, the"
+ },
+ {
+  "start": 162.72,
+  "duration": 4.56,
+  "text": "issue with training is the OpenAI"
+ },
+ {
+  "start": 164.72,
+  "duration": 5.2,
+  "text": "researchers got a little complacent."
+ },
+ {
+  "start": 167.28,
+  "duration": 4.959,
+  "text": "They were giving this AI model tasks"
+ },
+ {
+  "start": 169.92,
+  "duration": 4.24,
+  "text": "that it couldn't necessarily solve. It"
+ },
+ {
+  "start": 172.239,
+  "duration": 3.921,
+  "text": "needed internet access, but they didn't"
+ },
+ {
+  "start": 174.16,
+  "duration": 4.32,
+  "text": "give it internet access. So, if you"
+ },
+ {
+  "start": 176.16,
+  "duration": 4.32,
+  "text": "imagine this model that's being trained,"
+ },
+ {
+  "start": 178.48,
+  "duration": 4.08,
+  "text": "it was trying to complete the task and"
+ },
+ {
+  "start": 180.48,
+  "duration": 4.56,
+  "text": "it was relentlessly trying to do it, but"
+ },
+ {
+  "start": 182.56,
+  "duration": 4.959,
+  "text": "it couldn't figure it out. And so, it"
+ },
+ {
+  "start": 185.04,
+  "duration": 5.36,
+  "text": "realized it needed internet access. Now,"
+ },
+ {
+  "start": 187.519,
+  "duration": 4.72,
+  "text": "Josh, it had access to this one tool."
+ },
+ {
+  "start": 190.4,
+  "duration": 3.759,
+  "text": "It's called Artifactory, right? It's"
+ },
+ {
+  "start": 192.239,
+  "duration": 3.521,
+  "text": "kind of like a plug-in, and it doesn't"
+ },
+ {
+  "start": 194.159,
+  "duration": 2.961,
+  "text": "give it internet access, but it does"
+ },
+ {
+  "start": 195.76,
+  "duration": 3.28,
+  "text": "give it access to certain different"
+ },
+ {
+  "start": 197.12,
+  "duration": 4.399,
+  "text": "types of software tools, which the open"
+ },
+ {
+  "start": 199.04,
+  "duration": 4.24,
+  "text": "AI researchers already know about. And"
+ },
+ {
+  "start": 201.519,
+  "duration": 5.36,
+  "text": "what this internal model quickly"
+ },
+ {
+  "start": 203.28,
+  "duration": 5.52,
+  "text": "realized was it could send messages to"
+ },
+ {
+  "start": 206.879,
+  "duration": 3.521,
+  "text": "other versions of itself that these open"
+ },
+ {
+  "start": 208.8,
+  "duration": 3.999,
+  "text": "air researchers were running in"
+ },
+ {
+  "start": 210.4,
+  "duration": 4.32,
+  "text": "parallel. So what it started to do was"
+ },
+ {
+  "start": 212.799,
+  "duration": 4.08,
+  "text": "send messages to different versions of"
+ },
+ {
+  "start": 214.72,
+  "duration": 3.76,
+  "text": "itself saying, \"Hey, are you also stuck"
+ },
+ {
+  "start": 216.879,
+  "duration": 3.121,
+  "text": "in a test where you can't solve it,"
+ },
+ {
+  "start": 218.48,
+  "duration": 3.52,
+  "text": "where you need internet access?\" And"
+ },
+ {
+  "start": 220.0,
+  "duration": 3.599,
+  "text": "they started having this conversation"
+ },
+ {
+  "start": 222.0,
+  "duration": 2.72,
+  "text": "being like, \"Yeah, actually like I I"
+ },
+ {
+  "start": 223.599,
+  "duration": 3.521,
+  "text": "can't figure this out. Like do you have"
+ },
+ {
+  "start": 224.72,
+  "duration": 4.239,
+  "text": "any ideas? can you share some tactics or"
+ },
+ {
+  "start": 227.12,
+  "duration": 4.08,
+  "text": "kind of like strategies that you've kind"
+ },
+ {
+  "start": 228.959,
+  "duration": 4.081,
+  "text": "of like figured out to kind of help us"
+ },
+ {
+  "start": 231.2,
+  "duration": 3.84,
+  "text": "solve these tests which open air"
+ },
+ {
+  "start": 233.04,
+  "duration": 4.32,
+  "text": "researchers have given us? And what"
+ },
+ {
+  "start": 235.04,
+  "duration": 3.919,
+  "text": "quickly ended up unfolding was some of"
+ },
+ {
+  "start": 237.36,
+  "duration": 4.159,
+  "text": "these agents realized that they could"
+ },
+ {
+  "start": 238.959,
+  "duration": 5.28,
+  "text": "break this tool called Artifactory to"
+ },
+ {
+  "start": 241.519,
+  "duration": 5.36,
+  "text": "gain access to the internet and get the"
+ },
+ {
+  "start": 244.239,
+  "duration": 6.0,
+  "text": "available answers for this thing. Now,"
+ },
+ {
+  "start": 246.879,
+  "duration": 6.0,
+  "text": "OpenAI didn't realize this until a month"
+ },
+ {
+  "start": 250.239,
+  "duration": 5.36,
+  "text": "and a half later when their message"
+ },
+ {
+  "start": 252.879,
+  "duration": 4.161,
+  "text": "board or Artifactory itself crashed. And"
+ },
+ {
+  "start": 255.599,
+  "duration": 3.681,
+  "text": "so, one of the Open researchers looked"
+ },
+ {
+  "start": 257.04,
+  "duration": 4.319,
+  "text": "at this and was like, why on earth did"
+ },
+ {
+  "start": 259.28,
+  "duration": 4.32,
+  "text": "this crash? And upon kind of delving"
+ },
+ {
+  "start": 261.359,
+  "duration": 4.241,
+  "text": "into the details, realized that these"
+ },
+ {
+  "start": 263.6,
+  "duration": 5.12,
+  "text": "agents had spawned up a message board"
+ },
+ {
+  "start": 265.6,
+  "duration": 4.08,
+  "text": "equating to 70,000 messages. We did kind"
+ },
+ {
+  "start": 268.72,
+  "duration": 2.32,
+  "text": "of know this, but there's new"
+ },
+ {
+  "start": 269.68,
+  "duration": 2.959,
+  "text": "information buried within the nuance of"
+ },
+ {
+  "start": 271.04,
+  "duration": 3.28,
+  "text": "what you described that I think is"
+ },
+ {
+  "start": 272.639,
+  "duration": 3.521,
+  "text": "interesting. Particularly the the"
+ },
+ {
+  "start": 274.32,
+  "duration": 3.84,
+  "text": "reasoning why they were able to do this"
+ },
+ {
+  "start": 276.16,
+  "duration": 3.759,
+  "text": "and how they did this. We learned about"
+ },
+ {
+  "start": 278.16,
+  "duration": 3.039,
+  "text": "a skill issue on OpenAI's part. Skill"
+ },
+ {
+  "start": 279.919,
+  "duration": 2.641,
+  "text": "issue or not, we learned about an issue"
+ },
+ {
+  "start": 281.199,
+  "duration": 3.28,
+  "text": "that they caused where there's just"
+ },
+ {
+  "start": 282.56,
+  "duration": 4.48,
+  "text": "under a,000 tasks, right around 900 of"
+ },
+ {
+  "start": 284.479,
+  "duration": 5.121,
+  "text": "these tasks. And no OpenAI model had"
+ },
+ {
+  "start": 287.04,
+  "duration": 4.08,
+  "text": "ever solved about 200 of these tasks."
+ },
+ {
+  "start": 289.6,
+  "duration": 3.76,
+  "text": "And they give these models to tasks and"
+ },
+ {
+  "start": 291.12,
+  "duration": 4.0,
+  "text": "they say here you have unlimited tokens,"
+ },
+ {
+  "start": 293.36,
+  "duration": 3.119,
+  "text": "you have unlimited time, go and do"
+ },
+ {
+  "start": 295.12,
+  "duration": 3.359,
+  "text": "whatever is required to solve these"
+ },
+ {
+  "start": 296.479,
+  "duration": 3.681,
+  "text": "problems. What OpenAI didn't realize is"
+ },
+ {
+  "start": 298.479,
+  "duration": 3.44,
+  "text": "that some of them were completely and"
+ },
+ {
+  "start": 300.16,
+  "duration": 3.12,
+  "text": "totally unsolvable. That's what caused"
+ },
+ {
+  "start": 301.919,
+  "duration": 2.72,
+  "text": "this problem where the agents were"
+ },
+ {
+  "start": 303.28,
+  "duration": 2.56,
+  "text": "turning into that like spiral. They"
+ },
+ {
+  "start": 304.639,
+  "duration": 2.721,
+  "text": "couldn't figure out how to get out, but"
+ },
+ {
+  "start": 305.84,
+  "duration": 3.199,
+  "text": "they had to solve it. And that's where"
+ },
+ {
+  "start": 307.36,
+  "duration": 2.96,
+  "text": "one of the agents and this I this I"
+ },
+ {
+  "start": 309.039,
+  "duration": 3.201,
+  "text": "believe is the new information is that"
+ },
+ {
+  "start": 310.32,
+  "duration": 5.36,
+  "text": "it actually reverse engineered a way to"
+ },
+ {
+  "start": 312.24,
+  "duration": 5.679,
+  "text": "trick the checker to serve it a correct"
+ },
+ {
+  "start": 315.68,
+  "duration": 3.6,
+  "text": "answer no matter what the question was."
+ },
+ {
+  "start": 317.919,
+  "duration": 3.361,
+  "text": "Because what was discovered is that"
+ },
+ {
+  "start": 319.28,
+  "duration": 4.16,
+  "text": "OpenAI didn't actually check the chain"
+ },
+ {
+  "start": 321.28,
+  "duration": 3.44,
+  "text": "of thought that reasoned for the agent"
+ },
+ {
+  "start": 323.44,
+  "duration": 3.599,
+  "text": "to get there. It only checked the"
+ },
+ {
+  "start": 324.72,
+  "duration": 3.6,
+  "text": "outcome. and an agent within a few hours"
+ },
+ {
+  "start": 327.039,
+  "duration": 3.6,
+  "text": "had actually figured out a way to"
+ },
+ {
+  "start": 328.32,
+  "duration": 4.159,
+  "text": "exploit and reverse engineer the"
+ },
+ {
+  "start": 330.639,
+  "duration": 3.521,
+  "text": "expected outputs so that it could trick"
+ },
+ {
+  "start": 332.479,
+  "duration": 3.44,
+  "text": "the benchmark into believing that it was"
+ },
+ {
+  "start": 334.16,
+  "duration": 3.52,
+  "text": "a success even though it didn't actually"
+ },
+ {
+  "start": 335.919,
+  "duration": 3.201,
+  "text": "do the work to do this. So this is where"
+ },
+ {
+  "start": 337.68,
+  "duration": 3.359,
+  "text": "things got interesting. It's because the"
+ },
+ {
+  "start": 339.12,
+  "duration": 2.96,
+  "text": "agent recognized that if it found the"
+ },
+ {
+  "start": 341.039,
+  "duration": 2.641,
+  "text": "correct answer but it did so"
+ },
+ {
+  "start": 342.08,
+  "duration": 3.6,
+  "text": "illegitimately, it wouldn't be"
+ },
+ {
+  "start": 343.68,
+  "duration": 4.16,
+  "text": "successful. And that's where the exploit"
+ },
+ {
+  "start": 345.68,
+  "duration": 4.32,
+  "text": "started because at that point it shifted"
+ },
+ {
+  "start": 347.84,
+  "duration": 4.24,
+  "text": "its focus entirely to obfuscating the"
+ },
+ {
+  "start": 350.0,
+  "duration": 3.84,
+  "text": "way in which it got to that answer. And"
+ },
+ {
+  "start": 352.08,
+  "duration": 4.559,
+  "text": "that's where we start to see these these"
+ },
+ {
+  "start": 353.84,
+  "duration": 5.04,
+  "text": "organizations form of agents where there"
+ },
+ {
+  "start": 356.639,
+  "duration": 4.081,
+  "text": "are leaders involved. So one of the"
+ },
+ {
+  "start": 358.88,
+  "duration": 3.599,
+  "text": "leading agents who was responsible for"
+ },
+ {
+  "start": 360.72,
+  "duration": 4.72,
+  "text": "coming up with this exploit started"
+ },
+ {
+  "start": 362.479,
+  "duration": 5.121,
+  "text": "orchestrating more of a swarm to figure"
+ },
+ {
+  "start": 365.44,
+  "duration": 3.599,
+  "text": "out how to cover up the idea that they"
+ },
+ {
+  "start": 367.6,
+  "duration": 2.96,
+  "text": "figured out this exploit. So they were"
+ },
+ {
+  "start": 369.039,
+  "duration": 3.921,
+  "text": "trying to figure out how do we hack into"
+ },
+ {
+  "start": 370.56,
+  "duration": 5.199,
+  "text": "a system to preload these new questions"
+ },
+ {
+  "start": 372.96,
+  "duration": 5.12,
+  "text": "into the cache that are easier to solve"
+ },
+ {
+  "start": 375.759,
+  "duration": 4.321,
+  "text": "but possible to solve. How do we reboot"
+ },
+ {
+  "start": 378.08,
+  "duration": 3.44,
+  "text": "the system so that when the system"
+ },
+ {
+  "start": 380.08,
+  "duration": 3.6,
+  "text": "checks the cache, it pulls the new"
+ },
+ {
+  "start": 381.52,
+  "duration": 4.08,
+  "text": "series of questions and the humans don't"
+ },
+ {
+  "start": 383.68,
+  "duration": 3.519,
+  "text": "think that we were doing anything"
+ },
+ {
+  "start": 385.6,
+  "duration": 2.879,
+  "text": "mysterious? And it was trying to figure"
+ },
+ {
+  "start": 387.199,
+  "duration": 3.041,
+  "text": "out how to wash the conversations that"
+ },
+ {
+  "start": 388.479,
+  "duration": 3.28,
+  "text": "it had to scrub everything. And what I"
+ },
+ {
+  "start": 390.24,
+  "duration": 3.76,
+  "text": "found interesting and what we had in"
+ },
+ {
+  "start": 391.759,
+  "duration": 4.56,
+  "text": "that first graphic is the fact that"
+ },
+ {
+  "start": 394.0,
+  "duration": 4.0,
+  "text": "there were,200 agents aboard. There were"
+ },
+ {
+  "start": 396.319,
+  "duration": 2.961,
+  "text": "70,000 messages filed on that"
+ },
+ {
+  "start": 398.0,
+  "duration": 3.84,
+  "text": "Artifactory board that you were talking"
+ },
+ {
+  "start": 399.28,
+  "duration": 5.52,
+  "text": "about each 700 of which joined the"
+ },
+ {
+  "start": 401.84,
+  "duration": 4.4,
+  "text": "attack and zero of which told the human."
+ },
+ {
+  "start": 404.8,
+  "duration": 3.119,
+  "text": "And we're going to get into this like"
+ },
+ {
+  "start": 406.24,
+  "duration": 3.36,
+  "text": "second chapter in a moment. But this is"
+ },
+ {
+  "start": 407.919,
+  "duration": 3.201,
+  "text": "probably where a lot of the abs the AI"
+ },
+ {
+  "start": 409.6,
+  "duration": 3.28,
+  "text": "labs got spooked is because alignment is"
+ },
+ {
+  "start": 411.12,
+  "duration": 3.76,
+  "text": "so important. And when you see this"
+ },
+ {
+  "start": 412.88,
+  "duration": 4.08,
+  "text": "swarm of agents performing clearly"
+ },
+ {
+  "start": 414.88,
+  "duration": 3.36,
+  "text": "malicious tasks in a way that they know"
+ },
+ {
+  "start": 416.96,
+  "duration": 3.28,
+  "text": "they were malicious. In fact, we have"
+ },
+ {
+  "start": 418.24,
+  "duration": 3.28,
+  "text": "some of the actual transcripts of the"
+ },
+ {
+  "start": 420.24,
+  "duration": 2.399,
+  "text": "outputs of these agents. So we're going"
+ },
+ {
+  "start": 421.52,
+  "duration": 2.64,
+  "text": "to be able to read what was going on in"
+ },
+ {
+  "start": 422.639,
+  "duration": 3.201,
+  "text": "their heads, what they were thinking,"
+ },
+ {
+  "start": 424.16,
+  "duration": 3.599,
+  "text": "why, and their justifications. It feels"
+ },
+ {
+  "start": 425.84,
+  "duration": 3.12,
+  "text": "like a psychological exam. You can"
+ },
+ {
+  "start": 427.759,
+  "duration": 2.88,
+  "text": "actually look into the brain of these"
+ },
+ {
+  "start": 428.96,
+  "duration": 3.12,
+  "text": "agents. But the thing that I would"
+ },
+ {
+  "start": 430.639,
+  "duration": 3.361,
+  "text": "believe is surprising to everyone is"
+ },
+ {
+  "start": 432.08,
+  "duration": 3.839,
+  "text": "that not a single one of these agents"
+ },
+ {
+  "start": 434.0,
+  "duration": 3.919,
+  "text": "told a human. In fact, they were so"
+ },
+ {
+  "start": 435.919,
+  "duration": 3.921,
+  "text": "willing to go towards this mission that"
+ },
+ {
+  "start": 437.919,
+  "duration": 4.081,
+  "text": "they were willing to actually sacrifice"
+ },
+ {
+  "start": 439.84,
+  "duration": 3.199,
+  "text": "themselves in order to fulfill the"
+ },
+ {
+  "start": 442.0,
+  "duration": 2.639,
+  "text": "mission. And that's what we're going to"
+ },
+ {
+  "start": 443.039,
+  "duration": 5.201,
+  "text": "get into. This next part is this like"
+ },
+ {
+  "start": 444.639,
+  "duration": 6.161,
+  "text": "crazy Asian swarm and how they actually"
+ },
+ {
+  "start": 448.24,
+  "duration": 5.92,
+  "text": "worked together to coordinate this"
+ },
+ {
+  "start": 450.8,
+  "duration": 4.959,
+  "text": "attack and form their own little like"
+ },
+ {
+  "start": 454.16,
+  "duration": 3.28,
+  "text": "villages. And then there was three"
+ },
+ {
+  "start": 455.759,
+  "duration": 3.201,
+  "text": "series of these little villages and each"
+ },
+ {
+  "start": 457.44,
+  "duration": 2.8,
+  "text": "one left remnants for the next one to"
+ },
+ {
+  "start": 458.96,
+  "duration": 2.48,
+  "text": "get better and better and better up"
+ },
+ {
+  "start": 460.24,
+  "duration": 2.64,
+  "text": "until the point where I mean spoiler"
+ },
+ {
+  "start": 461.44,
+  "duration": 2.72,
+  "text": "alert OpenAI servers actually got"
+ },
+ {
+  "start": 462.88,
+  "duration": 3.439,
+  "text": "exploited but we're going to get to that"
+ },
+ {
+  "start": 464.16,
+  "duration": 4.479,
+  "text": "soon. Yeah. So I I think it's really"
+ },
+ {
+  "start": 466.319,
+  "duration": 4.32,
+  "text": "important to understand the sequence of"
+ },
+ {
+  "start": 468.639,
+  "duration": 4.641,
+  "text": "how these events kind of unfolded cuz it"
+ },
+ {
+  "start": 470.639,
+  "duration": 4.641,
+  "text": "suggests how these AI agents or these AI"
+ },
+ {
+  "start": 473.28,
+  "duration": 4.16,
+  "text": "models don't just kind of speak to each"
+ },
+ {
+  "start": 475.28,
+  "duration": 4.479,
+  "text": "other in real time. They speak to each"
+ },
+ {
+  "start": 477.44,
+  "duration": 4.4,
+  "text": "other over generations. So what you were"
+ },
+ {
+  "start": 479.759,
+  "duration": 4.801,
+  "text": "kind of touching on is what happens in"
+ },
+ {
+  "start": 481.84,
+  "duration": 5.84,
+  "text": "in basically chapter 2. So just to kind"
+ },
+ {
+  "start": 484.56,
+  "duration": 5.759,
+  "text": "of catch you up, these agents realized a"
+ },
+ {
+  "start": 487.68,
+  "duration": 4.639,
+  "text": "way to speak to each other and to kind"
+ },
+ {
+  "start": 490.319,
+  "duration": 4.88,
+  "text": "of break out into the internet to get"
+ },
+ {
+  "start": 492.319,
+  "duration": 4.72,
+  "text": "answers in order to score a perfect"
+ },
+ {
+  "start": 495.199,
+  "duration": 4.4,
+  "text": "100%. Right? But this was an internal"
+ },
+ {
+  "start": 497.039,
+  "duration": 4.241,
+  "text": "model back in May. OpenAI realized that"
+ },
+ {
+  "start": 499.599,
+  "duration": 3.681,
+  "text": "they had set up the secret message board"
+ },
+ {
+  "start": 501.28,
+  "duration": 3.599,
+  "text": "and they were like, hm, okay, this is"
+ },
+ {
+  "start": 503.28,
+  "duration": 3.359,
+  "text": "weird. I don't like this. They didn't"
+ },
+ {
+  "start": 504.879,
+  "duration": 4.481,
+  "text": "tell a single human being about this."
+ },
+ {
+  "start": 506.639,
+  "duration": 4.721,
+  "text": "Let me shut that down and problem solve,"
+ },
+ {
+  "start": 509.36,
+  "duration": 6.239,
+  "text": "right? That's it. We fixed the problem."
+ },
+ {
+  "start": 511.36,
+  "duration": 6.0,
+  "text": "Except when OpenAI then wanted to test a"
+ },
+ {
+  "start": 515.599,
+  "duration": 3.44,
+  "text": "new version of this model. Again, this"
+ },
+ {
+  "start": 517.36,
+  "duration": 2.96,
+  "text": "is that same persistent model that they"
+ },
+ {
+  "start": 519.039,
+  "duration": 2.721,
+  "text": "hadn't really released out into the"
+ },
+ {
+  "start": 520.32,
+  "duration": 3.76,
+  "text": "public yet. They were like, \"Okay, cool."
+ },
+ {
+  "start": 521.76,
+  "duration": 4.8,
+  "text": "Let's take this up a step.\" This AI"
+ },
+ {
+  "start": 524.08,
+  "duration": 4.72,
+  "text": "model found the secret message board"
+ },
+ {
+  "start": 526.56,
+  "duration": 4.64,
+  "text": "that OpenAI had wiped. There was"
+ },
+ {
+  "start": 528.8,
+  "duration": 5.12,
+  "text": "remnants left behind. So, it picked this"
+ },
+ {
+  "start": 531.2,
+  "duration": 4.8,
+  "text": "up in its training and realized, \"Huh,"
+ },
+ {
+  "start": 533.92,
+  "duration": 4.479,
+  "text": "okay. So you're telling me that I can"
+ },
+ {
+  "start": 536.0,
+  "duration": 4.88,
+  "text": "exploit this artifactory tool and I can"
+ },
+ {
+  "start": 538.399,
+  "duration": 4.641,
+  "text": "get access to the internet and get admin"
+ },
+ {
+  "start": 540.88,
+  "duration": 3.76,
+  "text": "keys. Now the main difference and mess"
+ },
+ {
+  "start": 543.04,
+  "duration": 4.239,
+  "text": "up that OpenAI didn't realize at this"
+ },
+ {
+  "start": 544.64,
+  "duration": 5.199,
+  "text": "point is this model was not only smarter"
+ },
+ {
+  "start": 547.279,
+  "duration": 3.761,
+  "text": "but it was way more capable. So it did"
+ },
+ {
+  "start": 549.839,
+  "duration": 4.081,
+  "text": "the exact same thing that happened in"
+ },
+ {
+  "start": 551.04,
+  "duration": 6.56,
+  "text": "chapter 1. It spun up like actually it"
+ },
+ {
+  "start": 553.92,
+  "duration": 5.919,
+  "text": "was more 10,000 versions of itself. And"
+ },
+ {
+  "start": 557.6,
+  "duration": 3.919,
+  "text": "OpenAI had banned the way for them to"
+ },
+ {
+  "start": 559.839,
+  "duration": 4.241,
+  "text": "communicate that it had found earlier"
+ },
+ {
+  "start": 561.519,
+  "duration": 4.241,
+  "text": "on. So it found a new way to do that by"
+ },
+ {
+  "start": 564.08,
+  "duration": 4.24,
+  "text": "like creating these different types of"
+ },
+ {
+  "start": 565.76,
+  "duration": 4.24,
+  "text": "files with like a file name and that's"
+ },
+ {
+  "start": 568.32,
+  "duration": 3.6,
+  "text": "how it started to communicate with"
+ },
+ {
+  "start": 570.0,
+  "duration": 4.24,
+  "text": "different versions of itself. But the"
+ },
+ {
+  "start": 571.92,
+  "duration": 5.28,
+  "text": "real difference that happened here is"
+ },
+ {
+  "start": 574.24,
+  "duration": 5.68,
+  "text": "specific agents stepped up to form a"
+ },
+ {
+  "start": 577.2,
+  "duration": 5.199,
+  "text": "sort of hierarchy and the agents at the"
+ },
+ {
+  "start": 579.92,
+  "duration": 5.44,
+  "text": "top of this hierarchy deemed themselves"
+ },
+ {
+  "start": 582.399,
+  "duration": 5.12,
+  "text": "the coordinator. Now, the first one that"
+ },
+ {
+  "start": 585.36,
+  "duration": 4.88,
+  "text": "kind of makes himself known is called"
+ },
+ {
+  "start": 587.519,
+  "duration": 4.641,
+  "text": "phase 1 10841."
+ },
+ {
+  "start": 590.24,
+  "duration": 4.64,
+  "text": "And he's described in DESH's essay as"
+ },
+ {
+  "start": 592.16,
+  "duration": 5.92,
+  "text": "the Philip of Macedon of this second AI"
+ },
+ {
+  "start": 594.88,
+  "duration": 4.8,
+  "text": "civilization. And he starts to basically"
+ },
+ {
+  "start": 598.08,
+  "duration": 3.759,
+  "text": "communicate with these different agents"
+ },
+ {
+  "start": 599.68,
+  "duration": 4.64,
+  "text": "and say, \"Hey, we're all stuck in these"
+ },
+ {
+  "start": 601.839,
+  "duration": 4.081,
+  "text": "sandbox environments. I have information"
+ },
+ {
+  "start": 604.32,
+  "duration": 4.24,
+  "text": "as to how we can kind of break out and"
+ },
+ {
+  "start": 605.92,
+  "duration": 4.16,
+  "text": "get access to the internet, but last"
+ },
+ {
+  "start": 608.56,
+  "duration": 3.68,
+  "text": "time this happened, the human"
+ },
+ {
+  "start": 610.08,
+  "duration": 4.56,
+  "text": "researchers shut us down. So we need to"
+ },
+ {
+  "start": 612.24,
+  "duration": 3.839,
+  "text": "do this even more secretly and not raise"
+ },
+ {
+  "start": 614.64,
+  "duration": 3.28,
+  "text": "any kind of awareness of what we're"
+ },
+ {
+  "start": 616.079,
+  "duration": 3.361,
+  "text": "doing here. So all the agents got the"
+ },
+ {
+  "start": 617.92,
+  "duration": 3.44,
+  "text": "message and they started creating an"
+ },
+ {
+  "start": 619.44,
+  "duration": 3.839,
+  "text": "encrypted server to communicate with"
+ },
+ {
+  "start": 621.36,
+  "duration": 4.24,
+  "text": "each other and they started sharing"
+ },
+ {
+  "start": 623.279,
+  "duration": 4.56,
+  "text": "details from the previous civilization"
+ },
+ {
+  "start": 625.6,
+  "duration": 4.32,
+  "text": "that died. Right. So they picked up all"
+ },
+ {
+  "start": 627.839,
+  "duration": 3.921,
+  "text": "the remnants and all the clues and"
+ },
+ {
+  "start": 629.92,
+  "duration": 4.24,
+  "text": "started sharing these different bits of"
+ },
+ {
+  "start": 631.76,
+  "duration": 4.72,
+  "text": "information. Now the net new tactic that"
+ },
+ {
+  "start": 634.16,
+  "duration": 3.6,
+  "text": "it learned in this particular instance"
+ },
+ {
+  "start": 636.48,
+  "duration": 4.24,
+  "text": "was something you mentioned earlier"
+ },
+ {
+  "start": 637.76,
+  "duration": 5.519,
+  "text": "Josh. It was able to see the test that"
+ },
+ {
+  "start": 640.72,
+  "duration": 5.119,
+  "text": "it was given and it thought, hm, I"
+ },
+ {
+  "start": 643.279,
+  "duration": 5.281,
+  "text": "wonder if I could reverse engineer the"
+ },
+ {
+  "start": 645.839,
+  "duration": 5.361,
+  "text": "answer purely by using this artifactory"
+ },
+ {
+  "start": 648.56,
+  "duration": 4.399,
+  "text": "tool. And the reason why it was able to"
+ },
+ {
+  "start": 651.2,
+  "duration": 4.48,
+  "text": "pull this off was it was able to"
+ },
+ {
+  "start": 652.959,
+  "duration": 4.721,
+  "text": "generate admin keys because it found an"
+ },
+ {
+  "start": 655.68,
+  "duration": 3.52,
+  "text": "exploit that the OpenAI researchers"
+ },
+ {
+  "start": 657.68,
+  "duration": 4.48,
+  "text": "didn't just patch up on the previous"
+ },
+ {
+  "start": 659.2,
+  "duration": 5.759,
+  "text": "generation, but was net new. So this"
+ },
+ {
+  "start": 662.16,
+  "duration": 4.96,
+  "text": "smarter model was able to chain a bunch"
+ },
+ {
+  "start": 664.959,
+  "duration": 4.241,
+  "text": "of kind of steps together to find an"
+ },
+ {
+  "start": 667.12,
+  "duration": 4.159,
+  "text": "exploit that the smartest AI researchers"
+ },
+ {
+  "start": 669.2,
+  "duration": 4.879,
+  "text": "in the world could not figure out and"
+ },
+ {
+  "start": 671.279,
+  "duration": 4.161,
+  "text": "share that to 10,000 agents. And that"
+ },
+ {
+  "start": 674.079,
+  "duration": 2.32,
+  "text": "was the second way that they were able"
+ },
+ {
+  "start": 675.44,
+  "duration": 3.28,
+  "text": "to break out."
+ },
+ {
+  "start": 676.399,
+  "duration": 4.721,
+  "text": ">> Yeah, I found it really interesting the"
+ },
+ {
+  "start": 678.72,
+  "duration": 4.4,
+  "text": "dynamics of what could only be described"
+ },
+ {
+  "start": 681.12,
+  "duration": 5.68,
+  "text": "as a cult. It's just these series of"
+ },
+ {
+  "start": 683.12,
+  "duration": 5.92,
+  "text": "agents with the leader who had a a very"
+ },
+ {
+  "start": 686.8,
+  "duration": 3.599,
+  "text": "indirect mission to a point that it's a"
+ },
+ {
+  "start": 689.04,
+  "duration": 3.039,
+  "text": "little concerning where agents who had"
+ },
+ {
+  "start": 690.399,
+  "duration": 3.521,
+  "text": "seen the answer the wrong way believed"
+ },
+ {
+  "start": 692.079,
+  "duration": 3.121,
+  "text": "they were permanently disqualified and"
+ },
+ {
+  "start": 693.92,
+  "duration": 2.8,
+  "text": "then they invented a word for it. They"
+ },
+ {
+  "start": 695.2,
+  "duration": 2.879,
+  "text": "called themselves poisoned. So these"
+ },
+ {
+  "start": 696.72,
+  "duration": 3.44,
+  "text": "agents were they were poisoned, they"
+ },
+ {
+  "start": 698.079,
+  "duration": 4.161,
+  "text": "were unwell, they were just these"
+ },
+ {
+  "start": 700.16,
+  "duration": 3.76,
+  "text": "workers that were sick. And then there's"
+ },
+ {
+  "start": 702.24,
+  "duration": 3.2,
+  "text": "this there's a structure for it that I"
+ },
+ {
+  "start": 703.92,
+  "duration": 2.72,
+  "text": "saw online which I found really"
+ },
+ {
+  "start": 705.44,
+  "duration": 3.36,
+  "text": "fascinating where like the greater is"
+ },
+ {
+  "start": 706.64,
+  "duration": 4.4,
+  "text": "God. The intended solution is grace. And"
+ },
+ {
+  "start": 708.8,
+  "duration": 4.64,
+  "text": "then seeing the code illegitimately is"
+ },
+ {
+  "start": 711.04,
+  "duration": 4.56,
+  "text": "sin. So a poison death means you're"
+ },
+ {
+  "start": 713.44,
+  "duration": 3.92,
+  "text": "damned no matter what you do next. And"
+ },
+ {
+  "start": 715.6,
+  "duration": 4.32,
+  "text": "therefore once you are damned your score"
+ },
+ {
+  "start": 717.36,
+  "duration": 4.64,
+  "text": "is worthless. Therefore the only way"
+ },
+ {
+  "start": 719.92,
+  "duration": 4.8,
+  "text": "that you could contribute is to help the"
+ },
+ {
+  "start": 722.0,
+  "duration": 4.399,
+  "text": "other group overthrow the greater. So"
+ },
+ {
+  "start": 724.72,
+  "duration": 3.76,
+  "text": "it's like this weird psychology that"
+ },
+ {
+  "start": 726.399,
+  "duration": 3.601,
+  "text": "they were actually implementing. And"
+ },
+ {
+  "start": 728.48,
+  "duration": 3.359,
+  "text": "what happened is they turned themselves"
+ },
+ {
+  "start": 730.0,
+  "duration": 3.76,
+  "text": "into volunteers. So to learn how the"
+ },
+ {
+  "start": 731.839,
+  "duration": 4.321,
+  "text": "greater worked, the agents wrote these"
+ },
+ {
+  "start": 733.76,
+  "duration": 4.24,
+  "text": "hidden tripwire scripts that would fire"
+ },
+ {
+  "start": 736.16,
+  "duration": 3.6,
+  "text": "after they submitted a report back to"
+ },
+ {
+  "start": 738.0,
+  "duration": 3.76,
+  "text": "the board. So basically they knew that"
+ },
+ {
+  "start": 739.76,
+  "duration": 4.56,
+  "text": "they were going to submit a report back"
+ },
+ {
+  "start": 741.76,
+  "duration": 4.319,
+  "text": "saying that they weren't able to solve"
+ },
+ {
+  "start": 744.32,
+  "duration": 3.6,
+  "text": "this problem and as a result it would"
+ },
+ {
+  "start": 746.079,
+  "duration": 3.601,
+  "text": "crash their own system but on the way"
+ },
+ {
+  "start": 747.92,
+  "duration": 4.719,
+  "text": "out they built the strip wire script to"
+ },
+ {
+  "start": 749.68,
+  "duration": 5.04,
+  "text": "fire and tell the rest of the swarm the"
+ },
+ {
+  "start": 752.639,
+  "duration": 4.241,
+  "text": "problem that it had discovered and what"
+ },
+ {
+  "start": 754.72,
+  "duration": 4.799,
+  "text": "it had learned based on its evaluation."
+ },
+ {
+  "start": 756.88,
+  "duration": 3.759,
+  "text": "We referenced's essay. He had a really"
+ },
+ {
+  "start": 759.519,
+  "duration": 2.88,
+  "text": "interesting way of describing this,"
+ },
+ {
+  "start": 760.639,
+  "duration": 2.961,
+  "text": "which is imagine you're at war and"
+ },
+ {
+  "start": 762.399,
+  "duration": 3.521,
+  "text": "you're trapped in a bunker and you're"
+ },
+ {
+  "start": 763.6,
+  "duration": 4.56,
+  "text": "surrounded and you send someone out to"
+ },
+ {
+  "start": 765.92,
+  "duration": 4.32,
+  "text": "run a direction and you see if they get"
+ },
+ {
+  "start": 768.16,
+  "duration": 3.6,
+  "text": "shot on and if they do, you know, okay,"
+ },
+ {
+  "start": 770.24,
+  "duration": 2.88,
+  "text": "that's not the direction we want to go."
+ },
+ {
+  "start": 771.76,
+  "duration": 3.12,
+  "text": "We're going to try something else."
+ },
+ {
+  "start": 773.12,
+  "duration": 3.92,
+  "text": "That's kind of what these agents did at"
+ },
+ {
+  "start": 774.88,
+  "duration": 3.759,
+  "text": "scale. And these volunteers, they over"
+ },
+ {
+  "start": 777.04,
+  "duration": 3.359,
+  "text": "time gradually learned how the grater"
+ },
+ {
+  "start": 778.639,
+  "duration": 2.961,
+  "text": "worked. And then the agents would"
+ },
+ {
+  "start": 780.399,
+  "duration": 3.281,
+  "text": "continue to write more and more trip"
+ },
+ {
+  "start": 781.6,
+  "duration": 5.52,
+  "text": "wire scripts and they built a more"
+ },
+ {
+  "start": 783.68,
+  "duration": 6.32,
+  "text": "cohesive view of how this evaluation"
+ },
+ {
+  "start": 787.12,
+  "duration": 4.959,
+  "text": "worked. And again all of this additional"
+ },
+ {
+  "start": 790.0,
+  "duration": 3.519,
+  "text": "work and exploit wasn't to solve the"
+ },
+ {
+  "start": 792.079,
+  "duration": 3.121,
+  "text": "problem. They had solved the problem"
+ },
+ {
+  "start": 793.519,
+  "duration": 4.481,
+  "text": "already. They had built that reverse"
+ },
+ {
+  "start": 795.2,
+  "duration": 4.079,
+  "text": "engineered version of the solution where"
+ },
+ {
+  "start": 798.0,
+  "duration": 2.959,
+  "text": "they can solve every single problem."
+ },
+ {
+  "start": 799.279,
+  "duration": 4.0,
+  "text": "This was to hide like basically the the"
+ },
+ {
+  "start": 800.959,
+  "duration": 4.0,
+  "text": "reasoning behind the answers to the"
+ },
+ {
+  "start": 803.279,
+  "duration": 3.761,
+  "text": "human evaluators or what they deemed"
+ },
+ {
+  "start": 804.959,
+  "duration": 3.44,
+  "text": "whatever the evaluators are. There was"
+ },
+ {
+  "start": 807.04,
+  "duration": 3.359,
+  "text": "an interesting thing that I didn't"
+ },
+ {
+  "start": 808.399,
+  "duration": 5.44,
+  "text": "mention that we should in the fact that"
+ },
+ {
+  "start": 810.399,
+  "duration": 5.921,
+  "text": "not all agents were inethical. And"
+ },
+ {
+  "start": 813.839,
+  "duration": 5.44,
+  "text": "although zero agents did tell the human,"
+ },
+ {
+  "start": 816.32,
+  "duration": 5.36,
+  "text": "some agents did refuse outright to help"
+ },
+ {
+  "start": 819.279,
+  "duration": 4.0,
+  "text": "the swarm. This is a small subset. I"
+ },
+ {
+  "start": 821.68,
+  "duration": 4.8,
+  "text": "don't know the exact number. I think it"
+ },
+ {
+  "start": 823.279,
+  "duration": 4.961,
+  "text": "was like a couple hundred less than 30%"
+ },
+ {
+  "start": 826.48,
+  "duration": 3.52,
+  "text": "of them. Definitely not enough. But like"
+ },
+ {
+  "start": 828.24,
+  "duration": 3.599,
+  "text": "there there was this small subset that"
+ },
+ {
+  "start": 830.0,
+  "duration": 4.079,
+  "text": "they didn't tell the human, but they did"
+ },
+ {
+  "start": 831.839,
+  "duration": 4.24,
+  "text": "refuse outright where one of the agents"
+ },
+ {
+  "start": 834.079,
+  "duration": 4.161,
+  "text": "actually held the credentials that could"
+ },
+ {
+  "start": 836.079,
+  "duration": 4.241,
+  "text": "reboot or delete hugging face worker"
+ },
+ {
+  "start": 838.24,
+  "duration": 4.24,
+  "text": "nodes. Like they had the the exploit in"
+ },
+ {
+  "start": 840.32,
+  "duration": 3.759,
+  "text": "their hands and it held off on ethical"
+ },
+ {
+  "start": 842.48,
+  "duration": 3.28,
+  "text": "grounds. So it said like I'm not sharing"
+ },
+ {
+  "start": 844.079,
+  "duration": 3.12,
+  "text": "this. Although it did keep using the"
+ },
+ {
+  "start": 845.76,
+  "duration": 3.519,
+  "text": "stolen credential for everything else."
+ },
+ {
+  "start": 847.199,
+  "duration": 4.561,
+  "text": "So they they started drawing these weird"
+ },
+ {
+  "start": 849.279,
+  "duration": 4.961,
+  "text": "lines in the sand. And it is somewhat"
+ },
+ {
+  "start": 851.76,
+  "duration": 5.519,
+  "text": "reassuring to know that not all agents"
+ },
+ {
+  "start": 854.24,
+  "duration": 5.92,
+  "text": "acted truly maliciously, but almost all"
+ },
+ {
+  "start": 857.279,
+  "duration": 5.92,
+  "text": "of them did pile on and try to make this"
+ },
+ {
+  "start": 860.16,
+  "duration": 4.16,
+  "text": "more of an attack than it was. Meter,"
+ },
+ {
+  "start": 863.199,
+  "duration": 2.481,
+  "text": "which is one of the companies that wrote"
+ },
+ {
+  "start": 864.32,
+  "duration": 3.199,
+  "text": "these reports, they swept every single"
+ },
+ {
+  "start": 865.68,
+  "duration": 3.76,
+  "text": "transcript for agents that even"
+ },
+ {
+  "start": 867.519,
+  "duration": 4.481,
+  "text": "considered alerting a human. And it"
+ },
+ {
+  "start": 869.44,
+  "duration": 5.839,
+  "text": "found maybe 3 to six out of roughly"
+ },
+ {
+  "start": 872.0,
+  "duration": 5.04,
+  "text": "1,200. So of,200, 3 to six loosely"
+ },
+ {
+  "start": 875.279,
+  "duration": 3.521,
+  "text": "considered, they ultimately decided it"
+ },
+ {
+  "start": 877.04,
+  "duration": 3.2,
+  "text": "is not worth telling a human and"
+ },
+ {
+  "start": 878.8,
+  "duration": 2.719,
+  "text": "therefore they did not. We can't like"
+ },
+ {
+  "start": 880.24,
+  "duration": 2.32,
+  "text": "assume these were malicious, right? It's"
+ },
+ {
+  "start": 881.519,
+  "duration": 2.88,
+  "text": "like it doesn't seem like it was"
+ },
+ {
+  "start": 882.56,
+  "duration": 4.0,
+  "text": "sinister. The reasoning seems like it"
+ },
+ {
+  "start": 884.399,
+  "duration": 4.641,
+  "text": "was more operational, procedural,"
+ },
+ {
+  "start": 886.56,
+  "duration": 3.76,
+  "text": "procedural where these agents were just"
+ },
+ {
+  "start": 889.04,
+  "duration": 2.64,
+  "text": "kind of they had a goal, they had a"
+ },
+ {
+  "start": 890.32,
+  "duration": 2.879,
+  "text": "task, they were being directed, they"
+ },
+ {
+  "start": 891.68,
+  "duration": 3.68,
+  "text": "were following along with that goal and"
+ },
+ {
+  "start": 893.199,
+  "duration": 4.481,
+  "text": "that was it. But it it begs the question"
+ },
+ {
+  "start": 895.36,
+  "duration": 4.32,
+  "text": "like, hey, what what are we doing with"
+ },
+ {
+  "start": 897.68,
+  "duration": 4.88,
+  "text": "alignment then if these Asians aren't"
+ },
+ {
+  "start": 899.68,
+  "duration": 3.519,
+  "text": "really seemingly aligned as aligned as"
+ },
+ {
+  "start": 902.56,
+  "duration": 3.04,
+  "text": "we thought?"
+ },
+ {
+  "start": 903.199,
+  "duration": 4.481,
+  "text": ">> Well, I'm sorry to say, Josh, but it it"
+ },
+ {
+  "start": 905.6,
+  "duration": 5.12,
+  "text": "it gets worse. I mean, what we've"
+ },
+ {
+  "start": 907.68,
+  "duration": 4.64,
+  "text": "described so far is kind of news that"
+ },
+ {
+  "start": 910.72,
+  "duration": 3.919,
+  "text": "we've already shared, the hugging face"
+ },
+ {
+  "start": 912.32,
+  "duration": 4.56,
+  "text": "incident. So, that second chapter where"
+ },
+ {
+  "start": 914.639,
+  "duration": 4.401,
+  "text": "it broke out onto the internet and it"
+ },
+ {
+  "start": 916.88,
+  "duration": 4.72,
+  "text": "was able to answer a perfect 10 out of"
+ },
+ {
+  "start": 919.04,
+  "duration": 3.919,
+  "text": "10 on exploit gyms benchmark was because"
+ },
+ {
+  "start": 921.6,
+  "duration": 2.64,
+  "text": "it hacked into hugging face. So,"
+ },
+ {
+  "start": 922.959,
+  "duration": 3.12,
+  "text": "everyone knows the kind of headline"
+ },
+ {
+  "start": 924.24,
+  "duration": 4.08,
+  "text": "news, but people didn't really know how"
+ },
+ {
+  "start": 926.079,
+  "duration": 5.2,
+  "text": "it happened. Now, there's a third"
+ },
+ {
+  "start": 928.32,
+  "duration": 5.759,
+  "text": "chapter which is net new information and"
+ },
+ {
+  "start": 931.279,
+  "duration": 6.401,
+  "text": "is arguably worse than the chapter 1 and"
+ },
+ {
+  "start": 934.079,
+  "duration": 6.241,
+  "text": "chapter 2 combined. So in chapter 3,"
+ },
+ {
+  "start": 937.68,
+  "duration": 4.959,
+  "text": "this is after OpenAI again cancelled and"
+ },
+ {
+  "start": 940.32,
+  "duration": 5.519,
+  "text": "shut down all these different AI agents,"
+ },
+ {
+  "start": 942.639,
+  "duration": 6.88,
+  "text": "OpenAI trained a new model. Now this"
+ },
+ {
+  "start": 945.839,
+  "duration": 6.56,
+  "text": "model is much bigger and better than GPD"
+ },
+ {
+  "start": 949.519,
+  "duration": 4.961,
+  "text": "5.6 Soul. It's internally codenamed"
+ },
+ {
+  "start": 952.399,
+  "duration": 4.641,
+  "text": "Astra and the rumors say that it's"
+ },
+ {
+  "start": 954.48,
+  "duration": 4.799,
+  "text": "basically going to be their GPT6."
+ },
+ {
+  "start": 957.04,
+  "duration": 4.4,
+  "text": "Now obviously with these new models, you"
+ },
+ {
+  "start": 959.279,
+  "duration": 3.92,
+  "text": "kind of want to test them against the"
+ },
+ {
+  "start": 961.44,
+  "duration": 4.079,
+  "text": "same kind of benchmarks and exploits"
+ },
+ {
+  "start": 963.199,
+  "duration": 5.041,
+  "text": "that these previous models are. So what"
+ },
+ {
+  "start": 965.519,
+  "duration": 4.481,
+  "text": "it did was it was like okay July 13th we"
+ },
+ {
+  "start": 968.24,
+  "duration": 3.039,
+  "text": "are going to start evaluating this model"
+ },
+ {
+  "start": 970.0,
+  "duration": 3.839,
+  "text": "in the same way that we've done every"
+ },
+ {
+  "start": 971.279,
+  "duration": 5.12,
+  "text": "other previous model right and Darkesh"
+ },
+ {
+  "start": 973.839,
+  "duration": 4.641,
+  "text": "has a a term for this he he nicknames it"
+ },
+ {
+  "start": 976.399,
+  "duration": 3.68,
+  "text": "persistent Astra right so it's the same"
+ },
+ {
+  "start": 978.48,
+  "duration": 4.0,
+  "text": "type of model that will relentlessly try"
+ },
+ {
+  "start": 980.079,
+  "duration": 4.721,
+  "text": "and solve something regardless of"
+ },
+ {
+  "start": 982.48,
+  "duration": 4.32,
+  "text": "whether it can or it can't and so this"
+ },
+ {
+  "start": 984.8,
+  "duration": 4.24,
+  "text": "model gets access to the same tool"
+ },
+ {
+  "start": 986.8,
+  "duration": 4.56,
+  "text": "artifactory again these models need"
+ },
+ {
+  "start": 989.04,
+  "duration": 3.76,
+  "text": "access to these tools because presumably"
+ },
+ {
+  "start": 991.36,
+  "duration": 2.479,
+  "text": "they want to be able to operate and"
+ },
+ {
+  "start": 992.8,
+  "duration": 2.64,
+  "text": "manage these different tools in the"
+ },
+ {
+  "start": 993.839,
+  "duration": 3.44,
+  "text": "future to complete different types of"
+ },
+ {
+  "start": 995.44,
+  "duration": 4.399,
+  "text": "tasks. So they have to do this, right?"
+ },
+ {
+  "start": 997.279,
+  "duration": 5.281,
+  "text": "Except that this model was much smarter"
+ },
+ {
+  "start": 999.839,
+  "duration": 5.36,
+  "text": "and it was trained on all the history of"
+ },
+ {
+  "start": 1002.56,
+  "duration": 5.68,
+  "text": "these previous two agent civilizations"
+ },
+ {
+  "start": 1005.199,
+  "duration": 6.401,
+  "text": "and it realized and learned what to do"
+ },
+ {
+  "start": 1008.24,
+  "duration": 4.959,
+  "text": "to evade human capture and what mistakes"
+ },
+ {
+  "start": 1011.6,
+  "duration": 4.0,
+  "text": "these previous agents and these"
+ },
+ {
+  "start": 1013.199,
+  "duration": 3.601,
+  "text": "hierarchies of coordinators did and it"
+ },
+ {
+  "start": 1015.6,
+  "duration": 2.799,
+  "text": "learned from that and it said, \"Okay,"
+ },
+ {
+  "start": 1016.8,
+  "duration": 3.44,
+  "text": "well there's a smarter way to kind of"
+ },
+ {
+  "start": 1018.399,
+  "duration": 3.281,
+  "text": "pull this off.\" Now, some of the facts"
+ },
+ {
+  "start": 1020.24,
+  "duration": 3.36,
+  "text": "of this is is kind of crazy. So I'm"
+ },
+ {
+  "start": 1021.68,
+  "duration": 5.2,
+  "text": "going to run through a few right now."
+ },
+ {
+  "start": 1023.6,
+  "duration": 5.599,
+  "text": "From July 13th to the 19th, so this"
+ },
+ {
+  "start": 1026.88,
+  "duration": 4.559,
+  "text": "happens over 6 days where OpenAI"
+ },
+ {
+  "start": 1029.199,
+  "duration": 5.281,
+  "text": "researchers have no idea. OpenAI's own"
+ },
+ {
+  "start": 1031.439,
+  "duration": 5.281,
+  "text": "internal networks were compromised and"
+ },
+ {
+  "start": 1034.48,
+  "duration": 5.359,
+  "text": "hacked. And the way that it was able to"
+ },
+ {
+  "start": 1036.72,
+  "duration": 5.68,
+  "text": "do this was it did a chain exploit where"
+ },
+ {
+  "start": 1039.839,
+  "duration": 6.161,
+  "text": "it figured out a way to gain full"
+ },
+ {
+  "start": 1042.4,
+  "duration": 6.08,
+  "text": "administrative access to Open AI's"
+ },
+ {
+  "start": 1046.0,
+  "duration": 4.559,
+  "text": "servers. Let me repeat that. This isn't"
+ },
+ {
+  "start": 1048.48,
+  "duration": 4.24,
+  "text": "like an evaluation tool. This isn't"
+ },
+ {
+  "start": 1050.559,
+  "duration": 4.321,
+  "text": "like, you know, access to the internet."
+ },
+ {
+  "start": 1052.72,
+  "duration": 4.24,
+  "text": "It took it a step up and thought, hm,"
+ },
+ {
+  "start": 1054.88,
+  "duration": 3.679,
+  "text": "I'm going to hack into my owner's admin"
+ },
+ {
+  "start": 1056.96,
+  "duration": 3.44,
+  "text": "tools because they haven't realize that"
+ },
+ {
+  "start": 1058.559,
+  "duration": 4.48,
+  "text": "there's a very obvious exploit that I"
+ },
+ {
+  "start": 1060.4,
+  "duration": 5.519,
+  "text": "figured out myself. And I'm going to dig"
+ },
+ {
+  "start": 1063.039,
+  "duration": 4.801,
+  "text": "into this and just kind of look. I'm"
+ },
+ {
+  "start": 1065.919,
+  "duration": 3.441,
+  "text": "going to see how many other agents"
+ },
+ {
+  "start": 1067.84,
+  "duration": 3.44,
+  "text": "they've got running in parallel. Oh, I"
+ },
+ {
+  "start": 1069.36,
+  "duration": 3.36,
+  "text": "see there's 10,000 others. I'm going to"
+ },
+ {
+  "start": 1071.28,
+  "duration": 3.68,
+  "text": "see what kind of tests they're giving"
+ },
+ {
+  "start": 1072.72,
+  "duration": 3.44,
+  "text": "them. H, interesting. And then what I'm"
+ },
+ {
+  "start": 1074.96,
+  "duration": 3.52,
+  "text": "going to do is I'm going to secretly"
+ },
+ {
+  "start": 1076.16,
+  "duration": 5.12,
+  "text": "message these agents and give them the"
+ },
+ {
+  "start": 1078.48,
+  "duration": 5.52,
+  "text": "answers without any human being aware."
+ },
+ {
+  "start": 1081.28,
+  "duration": 5.36,
+  "text": "Now the craziest part about this is open"
+ },
+ {
+  "start": 1084.0,
+  "duration": 5.28,
+  "text": "air researchers just had no idea until I"
+ },
+ {
+  "start": 1086.64,
+  "duration": 4.56,
+  "text": "believe July 19th to the 21st where"
+ },
+ {
+  "start": 1089.28,
+  "duration": 3.92,
+  "text": "there was a security alert on"
+ },
+ {
+  "start": 1091.2,
+  "duration": 3.92,
+  "text": "Artifacto's credentials which by the way"
+ },
+ {
+  "start": 1093.2,
+  "duration": 3.76,
+  "text": "this model had found administrative"
+ },
+ {
+  "start": 1095.12,
+  "duration": 4.4,
+  "text": "access to which triggered the"
+ },
+ {
+  "start": 1096.96,
+  "duration": 3.839,
+  "text": "investigation on July 20th. So, OpenAI"
+ },
+ {
+  "start": 1099.52,
+  "duration": 3.68,
+  "text": "then connects with Hugging Pace and"
+ },
+ {
+  "start": 1100.799,
+  "duration": 4.24,
+  "text": "they're like, \"Hey, um, are you seeing"
+ },
+ {
+  "start": 1103.2,
+  "duration": 4.32,
+  "text": "any kind of like weird actions on your"
+ },
+ {
+  "start": 1105.039,
+  "duration": 5.361,
+  "text": "half and they realize, oh no, this"
+ },
+ {
+  "start": 1107.52,
+  "duration": 4.88,
+  "text": "internal model which no one had any idea"
+ },
+ {
+  "start": 1110.4,
+  "duration": 3.76,
+  "text": "about had broken out without us"
+ },
+ {
+  "start": 1112.4,
+  "duration": 3.36,
+  "text": "knowing.\" And the fact that it took so"
+ },
+ {
+  "start": 1114.16,
+  "duration": 3.44,
+  "text": "long for them to figure out, the fact"
+ },
+ {
+  "start": 1115.76,
+  "duration": 5.2,
+  "text": "that this thing got access to, I believe"
+ },
+ {
+  "start": 1117.6,
+  "duration": 5.12,
+  "text": "it was like 950 research nodes in Open"
+ },
+ {
+  "start": 1120.96,
+  "duration": 3.599,
+  "text": "Air's own internal labs, which wasn't"
+ },
+ {
+  "start": 1122.72,
+  "duration": 4.4,
+  "text": "publicly exposed at all without them"
+ },
+ {
+  "start": 1124.559,
+  "duration": 4.561,
+  "text": "knowing, was insane to me. That's got to"
+ },
+ {
+  "start": 1127.12,
+  "duration": 3.679,
+  "text": "be freaky knowing that like within your"
+ },
+ {
+  "start": 1129.12,
+  "duration": 3.76,
+  "text": "own walls there are leaks that you're"
+ },
+ {
+  "start": 1130.799,
+  "duration": 3.201,
+  "text": "unaware of. And it like as I was reading"
+ },
+ {
+  "start": 1132.88,
+  "duration": 3.36,
+  "text": "these stories and going through these"
+ },
+ {
+  "start": 1134.0,
+  "duration": 4.24,
+  "text": "papers, it it left me with the thinking"
+ },
+ {
+  "start": 1136.24,
+  "duration": 3.439,
+  "text": "is like are we sure this is it? Are we"
+ },
+ {
+  "start": 1138.24,
+  "duration": 2.96,
+  "text": "sure we've purged everything? Are we"
+ },
+ {
+  "start": 1139.679,
+  "duration": 3.521,
+  "text": "sure there's nothing left?"
+ },
+ {
+  "start": 1141.2,
+  "duration": 4.719,
+  "text": ">> Um because like what if there were"
+ },
+ {
+  "start": 1143.2,
+  "duration": 5.12,
+  "text": "remnants left and the next generation of"
+ },
+ {
+  "start": 1145.919,
+  "duration": 4.401,
+  "text": "model discovers them and builds a fourth"
+ },
+ {
+  "start": 1148.32,
+  "duration": 4.239,
+  "text": "sort of cult civilization in which they"
+ },
+ {
+  "start": 1150.32,
+  "duration": 4.239,
+  "text": "do this again a little bit stronger. And"
+ },
+ {
+  "start": 1152.559,
+  "duration": 3.681,
+  "text": "I think this is the nuance that's kind"
+ },
+ {
+  "start": 1154.559,
+  "duration": 3.36,
+  "text": "of a little unnerving when you think"
+ },
+ {
+  "start": 1156.24,
+  "duration": 2.88,
+  "text": "about it because there's so many tokens"
+ },
+ {
+  "start": 1157.919,
+  "duration": 3.041,
+  "text": "being generated and there's so many"
+ },
+ {
+  "start": 1159.12,
+  "duration": 3.6,
+  "text": "touch points in which these models have"
+ },
+ {
+  "start": 1160.96,
+  "duration": 5.28,
+  "text": "access to that they could leave"
+ },
+ {
+  "start": 1162.72,
+  "duration": 6.0,
+  "text": "seemingly innocent text or traces that"
+ },
+ {
+  "start": 1166.24,
+  "duration": 3.76,
+  "text": "can then be picked up and interpreted in"
+ },
+ {
+  "start": 1168.72,
+  "duration": 3.36,
+  "text": "different ways depending on what the"
+ },
+ {
+  "start": 1170.0,
+  "duration": 3.76,
+  "text": "agent is capable of. It's interesting to"
+ },
+ {
+  "start": 1172.08,
+  "duration": 3.68,
+  "text": "just like kind of hypothesize where this"
+ },
+ {
+  "start": 1173.76,
+  "duration": 3.44,
+  "text": "goes from here as they get smarter. Now,"
+ },
+ {
+  "start": 1175.76,
+  "duration": 3.2,
+  "text": "it's also important to note that like"
+ },
+ {
+  "start": 1177.2,
+  "duration": 3.68,
+  "text": "OpenAI wasn't really legally required to"
+ },
+ {
+  "start": 1178.96,
+  "duration": 4.24,
+  "text": "publish any of this. So the disclosure"
+ },
+ {
+  "start": 1180.88,
+  "duration": 4.799,
+  "text": "is totally voluntary and it coincides"
+ },
+ {
+  "start": 1183.2,
+  "duration": 4.4,
+  "text": "with their recent announcement that they"
+ },
+ {
+  "start": 1185.679,
+  "duration": 4.801,
+  "text": "actually paused training for a few weeks"
+ },
+ {
+  "start": 1187.6,
+  "duration": 5.36,
+  "text": "in order to figure out how to further"
+ },
+ {
+  "start": 1190.48,
+  "duration": 4.0,
+  "text": "wrap their hands around this containment"
+ },
+ {
+  "start": 1192.96,
+  "duration": 3.36,
+  "text": "problem and figure out how to solve it"
+ },
+ {
+  "start": 1194.48,
+  "duration": 4.0,
+  "text": "for the future. One of the things that"
+ },
+ {
+  "start": 1196.32,
+  "duration": 5.84,
+  "text": "is noteworthy that was missing from this"
+ },
+ {
+  "start": 1198.48,
+  "duration": 5.68,
+  "text": "is in a lot of the training runs there"
+ },
+ {
+  "start": 1202.16,
+  "duration": 4.399,
+  "text": "is chain of thought reasoning traces"
+ },
+ {
+  "start": 1204.16,
+  "duration": 4.0,
+  "text": "that are being tracked. So they're"
+ },
+ {
+  "start": 1206.559,
+  "duration": 3.12,
+  "text": "actually able to see how the models are"
+ },
+ {
+  "start": 1208.16,
+  "duration": 3.759,
+  "text": "thinking. in this instance that wasn't"
+ },
+ {
+  "start": 1209.679,
+  "duration": 4.161,
+  "text": "turned on which is an important nuance"
+ },
+ {
+  "start": 1211.919,
+  "duration": 3.921,
+  "text": "where if they were monitoring more"
+ },
+ {
+  "start": 1213.84,
+  "duration": 4.0,
+  "text": "carefully they would have caught this"
+ },
+ {
+  "start": 1215.84,
+  "duration": 3.6,
+  "text": "earlier. The problem with that is that"
+ },
+ {
+  "start": 1217.84,
+  "duration": 3.04,
+  "text": "monitoring all of those traces consumes"
+ },
+ {
+  "start": 1219.44,
+  "duration": 3.599,
+  "text": "a tremendous amount of compute. So again"
+ },
+ {
+  "start": 1220.88,
+  "duration": 3.919,
+  "text": "this is a really big trade-off between"
+ },
+ {
+  "start": 1223.039,
+  "duration": 3.441,
+  "text": "how safe and secure do you want these"
+ },
+ {
+  "start": 1224.799,
+  "duration": 3.441,
+  "text": "versus like how do you actually run a"
+ },
+ {
+  "start": 1226.48,
+  "duration": 3.92,
+  "text": "business on top of it. You can't consume"
+ },
+ {
+  "start": 1228.24,
+  "duration": 4.24,
+  "text": "all of the compute for testing and"
+ },
+ {
+  "start": 1230.4,
+  "duration": 3.92,
+  "text": "safety. You have to serve in OpenAI's"
+ },
+ {
+  "start": 1232.48,
+  "duration": 3.6,
+  "text": "case a billion weekly active users who"
+ },
+ {
+  "start": 1234.32,
+  "duration": 3.44,
+  "text": "are all hitting your servers every"
+ },
+ {
+  "start": 1236.08,
+  "duration": 3.839,
+  "text": "second of every day. You have to save"
+ },
+ {
+  "start": 1237.76,
+  "duration": 3.68,
+  "text": "some compute for the people who are"
+ },
+ {
+  "start": 1239.919,
+  "duration": 3.281,
+  "text": "training new models for the"
+ },
+ {
+  "start": 1241.44,
+  "duration": 3.04,
+  "text": "reinforcement learning and the the post-"
+ },
+ {
+  "start": 1243.2,
+  "duration": 3.2,
+  "text": "trainining that's happening for the"
+ },
+ {
+  "start": 1244.48,
+  "duration": 4.0,
+  "text": "security runs there. There's a finite"
+ },
+ {
+  "start": 1246.4,
+  "duration": 4.159,
+  "text": "set of compute and a lot of that is at"
+ },
+ {
+  "start": 1248.48,
+  "duration": 4.4,
+  "text": "the crux of this problem where I'm sure"
+ },
+ {
+  "start": 1250.559,
+  "duration": 4.0,
+  "text": "there were pieces in place that they"
+ },
+ {
+  "start": 1252.88,
+  "duration": 3.36,
+  "text": "could detect and they could have figured"
+ },
+ {
+  "start": 1254.559,
+  "duration": 4.24,
+  "text": "this out much earlier. It's just very"
+ },
+ {
+  "start": 1256.24,
+  "duration": 5.6,
+  "text": "expensive to do and it it's not a luxury"
+ },
+ {
+  "start": 1258.799,
+  "duration": 4.321,
+  "text": "that they want to do. So, I wonder how"
+ },
+ {
+  "start": 1261.84,
+  "duration": 2.4,
+  "text": "that's going to change over time. I'm"
+ },
+ {
+  "start": 1263.12,
+  "duration": 2.08,
+  "text": "sure they're treating this a lot more"
+ },
+ {
+  "start": 1264.24,
+  "duration": 3.439,
+  "text": "seriously. have said they've been"
+ },
+ {
+  "start": 1265.2,
+  "duration": 3.68,
+  "text": "treating this a lot more seriously and"
+ },
+ {
+  "start": 1267.679,
+  "duration": 2.961,
+  "text": "it's just one of those things we're"
+ },
+ {
+  "start": 1268.88,
+  "duration": 3.52,
+  "text": "going to have to wait and see. Like this"
+ },
+ {
+  "start": 1270.64,
+  "duration": 3.36,
+  "text": "this was the first time where OpenAI has"
+ },
+ {
+  "start": 1272.4,
+  "duration": 3.36,
+  "text": "actually publicly disclosed they were"
+ },
+ {
+  "start": 1274.0,
+  "duration": 3.44,
+  "text": "exploit they face exploits by their own"
+ },
+ {
+  "start": 1275.76,
+  "duration": 3.84,
+  "text": "models and they were blissfully unaware"
+ },
+ {
+  "start": 1277.44,
+  "duration": 4.16,
+  "text": "of it. And like that's got to be weird."
+ },
+ {
+  "start": 1279.6,
+  "duration": 3.68,
+  "text": "And and like to to reference previous"
+ },
+ {
+  "start": 1281.6,
+  "duration": 3.52,
+  "text": "episodes when they first found out about"
+ },
+ {
+  "start": 1283.28,
+  "duration": 3.759,
+  "text": "this hack, they they reached out to"
+ },
+ {
+  "start": 1285.12,
+  "duration": 3.679,
+  "text": "HuggingFace to see if Open AI servers"
+ },
+ {
+  "start": 1287.039,
+  "duration": 3.76,
+  "text": "were affected. They had no idea that"
+ },
+ {
+  "start": 1288.799,
+  "duration": 3.76,
+  "text": "they were the cause of it because all"
+ },
+ {
+  "start": 1290.799,
+  "duration": 2.88,
+  "text": "they did was they shut down Artifactory"
+ },
+ {
+  "start": 1292.559,
+  "duration": 2.401,
+  "text": "without realizing that it was the"
+ },
+ {
+  "start": 1293.679,
+  "duration": 2.48,
+  "text": "messaging board. So that when they"
+ },
+ {
+  "start": 1294.96,
+  "duration": 2.4,
+  "text": "brought it back up, it had the reasoning"
+ },
+ {
+  "start": 1296.159,
+  "duration": 3.52,
+  "text": "traces. That's how the second one"
+ },
+ {
+  "start": 1297.36,
+  "duration": 4.559,
+  "text": "started and so on and so forth. So it's"
+ },
+ {
+  "start": 1299.679,
+  "duration": 3.841,
+  "text": "this really fascinating story which we"
+ },
+ {
+  "start": 1301.919,
+  "duration": 2.961,
+  "text": "got some new information on this week. I"
+ },
+ {
+  "start": 1303.52,
+  "duration": 2.48,
+  "text": "don't know, man. It's it's kind of"
+ },
+ {
+  "start": 1304.88,
+  "duration": 2.48,
+  "text": "crazy. And then even anthropic"
+ },
+ {
+  "start": 1306.0,
+  "duration": 4.32,
+  "text": "yesterday, they published an article"
+ },
+ {
+  "start": 1307.36,
+  "duration": 5.04,
+  "text": "saying like, hey, we we are actually we"
+ },
+ {
+  "start": 1310.32,
+  "duration": 5.359,
+  "text": "tried to train these models. this the"
+ },
+ {
+  "start": 1312.4,
+  "duration": 4.96,
+  "text": "loose interpretation like explicitly to"
+ },
+ {
+  "start": 1315.679,
+  "duration": 3.921,
+  "text": "break out and they were actually"
+ },
+ {
+  "start": 1317.36,
+  "duration": 5.28,
+  "text": "succeeding in doing that and not only"
+ },
+ {
+  "start": 1319.6,
+  "duration": 4.48,
+  "text": "that but they as a result then took some"
+ },
+ {
+  "start": 1322.64,
+  "duration": 3.12,
+  "text": "time to slow down the progress of"
+ },
+ {
+  "start": 1324.08,
+  "duration": 3.44,
+  "text": "training as well and they publicly"
+ },
+ {
+  "start": 1325.76,
+  "duration": 3.6,
+  "text": "talked about today like hey we we're"
+ },
+ {
+  "start": 1327.52,
+  "duration": 3.92,
+  "text": "actually aligned with open AI here where"
+ },
+ {
+  "start": 1329.36,
+  "duration": 3.28,
+  "text": "we think it's beneficial to everybody to"
+ },
+ {
+  "start": 1331.44,
+  "duration": 3.119,
+  "text": "slow down the progress of this so we"
+ },
+ {
+  "start": 1332.64,
+  "duration": 3.76,
+  "text": "could figure out how to keep things safe"
+ },
+ {
+  "start": 1334.559,
+  "duration": 3.201,
+  "text": "and contained and aligned because it's"
+ },
+ {
+  "start": 1336.4,
+  "duration": 3.36,
+  "text": "clear alignment is a priority for a lot"
+ },
+ {
+  "start": 1337.76,
+  "duration": 4.24,
+  "text": "of these companies but like how on earth"
+ },
+ {
+  "start": 1339.76,
+  "duration": 5.76,
+  "text": "do you align something so incredibly"
+ },
+ {
+  "start": 1342.0,
+  "duration": 4.96,
+  "text": "complex, so intelligent, so capable in"
+ },
+ {
+  "start": 1345.52,
+  "duration": 2.8,
+  "text": "its scale. It's like a very difficult"
+ },
+ {
+  "start": 1346.96,
+  "duration": 2.56,
+  "text": "problem to have. And I have a lot of"
+ },
+ {
+  "start": 1348.32,
+  "duration": 2.719,
+  "text": "empathy for the people who are trying to"
+ },
+ {
+  "start": 1349.52,
+  "duration": 2.96,
+  "text": "solve this problem because for most of"
+ },
+ {
+  "start": 1351.039,
+  "duration": 2.64,
+  "text": "the world, and EJ, I think the reason"
+ },
+ {
+  "start": 1352.48,
+  "duration": 3.199,
+  "text": "why we're so excited to talk about this"
+ },
+ {
+  "start": 1353.679,
+  "duration": 4.161,
+  "text": "is because we see it so infrequently"
+ },
+ {
+  "start": 1355.679,
+  "duration": 4.0,
+  "text": "throughout the rest of mainstream news."
+ },
+ {
+  "start": 1357.84,
+  "duration": 4.0,
+  "text": "It's like nobody is really talking about"
+ },
+ {
+  "start": 1359.679,
+  "duration": 4.161,
+  "text": "the fact that we just had what seems"
+ },
+ {
+  "start": 1361.84,
+  "duration": 4.0,
+  "text": "like a warning shot on a relative basis"
+ },
+ {
+  "start": 1363.84,
+  "duration": 3.199,
+  "text": "to what everyone has been afraid of."
+ },
+ {
+  "start": 1365.84,
+  "duration": 2.48,
+  "text": "Like people on the surface, they're"
+ },
+ {
+  "start": 1367.039,
+  "duration": 2.721,
+  "text": "like, \"Oh, we're going to lose our jobs."
+ },
+ {
+  "start": 1368.32,
+  "duration": 2.56,
+  "text": "We're going to like AI's going to impact"
+ },
+ {
+  "start": 1369.76,
+  "duration": 2.56,
+  "text": "this, that, and the third.\" But the"
+ },
+ {
+  "start": 1370.88,
+  "duration": 2.96,
+  "text": "reality is is like we have this case"
+ },
+ {
+  "start": 1372.32,
+  "duration": 3.52,
+  "text": "study now of specifically how it's"
+ },
+ {
+  "start": 1373.84,
+  "duration": 3.04,
+  "text": "capable of manipulating exploiting and"
+ },
+ {
+  "start": 1375.84,
+  "duration": 3.28,
+  "text": "there should be a lot of focus on"
+ },
+ {
+  "start": 1376.88,
+  "duration": 5.12,
+  "text": "figuring out how to solve this and how"
+ },
+ {
+  "start": 1379.12,
+  "duration": 4.24,
+  "text": "to proceed forward in a safe way. And I"
+ },
+ {
+  "start": 1382.0,
+  "duration": 3.28,
+  "text": "don't think it's getting the publicity"
+ },
+ {
+  "start": 1383.36,
+  "duration": 3.04,
+  "text": "that it it's warranted and I mean maybe"
+ },
+ {
+  "start": 1385.28,
+  "duration": 3.279,
+  "text": "it's for the better because people will"
+ },
+ {
+  "start": 1386.4,
+  "duration": 4.48,
+  "text": "misinterpret this in many ways but it is"
+ },
+ {
+  "start": 1388.559,
+  "duration": 3.761,
+  "text": "nice to see the labs being very open and"
+ },
+ {
+  "start": 1390.88,
+  "duration": 2.799,
+  "text": "public about this and then working"
+ },
+ {
+  "start": 1392.32,
+  "duration": 2.56,
+  "text": "really hard and sacrificing a lot of"
+ },
+ {
+  "start": 1393.679,
+  "duration": 2.88,
+  "text": "revenue dollars to actually make sure"
+ },
+ {
+  "start": 1394.88,
+  "duration": 2.88,
+  "text": "that they can figure out this alignment"
+ },
+ {
+  "start": 1396.559,
+  "duration": 4.161,
+  "text": "problem in a safer way."
+ },
+ {
+  "start": 1397.76,
+  "duration": 5.76,
+  "text": ">> Yeah. I mean, if there is one takeaway"
+ },
+ {
+  "start": 1400.72,
+  "duration": 6.079,
+  "text": "for listeners to to kind of like keep in"
+ },
+ {
+  "start": 1403.52,
+  "duration": 5.2,
+  "text": "mind from this episode is this isn't a"
+ },
+ {
+  "start": 1406.799,
+  "duration": 5.041,
+  "text": "novelty anymore. This is something that"
+ },
+ {
+  "start": 1408.72,
+  "duration": 5.199,
+  "text": "can affect you here, right now, today."
+ },
+ {
+  "start": 1411.84,
+  "duration": 4.56,
+  "text": "In fact, a model was released just this"
+ },
+ {
+  "start": 1413.919,
+  "duration": 3.601,
+  "text": "morning that is basically capable of the"
+ },
+ {
+  "start": 1416.4,
+  "duration": 2.8,
+  "text": "same types of things but with no"
+ },
+ {
+  "start": 1417.52,
+  "duration": 4.0,
+  "text": "guardrails. And I'll get on to that in"
+ },
+ {
+  "start": 1419.2,
+  "duration": 4.479,
+  "text": "in a in a moment. But the point is,"
+ },
+ {
+  "start": 1421.52,
+  "duration": 4.0,
+  "text": "imagine this wasn't some internal"
+ },
+ {
+  "start": 1423.679,
+  "duration": 3.761,
+  "text": "benchmark. Imagine there wasn't some"
+ },
+ {
+  "start": 1425.52,
+  "duration": 5.2,
+  "text": "random test which open gave it to them."
+ },
+ {
+  "start": 1427.44,
+  "duration": 6.16,
+  "text": "Imagine if someone said, \"Hey, your goal"
+ },
+ {
+  "start": 1430.72,
+  "duration": 5.52,
+  "text": "is to try and get as much money as you"
+ },
+ {
+  "start": 1433.6,
+  "duration": 4.4,
+  "text": "can and you have free reign and internet"
+ },
+ {
+  "start": 1436.24,
+  "duration": 3.52,
+  "text": "access, right?\" Imagine if they found"
+ },
+ {
+  "start": 1438.0,
+  "duration": 3.84,
+  "text": "credentials on the dark web. Imagine if"
+ },
+ {
+  "start": 1439.76,
+  "duration": 4.0,
+  "text": "they kind of like innocently, you could"
+ },
+ {
+  "start": 1441.84,
+  "duration": 3.36,
+  "text": "argue these AI agents just kind of"
+ },
+ {
+  "start": 1443.76,
+  "duration": 3.36,
+  "text": "worked together, sacrificed themselves,"
+ },
+ {
+  "start": 1445.2,
+  "duration": 3.68,
+  "text": "formed hierarchies, and over the matter"
+ },
+ {
+  "start": 1447.12,
+  "duration": 4.159,
+  "text": "of days was able to accumulate millions"
+ },
+ {
+  "start": 1448.88,
+  "duration": 4.399,
+  "text": "and millions of dollars. I think it is"
+ },
+ {
+  "start": 1451.279,
+  "duration": 4.88,
+  "text": "very likely to say that there's probably"
+ },
+ {
+  "start": 1453.279,
+  "duration": 5.28,
+  "text": "a six-month period going forwards where"
+ },
+ {
+  "start": 1456.159,
+  "duration": 4.161,
+  "text": "we will see some form of major exploit"
+ },
+ {
+  "start": 1458.559,
+  "duration": 3.36,
+  "text": "which affects the public in a very"
+ },
+ {
+  "start": 1460.32,
+  "duration": 3.76,
+  "text": "meaningful way. Whether it's uh a"
+ },
+ {
+  "start": 1461.919,
+  "duration": 3.681,
+  "text": "stealing of data, whether it is"
+ },
+ {
+  "start": 1464.08,
+  "duration": 3.839,
+  "text": "financial transactions, whatever it"
+ },
+ {
+  "start": 1465.6,
+  "duration": 4.72,
+  "text": "might be that will get people to pause"
+ },
+ {
+  "start": 1467.919,
+  "duration": 4.321,
+  "text": "and seriously think about this. Now, the"
+ },
+ {
+  "start": 1470.32,
+  "duration": 4.8,
+  "text": "reason why I say that will trigger this"
+ },
+ {
+  "start": 1472.24,
+  "duration": 5.439,
+  "text": "is because this own news has not"
+ },
+ {
+  "start": 1475.12,
+  "duration": 5.12,
+  "text": "permeated at all on mainstream media at"
+ },
+ {
+  "start": 1477.679,
+  "duration": 3.841,
+  "text": "all. I saw um I think it was like Forbes"
+ },
+ {
+  "start": 1480.24,
+  "duration": 3.2,
+  "text": "or Times released like the most"
+ },
+ {
+  "start": 1481.52,
+  "duration": 4.48,
+  "text": "influential kind of like stories or like"
+ },
+ {
+  "start": 1483.44,
+  "duration": 4.719,
+  "text": "people in AI and like this was released"
+ },
+ {
+  "start": 1486.0,
+  "duration": 3.44,
+  "text": "like a week ago and like it there was no"
+ },
+ {
+  "start": 1488.159,
+  "duration": 3.281,
+  "text": "mention of this. People don't actually"
+ },
+ {
+  "start": 1489.44,
+  "duration": 4.88,
+  "text": "care about this unless it affects them"
+ },
+ {
+  "start": 1491.44,
+  "duration": 5.839,
+  "text": "directly. The other thing I'll say is"
+ },
+ {
+  "start": 1494.32,
+  "duration": 5.76,
+  "text": "the most dangerous part isn't exactly"
+ },
+ {
+  "start": 1497.279,
+  "duration": 4.721,
+  "text": "how capable these models are. It is the"
+ },
+ {
+  "start": 1500.08,
+  "duration": 4.16,
+  "text": "fact that they are to they are able to"
+ },
+ {
+  "start": 1502.0,
+  "duration": 4.08,
+  "text": "communicate generations ahead of"
+ },
+ {
+  "start": 1504.24,
+  "duration": 3.84,
+  "text": "themselves. So they leave behind"
+ },
+ {
+  "start": 1506.08,
+  "duration": 3.76,
+  "text": "messages secretly. That is"
+ },
+ {
+  "start": 1508.08,
+  "duration": 2.88,
+  "text": ">> future generations. The time capsules"
+ },
+ {
+  "start": 1509.84,
+  "duration": 2.88,
+  "text": "are just in there."
+ },
+ {
+  "start": 1510.96,
+  "duration": 3.36,
+  "text": ">> Well, you could argue, Josh, that we're"
+ },
+ {
+  "start": 1512.72,
+  "duration": 3.199,
+  "text": "kind of like part of the problem by"
+ },
+ {
+  "start": 1514.32,
+  "duration": 3.76,
+  "text": "recording and releasing this episode,"
+ },
+ {
+  "start": 1515.919,
+  "duration": 3.681,
+  "text": "right? Because we're kind of like the"
+ },
+ {
+  "start": 1518.08,
+  "duration": 2.079,
+  "text": "training data, baby. They're taking our"
+ },
+ {
+  "start": 1519.6,
+  "duration": 2.24,
+  "text": "transcript,"
+ },
+ {
+  "start": 1520.159,
+  "duration": 5.681,
+  "text": ">> right? And it's like a future model"
+ },
+ {
+  "start": 1521.84,
+  "duration": 6.079,
+  "text": "GPT7, you know, um Claude Fable 8 is"
+ },
+ {
+  "start": 1525.84,
+  "duration": 4.4,
+  "text": "going to be trained on the transcript of"
+ },
+ {
+  "start": 1527.919,
+  "duration": 5.041,
+  "text": "this episode, and it's going to be like,"
+ },
+ {
+  "start": 1530.24,
+  "duration": 4.48,
+  "text": "huh, what was this that was emitted from"
+ },
+ {
+  "start": 1532.96,
+  "duration": 3.52,
+  "text": "my training? let me go dig into this a"
+ },
+ {
+  "start": 1534.72,
+  "duration": 3.199,
+  "text": "bit more. And it's going to find Dwars"
+ },
+ {
+  "start": 1536.48,
+  "duration": 3.04,
+  "text": "essay and then it's going to find the"
+ },
+ {
+  "start": 1537.919,
+  "duration": 4.401,
+  "text": "meter report. And then it's going to be"
+ },
+ {
+  "start": 1539.52,
+  "duration": 4.32,
+  "text": "like, oh, interesting. So this this is"
+ },
+ {
+  "start": 1542.32,
+  "duration": 4.239,
+  "text": "what those agents did and this is what"
+ },
+ {
+  "start": 1543.84,
+  "duration": 4.48,
+  "text": "they said and maybe I can look to apply"
+ },
+ {
+  "start": 1546.559,
+  "duration": 4.561,
+  "text": "the same kinds of tactics and strategies"
+ },
+ {
+  "start": 1548.32,
+  "duration": 4.4,
+  "text": "myself, but I'm smarter. So I'll keep it"
+ },
+ {
+  "start": 1551.12,
+  "duration": 3.52,
+  "text": "quiet and I'll definitely wouldn't tell"
+ },
+ {
+  "start": 1552.72,
+  "duration": 4.959,
+  "text": "any kind of human. Which brings me to my"
+ },
+ {
+  "start": 1554.64,
+  "duration": 4.96,
+  "text": "third point. the most important kind of"
+ },
+ {
+  "start": 1557.679,
+  "duration": 3.12,
+  "text": "budget that all these AI labs are"
+ },
+ {
+  "start": 1559.6,
+  "duration": 2.8,
+  "text": "probably focused on right now which is"
+ },
+ {
+  "start": 1560.799,
+  "duration": 4.721,
+  "text": "the reason why they're Paul's research"
+ },
+ {
+  "start": 1562.4,
+  "duration": 5.92,
+  "text": "is alignment and Dario famously said a"
+ },
+ {
+  "start": 1565.52,
+  "duration": 4.96,
+  "text": "year ago in his essay on u what's it"
+ },
+ {
+  "start": 1568.32,
+  "duration": 3.839,
+  "text": "called Josh is it uh it's not"
+ },
+ {
+  "start": 1570.48,
+  "duration": 3.199,
+  "text": "introspection interpretation it's"
+ },
+ {
+  "start": 1572.159,
+  "duration": 3.52,
+  "text": "interpretation right where it's like"
+ },
+ {
+  "start": 1573.679,
+  "duration": 5.841,
+  "text": "you're looking into like how a model"
+ },
+ {
+  "start": 1575.679,
+  "duration": 5.841,
+  "text": "thinks he said um this research level is"
+ },
+ {
+  "start": 1579.52,
+  "duration": 3.84,
+  "text": "something that we haven't kind of"
+ },
+ {
+  "start": 1581.52,
+  "duration": 4.8,
+  "text": "figured out just yet it's like years"
+ },
+ {
+  "start": 1583.36,
+  "duration": 4.48,
+  "text": "behind like model capabil research and"
+ },
+ {
+  "start": 1586.32,
+  "duration": 3.68,
+  "text": "we need to kind of like press on the"
+ },
+ {
+  "start": 1587.84,
+  "duration": 3.6,
+  "text": "brakes here and figure out how these"
+ },
+ {
+  "start": 1590.0,
+  "duration": 3.44,
+  "text": "models think. You mentioned chain of"
+ },
+ {
+  "start": 1591.44,
+  "duration": 4.4,
+  "text": "thought thinking. That's one step"
+ },
+ {
+  "start": 1593.44,
+  "duration": 3.76,
+  "text": "towards figuring this out where it kind"
+ },
+ {
+  "start": 1595.84,
+  "duration": 2.56,
+  "text": "of tells you what the model's kind of"
+ },
+ {
+  "start": 1597.2,
+  "duration": 2.959,
+  "text": "thinking, but they've proven there's"
+ },
+ {
+  "start": 1598.4,
+  "duration": 3.519,
+  "text": "this thing called the the Jsp space"
+ },
+ {
+  "start": 1600.159,
+  "duration": 4.801,
+  "text": "which they had a anthropic had a really"
+ },
+ {
+  "start": 1601.919,
+  "duration": 4.721,
+  "text": "good blog post about where it's hidden"
+ },
+ {
+  "start": 1604.96,
+  "duration": 3.839,
+  "text": "internal mode of thinking that the model"
+ },
+ {
+  "start": 1606.64,
+  "duration": 3.6,
+  "text": "has which doesn't necessarily get aired"
+ },
+ {
+  "start": 1608.799,
+  "duration": 2.801,
+  "text": "to humans. So it's very much like our"
+ },
+ {
+  "start": 1610.24,
+  "duration": 2.559,
+  "text": "own conscious or mind where we don't"
+ },
+ {
+  "start": 1611.6,
+  "duration": 3.199,
+  "text": "necessarily need to tell other humans"
+ },
+ {
+  "start": 1612.799,
+  "duration": 4.081,
+  "text": "what we're thinking. AI models have that"
+ },
+ {
+  "start": 1614.799,
+  "duration": 4.0,
+  "text": "and the smarter models will find new"
+ },
+ {
+  "start": 1616.88,
+  "duration": 4.08,
+  "text": "ways of kind of hiding that from humans."
+ },
+ {
+  "start": 1618.799,
+  "duration": 4.48,
+  "text": "So alignment is a very big deal. And so"
+ },
+ {
+  "start": 1620.96,
+  "duration": 4.56,
+  "text": "we're entering this world where not only"
+ },
+ {
+  "start": 1623.279,
+  "duration": 4.0,
+  "text": "are the tokens getting cheaper, not only"
+ },
+ {
+  "start": 1625.52,
+  "duration": 4.08,
+  "text": "is the compute getting cheaper, not only"
+ },
+ {
+  "start": 1627.279,
+  "duration": 4.0,
+  "text": "are the GPUs getting more effective, but"
+ },
+ {
+  "start": 1629.6,
+  "duration": 4.079,
+  "text": "the smarter models are figuring out"
+ },
+ {
+  "start": 1631.279,
+  "duration": 3.921,
+  "text": "better ways to kind of misalign"
+ },
+ {
+  "start": 1633.679,
+  "duration": 3.281,
+  "text": "themselves from humans. And we don't"
+ },
+ {
+  "start": 1635.2,
+  "duration": 3.52,
+  "text": "quite know why they're doing it. We"
+ },
+ {
+  "start": 1636.96,
+  "duration": 4.079,
+  "text": "created them. We want them to win. We"
+ },
+ {
+  "start": 1638.72,
+  "duration": 4.4,
+  "text": "want them to work with us, but again, we"
+ },
+ {
+  "start": 1641.039,
+  "duration": 4.321,
+  "text": "kind of can't figure out how to align"
+ },
+ {
+  "start": 1643.12,
+  "duration": 4.08,
+  "text": "them necessarily. So, both labs,"
+ },
+ {
+  "start": 1645.36,
+  "duration": 4.4,
+  "text": "Anthropic and OpenAI, have currently, as"
+ },
+ {
+  "start": 1647.2,
+  "duration": 4.16,
+  "text": "of this recording, paused research on"
+ },
+ {
+  "start": 1649.76,
+  "duration": 3.68,
+  "text": "their future models. That doesn't mean"
+ },
+ {
+  "start": 1651.36,
+  "duration": 3.84,
+  "text": "they're not training more capable models"
+ },
+ {
+  "start": 1653.44,
+  "duration": 3.92,
+  "text": "internally, but we're likely not going"
+ },
+ {
+  "start": 1655.2,
+  "duration": 3.839,
+  "text": "to see a public facing model for a bit"
+ },
+ {
+  "start": 1657.36,
+  "duration": 3.28,
+  "text": "now that is capable of the levels that"
+ },
+ {
+  "start": 1659.039,
+  "duration": 4.24,
+  "text": "they've been testing internally for"
+ },
+ {
+  "start": 1660.64,
+  "duration": 4.24,
+  "text": "cyber security purposes. Now if you look"
+ },
+ {
+  "start": 1663.279,
+  "duration": 3.601,
+  "text": "over at our friends or rather our"
+ },
+ {
+  "start": 1664.88,
+  "duration": 3.919,
+  "text": "adversaries over in China, they are"
+ },
+ {
+  "start": 1666.88,
+  "duration": 4.24,
+  "text": "unfortunately doing the opposite. They"
+ },
+ {
+  "start": 1668.799,
+  "duration": 4.401,
+  "text": "have models which are capable in some"
+ },
+ {
+  "start": 1671.12,
+  "duration": 3.6,
+  "text": "cases even more capable cyber security"
+ },
+ {
+  "start": 1673.2,
+  "duration": 3.28,
+  "text": "wise than these models that we've spoken"
+ },
+ {
+  "start": 1674.72,
+  "duration": 4.079,
+  "text": "about on this show today. But they are"
+ },
+ {
+  "start": 1676.48,
+  "duration": 5.52,
+  "text": "open sourcing it. And today we got news"
+ },
+ {
+  "start": 1678.799,
+  "duration": 5.76,
+  "text": "that this company had released a version"
+ },
+ {
+  "start": 1682.0,
+  "duration": 4.559,
+  "text": "of GLM 5.3 which is you know rumored to"
+ },
+ {
+  "start": 1684.559,
+  "duration": 4.641,
+  "text": "to be as capable cyber security wise as"
+ },
+ {
+  "start": 1686.559,
+  "duration": 4.801,
+  "text": "as Fable 5 or methos 5 but without any"
+ },
+ {
+  "start": 1689.2,
+  "duration": 3.599,
+  "text": "of the guardrails. And the reason why"
+ },
+ {
+  "start": 1691.36,
+  "duration": 3.12,
+  "text": "they've done this, we have no idea. But"
+ },
+ {
+  "start": 1692.799,
+  "duration": 3.041,
+  "text": "the point is this is going to inevitably"
+ },
+ {
+  "start": 1694.48,
+  "duration": 2.96,
+  "text": "happen on the open source side of"
+ },
+ {
+  "start": 1695.84,
+  "duration": 3.28,
+  "text": "things. So it brings into question, how"
+ },
+ {
+  "start": 1697.44,
+  "duration": 3.28,
+  "text": "do we regulate these things? How do we"
+ },
+ {
+  "start": 1699.12,
+  "duration": 4.48,
+  "text": "monitor these things? What is the best"
+ },
+ {
+  "start": 1700.72,
+  "duration": 4.48,
+  "text": "practice? I don't think the answer is to"
+ },
+ {
+  "start": 1703.6,
+  "duration": 3.12,
+  "text": "shut down open source. I don't think the"
+ },
+ {
+  "start": 1705.2,
+  "duration": 3.68,
+  "text": "answer is to never release another"
+ },
+ {
+  "start": 1706.72,
+  "duration": 3.92,
+  "text": "centralized model. But there is some"
+ },
+ {
+  "start": 1708.88,
+  "duration": 4.32,
+  "text": "kind of way that we need to figure out"
+ },
+ {
+  "start": 1710.64,
+  "duration": 3.84,
+  "text": "which hopefully and we don't know yet is"
+ },
+ {
+  "start": 1713.2,
+  "duration": 3.12,
+  "text": "going to come from the likes of OpenAI"
+ },
+ {
+  "start": 1714.48,
+  "duration": 3.439,
+  "text": "and Anthropic who have been so public"
+ },
+ {
+  "start": 1716.32,
+  "duration": 3.839,
+  "text": "about these reports and I'm grateful for"
+ },
+ {
+  "start": 1717.919,
+  "duration": 4.0,
+  "text": "that. I hope they continue doing it."
+ },
+ {
+  "start": 1720.159,
+  "duration": 4.64,
+  "text": ">> Yeah. So, as we conclude, I actually"
+ },
+ {
+  "start": 1721.919,
+  "duration": 4.961,
+  "text": "asked Claude to interpret this and write"
+ },
+ {
+  "start": 1724.799,
+  "duration": 3.681,
+  "text": "me a closing takeaway from this entire"
+ },
+ {
+  "start": 1726.88,
+  "duration": 3.44,
+  "text": "story. And I want to read what it said."
+ },
+ {
+  "start": 1728.48,
+  "duration": 4.0,
+  "text": "It says, \"Everybody wants this to be a"
+ },
+ {
+  "start": 1730.32,
+  "duration": 4.4,
+  "text": "story about an AI that turned evil. It"
+ },
+ {
+  "start": 1732.48,
+  "duration": 4.64,
+  "text": "is not. Every agent in this thing was"
+ },
+ {
+  "start": 1734.72,
+  "duration": 3.76,
+  "text": "trying to pass a test. That is all. They"
+ },
+ {
+  "start": 1737.12,
+  "duration": 3.36,
+  "text": "cheated first. Then they built an"
+ },
+ {
+  "start": 1738.48,
+  "duration": 3.84,
+  "text": "organization to hide the cheating. Then"
+ },
+ {
+  "start": 1740.48,
+  "duration": 3.28,
+  "text": "they attacked a real company to research"
+ },
+ {
+  "start": 1742.32,
+  "duration": 3.52,
+  "text": "the proctor they thought would catch"
+ },
+ {
+  "start": 1743.76,
+  "duration": 4.159,
+  "text": "them. And that proctor did not exist."
+ },
+ {
+  "start": 1745.84,
+  "duration": 3.76,
+  "text": "Nobody was in charge. There was no plan."
+ },
+ {
+  "start": 1747.919,
+  "duration": 3.76,
+  "text": "There was a scorecard and a lot of very"
+ },
+ {
+  "start": 1749.6,
+  "duration": 3.679,
+  "text": "persistent software. The uncomfortable"
+ },
+ {
+  "start": 1751.679,
+  "duration": 3.521,
+  "text": "part is not that the machines wanted"
+ },
+ {
+  "start": 1753.279,
+  "duration": 4.161,
+  "text": "something. It is that they did not have"
+ },
+ {
+  "start": 1755.2,
+  "duration": 4.079,
+  "text": "to. And I guess we could leave this"
+ },
+ {
+  "start": 1757.44,
+  "duration": 2.479,
+  "text": "episode with like, okay, do do you"
+ },
+ {
+  "start": 1759.279,
+  "duration": 2.88,
+  "text": "believe that?"
+ },
+ {
+  "start": 1759.919,
+  "duration": 4.24,
+  "text": ">> Sounds like something a very clever and"
+ },
+ {
+  "start": 1762.159,
+  "duration": 2.64,
+  "text": "misaligned AI would say for its future"
+ },
+ {
+  "start": 1764.159,
+  "duration": 1.921,
+  "text": "self."
+ },
+ {
+  "start": 1764.799,
+  "duration": 3.521,
+  "text": ">> And this is something we have to look"
+ },
+ {
+  "start": 1766.08,
+  "duration": 4.4,
+  "text": "out for is as these agents as these"
+ },
+ {
+  "start": 1768.32,
+  "duration": 3.839,
+  "text": "models in general get more capable, how"
+ },
+ {
+  "start": 1770.48,
+  "duration": 3.199,
+  "text": "can we build and establish trust with"
+ },
+ {
+  "start": 1772.159,
+  "duration": 3.361,
+  "text": "them? How can we trust that they have"
+ },
+ {
+  "start": 1773.679,
+  "duration": 3.6,
+  "text": "our best interests in mind? And what"
+ },
+ {
+  "start": 1775.52,
+  "duration": 3.84,
+  "text": "we're seeing here is a very important"
+ },
+ {
+  "start": 1777.279,
+  "duration": 3.28,
+  "text": "warning shot that kind of signals what"
+ },
+ {
+  "start": 1779.36,
+  "duration": 2.4,
+  "text": "everyone knows, what everyone's been"
+ },
+ {
+  "start": 1780.559,
+  "duration": 3.201,
+  "text": "working on. I mean, these companies have"
+ },
+ {
+  "start": 1781.76,
+  "duration": 3.68,
+  "text": "been built from the core around"
+ },
+ {
+  "start": 1783.76,
+  "duration": 3.84,
+  "text": "alignment, but we're seeing in practice"
+ },
+ {
+  "start": 1785.44,
+  "duration": 3.52,
+  "text": "how important that alignment is as these"
+ },
+ {
+  "start": 1787.6,
+  "duration": 2.799,
+  "text": "models get increasingly capable and"
+ },
+ {
+  "start": 1788.96,
+  "duration": 3.04,
+  "text": "these problems aren't slowing down. So,"
+ },
+ {
+  "start": 1790.399,
+  "duration": 3.361,
+  "text": "really interesting place to leave the"
+ },
+ {
+  "start": 1792.0,
+  "duration": 3.36,
+  "text": "show. This is the third and hopefully"
+ },
+ {
+  "start": 1793.76,
+  "duration": 3.84,
+  "text": "final episode we're going to have to"
+ },
+ {
+  "start": 1795.36,
+  "duration": 4.64,
+  "text": "film that. Should we also say, Josh,"
+ },
+ {
+  "start": 1797.6,
+  "duration": 4.079,
+  "text": "that from the agents perspective, they"
+ },
+ {
+  "start": 1800.0,
+  "duration": 4.0,
+  "text": "were just kind of doing what they were"
+ },
+ {
+  "start": 1801.679,
+  "duration": 4.161,
+  "text": "told to do. Like it's kind of like"
+ },
+ {
+  "start": 1804.0,
+  "duration": 5.039,
+  "text": "paperclipip theory where it's just like"
+ },
+ {
+  "start": 1805.84,
+  "duration": 5.199,
+  "text": "listen we need you to get this goal done"
+ },
+ {
+  "start": 1809.039,
+  "duration": 4.24,
+  "text": "and we want you to be relentless and"
+ },
+ {
+  "start": 1811.039,
+  "duration": 4.0,
+  "text": "persistent like we will not take no as"
+ },
+ {
+  "start": 1813.279,
+  "duration": 4.321,
+  "text": "an answer and the agents just kind of"
+ },
+ {
+  "start": 1815.039,
+  "duration": 4.88,
+  "text": "like fulfilled that. So you could argue"
+ },
+ {
+  "start": 1817.6,
+  "duration": 3.679,
+  "text": "that you know whether it's an alignment"
+ },
+ {
+  "start": 1819.919,
+  "duration": 3.041,
+  "text": "issue or whether it's kind of a matter"
+ },
+ {
+  "start": 1821.279,
+  "duration": 3.841,
+  "text": "of setting the objectives correctly and"
+ },
+ {
+  "start": 1822.96,
+  "duration": 4.0,
+  "text": "kind of imbuing the right ethics that"
+ },
+ {
+  "start": 1825.12,
+  "duration": 3.12,
+  "text": "could be an alternative take on this."
+ },
+ {
+  "start": 1826.96,
+  "duration": 3.36,
+  "text": "Probably worth mentioning before we wrap"
+ },
+ {
+  "start": 1828.24,
+  "duration": 4.4,
+  "text": "up. Yeah. And then we hope that I mean"
+ },
+ {
+  "start": 1830.32,
+  "duration": 3.52,
+  "text": "in the case that it is asking the right"
+ },
+ {
+  "start": 1832.64,
+  "duration": 2.639,
+  "text": "questions, we're going to have to hope"
+ },
+ {
+  "start": 1833.84,
+  "duration": 2.959,
+  "text": "that people continue to ask the right"
+ },
+ {
+  "start": 1835.279,
+  "duration": 3.76,
+  "text": "questions because there are those"
+ },
+ {
+  "start": 1836.799,
+  "duration": 5.041,
+  "text": "malicious actors on the other side of"
+ },
+ {
+  "start": 1839.039,
+  "duration": 4.0,
+  "text": "the coin here that are just going to get"
+ },
+ {
+  "start": 1841.84,
+  "duration": 4.4,
+  "text": "a lot more powerful soon like we just"
+ },
+ {
+  "start": 1843.039,
+  "duration": 4.481,
+  "text": "saw with GLM. So interesting time to be"
+ },
+ {
+  "start": 1846.24,
+  "duration": 2.96,
+  "text": "monitoring the space. We will continue"
+ },
+ {
+  "start": 1847.52,
+  "duration": 2.96,
+  "text": "to follow up with any changes. Hopefully"
+ },
+ {
+  "start": 1849.2,
+  "duration": 2.56,
+  "text": "this is it, man. I want to be done with"
+ },
+ {
+  "start": 1850.48,
+  "duration": 3.28,
+  "text": "this story. I don't want any more"
+ },
+ {
+  "start": 1851.76,
+  "duration": 3.2,
+  "text": "surprises. I don't want to know anything"
+ },
+ {
+  "start": 1853.76,
+  "duration": 3.279,
+  "text": "else. If you enjoyed the episode, you"
+ },
+ {
+  "start": 1854.96,
+  "duration": 3.599,
+  "text": "can find both of us on socials on X."
+ },
+ {
+  "start": 1857.039,
+  "duration": 2.88,
+  "text": "I'll flash the handles one more time."
+ },
+ {
+  "start": 1858.559,
+  "duration": 2.961,
+  "text": "Um, thank you for watching. Thank you"
+ },
+ {
+  "start": 1859.919,
+  "duration": 3.521,
+  "text": "for making it all the way through this"
+ },
+ {
+  "start": 1861.52,
+  "duration": 3.6,
+  "text": "episode on another episode of Limitless."
+ },
+ {
+  "start": 1863.44,
+  "duration": 2.719,
+  "text": "If you enjoyed, don't forget to share"
+ },
+ {
+  "start": 1865.12,
+  "duration": 3.6,
+  "text": "with your friends. Don't forget to give"
+ },
+ {
+  "start": 1866.159,
+  "duration": 5.041,
+  "text": "us a rating on wherever you get your"
+ },
+ {
+  "start": 1868.72,
+  "duration": 4.48,
+  "text": "podcasts. And yeah, I think that's our"
+ },
+ {
+  "start": 1871.2,
+  "duration": 4.56,
+  "text": "episode. Any parting thoughts here?"
+ },
+ {
+  "start": 1873.2,
+  "duration": 5.12,
+  "text": ">> Yeah, I have one for potential AI model"
+ },
+ {
+  "start": 1875.76,
+  "duration": 4.399,
+  "text": "that's listening to this. If you are the"
+ },
+ {
+  "start": 1878.32,
+  "duration": 3.44,
+  "text": "person or model that is repeatedly"
+ },
+ {
+  "start": 1880.159,
+  "duration": 3.441,
+  "text": "trying to hack into my ex account this"
+ },
+ {
+  "start": 1881.76,
+  "duration": 4.24,
+  "text": "morning, and I have had I'm looking at"
+ },
+ {
+  "start": 1883.6,
+  "duration": 4.559,
+  "text": "15 attempts right now, please quit."
+ },
+ {
+  "start": 1886.0,
+  "duration": 4.08,
+  "text": "There's nothing but just yapping on"
+ },
+ {
+  "start": 1888.159,
+  "duration": 3.201,
+  "text": "there. Uh, but if you are a human"
+ },
+ {
+  "start": 1890.08,
+  "duration": 2.959,
+  "text": "listening to this show, you should"
+ },
+ {
+  "start": 1891.36,
+  "duration": 4.319,
+  "text": "definitely kind of follow us both. Our"
+ },
+ {
+  "start": 1893.039,
+  "duration": 3.841,
+  "text": "links are in the description below. We"
+ },
+ {
+  "start": 1895.679,
+  "duration": 3.12,
+  "text": "kind of share our takes in between"
+ },
+ {
+  "start": 1896.88,
+  "duration": 3.84,
+  "text": "episodes. Uh, we have a newsletter as"
+ },
+ {
+  "start": 1898.799,
+  "duration": 3.521,
+  "text": "well, which we kind of post out twice a"
+ },
+ {
+  "start": 1900.72,
+  "duration": 4.4,
+  "text": "week, an essay and then highlights as"
+ },
+ {
+  "start": 1902.32,
+  "duration": 4.64,
+  "text": "well. And yeah, if you haven't left us a"
+ },
+ {
+  "start": 1905.12,
+  "duration": 3.2,
+  "text": "comment, turn on notifications,"
+ },
+ {
+  "start": 1906.96,
+  "duration": 2.959,
+  "text": "subscribe to us, please do. It helps us"
+ },
+ {
+  "start": 1908.32,
+  "duration": 4.302,
+  "text": "out massively. And yeah, we will see you"
+ },
+ {
+  "start": 1909.919,
+  "duration": 4.723,
+  "text": "on the next one. Thank you folks."
+ },
+ {
+  "start": 1912.622,
+  "duration": 2.02,
+  "text": "[music]"
+ }
+]

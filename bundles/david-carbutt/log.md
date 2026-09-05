@@ -1,5 +1,25 @@
 # Wiki Update Log
 
+## 2026-09-05
+* **Update**: Channel sync of David Carbutt  (since 2026-08-20): 2 ingested, 9 already present, 0 failed.
+* **Creation**: Downloaded transcript [Wall Street Makes The Biggest Bet in American History](/references/wall-street-makes-the-biggest-bet-in-american-hi-RNyx2zZiObE.md) and drafted its topic.
+* **Creation**: Downloaded transcript [The UNTHINKABLE is About to Happen to AMD & NVIDIA](/references/the-unthinkable-is-about-to-happen-to-amd-nvidia-3fc56wCjDK8.md) and drafted its topic.
+* **Curation**: Curated [Wall Street Makes The Biggest Bet in American History](/topics/wall-street-makes-the-biggest-bet-in-american-hi-RNyx2zZiObE.md) to `stable` — the $35B Apollo/Blackstone SPV that buys Google TPUs and leases them to Anthropic, Broadcom's residual-value backstop, Nvidia's parallel $500B platform, and the "phantom leverage" and conflict-of-interest risks credit agencies are flagging.
+* **Curation**: Curated [The UNTHINKABLE is About to Happen to AMD & NVIDIA](/topics/the-unthinkable-is-about-to-happen-to-amd-nvidia-3fc56wCjDK8.md) to `stable` — Jevons paradox applied to cheap open-weight AI models, AMD's revised trillion-dollar TAM case, and four reasons the chip-demand thesis could still fail.
+* **Linking**: Linked `wall-street-makes-the-biggest-bet-in-american-hi` into the Anthropic-infrastructure-financing chain (`anthropic-amazon-make-bet-of-a-lifetime`) and by shared mechanism to `fx-evolution/are-central-banks-starting-to-panic`; linked `the-unthinkable-is-about-to-happen-to-amd-nvidia` into the AMD/Nvidia demand-thesis chain (`nvidia-amd-ceo-ai-demand-to-skyrocket-100x`) and by shared theme to `limitless/nvidia-just-made-its-biggest-purchase-ever`, symmetrized onto all endpoints.
+
+## 2026-08-30
+* **Update**: Channel sync of David Carbutt  (since 2026-08-20): 4 ingested, 3 already present, 0 failed.
+* **Creation**: Downloaded transcript [Anthropic & Amazon Make Bet of a LIFETIME](/references/anthropic-amazon-make-bet-of-a-lifetime-1jznywdY-50.md) and drafted its topic.
+* **Creation**: Downloaded transcript [What Michael Burry's Bet Proves About Palantir](/references/what-michael-burry-s-bet-proves-about-palantir-1qrsR07YTcU.md) and drafted its topic.
+* **Creation**: Downloaded transcript [History is About to be Made (Get Ready!!)](/references/history-is-about-to-be-made-get-ready-ARQ80zO8SVo.md) and drafted its topic.
+* **Creation**: Downloaded transcript [A Once in a Lifetime Opportunity is Coming](/references/a-once-in-a-lifetime-opportunity-is-coming-_0XAJUI33VQ.md) and drafted its topic.
+* **Curation**: Curated [Anthropic & Amazon Make Bet of a LIFETIME](/topics/anthropic-amazon-make-bet-of-a-lifetime-1jznywdY-50.md) to `stable` — Anthropic's hire of Google's ex-custom-chip founder mirrored against Amazon's decade-long Graviton/Trainium bet, plus five reasons the move could still fail.
+* **Curation**: Curated [What Michael Burry's Bet Proves About Palantir](/topics/what-michael-burry-s-bet-proves-about-palantir-1qrsR07YTcU.md) to `stable` — Burry's "Anthropic is eating Palantir's lunch" claims checked against Palantir's ontology moat, its 93%-growth Q2, and the Anthropic Pentagon ban.
+* **Curation**: Curated [History is About to be Made (Get Ready!!)](/topics/history-is-about-to-be-made-get-ready-ARQ80zO8SVo.md) to `stable` — Tesla's 46-day Model S/X-to-Optimus line conversion, vertical-integration case, and slipping production timeline.
+* **Curation**: Curated [A Once in a Lifetime Opportunity is Coming](/topics/a-once-in-a-lifetime-opportunity-is-coming-_0XAJUI33VQ.md) to `stable` — memory (DRAM/NAND/HBM) as AI's binding supply constraint, and the SpaceX-Anthropic compute-landlord leverage argument.
+* **Linking**: Cross-bundle linking pass tied the 4 new episodes into the existing Anthropic-infrastructure, memory-bottleneck, and robotics-bottleneck chains (`nvidia-s-4-5t-monopoly`, `a-memory-chip-tsunami-is-about-to-arrive`, `nobody-is-talking-about-this-major-robotics-bottleneck`), plus cross-bundle edges to `fx-evolution/michael-burry-doubles-down`, `fx-evolution/wall-street-does-it-again`, `fx-evolution/we-havent-seen-this-for-40-years`, and `limitless/chinas-robot-olympics-were-terrifying`, symmetrized onto both endpoints.
+
 ## 2026-08-23
 * **Update**: Channel sync of David Carbutt  (since 2026-08-13): 2 ingested, 6 already present, 0 failed.
 * **Creation**: Downloaded transcript [If You're an Nvidia Shareholder… Get Ready](/references/if-you-re-an-nvidia-shareholder-get-ready-un-zPxCpLDk.md) and drafted its topic.

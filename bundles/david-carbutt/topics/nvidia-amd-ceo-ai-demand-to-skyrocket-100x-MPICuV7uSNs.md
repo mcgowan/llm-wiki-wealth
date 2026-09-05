@@ -55,3 +55,4 @@ Carbutt's conclusion is that the demand is real, not speculative: every layer of
 - [Meta Just Made a Move Nobody Saw Coming](/topics/meta-just-made-a-move-nobody-saw-coming-kVXutgEiBIQ.md) — same-series — the AMD MI-roadmap Meta's second-supplier bet rides
 - [Joe Rogan Drops MASSIVE Warning on AI](/topics/joe-rogan-drops-massive-warning-on-ai-iUmglaa4zsY.md) — shared-mechanism — Huang's case for keeping China a chip customer
 - [Nobody's Ready for This EXPLOSION in Growth!](/topics/nobody-s-ready-for-this-explosion-in-growth-nqITPvsUJrI.md) — outcome — CoreWeave confirms demand overwhelming supply beyond GPUs
+- [The UNTHINKABLE is About to Happen to AMD & NVIDIA](/topics/the-unthinkable-is-about-to-happen-to-amd-nvidia-3fc56wCjDK8.md) — same-series continuation — the demand thesis here gets revisited through Jevons paradox against cheap Chinese open-weight models

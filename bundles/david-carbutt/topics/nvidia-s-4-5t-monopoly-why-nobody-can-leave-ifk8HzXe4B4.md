@@ -57,3 +57,4 @@ Carbutt lands on "best business, uncertain price": the CUDA ecosystem, revenue, 
 - [NVIDIA CEO Leaves Lex Fridman SPEECHLESS](/topics/nvidia-ceo-leaves-lex-fridman-speechless-JrD7OZPdybM.md) — counterpoint — the $10T-inevitable claim against the custom-silicon bear case
 - [Elon, Karp & Jenson Made the Biggest Bet in Industrial History](/topics/elon-karp-jenson-made-the-biggest-bet-in-industr-xv9l3aR0E7s.md) — shared mechanism — the same 20-year CUDA moat argument: the lock-in is software and developer habit since 2006-07, not the silicon
 - [If You're an Nvidia Shareholder… Get Ready](/topics/if-you-re-an-nvidia-shareholder-get-ready-un-zPxCpLDk.md) — same-topic, Nvidia's structural moat
+- [Anthropic & Amazon Make Bet of a LIFETIME](/topics/anthropic-amazon-make-bet-of-a-lifetime-1jznywdY-50.md) — counterpoint — Anthropic's custom-silicon hire is exactly the escape attempt this topic argues can't succeed

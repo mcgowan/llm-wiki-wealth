@@ -60,3 +60,5 @@ The channel's stance: the uptrend is technically intact — the Nasdaq still hol
 - [Wall Street Doesn't Do This Often...](/topics/wall-street-doesn-t-do-this-often-AKkidNgguIM.md) — continuation — extension extremes reach 40% above the weekly 200 average
 - [What Is Wall Street Up Too?](/topics/what-is-wall-street-up-too-NtELy5taTWk.md) — outcome — the commodity divergence lands as a hot 3.8% CPI
 - [A New Number 1 From Wall Street…](/topics/a-new-number-1-from-wall-street-L7e12xETsSg.md) — outcome — dot-com-level stretch snaps in the largest NASDAQ points fall
+- [The Biggest Trade Ever Seen…](/topics/the-biggest-trade-ever-seen-7GRSCOzFWgw.md) — shared mechanism — extreme positioning resurfaces months later as NAAIM exposure hits a record 102
+- [This Market Is Going Crazy...](/topics/this-market-is-going-crazy-P-xYscWEHyk.md) — shared mechanism — another rare-signal read (MLEN below 50) flagged as a late-cycle warning, echoing this episode's gamma-extreme signal
