@@ -23,10 +23,13 @@ verified:
 sources:
 - id: limitless-topics
   resource: ../limitless/index.md
-  title: limitless bundle (115 curated episodes, 2026-01-02 to 2026-08-14)
+  title: limitless bundle (124 curated episodes, 2026-01-02 to 2026-09-04)
 - id: david-carbutt-topics
   resource: ../david-carbutt/index.md
-  title: david-carbutt bundle (166 curated episodes, 2026)
+  title: david-carbutt bundle (177 curated episodes, 2026)
+- id: fx-evolution-topics
+  resource: ../fx-evolution/index.md
+  title: fx-evolution bundle (154 curated episodes, 2026-01-02 to 2026-09-04)
 ---
 
 # Overview
@@ -170,11 +173,55 @@ banning Chinese open-source models all landed inside eight weeks. A value
 map drawn from product economics alone now has a variable in it that no
 layer of the stack controls.[^limitless-topics]
 
-[^limitless-topics]: Synthesized from the 115 curated topics in the
-[limitless bundle](../../limitless/index.md), episodes dated 2026-01-02
-through 2026-08-14.
+# Update: a fourth winner layer emerges (August 16 – September 4)
 
-[^david-carbutt-topics]: Synthesized from the 166 curated topics in the [david-carbutt bundle](../../david-carbutt/index.md), episodes dated January–August 2026.
+The map gained a layer this window: **the router/middleware between apps and
+models**. Stripe paid $7B+ for OpenRouter — a 5x markup on its $1.3B round
+90 days earlier — buying ~100T tokens a month of routed traffic (up ~15x
+YoY) at a 5.5% take rate, roughly 15x Stripe's own 0.36% on payments. The
+hosts' framing: inference routing "10-20x'd" in ~18 months and is now a
+stronger moat than training your own model. The adjacent consolidation moves
+rhymed: Nvidia bought Hugging Face for $13B (~50x revenue, ~3M models) to
+lock open-weights inference onto its silicon, and OpenAI cut Cursor's model
+access after the SpaceX acquisition — a spat that mattered less than it
+looked, since Cursor served only ~5% of its traffic through
+OpenAI.[^limitless-topics]
+
+The loser columns extended on schedule. Raw model pricing kept collapsing —
+GPT-5.6 Luna cut 80%, Anthropic caching down 75% on long agentic workloads,
+GLM 5.3 Flash at 15¢ per million, Zhipu giving away ~100T tokens at a
+reported $20–30M/day burn the hosts read as state-subsidized price capping,
+and US labs' OpenRouter token share down from ~70% to ~30% in fourteen
+months. Concentration data sharpened the "labs are narrow businesses" point:
+the top 1% of OpenAI/Anthropic enterprise customers account for ~80% of
+revenue. Meanwhile the Ives "ghost trade" counterpoint scored its cleanest
+win yet — **Salesforce +22.5% on its Claude integration, with the XSW
+software ETF near all-time highs as money leaving semiconductors landed in
+software** — and consumer lock-in showed up as accumulated context rather
+than model quality: both hosts route 75–90% of their usage to Claude
+because it knows them, while blind "Pepsi challenge" tests showed users
+can't tell frontier from cheap models when the brand is
+hidden.[^limitless-topics][^fx-evolution-topics][^david-carbutt-topics]
+
+Two additions to the live questions. The Carbutt corpus proposes a
+**financier layer** — Nvidia and Broadcom effectively renting out their
+credit ratings via residual-value backstops, Apollo calling AI compute "one
+of the most compelling new financial classes in finance" — value accruing
+to whoever structures the paper, covered in
+[Compute as Collateral](/topics/compute-as-collateral-2026.md). And the
+alignment tax became a market variable: OpenAI paused its largest frontier
+RL run and burned ~20% of compute babysitting an unreleased model —
+billions in forgone revenue that trailing labs and guardrail-stripped
+Chinese fine-tunes don't pay — making safety posture itself a competitive
+position in the value map.[^david-carbutt-topics][^limitless-topics]
+
+[^limitless-topics]: Synthesized from the 124 curated topics in the
+[limitless bundle](../../limitless/index.md), episodes dated 2026-01-02
+through 2026-09-04.
+
+[^david-carbutt-topics]: Synthesized from the 177 curated topics in the [david-carbutt bundle](../../david-carbutt/index.md), episodes dated January–September 2026.
+
+[^fx-evolution-topics]: Synthesized from the 154 curated topics in the [fx-evolution bundle](../../fx-evolution/index.md), episodes dated 2026-01-02 through 2026-09-04.
 
 # The view from the David Carbutt corpus
 
@@ -237,6 +284,7 @@ quarters.[^david-carbutt-topics]
 - [The Capex Waterfall](/topics/capex-waterfall-2026.md) — sibling thesis — the physical-substrate side of the same value map
 - [The AI IPO Wave](/topics/ai-ipo-wave-2026.md) — sibling thesis — the market pricing these moats in real time
 - [The Agent Economy Playbook](/topics/agent-economy-playbook.md) — sibling thesis — the individual-scale version of the harness-layer claim
+- [Compute as Collateral](/topics/compute-as-collateral-2026.md) — sibling thesis — the candidate financier layer in this value map
 - [Nobody is Ready for Palantir & NVIDIA.](../../david-carbutt/topics/nobody-is-ready-for-palantir-nvidia-3wUiQaU4_wI.md) — shared-mechanism — four-layer value map mirrors the accrual thesis
 - [Chamath Said the UNTHINKABLE About Alex Karp](../../david-carbutt/topics/chamath-said-the-unthinkable-about-alex-karp-49f4xBh0hzg.md) — shared-mechanism — cheap open models under control layers reshape value capture
 - [Elon Musk & Alex Karp Make GIGANTIC Predictions!](../../david-carbutt/topics/elon-musk-alex-karp-make-gigantic-predictions-ngbPlzLe2DA.md) — corroborating episode — Karp's SaaS-apocalypse case that AI exposes valueless software

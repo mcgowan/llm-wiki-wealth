@@ -22,7 +22,7 @@ verified:
 sources:
 - id: fx-evolution-topics
   resource: ../fx-evolution/index.md
-  title: fx-evolution bundle (139 curated episodes, 2026-01-02 to 2026-08-13)
+  title: fx-evolution bundle (154 curated episodes, 2026-01-02 to 2026-09-04)
 ---
 
 # Overview
@@ -93,6 +93,26 @@ channel's own precedent, guarantee a durable re-rate — the last comparable
 move was a blow-off that preceded a crisis and was never fully retraced.
 Any runway thesis built on this ratio inherits that risk explicitly, per the
 source material.[^fx-evolution-topics]
+
+# Update: the ratio moved (August 21 – September 4)
+
+The setup this topic describes stopped being static in late August. On
+August 21 the host reported gold stocks up 41% over the rolling month with
+the ratio coming off its consolidation into "a critical zone ten years in
+the making," restating the 0.3 objective; by **August 25 he called the ratio
+"breaking out of a decade-plus range on the weekly chart, accelerating" —
+the first time gold stocks have outperformed gold itself in over a decade**.
+Flows corroborated without reaching euphoria: roughly $7B into gold funds
+over five weeks, about half the pace of the September–January blow-off. As
+of September 4 the ratio sat on its decade-plus base under what the host
+called critical resistance, still short of the objective. The metal itself
+was choppier — gold rejected at 4,700, broke a first demand zone toward
+4,240, then defended support — so the window's outperformance is the miners
+re-rating, not the metal running. One bookkeeping caution for future
+scoring: the September 4 episode's notes give the next ratio level as
+~0.03 where this thesis (and the August episodes) say ~0.3 — read it as the
+same level with a decimal slip in one rendering, and check the transcript
+before treating either number as exact.[^fx-evolution-topics]
 
 # What the corpus does — and doesn't — give you
 

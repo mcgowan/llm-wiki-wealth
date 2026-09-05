@@ -1,8 +1,8 @@
 ---
 type: Topic
 title: Watchlist 2026
-description: "The research desk's ranked candidate pool: 196 securities mined from
-  1,402 attributed claims across 420 curated 2026 episodes of FX Evolution,
+description: "The research desk's ranked candidate pool: 234 securities mined from
+  1,741 attributed claims across 430 curated 2026 episodes of FX Evolution,
   Limitless FM, and David Carbutt — scored by coverage volume and cross-channel
   corroboration, with stance mix and the load-bearing claims per name."
 tags:
@@ -51,11 +51,12 @@ Eight mining passes read all 420 non-theses topics (fx-evolution 139, limitless
 ticker, venue, date, stance (bullish/bearish/mixed/factual), the named claimant,
 and the claim with its numbers. After dedup: **1,402 records across 196 distinct
 securities**. A ninth pass (`slice: 8`, 2026-08-19) added the eight episodes
-published 2026-08-17 through 08-20, bringing the ledger to **1,533 records
-across 218 distinct securities and 428 episodes**. The board below still
-reflects the original eight passes and has not been rescored; the ninth pass's
-material changes are summarized under "Since the last scoring pass". The full
-ledger is preserved in
+published 2026-08-17 through 08-20; a tenth pass (`slice: 10`, 2026-09-05)
+added the 26 episodes published 2026-08-16 through 09-04 across all three
+channels, bringing the ledger to **1,741 records across 234 distinct
+securities and 430 episodes**. The board below still reflects the original
+eight passes and has not been rescored; later passes' material changes are
+summarized under "Since the last scoring pass". The full ledger is preserved in
 [references/raw/security-claims-2026.jsonl](../references/raw/security-claims-2026.jsonl)[^claims-ledger]
 so dossiers can pull their evidence without re-mining.
 
@@ -239,11 +240,63 @@ Aschenbrenner's final book and whose high-bandwidth flash is reported backlogged
 into end-2027, and **SPCX**, which Cathie Wood bought three times below its IPO
 price through the 6 August lockup tranche.[^limitless-topics][^david-carbutt-topics]
 
+## The tenth pass: August 16 – September 4
+
+The tenth mining pass (26 episodes, slice 10) covers the three weeks through
+September 4 and moves five things a dossier would need to
+carry.[^fx-evolution-topics][^limitless-topics][^david-carbutt-topics]
+
+- **The financing story got a mechanism: chip-lease securitization.** Six asset
+  managers (Goldman, BlackRock, Blackstone, KKR, Apollo, Brookfield) signed
+  MOUs on August 10 to mobilize $500B+ of pension/insurance/sovereign capital
+  into AI-infrastructure lending; Bloomberg counts ~$70B of unbooked
+  residual-value promises ("phantom leverage"), Meta's off-balance-sheet
+  data-center commitments are reported near $628B, S&P has started treating
+  residual-value guarantees as debt, and CME/ICE GPU-rental futures (H100,
+  B200) are targeted for October 5 pending the CFTC. Watch-signal named on
+  air: whether the next jumbo deal (a >$60B Broadcom follow-on is in talks)
+  prices better or worse than AI XP V's $24B senior at 5.75% / $4.5B junior
+  at 8.5%.[^david-carbutt-topics]
+- **The canary file has a second bird.** Broadcom's CDS widened more than
+  Oracle's or SPCX's in August, BofA cut a debt rating citing AI XP V, and the
+  stock sits ~25% below its June 3 high despite 48% revenue growth — while
+  Oracle's debt-risk pricing is at post-GFC highs. AVGO joins ORCL as
+  credit-side tripwires.[^david-carbutt-topics][^fx-evolution-topics]
+- **The rates tripwire actually fired.** The US Treasury doubled long-dated
+  buybacks $2B→$4B on August 20 with long yields at post-2007 highs, the
+  market re-tested the defended level within 24 hours, and the intervention's
+  effect had fully reversed by the following Friday. Credit spreads stayed
+  complacent (BofA HY OAS near 1997 lows) — the spreads gate hasn't opened,
+  but the intervention regime is a new dashboard item.[^fx-evolution-topics]
+- **Anthropic's IPO went from window to countdown.** ~$65B annualized run
+  rate told to investors in July, a confidential filing, a reported ~$1T
+  valuation on the May $65B round, a >$30T addressable-market pitch to IPO
+  investors, and a reported post-Labor-Day listing — with the $35B TPU SPV
+  structured, per the coverage, to keep debt out of the
+  prospectus.[^fx-evolution-topics][^david-carbutt-topics]
+- **Hardware verdict split: sector broke, Nvidia didn't.** FX Evolution now
+  calls the semis-vs-SPY ratio flipped to underperformance ("a hardware-sector
+  peak" question), yet Nvidia printed ~$100B quarterly revenue +100% YoY with
+  zero China sales and raised 2028 guidance — the sector de-rated around a
+  name still beating. Memory re-tightened again (Musk: "limiting factor
+  currently is memory"; NAND contracts +70–75% in a quarter; spot ~9x in a
+  year), and new mania prints arrived (Unitree's listing 5,500x
+  oversubscribed, +542% day one).[^fx-evolution-topics][^limitless-topics][^david-carbutt-topics]
+
+Names earning a look from this pass: **AVGO** (promoted to the canary file),
+**XSW/CRM** (software absorbing the flows leaving semis — CRM +22.5% on the
+Claude integration, XSW near all-time highs), **stripe** (bought OpenRouter for
+$7B+; hosts call it "the last large company yet to file an S-1"), and
+**unitree** (the wave's purest hype print, 40–60% of robots historically sold
+for research). Burry's book went dark: his ~4-year PLTR/NVDA puts are now held
+personally after closing his fund — no more 13F
+visibility.[^limitless-topics][^david-carbutt-topics]
+
 ## Dossier queue
 
 Proposed first dossiers, chosen for coverage depth × open controversy: NVDA,
-TSLA, MU, SKYN, SNDK, SPCX, PLTR, CRWV, BE, ORCL (as the canary file) — with
-GOOGL and NBIS as next-up. Each dossier will carry the claims ledger extract,
+TSLA, MU, SKYN, SNDK, SPCX, PLTR, CRWV, BE, ORCL (as the canary file, now
+paired with AVGO) — with GOOGL and NBIS as next-up. Each dossier will carry the claims ledger extract,
 a technicals section, a fundamentals section, and a dated judgment trail.
 
 ## Related topics
@@ -253,8 +306,9 @@ a technicals section, a fundamentals section, and a dated judgment trail.
 - [The AI IPO Wave (2026)](../../theses/topics/ai-ipo-wave-2026.md)
 - [Where AI Value Accrues](../../theses/topics/where-ai-value-accrues.md)
 - [The Capex Waterfall (2026)](../../theses/topics/capex-waterfall-2026.md)
+- [Compute as Collateral](../../theses/topics/compute-as-collateral-2026.md)
 
 [^fx-evolution-topics]: FX Evolution — 139 curated 2026 episodes, [fx-evolution bundle](../../fx-evolution/topics/index.md).
 [^limitless-topics]: Limitless FM — 115 curated 2026 episodes, [limitless bundle](../../limitless/topics/index.md).
 [^david-carbutt-topics]: David Carbutt — 166 curated 2026 episodes, [david-carbutt bundle](../../david-carbutt/topics/index.md).
-[^claims-ledger]: Machine-readable ledger of all 1,402 mined records: [security-claims-2026.jsonl](../references/raw/security-claims-2026.jsonl).
+[^claims-ledger]: Machine-readable ledger of all 1,741 mined records: [security-claims-2026.jsonl](../references/raw/security-claims-2026.jsonl).

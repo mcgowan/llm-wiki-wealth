@@ -130,6 +130,37 @@ roughly $59B knocked it back. The framework keeps rates and credit
 separate: high yields are a headwind the market has absorbed all year;
 widening spreads are the tripwire it hasn't.[^fx-evolution-topics]
 
+# Update: the tripwire's biggest test yet (August 18 – September 4)
+
+The three weeks through September 4 were the dashboard's most active stretch
+since March — and the framework's distinction between rates and credit did
+real work. On the rates side the wire tripped: Treasuries went into what the
+host called freefall (long yields at post-2007 highs, the long-bond ETF
+rejecting at 83 with sub-80 named the "panic on the streets" level), and on
+August 20 the **US Treasury doubled its long-dated buyback ceiling from $2B
+to $4B — an actual intervention**. The market re-tested the defended level
+within 24 hours, Treasury Secretary Bessent returned with "we've got a lot
+of tools," and by that Friday the intervention's effect had fully reversed —
+a reflexive-failure sequence the host maps onto 2007. US, Japanese, UK,
+German, and Australian long yields broke higher together, a hawkish Warsh
+debut pushed the 2-year to new highs, and the BoJ was forced into action by
+the yen and yield spike.[^fx-evolution-topics]
+
+The credit side, meanwhile, stayed complacent in a way the host now flags as
+itself a signal: BofA high-yield OAS near 1997/pre-GFC lows even as HYG fell
+and LQD weakened, and the name-specific stress broadened by exactly one name
+— **Broadcom's CDS widened more than Oracle's or SpaceX's in August** as it
+sought ~$100B of off-balance-sheet financing, with Oracle's debt-risk pricing
+at its highest since the GFC. Two additions to the dashboard from the
+securitization machinery: whether each successive jumbo AI-infrastructure
+deal prices wider (AI XP V cleared $24B senior at 5.75% and $4.5B junior at
+8.5%; a >$60B Broadcom follow-on is in talks), and the CME/ICE GPU-rental
+futures targeted for October 5 — a public price curve for the collateral
+behind the lending. A stranger inversion also entered the record: investors
+treating Mag-7/AI corporate paper as competing with — at times beating —
+Treasuries for the safe-asset bid, while CDS on the same issuers
+widen.[^fx-evolution-topics]
+
 # The catch: calm is not safe
 
 Credit spreads were historically tight in early 2007 while subprime was
@@ -144,14 +175,15 @@ and that the broad warning arrives early enough to act on. March showed the
 warning can arrive on time; it was also only one
 observation.[^fx-evolution-topics]
 
-[^fx-evolution-topics]: Synthesized from the 139 curated topics in the
+[^fx-evolution-topics]: Synthesized from the 154 curated topics in the
 [fx-evolution bundle](../../fx-evolution/index.md), episodes dated 2026-01-02
-through 2026-08-13.
+through 2026-09-04.
 
 # Related topics
 
 - [The Debt-Fueled Bull (mid-2026)](/topics/debt-fueled-bull-mid-2026.md) — parent thesis — this topic unpacks the bond-market tripwire that framework leans on
 - [FX Evolution Scorecard 2026](/topics/fx-evolution-scorecard-2026.md) — sibling thesis — how reliable the dashboard's calls proved in practice
+- [Compute as Collateral](/topics/compute-as-collateral-2026.md) — sibling thesis — the origination machine whose paper this dashboard will be the first to reprice
 - [This May Change 2026...](../../fx-evolution/topics/this-may-change-2026-luqHYB4QmiQ.md) — source episode — the January origin of the Oracle CDS story and the junk-spread complacency framing
 - [Wall Street Sets The Trap…](../../fx-evolution/topics/wall-street-sets-the-trap-ZpHf0XTeS74.md) — source episode — March's high-yield spread spike to new highs on the year's worst session
 - [Is The Worst Still To Come?](../../fx-evolution/topics/is-the-worst-still-to-come-6Q8yDs_tS8M.md) — source episode — the full March flinch: financials at 0% above their 50-day, MOVE accelerating instead of crushing

@@ -23,10 +23,13 @@ verified:
 sources:
 - id: limitless-topics
   resource: ../limitless/index.md
-  title: limitless bundle (115 curated episodes, 2026-01-02 to 2026-08-14)
+  title: limitless bundle (124 curated episodes, 2026-01-02 to 2026-09-04)
 - id: david-carbutt-topics
   resource: ../david-carbutt/index.md
-  title: david-carbutt bundle (166 curated episodes, 2026)
+  title: david-carbutt bundle (177 curated episodes, 2026)
+- id: fx-evolution-topics
+  resource: ../fx-evolution/index.md
+  title: fx-evolution bundle (154 curated episodes, 2026-01-02 to 2026-09-04)
 ---
 
 # Overview
@@ -147,10 +150,39 @@ cycle: the moment the last private AI wealth is distributed to the public
 is, on that read, also the moment to check who is left to
 buy.[^limitless-topics]
 
-[^limitless-topics]: Synthesized from the 115 curated topics in the
+# Update: the wave's second half begins (August 16 – September 4)
+
+The calendar advanced on every open item. SpaceX's feared August 6 lockup
+tranche (911M shares) expired **without the flood** — the stock hovered near
+its ~$135 IPO price through late August — leaving December 8–9, when more
+than half of all supply becomes tradeable, as the remaining hard test.
+Anthropic went from window to countdown: a ~$65B annualized run rate told to
+investors in July, a confidential filing, a ~$1T valuation on May's $65B
+round, and a reported listing just after Labor Day — pitched to IPO
+investors with a **>$30T addressable market** (roughly US GDP), which FX
+Evolution's host filed under "Shark Tank market sizing" and answered with
+his own checklist: watch the growth curve, margins, and ROIC instead. A
+detail for the mechanics discipline: the $35B TPU SPV is structured, per the
+coverage, to keep that debt out of the prospectus. OpenAI's pre-IPO churn
+became visible too — COO Brad Lightcap departed amid IPO
+rumors.[^fx-evolution-topics][^david-carbutt-topics][^limitless-topics]
+
+The window also supplied the wave's purest hype print and a new
+access-channel risk. Unitree's listing was oversubscribed 5,500x and rose
+542% on day one — up to +650%, a ~$55B valuation on a company 40–60% of
+whose robots have only ever been sold for research — the VCX lesson
+restaged at IPO scale. And the SEC is weighing opening ~$28T of private
+markets to retail, a channel for private AI wealth to reach individual
+investors without a listing at all; the coverage pairs it with Blackstone's
+redemption caps as the standing illiquidity caution. Stripe, after buying
+OpenRouter, is now called "the last large company yet to file an
+S-1."[^limitless-topics][^fx-evolution-topics]
+
+[^limitless-topics]: Synthesized from the 124 curated topics in the
 [limitless bundle](../../limitless/index.md), episodes dated 2026-01-02
-through 2026-08-14.
-[^david-carbutt-topics]: Synthesized from the 166 curated topics in the [david-carbutt bundle](../../david-carbutt/index.md), episodes dated January–August 2026.
+through 2026-09-04.
+[^david-carbutt-topics]: Synthesized from the 177 curated topics in the [david-carbutt bundle](../../david-carbutt/index.md), episodes dated January–September 2026.
+[^fx-evolution-topics]: Synthesized from the 154 curated topics in the [fx-evolution bundle](../../fx-evolution/index.md), episodes dated 2026-01-02 through 2026-09-04.
 
 # The view from the David Carbutt corpus
 

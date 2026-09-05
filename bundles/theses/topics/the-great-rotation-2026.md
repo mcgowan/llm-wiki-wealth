@@ -26,7 +26,10 @@ sources:
   title: fx-evolution bundle (139 curated episodes, 2026-01-02 to 2026-08-13)
 - id: david-carbutt-topics
   resource: ../david-carbutt/index.md
-  title: david-carbutt bundle (166 curated episodes, 2026)
+  title: david-carbutt bundle (177 curated episodes, 2026)
+- id: limitless-topics
+  resource: ../limitless/index.md
+  title: limitless bundle (124 curated episodes, 2026)
 ---
 
 # Overview
@@ -137,11 +140,41 @@ it keeps returning to:[^fx-evolution-topics]
   stay broken, the channel's framework says the rotation was the top's
   disguise, not its escape hatch.[^fx-evolution-topics]
 
-[^fx-evolution-topics]: Synthesized from the 139 curated topics in the
-[fx-evolution bundle](../../fx-evolution/index.md), episodes dated 2026-01-02
-through 2026-08-13.
+# Update: the rotation splits (August 16 – September 4)
 
-[^david-carbutt-topics]: Synthesized from the 166 curated topics in the [david-carbutt bundle](../../david-carbutt/index.md), episodes dated January–August 2026.
+The three weeks through September 4 corroborated one leg of the rotation,
+contradicted another, and added a destination. The hard-asset and energy leg
+strengthened: oil services led all sectors, gold stocks gained 41% over a
+rolling month with the miners-vs-gold ratio breaking a decade-plus range,
+energy-versus-SPY made a new high, and the host's summary was explicit —
+"the opportunity has been in gold stocks, energy, refiners, agriculture —
+not semiconductors." Moderna's +165% day pulled volume into biotech and
+healthcare in the same session semis took the fourth-largest bearish SOXS
+print ever. But the small-cap and financials leg *broke*: IWM turned down
+against SPY and regional banks (KRE) broke their breakout — the January
+pattern running in reverse. And a new destination emerged inside tech
+itself: software, with XSW near all-time highs and Salesforce +22.5% on its
+Claude integration — rotation out of hardware rather than out of tech, the
+host framing it as the "abundance" broadening.[^fx-evolution-topics]
+
+The sharpest counter-evidence came from 13F season, via the Limitless
+corpus: $200B+ of surveyed filings showed the smart money did **not** rotate
+out of AI — it rotated deeper and wider within it. Berkshire's largest add
+was $17B of Alphabet; the consensus adds ran Alphabet, then Amazon, TSMC,
+and SpaceX; Tepper added "across the whole board." The reconciliation worth
+keeping explicit: the dark-pool rotation this thesis tracks is out of the
+*crowded hardware complex*, and the 13F flows landed in platforms, memory,
+power, and neoclouds — consistent with rotation inside the AI stack, but a
+real contradiction of any reading in which institutions were leaving AI
+altogether.[^limitless-topics]
+
+[^fx-evolution-topics]: Synthesized from the 154 curated topics in the
+[fx-evolution bundle](../../fx-evolution/index.md), episodes dated 2026-01-02
+through 2026-09-04.
+
+[^david-carbutt-topics]: Synthesized from the 177 curated topics in the [david-carbutt bundle](../../david-carbutt/index.md), episodes dated January–September 2026.
+
+[^limitless-topics]: Synthesized from the 124 curated topics in the [limitless bundle](../../limitless/index.md), episodes dated 2026-01-02 through 2026-09-04.
 
 # The view from the David Carbutt corpus
 

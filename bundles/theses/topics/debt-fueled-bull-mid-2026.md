@@ -203,11 +203,51 @@ drawdown under a new Fed chair); and the $4T mega-IPO wave — a potential
 OpenAI or Anthropic listing as the classic blow-off-top
 catalyst.[^fx-evolution-topics]
 
-[^fx-evolution-topics]: Synthesized from the 139 curated topics in the
-[fx-evolution bundle](../../fx-evolution/index.md), episodes dated 2026-01-02
-through 2026-08-13.
+# Update: through September 4
 
-[^david-carbutt-topics]: Synthesized from the 166 curated topics in the [david-carbutt bundle](../../david-carbutt/index.md), episodes dated January–August 2026.
+The three weeks after August 13 moved every dial on this framework's
+dashboard without opening the gate. FINRA margin debt printed its **first
+decline from the all-time peak** in July's data — the channel's own rule
+requires a peak *then* sustained struggle before the cycle turns, and the
+host wants "a couple more months of decline" before reading it as the turn.
+The bond-market tripwire fired at the *rates* level for the first time: with
+long yields at post-2007 highs and AI-related issuance equal to ~25% of net
+Treasury sales to private investors, the US Treasury doubled its long-dated
+buyback ceiling from $2B to $4B on August 20, the market re-tested the
+defended level within 24 hours (Bessent: "we've got a lot of tools"), and the
+intervention's effect had fully reversed by that Friday — a sequence the host
+files under the 2007 parallel. Credit spreads, the designated gate, stayed
+shut: BofA high-yield OAS sits near 1997/pre-GFC complacency lows even as
+junk and investment-grade bond prices weaken and Broadcom joins Oracle with
+CDS widening at post-GFC extremes.[^fx-evolution-topics]
+
+Positioning sharpened the fragile-bull shape. NAAIM manager exposure printed
+a record 102 against weeks of elevated bearish sentiment surveys, record
+short interest, and breadth deterioration under a flat index (advance-decline
+lines below their 50-day across cap tiers, under 40% of stocks above their
+20-day with SPY ~2% off highs). The host's clock now reads roughly one year
+into a one-to-two-year late-cycle phase, with the 1978 stagflation analog —
+volatility into October, a bottom near the midterms, then continuation — as
+his master frame for the fall.[^fx-evolution-topics]
+
+The Carbutt corpus added the leverage mechanism this framework had been
+inferring from CDS: on August 10, six asset managers (Goldman, BlackRock,
+Blackstone, KKR, Apollo, Brookfield) signed MOUs to mobilize $500B+ of
+pension, insurance, and sovereign capital into AI-infrastructure lending,
+while Bloomberg counts ~$70B of unbooked residual-value promises at major AI
+companies ("phantom leverage," in a JPMorgan executive's phrase) and Meta's
+off-balance-sheet data-center commitments are reported near $628B. The
+debt-fueled half of the thesis is no longer only margin debt — the AI capex
+itself is being structured into a financeable asset class, unpacked in
+[Compute as Collateral](/topics/compute-as-collateral-2026.md). And the
+designated blow-off-top marker moved closer: Anthropic confidentially filed
+and is reported listing just after Labor Day.[^david-carbutt-topics]
+
+[^fx-evolution-topics]: Synthesized from the 154 curated topics in the
+[fx-evolution bundle](../../fx-evolution/index.md), episodes dated 2026-01-02
+through 2026-09-04.
+
+[^david-carbutt-topics]: Synthesized from the 177 curated topics in the [david-carbutt bundle](../../david-carbutt/index.md), episodes dated January–September 2026.
 
 # Addendum: what the host is actually saying
 
@@ -328,6 +368,7 @@ flag.[^david-carbutt-topics]
 - [The AI Hardware Cycle Top Watch](/topics/ai-hardware-cycle-2026.md) — child thesis — the dot-com-analog blow-off and bust inside this bull
 - [Leverage Flush Mechanics](/topics/leverage-flush-mechanics.md) — child thesis — the trap dynamics that punctuate the debt-fueled bull
 - [FX Evolution Scorecard 2026](/topics/fx-evolution-scorecard-2026.md) — child thesis — calibration of the channel's calls this framework relies on
+- [Compute as Collateral](/topics/compute-as-collateral-2026.md) — child thesis — the securitization machinery manufacturing the newest layer of this bull's leverage
 - [The AI IPO Wave](/topics/ai-ipo-wave-2026.md) — sibling thesis — reciprocal of its link here
 - [The Capex Waterfall](/topics/capex-waterfall-2026.md) — sibling thesis — reciprocal of its link here
 - [Tom Lee: Extreme Market Move COMING‼️](../../david-carbutt/topics/tom-lee-extreme-market-move-coming-rWu85u1gMig.md) — corroborating episode — the rolling bear across ~70% of the S&P that independently matches the rotation mechanics

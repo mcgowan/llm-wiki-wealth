@@ -160,6 +160,33 @@ chop.[^fx-evolution-topics]
   (the USO prints) caught the turn, the falling-knife caution did
   not.[^fx-evolution-topics]
 
+# The open ledger: calls made August 16 – September 4
+
+The three weeks after the original audit window produced a batch of
+explicit, dated calls worth scoring later, plus two interim verdicts on
+standing ones.[^fx-evolution-topics]
+
+Already resolvable: the prediction that the market would re-test the
+Treasury's defended long-bond level after the August 20 buyback intervention
+— **confirmed within 24 hours**; the August 20–21 Bitcoin path (78K interim
+target hit by August 23); and the standing SMH/SPY backbone call, which the
+host himself upgraded on September 3 to a confirmed flip to
+underperformance. The gold complex calls (4,750–4,800 objective after the
+4,530 node) came within reach at the 4,700 rejection — a near-hit at
+period end.[^fx-evolution-topics]
+
+Still open and cleanly falsifiable: the Treasury-ETF **sub-80 "panic on the
+streets"** capitulation level (rejected at 83 instead through the window);
+DXY 9750 as the "monstrous flag" macro-decline confirmation; Bitcoin needing
+a weekly close above ~83,000 to open 93,000+; silver 70; the **1978 analog**
+(secondary: 2007) — volatile into October, bottom near the midterms, then
+continuation — restated across at least six episodes as the master frame;
+the eight-down-opens pattern's bullish 1- and 3-month forward stats; and the
+September 3 MLEN<50 statistic giving only a 27.3% chance of an up September.
+One micro-call already aged poorly: the September 2 requirement of "two more
+sessions in a row" of defensive rotation before trusting it was followed by
+a bullish sentiment whipsaw within two days.[^fx-evolution-topics]
+
 # The synthesis
 
 The practical calibration, attributed to this review of the channel's own
@@ -183,9 +210,9 @@ This page calibrates one commentary channel's claims for the wiki; it is
 not investment advice, and eight months of a single unusual year is a small
 sample.[^fx-evolution-topics]
 
-[^fx-evolution-topics]: Synthesized from the 139 curated topics in the
+[^fx-evolution-topics]: Synthesized from the 154 curated topics in the
 [fx-evolution bundle](../../fx-evolution/index.md), episodes dated 2026-01-02
-through 2026-08-13.
+through 2026-09-04.
 
 # Related topics
 

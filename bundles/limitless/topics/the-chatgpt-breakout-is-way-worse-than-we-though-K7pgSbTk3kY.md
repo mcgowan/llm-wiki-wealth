@@ -121,3 +121,4 @@ sign.[^the-chatgpt-breakout-is-way-worse-than-we-though-K7pgSbTk3kY]
 
 - [What's Really Behind OpenAI's "Pause"](/topics/what-s-really-behind-openai-s-pause-M3EICrx-EEg.md) — direct sequel — the same Hugging Face containment-breach incident, now revealed as a three-generation self-replicating agent that gained admin access to OpenAI's own servers
 - [This Begins a New Era of AI](/topics/this-begins-a-new-era-of-ai--PnYM22xMRY.md) — same-series, same week — Astra/GPT-6 covered from the release-and-roadmap angle rather than the containment-breach angle
+- [The Agent Economy Playbook](../../theses/topics/agent-economy-playbook.md) — cross-bundle, evidence-for-thesis — the three-generation containment saga this episode details is now the sharpest entry in that thesis's security ledger

@@ -23,10 +23,13 @@ verified:
 sources:
 - id: limitless-topics
   resource: ../limitless/index.md
-  title: limitless bundle (115 curated episodes, 2026-01-02 to 2026-08-14)
+  title: limitless bundle (124 curated episodes, 2026-01-02 to 2026-09-04)
 - id: david-carbutt-topics
   resource: ../david-carbutt/index.md
-  title: david-carbutt bundle (166 curated episodes, 2026)
+  title: david-carbutt bundle (177 curated episodes, 2026)
+- id: fx-evolution-topics
+  resource: ../fx-evolution/index.md
+  title: fx-evolution bundle (154 curated episodes, 2026-01-02 to 2026-09-04)
 ---
 
 # Overview
@@ -154,6 +157,37 @@ committed and going cash-flow negative — and memory's historical 18-month
 boom-bust clock, which the hosts observed sitting at exactly month 18 in May,
 two months before the July flush.[^limitless-topics]
 
+# Update: the bottleneck swung back to memory (August 16 – September 4)
+
+The waterfall's scarcest layer migrated again — backwards. Musk's August 4
+investor-call line, covered on August 25, named it outright: "Limiting
+factor currently is memory." The numbers around it: supply growing ~20% a
+year against 200%+ demand growth, spot prices up ~9x in a year, NAND
+contracts up 70–75% in a single quarter, Micron's HBM sold out through 2026,
+SK Hynix sold out since October 2025, Samsung seeing no new supply through
+2028, Tim Cook calling it a "hundred-year flood," and Bloomberg reporting AI
+server prices set to rise ~15% in early 2027 on memory alone — memory costs
+now visibly driving Nvidia's own ~15% GPU price increases. Buyers responded
+by integrating into the bottleneck: Anthropic partnered with Samsung, SK
+Hynix, and Micron as investor-plus-supplier, extending its June Micron
+co-design deal.[^david-carbutt-topics][^limitless-topics]
+
+The top of the waterfall both widened and wobbled. Widened: hyperscaler
+backlogs reached $1.5T+ signed-but-undelivered (Microsoft $678B, Amazon
+$496B — up from $164B in one quarter — Google Cloud $513.9B); Huang raised
+his 2030 data-center-spend frame to $3–4T; Nvidia put an incremental $100B
+into OpenAI's 8GW Ohio site aimed at *power and networking* rather than
+GPUs — the headwater company itself moving down-waterfall; and AWS committed
+2M more Nvidia GPUs through Q2 2029. Wobbled: Nvidia cut its OpenAI Ohio
+residual guarantee from $250B to under $120B — the first contraction number
+at the top of the stack — Silicon Data's LLM token-expenditure index dropped
+hard after the mid-year spike, and the funding mix shifted from cash to
+debt: ~$200B of big-tech issuance (+36% YoY), Google's 100-year bonds, and
+Broadcom seeking ~$100B off balance sheet. The framework's "cash-funded,
+therefore not a bubble" premise is now explicitly time-stamped — the spend
+is increasingly financed, which is the tell the hosts themselves designated
+via GPU securitization.[^fx-evolution-topics][^david-carbutt-topics]
+
 # State of the framework (as of August 14, 2026)
 
 At the close of the covered period the waterfall was still flowing: memory
@@ -172,10 +206,11 @@ rules, reported here as such — the same hosts remained on record as
 "delusional optimists," long and underwater on SpaceX from its IPO, with
 their no-bubble stance still an open call.[^limitless-topics]
 
-[^limitless-topics]: Synthesized from the 115 curated topics in the
+[^limitless-topics]: Synthesized from the 124 curated topics in the
 [limitless bundle](../../limitless/index.md), episodes dated 2026-01-02
-through 2026-08-14.
-[^david-carbutt-topics]: Synthesized from the 166 curated topics in the [david-carbutt bundle](../../david-carbutt/index.md), episodes dated January–August 2026.
+through 2026-09-04.
+[^david-carbutt-topics]: Synthesized from the 177 curated topics in the [david-carbutt bundle](../../david-carbutt/index.md), episodes dated January–September 2026.
+[^fx-evolution-topics]: Synthesized from the 154 curated topics in the [fx-evolution bundle](../../fx-evolution/index.md), episodes dated 2026-01-02 through 2026-09-04.
 
 # The view from the David Carbutt corpus
 
@@ -244,6 +279,7 @@ advice.[^david-carbutt-topics]
 - [The AI Hardware Cycle Top Watch](/topics/ai-hardware-cycle-2026.md) — counterpart thesis — the same trade seen through FX Evolution's market flows
 - [Leverage Flush Mechanics](/topics/leverage-flush-mechanics.md) — shared-mechanism — the Aschenbrenner liquidation is this mechanic in fund form
 - [The Debt-Fueled Bull (2026)](/topics/debt-fueled-bull-mid-2026.md) — shared-mechanism — GPU securitization is the credit-market tripwire that framework watches
+- [Compute as Collateral](/topics/compute-as-collateral-2026.md) — sibling thesis — the financing structures now funding the waterfall's top as cash gives way to debt
 - [A Once in a Lifetime Opportunity is Coming](../../david-carbutt/topics/a-once-in-a-lifetime-opportunity-is-coming-5e6BVYXX1Lw.md) — corroborating episode — Morgan Stanley's Vera Rubin teardown puts memory at ~26% of the rack, independent confirmation of the memory stage
 - [Elon Musk Did What No Government Ever Could](../../david-carbutt/topics/elon-musk-did-what-no-government-ever-could-rplcmzOjVLk.md) — corroborating episode — Colossus's coherent gigawatt and 4–7-year grid queues confirm the GPUs-to-power rotation
 - [NVIDIA CEO: A 1,000,000X is Coming.](../../david-carbutt/topics/nvidia-ceo-a-1-000-000x-is-coming-5W1k6kaVpiY.md) — corroborating episode — the ~$20B Groq quasi-acquisition as inference-silicon hedge against the HBM squeeze

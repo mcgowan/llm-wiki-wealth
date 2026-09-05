@@ -1,5 +1,23 @@
 # Wiki Update Log
 
+## 2026-09-05
+* **Mining pass 11 (slice 10)**: Three parallel agents mined the 26 episodes
+  published 2026-08-16..09-04 (fx-evolution 11, david-carbutt 8, limitless 7)
+  into `references/raw/security-claims-2026.jsonl` — 182 new records after
+  in-episode dedupe. Ledger now holds 1,741 records across 234 distinct
+  securities and 430 episodes. Ten tickers new to the ledger: APO, ARKG, BX,
+  HYG, TQQQ, UAL, WOLF, XSW, huggingface, world-labs. Normalizations applied:
+  post-IPO SpaceX records → SPCX, 005930.KS → SSNLF, 000660.KS → SKYN;
+  unitree records now carry `venue: public` post-listing (pre-IPO records
+  unchanged).
+* **Watchlist update**: Added "The tenth pass: August 16 – September 4" —
+  chip-lease securitization ($500B MOU, phantom leverage, GPU futures),
+  Broadcom promoted to the canary file beside Oracle, the Treasury's failed
+  buyback intervention, Anthropic's post-Labor-Day IPO countdown, and the
+  split hardware verdict (SMH/SPY flip confirmed vs Nvidia's ex-China
+  blowout). New looks: AVGO, XSW/CRM, stripe, unitree; Burry's book noted as
+  gone dark (personal puts, no 13F visibility). Board still not rescored.
+
 ## 2026-08-17
 * **Initialization**: Established the research bundle.
 * **Mining pass**: Eight parallel agents read all 420 curated 2026 episode

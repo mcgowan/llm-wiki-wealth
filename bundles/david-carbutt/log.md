@@ -7,6 +7,7 @@
 * **Curation**: Curated [Wall Street Makes The Biggest Bet in American History](/topics/wall-street-makes-the-biggest-bet-in-american-hi-RNyx2zZiObE.md) to `stable` — the $35B Apollo/Blackstone SPV that buys Google TPUs and leases them to Anthropic, Broadcom's residual-value backstop, Nvidia's parallel $500B platform, and the "phantom leverage" and conflict-of-interest risks credit agencies are flagging.
 * **Curation**: Curated [The UNTHINKABLE is About to Happen to AMD & NVIDIA](/topics/the-unthinkable-is-about-to-happen-to-amd-nvidia-3fc56wCjDK8.md) to `stable` — Jevons paradox applied to cheap open-weight AI models, AMD's revised trillion-dollar TAM case, and four reasons the chip-demand thesis could still fail.
 * **Linking**: Linked `wall-street-makes-the-biggest-bet-in-american-hi` into the Anthropic-infrastructure-financing chain (`anthropic-amazon-make-bet-of-a-lifetime`) and by shared mechanism to `fx-evolution/are-central-banks-starting-to-panic`; linked `the-unthinkable-is-about-to-happen-to-amd-nvidia` into the AMD/Nvidia demand-thesis chain (`nvidia-amd-ceo-ai-demand-to-skyrocket-100x`) and by shared theme to `limitless/nvidia-just-made-its-biggest-purchase-ever`, symmetrized onto all endpoints.
+* **Linking**: Received reciprocal cross-bundle edge on `teslas-robotaxi-fleet-s-about-to-go-vertical` from `limitless/this-begins-a-new-era-of-ai` (the Cybercab fleet launch as the "flip the switch" thesis's first real test).
 
 ## 2026-08-30
 * **Update**: Channel sync of David Carbutt  (since 2026-08-20): 4 ingested, 3 already present, 0 failed.

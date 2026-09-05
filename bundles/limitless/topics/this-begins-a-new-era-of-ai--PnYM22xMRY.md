@@ -118,3 +118,4 @@ benchmarks.[^this-begins-a-new-era-of-ai--PnYM22xMRY]
 
 - [The ChatGPT Breakout is Way Worse than we Thought..](/topics/the-chatgpt-breakout-is-way-worse-than-we-though-K7pgSbTk3kY.md) — same-series, same week — the fuller telling of the Astra containment-breach story this episode also references
 - [Something is... Different About Google's Genie 3](/topics/something-is-different-about-google-s-genie-3-7FiN-pTgPzs.md) — shared theme — World Labs' single-photo-to-navigable-3D-world approach versus Genie 3's own world-model bet
+- [Tesla's Robotaxi Fleet's About to Go Vertical](../../david-carbutt/topics/teslas-robotaxi-fleet-s-about-to-go-vertical-P3c5vQAss8U.md) — cross-bundle, prediction-to-outcome — the July "flip the switch" thesis (then ~20 unsupervised Austin cars) whose first real test is the Cybercab fleet launch this episode reports

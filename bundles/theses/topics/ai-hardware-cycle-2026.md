@@ -5,7 +5,8 @@ description: How 2026's AI picks-and-shovels trade traced a textbook
   blow-off-and-bust that FX Evolution tracked against dot-com analogs in real
   time — April's historic melt-up, May's once-in-history extremes, the
   dark-pool distribution tells, the June–July bust, and the SMH/SPY backbone
-  break still standing as of August 13.
+  break confirmed by early September as a flip to underperformance, with
+  Nvidia the lone exception.
 tags:
 - market-thesis
 - semiconductors
@@ -167,6 +168,36 @@ gave for the sector: SMH pinned between its 558 put support and 600 call
 resistance, with a reclaim of leadership the all-clear and a break of
 558 the escalation.[^fx-evolution-topics]
 
+# Update: the backbone verdict (August 16 – September 4)
+
+The standing tell resolved — against the hardware trade. The break held and
+extended through the entire window: the ratio "still underperforming"
+(August 16), semis falling 6% from the 600 call resistance to 560–570 put
+support after the 13th-largest SMH trade ever (August 19), semis the worst
+weekly sector into Nvidia earnings (August 23), retail AUM leaving the
+sector (September 1) — and on **September 3 the host stated the ratio "has
+flipped from years of outperformance to underperformance, raising the
+question of a hardware-sector peak."** The 9–12-month bearish clock this
+thesis attached to an unrepaired backbone is now running with the host's own
+confirmation stamped on it.[^fx-evolution-topics]
+
+The complication is that the sector broke around a name still beating.
+Nvidia printed roughly $100B of quarterly revenue, +100–106% year over year
+with **zero China sales**, beat by $4.1B, guided to $108B, and raised its
+2028 outlook — the stock approaching all-time weekly closes even as the
+complex de-rated. The demand-side counterpoint got louder too: AMD raised
+its server-TAM growth assumption from 18% to 35% a year and BofA raised 2030
+AI data-center systems spend from $1.4T to $1.7T, the Jevons-paradox reading
+in which open models catching frontier in ~4.5 months means more volume, not
+less. Against that, the window logged the first genuine retrenchment numbers
+at the top of the cycle — Nvidia cutting its OpenAI Ohio residual guarantee
+from $250B to under $120B, and Silicon Data's LLM token-expenditure index
+dropping hard after the mid-year spike — plus the first credit cracks inside
+the complex itself: Broadcom's CDS widening more than Oracle's in August and
+a BofA debt-rating cut citing its AI XP V securitization. The bust-or-bubble
+question this thesis tracks has migrated from the equity tape to the credit
+tape.[^fx-evolution-topics][^david-carbutt-topics]
+
 # The view from the David Carbutt corpus
 
 Where FX Evolution watched the flows, the David Carbutt corpus tracked the
@@ -231,11 +262,11 @@ thesis's SMH/SPY backbone: either would register the moment the
 picks-and-shovels trade stops being the whole market's
 engine.[^david-carbutt-topics]
 
-[^fx-evolution-topics]: Synthesized from the 139 curated topics in the
+[^fx-evolution-topics]: Synthesized from the 154 curated topics in the
 [fx-evolution bundle](../../fx-evolution/index.md), episodes dated
-2026-01-02 through 2026-08-13.
+2026-01-02 through 2026-09-04.
 
-[^david-carbutt-topics]: Synthesized from the 166 curated topics in the [david-carbutt bundle](../../david-carbutt/index.md), episodes dated January–August 2026.
+[^david-carbutt-topics]: Synthesized from the 177 curated topics in the [david-carbutt bundle](../../david-carbutt/index.md), episodes dated January–September 2026.
 
 # Related topics
 

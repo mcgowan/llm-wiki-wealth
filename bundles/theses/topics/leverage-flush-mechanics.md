@@ -23,7 +23,13 @@ verified:
 sources:
 - id: fx-evolution-topics
   resource: ../fx-evolution/index.md
-  title: fx-evolution bundle (139 curated episodes, 2026-01-02 to 2026-08-13)
+  title: fx-evolution bundle (154 curated episodes, 2026-01-02 to 2026-09-04)
+- id: limitless-topics
+  resource: ../limitless/index.md
+  title: limitless bundle (124 curated episodes, 2026)
+- id: david-carbutt-topics
+  resource: ../david-carbutt/index.md
+  title: david-carbutt bundle (177 curated episodes, 2026)
 ---
 
 # Overview
@@ -129,6 +135,34 @@ reducing the system's; the borrowing that powers the next crowded trade was
 already being rebuilt while the last one was still being
 liquidated.[^fx-evolution-topics]
 
+# Update: aftermath and a possible new setup (August 16 – September 4)
+
+The Korean case closed with a stage the five-step template didn't have: the
+regulatory crackdown on 2x funds collapsed South Korean trading volume
+outright, with sentiment the host described as badly damaged and reluctant
+to re-lever — the flush's aftermath as demand destruction, not just a
+snapback. On the US side, the fuel gauge finally moved: July's FINRA margin
+debt printed the first decline from the all-time peak, with the host asking
+the question the press wasn't — whether July's wipeout destroyed free
+capital or pushed retail into deeper margin and loans. And the Leopold arc
+completed as the mechanic's cleanest fund-scale specimen: Citadel, having
+bought the liquidated book at 40–80 cents on the dollar, was reported up
+roughly 2.5x within weeks — stage five harvested by the liquidity provider,
+while the final 13F showed the thesis (56%+ in SanDisk and Micron) had been
+right all along.[^fx-evolution-topics][^limitless-topics]
+
+The window may also have recorded a new stage two. The largest QQQ dark-pool
+print ever landed on September 1 at a level the index then failed to
+reclaim — the host's conclusion: "it may have been distribution" — alongside
+TQQQ/SSO sweeps near the highs before Jackson Hole. New structural
+fragilities entered the record from the securitization machinery: 90-day
+cancellation clauses on $80B+ of contracted AI compute (revenue that can
+vanish in a quarter), and SPV residual-value backstops that crystallize onto
+chipmaker balance sheets if renters stop paying while used GPUs — with no
+secondary market — are worth less than the remaining debt. The crowd that
+gets flushed next time may be credit funds rather than Korean
+retail.[^fx-evolution-topics][^david-carbutt-topics]
+
 # The channel's rules
 
 FX Evolution draws explicit operating rules from these episodes — reported
@@ -145,9 +179,13 @@ part of the unhealthy mechanic — trap-prone, liquidation-driven price
 action, not evidence of genuine broad accumulation — so surviving the flush
 is not the same as the coast being clear.[^fx-evolution-topics]
 
-[^fx-evolution-topics]: Synthesized from the 139 curated topics in the
+[^fx-evolution-topics]: Synthesized from the 154 curated topics in the
 [fx-evolution bundle](../../fx-evolution/index.md), episodes dated 2026-01-02
-through 2026-08-13.
+through 2026-09-04.
+
+[^limitless-topics]: Synthesized from the 124 curated topics in the [limitless bundle](../../limitless/index.md), episodes dated 2026-01-02 through 2026-09-04.
+
+[^david-carbutt-topics]: Synthesized from the 177 curated topics in the [david-carbutt bundle](../../david-carbutt/index.md), episodes dated January–September 2026.
 
 # Related topics
 
@@ -160,5 +198,6 @@ through 2026-08-13.
 - [The AI Hardware Cycle Top Watch](/topics/ai-hardware-cycle-2026.md) — sibling thesis — the crowded trade that supplied 2026's biggest flushes
 - [Leopold Was Actually Right (Citadel vs Situational Awareness)](../../limitless/topics/leopold-was-actually-right-citadel-vs-situationa-mlF-EENdLnA.md) — shared-mechanism — leverage killing a correct thesis via forced liquidation
 - [The Capex Waterfall](/topics/capex-waterfall-2026.md) — sibling thesis — reciprocal of its link here
+- [Compute as Collateral](/topics/compute-as-collateral-2026.md) — shared-mechanism — the structures that would make credit funds the next flushable crowd
 - [Wall Street Are Dumping This...](../../fx-evolution/topics/wall-street-are-dumping-this-anJvx2SRjhs.md) — corroboration — the same evidence set: Hong Kong's top-AUM ETF a 2x levered single stock and ~1.2 million leveraged South Korean accounts with roughly half a million liquidated, now visible in July's FINRA margin-debt drop
 - [Leopold's Final Portfolio Just Went Public](../../limitless/topics/leopold-s-final-portfolio-just-went-public-j1DyAWxcC60.md) — shared mechanism — the hosts' verdict 'this is what happens when you use leverage' is the five-stage flush in one name: crowded memory trade, SK Hynix's best-ever quarter down 20%, forced liquidation, then the snapback Citadel harvested at ~2.5x
